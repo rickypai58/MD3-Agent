@@ -1,1 +1,106 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuZmlsZXMKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGFuZ2VzLkNoYW5nZVNvdXJjZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuY2hhbmdlcy5GaWxlSGlzdG9yeQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuVG9vbFBlcm1pc3Npb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlRvb2xTZXR0aW5ncwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5Ub29sU3BlYwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5maWxlcy5EZXZpY2VGaWxlcwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2wKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5Ub29sQXJndW1lbnRFeGNlcHRpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5Ub29sQ29udGV4dAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2xPdXRjb21lCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuYm9vbGVhblByb3BlcnR5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMub2JqZWN0U2NoZW1hCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMub3B0aW9uYWxCb29sZWFuCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMucmVxdWlyZVN0cmluZwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLnN0cmluZ1Byb3BlcnR5CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uT2JqZWN0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uUHJpbWl0aXZlCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5jb250ZW50T3JOdWxsCgpjbGFzcyBFZGl0RmlsZVRvb2wocHJpdmF0ZSB2YWwgZmlsZXM6IERldmljZUZpbGVzLCBwcml2YXRlIHZhbCBoaXN0b3J5OiBGaWxlSGlzdG9yeT8gPSBudWxsKSA6IFRvb2wgewogICAgb3ZlcnJpZGUgdmFsIGRlZmF1bHRQZXJtaXNzaW9uID0gVG9vbFBlcm1pc3Npb24uQVNLCgogICAgb3ZlcnJpZGUgdmFsIHNwZWMgPSBUb29sU3BlYygKICAgICAgICBuYW1lID0gTkFNRSwKICAgICAgICBkZXNjcmlwdGlvbiA9ICJSZXBsYWNlcyBhIHBpZWNlIG9mIHRleHQgaW5zaWRlIGFuIGV4aXN0aW5nIHRleHQgZmlsZSwgc28geW91IGRvIG5vdCBoYXZlIHRvIHJld3JpdGUgdGhlIHdob2xlIGZpbGUuICIgKwogICAgICAgICAgICAib2xkX3RleHQgbXVzdCBtYXRjaCB0aGUgZmlsZSBleGFjdGx5IG9uY2U7IGluY2x1ZGUgYSBmZXcgc3Vycm91bmRpbmcgbGluZXMgd2hlbiBpdCBjb3VsZCBhcHBlYXIgbW9yZSB0aGFuIG9uY2UsICIgKwogICAgICAgICAgICAib3Igc2V0IHJlcGxhY2VfYWxsIHRvIGNoYW5nZSBldmVyeSBvY2N1cnJlbmNlLiBSZWFkIHRoZSBmaWxlIGZpcnN0IHNvIG9sZF90ZXh0IGlzIGNvcGllZCBmcm9tIGl0cyBjdXJyZW50IGNvbnRlbnQuIiwKICAgICAgICBwYXJhbWV0ZXJzID0gb2JqZWN0U2NoZW1hKHJlcXVpcmVkID0gbGlzdE9mKCJwYXRoIiwgIm9sZF90ZXh0IiwgIm5ld190ZXh0IikpIHsKICAgICAgICAgICAgc3RyaW5nUHJvcGVydHkoInBhdGgiLCAiRmlsZSBwYXRoIikKICAgICAgICAgICAgc3RyaW5nUHJvcGVydHkoIm9sZF90ZXh0IiwgIkV4YWN0IHRleHQgdG8gcmVwbGFjZSwgY29waWVkIGZyb20gdGhlIGZpbGUiKQogICAgICAgICAgICBzdHJpbmdQcm9wZXJ0eSgibmV3X3RleHQiLCAiVGV4dCB0byBwdXQgaW4gaXRzIHBsYWNlLCBlbXB0eSB0byBkZWxldGUgaXQiKQogICAgICAgICAgICBib29sZWFuUHJvcGVydHkoInJlcGxhY2VfYWxsIiwgIlJlcGxhY2UgZXZlcnkgb2NjdXJyZW5jZSBpbnN0ZWFkIG9mIGV4YWN0bHkgb25lIikKICAgICAgICB9LAogICAgKQoKICAgIG92ZXJyaWRlIGZ1biBwcm9tcHROb3RlKHNldHRpbmdzOiBUb29sU2V0dGluZ3MpID0gZmlsZVNjb3BlTm90ZShmaWxlcywgc2V0dGluZ3MpCgogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gZXhlY3V0ZShhcmd1bWVudHM6IEpzb25PYmplY3QsIHNldHRpbmdzOiBUb29sU2V0dGluZ3MpOiBUb29sT3V0Y29tZSA9IGVkaXQoYXJndW1lbnRzLCBzZXR0aW5ncywgbnVsbCkKCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biBleGVjdXRlKGFyZ3VtZW50czogSnNvbk9iamVjdCwgc2V0dGluZ3M6IFRvb2xTZXR0aW5ncywgY29udGV4dDogVG9vbENvbnRleHQpOiBUb29sT3V0Y29tZSA9CiAgICAgICAgZWRpdChhcmd1bWVudHMsIHNldHRpbmdzLCBjaGFuZ2VTb3VyY2UoY29udGV4dCkpCgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBlZGl0KGFyZ3VtZW50czogSnNvbk9iamVjdCwgc2V0dGluZ3M6IFRvb2xTZXR0aW5ncywgc291cmNlOiBDaGFuZ2VTb3VyY2U/KTogVG9vbE91dGNvbWUgewogICAgICAgIHZhbCBmaWxlID0gZmlsZXMucmVzb2x2ZShhcmd1bWVudHMucmVxdWlyZVN0cmluZygicGF0aCIpKQogICAgICAgIHZhbCBvbGRUZXh0ID0gcmF3U3RyaW5nKGFyZ3VtZW50cywgIm9sZF90ZXh0IikuaWZFbXB0eSB7IHRocm93IFRvb2xBcmd1bWVudEV4Y2VwdGlvbigib2xkX3RleHQgbXVzdCBub3QgYmUgZW1wdHkiKSB9CiAgICAgICAgdmFsIG5ld1RleHQgPSByYXdTdHJpbmcoYXJndW1lbnRzLCAibmV3X3RleHQiKQogICAgICAgIHZhbCByZXBsYWNlQWxsID0gYXJndW1lbnRzLm9wdGlvbmFsQm9vbGVhbigicmVwbGFjZV9hbGwiKSA/OiBmYWxzZQogICAgICAgIHZhbCBvcmlnaW5hbCA9IGZpbGVzLndpdGhMb2NhbENvcHkoZmlsZSwgc2V0dGluZ3MuYWNjZXNzLmZpbGVzLCBNQVhfVEVYVF9CWVRFUykgeyBpdC5yZWFkVGV4dCgpIH0KICAgICAgICB2YWwgZWRpdCA9IFRleHRFZGl0cy5yZXBsYWNlKG9yaWdpbmFsLCBvbGRUZXh0LCBuZXdUZXh0LCByZXBsYWNlQWxsKQogICAgICAgIGhpc3RvcnkucmVjb3JkKHNvdXJjZSwgZmlsZSwgc2V0dGluZ3MuYWNjZXNzLmZpbGVzKSB7IGZpbGVzLndyaXRlKGZpbGUsIHNldHRpbmdzLmFjY2Vzcy5maWxlcywgZWRpdC50ZXh0LmVuY29kZVRvQnl0ZUFycmF5KCksIGFwcGVuZCA9IGZhbHNlKSB9CiAgICAgICAgdmFsIGhvdyA9IGlmIChlZGl0Lmxvb3NlKSAiIChtYXRjaGVkIGlnbm9yaW5nIGluZGVudGF0aW9uKSIgZWxzZSAiIgogICAgICAgIHJldHVybiBUb29sT3V0Y29tZSgiUmVwbGFjZWQgJHtlZGl0LmNvdW50fSBvY2N1cnJlbmNlJHtpZiAoZWRpdC5jb3VudCA9PSAxKSAiIiBlbHNlICJzIn0gaW4gJHtmaWxlLnBhdGh9JGhvdyIpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmF3U3RyaW5nKGFyZ3VtZW50czogSnNvbk9iamVjdCwgbmFtZTogU3RyaW5nKTogU3RyaW5nID0KICAgICAgICAoYXJndW1lbnRzW25hbWVdIGFzPyBKc29uUHJpbWl0aXZlKT8uY29udGVudE9yTnVsbCA/OiB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oIkEgc3RyaW5nIHBhcmFtZXRlciAnJG5hbWUnIGlzIHJlcXVpcmVkIikKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgTkFNRSA9ICJlZGl0X2ZpbGUiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX1RFWFRfQllURVMgPSA0TCAqIDEwMjQgKiAxMDI0CiAgICB9Cn0KCmRhdGEgY2xhc3MgVGV4dEVkaXQodmFsIHRleHQ6IFN0cmluZywgdmFsIGNvdW50OiBJbnQsIHZhbCBsb29zZTogQm9vbGVhbikKCm9iamVjdCBUZXh0RWRpdHMgewogICAgZnVuIHJlcGxhY2Uob3JpZ2luYWw6IFN0cmluZywgb2xkVGV4dDogU3RyaW5nLCBuZXdUZXh0OiBTdHJpbmcsIHJlcGxhY2VBbGw6IEJvb2xlYW4pOiBUZXh0RWRpdCB7CiAgICAgICAgdmFsIGV4YWN0ID0gb3JpZ2luYWwub2NjdXJyZW5jZXNPZihvbGRUZXh0KQogICAgICAgIGlmIChleGFjdC5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgcmVxdWlyZVNpbmdsZShleGFjdC5zaXplLCByZXBsYWNlQWxsKQogICAgICAgICAgICByZXR1cm4gaWYgKHJlcGxhY2VBbGwpIFRleHRFZGl0KG9yaWdpbmFsLnJlcGxhY2Uob2xkVGV4dCwgbmV3VGV4dCksIGV4YWN0LnNpemUsIGxvb3NlID0gZmFsc2UpCiAgICAgICAgICAgIGVsc2UgVGV4dEVkaXQob3JpZ2luYWwucmVwbGFjZVJhbmdlKGV4YWN0LmZpcnN0KCksIGV4YWN0LmZpcnN0KCkgKyBvbGRUZXh0Lmxlbmd0aCwgbmV3VGV4dCksIDEsIGxvb3NlID0gZmFsc2UpCiAgICAgICAgfQogICAgICAgIHZhbCBzcGFucyA9IHRyaW1tZWRMaW5lU3BhbnMob3JpZ2luYWwsIG9sZFRleHQpCiAgICAgICAgaWYgKHNwYW5zLmlzRW1wdHkoKSkgdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJvbGRfdGV4dCB3YXMgbm90IGZvdW5kIGluIHRoZSBmaWxlLiBSZWFkIHRoZSBmaWxlIGFnYWluIGFuZCBjb3B5IHRoZSB0ZXh0IGV4YWN0bHkiKQogICAgICAgIHJlcXVpcmVTaW5nbGUoc3BhbnMuc2l6ZSwgcmVwbGFjZUFsbCkKICAgICAgICB2YWwgY2hvc2VuID0gaWYgKHJlcGxhY2VBbGwpIHNwYW5zIGVsc2Ugc3BhbnMudGFrZSgxKQogICAgICAgIHZhbCB0ZXh0ID0gY2hvc2VuLmFzUmV2ZXJzZWQoKS5mb2xkKG9yaWdpbmFsKSB7IHRleHQsIHNwYW4gLT4gdGV4dC5yZXBsYWNlUmFuZ2Uoc3BhbiwgbmV3VGV4dCkgfQogICAgICAgIHJldHVybiBUZXh0RWRpdCh0ZXh0LCBjaG9zZW4uc2l6ZSwgbG9vc2UgPSB0cnVlKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlcXVpcmVTaW5nbGUoY291bnQ6IEludCwgcmVwbGFjZUFsbDogQm9vbGVhbikgewogICAgICAgIGlmIChjb3VudCA+IDEgJiYgIXJlcGxhY2VBbGwpIHsKICAgICAgICAgICAgdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJvbGRfdGV4dCBhcHBlYXJzICRjb3VudCB0aW1lcy4gQWRkIHN1cnJvdW5kaW5nIGxpbmVzIHRvIG1ha2UgaXQgdW5pcXVlLCBvciBzZXQgcmVwbGFjZV9hbGwiKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBTdHJpbmcub2NjdXJyZW5jZXNPZihuZWVkbGU6IFN0cmluZyk6IExpc3Q8SW50PiA9CiAgICAgICAgZ2VuZXJhdGVTZXF1ZW5jZShpbmRleE9mKG5lZWRsZSkudGFrZUlmIHsgaXQgPj0gMCB9KSB7IHByZXZpb3VzIC0+IGluZGV4T2YobmVlZGxlLCBwcmV2aW91cyArIG5lZWRsZS5sZW5ndGgpLnRha2VJZiB7IGl0ID49IDAgfSB9LnRvTGlzdCgpCgogICAgcHJpdmF0ZSBmdW4gdHJpbW1lZExpbmVTcGFucyhvcmlnaW5hbDogU3RyaW5nLCBvbGRUZXh0OiBTdHJpbmcpOiBMaXN0PEludFJhbmdlPiB7CiAgICAgICAgdmFsIHdhbnRlZCA9IG9sZFRleHQudHJpbSgnXG4nKS5saW5lcygpLm1hcCB7IGl0LnRyaW0oKSB9CiAgICAgICAgaWYgKHdhbnRlZC5pc0VtcHR5KCkgfHwgd2FudGVkLmFsbCB7IGl0LmlzRW1wdHkoKSB9KSByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICB2YWwgbGluZXMgPSBvcmlnaW5hbC5saW5lcygpCiAgICAgICAgdmFsIHN0YXJ0cyA9IGxpbmVzLnJ1bm5pbmdGb2xkKDApIHsgb2Zmc2V0LCBsaW5lIC0+IG9mZnNldCArIGxpbmUubGVuZ3RoICsgMSB9CiAgICAgICAgcmV0dXJuICgwLi5saW5lcy5zaXplIC0gd2FudGVkLnNpemUpLmZpbHRlciB7IGZpcnN0IC0+CiAgICAgICAgICAgIHdhbnRlZC5pbmRpY2VzLmFsbCB7IGxpbmVzW2ZpcnN0ICsgaXRdLnRyaW0oKSA9PSB3YW50ZWRbaXRdIH0KICAgICAgICB9LmZvbGQobXV0YWJsZUxpc3RPZjxJbnRSYW5nZT4oKSkgeyBzcGFucywgZmlyc3QgLT4KICAgICAgICAgICAgdmFsIHJhbmdlID0gc3RhcnRzW2ZpcnN0XSB1bnRpbCBzdGFydHNbZmlyc3RdICsgbGluZXMuc3ViTGlzdChmaXJzdCwgZmlyc3QgKyB3YW50ZWQuc2l6ZSkuam9pblRvU3RyaW5nKCJcbiIpLmxlbmd0aAogICAgICAgICAgICBpZiAoc3BhbnMubm9uZSB7IGl0Lmxhc3QgPj0gcmFuZ2UuZmlyc3QgfSkgc3BhbnMgKz0gcmFuZ2UKICAgICAgICAgICAgc3BhbnMKICAgICAgICB9CiAgICB9Cn0K
+package dev.huecoder.md3agent.tools.files
+
+import dev.huecoder.md3agent.data.changes.ChangeSource
+import dev.huecoder.md3agent.data.changes.FileHistory
+import dev.huecoder.md3agent.data.settings.ToolPermission
+import dev.huecoder.md3agent.data.settings.ToolSettings
+import dev.huecoder.md3agent.llm.ToolSpec
+import dev.huecoder.md3agent.system.files.DeviceFiles
+import dev.huecoder.md3agent.tools.Tool
+import dev.huecoder.md3agent.tools.ToolArgumentException
+import dev.huecoder.md3agent.tools.ToolContext
+import dev.huecoder.md3agent.tools.ToolOutcome
+import dev.huecoder.md3agent.tools.booleanProperty
+import dev.huecoder.md3agent.tools.objectSchema
+import dev.huecoder.md3agent.tools.optionalBoolean
+import dev.huecoder.md3agent.tools.requireString
+import dev.huecoder.md3agent.tools.stringProperty
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.contentOrNull
+
+class EditFileTool(private val files: DeviceFiles, private val history: FileHistory? = null) : Tool {
+    override val defaultPermission = ToolPermission.ASK
+
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Replaces a piece of text inside an existing text file, so you do not have to rewrite the whole file. " +
+            "old_text must match the file exactly once; include a few surrounding lines when it could appear more than once, " +
+            "or set replace_all to change every occurrence. Read the file first so old_text is copied from its current content.",
+        parameters = objectSchema(required = listOf("path", "old_text", "new_text")) {
+            stringProperty("path", "File path")
+            stringProperty("old_text", "Exact text to replace, copied from the file")
+            stringProperty("new_text", "Text to put in its place, empty to delete it")
+            booleanProperty("replace_all", "Replace every occurrence instead of exactly one")
+        },
+    )
+
+    override fun promptNote(settings: ToolSettings) = fileScopeNote(files, settings)
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings): ToolOutcome = edit(arguments, settings, null)
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings, context: ToolContext): ToolOutcome =
+        edit(arguments, settings, changeSource(context))
+
+    private suspend fun edit(arguments: JsonObject, settings: ToolSettings, source: ChangeSource?): ToolOutcome {
+        val file = files.resolve(arguments.requireString("path"))
+        val oldText = rawString(arguments, "old_text").ifEmpty { throw ToolArgumentException("old_text must not be empty") }
+        val newText = rawString(arguments, "new_text")
+        val replaceAll = arguments.optionalBoolean("replace_all") ?: false
+        val original = files.withLocalCopy(file, settings.access.files, MAX_TEXT_BYTES) { it.readText() }
+        val edit = TextEdits.replace(original, oldText, newText, replaceAll)
+        history.record(source, file, settings.access.files) { files.write(file, settings.access.files, edit.text.encodeToByteArray(), append = false) }
+        val how = if (edit.loose) " (matched ignoring indentation)" else ""
+        return ToolOutcome("Replaced ${edit.count} occurrence${if (edit.count == 1) "" else "s"} in ${file.path}$how")
+    }
+
+    private fun rawString(arguments: JsonObject, name: String): String =
+        (arguments[name] as? JsonPrimitive)?.contentOrNull ?: throw ToolArgumentException("A string parameter '$name' is required")
+
+    companion object {
+        const val NAME = "edit_file"
+        private const val MAX_TEXT_BYTES = 4L * 1024 * 1024
+    }
+}
+
+data class TextEdit(val text: String, val count: Int, val loose: Boolean)
+
+object TextEdits {
+    fun replace(original: String, oldText: String, newText: String, replaceAll: Boolean): TextEdit {
+        val exact = original.occurrencesOf(oldText)
+        if (exact.isNotEmpty()) {
+            requireSingle(exact.size, replaceAll)
+            return if (replaceAll) TextEdit(original.replace(oldText, newText), exact.size, loose = false)
+            else TextEdit(original.replaceRange(exact.first(), exact.first() + oldText.length, newText), 1, loose = false)
+        }
+        val spans = trimmedLineSpans(original, oldText)
+        if (spans.isEmpty()) throw ToolArgumentException("old_text was not found in the file. Read the file again and copy the text exactly")
+        requireSingle(spans.size, replaceAll)
+        val chosen = if (replaceAll) spans else spans.take(1)
+        val text = chosen.asReversed().fold(original) { text, span -> text.replaceRange(span, newText) }
+        return TextEdit(text, chosen.size, loose = true)
+    }
+
+    private fun requireSingle(count: Int, replaceAll: Boolean) {
+        if (count > 1 && !replaceAll) {
+            throw ToolArgumentException("old_text appears $count times. Add surrounding lines to make it unique, or set replace_all")
+        }
+    }
+
+    private fun String.occurrencesOf(needle: String): List<Int> =
+        generateSequence(indexOf(needle).takeIf { it >= 0 }) { previous -> indexOf(needle, previous + needle.length).takeIf { it >= 0 } }.toList()
+
+    private fun trimmedLineSpans(original: String, oldText: String): List<IntRange> {
+        val wanted = oldText.trim('\n').lines().map { it.trim() }
+        if (wanted.isEmpty() || wanted.all { it.isEmpty() }) return emptyList()
+        val lines = original.lines()
+        val starts = lines.runningFold(0) { offset, line -> offset + line.length + 1 }
+        return (0..lines.size - wanted.size).filter { first ->
+            wanted.indices.all { lines[first + it].trim() == wanted[it] }
+        }.fold(mutableListOf<IntRange>()) { spans, first ->
+            val range = starts[first] until starts[first] + lines.subList(first, first + wanted.size).joinToString("\n").length
+            if (spans.none { it.last >= range.first }) spans += range
+            spans
+        }
+    }
+}

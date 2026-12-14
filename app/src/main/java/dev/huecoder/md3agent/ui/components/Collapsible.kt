@@ -1,1 +1,41 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuU3ByaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLmFuaW1hdGVGbG9hdEFzU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuc3ByaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5TdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmRlcml2ZWRTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5kcmF3LmNsaXBUb0JvdW5kcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5ncmFwaGljc0xheWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmxheW91dC5sYXlvdXQKaW1wb3J0IGtvdGxpbi5tYXRoLnJvdW5kVG9JbnQKCkBDb21wb3NhYmxlCmZ1biBhbmltYXRlUmV2ZWFsKGV4cGFuZGVkOiBCb29sZWFuKTogU3RhdGU8RmxvYXQ+ID0gYW5pbWF0ZUZsb2F0QXNTdGF0ZSgKICAgIHRhcmdldFZhbHVlID0gaWYgKGV4cGFuZGVkKSAxZiBlbHNlIDBmLAogICAgYW5pbWF0aW9uU3BlYyA9IHNwcmluZyhTcHJpbmcuRGFtcGluZ1JhdGlvTm9Cb3VuY3ksIFNwcmluZy5TdGlmZm5lc3NNZWRpdW1Mb3csIFJFVkVBTF9USFJFU0hPTEQpLAogICAgbGFiZWwgPSAicmV2ZWFsIiwKKQoKQENvbXBvc2FibGUKZnVuIENvbGxhcHNpYmxlKHJldmVhbDogU3RhdGU8RmxvYXQ+LCBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwgY29udGVudDogQENvbXBvc2FibGUgKCkgLT4gVW5pdCkgewogICAgdmFsIHByZXNlbnQgYnkgcmVtZW1iZXIocmV2ZWFsKSB7IGRlcml2ZWRTdGF0ZU9mIHsgcmV2ZWFsLnZhbHVlID4gMGYgfSB9CiAgICBpZiAoIXByZXNlbnQpIHJldHVybgogICAgQm94KAogICAgICAgIG1vZGlmaWVyCiAgICAgICAgICAgIC5jbGlwVG9Cb3VuZHMoKQogICAgICAgICAgICAubGF5b3V0IHsgbWVhc3VyYWJsZSwgY29uc3RyYWludHMgLT4KICAgICAgICAgICAgICAgIHZhbCBwbGFjZWFibGUgPSBtZWFzdXJhYmxlLm1lYXN1cmUoY29uc3RyYWludHMpCiAgICAgICAgICAgICAgICB2YWwgaGVpZ2h0ID0gKHBsYWNlYWJsZS5oZWlnaHQgKiByZXZlYWwudmFsdWUuY29lcmNlSW4oMGYsIDFmKSkucm91bmRUb0ludCgpCiAgICAgICAgICAgICAgICBsYXlvdXQocGxhY2VhYmxlLndpZHRoLCBoZWlnaHQpIHsgcGxhY2VhYmxlLnBsYWNlKDAsIDApIH0KICAgICAgICAgICAgfQogICAgICAgICAgICAuZ3JhcGhpY3NMYXllciB7IGFscGhhID0gcmV2ZWFsLnZhbHVlLmNvZXJjZUluKDBmLCAxZikgfSwKICAgICkgeyBjb250ZW50KCkgfQp9Cgpwcml2YXRlIGNvbnN0IHZhbCBSRVZFQUxfVEhSRVNIT0xEID0gMC4wMDFmCg==
+package dev.huecoder.md3agent.ui.components
+
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
+import androidx.compose.foundation.layout.Box
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.State
+import androidx.compose.runtime.derivedStateOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.layout.layout
+import kotlin.math.roundToInt
+
+@Composable
+fun animateReveal(expanded: Boolean): State<Float> = animateFloatAsState(
+    targetValue = if (expanded) 1f else 0f,
+    animationSpec = spring(Spring.DampingRatioNoBouncy, Spring.StiffnessMediumLow, REVEAL_THRESHOLD),
+    label = "reveal",
+)
+
+@Composable
+fun Collapsible(reveal: State<Float>, modifier: Modifier = Modifier, content: @Composable () -> Unit) {
+    val present by remember(reveal) { derivedStateOf { reveal.value > 0f } }
+    if (!present) return
+    Box(
+        modifier
+            .clipToBounds()
+            .layout { measurable, constraints ->
+                val placeable = measurable.measure(constraints)
+                val height = (placeable.height * reveal.value.coerceIn(0f, 1f)).roundToInt()
+                layout(placeable.width, height) { placeable.place(0, 0) }
+            }
+            .graphicsLayer { alpha = reveal.value.coerceIn(0f, 1f) },
+    ) { content() }
+}
+
+private const val REVEAL_THRESHOLD = 0.001f

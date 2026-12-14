@@ -1,1 +1,37 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGFuZ2VzCgpkYXRhIGNsYXNzIENoYW5nZVNvdXJjZSh2YWwgY2hhdElkOiBTdHJpbmcsIHZhbCB0b29sQ2FsbElkOiBTdHJpbmcpCgpkYXRhIGNsYXNzIEZpbGVDaGFuZ2UoCiAgICB2YWwgcGF0aDogU3RyaW5nLAogICAgdmFsIGNyZWF0ZWQ6IEJvb2xlYW4sCiAgICB2YWwgY291bnRzOiBEaWZmQ291bnRzLAogICAgdmFsIHJldmlzaW9uSWRzOiBMaXN0PFN0cmluZz4sCiAgICB2YWwgZGlmZmFibGU6IEJvb2xlYW4sCiAgICB2YWwgcm9sbGVkQmFjazogQm9vbGVhbiwKKSB7CiAgICB2YWwgZmlyc3RJZDogU3RyaW5nIGdldCgpID0gcmV2aXNpb25JZHMuZmlyc3QoKQogICAgdmFsIGxhc3RJZDogU3RyaW5nIGdldCgpID0gcmV2aXNpb25JZHMubGFzdCgpCn0KCmRhdGEgY2xhc3MgUmVwbHlDaGFuZ2VzKHZhbCBmaWxlczogTGlzdDxGaWxlQ2hhbmdlPikgewogICAgdmFsIGFkZGVkOiBJbnQgZ2V0KCkgPSBmaWxlcy5zdW1PZiB7IGl0LmNvdW50cy5hZGRlZCB9CiAgICB2YWwgcmVtb3ZlZDogSW50IGdldCgpID0gZmlsZXMuc3VtT2YgeyBpdC5jb3VudHMucmVtb3ZlZCB9CiAgICB2YWwgcm9sbGVkQmFjazogQm9vbGVhbiBnZXQoKSA9IGZpbGVzLmlzTm90RW1wdHkoKSAmJiBmaWxlcy5hbGwgeyBpdC5yb2xsZWRCYWNrIH0KfQoKZW51bSBjbGFzcyBDaGFuZ2VEaXJlY3Rpb24geyBVTkRPLCBSRURPIH0KCmVudW0gY2xhc3MgQ2hhbmdlVmVyZGljdCB7IFJFQURZLCBDSEFOR0VEX1NJTkNFLCBVTkFWQUlMQUJMRSB9CgpkYXRhIGNsYXNzIENoYW5nZVBsYW4odmFsIGNoYW5nZTogRmlsZUNoYW5nZSwgdmFsIHZlcmRpY3Q6IENoYW5nZVZlcmRpY3QpCgpzZWFsZWQgaW50ZXJmYWNlIENoYW5nZU91dGNvbWUgewogICAgdmFsIHBhdGg6IFN0cmluZwoKICAgIGRhdGEgY2xhc3MgRG9uZShvdmVycmlkZSB2YWwgcGF0aDogU3RyaW5nKSA6IENoYW5nZU91dGNvbWUKCiAgICBkYXRhIGNsYXNzIEZhaWxlZChvdmVycmlkZSB2YWwgcGF0aDogU3RyaW5nLCB2YWwgZGV0YWlsOiBTdHJpbmc/KSA6IENoYW5nZU91dGNvbWUKCiAgICBkYXRhIGNsYXNzIFNraXBwZWQob3ZlcnJpZGUgdmFsIHBhdGg6IFN0cmluZykgOiBDaGFuZ2VPdXRjb21lCn0K
+package dev.huecoder.md3agent.data.changes
+
+data class ChangeSource(val chatId: String, val toolCallId: String)
+
+data class FileChange(
+    val path: String,
+    val created: Boolean,
+    val counts: DiffCounts,
+    val revisionIds: List<String>,
+    val diffable: Boolean,
+    val rolledBack: Boolean,
+) {
+    val firstId: String get() = revisionIds.first()
+    val lastId: String get() = revisionIds.last()
+}
+
+data class ReplyChanges(val files: List<FileChange>) {
+    val added: Int get() = files.sumOf { it.counts.added }
+    val removed: Int get() = files.sumOf { it.counts.removed }
+    val rolledBack: Boolean get() = files.isNotEmpty() && files.all { it.rolledBack }
+}
+
+enum class ChangeDirection { UNDO, REDO }
+
+enum class ChangeVerdict { READY, CHANGED_SINCE, UNAVAILABLE }
+
+data class ChangePlan(val change: FileChange, val verdict: ChangeVerdict)
+
+sealed interface ChangeOutcome {
+    val path: String
+
+    data class Done(override val path: String) : ChangeOutcome
+
+    data class Failed(override val path: String, val detail: String?) : ChangeOutcome
+
+    data class Skipped(override val path: String) : ChangeOutcome
+}

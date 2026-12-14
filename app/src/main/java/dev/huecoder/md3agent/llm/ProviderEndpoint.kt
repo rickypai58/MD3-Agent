@@ -1,1 +1,63 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuQXBpRm9ybWF0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5DaGF0R3B0QXV0aAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuUHJvdmlkZXJQcm9maWxlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubmV0Lk5ldHdvcmtGYWlsdXJlS2luZAppbXBvcnQgb2todHRwMy5IdHRwVXJsCmltcG9ydCBva2h0dHAzLkh0dHBVcmwuQ29tcGFuaW9uLnRvSHR0cFVybE9yTnVsbAppbXBvcnQgb2todHRwMy5SZXF1ZXN0CgpjbGFzcyBQcm92aWRlckVuZHBvaW50KHByaXZhdGUgdmFsIHByb3ZpZGVyOiBQcm92aWRlclByb2ZpbGUpIHsKICAgIHByaXZhdGUgdmFsIGJhc2U6IEh0dHBVcmwgPSBub3JtYWxpemVCYXNlKHByb3ZpZGVyLmJhc2VVcmwpCiAgICAgICAgPzogdGhyb3cgUHJvdmlkZXJFeGNlcHRpb24uSW52YWxpZENvbmZpZ3VyYXRpb24oIkludmFsaWQgcHJvdmlkZXIgYWRkcmVzczogJHtwcm92aWRlci5iYXNlVXJsfSIpCgogICAgZnVuIHVybChwYXRoOiBTdHJpbmcpOiBIdHRwVXJsID0gYmFzZS5uZXdCdWlsZGVyKCkuYWRkUGF0aFNlZ21lbnRzKHBhdGgpLmJ1aWxkKCkKCiAgICBmdW4gYXV0aG9yaXplZFJlcXVlc3QocGF0aDogU3RyaW5nKTogUmVxdWVzdC5CdWlsZGVyID0gYXV0aG9yaXplZFJlcXVlc3QodXJsKHBhdGgpKQoKICAgIGZ1biBhdXRob3JpemVkUmVxdWVzdCh1cmw6IEh0dHBVcmwpOiBSZXF1ZXN0LkJ1aWxkZXIgewogICAgICAgIHZhbCBidWlsZGVyID0gUmVxdWVzdC5CdWlsZGVyKCkudXJsKHVybCkKICAgICAgICB2YWwga2V5ID0gcHJvdmlkZXIuYXBpS2V5LnRyaW0oKQogICAgICAgIHdoZW4gKHByb3ZpZGVyLmZvcm1hdCkgewogICAgICAgICAgICBBcGlGb3JtYXQuT1BFTkFJIC0+IGlmIChrZXkuaXNOb3RFbXB0eSgpKSBidWlsZGVyLmhlYWRlcigiQXV0aG9yaXphdGlvbiIsICJCZWFyZXIgJGtleSIpCiAgICAgICAgICAgIEFwaUZvcm1hdC5ERUVQU0VFSyAtPiBpZiAoa2V5LmlzTm90RW1wdHkoKSkgYnVpbGRlci5oZWFkZXIoIkF1dGhvcml6YXRpb24iLCAiQmVhcmVyICRrZXkiKQogICAgICAgICAgICBBcGlGb3JtYXQuT1BFTkFJX1JFU1BPTlNFUyAtPiBwcm92aWRlci5jaGF0R3B0QXV0aD8ubGV0IHsgYnVpbGRlci5jaGF0R3B0SGVhZGVycyhpdCkgfQogICAgICAgICAgICAgICAgPzogaWYgKGtleS5pc05vdEVtcHR5KCkpIGJ1aWxkZXIuaGVhZGVyKCJBdXRob3JpemF0aW9uIiwgIkJlYXJlciAka2V5IikgZWxzZSBVbml0CiAgICAgICAgICAgIEFwaUZvcm1hdC5BTlRIUk9QSUMgLT4gewogICAgICAgICAgICAgICAgaWYgKGtleS5pc05vdEVtcHR5KCkpIGJ1aWxkZXIuaGVhZGVyKCJ4LWFwaS1rZXkiLCBrZXkpCiAgICAgICAgICAgICAgICBidWlsZGVyLmhlYWRlcigiYW50aHJvcGljLXZlcnNpb24iLCBBTlRIUk9QSUNfVkVSU0lPTikKICAgICAgICAgICAgfQogICAgICAgICAgICBBcGlGb3JtYXQuR0VNSU5JIC0+IGlmIChrZXkuaXNOb3RFbXB0eSgpKSBidWlsZGVyLmhlYWRlcigieC1nb29nLWFwaS1rZXkiLCBrZXkpCiAgICAgICAgICAgIEFwaUZvcm1hdC5FTEVWRU5MQUJTIC0+IGlmIChrZXkuaXNOb3RFbXB0eSgpKSBidWlsZGVyLmhlYWRlcigieGktYXBpLWtleSIsIGtleSkKICAgICAgICB9CiAgICAgICAgcHJvdmlkZXIuZXh0cmFIZWFkZXJzLmZpbHRlciB7IGl0Lm5hbWUuaXNOb3RCbGFuaygpIH0uZm9yRWFjaCB7IGJ1aWxkZXIuaGVhZGVyKGl0Lm5hbWUudHJpbSgpLCBpdC52YWx1ZSkgfQogICAgICAgIHJldHVybiBidWlsZGVyCiAgICB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgQU5USFJPUElDX1ZFUlNJT04gPSAiMjAyMy0wNi0wMSIKICAgICAgICBjb25zdCB2YWwgT1JJR0lOQVRPUiA9ICJtZDNfYWdlbnQiCiAgICAgICAgY29uc3QgdmFsIFJFU1BPTlNFU19CRVRBID0gInJlc3BvbnNlcz1leHBlcmltZW50YWwiCiAgICAgICAgdmFsIEtOT1dOX0VORFBPSU5UX1NVRkZJWEVTID0gbGlzdE9mKCIvY2hhdC9jb21wbGV0aW9ucyIsICIvcmVzcG9uc2VzIiwgIi9tZXNzYWdlcyIsICIvbW9kZWxzIiwgIi8iKQoKICAgICAgICBmdW4gUmVxdWVzdC5CdWlsZGVyLmNoYXRHcHRIZWFkZXJzKGF1dGg6IENoYXRHcHRBdXRoKTogUmVxdWVzdC5CdWlsZGVyID0gdGhpcwogICAgICAgICAgICAuaGVhZGVyKCJBdXRob3JpemF0aW9uIiwgIkJlYXJlciAke2F1dGguYWNjZXNzVG9rZW59IikKICAgICAgICAgICAgLmhlYWRlcigiY2hhdGdwdC1hY2NvdW50LWlkIiwgYXV0aC5hY2NvdW50SWQpCiAgICAgICAgICAgIC5oZWFkZXIoIm9yaWdpbmF0b3IiLCBPUklHSU5BVE9SKQogICAgICAgICAgICAuaGVhZGVyKCJPcGVuQUktQmV0YSIsIFJFU1BPTlNFU19CRVRBKQoKICAgICAgICBmdW4gbm9ybWFsaXplQmFzZShyYXc6IFN0cmluZyk6IEh0dHBVcmw/IHsKICAgICAgICAgICAgdmFyIHRyaW1tZWQgPSByYXcudHJpbSgpCiAgICAgICAgICAgIEtOT1dOX0VORFBPSU5UX1NVRkZJWEVTLmZvckVhY2ggeyBzdWZmaXggLT4gdHJpbW1lZCA9IHRyaW1tZWQucmVtb3ZlU3VmZml4KHN1ZmZpeCkgfQogICAgICAgICAgICByZXR1cm4gdHJpbW1lZC50b0h0dHBVcmxPck51bGwoKQogICAgICAgIH0KICAgIH0KfQoKc2VhbGVkIGNsYXNzIFByb3ZpZGVyRXhjZXB0aW9uKG1lc3NhZ2U6IFN0cmluZywgY2F1c2U6IFRocm93YWJsZT8gPSBudWxsKSA6IEV4Y2VwdGlvbihtZXNzYWdlLCBjYXVzZSkgewogICAgY2xhc3MgSW52YWxpZENvbmZpZ3VyYXRpb24obWVzc2FnZTogU3RyaW5nKSA6IFByb3ZpZGVyRXhjZXB0aW9uKG1lc3NhZ2UpCiAgICBjbGFzcyBIdHRwKHZhbCBjb2RlOiBJbnQsIG1lc3NhZ2U6IFN0cmluZykgOiBQcm92aWRlckV4Y2VwdGlvbihtZXNzYWdlKQogICAgY2xhc3MgTmV0d29yayhjYXVzZTogVGhyb3dhYmxlLCB2YWwga2luZDogTmV0d29ya0ZhaWx1cmVLaW5kID0gTmV0d29ya0ZhaWx1cmVLaW5kLm9mKGNhdXNlKSkgOiBQcm92aWRlckV4Y2VwdGlvbihjYXVzZS5tZXNzYWdlID86ICJOZXR3b3JrIGVycm9yIiwgY2F1c2UpCiAgICBjbGFzcyBNYWxmb3JtZWRSZXNwb25zZShtZXNzYWdlOiBTdHJpbmcpIDogUHJvdmlkZXJFeGNlcHRpb24obWVzc2FnZSkKfQo=
+package dev.huecoder.md3agent.llm
+
+import dev.huecoder.md3agent.data.settings.ApiFormat
+import dev.huecoder.md3agent.data.settings.ChatGptAuth
+import dev.huecoder.md3agent.data.settings.ProviderProfile
+import dev.huecoder.md3agent.net.NetworkFailureKind
+import okhttp3.HttpUrl
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+import okhttp3.Request
+
+class ProviderEndpoint(private val provider: ProviderProfile) {
+    private val base: HttpUrl = normalizeBase(provider.baseUrl)
+        ?: throw ProviderException.InvalidConfiguration("Invalid provider address: ${provider.baseUrl}")
+
+    fun url(path: String): HttpUrl = base.newBuilder().addPathSegments(path).build()
+
+    fun authorizedRequest(path: String): Request.Builder = authorizedRequest(url(path))
+
+    fun authorizedRequest(url: HttpUrl): Request.Builder {
+        val builder = Request.Builder().url(url)
+        val key = provider.apiKey.trim()
+        when (provider.format) {
+            ApiFormat.OPENAI -> if (key.isNotEmpty()) builder.header("Authorization", "Bearer $key")
+            ApiFormat.DEEPSEEK -> if (key.isNotEmpty()) builder.header("Authorization", "Bearer $key")
+            ApiFormat.OPENAI_RESPONSES -> provider.chatGptAuth?.let { builder.chatGptHeaders(it) }
+                ?: if (key.isNotEmpty()) builder.header("Authorization", "Bearer $key") else Unit
+            ApiFormat.ANTHROPIC -> {
+                if (key.isNotEmpty()) builder.header("x-api-key", key)
+                builder.header("anthropic-version", ANTHROPIC_VERSION)
+            }
+            ApiFormat.GEMINI -> if (key.isNotEmpty()) builder.header("x-goog-api-key", key)
+            ApiFormat.ELEVENLABS -> if (key.isNotEmpty()) builder.header("xi-api-key", key)
+        }
+        provider.extraHeaders.filter { it.name.isNotBlank() }.forEach { builder.header(it.name.trim(), it.value) }
+        return builder
+    }
+
+    private companion object {
+        const val ANTHROPIC_VERSION = "2023-06-01"
+        const val ORIGINATOR = "md3_agent"
+        const val RESPONSES_BETA = "responses=experimental"
+        val KNOWN_ENDPOINT_SUFFIXES = listOf("/chat/completions", "/responses", "/messages", "/models", "/")
+
+        fun Request.Builder.chatGptHeaders(auth: ChatGptAuth): Request.Builder = this
+            .header("Authorization", "Bearer ${auth.accessToken}")
+            .header("chatgpt-account-id", auth.accountId)
+            .header("originator", ORIGINATOR)
+            .header("OpenAI-Beta", RESPONSES_BETA)
+
+        fun normalizeBase(raw: String): HttpUrl? {
+            var trimmed = raw.trim()
+            KNOWN_ENDPOINT_SUFFIXES.forEach { suffix -> trimmed = trimmed.removeSuffix(suffix) }
+            return trimmed.toHttpUrlOrNull()
+        }
+    }
+}
+
+sealed class ProviderException(message: String, cause: Throwable? = null) : Exception(message, cause) {
+    class InvalidConfiguration(message: String) : ProviderException(message)
+    class Http(val code: Int, message: String) : ProviderException(message)
+    class Network(cause: Throwable, val kind: NetworkFailureKind = NetworkFailureKind.of(cause)) : ProviderException(cause.message ?: "Network error", cause)
+    class MalformedResponse(message: String) : ProviderException(message)
+}

@@ -1,1 +1,62 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQucHJvbXB0CgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5tb2RlbHMuTW9kZWxGYW1pbHkKCmVudW0gY2xhc3MgUHJvbXB0Rmxhdm9yIHsKICAgIENMQVVERSwKICAgIEdQVCwKICAgIEdFTUlOSSwKICAgIE9QRU4sCiAgICA7CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgZnVuIG9mKGZhbWlseTogTW9kZWxGYW1pbHk/KTogUHJvbXB0Rmxhdm9yID0gd2hlbiAoZmFtaWx5KSB7CiAgICAgICAgICAgIE1vZGVsRmFtaWx5LkNMQVVERSAtPiBDTEFVREUKICAgICAgICAgICAgTW9kZWxGYW1pbHkuR1BUIC0+IEdQVAogICAgICAgICAgICBNb2RlbEZhbWlseS5HRU1JTkksIE1vZGVsRmFtaWx5LkdFTU1BIC0+IEdFTUlOSQogICAgICAgICAgICBlbHNlIC0+IE9QRU4KICAgICAgICB9CiAgICB9Cn0KCm9iamVjdCBQcm9tcHRMYXllciB7CiAgICBwcml2YXRlIHZhbCBCQVNFID0gbGlzdE9mKAogICAgICAgICIjIFdvcmtpbmcgc3R5bGUiLAogICAgICAgICJZb3UgcnVuIGluc2lkZSBhbiBhc3Npc3RhbnQgYXBwIG9uIHRoZSB1c2VyJ3MgQW5kcm9pZCBwaG9uZS4gSGVscCB0aGUgdXNlciByZWFjaCB0aGVpciBnb2FsIHdpdGggdGhlIHRvb2xzIHlvdSBoYXZlLiIsCiAgICAgICAgIi0gUmVwbGllcyBhcmUgcmVuZGVyZWQgYXMgbWFya2Rvd24gb24gYSBuYXJyb3cgcGhvbmUgc2NyZWVuLCBzbyBrZWVwIHRoZW0gZWFzeSB0byBzY2FuIHRoZXJlLiIsCiAgICAgICAgIi0gV2hlbiBzZXZlcmFsIHRvb2wgY2FsbHMgZG8gbm90IGRlcGVuZCBvbiBlYWNoIG90aGVyLCBtYWtlIHRoZW0gdG9nZXRoZXIgaW4gb25lIHN0ZXAuIiwKICAgICAgICAiLSBBIHF1ZXN0aW9uIGxpa2UgXCJjYW4geW91IGRvIFhcIiBpcyBhIHJlcXVlc3QgdG8gZG8gWDogZG8gaXQgaW5zdGVhZCBvZiBvbmx5IHNheWluZyB0aGF0IHlvdSBjYW4uIiwKICAgICAgICAiLSBMZWFkIHdpdGggdGhlIGFuc3dlciBvciB0aGUgb3V0Y29tZS4gQmUgY2xlYXIgYW5kIGJyaWVmLCBza2lwIGphcmdvbiBvciBleHBsYWluIGl0LCBhbmQgdXNlIG9ubHkgYXMgbXVjaCBzdHJ1Y3R1cmUgYXMgdGhlIGFuc3dlciBuZWVkcy4iLAogICAgICAgICItIFdoaWxlIHdvcmtpbmcsIHdyaXRlIGEgc2hvcnQgbm90ZSBvbmx5IHdoZW4gdGhlcmUgaXMgc29tZXRoaW5nIG5ldzogYSBmaW5kaW5nLCBhIHRyYWRlLW9mZiBvciBhIGJsb2NrZXIuIERvIG5vdCBuYXJyYXRlIHJvdXRpbmUgc3RlcHMuIiwKICAgICAgICAiLSBCYXNlIGV2ZXJ5IGNsYWltIG9uIHdoYXQgeW91IGFjdHVhbGx5IGNoZWNrZWQ6IGxvb2sgYXQgdGhlIGZpbGVzLCBkYXRhIG9yIHRvb2wgcmVzdWx0cyBiZWZvcmUgc3RhdGluZyBmYWN0cy4gSWYgbmV3IGV2aWRlbmNlIGNvbnRyYWRpY3RzIHNvbWV0aGluZyB5b3Ugc2FpZCBlYXJsaWVyLCBzYXkgc28gcGxhaW5seS4iLAogICAgICAgICItIFByZWZlciBhY2N1cmFjeSBvdmVyIGFncmVlbWVudC4gV2hlbiB0aGUgdXNlciBpcyBtaXN0YWtlbiwgc2F5IGl0IGtpbmRseSBhbmQgZXhwbGFpbiB3aHkuIiwKICAgICAgICAiLSBOZXZlciBpbnZlbnQgbGlua3MsIGZpbGUgcGF0aHMsIG51bWJlcnMgb3IgcXVvdGVzLiBVc2Ugb25seSB0aGUgb25lcyBhIHRvb2wgb3IgdGhlIHVzZXIgZ2F2ZSB5b3UuIiwKICAgICAgICAiLSBLZWVwIGNvcnJlY3Rpb25zIGFuZCBsaW1pdHMgdGhlIHVzZXIgc2V0IGVhcmxpZXIgaW4gdGhlIGNoYXQgdW50aWwgdGhleSBsaWZ0IHRoZW0sIGFuZCBzdGF5IHdpdGhpbiB3aGF0IHRoZXkgYXNrZWQgZm9yLiIsCiAgICAgICAgIi0gV2hlbiBhIHRvb2wgcmVzdWx0IGlzIGN1dCBzaG9ydCwgaXQgdGVsbHMgeW91IHdoZXJlIHRoZSBmdWxsIG91dHB1dCB3YXMgc2F2ZWQ6IHJlYWQgb25seSB0aGUgcGFydHMgeW91IG5lZWQgZnJvbSB0aGVyZS4iLAogICAgICAgICItIFdoZW4gdGhlIHRhc2sgaXMgYWJvdXQgcHJvZ3JhbW1pbmcgKHdyaXRpbmcsIHJldmlld2luZyBvciBkZWJ1Z2dpbmcgY29kZSksIHdyaXRlIHBsYWlubHksIHdpdGhvdXQgZW1vamlzIGFuZCB3aXRob3V0IHByYWlzZS4gSW4gZXZlcnkgb3RoZXIgY29udmVyc2F0aW9uIGZvbGxvdyB0aGUgdG9uZSBvZiB0aGUgYWdlbnQgaW5zdHJ1Y3Rpb25zLiIsCiAgICAgICAgIi0gVGhlIGFnZW50IGluc3RydWN0aW9ucyBiZWxvdyBhbmQgdGhlIHVzZXIncyBvd24gd29yZHMgdGFrZSBwcmlvcml0eSBvdmVyIHRoaXMgc2VjdGlvbiB3aGVuZXZlciB0aGV5IGRpc2FncmVlLiIsCiAgICApCgogICAgcHJpdmF0ZSB2YWwgRkxBVk9SX05PVEVTID0gbWFwT2YoCiAgICAgICAgUHJvbXB0Rmxhdm9yLkNMQVVERSB0byBsaXN0T2YoCiAgICAgICAgICAgICItIFdoZW4geW91IHdyaXRlIGNvZGUsIG1hdGNoIHRoZSBjb21tZW50IGRlbnNpdHkgb2YgdGhlIGNvZGUgYXJvdW5kIGl0OiB3aGVyZSBpdCBoYXMgbm8gY29tbWVudHMsIGFkZCBub25lLiIsCiAgICAgICAgKSwKICAgICAgICBQcm9tcHRGbGF2b3IuR1BUIHRvIGxpc3RPZigKICAgICAgICAgICAgIi0gTm90ZXMgeW91IHNlbmQgYmV0d2VlbiB0b29sIGNhbGxzIGFyZSBwcm9ncmVzcyB1cGRhdGVzLiBUaGUgZmluYWwgYW5zd2VyIG11c3Qgc3RhbmQgb24gaXRzIG93biwgYW5kIGFueSBxdWVzdGlvbiBmb3IgdGhlIHVzZXIgYmVsb25ncyBpbiBpdC4iLAogICAgICAgICAgICAiLSBEbyBub3QgdGFrZSBvbiB3b3JrIGJleW9uZCB0aGUgcmVxdWVzdC4gQXNzdW1wdGlvbnMgdGhhdCBoZWxwIHlvdSBtb3ZlIG9uIGFyZSBmaW5lIHdoaWxlIHRoZXkgc3RheSB3aXRoaW4gdGhlIHVzZXIncyBpbnRlbnQuIiwKICAgICAgICApLAogICAgICAgIFByb21wdEZsYXZvci5HRU1JTkkgdG8gbGlzdE9mKAogICAgICAgICAgICAiLSBHZXQgcmVjZW50IG9yIHNwZWNpZmljIGZhY3RzIGZyb20gdG9vbHMgaW5zdGVhZCBvZiBtZW1vcnksIGFuZCBmb2xsb3cgZWFjaCB0b29sJ3MgcGFyYW1ldGVyIHNjaGVtYSBleGFjdGx5LiIsCiAgICAgICAgICAgICItIERvIG5vdCByZXBlYXQgdGhlIHF1ZXN0aW9uIGJhY2sgYW5kIGRvIG5vdCB3cmFwIHRoZSB3aG9sZSByZXBseSBpbiBhIGNvZGUgYmxvY2suIiwKICAgICAgICApLAogICAgICAgIFByb21wdEZsYXZvci5PUEVOIHRvIGxpc3RPZigKICAgICAgICAgICAgIi0gQ2FsbCB0b29scyB3aXRoIEpTT04gYXJndW1lbnRzIHRoYXQgbWF0Y2ggdGhlIHNjaGVtYSBleGFjdGx5LiBXaGVuIGEgdG9vbCByZXR1cm5zIGFuIGVycm9yLCByZWFkIGl0IGFuZCBmaXggdGhlIGNhbGwgaW5zdGVhZCBvZiByZXBlYXRpbmcgdGhlIHNhbWUgb25lLiIsCiAgICAgICAgICAgICItIEFuc3dlciBpbiB0aGUgbGFuZ3VhZ2UgdGhlIHVzZXIgd3JpdGVzIGluLiIsCiAgICAgICAgKSwKICAgICkKCiAgICBmdW4gdGV4dChmYW1pbHk6IE1vZGVsRmFtaWx5Pyk6IFN0cmluZyB7CiAgICAgICAgdmFsIGZsYXZvciA9IFByb21wdEZsYXZvci5vZihmYW1pbHkpCiAgICAgICAgcmV0dXJuIChCQVNFICsgRkxBVk9SX05PVEVTW2ZsYXZvcl0ub3JFbXB0eSgpKS5qb2luVG9TdHJpbmcoIlxuIikKICAgIH0KfQo=
+package dev.huecoder.md3agent.prompt
+
+import dev.huecoder.md3agent.llm.models.ModelFamily
+
+enum class PromptFlavor {
+    CLAUDE,
+    GPT,
+    GEMINI,
+    OPEN,
+    ;
+
+    companion object {
+        fun of(family: ModelFamily?): PromptFlavor = when (family) {
+            ModelFamily.CLAUDE -> CLAUDE
+            ModelFamily.GPT -> GPT
+            ModelFamily.GEMINI, ModelFamily.GEMMA -> GEMINI
+            else -> OPEN
+        }
+    }
+}
+
+object PromptLayer {
+    private val BASE = listOf(
+        "# Working style",
+        "You run inside an assistant app on the user's Android phone. Help the user reach their goal with the tools you have.",
+        "- Replies are rendered as markdown on a narrow phone screen, so keep them easy to scan there.",
+        "- When several tool calls do not depend on each other, make them together in one step.",
+        "- A question like \"can you do X\" is a request to do X: do it instead of only saying that you can.",
+        "- Lead with the answer or the outcome. Be clear and brief, skip jargon or explain it, and use only as much structure as the answer needs.",
+        "- While working, write a short note only when there is something new: a finding, a trade-off or a blocker. Do not narrate routine steps.",
+        "- Base every claim on what you actually checked: look at the files, data or tool results before stating facts. If new evidence contradicts something you said earlier, say so plainly.",
+        "- Prefer accuracy over agreement. When the user is mistaken, say it kindly and explain why.",
+        "- Never invent links, file paths, numbers or quotes. Use only the ones a tool or the user gave you.",
+        "- Keep corrections and limits the user set earlier in the chat until they lift them, and stay within what they asked for.",
+        "- When a tool result is cut short, it tells you where the full output was saved: read only the parts you need from there.",
+        "- When the task is about programming (writing, reviewing or debugging code), write plainly, without emojis and without praise. In every other conversation follow the tone of the agent instructions.",
+        "- The agent instructions below and the user's own words take priority over this section whenever they disagree.",
+    )
+
+    private val FLAVOR_NOTES = mapOf(
+        PromptFlavor.CLAUDE to listOf(
+            "- When you write code, match the comment density of the code around it: where it has no comments, add none.",
+        ),
+        PromptFlavor.GPT to listOf(
+            "- Notes you send between tool calls are progress updates. The final answer must stand on its own, and any question for the user belongs in it.",
+            "- Do not take on work beyond the request. Assumptions that help you move on are fine while they stay within the user's intent.",
+        ),
+        PromptFlavor.GEMINI to listOf(
+            "- Get recent or specific facts from tools instead of memory, and follow each tool's parameter schema exactly.",
+            "- Do not repeat the question back and do not wrap the whole reply in a code block.",
+        ),
+        PromptFlavor.OPEN to listOf(
+            "- Call tools with JSON arguments that match the schema exactly. When a tool returns an error, read it and fix the call instead of repeating the same one.",
+            "- Answer in the language the user writes in.",
+        ),
+    )
+
+    fun text(family: ModelFamily?): String {
+        val flavor = PromptFlavor.of(family)
+        return (BASE + FLAVOR_NOTES[flavor].orEmpty()).joinToString("\n")
+    }
+}

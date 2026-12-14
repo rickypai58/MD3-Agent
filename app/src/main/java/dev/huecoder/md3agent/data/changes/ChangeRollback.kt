@@ -1,1 +1,93 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGFuZ2VzCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuUmV2aXNpb25EYW8KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmRiLlJldmlzaW9uRW50aXR5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5GaWxlU2NvcGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5zeXN0ZW0uZmlsZXMuRGV2aWNlRmlsZXMKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5zeXN0ZW0uZmlsZXMuRmlsZUFjY2Vzc0V4Y2VwdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNhbmNlbGxhdGlvbkV4Y2VwdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgoKY2xhc3MgQ2hhbmdlUm9sbGJhY2soCiAgICBwcml2YXRlIHZhbCBkYW86IFJldmlzaW9uRGFvLAogICAgcHJpdmF0ZSB2YWwgYmxvYnM6IFJldmlzaW9uQmxvYnMsCiAgICBwcml2YXRlIHZhbCBmaWxlczogRGV2aWNlRmlsZXMsCiAgICBwcml2YXRlIHZhbCBzbmFwc2hvdHM6IEZpbGVTbmFwc2hvdHMsCikgewogICAgc3VzcGVuZCBmdW4gcGxhbihjaGFuZ2VzOiBMaXN0PEZpbGVDaGFuZ2U+LCBkaXJlY3Rpb246IENoYW5nZURpcmVjdGlvbiwgc2NvcGU6IEZpbGVTY29wZSk6IExpc3Q8Q2hhbmdlUGxhbj4gPQogICAgICAgIGNoYW5nZXMubWFwIHsgQ2hhbmdlUGxhbihpdCwgdmVyZGljdChpdCwgZGlyZWN0aW9uLCBzY29wZSkpIH0KCiAgICBzdXNwZW5kIGZ1biBhcHBseShwbGFuczogTGlzdDxDaGFuZ2VQbGFuPiwgb3ZlcndyaXRlOiBTZXQ8U3RyaW5nPiwgZGlyZWN0aW9uOiBDaGFuZ2VEaXJlY3Rpb24sIHNjb3BlOiBGaWxlU2NvcGUpOiBMaXN0PENoYW5nZU91dGNvbWU+ID0KICAgICAgICBwbGFucy5tYXAgeyBwbGFuIC0+CiAgICAgICAgICAgIHZhbCBwYXRoID0gcGxhbi5jaGFuZ2UucGF0aAogICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgIHBsYW4udmVyZGljdCA9PSBDaGFuZ2VWZXJkaWN0LlVOQVZBSUxBQkxFIC0+IENoYW5nZU91dGNvbWUuRmFpbGVkKHBhdGgsIG51bGwpCiAgICAgICAgICAgICAgICBwbGFuLnZlcmRpY3QgPT0gQ2hhbmdlVmVyZGljdC5DSEFOR0VEX1NJTkNFICYmIHBhdGggIWluIG92ZXJ3cml0ZSAtPiBDaGFuZ2VPdXRjb21lLlNraXBwZWQocGF0aCkKICAgICAgICAgICAgICAgIGVsc2UgLT4gcmVzdG9yZShwbGFuLmNoYW5nZSwgZGlyZWN0aW9uLCBzY29wZSkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIHZlcmRpY3QoY2hhbmdlOiBGaWxlQ2hhbmdlLCBkaXJlY3Rpb246IENoYW5nZURpcmVjdGlvbiwgc2NvcGU6IEZpbGVTY29wZSk6IENoYW5nZVZlcmRpY3QgewogICAgICAgIGlmICghY2hhbmdlLmRpZmZhYmxlKSByZXR1cm4gQ2hhbmdlVmVyZGljdC5VTkFWQUlMQUJMRQogICAgICAgIHZhbCAoZmlyc3QsIGxhc3QpID0gZW5kcyhjaGFuZ2UpID86IHJldHVybiBDaGFuZ2VWZXJkaWN0LlVOQVZBSUxBQkxFCiAgICAgICAgaWYgKHRhcmdldChmaXJzdCwgbGFzdCwgZGlyZWN0aW9uLCBjaGFuZ2UuY3JlYXRlZCkgPT0gTWlzc2luZykgcmV0dXJuIENoYW5nZVZlcmRpY3QuVU5BVkFJTEFCTEUKICAgICAgICB2YWwgZXhwZWN0ZWQgPSBpZiAoZGlyZWN0aW9uID09IENoYW5nZURpcmVjdGlvbi5VTkRPKSBsYXN0LmFmdGVySGFzaCBlbHNlIGZpcnN0LmJlZm9yZUhhc2gKICAgICAgICB2YWwgbWF0Y2hlcyA9IHdoZW4gKHZhbCBjdXJyZW50ID0gc25hcHNob3RzLmNhcHR1cmUoRmlsZShjaGFuZ2UucGF0aCksIHNjb3BlKSkgewogICAgICAgICAgICBTbmFwc2hvdC5BYnNlbnQgLT4gZXhwZWN0ZWQgPT0gbnVsbAogICAgICAgICAgICBpcyBTbmFwc2hvdC5UZXh0IC0+IGN1cnJlbnQuaGFzaCA9PSBleHBlY3RlZAogICAgICAgICAgICBTbmFwc2hvdC5PcGFxdWUgLT4gZmFsc2UKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGlmIChtYXRjaGVzKSBDaGFuZ2VWZXJkaWN0LlJFQURZIGVsc2UgQ2hhbmdlVmVyZGljdC5DSEFOR0VEX1NJTkNFCiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biByZXN0b3JlKGNoYW5nZTogRmlsZUNoYW5nZSwgZGlyZWN0aW9uOiBDaGFuZ2VEaXJlY3Rpb24sIHNjb3BlOiBGaWxlU2NvcGUpOiBDaGFuZ2VPdXRjb21lIHsKICAgICAgICB2YWwgKGZpcnN0LCBsYXN0KSA9IGVuZHMoY2hhbmdlKSA/OiByZXR1cm4gQ2hhbmdlT3V0Y29tZS5GYWlsZWQoY2hhbmdlLnBhdGgsIG51bGwpCiAgICAgICAgdmFsIGZpbGUgPSBGaWxlKGNoYW5nZS5wYXRoKQogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICB3aGVuICh2YWwgYnl0ZXMgPSB0YXJnZXQoZmlyc3QsIGxhc3QsIGRpcmVjdGlvbiwgY2hhbmdlLmNyZWF0ZWQpKSB7CiAgICAgICAgICAgICAgICBNaXNzaW5nIC0+IHJldHVybiBDaGFuZ2VPdXRjb21lLkZhaWxlZChjaGFuZ2UucGF0aCwgbnVsbCkKICAgICAgICAgICAgICAgIGlzIEJ5dGVzIC0+IGZpbGVzLndyaXRlKGZpbGUsIHNjb3BlLCBieXRlcy5jb250ZW50LCBhcHBlbmQgPSBmYWxzZSkKICAgICAgICAgICAgICAgIEdvbmUgLT4gZGVsZXRlKGZpbGUpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZGFvLm1hcmtSb2xsZWRCYWNrKGNoYW5nZS5yZXZpc2lvbklkcywgZGlyZWN0aW9uID09IENoYW5nZURpcmVjdGlvbi5VTkRPKQogICAgICAgICAgICBDaGFuZ2VPdXRjb21lLkRvbmUoY2hhbmdlLnBhdGgpCiAgICAgICAgfSBjYXRjaCAoZTogQ2FuY2VsbGF0aW9uRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIHRocm93IGUKICAgICAgICB9IGNhdGNoIChlOiBGaWxlQWNjZXNzRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIENoYW5nZU91dGNvbWUuRmFpbGVkKGNoYW5nZS5wYXRoLCBlLm1lc3NhZ2UpCiAgICAgICAgfSBjYXRjaCAoZTogSU9FeGNlcHRpb24pIHsKICAgICAgICAgICAgQ2hhbmdlT3V0Y29tZS5GYWlsZWQoY2hhbmdlLnBhdGgsIGUubWVzc2FnZSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBkZWxldGUoZmlsZTogRmlsZSkgewogICAgICAgIHZhbCByZW1vdmVkID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsgZmlsZS5kZWxldGUoKSB8fCAhZmlsZS5leGlzdHMoKSB9CiAgICAgICAgaWYgKCFyZW1vdmVkKSB0aHJvdyBJT0V4Y2VwdGlvbigiQ2Fubm90IGRlbGV0ZSAke2ZpbGUucGF0aH0iKQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gZW5kcyhjaGFuZ2U6IEZpbGVDaGFuZ2UpOiBQYWlyPFJldmlzaW9uRW50aXR5LCBSZXZpc2lvbkVudGl0eT4/IHsKICAgICAgICB2YWwgbG9hZGVkID0gZGFvLmJ5SWRzKGxpc3RPZihjaGFuZ2UuZmlyc3RJZCwgY2hhbmdlLmxhc3RJZCkpCiAgICAgICAgdmFsIGZpcnN0ID0gbG9hZGVkLmZpcnN0T3JOdWxsIHsgaXQuaWQgPT0gY2hhbmdlLmZpcnN0SWQgfSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBsYXN0ID0gbG9hZGVkLmZpcnN0T3JOdWxsIHsgaXQuaWQgPT0gY2hhbmdlLmxhc3RJZCB9ID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIGZpcnN0IHRvIGxhc3QKICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIHRhcmdldChmaXJzdDogUmV2aXNpb25FbnRpdHksIGxhc3Q6IFJldmlzaW9uRW50aXR5LCBkaXJlY3Rpb246IENoYW5nZURpcmVjdGlvbiwgY3JlYXRlZDogQm9vbGVhbik6IFRhcmdldCA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgd2hlbiB7CiAgICAgICAgICAgIGRpcmVjdGlvbiA9PSBDaGFuZ2VEaXJlY3Rpb24uVU5ETyAmJiBjcmVhdGVkIC0+IEdvbmUKICAgICAgICAgICAgZGlyZWN0aW9uID09IENoYW5nZURpcmVjdGlvbi5VTkRPIC0+IGJsb2JzLnJlYWQoZmlyc3QuaWQsIFJldmlzaW9uQmxvYnMuU2lkZS5CRUZPUkUpPy5sZXQoOjpCeXRlcykgPzogTWlzc2luZwogICAgICAgICAgICBlbHNlIC0+IGJsb2JzLnJlYWQobGFzdC5pZCwgUmV2aXNpb25CbG9icy5TaWRlLkFGVEVSKT8ubGV0KDo6Qnl0ZXMpID86IE1pc3NpbmcKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBzZWFsZWQgaW50ZXJmYWNlIFRhcmdldAoKICAgIHByaXZhdGUgZGF0YSBvYmplY3QgTWlzc2luZyA6IFRhcmdldAoKICAgIHByaXZhdGUgZGF0YSBvYmplY3QgR29uZSA6IFRhcmdldAoKICAgIHByaXZhdGUgY2xhc3MgQnl0ZXModmFsIGNvbnRlbnQ6IEJ5dGVBcnJheSkgOiBUYXJnZXQKfQo=
+package dev.huecoder.md3agent.data.changes
+
+import dev.huecoder.md3agent.data.db.RevisionDao
+import dev.huecoder.md3agent.data.db.RevisionEntity
+import dev.huecoder.md3agent.data.settings.FileScope
+import dev.huecoder.md3agent.system.files.DeviceFiles
+import dev.huecoder.md3agent.system.files.FileAccessException
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import java.io.File
+import java.io.IOException
+
+class ChangeRollback(
+    private val dao: RevisionDao,
+    private val blobs: RevisionBlobs,
+    private val files: DeviceFiles,
+    private val snapshots: FileSnapshots,
+) {
+    suspend fun plan(changes: List<FileChange>, direction: ChangeDirection, scope: FileScope): List<ChangePlan> =
+        changes.map { ChangePlan(it, verdict(it, direction, scope)) }
+
+    suspend fun apply(plans: List<ChangePlan>, overwrite: Set<String>, direction: ChangeDirection, scope: FileScope): List<ChangeOutcome> =
+        plans.map { plan ->
+            val path = plan.change.path
+            when {
+                plan.verdict == ChangeVerdict.UNAVAILABLE -> ChangeOutcome.Failed(path, null)
+                plan.verdict == ChangeVerdict.CHANGED_SINCE && path !in overwrite -> ChangeOutcome.Skipped(path)
+                else -> restore(plan.change, direction, scope)
+            }
+        }
+
+    private suspend fun verdict(change: FileChange, direction: ChangeDirection, scope: FileScope): ChangeVerdict {
+        if (!change.diffable) return ChangeVerdict.UNAVAILABLE
+        val (first, last) = ends(change) ?: return ChangeVerdict.UNAVAILABLE
+        if (target(first, last, direction, change.created) == Missing) return ChangeVerdict.UNAVAILABLE
+        val expected = if (direction == ChangeDirection.UNDO) last.afterHash else first.beforeHash
+        val matches = when (val current = snapshots.capture(File(change.path), scope)) {
+            Snapshot.Absent -> expected == null
+            is Snapshot.Text -> current.hash == expected
+            Snapshot.Opaque -> false
+        }
+        return if (matches) ChangeVerdict.READY else ChangeVerdict.CHANGED_SINCE
+    }
+
+    private suspend fun restore(change: FileChange, direction: ChangeDirection, scope: FileScope): ChangeOutcome {
+        val (first, last) = ends(change) ?: return ChangeOutcome.Failed(change.path, null)
+        val file = File(change.path)
+        return try {
+            when (val bytes = target(first, last, direction, change.created)) {
+                Missing -> return ChangeOutcome.Failed(change.path, null)
+                is Bytes -> files.write(file, scope, bytes.content, append = false)
+                Gone -> delete(file)
+            }
+            dao.markRolledBack(change.revisionIds, direction == ChangeDirection.UNDO)
+            ChangeOutcome.Done(change.path)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: FileAccessException) {
+            ChangeOutcome.Failed(change.path, e.message)
+        } catch (e: IOException) {
+            ChangeOutcome.Failed(change.path, e.message)
+        }
+    }
+
+    private suspend fun delete(file: File) {
+        val removed = withContext(Dispatchers.IO) { file.delete() || !file.exists() }
+        if (!removed) throw IOException("Cannot delete ${file.path}")
+    }
+
+    private suspend fun ends(change: FileChange): Pair<RevisionEntity, RevisionEntity>? {
+        val loaded = dao.byIds(listOf(change.firstId, change.lastId))
+        val first = loaded.firstOrNull { it.id == change.firstId } ?: return null
+        val last = loaded.firstOrNull { it.id == change.lastId } ?: return null
+        return first to last
+    }
+
+    private suspend fun target(first: RevisionEntity, last: RevisionEntity, direction: ChangeDirection, created: Boolean): Target = withContext(Dispatchers.IO) {
+        when {
+            direction == ChangeDirection.UNDO && created -> Gone
+            direction == ChangeDirection.UNDO -> blobs.read(first.id, RevisionBlobs.Side.BEFORE)?.let(::Bytes) ?: Missing
+            else -> blobs.read(last.id, RevisionBlobs.Side.AFTER)?.let(::Bytes) ?: Missing
+        }
+    }
+
+    private sealed interface Target
+
+    private data object Missing : Target
+
+    private data object Gone : Target
+
+    private class Bytes(val content: ByteArray) : Target
+}

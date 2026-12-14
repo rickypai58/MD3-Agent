@@ -1,1 +1,135 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5WaWV3TW9kZWwKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS52aWV3TW9kZWxTY29wZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LlIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0uUHJvdmlkZXJFeGNlcHRpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5za2lsbHMuU2tpbGwKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5za2lsbHMuU2tpbGxIaXQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5za2lsbHMuU2tpbGxJbnN0YWxsRXhjZXB0aW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc2tpbGxzLlNraWxsSW5zdGFsbEZhaWx1cmUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5za2lsbHMuU2tpbGxJbnN0YWxsZXIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5za2lsbHMuU2tpbGxTZWFyY2hDbGllbnQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5za2lsbHMuU2tpbGxTdG9yZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLnRleHQuVWlUZXh0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Kb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5kZWxheQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuTXV0YWJsZVN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5hc1N0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cudXBkYXRlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCgpzZWFsZWQgaW50ZXJmYWNlIENhdGFsb2dTdGF0ZSB7CiAgICBkYXRhIG9iamVjdCBJZGxlIDogQ2F0YWxvZ1N0YXRlCgogICAgZGF0YSBvYmplY3QgU2VhcmNoaW5nIDogQ2F0YWxvZ1N0YXRlCgogICAgZGF0YSBvYmplY3QgRmFpbGVkIDogQ2F0YWxvZ1N0YXRlCgogICAgZGF0YSBjbGFzcyBGb3VuZCh2YWwgaGl0czogTGlzdDxTa2lsbEhpdD4pIDogQ2F0YWxvZ1N0YXRlCn0KCnNlYWxlZCBpbnRlcmZhY2UgSW5zdGFsbFNvdXJjZSB7CiAgICBkYXRhIG9iamVjdCBMaW5rIDogSW5zdGFsbFNvdXJjZQoKICAgIGRhdGEgb2JqZWN0IEZpbGUgOiBJbnN0YWxsU291cmNlCgogICAgZGF0YSBjbGFzcyBDYXRhbG9nKHZhbCBoaXQ6IFNraWxsSGl0KSA6IEluc3RhbGxTb3VyY2UKfQoKZGF0YSBjbGFzcyBTa2lsbHNVaVN0YXRlKAogICAgdmFsIHF1ZXJ5OiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjYXRhbG9nOiBDYXRhbG9nU3RhdGUgPSBDYXRhbG9nU3RhdGUuSWRsZSwKICAgIHZhbCBpbnN0YWxsaW5nOiBJbnN0YWxsU291cmNlPyA9IG51bGwsCiAgICB2YWwgbWVzc2FnZTogVWlUZXh0PyA9IG51bGwsCiAgICB2YWwgbGFzdEluc3RhbGxTdWNjZWVkZWQ6IEJvb2xlYW4gPSBmYWxzZSwKKQoKY2xhc3MgU2tpbGxzVmlld01vZGVsKAogICAgcHJpdmF0ZSB2YWwgc3RvcmU6IFNraWxsU3RvcmUsCiAgICBwcml2YXRlIHZhbCBpbnN0YWxsZXI6IFNraWxsSW5zdGFsbGVyLAogICAgcHJpdmF0ZSB2YWwgc2VhcmNoQ2xpZW50OiBTa2lsbFNlYXJjaENsaWVudCwKKSA6IFZpZXdNb2RlbCgpIHsKICAgIHZhbCBza2lsbHM6IFN0YXRlRmxvdzxMaXN0PFNraWxsPj4gPSBzdG9yZS5za2lsbHMKCiAgICBwcml2YXRlIHZhbCBfc3RhdGUgPSBNdXRhYmxlU3RhdGVGbG93KFNraWxsc1VpU3RhdGUoKSkKICAgIHZhbCBzdGF0ZTogU3RhdGVGbG93PFNraWxsc1VpU3RhdGU+ID0gX3N0YXRlLmFzU3RhdGVGbG93KCkKICAgIHByaXZhdGUgdmFyIHNlYXJjaEpvYjogSm9iPyA9IG51bGwKCiAgICBmdW4gc2V0UXVlcnkocXVlcnk6IFN0cmluZykgewogICAgICAgIF9zdGF0ZS51cGRhdGUgeyBpdC5jb3B5KHF1ZXJ5ID0gcXVlcnkpIH0KICAgICAgICBzZWFyY2hKb2I/LmNhbmNlbCgpCiAgICAgICAgdmFsIHRyaW1tZWQgPSBxdWVyeS50cmltKCkKICAgICAgICBpZiAodHJpbW1lZC5sZW5ndGggPCBNSU5fQ0FUQUxPR19RVUVSWSkgewogICAgICAgICAgICBfc3RhdGUudXBkYXRlIHsgaXQuY29weShjYXRhbG9nID0gQ2F0YWxvZ1N0YXRlLklkbGUpIH0KICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHNlYXJjaEpvYiA9IHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIGRlbGF5KFNFQVJDSF9ERUJPVU5DRV9NUykKICAgICAgICAgICAgc2VhcmNoQ2F0YWxvZyh0cmltbWVkKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcmV0cnlTZWFyY2goKSB7CiAgICAgICAgdmFsIHRyaW1tZWQgPSBfc3RhdGUudmFsdWUucXVlcnkudHJpbSgpCiAgICAgICAgaWYgKHRyaW1tZWQubGVuZ3RoIDwgTUlOX0NBVEFMT0dfUVVFUlkpIHJldHVybgogICAgICAgIHNlYXJjaEpvYj8uY2FuY2VsKCkKICAgICAgICBzZWFyY2hKb2IgPSB2aWV3TW9kZWxTY29wZS5sYXVuY2ggeyBzZWFyY2hDYXRhbG9nKHRyaW1tZWQpIH0KICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIHNlYXJjaENhdGFsb2cocXVlcnk6IFN0cmluZykgewogICAgICAgIF9zdGF0ZS51cGRhdGUgeyBpdC5jb3B5KGNhdGFsb2cgPSBDYXRhbG9nU3RhdGUuU2VhcmNoaW5nKSB9CiAgICAgICAgdmFsIHJlc3VsdCA9IHRyeSB7CiAgICAgICAgICAgIENhdGFsb2dTdGF0ZS5Gb3VuZChzZWFyY2hDbGllbnQuc2VhcmNoKHF1ZXJ5KSkKICAgICAgICB9IGNhdGNoIChlOiBQcm92aWRlckV4Y2VwdGlvbikgewogICAgICAgICAgICBDYXRhbG9nU3RhdGUuRmFpbGVkCiAgICAgICAgfQogICAgICAgIF9zdGF0ZS51cGRhdGUgeyBpdC5jb3B5KGNhdGFsb2cgPSByZXN1bHQpIH0KICAgIH0KCiAgICBmdW4gc2V0RW5hYmxlZChuYW1lOiBTdHJpbmcsIGVuYWJsZWQ6IEJvb2xlYW4pIHsKICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2goRGlzcGF0Y2hlcnMuSU8pIHsgc3RvcmUuc2V0RW5hYmxlZChuYW1lLCBlbmFibGVkKSB9CiAgICB9CgogICAgZnVuIGRlbGV0ZShuYW1lOiBTdHJpbmcpIHsKICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2goRGlzcGF0Y2hlcnMuSU8pIHsgc3RvcmUuZGVsZXRlKG5hbWUpIH0KICAgIH0KCiAgICBmdW4gaW5zdGFsbEZyb21MaW5rKGxpbms6IFN0cmluZykgPSBpbnN0YWxsKEluc3RhbGxTb3VyY2UuTGluaykgeyBpbnN0YWxsZXIuZnJvbUxpbmsobGluaykgfQoKICAgIGZ1biBpbnN0YWxsRnJvbUZpbGUoZmlsZU5hbWU6IFN0cmluZywgY29udGVudDogQnl0ZUFycmF5KSA9IGluc3RhbGwoSW5zdGFsbFNvdXJjZS5GaWxlKSB7IGluc3RhbGxlci5mcm9tRmlsZShmaWxlTmFtZSwgY29udGVudCkgfQoKICAgIGZ1biBpbnN0YWxsSGl0KGhpdDogU2tpbGxIaXQpID0gaW5zdGFsbChJbnN0YWxsU291cmNlLkNhdGFsb2coaGl0KSkgeyBsaXN0T2YoaW5zdGFsbGVyLmZyb21IaXQoaGl0KSkgfQoKICAgIGZ1biBzaG93TWVzc2FnZShtZXNzYWdlOiBVaVRleHQpID0gX3N0YXRlLnVwZGF0ZSB7IGl0LmNvcHkobWVzc2FnZSA9IG1lc3NhZ2UsIGxhc3RJbnN0YWxsU3VjY2VlZGVkID0gZmFsc2UpIH0KCiAgICBmdW4gY29uc3VtZU1lc3NhZ2UoKSA9IF9zdGF0ZS51cGRhdGUgeyBpdC5jb3B5KG1lc3NhZ2UgPSBudWxsKSB9CgogICAgcHJpdmF0ZSBmdW4gaW5zdGFsbChzb3VyY2U6IEluc3RhbGxTb3VyY2UsIHdvcms6IHN1c3BlbmQgKCkgLT4gTGlzdDxTdHJpbmc+KSB7CiAgICAgICAgaWYgKF9zdGF0ZS52YWx1ZS5pbnN0YWxsaW5nICE9IG51bGwpIHJldHVybgogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIF9zdGF0ZS51cGRhdGUgeyBpdC5jb3B5KGluc3RhbGxpbmcgPSBzb3VyY2UsIG1lc3NhZ2UgPSBudWxsLCBsYXN0SW5zdGFsbFN1Y2NlZWRlZCA9IGZhbHNlKSB9CiAgICAgICAgICAgIHZhbCBvdXRjb21lID0gdHJ5IHsKICAgICAgICAgICAgICAgIFVpVGV4dC5SZXNvdXJjZShSLnN0cmluZy5za2lsbHNfaW5zdGFsbGVkLCBsaXN0T2Yod29yaygpLmpvaW5Ub1N0cmluZygpKSkgdG8gdHJ1ZQogICAgICAgICAgICB9IGNhdGNoIChlOiBTa2lsbEluc3RhbGxFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIFVpVGV4dC5SZXNvdXJjZShlLmZhaWx1cmUubWVzc2FnZVJlcykgdG8gZmFsc2UKICAgICAgICAgICAgfQogICAgICAgICAgICBfc3RhdGUudXBkYXRlIHsgaXQuY29weShpbnN0YWxsaW5nID0gbnVsbCwgbWVzc2FnZSA9IG91dGNvbWUuZmlyc3QsIGxhc3RJbnN0YWxsU3VjY2VlZGVkID0gb3V0Y29tZS5zZWNvbmQpIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2YWwgU2tpbGxJbnN0YWxsRmFpbHVyZS5tZXNzYWdlUmVzOiBJbnQKICAgICAgICBnZXQoKSA9IHdoZW4gKHRoaXMpIHsKICAgICAgICAgICAgU2tpbGxJbnN0YWxsRmFpbHVyZS5JTlZBTElEX0xJTksgLT4gUi5zdHJpbmcuc2tpbGxzX2Vycm9yX2xpbmsKICAgICAgICAgICAgU2tpbGxJbnN0YWxsRmFpbHVyZS5ET1dOTE9BRF9GQUlMRUQgLT4gUi5zdHJpbmcuc2tpbGxzX2Vycm9yX2Rvd25sb2FkCiAgICAgICAgICAgIFNraWxsSW5zdGFsbEZhaWx1cmUuVE9PX0xBUkdFIC0+IFIuc3RyaW5nLnNraWxsc19lcnJvcl9sYXJnZQogICAgICAgICAgICBTa2lsbEluc3RhbGxGYWlsdXJlLk5PX1NLSUxMUyAtPiBSLnN0cmluZy5za2lsbHNfZXJyb3Jfbm9uZQogICAgICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBNSU5fQ0FUQUxPR19RVUVSWSA9IDIKICAgICAgICBjb25zdCB2YWwgU0VBUkNIX0RFQk9VTkNFX01TID0gNDAwTAogICAgfQp9Cg==
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.llm.ProviderException
+import dev.huecoder.md3agent.skills.Skill
+import dev.huecoder.md3agent.skills.SkillHit
+import dev.huecoder.md3agent.skills.SkillInstallException
+import dev.huecoder.md3agent.skills.SkillInstallFailure
+import dev.huecoder.md3agent.skills.SkillInstaller
+import dev.huecoder.md3agent.skills.SkillSearchClient
+import dev.huecoder.md3agent.skills.SkillStore
+import dev.huecoder.md3agent.ui.text.UiText
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
+
+sealed interface CatalogState {
+    data object Idle : CatalogState
+
+    data object Searching : CatalogState
+
+    data object Failed : CatalogState
+
+    data class Found(val hits: List<SkillHit>) : CatalogState
+}
+
+sealed interface InstallSource {
+    data object Link : InstallSource
+
+    data object File : InstallSource
+
+    data class Catalog(val hit: SkillHit) : InstallSource
+}
+
+data class SkillsUiState(
+    val query: String = "",
+    val catalog: CatalogState = CatalogState.Idle,
+    val installing: InstallSource? = null,
+    val message: UiText? = null,
+    val lastInstallSucceeded: Boolean = false,
+)
+
+class SkillsViewModel(
+    private val store: SkillStore,
+    private val installer: SkillInstaller,
+    private val searchClient: SkillSearchClient,
+) : ViewModel() {
+    val skills: StateFlow<List<Skill>> = store.skills
+
+    private val _state = MutableStateFlow(SkillsUiState())
+    val state: StateFlow<SkillsUiState> = _state.asStateFlow()
+    private var searchJob: Job? = null
+
+    fun setQuery(query: String) {
+        _state.update { it.copy(query = query) }
+        searchJob?.cancel()
+        val trimmed = query.trim()
+        if (trimmed.length < MIN_CATALOG_QUERY) {
+            _state.update { it.copy(catalog = CatalogState.Idle) }
+            return
+        }
+        searchJob = viewModelScope.launch {
+            delay(SEARCH_DEBOUNCE_MS)
+            searchCatalog(trimmed)
+        }
+    }
+
+    fun retrySearch() {
+        val trimmed = _state.value.query.trim()
+        if (trimmed.length < MIN_CATALOG_QUERY) return
+        searchJob?.cancel()
+        searchJob = viewModelScope.launch { searchCatalog(trimmed) }
+    }
+
+    private suspend fun searchCatalog(query: String) {
+        _state.update { it.copy(catalog = CatalogState.Searching) }
+        val result = try {
+            CatalogState.Found(searchClient.search(query))
+        } catch (e: ProviderException) {
+            CatalogState.Failed
+        }
+        _state.update { it.copy(catalog = result) }
+    }
+
+    fun setEnabled(name: String, enabled: Boolean) {
+        viewModelScope.launch(Dispatchers.IO) { store.setEnabled(name, enabled) }
+    }
+
+    fun delete(name: String) {
+        viewModelScope.launch(Dispatchers.IO) { store.delete(name) }
+    }
+
+    fun installFromLink(link: String) = install(InstallSource.Link) { installer.fromLink(link) }
+
+    fun installFromFile(fileName: String, content: ByteArray) = install(InstallSource.File) { installer.fromFile(fileName, content) }
+
+    fun installHit(hit: SkillHit) = install(InstallSource.Catalog(hit)) { listOf(installer.fromHit(hit)) }
+
+    fun showMessage(message: UiText) = _state.update { it.copy(message = message, lastInstallSucceeded = false) }
+
+    fun consumeMessage() = _state.update { it.copy(message = null) }
+
+    private fun install(source: InstallSource, work: suspend () -> List<String>) {
+        if (_state.value.installing != null) return
+        viewModelScope.launch {
+            _state.update { it.copy(installing = source, message = null, lastInstallSucceeded = false) }
+            val outcome = try {
+                UiText.Resource(R.string.skills_installed, listOf(work().joinToString())) to true
+            } catch (e: SkillInstallException) {
+                UiText.Resource(e.failure.messageRes) to false
+            }
+            _state.update { it.copy(installing = null, message = outcome.first, lastInstallSucceeded = outcome.second) }
+        }
+    }
+
+    private val SkillInstallFailure.messageRes: Int
+        get() = when (this) {
+            SkillInstallFailure.INVALID_LINK -> R.string.skills_error_link
+            SkillInstallFailure.DOWNLOAD_FAILED -> R.string.skills_error_download
+            SkillInstallFailure.TOO_LARGE -> R.string.skills_error_large
+            SkillInstallFailure.NO_SKILLS -> R.string.skills_error_none
+        }
+
+    private companion object {
+        const val MIN_CATALOG_QUERY = 2
+        const val SEARCH_DEBOUNCE_MS = 400L
+    }
+}

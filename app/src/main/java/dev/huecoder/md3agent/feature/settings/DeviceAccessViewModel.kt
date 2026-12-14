@@ -1,1 +1,158 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWQuTWFuaWZlc3QKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5zeXN0ZW0ubm90aWZpY2F0aW9ucy5BcHBOb3RpZmljYXRpb25zCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLlBhY2thZ2VNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkeC5jb3JlLmNvbnRlbnQuQ29udGV4dENvbXBhdAppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLlZpZXdNb2RlbAppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLnZpZXdNb2RlbFNjb3BlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuYXNzaXN0YW50LkFzc2lzdGFudFJvbGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkZpbGVTY29wZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuU2V0dGluZ3NSZXBvc2l0b3J5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5TaGVsbE1vZGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5zeXN0ZW0uY29udHJvbC5QaG9uZUNvbnRyb2wKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5zeXN0ZW0uZmlsZXMuRGV2aWNlRmlsZXMKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5zeXN0ZW0uaGVhbHRoLkRldmljZUhlYWx0aAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5zaGVsbC5BY2Nlc3NTdGF0dXMKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5zeXN0ZW0uc2hlbGwuU2hlbGxBY2Nlc3MKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lk11dGFibGVTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LlNoYXJpbmdTdGFydGVkCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmFzU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5tYXAKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LnN0YXRlSW4KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LnVwZGF0ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAoKZW51bSBjbGFzcyBEZXZpY2VQZXJtaXNzaW9uIHsgQVNTSVNUQU5ULCBNSUNST1BIT05FLCBOT1RJRklDQVRJT05TLCBCQUNLR1JPVU5EX1dPUkssIEFMTF9GSUxFUywgUEhPTkVfQ09OVFJPTCwgVEVSTVVYLCBTSElaVUtVLCBST09ULCBMSU5VWCB9CgpjbGFzcyBEZXZpY2VBY2Nlc3NWaWV3TW9kZWwoCiAgICBwcml2YXRlIHZhbCBjb250ZXh0OiBDb250ZXh0LAogICAgcHJpdmF0ZSB2YWwgc2V0dGluZ3M6IFNldHRpbmdzUmVwb3NpdG9yeSwKICAgIHByaXZhdGUgdmFsIGFjY2VzczogU2hlbGxBY2Nlc3MsCiAgICBwcml2YXRlIHZhbCBmaWxlczogRGV2aWNlRmlsZXMsCiAgICBwcml2YXRlIHZhbCBwaG9uZUNvbnRyb2w6IFBob25lQ29udHJvbCwKICAgIHByaXZhdGUgdmFsIGhlYWx0aDogRGV2aWNlSGVhbHRoLAopIDogVmlld01vZGVsKCkgewogICAgcHJpdmF0ZSB2YWwgX3Blcm1pc3Npb25zID0gTXV0YWJsZVN0YXRlRmxvdzxNYXA8RGV2aWNlUGVybWlzc2lvbiwgQWNjZXNzU3RhdHVzPj4oZW1wdHlNYXAoKSkKICAgIHByaXZhdGUgdmFsIF9jaGVja2luZ1Jvb3QgPSBNdXRhYmxlU3RhdGVGbG93KGZhbHNlKQogICAgcHJpdmF0ZSB2YWwgX2luc3RhbGxpbmdMaW51eCA9IE11dGFibGVTdGF0ZUZsb3coZmFsc2UpCiAgICBwcml2YXRlIHZhbCBfbGludXhFcnJvciA9IE11dGFibGVTdGF0ZUZsb3c8U3RyaW5nPz4obnVsbCkKCiAgICB2YWwgc2hlbGxNb2RlOiBTdGF0ZUZsb3c8U2hlbGxNb2RlPz4gPSBzZXR0aW5ncy5zZXR0aW5ncy5tYXAgeyBpdC50b29scy5hY2Nlc3Muc2hlbGwgfQogICAgICAgIC5zdGF0ZUluKHZpZXdNb2RlbFNjb3BlLCBTaGFyaW5nU3RhcnRlZC5FYWdlcmx5LCBudWxsKQoKICAgIHZhbCBmaWxlU2NvcGU6IFN0YXRlRmxvdzxGaWxlU2NvcGU/PiA9IHNldHRpbmdzLnNldHRpbmdzLm1hcCB7IGl0LnRvb2xzLmFjY2Vzcy5maWxlcyB9CiAgICAgICAgLnN0YXRlSW4odmlld01vZGVsU2NvcGUsIFNoYXJpbmdTdGFydGVkLkVhZ2VybHksIG51bGwpCgogICAgdmFsIHBlcm1pc3Npb25zOiBTdGF0ZUZsb3c8TWFwPERldmljZVBlcm1pc3Npb24sIEFjY2Vzc1N0YXR1cz4+ID0gX3Blcm1pc3Npb25zLmFzU3RhdGVGbG93KCkKCiAgICB2YWwgY2hlY2tpbmdSb290OiBTdGF0ZUZsb3c8Qm9vbGVhbj4gPSBfY2hlY2tpbmdSb290LmFzU3RhdGVGbG93KCkKCiAgICB2YWwgaW5zdGFsbGluZ0xpbnV4OiBTdGF0ZUZsb3c8Qm9vbGVhbj4gPSBfaW5zdGFsbGluZ0xpbnV4LmFzU3RhdGVGbG93KCkKCiAgICB2YWwgbGludXhFcnJvcjogU3RhdGVGbG93PFN0cmluZz8+ID0gX2xpbnV4RXJyb3IuYXNTdGF0ZUZsb3coKQoKICAgIGZ1biBpbnN0YWxsTGludXgoKSB7CiAgICAgICAgaWYgKF9pbnN0YWxsaW5nTGludXgudmFsdWUpIHJldHVybgogICAgICAgIF9pbnN0YWxsaW5nTGludXgudmFsdWUgPSB0cnVlCiAgICAgICAgX2xpbnV4RXJyb3IudmFsdWUgPSBudWxsCiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIGFjY2Vzcy5saW51eC5pbnN0YWxsKCkKICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBfbGludXhFcnJvci52YWx1ZSA9IGUubWVzc2FnZSA/OiBlLmphdmFDbGFzcy5zaW1wbGVOYW1lCiAgICAgICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgICAgICBfaW5zdGFsbGluZ0xpbnV4LnZhbHVlID0gZmFsc2UKICAgICAgICAgICAgICAgIHJlZnJlc2goKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biByZWZyZXNoKCkgewogICAgICAgIHZhbCBsb2NhbCA9IG1hcE9mKAogICAgICAgICAgICBEZXZpY2VQZXJtaXNzaW9uLkFTU0lTVEFOVCB0byByZWFkeUlmKEFzc2lzdGFudFJvbGUuaXNIZWxkKGNvbnRleHQpKSwKICAgICAgICAgICAgRGV2aWNlUGVybWlzc2lvbi5NSUNST1BIT05FIHRvIHJlYWR5SWYoaXNHcmFudGVkKE1hbmlmZXN0LnBlcm1pc3Npb24uUkVDT1JEX0FVRElPKSksCiAgICAgICAgICAgIERldmljZVBlcm1pc3Npb24uTk9USUZJQ0FUSU9OUyB0byByZWFkeUlmKEFwcE5vdGlmaWNhdGlvbnMuY2FuUG9zdChjb250ZXh0KSksCiAgICAgICAgICAgIERldmljZVBlcm1pc3Npb24uQkFDS0dST1VORF9XT1JLIHRvIHJlYWR5SWYoaGVhbHRoLmlzVW5yZXN0cmljdGVkKCkpLAogICAgICAgICAgICBEZXZpY2VQZXJtaXNzaW9uLkFMTF9GSUxFUyB0byBhbGxGaWxlc1N0YXR1cygpLAogICAgICAgICAgICBEZXZpY2VQZXJtaXNzaW9uLlBIT05FX0NPTlRST0wgdG8gcGhvbmVDb250cm9sU3RhdHVzKCksCiAgICAgICAgKQogICAgICAgIF9wZXJtaXNzaW9ucy51cGRhdGUgeyBpdCArIGxvY2FsIH0KICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggewogICAgICAgICAgICB2YWwgc2hlbGxzID0gbWFwT2YoCiAgICAgICAgICAgICAgICBEZXZpY2VQZXJtaXNzaW9uLkxJTlVYIHRvIGFjY2Vzcy5zdGF0dXMoU2hlbGxNb2RlLkxJTlVYLCBwcm9iZVJvb3QgPSBmYWxzZSksCiAgICAgICAgICAgICAgICBEZXZpY2VQZXJtaXNzaW9uLlRFUk1VWCB0byBhY2Nlc3Muc3RhdHVzKFNoZWxsTW9kZS5URVJNVVgsIHByb2JlUm9vdCA9IGZhbHNlKSwKICAgICAgICAgICAgICAgIERldmljZVBlcm1pc3Npb24uU0hJWlVLVSB0byBhY2Nlc3Muc3RhdHVzKFNoZWxsTW9kZS5TSElaVUtVLCBwcm9iZVJvb3QgPSBmYWxzZSksCiAgICAgICAgICAgICkKICAgICAgICAgICAgX3Blcm1pc3Npb25zLnVwZGF0ZSB7IGl0ICsgc2hlbGxzICsgKERldmljZVBlcm1pc3Npb24uUk9PVCB0byAoaXRbRGV2aWNlUGVybWlzc2lvbi5ST09UXSA/OiBBY2Nlc3NTdGF0dXMuVU5LTk9XTikpIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIGNoZWNrUm9vdCgpIHsKICAgICAgICBpZiAoX2NoZWNraW5nUm9vdC52YWx1ZSkgcmV0dXJuCiAgICAgICAgX2NoZWNraW5nUm9vdC52YWx1ZSA9IHRydWUKICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgdmFsIHN0YXR1cyA9IGFjY2Vzcy5zdGF0dXMoU2hlbGxNb2RlLlJPT1QsIHByb2JlUm9vdCA9IHRydWUpCiAgICAgICAgICAgICAgICBfcGVybWlzc2lvbnMudXBkYXRlIHsgaXQgKyAoRGV2aWNlUGVybWlzc2lvbi5ST09UIHRvIHN0YXR1cykgfQogICAgICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICAgICAgX2NoZWNraW5nUm9vdC52YWx1ZSA9IGZhbHNlCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIHNlbGVjdFNoZWxsKG1vZGU6IFNoZWxsTW9kZSkgewogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7IHNldHRpbmdzLnVwZGF0ZVRvb2xzIHsgaXQuY29weShhY2Nlc3MgPSBpdC5hY2Nlc3MuY29weShzaGVsbCA9IG1vZGUpKSB9IH0KICAgICAgICBpZiAobW9kZSA9PSBTaGVsbE1vZGUuUk9PVCkgY2hlY2tSb290SWZVbmtub3duKCkKICAgIH0KCiAgICBmdW4gc2VsZWN0RmlsZXMoc2NvcGU6IEZpbGVTY29wZSkgewogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7IHNldHRpbmdzLnVwZGF0ZVRvb2xzIHsgaXQuY29weShhY2Nlc3MgPSBpdC5hY2Nlc3MuY29weShmaWxlcyA9IHNjb3BlKSkgfSB9CiAgICAgICAgaWYgKHNjb3BlID09IEZpbGVTY29wZS5ST09UKSBjaGVja1Jvb3RJZlVua25vd24oKQogICAgfQoKICAgIGZ1biByZXF1ZXN0U2hpenVrdVBlcm1pc3Npb24oKSB7CiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgYWNjZXNzLnNoaXp1a3UucmVxdWVzdFBlcm1pc3Npb24oKQogICAgICAgICAgICByZWZyZXNoKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY2hlY2tSb290SWZVbmtub3duKCkgewogICAgICAgIGlmIChfcGVybWlzc2lvbnMudmFsdWVbRGV2aWNlUGVybWlzc2lvbi5ST09UXSAhPSBBY2Nlc3NTdGF0dXMuUkVBRFkpIGNoZWNrUm9vdCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYWxsRmlsZXNTdGF0dXMoKTogQWNjZXNzU3RhdHVzID0gd2hlbiB7CiAgICAgICAgQnVpbGQuVkVSU0lPTi5TREtfSU5UIDwgQnVpbGQuVkVSU0lPTl9DT0RFUy5SIC0+IEFjY2Vzc1N0YXR1cy5VTkFWQUlMQUJMRQogICAgICAgIGZpbGVzLmhhc1NoYXJlZFN0b3JhZ2VBY2Nlc3MoKSAtPiBBY2Nlc3NTdGF0dXMuUkVBRFkKICAgICAgICBlbHNlIC0+IEFjY2Vzc1N0YXR1cy5ORUVEU19QRVJNSVNTSU9OCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcGhvbmVDb250cm9sU3RhdHVzKCk6IEFjY2Vzc1N0YXR1cyA9IHdoZW4gewogICAgICAgIHBob25lQ29udHJvbC5pc1JlYWR5KCkgLT4gQWNjZXNzU3RhdHVzLlJFQURZCiAgICAgICAgcGhvbmVDb250cm9sLmlzRW5hYmxlZEluU2V0dGluZ3MoKSAtPiBBY2Nlc3NTdGF0dXMuTk9UX1JVTk5JTkcKICAgICAgICBlbHNlIC0+IEFjY2Vzc1N0YXR1cy5ORUVEU19QRVJNSVNTSU9OCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNHcmFudGVkKHBlcm1pc3Npb246IFN0cmluZykgPQogICAgICAgIENvbnRleHRDb21wYXQuY2hlY2tTZWxmUGVybWlzc2lvbihjb250ZXh0LCBwZXJtaXNzaW9uKSA9PSBQYWNrYWdlTWFuYWdlci5QRVJNSVNTSU9OX0dSQU5URUQKCiAgICBwcml2YXRlIGZ1biByZWFkeUlmKGdyYW50ZWQ6IEJvb2xlYW4pID0gaWYgKGdyYW50ZWQpIEFjY2Vzc1N0YXR1cy5SRUFEWSBlbHNlIEFjY2Vzc1N0YXR1cy5ORUVEU19QRVJNSVNTSU9OCn0KCmZ1biBTaGVsbE1vZGUucmVxdWlyZWRQZXJtaXNzaW9uKCk6IERldmljZVBlcm1pc3Npb24/ID0gd2hlbiAodGhpcykgewogICAgU2hlbGxNb2RlLlNBTkRCT1ggLT4gbnVsbAogICAgU2hlbGxNb2RlLkxJTlVYIC0+IERldmljZVBlcm1pc3Npb24uTElOVVgKICAgIFNoZWxsTW9kZS5URVJNVVggLT4gRGV2aWNlUGVybWlzc2lvbi5URVJNVVgKICAgIFNoZWxsTW9kZS5TSElaVUtVIC0+IERldmljZVBlcm1pc3Npb24uU0hJWlVLVQogICAgU2hlbGxNb2RlLlJPT1QgLT4gRGV2aWNlUGVybWlzc2lvbi5ST09UCn0KCmZ1biBGaWxlU2NvcGUucmVxdWlyZWRQZXJtaXNzaW9uKCk6IERldmljZVBlcm1pc3Npb24/ID0gd2hlbiAodGhpcykgewogICAgRmlsZVNjb3BlLkFQUCAtPiBudWxsCiAgICBGaWxlU2NvcGUuU0hBUkVEX1NUT1JBR0UgLT4gRGV2aWNlUGVybWlzc2lvbi5BTExfRklMRVMKICAgIEZpbGVTY29wZS5ST09UIC0+IERldmljZVBlcm1pc3Npb24uUk9PVAp9Cg==
+package dev.huecoder.md3agent.feature.settings
+
+import android.Manifest
+import dev.huecoder.md3agent.system.notifications.AppNotifications
+import android.content.Context
+import android.content.pm.PackageManager
+import android.os.Build
+import androidx.core.content.ContextCompat
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import dev.huecoder.md3agent.assistant.AssistantRole
+import dev.huecoder.md3agent.data.settings.FileScope
+import dev.huecoder.md3agent.data.settings.SettingsRepository
+import dev.huecoder.md3agent.data.settings.ShellMode
+import dev.huecoder.md3agent.system.control.PhoneControl
+import dev.huecoder.md3agent.system.files.DeviceFiles
+import dev.huecoder.md3agent.system.health.DeviceHealth
+import dev.huecoder.md3agent.system.shell.AccessStatus
+import dev.huecoder.md3agent.system.shell.ShellAccess
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
+
+enum class DevicePermission { ASSISTANT, MICROPHONE, NOTIFICATIONS, BACKGROUND_WORK, ALL_FILES, PHONE_CONTROL, TERMUX, SHIZUKU, ROOT, LINUX }
+
+class DeviceAccessViewModel(
+    private val context: Context,
+    private val settings: SettingsRepository,
+    private val access: ShellAccess,
+    private val files: DeviceFiles,
+    private val phoneControl: PhoneControl,
+    private val health: DeviceHealth,
+) : ViewModel() {
+    private val _permissions = MutableStateFlow<Map<DevicePermission, AccessStatus>>(emptyMap())
+    private val _checkingRoot = MutableStateFlow(false)
+    private val _installingLinux = MutableStateFlow(false)
+    private val _linuxError = MutableStateFlow<String?>(null)
+
+    val shellMode: StateFlow<ShellMode?> = settings.settings.map { it.tools.access.shell }
+        .stateIn(viewModelScope, SharingStarted.Eagerly, null)
+
+    val fileScope: StateFlow<FileScope?> = settings.settings.map { it.tools.access.files }
+        .stateIn(viewModelScope, SharingStarted.Eagerly, null)
+
+    val permissions: StateFlow<Map<DevicePermission, AccessStatus>> = _permissions.asStateFlow()
+
+    val checkingRoot: StateFlow<Boolean> = _checkingRoot.asStateFlow()
+
+    val installingLinux: StateFlow<Boolean> = _installingLinux.asStateFlow()
+
+    val linuxError: StateFlow<String?> = _linuxError.asStateFlow()
+
+    fun installLinux() {
+        if (_installingLinux.value) return
+        _installingLinux.value = true
+        _linuxError.value = null
+        viewModelScope.launch {
+            try {
+                access.linux.install()
+            } catch (e: Exception) {
+                _linuxError.value = e.message ?: e.javaClass.simpleName
+            } finally {
+                _installingLinux.value = false
+                refresh()
+            }
+        }
+    }
+
+    fun refresh() {
+        val local = mapOf(
+            DevicePermission.ASSISTANT to readyIf(AssistantRole.isHeld(context)),
+            DevicePermission.MICROPHONE to readyIf(isGranted(Manifest.permission.RECORD_AUDIO)),
+            DevicePermission.NOTIFICATIONS to readyIf(AppNotifications.canPost(context)),
+            DevicePermission.BACKGROUND_WORK to readyIf(health.isUnrestricted()),
+            DevicePermission.ALL_FILES to allFilesStatus(),
+            DevicePermission.PHONE_CONTROL to phoneControlStatus(),
+        )
+        _permissions.update { it + local }
+        viewModelScope.launch {
+            val shells = mapOf(
+                DevicePermission.LINUX to access.status(ShellMode.LINUX, probeRoot = false),
+                DevicePermission.TERMUX to access.status(ShellMode.TERMUX, probeRoot = false),
+                DevicePermission.SHIZUKU to access.status(ShellMode.SHIZUKU, probeRoot = false),
+            )
+            _permissions.update { it + shells + (DevicePermission.ROOT to (it[DevicePermission.ROOT] ?: AccessStatus.UNKNOWN)) }
+        }
+    }
+
+    fun checkRoot() {
+        if (_checkingRoot.value) return
+        _checkingRoot.value = true
+        viewModelScope.launch {
+            try {
+                val status = access.status(ShellMode.ROOT, probeRoot = true)
+                _permissions.update { it + (DevicePermission.ROOT to status) }
+            } finally {
+                _checkingRoot.value = false
+            }
+        }
+    }
+
+    fun selectShell(mode: ShellMode) {
+        viewModelScope.launch { settings.updateTools { it.copy(access = it.access.copy(shell = mode)) } }
+        if (mode == ShellMode.ROOT) checkRootIfUnknown()
+    }
+
+    fun selectFiles(scope: FileScope) {
+        viewModelScope.launch { settings.updateTools { it.copy(access = it.access.copy(files = scope)) } }
+        if (scope == FileScope.ROOT) checkRootIfUnknown()
+    }
+
+    fun requestShizukuPermission() {
+        viewModelScope.launch {
+            access.shizuku.requestPermission()
+            refresh()
+        }
+    }
+
+    private fun checkRootIfUnknown() {
+        if (_permissions.value[DevicePermission.ROOT] != AccessStatus.READY) checkRoot()
+    }
+
+    private fun allFilesStatus(): AccessStatus = when {
+        Build.VERSION.SDK_INT < Build.VERSION_CODES.R -> AccessStatus.UNAVAILABLE
+        files.hasSharedStorageAccess() -> AccessStatus.READY
+        else -> AccessStatus.NEEDS_PERMISSION
+    }
+
+    private fun phoneControlStatus(): AccessStatus = when {
+        phoneControl.isReady() -> AccessStatus.READY
+        phoneControl.isEnabledInSettings() -> AccessStatus.NOT_RUNNING
+        else -> AccessStatus.NEEDS_PERMISSION
+    }
+
+    private fun isGranted(permission: String) =
+        ContextCompat.checkSelfPermission(context, permission) == PackageManager.PERMISSION_GRANTED
+
+    private fun readyIf(granted: Boolean) = if (granted) AccessStatus.READY else AccessStatus.NEEDS_PERMISSION
+}
+
+fun ShellMode.requiredPermission(): DevicePermission? = when (this) {
+    ShellMode.SANDBOX -> null
+    ShellMode.LINUX -> DevicePermission.LINUX
+    ShellMode.TERMUX -> DevicePermission.TERMUX
+    ShellMode.SHIZUKU -> DevicePermission.SHIZUKU
+    ShellMode.ROOT -> DevicePermission.ROOT
+}
+
+fun FileScope.requiredPermission(): DevicePermission? = when (this) {
+    FileScope.APP -> null
+    FileScope.SHARED_STORAGE -> DevicePermission.ALL_FILES
+    FileScope.ROOT -> DevicePermission.ROOT
+}

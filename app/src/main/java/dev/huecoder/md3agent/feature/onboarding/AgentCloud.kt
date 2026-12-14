@@ -1,1 +1,147 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uYW5pbWF0ZUNvbG9yQXNTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5GYXN0T3V0U2xvd0luRWFzaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLkxpbmVhckVhc2luZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5SZXBlYXRNb2RlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLmFuaW1hdGVGbG9hdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5hbmltYXRlRmxvYXRBc1N0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLmluZmluaXRlUmVwZWF0YWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5yZW1lbWJlckluZmluaXRlVHJhbnNpdGlvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5zcHJpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUudHdlZW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5DYW52YXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5jbGlja2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQm94CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveFdpdGhDb25zdHJhaW50cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5vZmZzZXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5kcmF3LmNsaXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuT2Zmc2V0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkJydXNoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmdyYXBoaWNzTGF5ZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxEZW5zaXR5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdSZXNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5zZW1hbnRpY3MuY29udGVudERlc2NyaXB0aW9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy5zZW1hbnRpY3MKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5JbnRPZmZzZXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LlIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5hdmF0YXIuQWdlbnRMb29rCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5BZ2VudEF2YXRhcgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuYm9sZENvbG9ycwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmhhcHRpY3MucmVtZW1iZXJIYXB0aWNzCmltcG9ydCBrb3RsaW4ubWF0aC5QSQppbXBvcnQga290bGluLm1hdGgucm91bmRUb0ludAppbXBvcnQga290bGluLm1hdGguc2luCgpwcml2YXRlIGNsYXNzIFNsb3QodmFsIHg6IEZsb2F0LCB2YWwgeTogRmxvYXQsIHZhbCBzaXplOiBGbG9hdCwgdmFsIHBoYXNlOiBGbG9hdCwgdmFsIHNwZWVkOiBJbnQpCgpwcml2YXRlIHZhbCBTTE9UUyA9IGxpc3RPZigKICAgIFNsb3QoMC41MGYsIDAuMTVmLCAwLjI3ZiwgMC4wZiwgMSksCiAgICBTbG90KDAuODRmLCAwLjQyZiwgMC4zMGYsIDEuM2YsIDEpLAogICAgU2xvdCgwLjY4ZiwgMC44NGYsIDAuMjZmLCAyLjRmLCAyKSwKICAgIFNsb3QoMC4zMGYsIDAuODJmLCAwLjI5ZiwgMy41ZiwgMSksCiAgICBTbG90KDAuMTVmLCAwLjQwZiwgMC4yNWYsIDQuN2YsIDIpLAopCgpAQ29tcG9zYWJsZQpmdW4gQWdlbnRDbG91ZCgKICAgIGxvb2tzOiBMaXN0PEFnZW50TG9vaz4sCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwKICAgIHNlbGVjdGVkOiBJbnQ/ID0gbnVsbCwKICAgIG9uU2VsZWN0OiAoKEludCkgLT4gVW5pdCk/ID0gbnVsbCwKICAgIGludGVyYWN0aXZlOiBCb29sZWFuID0gZmFsc2UsCikgewogICAgdmFsIGRlbnNpdHkgPSBMb2NhbERlbnNpdHkuY3VycmVudAogICAgdmFsIGhhcHRpY3MgPSByZW1lbWJlckhhcHRpY3MoKQogICAgdmFsIGNvbG9ycyA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUKICAgIHZhbCBkcmlmdCA9IHJlbWVtYmVySW5maW5pdGVUcmFuc2l0aW9uKGxhYmVsID0gImNsb3VkLWRyaWZ0IikKICAgIHZhbCB0dXJuIGJ5IGRyaWZ0LmFuaW1hdGVGbG9hdCgwZiwgVFdPX1BJLCBpbmZpbml0ZVJlcGVhdGFibGUodHdlZW4oRFJJRlRfTUlMTElTLCBlYXNpbmcgPSBMaW5lYXJFYXNpbmcpKSwgbGFiZWwgPSAiY2xvdWQtdHVybiIpCiAgICB2YWwgYnJlYXRoIGJ5IGRyaWZ0LmFuaW1hdGVGbG9hdCgKICAgICAgICBCUkVBVEhfTUlOLAogICAgICAgIEJSRUFUSF9NQVgsCiAgICAgICAgaW5maW5pdGVSZXBlYXRhYmxlKHR3ZWVuKEJSRUFUSF9NSUxMSVMsIGVhc2luZyA9IEZhc3RPdXRTbG93SW5FYXNpbmcpLCBSZXBlYXRNb2RlLlJldmVyc2UpLAogICAgICAgIGxhYmVsID0gImNsb3VkLWJyZWF0aCIsCiAgICApCiAgICB2YWwgZm9jdXMgYnkgYW5pbWF0ZUZsb2F0QXNTdGF0ZShpZiAoc2VsZWN0ZWQgIT0gbnVsbCkgMWYgZWxzZSAwZiwgc3ByaW5nKGRhbXBpbmdSYXRpbyA9IDAuOGYsIHN0aWZmbmVzcyA9IDIwMGYpLCBsYWJlbCA9ICJjbG91ZC1mb2N1cyIpCiAgICB2YWwgZ2xvdyBieSBhbmltYXRlQ29sb3JBc1N0YXRlKHNlbGVjdGVkPy5sZXQgeyBsb29rcy5nZXRPck51bGwoaXQpPy50aW50Py5ib2xkQ29sb3JzKCk/LmNvbnRhaW5lciB9ID86IGNvbG9ycy5wcmltYXJ5LCBsYWJlbCA9ICJjbG91ZC1nbG93IikKCiAgICBCb3hXaXRoQ29uc3RyYWludHMobW9kaWZpZXIpIHsKICAgICAgICB2YWwgc2lkZSA9IG1pbk9mKG1heFdpZHRoLCBtYXhIZWlnaHQpCiAgICAgICAgdmFsIHNpZGVQeCA9IHdpdGgoZGVuc2l0eSkgeyBzaWRlLnRvUHgoKSB9CiAgICAgICAgQ2FudmFzKE1vZGlmaWVyLnNpemUoc2lkZSkpIHsKICAgICAgICAgICAgdmFsIHJhZGl1cyA9IHNpZGVQeCAqIEdMT1dfUkFESVVTICogYnJlYXRoCiAgICAgICAgICAgIGRyYXdDaXJjbGUoCiAgICAgICAgICAgICAgICBicnVzaCA9IEJydXNoLnJhZGlhbEdyYWRpZW50KAogICAgICAgICAgICAgICAgICAgIDBmIHRvIGdsb3cuY29weShhbHBoYSA9IEdMT1dfQUxQSEEpLAogICAgICAgICAgICAgICAgICAgIEdMT1dfTUlERExFX0FUIHRvIGdsb3cuY29weShhbHBoYSA9IEdMT1dfQUxQSEEgKiBHTE9XX01JRERMRSksCiAgICAgICAgICAgICAgICAgICAgMWYgdG8gQ29sb3IuVHJhbnNwYXJlbnQsCiAgICAgICAgICAgICAgICAgICAgY2VudGVyID0gY2VudGVyLAogICAgICAgICAgICAgICAgICAgIHJhZGl1cyA9IHJhZGl1cywKICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICByYWRpdXMgPSByYWRpdXMsCiAgICAgICAgICAgICAgICBjZW50ZXIgPSBjZW50ZXIsCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgbG9va3MudGFrZShTTE9UUy5zaXplKS5mb3JFYWNoSW5kZXhlZCB7IGluZGV4LCBsb29rIC0+CiAgICAgICAgICAgIHZhbCBzbG90ID0gU0xPVFNbaW5kZXhdCiAgICAgICAgICAgIHZhbCBjaG9zZW4gYnkgYW5pbWF0ZUZsb2F0QXNTdGF0ZShpZiAoc2VsZWN0ZWQgPT0gaW5kZXgpIDFmIGVsc2UgMGYsIHNwcmluZyhkYW1waW5nUmF0aW8gPSAwLjcyZiwgc3RpZmZuZXNzID0gMjQwZiksIGxhYmVsID0gImNsb3VkLWNob3NlbiIpCiAgICAgICAgICAgIHZhbCBhd2F5IGJ5IGFuaW1hdGVGbG9hdEFzU3RhdGUoaWYgKHNlbGVjdGVkICE9IG51bGwgJiYgc2VsZWN0ZWQgIT0gaW5kZXgpIDFmIGVsc2UgMGYsIHNwcmluZyhkYW1waW5nUmF0aW8gPSAwLjhmLCBzdGlmZm5lc3MgPSAyMjBmKSwgbGFiZWwgPSAiY2xvdWQtYXdheSIpCiAgICAgICAgICAgIHZhbCBhdmF0YXJTaXplID0gc2lkZSAqIHNsb3Quc2l6ZQogICAgICAgICAgICB2YWwgbGFiZWwgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5vbmJvYXJkaW5nX2FnZW50X29wdGlvbiwgaW5kZXggKyAxKQogICAgICAgICAgICB2YWwgcHVsbCA9IE9mZnNldCgwLjVmIC0gc2xvdC54LCAwLjVmIC0gc2xvdC55KQogICAgICAgICAgICB2YWwgZ2F6ZSA9IHB1bGwubGV0IHsgT2Zmc2V0KGl0LngsIGl0LnkpIC8gbWF4T2YoaXQuZ2V0RGlzdGFuY2UoKSwgTUlOX1BVTEwpIH0KICAgICAgICAgICAgQm94KAogICAgICAgICAgICAgICAgTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAub2Zmc2V0IHsgSW50T2Zmc2V0KCgoc2xvdC54IC0gc2xvdC5zaXplIC8gMmYpICogc2lkZVB4KS5yb3VuZFRvSW50KCksICgoc2xvdC55IC0gc2xvdC5zaXplIC8gMmYpICogc2lkZVB4KS5yb3VuZFRvSW50KCkpIH0KICAgICAgICAgICAgICAgICAgICAuc2l6ZShhdmF0YXJTaXplKQogICAgICAgICAgICAgICAgICAgIC5ncmFwaGljc0xheWVyIHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHN3YXkgPSBzaW4odHVybiAqIHNsb3Quc3BlZWQgKyBzbG90LnBoYXNlKQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgYm9iID0gc2luKHR1cm4gKiBzbG90LnNwZWVkICsgc2xvdC5waGFzZSAqIEJPQl9TS0VXKQogICAgICAgICAgICAgICAgICAgICAgICB0cmFuc2xhdGlvblggPSAocHVsbC54ICogY2hvc2VuIC0gcHVsbC54ICogYXdheSAqIFNDQVRURVIpICogc2lkZVB4CiAgICAgICAgICAgICAgICAgICAgICAgIHRyYW5zbGF0aW9uWSA9IChwdWxsLnkgKiBjaG9zZW4gLSBwdWxsLnkgKiBhd2F5ICogU0NBVFRFUikgKiBzaWRlUHggKyBzd2F5ICogQk9CX0RQLmRwLnRvUHgoKQogICAgICAgICAgICAgICAgICAgICAgICByb3RhdGlvblogPSBib2IgKiBUSUxUX0RFR1JFRVMKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGdyb3cgPSAxZiArIGNob3NlbiAqIChTRUxFQ1RFRF9TQ0FMRSAtIDFmKSAtIGF3YXkgKiBBV0FZX1NIUklOSwogICAgICAgICAgICAgICAgICAgICAgICBzY2FsZVggPSBncm93CiAgICAgICAgICAgICAgICAgICAgICAgIHNjYWxlWSA9IGdyb3cKICAgICAgICAgICAgICAgICAgICAgICAgYWxwaGEgPSAxZiAtIGF3YXkgKiBBV0FZX0ZBREUKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgLnNlbWFudGljcyB7IGNvbnRlbnREZXNjcmlwdGlvbiA9IGxhYmVsIH0KICAgICAgICAgICAgICAgICAgICAudGhlbihpZiAob25TZWxlY3QgIT0gbnVsbCkgTW9kaWZpZXIuY2xpcChNYXRlcmlhbFRoZW1lLnNoYXBlcy5sYXJnZSkuY2xpY2thYmxlIHsgaGFwdGljcy50aWNrKCk7IG9uU2VsZWN0KGluZGV4KSB9IGVsc2UgTW9kaWZpZXIpLAogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIEFnZW50QXZhdGFyKAogICAgICAgICAgICAgICAgICAgIGlzV29ya2luZyA9IGZhbHNlLAogICAgICAgICAgICAgICAgICAgIHNpemUgPSBhdmF0YXJTaXplLAogICAgICAgICAgICAgICAgICAgIGxvb2sgPSBsb29rLAogICAgICAgICAgICAgICAgICAgIGludGVyYWN0aXZlID0gaW50ZXJhY3RpdmUsCiAgICAgICAgICAgICAgICAgICAgbG9va0F0ID0gaWYgKHNlbGVjdGVkID09IGluZGV4KSBPZmZzZXQuWmVybyBlbHNlIGdhemUgKiBMT09LX1JFQUNILAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cgpwcml2YXRlIGNvbnN0IHZhbCBUV09fUEkgPSAoMiAqIFBJKS50b0Zsb2F0KCkKcHJpdmF0ZSBjb25zdCB2YWwgRFJJRlRfTUlMTElTID0gOV8wMDAKcHJpdmF0ZSBjb25zdCB2YWwgQlJFQVRIX01JTExJUyA9IDNfMjAwCnByaXZhdGUgY29uc3QgdmFsIEJSRUFUSF9NSU4gPSAwLjg2Zgpwcml2YXRlIGNvbnN0IHZhbCBCUkVBVEhfTUFYID0gMWYKcHJpdmF0ZSBjb25zdCB2YWwgR0xPV19SQURJVVMgPSAwLjVmCnByaXZhdGUgY29uc3QgdmFsIEdMT1dfQUxQSEEgPSAwLjE2Zgpwcml2YXRlIGNvbnN0IHZhbCBHTE9XX01JRERMRSA9IDAuNGYKcHJpdmF0ZSBjb25zdCB2YWwgR0xPV19NSURETEVfQVQgPSAwLjU1Zgpwcml2YXRlIGNvbnN0IHZhbCBNSU5fUFVMTCA9IDAuMDAxZgpwcml2YXRlIGNvbnN0IHZhbCBMT09LX1JFQUNIID0gMC44NWYKcHJpdmF0ZSBjb25zdCB2YWwgQk9CX1NLRVcgPSAxLjNmCnByaXZhdGUgY29uc3QgdmFsIEJPQl9EUCA9IDZmCnByaXZhdGUgY29uc3QgdmFsIFRJTFRfREVHUkVFUyA9IDRmCnByaXZhdGUgY29uc3QgdmFsIFNDQVRURVIgPSAwLjlmCnByaXZhdGUgY29uc3QgdmFsIFNFTEVDVEVEX1NDQUxFID0gMS41NWYKcHJpdmF0ZSBjb25zdCB2YWwgQVdBWV9TSFJJTksgPSAwLjI1Zgpwcml2YXRlIGNvbnN0IHZhbCBBV0FZX0ZBREUgPSAwLjU1Zgo=
+package dev.huecoder.md3agent.feature.onboarding
+
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.size
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.dp
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.ui.avatar.AgentLook
+import dev.huecoder.md3agent.ui.components.AgentAvatar
+import dev.huecoder.md3agent.ui.components.boldColors
+import dev.huecoder.md3agent.ui.haptics.rememberHaptics
+import kotlin.math.PI
+import kotlin.math.roundToInt
+import kotlin.math.sin
+
+private class Slot(val x: Float, val y: Float, val size: Float, val phase: Float, val speed: Int)
+
+private val SLOTS = listOf(
+    Slot(0.50f, 0.15f, 0.27f, 0.0f, 1),
+    Slot(0.84f, 0.42f, 0.30f, 1.3f, 1),
+    Slot(0.68f, 0.84f, 0.26f, 2.4f, 2),
+    Slot(0.30f, 0.82f, 0.29f, 3.5f, 1),
+    Slot(0.15f, 0.40f, 0.25f, 4.7f, 2),
+)
+
+@Composable
+fun AgentCloud(
+    looks: List<AgentLook>,
+    modifier: Modifier = Modifier,
+    selected: Int? = null,
+    onSelect: ((Int) -> Unit)? = null,
+    interactive: Boolean = false,
+) {
+    val density = LocalDensity.current
+    val haptics = rememberHaptics()
+    val colors = MaterialTheme.colorScheme
+    val drift = rememberInfiniteTransition(label = "cloud-drift")
+    val turn by drift.animateFloat(0f, TWO_PI, infiniteRepeatable(tween(DRIFT_MILLIS, easing = LinearEasing)), label = "cloud-turn")
+    val breath by drift.animateFloat(
+        BREATH_MIN,
+        BREATH_MAX,
+        infiniteRepeatable(tween(BREATH_MILLIS, easing = FastOutSlowInEasing), RepeatMode.Reverse),
+        label = "cloud-breath",
+    )
+    val focus by animateFloatAsState(if (selected != null) 1f else 0f, spring(dampingRatio = 0.8f, stiffness = 200f), label = "cloud-focus")
+    val glow by animateColorAsState(selected?.let { looks.getOrNull(it)?.tint?.boldColors()?.container } ?: colors.primary, label = "cloud-glow")
+
+    BoxWithConstraints(modifier) {
+        val side = minOf(maxWidth, maxHeight)
+        val sidePx = with(density) { side.toPx() }
+        Canvas(Modifier.size(side)) {
+            val radius = sidePx * GLOW_RADIUS * breath
+            drawCircle(
+                brush = Brush.radialGradient(
+                    0f to glow.copy(alpha = GLOW_ALPHA),
+                    GLOW_MIDDLE_AT to glow.copy(alpha = GLOW_ALPHA * GLOW_MIDDLE),
+                    1f to Color.Transparent,
+                    center = center,
+                    radius = radius,
+                ),
+                radius = radius,
+                center = center,
+            )
+        }
+        looks.take(SLOTS.size).forEachIndexed { index, look ->
+            val slot = SLOTS[index]
+            val chosen by animateFloatAsState(if (selected == index) 1f else 0f, spring(dampingRatio = 0.72f, stiffness = 240f), label = "cloud-chosen")
+            val away by animateFloatAsState(if (selected != null && selected != index) 1f else 0f, spring(dampingRatio = 0.8f, stiffness = 220f), label = "cloud-away")
+            val avatarSize = side * slot.size
+            val label = stringResource(R.string.onboarding_agent_option, index + 1)
+            val pull = Offset(0.5f - slot.x, 0.5f - slot.y)
+            val gaze = pull.let { Offset(it.x, it.y) / maxOf(it.getDistance(), MIN_PULL) }
+            Box(
+                Modifier
+                    .offset { IntOffset(((slot.x - slot.size / 2f) * sidePx).roundToInt(), ((slot.y - slot.size / 2f) * sidePx).roundToInt()) }
+                    .size(avatarSize)
+                    .graphicsLayer {
+                        val sway = sin(turn * slot.speed + slot.phase)
+                        val bob = sin(turn * slot.speed + slot.phase * BOB_SKEW)
+                        translationX = (pull.x * chosen - pull.x * away * SCATTER) * sidePx
+                        translationY = (pull.y * chosen - pull.y * away * SCATTER) * sidePx + sway * BOB_DP.dp.toPx()
+                        rotationZ = bob * TILT_DEGREES
+                        val grow = 1f + chosen * (SELECTED_SCALE - 1f) - away * AWAY_SHRINK
+                        scaleX = grow
+                        scaleY = grow
+                        alpha = 1f - away * AWAY_FADE
+                    }
+                    .semantics { contentDescription = label }
+                    .then(if (onSelect != null) Modifier.clip(MaterialTheme.shapes.large).clickable { haptics.tick(); onSelect(index) } else Modifier),
+            ) {
+                AgentAvatar(
+                    isWorking = false,
+                    size = avatarSize,
+                    look = look,
+                    interactive = interactive,
+                    lookAt = if (selected == index) Offset.Zero else gaze * LOOK_REACH,
+                )
+            }
+        }
+    }
+}
+
+private const val TWO_PI = (2 * PI).toFloat()
+private const val DRIFT_MILLIS = 9_000
+private const val BREATH_MILLIS = 3_200
+private const val BREATH_MIN = 0.86f
+private const val BREATH_MAX = 1f
+private const val GLOW_RADIUS = 0.5f
+private const val GLOW_ALPHA = 0.16f
+private const val GLOW_MIDDLE = 0.4f
+private const val GLOW_MIDDLE_AT = 0.55f
+private const val MIN_PULL = 0.001f
+private const val LOOK_REACH = 0.85f
+private const val BOB_SKEW = 1.3f
+private const val BOB_DP = 6f
+private const val TILT_DEGREES = 4f
+private const val SCATTER = 0.9f
+private const val SELECTED_SCALE = 1.55f
+private const val AWAY_SHRINK = 0.25f
+private const val AWAY_FADE = 0.55f

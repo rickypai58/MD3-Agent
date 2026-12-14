@@ -1,1 +1,84 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uYW5pbWF0ZUNvbG9yQXNTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLkNpcmNsZVNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodEluCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQ2hlY2tib3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlJhZGlvQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5TdXJmYWNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy52ZWN0b3IuSW1hZ2VWZWN0b3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuc2VtYW50aWNzLlJvbGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuc2VtYW50aWNzLnJvbGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuc2VtYW50aWNzLnNlbWFudGljcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LnN0eWxlLlRleHRPdmVyZmxvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCgpAQ29tcG9zYWJsZQpmdW4gQ2hvaWNlQ2FyZCgKICAgIGljb246IEltYWdlVmVjdG9yLAogICAgbGFiZWw6IFN0cmluZywKICAgIHNlbGVjdGVkOiBCb29sZWFuLAogICAgb25DbGljazogKCkgLT4gVW5pdCwKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAogICAgbXVsdGlwbGU6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHN1bW1hcnk6IFN0cmluZz8gPSBudWxsLAogICAgdGFnOiBTdHJpbmc/ID0gbnVsbCwKKSB7CiAgICB2YWwgY29sb3JzID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZQogICAgdmFsIGNvbnRhaW5lciBieSBhbmltYXRlQ29sb3JBc1N0YXRlKGlmIChzZWxlY3RlZCkgY29sb3JzLnNlY29uZGFyeUNvbnRhaW5lciBlbHNlIGNvbG9ycy5zdXJmYWNlQ29udGFpbmVySGlnaCwgbGFiZWwgPSAiY2hvaWNlLWNvbnRhaW5lciIpCiAgICB2YWwgdGludCBieSBhbmltYXRlQ29sb3JBc1N0YXRlKGlmIChzZWxlY3RlZCkgY29sb3JzLnByaW1hcnkgZWxzZSBjb2xvcnMub25TdXJmYWNlVmFyaWFudCwgbGFiZWwgPSAiY2hvaWNlLWljb24iKQogICAgdmFsIGNhcmQgPSBtb2RpZmllci5maWxsTWF4V2lkdGgoKS5zZW1hbnRpY3MgeyByb2xlID0gaWYgKG11bHRpcGxlKSBSb2xlLkNoZWNrYm94IGVsc2UgUm9sZS5SYWRpb0J1dHRvbiB9CiAgICB2YWwgY29udGVudDogQENvbXBvc2FibGUgKCkgLT4gVW5pdCA9IHsKICAgICAgICBSb3coCiAgICAgICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KENPTlRFTlRfR0FQKSwKICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5oZWlnaHRJbihtaW4gPSBNSU5fSEVJR0hUKS5wYWRkaW5nKGhvcml6b250YWwgPSAxNi5kcCwgdmVydGljYWwgPSAxMi5kcCksCiAgICAgICAgKSB7CiAgICAgICAgICAgIEljb24oaWNvbiwgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCwgdGludCA9IHRpbnQsIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZShJQ09OX1NJWkUpKQogICAgICAgICAgICBDb2x1bW4oTW9kaWZpZXIud2VpZ2h0KDFmKSwgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDIuZHApKSB7CiAgICAgICAgICAgICAgICBSb3coaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCksIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkpIHsKICAgICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICBsYWJlbCwKICAgICAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkudGl0bGVNZWRpdW0sCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gaWYgKHNlbGVjdGVkKSBjb2xvcnMub25TZWNvbmRhcnlDb250YWluZXIgZWxzZSBjb2xvcnMub25TdXJmYWNlLAogICAgICAgICAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDEsCiAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJmbG93ID0gVGV4dE92ZXJmbG93LkVsbGlwc2lzLAogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZiwgZmlsbCA9IGZhbHNlKSwKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgdGFnPy5sZXQgeyBUYWcoaXQpIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHN1bW1hcnk/LmxldCB7IFRleHQoaXQsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0sIGNvbG9yID0gY29sb3JzLm9uU3VyZmFjZVZhcmlhbnQsIG1heExpbmVzID0gMSwgb3ZlcmZsb3cgPSBUZXh0T3ZlcmZsb3cuRWxsaXBzaXMpIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAobXVsdGlwbGUpIENoZWNrYm94KGNoZWNrZWQgPSBzZWxlY3RlZCwgb25DaGVja2VkQ2hhbmdlID0gbnVsbCkgZWxzZSBSYWRpb0J1dHRvbihzZWxlY3RlZCA9IHNlbGVjdGVkLCBvbkNsaWNrID0gbnVsbCkKICAgICAgICB9CiAgICB9CiAgICBpZiAobXVsdGlwbGUpIHsKICAgICAgICBTdXJmYWNlKGNoZWNrZWQgPSBzZWxlY3RlZCwgb25DaGVja2VkQ2hhbmdlID0geyBvbkNsaWNrKCkgfSwgc2hhcGUgPSBNYXRlcmlhbFRoZW1lLnNoYXBlcy5leHRyYUxhcmdlLCBjb2xvciA9IGNvbnRhaW5lciwgbW9kaWZpZXIgPSBjYXJkLCBjb250ZW50ID0gY29udGVudCkKICAgIH0gZWxzZSB7CiAgICAgICAgU3VyZmFjZShzZWxlY3RlZCA9IHNlbGVjdGVkLCBvbkNsaWNrID0gb25DbGljaywgc2hhcGUgPSBNYXRlcmlhbFRoZW1lLnNoYXBlcy5leHRyYUxhcmdlLCBjb2xvciA9IGNvbnRhaW5lciwgbW9kaWZpZXIgPSBjYXJkLCBjb250ZW50ID0gY29udGVudCkKICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gVGFnKHRleHQ6IFN0cmluZykgewogICAgU3VyZmFjZShzaGFwZSA9IENpcmNsZVNoYXBlLCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSwgY29udGVudENvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblByaW1hcnkpIHsKICAgICAgICBUZXh0KHRleHQsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsTWVkaXVtLCBtYXhMaW5lcyA9IDEsIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyhob3Jpem9udGFsID0gOC5kcCwgdmVydGljYWwgPSAyLmRwKSkKICAgIH0KfQoKcHJpdmF0ZSB2YWwgTUlOX0hFSUdIVCA9IDYwLmRwCnByaXZhdGUgdmFsIElDT05fU0laRSA9IDI0LmRwCnByaXZhdGUgdmFsIENPTlRFTlRfR0FQID0gMTYuZHAK
+package dev.huecoder.md3agent.feature.onboarding
+
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.material3.Checkbox
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.RadioButton
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+
+@Composable
+fun ChoiceCard(
+    icon: ImageVector,
+    label: String,
+    selected: Boolean,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    multiple: Boolean = false,
+    summary: String? = null,
+    tag: String? = null,
+) {
+    val colors = MaterialTheme.colorScheme
+    val container by animateColorAsState(if (selected) colors.secondaryContainer else colors.surfaceContainerHigh, label = "choice-container")
+    val tint by animateColorAsState(if (selected) colors.primary else colors.onSurfaceVariant, label = "choice-icon")
+    val card = modifier.fillMaxWidth().semantics { role = if (multiple) Role.Checkbox else Role.RadioButton }
+    val content: @Composable () -> Unit = {
+        Row(
+            horizontalArrangement = Arrangement.spacedBy(CONTENT_GAP),
+            verticalAlignment = Alignment.CenterVertically,
+            modifier = Modifier.heightIn(min = MIN_HEIGHT).padding(horizontal = 16.dp, vertical = 12.dp),
+        ) {
+            Icon(icon, contentDescription = null, tint = tint, modifier = Modifier.size(ICON_SIZE))
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        label,
+                        style = MaterialTheme.typography.titleMedium,
+                        color = if (selected) colors.onSecondaryContainer else colors.onSurface,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.weight(1f, fill = false),
+                    )
+                    tag?.let { Tag(it) }
+                }
+                summary?.let { Text(it, style = MaterialTheme.typography.bodyMedium, color = colors.onSurfaceVariant, maxLines = 1, overflow = TextOverflow.Ellipsis) }
+            }
+            if (multiple) Checkbox(checked = selected, onCheckedChange = null) else RadioButton(selected = selected, onClick = null)
+        }
+    }
+    if (multiple) {
+        Surface(checked = selected, onCheckedChange = { onClick() }, shape = MaterialTheme.shapes.extraLarge, color = container, modifier = card, content = content)
+    } else {
+        Surface(selected = selected, onClick = onClick, shape = MaterialTheme.shapes.extraLarge, color = container, modifier = card, content = content)
+    }
+}
+
+@Composable
+private fun Tag(text: String) {
+    Surface(shape = CircleShape, color = MaterialTheme.colorScheme.primary, contentColor = MaterialTheme.colorScheme.onPrimary) {
+        Text(text, style = MaterialTheme.typography.labelMedium, maxLines = 1, modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp))
+    }
+}
+
+private val MIN_HEIGHT = 60.dp
+private val ICON_SIZE = 24.dp
+private val CONTENT_GAP = 16.dp

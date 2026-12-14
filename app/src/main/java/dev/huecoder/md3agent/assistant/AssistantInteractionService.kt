@@ -1,1 +1,5 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuYXNzaXN0YW50CgppbXBvcnQgYW5kcm9pZC5zZXJ2aWNlLnZvaWNlLlZvaWNlSW50ZXJhY3Rpb25TZXJ2aWNlCgpjbGFzcyBBc3Npc3RhbnRJbnRlcmFjdGlvblNlcnZpY2UgOiBWb2ljZUludGVyYWN0aW9uU2VydmljZSgpCg==
+package dev.huecoder.md3agent.assistant
+
+import android.service.voice.VoiceInteractionService
+
+class AssistantInteractionService : VoiceInteractionService()

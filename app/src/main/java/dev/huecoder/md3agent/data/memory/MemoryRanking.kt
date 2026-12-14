@@ -1,1 +1,81 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5tZW1vcnkKCmltcG9ydCBqYXZhLm5pby5CeXRlQnVmZmVyCmltcG9ydCBqYXZhLm5pby5CeXRlT3JkZXIKaW1wb3J0IGphdmEudXRpbC5CYXNlNjQKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKCmRhdGEgY2xhc3MgUmFua2VkTWVtb3J5PFQ+KHZhbCBpdGVtOiBULCB2YWwgc2NvcmU6IEZsb2F0KQoKb2JqZWN0IE1lbW9yeVJhbmtpbmcgewogICAgcHJpdmF0ZSBjb25zdCB2YWwgU1RFTV9MRU5HVEggPSA1CiAgICBwcml2YXRlIGNvbnN0IHZhbCBNSU5fVE9LRU5fTEVOR1RIID0gMgogICAgcHJpdmF0ZSBjb25zdCB2YWwgVElUTEVfV0VJR0hUID0gMS41ZgogICAgcHJpdmF0ZSBjb25zdCB2YWwgU0VNQU5USUNfV0VJR0hUID0gMC43ZgogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUlOX1NFTUFOVElDX1NDT1JFID0gMC40NWYKICAgIHByaXZhdGUgdmFsIFNFUEFSQVRPUlMgPSBSZWdleCgiW15cXHB7TH1cXHB7Tn1dKyIpCgogICAgZnVuIHRva2Vucyh0ZXh0OiBTdHJpbmcpOiBMaXN0PFN0cmluZz4gPQogICAgICAgIHRleHQubG93ZXJjYXNlKExvY2FsZS5ST09UKS5zcGxpdChTRVBBUkFUT1JTKS5maWx0ZXIgeyBpdC5sZW5ndGggPj0gTUlOX1RPS0VOX0xFTkdUSCB9CgogICAgZnVuIGxleGljYWwocXVlcnk6IFN0cmluZywgdGl0bGU6IFN0cmluZywgY29udGVudDogU3RyaW5nKTogRmxvYXQgewogICAgICAgIHZhbCB3YW50ZWQgPSB0b2tlbnMocXVlcnkpLmRpc3RpbmN0KCkKICAgICAgICBpZiAod2FudGVkLmlzRW1wdHkoKSkgcmV0dXJuIDBmCiAgICAgICAgdmFsIHRpdGxlVG9rZW5zID0gdG9rZW5zKHRpdGxlKQogICAgICAgIHZhbCBjb250ZW50VG9rZW5zID0gdG9rZW5zKGNvbnRlbnQpCiAgICAgICAgdmFsIGhpdHMgPSB3YW50ZWQuc3VtT2YgeyB0b2tlbiAtPgogICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgIHRpdGxlVG9rZW5zLmFueSB7IG1hdGNoZXModG9rZW4sIGl0KSB9IC0+IFRJVExFX1dFSUdIVC50b0RvdWJsZSgpCiAgICAgICAgICAgICAgICBjb250ZW50VG9rZW5zLmFueSB7IG1hdGNoZXModG9rZW4sIGl0KSB9IC0+IDEuMAogICAgICAgICAgICAgICAgZWxzZSAtPiAwLjAKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gKGhpdHMgLyAod2FudGVkLnNpemUgKiBUSVRMRV9XRUlHSFQpKS50b0Zsb2F0KCkKICAgIH0KCiAgICBmdW4gY29zaW5lKGZpcnN0OiBGbG9hdEFycmF5LCBzZWNvbmQ6IEZsb2F0QXJyYXkpOiBGbG9hdCB7CiAgICAgICAgaWYgKGZpcnN0LnNpemUgIT0gc2Vjb25kLnNpemUpIHJldHVybiAwZgogICAgICAgIHZhciBkb3QgPSAwZgogICAgICAgIGZvciAoaW5kZXggaW4gZmlyc3QuaW5kaWNlcykgZG90ICs9IGZpcnN0W2luZGV4XSAqIHNlY29uZFtpbmRleF0KICAgICAgICByZXR1cm4gZG90CiAgICB9CgogICAgZnVuIDxUPiByYW5rKAogICAgICAgIGl0ZW1zOiBMaXN0PFQ+LAogICAgICAgIGxpbWl0OiBJbnQsCiAgICAgICAgbGV4aWNhbFNjb3JlOiAoVCkgLT4gRmxvYXQsCiAgICAgICAgc2VtYW50aWNTY29yZTogKChUKSAtPiBGbG9hdD8pPyA9IG51bGwsCiAgICApOiBMaXN0PFJhbmtlZE1lbW9yeTxUPj4gPSBpdGVtcwogICAgICAgIC5tYXAgeyBpdGVtIC0+CiAgICAgICAgICAgIHZhbCBsZXhpY2FsID0gbGV4aWNhbFNjb3JlKGl0ZW0pCiAgICAgICAgICAgIHZhbCBzZW1hbnRpYyA9IHNlbWFudGljU2NvcmU/Lmludm9rZShpdGVtKQogICAgICAgICAgICB2YWwgc2NvcmUgPSB3aGVuIHsKICAgICAgICAgICAgICAgIHNlbWFudGljID09IG51bGwgLT4gbGV4aWNhbAogICAgICAgICAgICAgICAgc2VtYW50aWMgPCBNSU5fU0VNQU5USUNfU0NPUkUgJiYgbGV4aWNhbCA9PSAwZiAtPiAwZgogICAgICAgICAgICAgICAgZWxzZSAtPiBTRU1BTlRJQ19XRUlHSFQgKiBzZW1hbnRpYyArICgxZiAtIFNFTUFOVElDX1dFSUdIVCkgKiBsZXhpY2FsCiAgICAgICAgICAgIH0KICAgICAgICAgICAgUmFua2VkTWVtb3J5KGl0ZW0sIHNjb3JlKQogICAgICAgIH0KICAgICAgICAuZmlsdGVyIHsgaXQuc2NvcmUgPiAwZiB9CiAgICAgICAgLnNvcnRlZEJ5RGVzY2VuZGluZyB7IGl0LnNjb3JlIH0KICAgICAgICAudGFrZShsaW1pdCkKCiAgICBwcml2YXRlIGZ1biBtYXRjaGVzKHdhbnRlZDogU3RyaW5nLCBjYW5kaWRhdGU6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIGlmICh3YW50ZWQgPT0gY2FuZGlkYXRlKSByZXR1cm4gdHJ1ZQogICAgICAgIHZhbCBzdGVtID0gd2FudGVkLnRha2UobWluT2YoU1RFTV9MRU5HVEgsIHdhbnRlZC5sZW5ndGggLSAxKSkKICAgICAgICByZXR1cm4gc3RlbS5sZW5ndGggPj0gU1RFTV9MRU5HVEggLSAxICYmIGNhbmRpZGF0ZS5zdGFydHNXaXRoKHN0ZW0pCiAgICB9Cn0KCm9iamVjdCBWZWN0b3JDb2RlYyB7CiAgICBmdW4gZW5jb2RlKHZlY3RvcjogRmxvYXRBcnJheSk6IFN0cmluZyB7CiAgICAgICAgdmFsIGJ1ZmZlciA9IEJ5dGVCdWZmZXIuYWxsb2NhdGUodmVjdG9yLnNpemUgKiBGbG9hdC5TSVpFX0JZVEVTKS5vcmRlcihCeXRlT3JkZXIuTElUVExFX0VORElBTikKICAgICAgICB2ZWN0b3IuZm9yRWFjaChidWZmZXI6OnB1dEZsb2F0KQogICAgICAgIHJldHVybiBCYXNlNjQuZ2V0RW5jb2RlcigpLmVuY29kZVRvU3RyaW5nKGJ1ZmZlci5hcnJheSgpKQogICAgfQoKICAgIGZ1biBkZWNvZGUoZW5jb2RlZDogU3RyaW5nKTogRmxvYXRBcnJheT8gPSBydW5DYXRjaGluZyB7CiAgICAgICAgdmFsIGJ1ZmZlciA9IEJ5dGVCdWZmZXIud3JhcChCYXNlNjQuZ2V0RGVjb2RlcigpLmRlY29kZShlbmNvZGVkKSkub3JkZXIoQnl0ZU9yZGVyLkxJVFRMRV9FTkRJQU4pCiAgICAgICAgRmxvYXRBcnJheShidWZmZXIucmVtYWluaW5nKCkgLyBGbG9hdC5TSVpFX0JZVEVTKSB7IGJ1ZmZlci5nZXRGbG9hdCgpIH0KICAgIH0uZ2V0T3JOdWxsKCkKfQo=
+package dev.huecoder.md3agent.data.memory
+
+import java.nio.ByteBuffer
+import java.nio.ByteOrder
+import java.util.Base64
+import java.util.Locale
+
+data class RankedMemory<T>(val item: T, val score: Float)
+
+object MemoryRanking {
+    private const val STEM_LENGTH = 5
+    private const val MIN_TOKEN_LENGTH = 2
+    private const val TITLE_WEIGHT = 1.5f
+    private const val SEMANTIC_WEIGHT = 0.7f
+    private const val MIN_SEMANTIC_SCORE = 0.45f
+    private val SEPARATORS = Regex("[^\\p{L}\\p{N}]+")
+
+    fun tokens(text: String): List<String> =
+        text.lowercase(Locale.ROOT).split(SEPARATORS).filter { it.length >= MIN_TOKEN_LENGTH }
+
+    fun lexical(query: String, title: String, content: String): Float {
+        val wanted = tokens(query).distinct()
+        if (wanted.isEmpty()) return 0f
+        val titleTokens = tokens(title)
+        val contentTokens = tokens(content)
+        val hits = wanted.sumOf { token ->
+            when {
+                titleTokens.any { matches(token, it) } -> TITLE_WEIGHT.toDouble()
+                contentTokens.any { matches(token, it) } -> 1.0
+                else -> 0.0
+            }
+        }
+        return (hits / (wanted.size * TITLE_WEIGHT)).toFloat()
+    }
+
+    fun cosine(first: FloatArray, second: FloatArray): Float {
+        if (first.size != second.size) return 0f
+        var dot = 0f
+        for (index in first.indices) dot += first[index] * second[index]
+        return dot
+    }
+
+    fun <T> rank(
+        items: List<T>,
+        limit: Int,
+        lexicalScore: (T) -> Float,
+        semanticScore: ((T) -> Float?)? = null,
+    ): List<RankedMemory<T>> = items
+        .map { item ->
+            val lexical = lexicalScore(item)
+            val semantic = semanticScore?.invoke(item)
+            val score = when {
+                semantic == null -> lexical
+                semantic < MIN_SEMANTIC_SCORE && lexical == 0f -> 0f
+                else -> SEMANTIC_WEIGHT * semantic + (1f - SEMANTIC_WEIGHT) * lexical
+            }
+            RankedMemory(item, score)
+        }
+        .filter { it.score > 0f }
+        .sortedByDescending { it.score }
+        .take(limit)
+
+    private fun matches(wanted: String, candidate: String): Boolean {
+        if (wanted == candidate) return true
+        val stem = wanted.take(minOf(STEM_LENGTH, wanted.length - 1))
+        return stem.length >= STEM_LENGTH - 1 && candidate.startsWith(stem)
+    }
+}
+
+object VectorCodec {
+    fun encode(vector: FloatArray): String {
+        val buffer = ByteBuffer.allocate(vector.size * Float.SIZE_BYTES).order(ByteOrder.LITTLE_ENDIAN)
+        vector.forEach(buffer::putFloat)
+        return Base64.getEncoder().encodeToString(buffer.array())
+    }
+
+    fun decode(encoded: String): FloatArray? = runCatching {
+        val buffer = ByteBuffer.wrap(Base64.getDecoder().decode(encoded)).order(ByteOrder.LITTLE_ENDIAN)
+        FloatArray(buffer.remaining() / Float.SIZE_BYTES) { buffer.getFloat() }
+    }.getOrNull()
+}

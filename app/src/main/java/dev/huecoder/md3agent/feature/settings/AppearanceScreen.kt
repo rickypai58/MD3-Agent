@@ -1,1 +1,118 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LmNvbXBvc2UuTG9jYWxBY3Rpdml0eQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5jb21wb3NlLmNvbGxlY3RBc1N0YXRlV2l0aExpZmVjeWNsZQppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5NYXRlcmlhbFN5bWJvbHMKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5Td2lwZV9sZWZ0CmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuU3dpcGVfcmlnaHQKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5UcmFuc2xhdGUKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5UdW5lCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuVmlicmF0aW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuSW50ZXJmYWNlU2V0dGluZ3MKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLkRyb3Bkb3duT3B0aW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5TZWN0aW9uSGVhZGVyCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5TZXR0aW5nc1NjYWZmb2xkCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5hcHBWaWV3TW9kZWwKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5oYXB0aWNzLnJlbWVtYmVySGFwdGljcwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmxvY2FsZS5BcHBMYW5ndWFnZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmxvY2FsZS5BcHBMb2NhbGUKaW1wb3J0IGtvdGxpbi5tYXRoLnJvdW5kVG9JbnQKCkBDb21wb3NhYmxlCmZ1biBBcHBlYXJhbmNlU2NyZWVuKG9uQmFjazogKCkgLT4gVW5pdCkgewogICAgdmFsIHZpZXdNb2RlbCA9IGFwcFZpZXdNb2RlbCB7IFNldHRpbmdzVmlld01vZGVsKGl0LnNldHRpbmdzKSB9CiAgICB2YWwgc2V0dGluZ3MgYnkgdmlld01vZGVsLnNldHRpbmdzLmNvbGxlY3RBc1N0YXRlV2l0aExpZmVjeWNsZSgpCiAgICB2YWwgaGFwdGljcyA9IHJlbWVtYmVySGFwdGljcygpCiAgICB2YWwgc3dpcGVzID0gc3dpcGVPcHRpb25zKCkKICAgIHZhbCBjb250ZXh0ID0gTG9jYWxDb250ZXh0LmN1cnJlbnQKICAgIHZhbCBhY3Rpdml0eSA9IExvY2FsQWN0aXZpdHkuY3VycmVudAogICAgdmFsIGF1dG9MYWJlbCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmFwcGVhcmFuY2VfbGFuZ3VhZ2VfYXV0bykKICAgIHZhbCBsYW5ndWFnZXMgPSByZW1lbWJlcihhdXRvTGFiZWwpIHsKICAgICAgICBsaXN0T2YoRHJvcGRvd25PcHRpb248QXBwTGFuZ3VhZ2U/PihudWxsLCBhdXRvTGFiZWwpKSArIEFwcExhbmd1YWdlLmVudHJpZXMubWFwIHsgRHJvcGRvd25PcHRpb248QXBwTGFuZ3VhZ2U/PihpdCwgaXQubmF0aXZlTmFtZSkgfQogICAgfQoKICAgIFNldHRpbmdzU2NhZmZvbGQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2V0dGluZ3NfYXBwZWFyYW5jZSksIG9uQmFjaykgeyBwYWRkaW5nIC0+CiAgICAgICAgdmFsIGN1cnJlbnQgPSBzZXR0aW5ncyA/OiByZXR1cm5AU2V0dGluZ3NTY2FmZm9sZAogICAgICAgIENvbHVtbihNb2RpZmllci5zZXR0aW5nc1BhZ2UocGFkZGluZykpIHsKICAgICAgICAgICAgU2VjdGlvbkhlYWRlcihzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5hcHBlYXJhbmNlX3NlY3Rpb25fbGFuZ3VhZ2UpLCB0b3BQYWRkaW5nID0gOC5kcCkKICAgICAgICAgICAgQ2FyZEdyb3VwIHsKICAgICAgICAgICAgICAgIGNhcmQgeyBzaGFwZSAtPgogICAgICAgICAgICAgICAgICAgIE1lbnVDYXJkKAogICAgICAgICAgICAgICAgICAgICAgICBpY29uID0gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuVHJhbnNsYXRlLAogICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmFwcGVhcmFuY2VfbGFuZ3VhZ2UpLAogICAgICAgICAgICAgICAgICAgICAgICBvcHRpb25zID0gbGFuZ3VhZ2VzLAogICAgICAgICAgICAgICAgICAgICAgICBzZWxlY3RlZCA9IEFwcExvY2FsZS5jdXJyZW50KGNvbnRleHQpLnRha2VVbmxlc3MgeyBBcHBMb2NhbGUuaXNBdXRvKGNvbnRleHQpIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIG9uU2VsZWN0ID0geyBsYW5ndWFnZSAtPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgYWN0aXZpdHk/LmxldCB7IGlmIChsYW5ndWFnZSA9PSBudWxsKSBBcHBMb2NhbGUudXNlU3lzdGVtKGl0KSBlbHNlIEFwcExvY2FsZS5jaG9vc2UoaXQsIGxhbmd1YWdlKSB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIHNoYXBlID0gc2hhcGUsCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBTZWN0aW9uSGVhZGVyKHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmFwcGVhcmFuY2Vfc2VjdGlvbl9jaGF0X2xpc3QpKQogICAgICAgICAgICBDYXJkR3JvdXAgewogICAgICAgICAgICAgICAgY2FyZCB7IHNoYXBlIC0+CiAgICAgICAgICAgICAgICAgICAgTWVudUNhcmQoCiAgICAgICAgICAgICAgICAgICAgICAgIGljb24gPSBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5Td2lwZV9yaWdodCwKICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5hcHBlYXJhbmNlX3N3aXBlX3JpZ2h0KSwKICAgICAgICAgICAgICAgICAgICAgICAgb3B0aW9ucyA9IHN3aXBlcywKICAgICAgICAgICAgICAgICAgICAgICAgc2VsZWN0ZWQgPSBjdXJyZW50LnVpLnN3aXBlUmlnaHQsCiAgICAgICAgICAgICAgICAgICAgICAgIG9uU2VsZWN0ID0geyBhY3Rpb24gLT4gdmlld01vZGVsLnVwZGF0ZUludGVyZmFjZSB7IGl0LmNvcHkoc3dpcGVSaWdodCA9IGFjdGlvbikgfSB9LAogICAgICAgICAgICAgICAgICAgICAgICBzaGFwZSA9IHNoYXBlLAogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGNhcmQgeyBzaGFwZSAtPgogICAgICAgICAgICAgICAgICAgIE1lbnVDYXJkKAogICAgICAgICAgICAgICAgICAgICAgICBpY29uID0gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuU3dpcGVfbGVmdCwKICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5hcHBlYXJhbmNlX3N3aXBlX2xlZnQpLAogICAgICAgICAgICAgICAgICAgICAgICBvcHRpb25zID0gc3dpcGVzLAogICAgICAgICAgICAgICAgICAgICAgICBzZWxlY3RlZCA9IGN1cnJlbnQudWkuc3dpcGVMZWZ0LAogICAgICAgICAgICAgICAgICAgICAgICBvblNlbGVjdCA9IHsgYWN0aW9uIC0+IHZpZXdNb2RlbC51cGRhdGVJbnRlcmZhY2UgeyBpdC5jb3B5KHN3aXBlTGVmdCA9IGFjdGlvbikgfSB9LAogICAgICAgICAgICAgICAgICAgICAgICBzaGFwZSA9IHNoYXBlLAogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgU2VjdGlvbkhlYWRlcihzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5hcHBlYXJhbmNlX3NlY3Rpb25fZmVlZGJhY2spKQogICAgICAgICAgICBDYXJkR3JvdXAgewogICAgICAgICAgICAgICAgY2FyZCB7IHNoYXBlIC0+CiAgICAgICAgICAgICAgICAgICAgU3dpdGNoQ2FyZCgKICAgICAgICAgICAgICAgICAgICAgICAgaWNvbiA9IE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLlZpYnJhdGlvbiwKICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5hcHBlYXJhbmNlX2hhcHRpY3MpLAogICAgICAgICAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYXBwZWFyYW5jZV9oYXB0aWNzX3N1bW1hcnkpLAogICAgICAgICAgICAgICAgICAgICAgICBjaGVja2VkID0gY3VycmVudC51aS5oYXB0aWNzLAogICAgICAgICAgICAgICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSB7IHZhbHVlIC0+IHZpZXdNb2RlbC51cGRhdGVJbnRlcmZhY2UgeyBpdC5jb3B5KGhhcHRpY3MgPSB2YWx1ZSkgfSB9LAogICAgICAgICAgICAgICAgICAgICAgICBzaGFwZSA9IHNoYXBlLAogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGNhcmQgeyBzaGFwZSAtPgogICAgICAgICAgICAgICAgICAgIFNsaWRlckNhcmQoCiAgICAgICAgICAgICAgICAgICAgICAgIGljb24gPSBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5UdW5lLAogICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmFwcGVhcmFuY2VfaGFwdGljX3N0cmVuZ3RoKSwKICAgICAgICAgICAgICAgICAgICAgICAgdmFsdWUgPSBjdXJyZW50LnVpLmhhcHRpY1N0cmVuZ3RoLAogICAgICAgICAgICAgICAgICAgICAgICByYW5nZSA9IEludGVyZmFjZVNldHRpbmdzLk1JTl9IQVBUSUNfU1RSRU5HVEguLjFmLAogICAgICAgICAgICAgICAgICAgICAgICBzdGVwcyA9IEhBUFRJQ19TVEVQUywKICAgICAgICAgICAgICAgICAgICAgICAgZW5hYmxlZCA9IGN1cnJlbnQudWkuaGFwdGljcywKICAgICAgICAgICAgICAgICAgICAgICAgdmFsdWVMYWJlbCA9IHsgc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYXBwZWFyYW5jZV9oYXB0aWNfc3RyZW5ndGhfdmFsdWUsIChpdCAqIFBFUkNFTlQpLnJvdW5kVG9JbnQoKSkgfSwKICAgICAgICAgICAgICAgICAgICAgICAgb25EcmFnID0geyBsZXZlbCAtPiBoYXB0aWNzLnByZXZpZXcobGV2ZWwpIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ29tbWl0ID0geyB2YWx1ZSAtPiB2aWV3TW9kZWwudXBkYXRlSW50ZXJmYWNlIHsgaXQuY29weShoYXB0aWNTdHJlbmd0aCA9IHZhbHVlKSB9IH0sCiAgICAgICAgICAgICAgICAgICAgICAgIHNoYXBlID0gc2hhcGUsCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cgpwcml2YXRlIGNvbnN0IHZhbCBQRVJDRU5UID0gMTAwCnByaXZhdGUgY29uc3QgdmFsIEhBUFRJQ19TVEVQUyA9IDcK
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.activity.compose.LocalActivity
+import androidx.compose.foundation.layout.Column
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Swipe_left
+import com.composables.icons.materialsymbols.rounded.Swipe_right
+import com.composables.icons.materialsymbols.rounded.Translate
+import com.composables.icons.materialsymbols.rounded.Tune
+import com.composables.icons.materialsymbols.rounded.Vibration
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.settings.InterfaceSettings
+import dev.huecoder.md3agent.ui.components.DropdownOption
+import dev.huecoder.md3agent.ui.components.SectionHeader
+import dev.huecoder.md3agent.ui.components.SettingsScaffold
+import dev.huecoder.md3agent.ui.components.appViewModel
+import dev.huecoder.md3agent.ui.haptics.rememberHaptics
+import dev.huecoder.md3agent.ui.locale.AppLanguage
+import dev.huecoder.md3agent.ui.locale.AppLocale
+import kotlin.math.roundToInt
+
+@Composable
+fun AppearanceScreen(onBack: () -> Unit) {
+    val viewModel = appViewModel { SettingsViewModel(it.settings) }
+    val settings by viewModel.settings.collectAsStateWithLifecycle()
+    val haptics = rememberHaptics()
+    val swipes = swipeOptions()
+    val context = LocalContext.current
+    val activity = LocalActivity.current
+    val autoLabel = stringResource(R.string.appearance_language_auto)
+    val languages = remember(autoLabel) {
+        listOf(DropdownOption<AppLanguage?>(null, autoLabel)) + AppLanguage.entries.map { DropdownOption<AppLanguage?>(it, it.nativeName) }
+    }
+
+    SettingsScaffold(stringResource(R.string.settings_appearance), onBack) { padding ->
+        val current = settings ?: return@SettingsScaffold
+        Column(Modifier.settingsPage(padding)) {
+            SectionHeader(stringResource(R.string.appearance_section_language), topPadding = 8.dp)
+            CardGroup {
+                card { shape ->
+                    MenuCard(
+                        icon = MaterialSymbols.Rounded.Translate,
+                        title = stringResource(R.string.appearance_language),
+                        options = languages,
+                        selected = AppLocale.current(context).takeUnless { AppLocale.isAuto(context) },
+                        onSelect = { language ->
+                            activity?.let { if (language == null) AppLocale.useSystem(it) else AppLocale.choose(it, language) }
+                        },
+                        shape = shape,
+                    )
+                }
+            }
+
+            SectionHeader(stringResource(R.string.appearance_section_chat_list))
+            CardGroup {
+                card { shape ->
+                    MenuCard(
+                        icon = MaterialSymbols.Rounded.Swipe_right,
+                        title = stringResource(R.string.appearance_swipe_right),
+                        options = swipes,
+                        selected = current.ui.swipeRight,
+                        onSelect = { action -> viewModel.updateInterface { it.copy(swipeRight = action) } },
+                        shape = shape,
+                    )
+                }
+                card { shape ->
+                    MenuCard(
+                        icon = MaterialSymbols.Rounded.Swipe_left,
+                        title = stringResource(R.string.appearance_swipe_left),
+                        options = swipes,
+                        selected = current.ui.swipeLeft,
+                        onSelect = { action -> viewModel.updateInterface { it.copy(swipeLeft = action) } },
+                        shape = shape,
+                    )
+                }
+            }
+
+            SectionHeader(stringResource(R.string.appearance_section_feedback))
+            CardGroup {
+                card { shape ->
+                    SwitchCard(
+                        icon = MaterialSymbols.Rounded.Vibration,
+                        title = stringResource(R.string.appearance_haptics),
+                        summary = stringResource(R.string.appearance_haptics_summary),
+                        checked = current.ui.haptics,
+                        onCheckedChange = { value -> viewModel.updateInterface { it.copy(haptics = value) } },
+                        shape = shape,
+                    )
+                }
+                card { shape ->
+                    SliderCard(
+                        icon = MaterialSymbols.Rounded.Tune,
+                        title = stringResource(R.string.appearance_haptic_strength),
+                        value = current.ui.hapticStrength,
+                        range = InterfaceSettings.MIN_HAPTIC_STRENGTH..1f,
+                        steps = HAPTIC_STEPS,
+                        enabled = current.ui.haptics,
+                        valueLabel = { stringResource(R.string.appearance_haptic_strength_value, (it * PERCENT).roundToInt()) },
+                        onDrag = { level -> haptics.preview(level) },
+                        onCommit = { value -> viewModel.updateInterface { it.copy(hapticStrength = value) } },
+                        shape = shape,
+                    )
+                }
+            }
+        }
+    }
+}
+
+private const val PERCENT = 100
+private const val HAPTIC_STEPS = 7

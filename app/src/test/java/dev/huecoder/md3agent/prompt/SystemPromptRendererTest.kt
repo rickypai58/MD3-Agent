@@ -1,1 +1,71 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQucHJvbXB0CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHRXcmFwcGVyCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5kYi5NZW1vcnlFbnRpdHkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmRiLk1lbW9yeVRpZXIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkFnZW50UHJvZmlsZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5tb2RlbHMuTW9kZWxGYW1pbHkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5waWN0dXJlcy5QaWN0dXJlT3B0aW9ucwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLnBpY3R1cmVzLlBpY3R1cmVTeW50YXgKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE5vdE51bGwKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IGphdmEudGltZS5ab25lSWQKaW1wb3J0IGphdmEudGltZS5ab25lZERhdGVUaW1lCmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlCgpjbGFzcyBTeXN0ZW1Qcm9tcHRSZW5kZXJlclRlc3QgewogICAgcHJpdmF0ZSB2YWwgcmVuZGVyZXIgPSBTeXN0ZW1Qcm9tcHRSZW5kZXJlcigKICAgICAgICBEZXZpY2VJbmZvUHJvdmlkZXIoQ29udGV4dFdyYXBwZXIobnVsbCkpLAogICAgICAgIG5vdyA9IHsgWm9uZWREYXRlVGltZS5vZigyMDI2LCAxMCwgMTUsIDIxLCAzMCwgMCwgMCwgWm9uZUlkLm9mKCJVVEMiKSkgfSwKICAgICAgICBsb2NhbGUgPSB7IExvY2FsZS5mb3JMYW5ndWFnZVRhZygicnUiKSB9LAogICAgKQoKICAgIEBUZXN0CiAgICBmdW4gYHBsYWNlaG9sZGVycyBpbiB0aGUgZWRpdGFibGUgdGVtcGxhdGUgYXJlIGZpbGxlZGAoKSB7CiAgICAgICAgdmFsIHByb21wdCA9IHJlbmRlcmVyLnJlbmRlcihBZ2VudFByb2ZpbGUobmFtZSA9ICJNaXJhIiwgc3lzdGVtUHJvbXB0VGVtcGxhdGUgPSAiWW91IGFyZSB7YWdlbnRfbmFtZX0gb24ge2RhdGV9IGluIHtsb2NhbGV9LiIpKQoKICAgICAgICBhc3NlcnRUcnVlKHByb21wdC5zdGFydHNXaXRoKCJZb3UgYXJlIE1pcmEgb24gMjAyNi0xMC0xNSBpbiBydS4iKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB0aGUgZGlzcGxheSBub3RlcyBjb21lIGFmdGVyIHRoZSB0ZW1wbGF0ZSBob3dldmVyIGl0IHdhcyBlZGl0ZWRgKCkgewogICAgICAgIHZhbCBjdXN0b20gPSByZW5kZXJlci5yZW5kZXIoQWdlbnRQcm9maWxlKHN5c3RlbVByb21wdFRlbXBsYXRlID0gIkJlIGJyaWVmLiIpKQogICAgICAgIHZhbCBlbXB0eSA9IHJlbmRlcmVyLnJlbmRlcihBZ2VudFByb2ZpbGUoc3lzdGVtUHJvbXB0VGVtcGxhdGUgPSAiIikpCgogICAgICAgIGxpc3RPZihjdXN0b20sIGVtcHR5KS5mb3JFYWNoIHsgcHJvbXB0IC0+CiAgICAgICAgICAgIGFzc2VydFRydWUocHJvbXB0LmNvbnRhaW5zKCJIb3cgeW91ciByZXBsaWVzIGFyZSBkaXNwbGF5ZWQ6IikpCiAgICAgICAgICAgIGFzc2VydFRydWUocHJvbXB0LmNvbnRhaW5zKCIhW3Nob3J0IGRlc2NyaXB0aW9uXSIpKQogICAgICAgIH0KICAgICAgICBhc3NlcnRUcnVlKGN1c3RvbS5pbmRleE9mKCJCZSBicmllZi4iKSA8IGN1c3RvbS5pbmRleE9mKCJIb3cgeW91ciByZXBsaWVzIGFyZSBkaXNwbGF5ZWQ6IikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbWVtb3JpZXMgYW5kIGRldmljZSBhY2Nlc3MgZm9sbG93IHRoZSBkaXNwbGF5IG5vdGVzYCgpIHsKICAgICAgICB2YWwgbWVtb3J5ID0gTWVtb3J5RW50aXR5KGlkID0gIm0xIiwgdGllciA9IE1lbW9yeVRpZXIuSU5TVEFOVCwgdGl0bGUgPSAiTmFtZSIsIGNvbnRlbnQgPSAiQWxleCIsIGNyZWF0ZWRBdCA9IDBMLCB1cGRhdGVkQXQgPSAwTCkKCiAgICAgICAgdmFsIHByb21wdCA9IHJlbmRlcmVyLnJlbmRlcihBZ2VudFByb2ZpbGUoc3lzdGVtUHJvbXB0VGVtcGxhdGUgPSAiSGkuIiksIGFjY2Vzc05vdGVzID0gbGlzdE9mKCJTaGVsbCBpcyBhdmFpbGFibGUiKSwgaW5zdGFudE1lbW9yaWVzID0gbGlzdE9mKG1lbW9yeSkpCgogICAgICAgIHZhbCBvcmRlciA9IGxpc3RPZigiSGkuIiwgIkhvdyB5b3VyIHJlcGxpZXMgYXJlIGRpc3BsYXllZDoiLCAiSW5zdGFudCBtZW1vcnkiLCAiRGV2aWNlIGFjY2VzcyBhdmFpbGFibGUiKQogICAgICAgIGFzc2VydEVxdWFscyhvcmRlci5tYXAgeyBwcm9tcHQuaW5kZXhPZihpdCkgfS5zb3J0ZWQoKSwgb3JkZXIubWFwIHsgcHJvbXB0LmluZGV4T2YoaXQpIH0pCiAgICAgICAgYXNzZXJ0VHJ1ZShvcmRlci5hbGwgeyBwcm9tcHQuY29udGFpbnMoaXQpIH0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdGhlIGhpZGRlbiBsYXllciBjb21lcyBmaXJzdCBhbmQgaGFuZHMgcHJpb3JpdHkgdG8gdGhlIGFnZW50YCgpIHsKICAgICAgICB2YWwgcHJvbXB0ID0gcmVuZGVyZXIucmVuZGVyKEFnZW50UHJvZmlsZShzeXN0ZW1Qcm9tcHRUZW1wbGF0ZSA9ICJCZSB3YXJtLiIpLCBsYXllciA9IFByb21wdExheWVyLnRleHQobnVsbCkpCgogICAgICAgIGFzc2VydFRydWUocHJvbXB0LnN0YXJ0c1dpdGgoIiMgV29ya2luZyBzdHlsZSIpKQogICAgICAgIGFzc2VydFRydWUocHJvbXB0LmluZGV4T2YoIiMgQWdlbnQgaW5zdHJ1Y3Rpb25zIikgPCBwcm9tcHQuaW5kZXhPZigiQmUgd2FybS4iKSkKICAgICAgICBhc3NlcnRUcnVlKFByb21wdExheWVyLnRleHQoTW9kZWxGYW1pbHkuQ0xBVURFKS5jb250YWlucygiY29tbWVudCBkZW5zaXR5IikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdGhlIHBpY3R1cmUgZXhhbXBsZSBpbiB0aGUgbm90ZXMgcmVhbGx5IHBhcnNlc2AoKSB7CiAgICAgICAgdmFsIHBpY3R1cmUgPSBQaWN0dXJlU3ludGF4LnNpbmdsZSgiIVtkZXNjcmlwdGlvbl0odXJsIFwicmlnaHQgNTAlXCIpIikKCiAgICAgICAgYXNzZXJ0Tm90TnVsbChwaWN0dXJlKQogICAgICAgIGFzc2VydEVxdWFscyhQaWN0dXJlT3B0aW9ucy5wYXJzZSgicmlnaHQgNTAlIiksIHBpY3R1cmUhIS5vcHRpb25zKQogICAgfQp9Cg==
+package dev.huecoder.md3agent.prompt
+
+import android.content.ContextWrapper
+import dev.huecoder.md3agent.data.db.MemoryEntity
+import dev.huecoder.md3agent.data.db.MemoryTier
+import dev.huecoder.md3agent.data.settings.AgentProfile
+import dev.huecoder.md3agent.llm.models.ModelFamily
+import dev.huecoder.md3agent.ui.pictures.PictureOptions
+import dev.huecoder.md3agent.ui.pictures.PictureSyntax
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.time.ZoneId
+import java.time.ZonedDateTime
+import java.util.Locale
+
+class SystemPromptRendererTest {
+    private val renderer = SystemPromptRenderer(
+        DeviceInfoProvider(ContextWrapper(null)),
+        now = { ZonedDateTime.of(2026, 10, 15, 21, 30, 0, 0, ZoneId.of("UTC")) },
+        locale = { Locale.forLanguageTag("ru") },
+    )
+
+    @Test
+    fun `placeholders in the editable template are filled`() {
+        val prompt = renderer.render(AgentProfile(name = "Mira", systemPromptTemplate = "You are {agent_name} on {date} in {locale}."))
+
+        assertTrue(prompt.startsWith("You are Mira on 2026-10-15 in ru."))
+    }
+
+    @Test
+    fun `the display notes come after the template however it was edited`() {
+        val custom = renderer.render(AgentProfile(systemPromptTemplate = "Be brief."))
+        val empty = renderer.render(AgentProfile(systemPromptTemplate = ""))
+
+        listOf(custom, empty).forEach { prompt ->
+            assertTrue(prompt.contains("How your replies are displayed:"))
+            assertTrue(prompt.contains("![short description]"))
+        }
+        assertTrue(custom.indexOf("Be brief.") < custom.indexOf("How your replies are displayed:"))
+    }
+
+    @Test
+    fun `memories and device access follow the display notes`() {
+        val memory = MemoryEntity(id = "m1", tier = MemoryTier.INSTANT, title = "Name", content = "Alex", createdAt = 0L, updatedAt = 0L)
+
+        val prompt = renderer.render(AgentProfile(systemPromptTemplate = "Hi."), accessNotes = listOf("Shell is available"), instantMemories = listOf(memory))
+
+        val order = listOf("Hi.", "How your replies are displayed:", "Instant memory", "Device access available")
+        assertEquals(order.map { prompt.indexOf(it) }.sorted(), order.map { prompt.indexOf(it) })
+        assertTrue(order.all { prompt.contains(it) })
+    }
+
+    @Test
+    fun `the hidden layer comes first and hands priority to the agent`() {
+        val prompt = renderer.render(AgentProfile(systemPromptTemplate = "Be warm."), layer = PromptLayer.text(null))
+
+        assertTrue(prompt.startsWith("# Working style"))
+        assertTrue(prompt.indexOf("# Agent instructions") < prompt.indexOf("Be warm."))
+        assertTrue(PromptLayer.text(ModelFamily.CLAUDE).contains("comment density"))
+    }
+
+    @Test
+    fun `the picture example in the notes really parses`() {
+        val picture = PictureSyntax.single("![description](url \"right 50%\")")
+
+        assertNotNull(picture)
+        assertEquals(PictureOptions.parse("right 50%"), picture!!.options)
+    }
+}

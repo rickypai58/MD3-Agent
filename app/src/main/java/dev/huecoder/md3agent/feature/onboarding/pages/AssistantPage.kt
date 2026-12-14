@@ -1,1 +1,53 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nLnBhZ2VzCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxDb250ZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdSZXNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuTGlmZWN5Y2xlCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuY29tcG9zZS5MaWZlY3ljbGVFdmVudEVmZmVjdAppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5NYXRlcmlhbFN5bWJvbHMKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZGZpbGxlZC5DaGVja19jaXJjbGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5SCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuYXNzaXN0YW50LkFzc2lzdGFudFJvbGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLm9uYm9hcmRpbmcuUGFnZVNjYWZmb2xkCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nLnJldmVhbAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUub25ib2FyZGluZy5zaW1zLlNjcmVlblNjZW5lCgpAQ29tcG9zYWJsZQpmdW4gQXNzaXN0YW50UGFnZSgpIHsKICAgIHZhbCBjb250ZXh0ID0gTG9jYWxDb250ZXh0LmN1cnJlbnQKICAgIHZhciBoZWxkIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoQXNzaXN0YW50Um9sZS5pc0hlbGQoY29udGV4dCkpIH0KICAgIExpZmVjeWNsZUV2ZW50RWZmZWN0KExpZmVjeWNsZS5FdmVudC5PTl9SRVNVTUUpIHsgaGVsZCA9IEFzc2lzdGFudFJvbGUuaXNIZWxkKGNvbnRleHQpIH0KCiAgICBQYWdlU2NhZmZvbGQoCiAgICAgICAgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5vbmJvYXJkaW5nX2Fzc2lzdGFudF90aXRsZSksCiAgICAgICAgYm9keSA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLm9uYm9hcmRpbmdfYXNzaXN0YW50X2JvZHkpLAogICAgKSB7CiAgICAgICAgU2NyZWVuU2NlbmUoTW9kaWZpZXIucmV2ZWFsKDIpKQogICAgICAgIGlmIChoZWxkKSB7CiAgICAgICAgICAgIFJvdyhob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSgxMC5kcCksIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHksIG1vZGlmaWVyID0gTW9kaWZpZXIucmV2ZWFsKDMpKSB7CiAgICAgICAgICAgICAgICBJY29uKE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkRmlsbGVkLkNoZWNrX2NpcmNsZSwgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCwgdGludCA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSwgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDIyLmRwKSkKICAgICAgICAgICAgICAgIFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcub25ib2FyZGluZ19hc3Npc3RhbnRfcmVhZHkpLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZU1lZGl1bSkKICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIEJ1dHRvbihvbkNsaWNrID0geyBBc3Npc3RhbnRSb2xlLm9wZW5TeXN0ZW1QaWNrZXIoY29udGV4dCkgfSwgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKS5yZXZlYWwoMykpIHsKICAgICAgICAgICAgICAgIFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcub25ib2FyZGluZ19hc3Npc3RhbnRfY2hvb3NlKSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.onboarding.pages
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.size
+import androidx.compose.material3.Button
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LifecycleEventEffect
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.roundedfilled.Check_circle
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.assistant.AssistantRole
+import dev.huecoder.md3agent.feature.onboarding.PageScaffold
+import dev.huecoder.md3agent.feature.onboarding.reveal
+import dev.huecoder.md3agent.feature.onboarding.sims.ScreenScene
+
+@Composable
+fun AssistantPage() {
+    val context = LocalContext.current
+    var held by remember { mutableStateOf(AssistantRole.isHeld(context)) }
+    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { held = AssistantRole.isHeld(context) }
+
+    PageScaffold(
+        title = stringResource(R.string.onboarding_assistant_title),
+        body = stringResource(R.string.onboarding_assistant_body),
+    ) {
+        ScreenScene(Modifier.reveal(2))
+        if (held) {
+            Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically, modifier = Modifier.reveal(3)) {
+                Icon(MaterialSymbols.RoundedFilled.Check_circle, contentDescription = null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(22.dp))
+                Text(stringResource(R.string.onboarding_assistant_ready), style = MaterialTheme.typography.titleMedium)
+            }
+        } else {
+            Button(onClick = { AssistantRole.openSystemPicker(context) }, modifier = Modifier.fillMaxWidth().reveal(3)) {
+                Text(stringResource(R.string.onboarding_assistant_choose))
+            }
+        }
+    }
+}

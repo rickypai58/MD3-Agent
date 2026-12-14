@@ -1,1 +1,138 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuQXBpRm9ybWF0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5DaGF0R3B0QXV0aAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuTmV0d29ya1NldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Qcm92aWRlclByb2ZpbGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0ubW9kZWxzLlJlYXNvbmluZ0VmZm9ydAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50Lm5ldC5IdHRwQ2xpZW50UHJvdmlkZXIKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZsb3dPZgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cudG9MaXN0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMudGVzdC5UZXN0U2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy50ZXN0LnJ1blRlc3QKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb24KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLmpzb25BcnJheQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uanNvbk9iamVjdAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uanNvblByaW1pdGl2ZQppbXBvcnQgbW9ja3dlYnNlcnZlcjMuTW9ja1Jlc3BvbnNlCmltcG9ydCBtb2Nrd2Vic2VydmVyMy5Nb2NrV2ViU2VydmVyCmltcG9ydCBvcmcuanVuaXQuQWZ0ZXIKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE51bGwKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LkJlZm9yZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIE9wZW5BaVJlc3BvbnNlc0Zvcm1hdFRlc3QgewogICAgcHJpdmF0ZSB2YWwgc2VydmVyID0gTW9ja1dlYlNlcnZlcigpCiAgICBwcml2YXRlIGxhdGVpbml0IHZhciBjbGllbnQ6IENoYXRDb21wbGV0aW9uQ2xpZW50CgogICAgQEJlZm9yZQogICAgZnVuIHNldFVwKCkgewogICAgICAgIHNlcnZlci5zdGFydCgpCiAgICAgICAgY2xpZW50ID0gQ2hhdENvbXBsZXRpb25DbGllbnQoSHR0cENsaWVudFByb3ZpZGVyKGZsb3dPZihOZXR3b3JrU2V0dGluZ3MoKSksIFRlc3RTY29wZSgpKSkKICAgIH0KCiAgICBAQWZ0ZXIKICAgIGZ1biB0ZWFyRG93bigpID0gc2VydmVyLmNsb3NlKCkKCiAgICBwcml2YXRlIGZ1biBwcm92aWRlcihhdXRoOiBDaGF0R3B0QXV0aD8gPSBudWxsKSA9IFByb3ZpZGVyUHJvZmlsZSgKICAgICAgICBpZCA9ICJwIiwKICAgICAgICBuYW1lID0gIlRlc3QiLAogICAgICAgIGJhc2VVcmwgPSBzZXJ2ZXIudXJsKCIvdjEiKS50b1N0cmluZygpLAogICAgICAgIGFwaUtleSA9ICJrZXktMSIsCiAgICAgICAgZm9ybWF0ID0gQXBpRm9ybWF0Lk9QRU5BSV9SRVNQT05TRVMsCiAgICAgICAgY2hhdEdwdEF1dGggPSBhdXRoLAogICAgKQoKICAgIHByaXZhdGUgZnVuIHNzZSh2YXJhcmcgZXZlbnRzOiBTdHJpbmcpID0gTW9ja1Jlc3BvbnNlLkJ1aWxkZXIoKQogICAgICAgIC5hZGRIZWFkZXIoIkNvbnRlbnQtVHlwZSIsICJ0ZXh0L2V2ZW50LXN0cmVhbSIpCiAgICAgICAgLmJvZHkoZXZlbnRzLmpvaW5Ub1N0cmluZygiIikgeyAiZGF0YTogJGl0XG5cbiIgfSkKICAgICAgICAuYnVpbGQoKQoKICAgIHByaXZhdGUgdmFsIHRvb2wgPSBUb29sU3BlYygicmVhZF9zY3JlZW4iLCAi0KfQuNGC0LDQtdGCINGN0LrRgNCw0L0iLCBKc29uLnBhcnNlVG9Kc29uRWxlbWVudCgiIiJ7InR5cGUiOiJvYmplY3QiLCJwcm9wZXJ0aWVzIjp7fX0iIiIpLmpzb25PYmplY3QpCgogICAgcHJpdmF0ZSB2YWwgaGlzdG9yeSA9IGxpc3RPZigKICAgICAgICBDaGF0VHVybihDaGF0VHVybi5Sb2xlLlNZU1RFTSwgInN5cyIpLAogICAgICAgIENoYXRUdXJuKENoYXRUdXJuLlJvbGUuVVNFUiwgItGH0YLQviDRgtGD0YI/IiwgaW1hZ2VVcmxzID0gbGlzdE9mKCJkYXRhOmltYWdlL2pwZWc7YmFzZTY0LEFBQSIpKSwKICAgICAgICBDaGF0VHVybihDaGF0VHVybi5Sb2xlLkFTU0lTVEFOVCwgItGB0LzQvtGC0YDRjiIsIHRvb2xDYWxscyA9IGxpc3RPZihUb29sQ2FsbCgiYzEiLCAicmVhZF9zY3JlZW4iLCAiIiJ7ImZ1bGwiOnRydWV9IiIiKSkpLAogICAgICAgIENoYXRUdXJuKENoYXRUdXJuLlJvbGUuVE9PTCwgItGC0LXQutGB0YIg0Y3QutGA0LDQvdCwIiwgdG9vbENhbGxJZCA9ICJjMSIpLAogICAgKQoKICAgIEBUZXN0CiAgICBmdW4gYHJlcXVlc3QgZ29lcyB0byByZXNwb25zZXMgd2l0aCB0eXBlZCBpbnB1dCBpdGVtcyBhbmQgc3RhdGVsZXNzIGZsYWdzYCgpID0gcnVuVGVzdCB7CiAgICAgICAgc2VydmVyLmVucXVldWUoc3NlKCIiInsidHlwZSI6InJlc3BvbnNlLmNvbXBsZXRlZCIsInJlc3BvbnNlIjp7fX0iIiIpKQoKICAgICAgICBjbGllbnQuc3RyZWFtKHByb3ZpZGVyKCksICJncHQteCIsIGhpc3RvcnksIGxpc3RPZih0b29sKSwgQ29tcGxldGlvbk9wdGlvbnMocmVhc29uaW5nRWZmb3J0ID0gUmVhc29uaW5nRWZmb3J0Lk1FRElVTSkpLnRvTGlzdCgpCgogICAgICAgIHZhbCByZXF1ZXN0ID0gc2VydmVyLnRha2VSZXF1ZXN0KCkKICAgICAgICB2YWwgYm9keSA9IEpzb24ucGFyc2VUb0pzb25FbGVtZW50KHJlcXVlc3QuYm9keSEhLnV0ZjgoKSkuanNvbk9iamVjdAogICAgICAgIGFzc2VydEVxdWFscygiL3YxL3Jlc3BvbnNlcyIsIHJlcXVlc3QudXJsLmVuY29kZWRQYXRoKQogICAgICAgIGFzc2VydEVxdWFscygiQmVhcmVyIGtleS0xIiwgcmVxdWVzdC5oZWFkZXJzWyJBdXRob3JpemF0aW9uIl0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJzeXMiLCBib2R5WyJpbnN0cnVjdGlvbnMiXSEhLmpzb25QcmltaXRpdmUuY29udGVudCkKICAgICAgICBhc3NlcnRFcXVhbHMoImZhbHNlIiwgYm9keVsic3RvcmUiXSEhLmpzb25QcmltaXRpdmUuY29udGVudCkKICAgICAgICBhc3NlcnRFcXVhbHMoIm1lZGl1bSIsIGJvZHlbInJlYXNvbmluZyJdISEuanNvbk9iamVjdFsiZWZmb3J0Il0hIS5qc29uUHJpbWl0aXZlLmNvbnRlbnQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJyZWFzb25pbmcuZW5jcnlwdGVkX2NvbnRlbnQiLCBib2R5WyJpbmNsdWRlIl0hIS5qc29uQXJyYXkuc2luZ2xlKCkuanNvblByaW1pdGl2ZS5jb250ZW50KQogICAgICAgIHZhbCB0eXBlcyA9IGJvZHlbImlucHV0Il0hIS5qc29uQXJyYXkubWFwIHsgaXQuanNvbk9iamVjdFsidHlwZSJdISEuanNvblByaW1pdGl2ZS5jb250ZW50IH0KICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJtZXNzYWdlIiwgIm1lc3NhZ2UiLCAiZnVuY3Rpb25fY2FsbCIsICJmdW5jdGlvbl9jYWxsX291dHB1dCIpLCB0eXBlcykKICAgICAgICB2YWwgdXNlclBhcnRzID0gYm9keVsiaW5wdXQiXSEhLmpzb25BcnJheVswXS5qc29uT2JqZWN0WyJjb250ZW50Il0hIS5qc29uQXJyYXkubWFwIHsgaXQuanNvbk9iamVjdFsidHlwZSJdISEuanNvblByaW1pdGl2ZS5jb250ZW50IH0KICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJpbnB1dF90ZXh0IiwgImlucHV0X2ltYWdlIiksIHVzZXJQYXJ0cykKICAgICAgICB2YWwgdG9vbHMgPSBib2R5WyJ0b29scyJdISEuanNvbkFycmF5LnNpbmdsZSgpLmpzb25PYmplY3QKICAgICAgICBhc3NlcnRFcXVhbHMoInJlYWRfc2NyZWVuIiwgdG9vbHNbIm5hbWUiXSEhLmpzb25QcmltaXRpdmUuY29udGVudCkKICAgICAgICBhc3NlcnRFcXVhbHMoImZhbHNlIiwgdG9vbHNbInN0cmljdCJdISEuanNvblByaW1pdGl2ZS5jb250ZW50KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGNoYXRncHQgc2lnbiBpbiBzZW5kcyBhY2NvdW50IGhlYWRlcnMgaW5zdGVhZCBvZiB0aGUgYXBpIGtleWAoKSA9IHJ1blRlc3QgewogICAgICAgIHZhbCBhdXRoID0gQ2hhdEdwdEF1dGgoImFjY2Vzcy0xIiwgInJlZnJlc2gtMSIsIGV4cGlyZXNBdE1pbGxpcyA9IExvbmcuTUFYX1ZBTFVFLCBhY2NvdW50SWQgPSAiYWNjLTEiKQogICAgICAgIHNlcnZlci5lbnF1ZXVlKHNzZSgiIiJ7InR5cGUiOiJyZXNwb25zZS5jb21wbGV0ZWQiLCJyZXNwb25zZSI6e319IiIiKSkKCiAgICAgICAgY2xpZW50LnN0cmVhbShwcm92aWRlcihhdXRoKSwgImdwdC14IiwgaGlzdG9yeSkudG9MaXN0KCkKCiAgICAgICAgdmFsIHJlcXVlc3QgPSBzZXJ2ZXIudGFrZVJlcXVlc3QoKQogICAgICAgIGFzc2VydEVxdWFscygiQmVhcmVyIGFjY2Vzcy0xIiwgcmVxdWVzdC5oZWFkZXJzWyJBdXRob3JpemF0aW9uIl0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJhY2MtMSIsIHJlcXVlc3QuaGVhZGVyc1siY2hhdGdwdC1hY2NvdW50LWlkIl0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJtZDNfYWdlbnQiLCByZXF1ZXN0LmhlYWRlcnNbIm9yaWdpbmF0b3IiXSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzdHJlYW0gbWFwcyB0ZXh0IHJlYXNvbmluZyB0b29sIGNhbGxzIGFuZCB1c2FnZWAoKSA9IHJ1blRlc3QgewogICAgICAgIHNlcnZlci5lbnF1ZXVlKAogICAgICAgICAgICBzc2UoCiAgICAgICAgICAgICAgICAiIiJ7InR5cGUiOiJyZXNwb25zZS5yZWFzb25pbmdfc3VtbWFyeV90ZXh0LmRlbHRhIiwiZGVsdGEiOiLQtNGD0LzQsNGOIn0iIiIsCiAgICAgICAgICAgICAgICAiIiJ7InR5cGUiOiJyZXNwb25zZS5vdXRwdXRfaXRlbS5kb25lIiwib3V0cHV0X2luZGV4IjowLCJpdGVtIjp7InR5cGUiOiJyZWFzb25pbmciLCJpZCI6InJzXzEiLCJzdW1tYXJ5IjpbXSwiZW5jcnlwdGVkX2NvbnRlbnQiOiJFTkMifX0iIiIsCiAgICAgICAgICAgICAgICAiIiJ7InR5cGUiOiJyZXNwb25zZS5vdXRwdXRfdGV4dC5kZWx0YSIsImRlbHRhIjoi0J/RgNC40LLQtdGCIn0iIiIsCiAgICAgICAgICAgICAgICAiIiJ7InR5cGUiOiJyZXNwb25zZS5vdXRwdXRfaXRlbS5hZGRlZCIsIm91dHB1dF9pbmRleCI6MSwiaXRlbSI6eyJ0eXBlIjoiZnVuY3Rpb25fY2FsbCIsImNhbGxfaWQiOiJjOSIsIm5hbWUiOiJyZWFkX3NjcmVlbiIsImFyZ3VtZW50cyI6IiJ9fSIiIiwKICAgICAgICAgICAgICAgICIiInsidHlwZSI6InJlc3BvbnNlLmZ1bmN0aW9uX2NhbGxfYXJndW1lbnRzLmRlbHRhIiwib3V0cHV0X2luZGV4IjoxLCJkZWx0YSI6IntcImFcIjoifSIiIiwKICAgICAgICAgICAgICAgICIiInsidHlwZSI6InJlc3BvbnNlLmZ1bmN0aW9uX2NhbGxfYXJndW1lbnRzLmRlbHRhIiwib3V0cHV0X2luZGV4IjoxLCJkZWx0YSI6IjF9In0iIiIsCiAgICAgICAgICAgICAgICAiIiJ7InR5cGUiOiJyZXNwb25zZS5vdXRwdXRfaXRlbS5kb25lIiwib3V0cHV0X2luZGV4IjoxLCJpdGVtIjp7InR5cGUiOiJmdW5jdGlvbl9jYWxsIiwiY2FsbF9pZCI6ImM5IiwibmFtZSI6InJlYWRfc2NyZWVuIiwiYXJndW1lbnRzIjoie1wiYVwiOjF9In19IiIiLAogICAgICAgICAgICAgICAgIiIieyJ0eXBlIjoicmVzcG9uc2UuY29tcGxldGVkIiwicmVzcG9uc2UiOnsidXNhZ2UiOnsiaW5wdXRfdG9rZW5zIjoxMCwib3V0cHV0X3Rva2VucyI6NCwiaW5wdXRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6M319fX0iIiIsCiAgICAgICAgICAgICksCiAgICAgICAgKQoKICAgICAgICB2YWwgZXZlbnRzID0gY2xpZW50LnN0cmVhbShwcm92aWRlcigpLCAiZ3B0LXgiLCBoaXN0b3J5KS50b0xpc3QoKQoKICAgICAgICBhc3NlcnRFcXVhbHMoItC00YPQvNCw0Y4iLCBldmVudHMuZmlsdGVySXNJbnN0YW5jZTxDb21wbGV0aW9uRXZlbnQuUmVhc29uaW5nRGVsdGE+KCkuc2luZ2xlKCkudGV4dCkKICAgICAgICBhc3NlcnRFcXVhbHMoItCf0YDQuNCy0LXRgiIsIGV2ZW50cy5maWx0ZXJJc0luc3RhbmNlPENvbXBsZXRpb25FdmVudC5Db250ZW50RGVsdGE+KCkuc2luZ2xlKCkudGV4dCkKICAgICAgICB2YWwgYmxvY2sgPSBldmVudHMuZmlsdGVySXNJbnN0YW5jZTxDb21wbGV0aW9uRXZlbnQuUmVhc29uaW5nQmxvY2tEb25lPigpLnNpbmdsZSgpLmJsb2NrCiAgICAgICAgYXNzZXJ0TnVsbChibG9jay5hbmNob3IpCiAgICAgICAgYXNzZXJ0RmFsc2UoYmxvY2suanNvbi5jb250YWluc0tleSgiaWQiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoIkVOQyIsIGJsb2NrLmpzb25bImVuY3J5cHRlZF9jb250ZW50Il0hIS5qc29uUHJpbWl0aXZlLmNvbnRlbnQpCiAgICAgICAgdmFsIGNhbGxzID0gZXZlbnRzLmZpbHRlcklzSW5zdGFuY2U8Q29tcGxldGlvbkV2ZW50LlRvb2xDYWxsRGVsdGE+KCkKICAgICAgICBhc3NlcnRFcXVhbHMoImM5IiwgY2FsbHMuZmlyc3QoKS5pZCkKICAgICAgICBhc3NlcnRFcXVhbHMoIiIieyJhIjoxfSIiIiwgY2FsbHMubWFwTm90TnVsbCB7IGl0LmFyZ3VtZW50cyB9LmpvaW5Ub1N0cmluZygiIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFRva2VuVXNhZ2UoMTAsIDQsIDMpLCBldmVudHMuZmlsdGVySXNJbnN0YW5jZTxDb21wbGV0aW9uRXZlbnQuVXNhZ2U+KCkuc2luZ2xlKCkudXNhZ2UpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJ0b29sX2NhbGxzIiwgZXZlbnRzLmZpbHRlcklzSW5zdGFuY2U8Q29tcGxldGlvbkV2ZW50LkZpbmlzaGVkPigpLnNpbmdsZSgpLnJlYXNvbikKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBmYWlsZWQgcmVzcG9uc2Ugc3VyZmFjZXMgdGhlIG1vZGVsIGVycm9yYCgpID0gcnVuVGVzdCB7CiAgICAgICAgc2VydmVyLmVucXVldWUoc3NlKCIiInsidHlwZSI6InJlc3BvbnNlLmZhaWxlZCIsInJlc3BvbnNlIjp7ImVycm9yIjp7Im1lc3NhZ2UiOiJtb2RlbCBub3QgZm91bmQifX19IiIiKSkKCiAgICAgICAgdmFsIGZhaWx1cmUgPSBydW5DYXRjaGluZyB7IGNsaWVudC5zdHJlYW0ocHJvdmlkZXIoKSwgImdwdC14IiwgaGlzdG9yeSkudG9MaXN0KCkgfS5leGNlcHRpb25Pck51bGwoKQoKICAgICAgICBhc3NlcnRUcnVlKGZhaWx1cmUgaXMgUHJvdmlkZXJFeGNlcHRpb24uSHR0cCkKICAgICAgICBhc3NlcnRFcXVhbHMoIm1vZGVsIG5vdCBmb3VuZCIsIGZhaWx1cmU/Lm1lc3NhZ2UpCiAgICB9Cn0K
+package dev.huecoder.md3agent.llm
+
+import dev.huecoder.md3agent.data.settings.ApiFormat
+import dev.huecoder.md3agent.data.settings.ChatGptAuth
+import dev.huecoder.md3agent.data.settings.NetworkSettings
+import dev.huecoder.md3agent.data.settings.ProviderProfile
+import dev.huecoder.md3agent.llm.models.ReasoningEffort
+import dev.huecoder.md3agent.net.HttpClientProvider
+import kotlinx.coroutines.flow.flowOf
+import kotlinx.coroutines.flow.toList
+import kotlinx.coroutines.test.TestScope
+import kotlinx.coroutines.test.runTest
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.jsonArray
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
+import mockwebserver3.MockResponse
+import mockwebserver3.MockWebServer
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Before
+import org.junit.Test
+
+class OpenAiResponsesFormatTest {
+    private val server = MockWebServer()
+    private lateinit var client: ChatCompletionClient
+
+    @Before
+    fun setUp() {
+        server.start()
+        client = ChatCompletionClient(HttpClientProvider(flowOf(NetworkSettings()), TestScope()))
+    }
+
+    @After
+    fun tearDown() = server.close()
+
+    private fun provider(auth: ChatGptAuth? = null) = ProviderProfile(
+        id = "p",
+        name = "Test",
+        baseUrl = server.url("/v1").toString(),
+        apiKey = "key-1",
+        format = ApiFormat.OPENAI_RESPONSES,
+        chatGptAuth = auth,
+    )
+
+    private fun sse(vararg events: String) = MockResponse.Builder()
+        .addHeader("Content-Type", "text/event-stream")
+        .body(events.joinToString("") { "data: $it\n\n" })
+        .build()
+
+    private val tool = ToolSpec("read_screen", "Читает экран", Json.parseToJsonElement("""{"type":"object","properties":{}}""").jsonObject)
+
+    private val history = listOf(
+        ChatTurn(ChatTurn.Role.SYSTEM, "sys"),
+        ChatTurn(ChatTurn.Role.USER, "что тут?", imageUrls = listOf("data:image/jpeg;base64,AAA")),
+        ChatTurn(ChatTurn.Role.ASSISTANT, "смотрю", toolCalls = listOf(ToolCall("c1", "read_screen", """{"full":true}"""))),
+        ChatTurn(ChatTurn.Role.TOOL, "текст экрана", toolCallId = "c1"),
+    )
+
+    @Test
+    fun `request goes to responses with typed input items and stateless flags`() = runTest {
+        server.enqueue(sse("""{"type":"response.completed","response":{}}"""))
+
+        client.stream(provider(), "gpt-x", history, listOf(tool), CompletionOptions(reasoningEffort = ReasoningEffort.MEDIUM)).toList()
+
+        val request = server.takeRequest()
+        val body = Json.parseToJsonElement(request.body!!.utf8()).jsonObject
+        assertEquals("/v1/responses", request.url.encodedPath)
+        assertEquals("Bearer key-1", request.headers["Authorization"])
+        assertEquals("sys", body["instructions"]!!.jsonPrimitive.content)
+        assertEquals("false", body["store"]!!.jsonPrimitive.content)
+        assertEquals("medium", body["reasoning"]!!.jsonObject["effort"]!!.jsonPrimitive.content)
+        assertEquals("reasoning.encrypted_content", body["include"]!!.jsonArray.single().jsonPrimitive.content)
+        val types = body["input"]!!.jsonArray.map { it.jsonObject["type"]!!.jsonPrimitive.content }
+        assertEquals(listOf("message", "message", "function_call", "function_call_output"), types)
+        val userParts = body["input"]!!.jsonArray[0].jsonObject["content"]!!.jsonArray.map { it.jsonObject["type"]!!.jsonPrimitive.content }
+        assertEquals(listOf("input_text", "input_image"), userParts)
+        val tools = body["tools"]!!.jsonArray.single().jsonObject
+        assertEquals("read_screen", tools["name"]!!.jsonPrimitive.content)
+        assertEquals("false", tools["strict"]!!.jsonPrimitive.content)
+    }
+
+    @Test
+    fun `chatgpt sign in sends account headers instead of the api key`() = runTest {
+        val auth = ChatGptAuth("access-1", "refresh-1", expiresAtMillis = Long.MAX_VALUE, accountId = "acc-1")
+        server.enqueue(sse("""{"type":"response.completed","response":{}}"""))
+
+        client.stream(provider(auth), "gpt-x", history).toList()
+
+        val request = server.takeRequest()
+        assertEquals("Bearer access-1", request.headers["Authorization"])
+        assertEquals("acc-1", request.headers["chatgpt-account-id"])
+        assertEquals("md3_agent", request.headers["originator"])
+    }
+
+    @Test
+    fun `stream maps text reasoning tool calls and usage`() = runTest {
+        server.enqueue(
+            sse(
+                """{"type":"response.reasoning_summary_text.delta","delta":"думаю"}""",
+                """{"type":"response.output_item.done","output_index":0,"item":{"type":"reasoning","id":"rs_1","summary":[],"encrypted_content":"ENC"}}""",
+                """{"type":"response.output_text.delta","delta":"Привет"}""",
+                """{"type":"response.output_item.added","output_index":1,"item":{"type":"function_call","call_id":"c9","name":"read_screen","arguments":""}}""",
+                """{"type":"response.function_call_arguments.delta","output_index":1,"delta":"{\"a\":"}""",
+                """{"type":"response.function_call_arguments.delta","output_index":1,"delta":"1}"}""",
+                """{"type":"response.output_item.done","output_index":1,"item":{"type":"function_call","call_id":"c9","name":"read_screen","arguments":"{\"a\":1}"}}""",
+                """{"type":"response.completed","response":{"usage":{"input_tokens":10,"output_tokens":4,"input_tokens_details":{"cached_tokens":3}}}}""",
+            ),
+        )
+
+        val events = client.stream(provider(), "gpt-x", history).toList()
+
+        assertEquals("думаю", events.filterIsInstance<CompletionEvent.ReasoningDelta>().single().text)
+        assertEquals("Привет", events.filterIsInstance<CompletionEvent.ContentDelta>().single().text)
+        val block = events.filterIsInstance<CompletionEvent.ReasoningBlockDone>().single().block
+        assertNull(block.anchor)
+        assertFalse(block.json.containsKey("id"))
+        assertEquals("ENC", block.json["encrypted_content"]!!.jsonPrimitive.content)
+        val calls = events.filterIsInstance<CompletionEvent.ToolCallDelta>()
+        assertEquals("c9", calls.first().id)
+        assertEquals("""{"a":1}""", calls.mapNotNull { it.arguments }.joinToString(""))
+        assertEquals(TokenUsage(10, 4, 3), events.filterIsInstance<CompletionEvent.Usage>().single().usage)
+        assertEquals("tool_calls", events.filterIsInstance<CompletionEvent.Finished>().single().reason)
+    }
+
+    @Test
+    fun `failed response surfaces the model error`() = runTest {
+        server.enqueue(sse("""{"type":"response.failed","response":{"error":{"message":"model not found"}}}"""))
+
+        val failure = runCatching { client.stream(provider(), "gpt-x", history).toList() }.exceptionOrNull()
+
+        assertTrue(failure is ProviderException.Http)
+        assertEquals("model not found", failure?.message)
+    }
+}

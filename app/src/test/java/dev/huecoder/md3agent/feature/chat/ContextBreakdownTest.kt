@@ -1,1 +1,68 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5DaGF0VHVybgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5Ub29sQ2FsbAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5Ub29sU3BlYwppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbk9iamVjdAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIENvbnRleHRCcmVha2Rvd25UZXN0IHsKICAgIHByaXZhdGUgZnVuIHR1cm4ocm9sZTogQ2hhdFR1cm4uUm9sZSwgdGV4dDogU3RyaW5nLCBpbWFnZXM6IEludCA9IDAsIGNhbGxzOiBMaXN0PFRvb2xDYWxsPiA9IGVtcHR5TGlzdCgpKSA9CiAgICAgICAgQ2hhdFR1cm4ocm9sZSwgdGV4dCwgaW1hZ2VVcmxzID0gTGlzdChpbWFnZXMpIHsgImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxBQUFBIiB9LCB0b29sQ2FsbHMgPSBjYWxscykKCiAgICBwcml2YXRlIGZ1biB0b2tlbnNPZihicmVha2Rvd246IENvbnRleHRCcmVha2Rvd24sIHBhcnQ6IENvbnRleHRQYXJ0KSA9IGJyZWFrZG93bi5zbGljZXMuc2luZ2xlIHsgaXQucGFydCA9PSBwYXJ0IH0udG9rZW5zCgogICAgQFRlc3QKICAgIGZ1biBgdGhlIHNsaWNlcyBhZGQgdXAgdG8gdGhlIHJlcG9ydGVkIHRvdGFsYCgpIHsKICAgICAgICB2YWwgdHVybnMgPSBsaXN0T2YoCiAgICAgICAgICAgIHR1cm4oQ2hhdFR1cm4uUm9sZS5TWVNURU0sICJ4Ii5yZXBlYXQoNF8wMDApKSwKICAgICAgICAgICAgdHVybihDaGF0VHVybi5Sb2xlLlVTRVIsICJ4Ii5yZXBlYXQoNDAwKSksCiAgICAgICAgICAgIHR1cm4oQ2hhdFR1cm4uUm9sZS5BU1NJU1RBTlQsICJ4Ii5yZXBlYXQoODAwKSksCiAgICAgICAgKQoKICAgICAgICB2YWwgYnJlYWtkb3duID0gQ29udGV4dEJyZWFrZG93bi5vZih0dXJucywgZW1wdHlMaXN0KCksIHVzZWRUb2tlbnMgPSAxMF8wMDApCgogICAgICAgIGFzc2VydFRydWUoa290bGluLm1hdGguYWJzKDEwXzAwMCAtIGJyZWFrZG93bi50b2tlbnMpIDw9IGJyZWFrZG93bi5zbGljZXMuc2l6ZSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB0aGUgYmlnZ2VzdCBwYXJ0IGNvbWVzIGZpcnN0YCgpIHsKICAgICAgICB2YWwgdHVybnMgPSBsaXN0T2YodHVybihDaGF0VHVybi5Sb2xlLlVTRVIsICJ4Ii5yZXBlYXQoMTAwKSksIHR1cm4oQ2hhdFR1cm4uUm9sZS5TWVNURU0sICJ4Ii5yZXBlYXQoNF8wMDApKSkKCiAgICAgICAgdmFsIGJyZWFrZG93biA9IENvbnRleHRCcmVha2Rvd24ub2YodHVybnMsIGVtcHR5TGlzdCgpLCB1c2VkVG9rZW5zID0gMV8wMDApCgogICAgICAgIGFzc2VydEVxdWFscyhDb250ZXh0UGFydC5JTlNUUlVDVElPTlMsIGJyZWFrZG93bi5zbGljZXMuZmlyc3QoKS5wYXJ0KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRvb2wgZGVmaW5pdGlvbnMsIGNhbGxzIGFuZCBpbWFnZXMgZ2V0IHRoZWlyIG93biBzbGljZXNgKCkgewogICAgICAgIHZhbCB0b29scyA9IGxpc3RPZihUb29sU3BlYygic2VhcmNoIiwgIkxvb2tzIHRoaW5ncyB1cCIsIEpzb25PYmplY3QoZW1wdHlNYXAoKSkpKQogICAgICAgIHZhbCB0dXJucyA9IGxpc3RPZigKICAgICAgICAgICAgdHVybihDaGF0VHVybi5Sb2xlLlVTRVIsICJoaSIsIGltYWdlcyA9IDIpLAogICAgICAgICAgICB0dXJuKENoYXRUdXJuLlJvbGUuQVNTSVNUQU5ULCAiIiwgY2FsbHMgPSBsaXN0T2YoVG9vbENhbGwoIjEiLCAic2VhcmNoIiwgIiIieyJxIjoiY2F0cyJ9IiIiKSkpLAogICAgICAgICAgICB0dXJuKENoYXRUdXJuLlJvbGUuVE9PTCwgInJlc3VsdHMiKSwKICAgICAgICApCgogICAgICAgIHZhbCBicmVha2Rvd24gPSBDb250ZXh0QnJlYWtkb3duLm9mKHR1cm5zLCB0b29scywgdXNlZFRva2VucyA9IDVfMDAwKQoKICAgICAgICBhc3NlcnRUcnVlKGJyZWFrZG93bi5zbGljZXMubWFwIHsgaXQucGFydCB9LmNvbnRhaW5zQWxsKGxpc3RPZihDb250ZXh0UGFydC5UT09MX0RFRklOSVRJT05TLCBDb250ZXh0UGFydC5UT09MX0NBTExTLCBDb250ZXh0UGFydC5JTUFHRVMpKSkKICAgICAgICBhc3NlcnRUcnVlKHRva2Vuc09mKGJyZWFrZG93biwgQ29udGV4dFBhcnQuSU1BR0VTKSA+IHRva2Vuc09mKGJyZWFrZG93biwgQ29udGV4dFBhcnQuVE9PTF9DQUxMUykpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbm9uIGxhdGluIHRleHQgd2VpZ2hzIG1vcmUgcGVyIGNoYXJhY3RlcmAoKSB7CiAgICAgICAgdmFsIHR1cm5zID0gbGlzdE9mKHR1cm4oQ2hhdFR1cm4uUm9sZS5VU0VSLCAi0Y8iLnJlcGVhdCgxMDApKSwgdHVybihDaGF0VHVybi5Sb2xlLkFTU0lTVEFOVCwgImEiLnJlcGVhdCgxMDApKSkKCiAgICAgICAgdmFsIGJyZWFrZG93biA9IENvbnRleHRCcmVha2Rvd24ub2YodHVybnMsIGVtcHR5TGlzdCgpLCB1c2VkVG9rZW5zID0gOTAwKQoKICAgICAgICBhc3NlcnRFcXVhbHMoNjAwLCB0b2tlbnNPZihicmVha2Rvd24sIENvbnRleHRQYXJ0LllPVVJfTUVTU0FHRVMpKQogICAgICAgIGFzc2VydEVxdWFscygzMDAsIHRva2Vuc09mKGJyZWFrZG93biwgQ29udGV4dFBhcnQuUkVQTElFUykpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYW4gZW1wdHkgcmVxdWVzdCBoYXMgbm90aGluZyB0byBzaG93YCgpIHsKICAgICAgICBhc3NlcnRUcnVlKENvbnRleHRCcmVha2Rvd24ub2YoZW1wdHlMaXN0KCksIGVtcHR5TGlzdCgpLCB1c2VkVG9rZW5zID0gMTAwKS5zbGljZXMuaXNFbXB0eSgpKQogICAgfQp9Cg==
+package dev.huecoder.md3agent.feature.chat
+
+import dev.huecoder.md3agent.llm.ChatTurn
+import dev.huecoder.md3agent.llm.ToolCall
+import dev.huecoder.md3agent.llm.ToolSpec
+import kotlinx.serialization.json.JsonObject
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ContextBreakdownTest {
+    private fun turn(role: ChatTurn.Role, text: String, images: Int = 0, calls: List<ToolCall> = emptyList()) =
+        ChatTurn(role, text, imageUrls = List(images) { "data:image/png;base64,AAAA" }, toolCalls = calls)
+
+    private fun tokensOf(breakdown: ContextBreakdown, part: ContextPart) = breakdown.slices.single { it.part == part }.tokens
+
+    @Test
+    fun `the slices add up to the reported total`() {
+        val turns = listOf(
+            turn(ChatTurn.Role.SYSTEM, "x".repeat(4_000)),
+            turn(ChatTurn.Role.USER, "x".repeat(400)),
+            turn(ChatTurn.Role.ASSISTANT, "x".repeat(800)),
+        )
+
+        val breakdown = ContextBreakdown.of(turns, emptyList(), usedTokens = 10_000)
+
+        assertTrue(kotlin.math.abs(10_000 - breakdown.tokens) <= breakdown.slices.size)
+    }
+
+    @Test
+    fun `the biggest part comes first`() {
+        val turns = listOf(turn(ChatTurn.Role.USER, "x".repeat(100)), turn(ChatTurn.Role.SYSTEM, "x".repeat(4_000)))
+
+        val breakdown = ContextBreakdown.of(turns, emptyList(), usedTokens = 1_000)
+
+        assertEquals(ContextPart.INSTRUCTIONS, breakdown.slices.first().part)
+    }
+
+    @Test
+    fun `tool definitions, calls and images get their own slices`() {
+        val tools = listOf(ToolSpec("search", "Looks things up", JsonObject(emptyMap())))
+        val turns = listOf(
+            turn(ChatTurn.Role.USER, "hi", images = 2),
+            turn(ChatTurn.Role.ASSISTANT, "", calls = listOf(ToolCall("1", "search", """{"q":"cats"}"""))),
+            turn(ChatTurn.Role.TOOL, "results"),
+        )
+
+        val breakdown = ContextBreakdown.of(turns, tools, usedTokens = 5_000)
+
+        assertTrue(breakdown.slices.map { it.part }.containsAll(listOf(ContextPart.TOOL_DEFINITIONS, ContextPart.TOOL_CALLS, ContextPart.IMAGES)))
+        assertTrue(tokensOf(breakdown, ContextPart.IMAGES) > tokensOf(breakdown, ContextPart.TOOL_CALLS))
+    }
+
+    @Test
+    fun `non latin text weighs more per character`() {
+        val turns = listOf(turn(ChatTurn.Role.USER, "я".repeat(100)), turn(ChatTurn.Role.ASSISTANT, "a".repeat(100)))
+
+        val breakdown = ContextBreakdown.of(turns, emptyList(), usedTokens = 900)
+
+        assertEquals(600, tokensOf(breakdown, ContextPart.YOUR_MESSAGES))
+        assertEquals(300, tokensOf(breakdown, ContextPart.REPLIES))
+    }
+
+    @Test
+    fun `an empty request has nothing to show`() {
+        assertTrue(ContextBreakdown.of(emptyList(), emptyList(), usedTokens = 100).slices.isEmpty())
+    }
+}

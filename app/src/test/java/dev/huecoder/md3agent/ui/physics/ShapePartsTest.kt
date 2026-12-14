@@ -1,1 +1,98 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkucGh5c2ljcwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuT2Zmc2V0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5BZ2VudFNoYXBlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuYXZhdGFyLnBvbHlnb24KaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBTaGFwZVBhcnRzVGVzdCB7CiAgICBAVGVzdAogICAgZnVuIGBldmVyeSBzaGFwZSBzcGxpdHMgaW50byBhIHNhbmUgbnVtYmVyIG9mIGNvbnZleCBwYXJ0c2AoKSB7CiAgICAgICAgQWdlbnRTaGFwZS5lbnRyaWVzLmZvckVhY2ggeyBzaGFwZSAtPgogICAgICAgICAgICB2YWwgcGFydHMgPSBTaGFwZVBhcnRzLm9mKHNoYXBlKQogICAgICAgICAgICBhc3NlcnRUcnVlKCIkc2hhcGUgZ2F2ZSAke3BhcnRzLnNpemV9IHBhcnRzIiwgcGFydHMuc2l6ZSBpbiAxLi5NQVhfUEFSVFMpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRoZSBwYXJ0cyBhZGQgdXAgdG8gdGhlIGFyZWEgb2YgdGhlIG91dGxpbmVgKCkgewogICAgICAgIEFnZW50U2hhcGUuZW50cmllcy5mb3JFYWNoIHsgc2hhcGUgLT4KICAgICAgICAgICAgdmFsIG91dGxpbmVBcmVhID0gU2hhcGVQYXJ0cy5hcmVhKFNoYXBlUGFydHMub3V0bGluZShzaGFwZS5wb2x5Z29uKSkudG9Eb3VibGUoKQogICAgICAgICAgICB2YWwgcGFydHNBcmVhID0gU2hhcGVQYXJ0cy5vZihzaGFwZSkuc3VtT2YgeyBTaGFwZVBhcnRzLmFyZWEoaXQpLnRvRG91YmxlKCkgfQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoc2hhcGUubmFtZSwgb3V0bGluZUFyZWEsIHBhcnRzQXJlYSwgb3V0bGluZUFyZWEgKiBBUkVBX1RPTEVSQU5DRSkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBwb2ludCBpcyBpbnNpZGUgdGhlIHBhcnRzIGV4YWN0bHkgd2hlbiBpdCBpcyBpbnNpZGUgdGhlIG91dGxpbmVgKCkgewogICAgICAgIEFnZW50U2hhcGUuZW50cmllcy5mb3JFYWNoIHsgc2hhcGUgLT4KICAgICAgICAgICAgdmFsIG91dGxpbmUgPSBTaGFwZVBhcnRzLm91dGxpbmUoc2hhcGUucG9seWdvbikKICAgICAgICAgICAgdmFsIHBhcnRzID0gU2hhcGVQYXJ0cy5vZihzaGFwZSkKICAgICAgICAgICAgZ3JpZFBvaW50cygpLmZpbHRlciB7IGRpc3RhbmNlVG9PdXRsaW5lKGl0LCBvdXRsaW5lKSA+IEJPVU5EQVJZX01BUkdJTiB9LmZvckVhY2ggeyBwb2ludCAtPgogICAgICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKCIkc2hhcGUgYXQgJHBvaW50IiwgaW5zaWRlT3V0bGluZShwb2ludCwgb3V0bGluZSksIHBhcnRzLmFueSB7IGluc2lkZUNvbnZleChwb2ludCwgaXQpIH0pCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBjb25jYXZlIHNoYXBlIHJlYWxseSBoYXMgZW1wdHkgbm90Y2hlc2AoKSB7CiAgICAgICAgdmFsIG91dGxpbmUgPSBTaGFwZVBhcnRzLm91dGxpbmUoQWdlbnRTaGFwZS5DTE9WRVJfNC5wb2x5Z29uKQogICAgICAgIHZhbCBodWxsID0gY29udmV4SHVsbChvdXRsaW5lKQogICAgICAgIHZhbCBub3RjaCA9IGdyaWRQb2ludHMoKS5maWx0ZXIgeyBpbnNpZGVDb252ZXgoaXQsIGh1bGwpICYmICFpbnNpZGVPdXRsaW5lKGl0LCBvdXRsaW5lKSB9Lm1heEJ5IHsgZGlzdGFuY2VUb091dGxpbmUoaXQsIG91dGxpbmUpIH0KICAgICAgICBhc3NlcnRUcnVlKFNoYXBlUGFydHMub2YoQWdlbnRTaGFwZS5DTE9WRVJfNCkubm9uZSB7IGluc2lkZUNvbnZleChub3RjaCwgaXQpIH0pCiAgICAgICAgYXNzZXJ0VHJ1ZShkaXN0YW5jZVRvT3V0bGluZShub3RjaCwgb3V0bGluZSkgPiBOT1RDSF9ERVBUSCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBncmlkUG9pbnRzKCk6IExpc3Q8T2Zmc2V0PiA9ICgwLi5HUklEX1NURVBTKS5mbGF0TWFwIHsgY29sdW1uIC0+CiAgICAgICAgKDAuLkdSSURfU1RFUFMpLm1hcCB7IHJvdyAtPiBPZmZzZXQoY29sdW1uLnRvRmxvYXQoKSAvIEdSSURfU1RFUFMgLSBIQUxGLCByb3cudG9GbG9hdCgpIC8gR1JJRF9TVEVQUyAtIEhBTEYpIH0KICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBNQVhfUEFSVFMgPSA4MAogICAgICAgIGNvbnN0IHZhbCBBUkVBX1RPTEVSQU5DRSA9IDAuMDEKICAgICAgICBjb25zdCB2YWwgQk9VTkRBUllfTUFSR0lOID0gMC4wMDhmCiAgICAgICAgY29uc3QgdmFsIE5PVENIX0RFUFRIID0gMC4wNWYKICAgICAgICBjb25zdCB2YWwgR1JJRF9TVEVQUyA9IDYwCiAgICAgICAgY29uc3QgdmFsIEhBTEYgPSAwLjVmCiAgICB9Cn0KCmludGVybmFsIGZ1biBpbnNpZGVPdXRsaW5lKHBvaW50OiBPZmZzZXQsIG91dGxpbmU6IExpc3Q8T2Zmc2V0Pik6IEJvb2xlYW4gewogICAgdmFyIGluc2lkZSA9IGZhbHNlCiAgICBvdXRsaW5lLmZvckVhY2hJbmRleGVkIHsgaW5kZXgsIGZyb20gLT4KICAgICAgICB2YWwgdG8gPSBvdXRsaW5lWyhpbmRleCArIDEpICUgb3V0bGluZS5zaXplXQogICAgICAgIHZhbCBjcm9zc2VzID0gKGZyb20ueSA+IHBvaW50LnkpICE9ICh0by55ID4gcG9pbnQueSkKICAgICAgICBpZiAoY3Jvc3NlcyAmJiBwb2ludC54IDwgKHRvLnggLSBmcm9tLngpICogKHBvaW50LnkgLSBmcm9tLnkpIC8gKHRvLnkgLSBmcm9tLnkpICsgZnJvbS54KSBpbnNpZGUgPSAhaW5zaWRlCiAgICB9CiAgICByZXR1cm4gaW5zaWRlCn0KCmludGVybmFsIGZ1biBpbnNpZGVDb252ZXgocG9pbnQ6IE9mZnNldCwgcGFydDogTGlzdDxPZmZzZXQ+KTogQm9vbGVhbiA9IHBhcnQuaW5kaWNlcy5hbGwgeyBpbmRleCAtPgogICAgdmFsIGZyb20gPSBwYXJ0W2luZGV4XQogICAgdmFsIHRvID0gcGFydFsoaW5kZXggKyAxKSAlIHBhcnQuc2l6ZV0KICAgICh0by54IC0gZnJvbS54KSAqIChwb2ludC55IC0gZnJvbS55KSAtICh0by55IC0gZnJvbS55KSAqIChwb2ludC54IC0gZnJvbS54KSA+PSAwZgp9CgppbnRlcm5hbCBmdW4gZGlzdGFuY2VUb091dGxpbmUocG9pbnQ6IE9mZnNldCwgb3V0bGluZTogTGlzdDxPZmZzZXQ+KTogRmxvYXQgPSBvdXRsaW5lLmluZGljZXMubWluT2YgeyBpbmRleCAtPgogICAgdmFsIGZyb20gPSBvdXRsaW5lW2luZGV4XQogICAgdmFsIHRvID0gb3V0bGluZVsoaW5kZXggKyAxKSAlIG91dGxpbmUuc2l6ZV0KICAgIHZhbCBlZGdlID0gdG8gLSBmcm9tCiAgICB2YWwgYWxvbmcgPSAoKChwb2ludCAtIGZyb20pLnggKiBlZGdlLnggKyAocG9pbnQgLSBmcm9tKS55ICogZWRnZS55KSAvIGVkZ2UuZ2V0RGlzdGFuY2VTcXVhcmVkKCkpLmNvZXJjZUluKDBmLCAxZikKICAgIChwb2ludCAtIChmcm9tICsgZWRnZSAqIGFsb25nKSkuZ2V0RGlzdGFuY2UoKQp9CgppbnRlcm5hbCBmdW4gY29udmV4SHVsbChwb2ludHM6IExpc3Q8T2Zmc2V0Pik6IExpc3Q8T2Zmc2V0PiB7CiAgICB2YWwgc29ydGVkID0gcG9pbnRzLnNvcnRlZFdpdGgoY29tcGFyZUJ5KHsgaXQueCB9LCB7IGl0LnkgfSkpCiAgICBmdW4gdHVybihhOiBPZmZzZXQsIGI6IE9mZnNldCwgYzogT2Zmc2V0KSA9IChiLnggLSBhLngpICogKGMueSAtIGEueSkgLSAoYi55IC0gYS55KSAqIChjLnggLSBhLngpCiAgICBmdW4gY2hhaW4ob3JkZXJlZDogTGlzdDxPZmZzZXQ+KTogTGlzdDxPZmZzZXQ+IHsKICAgICAgICB2YWwgY2hhaW4gPSBtdXRhYmxlTGlzdE9mPE9mZnNldD4oKQogICAgICAgIG9yZGVyZWQuZm9yRWFjaCB7IHBvaW50IC0+CiAgICAgICAgICAgIHdoaWxlIChjaGFpbi5zaXplID49IDIgJiYgdHVybihjaGFpbltjaGFpbi5zaXplIC0gMl0sIGNoYWluLmxhc3QoKSwgcG9pbnQpIDw9IDBmKSBjaGFpbi5yZW1vdmVBdChjaGFpbi5sYXN0SW5kZXgpCiAgICAgICAgICAgIGNoYWluICs9IHBvaW50CiAgICAgICAgfQogICAgICAgIHJldHVybiBjaGFpbi5kcm9wTGFzdCgxKQogICAgfQogICAgcmV0dXJuIGNoYWluKHNvcnRlZCkgKyBjaGFpbihzb3J0ZWQucmV2ZXJzZWQoKSkKfQo=
+package dev.huecoder.md3agent.ui.physics
+
+import androidx.compose.ui.geometry.Offset
+import dev.huecoder.md3agent.data.settings.AgentShape
+import dev.huecoder.md3agent.ui.avatar.polygon
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ShapePartsTest {
+    @Test
+    fun `every shape splits into a sane number of convex parts`() {
+        AgentShape.entries.forEach { shape ->
+            val parts = ShapeParts.of(shape)
+            assertTrue("$shape gave ${parts.size} parts", parts.size in 1..MAX_PARTS)
+        }
+    }
+
+    @Test
+    fun `the parts add up to the area of the outline`() {
+        AgentShape.entries.forEach { shape ->
+            val outlineArea = ShapeParts.area(ShapeParts.outline(shape.polygon)).toDouble()
+            val partsArea = ShapeParts.of(shape).sumOf { ShapeParts.area(it).toDouble() }
+            assertEquals(shape.name, outlineArea, partsArea, outlineArea * AREA_TOLERANCE)
+        }
+    }
+
+    @Test
+    fun `a point is inside the parts exactly when it is inside the outline`() {
+        AgentShape.entries.forEach { shape ->
+            val outline = ShapeParts.outline(shape.polygon)
+            val parts = ShapeParts.of(shape)
+            gridPoints().filter { distanceToOutline(it, outline) > BOUNDARY_MARGIN }.forEach { point ->
+                assertEquals("$shape at $point", insideOutline(point, outline), parts.any { insideConvex(point, it) })
+            }
+        }
+    }
+
+    @Test
+    fun `a concave shape really has empty notches`() {
+        val outline = ShapeParts.outline(AgentShape.CLOVER_4.polygon)
+        val hull = convexHull(outline)
+        val notch = gridPoints().filter { insideConvex(it, hull) && !insideOutline(it, outline) }.maxBy { distanceToOutline(it, outline) }
+        assertTrue(ShapeParts.of(AgentShape.CLOVER_4).none { insideConvex(notch, it) })
+        assertTrue(distanceToOutline(notch, outline) > NOTCH_DEPTH)
+    }
+
+    private fun gridPoints(): List<Offset> = (0..GRID_STEPS).flatMap { column ->
+        (0..GRID_STEPS).map { row -> Offset(column.toFloat() / GRID_STEPS - HALF, row.toFloat() / GRID_STEPS - HALF) }
+    }
+
+    private companion object {
+        const val MAX_PARTS = 80
+        const val AREA_TOLERANCE = 0.01
+        const val BOUNDARY_MARGIN = 0.008f
+        const val NOTCH_DEPTH = 0.05f
+        const val GRID_STEPS = 60
+        const val HALF = 0.5f
+    }
+}
+
+internal fun insideOutline(point: Offset, outline: List<Offset>): Boolean {
+    var inside = false
+    outline.forEachIndexed { index, from ->
+        val to = outline[(index + 1) % outline.size]
+        val crosses = (from.y > point.y) != (to.y > point.y)
+        if (crosses && point.x < (to.x - from.x) * (point.y - from.y) / (to.y - from.y) + from.x) inside = !inside
+    }
+    return inside
+}
+
+internal fun insideConvex(point: Offset, part: List<Offset>): Boolean = part.indices.all { index ->
+    val from = part[index]
+    val to = part[(index + 1) % part.size]
+    (to.x - from.x) * (point.y - from.y) - (to.y - from.y) * (point.x - from.x) >= 0f
+}
+
+internal fun distanceToOutline(point: Offset, outline: List<Offset>): Float = outline.indices.minOf { index ->
+    val from = outline[index]
+    val to = outline[(index + 1) % outline.size]
+    val edge = to - from
+    val along = (((point - from).x * edge.x + (point - from).y * edge.y) / edge.getDistanceSquared()).coerceIn(0f, 1f)
+    (point - (from + edge * along)).getDistance()
+}
+
+internal fun convexHull(points: List<Offset>): List<Offset> {
+    val sorted = points.sortedWith(compareBy({ it.x }, { it.y }))
+    fun turn(a: Offset, b: Offset, c: Offset) = (b.x - a.x) * (c.y - a.y) - (b.y - a.y) * (c.x - a.x)
+    fun chain(ordered: List<Offset>): List<Offset> {
+        val chain = mutableListOf<Offset>()
+        ordered.forEach { point ->
+            while (chain.size >= 2 && turn(chain[chain.size - 2], chain.last(), point) <= 0f) chain.removeAt(chain.lastIndex)
+            chain += point
+        }
+        return chain.dropLast(1)
+    }
+    return chain(sorted) + chain(sorted.reversed())
+}

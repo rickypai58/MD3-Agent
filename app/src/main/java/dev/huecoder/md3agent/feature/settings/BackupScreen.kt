@@ -1,1 +1,153 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LmNvbXBvc2UucmVtZW1iZXJMYXVuY2hlckZvckFjdGl2aXR5UmVzdWx0CmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5yZXN1bHQuY29udHJhY3QuQWN0aXZpdHlSZXN1bHRDb250cmFjdHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQWxlcnREaWFsb2cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQ2hlY2tib3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkZpbGxlZFRvbmFsQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5MaW5lYXJQcm9ncmVzc0luZGljYXRvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dEJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zYXZlYWJsZS5yZW1lbWJlclNhdmVhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuU2hhcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MudmVjdG9yLkltYWdlVmVjdG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsQ29udGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5NYXRlcmlhbFN5bWJvbHMKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5DaGF0CmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuRm9sZGVyX3ppcAppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLk1lbnVfYm9vawppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLk5ldXJvbG9neQppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLlNoaWVsZF9wZXJzb24KaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5UdW5lCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuQXBwCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuYmFja3VwLkJhY2t1cFBsYW4KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmJhY2t1cC5DaGFuZ2UKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmJhY2t1cC5FeHBvcnRPcHRpb25zCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5TZXR0aW5nc1NjYWZmb2xkCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuaGFwdGljcy5jbGlja0hhcHRpY3MKCkBDb21wb3NhYmxlCmZ1biBCYWNrdXBTY3JlZW4ob25CYWNrOiAoKSAtPiBVbml0KSB7CiAgICB2YWwgY29udGV4dCA9IExvY2FsQ29udGV4dC5jdXJyZW50CiAgICB2YWwgYmFja3VwID0gKGNvbnRleHQuYXBwbGljYXRpb25Db250ZXh0IGFzIEFwcCkuY29udGFpbmVyLmJhY2t1cAogICAgdmFsIGV4cG9ydGVyID0gcmVtZW1iZXJFeHBvcnRlcigpCiAgICB2YXIgY2hhdHMgYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKHRydWUpIH0KICAgIHZhciBzZXR0aW5ncyBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2YodHJ1ZSkgfQogICAgdmFyIG1lbW9yeSBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2YodHJ1ZSkgfQogICAgdmFyIHNraWxscyBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2YodHJ1ZSkgfQogICAgdmFyIGF0dGFjaG1lbnRzIGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQogICAgdmFyIHNlY3JldHMgYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9CiAgICB2YXIgcGxhbiBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mPEJhY2t1cFBsYW4/PihudWxsKSB9CgogICAgdmFsIGltcG9ydGVyID0gcmVtZW1iZXJMYXVuY2hlckZvckFjdGl2aXR5UmVzdWx0KEFjdGl2aXR5UmVzdWx0Q29udHJhY3RzLk9wZW5NdWx0aXBsZURvY3VtZW50cygpKSB7IHVyaXMgLT4KICAgICAgICBpZiAodXJpcy5pc05vdEVtcHR5KCkpIGV4cG9ydGVyLnJ1bih7IHBsYW4gPSBiYWNrdXAuaW5zcGVjdCh1cmlzKSB9LCBudWxsKQogICAgfQoKICAgIHBsYW4/LmxldCB7IGN1cnJlbnQgLT4KICAgICAgICBJbXBvcnREaWFsb2coCiAgICAgICAgICAgIHBsYW4gPSBjdXJyZW50LAogICAgICAgICAgICBvbkNvbmZpcm0gPSB7CiAgICAgICAgICAgICAgICBwbGFuID0gbnVsbAogICAgICAgICAgICAgICAgZXhwb3J0ZXIucnVuKHsgYmFja3VwLmFwcGx5KGN1cnJlbnQpIH0sIGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLmJhY2t1cF9pbXBvcnRlZCkpCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIG9uRGlzbWlzcyA9IHsgcGxhbiA9IG51bGwgfSwKICAgICAgICApCiAgICB9CgogICAgdmFsIHBpY2tlZCA9IGxpc3RPZigiY2hhdHMiIHRvIGNoYXRzLCAic2V0dGluZ3MiIHRvIHNldHRpbmdzLCAibWVtb3J5IiB0byBtZW1vcnksICJza2lsbHMiIHRvIHNraWxscykuZmlsdGVyIHsgaXQuc2Vjb25kIH0KCiAgICBTZXR0aW5nc1NjYWZmb2xkKHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnNldHRpbmdzX2JhY2t1cCksIG9uQmFjaykgeyBwYWRkaW5nIC0+CiAgICAgICAgQ29sdW1uKE1vZGlmaWVyLnNldHRpbmdzUGFnZShwYWRkaW5nKSkgewogICAgICAgICAgICBpZiAoZXhwb3J0ZXIuYnVzeSkgTGluZWFyUHJvZ3Jlc3NJbmRpY2F0b3IoTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkucGFkZGluZyhib3R0b20gPSA4LmRwKSkKICAgICAgICAgICAgQ2FyZEdyb3VwIHsKICAgICAgICAgICAgICAgIGNhcmQgeyBzaGFwZSAtPiBDaGVja0NhcmQoTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuQ2hhdCwgUi5zdHJpbmcuYmFja3VwX2V4cG9ydF9jaGF0cywgY2hhdHMsIHsgY2hhdHMgPSBpdCB9LCBzaGFwZSkgfQogICAgICAgICAgICAgICAgY2FyZCB7IHNoYXBlIC0+IENoZWNrQ2FyZChNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5UdW5lLCBSLnN0cmluZy5iYWNrdXBfZXhwb3J0X3NldHRpbmdzLCBzZXR0aW5ncywgeyBzZXR0aW5ncyA9IGl0IH0sIHNoYXBlKSB9CiAgICAgICAgICAgICAgICBjYXJkIHsgc2hhcGUgLT4gQ2hlY2tDYXJkKE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLk5ldXJvbG9neSwgUi5zdHJpbmcuYmFja3VwX2V4cG9ydF9tZW1vcnksIG1lbW9yeSwgeyBtZW1vcnkgPSBpdCB9LCBzaGFwZSkgfQogICAgICAgICAgICAgICAgY2FyZCB7IHNoYXBlIC0+IENoZWNrQ2FyZChNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5NZW51X2Jvb2ssIFIuc3RyaW5nLmJhY2t1cF9leHBvcnRfc2tpbGxzLCBza2lsbHMsIHsgc2tpbGxzID0gaXQgfSwgc2hhcGUpIH0KICAgICAgICAgICAgICAgIGNhcmQgeyBzaGFwZSAtPiBDaGVja0NhcmQoTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuRm9sZGVyX3ppcCwgUi5zdHJpbmcuYmFja3VwX2F0dGFjaG1lbnRzLCBhdHRhY2htZW50cywgeyBhdHRhY2htZW50cyA9IGl0IH0sIHNoYXBlKSB9CiAgICAgICAgICAgICAgICBjYXJkIHsgc2hhcGUgLT4gQ2hlY2tDYXJkKE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLlNoaWVsZF9wZXJzb24sIFIuc3RyaW5nLmJhY2t1cF9zZWNyZXRzLCBzZWNyZXRzLCB7IHNlY3JldHMgPSBpdCB9LCBzaGFwZSkgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIFJvdyhNb2RpZmllci5maWxsTWF4V2lkdGgoKS5wYWRkaW5nKHRvcCA9IDE2LmRwKSwgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMTIuZHApKSB7CiAgICAgICAgICAgICAgICBCdXR0b24oCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIG5hbWUgPSBwaWNrZWQuc2luZ2xlT3JOdWxsKCk/LmZpcnN0ID86ICJleHBvcnQiCiAgICAgICAgICAgICAgICAgICAgICAgIGV4cG9ydGVyLnN0YXJ0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbmFtZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIEV4cG9ydE9wdGlvbnMoY2hhdHMgPSBjaGF0cywgbWVtb3J5ID0gbWVtb3J5LCBzZXR0aW5ncyA9IHNldHRpbmdzLCBza2lsbHMgPSBza2lsbHMsIGF0dGFjaG1lbnRzID0gYXR0YWNobWVudHMsIHNlY3JldHMgPSBzZWNyZXRzKSwKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgZW5hYmxlZCA9ICFleHBvcnRlci5idXN5ICYmIHBpY2tlZC5pc05vdEVtcHR5KCksCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpLAogICAgICAgICAgICAgICAgKSB7IFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYmFja3VwX2V4cG9ydCkpIH0KICAgICAgICAgICAgICAgIEZpbGxlZFRvbmFsQnV0dG9uKAogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IGltcG9ydGVyLmxhdW5jaChhcnJheU9mKCIqLyoiKSkgfSwKICAgICAgICAgICAgICAgICAgICBlbmFibGVkID0gIWV4cG9ydGVyLmJ1c3ksCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpLAogICAgICAgICAgICAgICAgKSB7IFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYmFja3VwX2ltcG9ydCkpIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gQ2hlY2tDYXJkKGljb246IEltYWdlVmVjdG9yLCB0aXRsZTogSW50LCBjaGVja2VkOiBCb29sZWFuLCBvbkNoYW5nZTogKEJvb2xlYW4pIC0+IFVuaXQsIHNoYXBlOiBTaGFwZSkgewogICAgU2V0dGluZ0NhcmQoCiAgICAgICAgaWNvbiA9IGljb24sCiAgICAgICAgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZSh0aXRsZSksCiAgICAgICAgc2hhcGUgPSBzaGFwZSwKICAgICAgICBvbkNsaWNrID0geyBvbkNoYW5nZSghY2hlY2tlZCkgfSwKICAgICAgICB0cmFpbGluZyA9IHsgQ2hlY2tib3goY2hlY2tlZCA9IGNoZWNrZWQsIG9uQ2hlY2tlZENoYW5nZSA9IG51bGwpIH0sCiAgICApCn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIEltcG9ydERpYWxvZyhwbGFuOiBCYWNrdXBQbGFuLCBvbkNvbmZpcm06ICgpIC0+IFVuaXQsIG9uRGlzbWlzczogKCkgLT4gVW5pdCkgewogICAgQWxlcnREaWFsb2coCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5jbGlja0hhcHRpY3MoKSwKICAgICAgICBvbkRpc21pc3NSZXF1ZXN0ID0gb25EaXNtaXNzLAogICAgICAgIHRpdGxlID0geyBUZXh0KHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmJhY2t1cF9pbXBvcnRfdGl0bGUpKSB9LAogICAgICAgIHRleHQgPSB7CiAgICAgICAgICAgIENvbHVtbiB7CiAgICAgICAgICAgICAgICBpZiAocGxhbi5pc0VtcHR5KSBUZXh0KHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmJhY2t1cF9pbXBvcnRfbm90aGluZykpCiAgICAgICAgICAgICAgICBDaGFuZ2VMaW5lKFIuc3RyaW5nLmJhY2t1cF9pbXBvcnRfY2hhdHMsIHBsYW4uY2hhdHMpCiAgICAgICAgICAgICAgICBDaGFuZ2VMaW5lKFIuc3RyaW5nLmJhY2t1cF9pbXBvcnRfbWVtb3J5LCBwbGFuLm1lbW9yaWVzKQogICAgICAgICAgICAgICAgaWYgKHBsYW4uc2V0dGluZ3MpIFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYmFja3VwX2ltcG9ydF9zZXR0aW5ncykpCiAgICAgICAgICAgICAgICBpZiAocGxhbi5hdHRhY2htZW50cyA+IDApIFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYmFja3VwX2ltcG9ydF9hdHRhY2htZW50cywgcGxhbi5hdHRhY2htZW50cykpCiAgICAgICAgICAgICAgICBpZiAocGxhbi5za2lsbHMgPiAwKSBUZXh0KHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmJhY2t1cF9pbXBvcnRfc2tpbGxzLCBwbGFuLnNraWxscykpCiAgICAgICAgICAgICAgICBpZiAocGxhbi51bnJlYWRhYmxlID4gMCkgVGV4dChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5iYWNrdXBfaW1wb3J0X3VucmVhZGFibGUsIHBsYW4udW5yZWFkYWJsZSkpCiAgICAgICAgICAgICAgICBpZiAoIXBsYW4uaXNFbXB0eSkgewogICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgIHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmJhY2t1cF9pbXBvcnRfbm90ZSksCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcodG9wID0gMTIuZHApLAogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAgY29uZmlybUJ1dHRvbiA9IHsKICAgICAgICAgICAgaWYgKCFwbGFuLmlzRW1wdHkpIFRleHRCdXR0b24ob25DbGljayA9IG9uQ29uZmlybSkgeyBUZXh0KHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmJhY2t1cF9pbXBvcnRfY29uZmlybSkpIH0KICAgICAgICB9LAogICAgICAgIGRpc21pc3NCdXR0b24gPSB7IFRleHRCdXR0b24ob25DbGljayA9IG9uRGlzbWlzcykgeyBUZXh0KHN0cmluZ1Jlc291cmNlKGlmIChwbGFuLmlzRW1wdHkpIFIuc3RyaW5nLmJhY2t1cF9pbXBvcnRfY2xvc2UgZWxzZSBSLnN0cmluZy5iYWNrdXBfaW1wb3J0X2NhbmNlbCkpIH0gfSwKICAgICkKfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gQ2hhbmdlTGluZSh0ZW1wbGF0ZTogSW50LCBjaGFuZ2U6IENoYW5nZSkgewogICAgaWYgKGNoYW5nZS50b3RhbCArIGNoYW5nZS5zYW1lID4gMCkgVGV4dChzdHJpbmdSZXNvdXJjZSh0ZW1wbGF0ZSwgY2hhbmdlLmFkZGVkLCBjaGFuZ2UucmVwbGFjZWQsIGNoYW5nZS5zYW1lKSkKfQo=
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.Checkbox
+import androidx.compose.material3.FilledTonalButton
+import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Chat
+import com.composables.icons.materialsymbols.rounded.Folder_zip
+import com.composables.icons.materialsymbols.rounded.Menu_book
+import com.composables.icons.materialsymbols.rounded.Neurology
+import com.composables.icons.materialsymbols.rounded.Shield_person
+import com.composables.icons.materialsymbols.rounded.Tune
+import dev.huecoder.md3agent.App
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.backup.BackupPlan
+import dev.huecoder.md3agent.data.backup.Change
+import dev.huecoder.md3agent.data.backup.ExportOptions
+import dev.huecoder.md3agent.ui.components.SettingsScaffold
+import dev.huecoder.md3agent.ui.haptics.clickHaptics
+
+@Composable
+fun BackupScreen(onBack: () -> Unit) {
+    val context = LocalContext.current
+    val backup = (context.applicationContext as App).container.backup
+    val exporter = rememberExporter()
+    var chats by rememberSaveable { mutableStateOf(true) }
+    var settings by rememberSaveable { mutableStateOf(true) }
+    var memory by rememberSaveable { mutableStateOf(true) }
+    var skills by rememberSaveable { mutableStateOf(true) }
+    var attachments by rememberSaveable { mutableStateOf(false) }
+    var secrets by rememberSaveable { mutableStateOf(false) }
+    var plan by remember { mutableStateOf<BackupPlan?>(null) }
+
+    val importer = rememberLauncherForActivityResult(ActivityResultContracts.OpenMultipleDocuments()) { uris ->
+        if (uris.isNotEmpty()) exporter.run({ plan = backup.inspect(uris) }, null)
+    }
+
+    plan?.let { current ->
+        ImportDialog(
+            plan = current,
+            onConfirm = {
+                plan = null
+                exporter.run({ backup.apply(current) }, context.getString(R.string.backup_imported))
+            },
+            onDismiss = { plan = null },
+        )
+    }
+
+    val picked = listOf("chats" to chats, "settings" to settings, "memory" to memory, "skills" to skills).filter { it.second }
+
+    SettingsScaffold(stringResource(R.string.settings_backup), onBack) { padding ->
+        Column(Modifier.settingsPage(padding)) {
+            if (exporter.busy) LinearProgressIndicator(Modifier.fillMaxWidth().padding(bottom = 8.dp))
+            CardGroup {
+                card { shape -> CheckCard(MaterialSymbols.Rounded.Chat, R.string.backup_export_chats, chats, { chats = it }, shape) }
+                card { shape -> CheckCard(MaterialSymbols.Rounded.Tune, R.string.backup_export_settings, settings, { settings = it }, shape) }
+                card { shape -> CheckCard(MaterialSymbols.Rounded.Neurology, R.string.backup_export_memory, memory, { memory = it }, shape) }
+                card { shape -> CheckCard(MaterialSymbols.Rounded.Menu_book, R.string.backup_export_skills, skills, { skills = it }, shape) }
+                card { shape -> CheckCard(MaterialSymbols.Rounded.Folder_zip, R.string.backup_attachments, attachments, { attachments = it }, shape) }
+                card { shape -> CheckCard(MaterialSymbols.Rounded.Shield_person, R.string.backup_secrets, secrets, { secrets = it }, shape) }
+            }
+            Row(Modifier.fillMaxWidth().padding(top = 16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                Button(
+                    onClick = {
+                        val name = picked.singleOrNull()?.first ?: "export"
+                        exporter.start(
+                            name,
+                            ExportOptions(chats = chats, memory = memory, settings = settings, skills = skills, attachments = attachments, secrets = secrets),
+                        )
+                    },
+                    enabled = !exporter.busy && picked.isNotEmpty(),
+                    modifier = Modifier.weight(1f),
+                ) { Text(stringResource(R.string.backup_export)) }
+                FilledTonalButton(
+                    onClick = { importer.launch(arrayOf("*/*")) },
+                    enabled = !exporter.busy,
+                    modifier = Modifier.weight(1f),
+                ) { Text(stringResource(R.string.backup_import)) }
+            }
+        }
+    }
+}
+
+@Composable
+private fun CheckCard(icon: ImageVector, title: Int, checked: Boolean, onChange: (Boolean) -> Unit, shape: Shape) {
+    SettingCard(
+        icon = icon,
+        title = stringResource(title),
+        shape = shape,
+        onClick = { onChange(!checked) },
+        trailing = { Checkbox(checked = checked, onCheckedChange = null) },
+    )
+}
+
+@Composable
+private fun ImportDialog(plan: BackupPlan, onConfirm: () -> Unit, onDismiss: () -> Unit) {
+    AlertDialog(
+        modifier = Modifier.clickHaptics(),
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.backup_import_title)) },
+        text = {
+            Column {
+                if (plan.isEmpty) Text(stringResource(R.string.backup_import_nothing))
+                ChangeLine(R.string.backup_import_chats, plan.chats)
+                ChangeLine(R.string.backup_import_memory, plan.memories)
+                if (plan.settings) Text(stringResource(R.string.backup_import_settings))
+                if (plan.attachments > 0) Text(stringResource(R.string.backup_import_attachments, plan.attachments))
+                if (plan.skills > 0) Text(stringResource(R.string.backup_import_skills, plan.skills))
+                if (plan.unreadable > 0) Text(stringResource(R.string.backup_import_unreadable, plan.unreadable))
+                if (!plan.isEmpty) {
+                    Text(
+                        stringResource(R.string.backup_import_note),
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.padding(top = 12.dp),
+                    )
+                }
+            }
+        },
+        confirmButton = {
+            if (!plan.isEmpty) TextButton(onClick = onConfirm) { Text(stringResource(R.string.backup_import_confirm)) }
+        },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(if (plan.isEmpty) R.string.backup_import_close else R.string.backup_import_cancel)) } },
+    )
+}
+
+@Composable
+private fun ChangeLine(template: Int, change: Change) {
+    if (change.total + change.same > 0) Text(stringResource(template, change.added, change.replaced, change.same))
+}

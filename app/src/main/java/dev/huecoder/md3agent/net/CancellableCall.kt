@@ -1,1 +1,27 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubmV0CgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVN0YXJ0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuYXdhaXRDYW5jZWxsYXRpb24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jb3JvdXRpbmVTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQgb2todHRwMy5DYWxsCmltcG9ydCBva2h0dHAzLlJlc3BvbnNlCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5hdG9taWMuQXRvbWljQm9vbGVhbgoKaW50ZXJuYWwgc3VzcGVuZCBmdW4gPFQ+IENhbGwuZXhlY3V0ZUNhbmNlbGxhYmxlKGNvbnN1bWU6IHN1c3BlbmQgKFJlc3BvbnNlKSAtPiBUKTogVCA9IGNvcm91dGluZVNjb3BlIHsKICAgIHZhbCBjYWxsID0gdGhpc0BleGVjdXRlQ2FuY2VsbGFibGUKICAgIHZhbCBzZXR0bGVkID0gQXRvbWljQm9vbGVhbihmYWxzZSkKICAgIHZhbCBhYm9ydE9uQ2FuY2VsID0gbGF1bmNoKHN0YXJ0ID0gQ29yb3V0aW5lU3RhcnQuVU5ESVNQQVRDSEVEKSB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgYXdhaXRDYW5jZWxsYXRpb24oKQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIGlmICghc2V0dGxlZC5nZXQoKSkgY2FsbC5jYW5jZWwoKQogICAgICAgIH0KICAgIH0KICAgIHRyeSB7CiAgICAgICAgY2FsbC5leGVjdXRlKCkudXNlIHsgY29uc3VtZShpdCkgfQogICAgfSBmaW5hbGx5IHsKICAgICAgICBzZXR0bGVkLnNldCh0cnVlKQogICAgICAgIGFib3J0T25DYW5jZWwuY2FuY2VsKCkKICAgIH0KfQo=
+package dev.huecoder.md3agent.net
+
+import kotlinx.coroutines.CoroutineStart
+import kotlinx.coroutines.awaitCancellation
+import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.launch
+import okhttp3.Call
+import okhttp3.Response
+import java.util.concurrent.atomic.AtomicBoolean
+
+internal suspend fun <T> Call.executeCancellable(consume: suspend (Response) -> T): T = coroutineScope {
+    val call = this@executeCancellable
+    val settled = AtomicBoolean(false)
+    val abortOnCancel = launch(start = CoroutineStart.UNDISPATCHED) {
+        try {
+            awaitCancellation()
+        } finally {
+            if (!settled.get()) call.cancel()
+        }
+    }
+    try {
+        call.execute().use { consume(it) }
+    } finally {
+        settled.set(true)
+        abortOnCancel.cancel()
+    }
+}

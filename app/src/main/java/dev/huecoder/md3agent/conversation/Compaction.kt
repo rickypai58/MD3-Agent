@@ -1,1 +1,25 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZUVudGl0eQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZVJvbGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5jaGF0cy5SZWFkQ2hhdFRvb2wKCm9iamVjdCBDb21wYWN0aW9uIHsKICAgIGZ1biBlZmZlY3RpdmUoaGlzdG9yeTogTGlzdDxNZXNzYWdlRW50aXR5Pik6IExpc3Q8TWVzc2FnZUVudGl0eT4gewogICAgICAgIHZhbCBhdCA9IGhpc3RvcnkuaW5kZXhPZkxhc3QgeyBpdC5yb2xlID09IE1lc3NhZ2VSb2xlLkNPTVBBQ1RJT04gfQogICAgICAgIGlmIChhdCA8IDApIHJldHVybiBoaXN0b3J5CiAgICAgICAgdmFsIHN1bW1hcnkgPSBoaXN0b3J5W2F0XS5sZXQgeyBpdC5jb3B5KHJvbGUgPSBNZXNzYWdlUm9sZS5VU0VSLCBjb250ZW50ID0gd3JhcChpdC5jb250ZW50KSwgYXR0YWNobWVudHNKc29uID0gbnVsbCwgY29udGV4dE5vdGUgPSBudWxsKSB9CiAgICAgICAgcmV0dXJuIGxpc3RPZihzdW1tYXJ5KSArIGhpc3RvcnkuZHJvcChhdCArIDEpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gd3JhcChzdW1tYXJ5OiBTdHJpbmcpID0KICAgICAgICAiVGhlIGNvbnZlcnNhdGlvbiBzbyBmYXIgd2FzIGNvbXBhY3RlZCB0byBzYXZlIGNvbnRleHQuIFRoaXMgaXMgeW91ciBzdW1tYXJ5IG9mIGV2ZXJ5dGhpbmcgYmVmb3JlIHRoaXMgcG9pbnQ6XG5cbiIgKwogICAgICAgICAgICBzdW1tYXJ5LnRyaW0oKSArICJcblxuIiArCiAgICAgICAgICAgICJJZiB5b3UgbmVlZCB0aGUgZXhhY3QgZWFybGllciB3b3JkaW5nLCBjYWxsICR7UmVhZENoYXRUb29sLk5BTUV9IHdpdGhvdXQgY2hhdF9pZCBhbmQgcGFnZSBiYWNrIHdpdGggb2Zmc2V0LiIKCiAgICBjb25zdCB2YWwgSU5TVFJVQ1RJT04gPSAiV3JpdGUgYSBoYW5kb2ZmIHN1bW1hcnkgb2YgdGhpcyBjb252ZXJzYXRpb24uIEV2ZXJ5dGhpbmcgYWJvdmUgd2lsbCBiZSBkcm9wcGVkIGZyb20geW91ciBjb250ZXh0IGFuZCByZXBsYWNlZCBieSB5b3VyIHN1bW1hcnksICIgKwogICAgICAgICJzbyBpdCBtdXN0IGxldCB5b3UgY29udGludWUgdGhlIHdvcmsgc2VhbWxlc3NseS4gQ292ZXI6IHdoYXQgdGhlIHVzZXIgd2FudHMgYW5kIHdoeTsgZGVjaXNpb25zIG1hZGUgYW5kIHRoZSByZWFzb25zOyAiICsKICAgICAgICAid2hhdCBpcyBkb25lIHNvIGZhciAoZmlsZXMsIHBhdGhzLCBjb21tYW5kcywgcmVzdWx0cyk7IHRoZSBjdXJyZW50IHN0YXRlIGFuZCB3aGF0IGlzIGluIHByb2dyZXNzOyBvcGVuIHF1ZXN0aW9ucyBhbmQgbmV4dCBzdGVwczsgIiArCiAgICAgICAgInRoZSB1c2VyJ3MgcHJlZmVyZW5jZXMgYW5kIGNvbnN0cmFpbnRzLCBhbmQgZmFjdHMgYWJvdXQgdGhlaXIgc2V0dXAgdGhhdCBtYXR0ZXIuIEtlZXAgZXhhY3QgbmFtZXMsIHBhdGhzLCBpZHMsIG51bWJlcnMgYW5kIGFueSBzaG9ydCAiICsKICAgICAgICAiY29kZSBvciBjb21tYW5kcyB5b3Ugd2lsbCBuZWVkIGFnYWluLiBEbyBub3QgY2FsbCB0b29scy4gUmVwbHkgd2l0aCB0aGUgc3VtbWFyeSBvbmx5LCBpbiB0aGUgbGFuZ3VhZ2Ugb2YgdGhlIGNvbnZlcnNhdGlvbiwgbm8gcHJlYW1ibGUuIgp9Cg==
+package dev.huecoder.md3agent.conversation
+
+import dev.huecoder.md3agent.data.db.MessageEntity
+import dev.huecoder.md3agent.data.db.MessageRole
+import dev.huecoder.md3agent.tools.chats.ReadChatTool
+
+object Compaction {
+    fun effective(history: List<MessageEntity>): List<MessageEntity> {
+        val at = history.indexOfLast { it.role == MessageRole.COMPACTION }
+        if (at < 0) return history
+        val summary = history[at].let { it.copy(role = MessageRole.USER, content = wrap(it.content), attachmentsJson = null, contextNote = null) }
+        return listOf(summary) + history.drop(at + 1)
+    }
+
+    private fun wrap(summary: String) =
+        "The conversation so far was compacted to save context. This is your summary of everything before this point:\n\n" +
+            summary.trim() + "\n\n" +
+            "If you need the exact earlier wording, call ${ReadChatTool.NAME} without chat_id and page back with offset."
+
+    const val INSTRUCTION = "Write a handoff summary of this conversation. Everything above will be dropped from your context and replaced by your summary, " +
+        "so it must let you continue the work seamlessly. Cover: what the user wants and why; decisions made and the reasons; " +
+        "what is done so far (files, paths, commands, results); the current state and what is in progress; open questions and next steps; " +
+        "the user's preferences and constraints, and facts about their setup that matter. Keep exact names, paths, ids, numbers and any short " +
+        "code or commands you will need again. Do not call tools. Reply with the summary only, in the language of the conversation, no preamble."
+}

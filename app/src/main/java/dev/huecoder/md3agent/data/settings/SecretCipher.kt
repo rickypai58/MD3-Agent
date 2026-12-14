@@ -1,1 +1,62 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWQuc2VjdXJpdHkua2V5c3RvcmUuS2V5R2VuUGFyYW1ldGVyU3BlYwppbXBvcnQgYW5kcm9pZC5zZWN1cml0eS5rZXlzdG9yZS5LZXlQcm9wZXJ0aWVzCmltcG9ydCBhbmRyb2lkLnV0aWwuQmFzZTY0CmltcG9ydCBqYXZhLnNlY3VyaXR5LktleVN0b3JlCmltcG9ydCBqYXZheC5jcnlwdG8uQ2lwaGVyCmltcG9ydCBqYXZheC5jcnlwdG8uS2V5R2VuZXJhdG9yCmltcG9ydCBqYXZheC5jcnlwdG8uU2VjcmV0S2V5CmltcG9ydCBqYXZheC5jcnlwdG8uc3BlYy5HQ01QYXJhbWV0ZXJTcGVjCgppbnRlcmZhY2UgVGV4dENpcGhlciB7CiAgICBmdW4gZW5jcnlwdChwbGFpblRleHQ6IFN0cmluZyk6IFN0cmluZwoKICAgIGZ1biBkZWNyeXB0KGVuY29kZWQ6IFN0cmluZyk6IFN0cmluZwp9CgpjbGFzcyBTZWNyZXRDaXBoZXIocHJpdmF0ZSB2YWwga2V5QWxpYXM6IFN0cmluZyA9IERFRkFVTFRfS0VZX0FMSUFTKSA6IFRleHRDaXBoZXIgewogICAgcHJpdmF0ZSB2YWwga2V5OiBTZWNyZXRLZXkgYnkgbGF6eSg6OmxvYWRPckNyZWF0ZUtleSkKCiAgICBvdmVycmlkZSBmdW4gZW5jcnlwdChwbGFpblRleHQ6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIGNpcGhlciA9IENpcGhlci5nZXRJbnN0YW5jZShUUkFOU0ZPUk1BVElPTikKICAgICAgICBjaXBoZXIuaW5pdChDaXBoZXIuRU5DUllQVF9NT0RFLCBrZXkpCiAgICAgICAgdmFsIHBheWxvYWQgPSBjaXBoZXIuaXYgKyBjaXBoZXIuZG9GaW5hbChwbGFpblRleHQudG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpKQogICAgICAgIHJldHVybiBCYXNlNjQuZW5jb2RlVG9TdHJpbmcocGF5bG9hZCwgQmFzZTY0Lk5PX1dSQVApCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGRlY3J5cHQoZW5jb2RlZDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgcGF5bG9hZCA9IEJhc2U2NC5kZWNvZGUoZW5jb2RlZCwgQmFzZTY0Lk5PX1dSQVApCiAgICAgICAgdmFsIGl2ID0gcGF5bG9hZC5jb3B5T2ZSYW5nZSgwLCBJVl9TSVpFX0JZVEVTKQogICAgICAgIHZhbCBjaXBoZXJUZXh0ID0gcGF5bG9hZC5jb3B5T2ZSYW5nZShJVl9TSVpFX0JZVEVTLCBwYXlsb2FkLnNpemUpCiAgICAgICAgdmFsIGNpcGhlciA9IENpcGhlci5nZXRJbnN0YW5jZShUUkFOU0ZPUk1BVElPTikKICAgICAgICBjaXBoZXIuaW5pdChDaXBoZXIuREVDUllQVF9NT0RFLCBrZXksIEdDTVBhcmFtZXRlclNwZWMoVEFHX1NJWkVfQklUUywgaXYpKQogICAgICAgIHJldHVybiBTdHJpbmcoY2lwaGVyLmRvRmluYWwoY2lwaGVyVGV4dCksIENoYXJzZXRzLlVURl84KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGxvYWRPckNyZWF0ZUtleSgpOiBTZWNyZXRLZXkgewogICAgICAgIHZhbCBrZXlTdG9yZSA9IEtleVN0b3JlLmdldEluc3RhbmNlKEtFWVNUT1JFKS5hcHBseSB7IGxvYWQobnVsbCkgfQogICAgICAgIChrZXlTdG9yZS5nZXRLZXkoa2V5QWxpYXMsIG51bGwpIGFzPyBTZWNyZXRLZXkpPy5sZXQgeyByZXR1cm4gaXQgfQoKICAgICAgICB2YWwgc3BlYyA9IEtleUdlblBhcmFtZXRlclNwZWMuQnVpbGRlcigKICAgICAgICAgICAga2V5QWxpYXMsCiAgICAgICAgICAgIEtleVByb3BlcnRpZXMuUFVSUE9TRV9FTkNSWVBUIG9yIEtleVByb3BlcnRpZXMuUFVSUE9TRV9ERUNSWVBULAogICAgICAgICkKICAgICAgICAgICAgLnNldEJsb2NrTW9kZXMoS2V5UHJvcGVydGllcy5CTE9DS19NT0RFX0dDTSkKICAgICAgICAgICAgLnNldEVuY3J5cHRpb25QYWRkaW5ncyhLZXlQcm9wZXJ0aWVzLkVOQ1JZUFRJT05fUEFERElOR19OT05FKQogICAgICAgICAgICAuc2V0S2V5U2l6ZShLRVlfU0laRV9CSVRTKQogICAgICAgICAgICAuYnVpbGQoKQogICAgICAgIHJldHVybiBLZXlHZW5lcmF0b3IuZ2V0SW5zdGFuY2UoS2V5UHJvcGVydGllcy5LRVlfQUxHT1JJVEhNX0FFUywgS0VZU1RPUkUpCiAgICAgICAgICAgIC5hcHBseSB7IGluaXQoc3BlYykgfQogICAgICAgICAgICAuZ2VuZXJhdGVLZXkoKQogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIERFRkFVTFRfS0VZX0FMSUFTID0gIm1kM2FnZW50LnNldHRpbmdzIgogICAgICAgIGNvbnN0IHZhbCBLRVlTVE9SRSA9ICJBbmRyb2lkS2V5U3RvcmUiCiAgICAgICAgY29uc3QgdmFsIFRSQU5TRk9STUFUSU9OID0gIkFFUy9HQ00vTm9QYWRkaW5nIgogICAgICAgIGNvbnN0IHZhbCBLRVlfU0laRV9CSVRTID0gMjU2CiAgICAgICAgY29uc3QgdmFsIFRBR19TSVpFX0JJVFMgPSAxMjgKICAgICAgICBjb25zdCB2YWwgSVZfU0laRV9CWVRFUyA9IDEyCiAgICB9Cn0K
+package dev.huecoder.md3agent.data.settings
+
+import android.security.keystore.KeyGenParameterSpec
+import android.security.keystore.KeyProperties
+import android.util.Base64
+import java.security.KeyStore
+import javax.crypto.Cipher
+import javax.crypto.KeyGenerator
+import javax.crypto.SecretKey
+import javax.crypto.spec.GCMParameterSpec
+
+interface TextCipher {
+    fun encrypt(plainText: String): String
+
+    fun decrypt(encoded: String): String
+}
+
+class SecretCipher(private val keyAlias: String = DEFAULT_KEY_ALIAS) : TextCipher {
+    private val key: SecretKey by lazy(::loadOrCreateKey)
+
+    override fun encrypt(plainText: String): String {
+        val cipher = Cipher.getInstance(TRANSFORMATION)
+        cipher.init(Cipher.ENCRYPT_MODE, key)
+        val payload = cipher.iv + cipher.doFinal(plainText.toByteArray(Charsets.UTF_8))
+        return Base64.encodeToString(payload, Base64.NO_WRAP)
+    }
+
+    override fun decrypt(encoded: String): String {
+        val payload = Base64.decode(encoded, Base64.NO_WRAP)
+        val iv = payload.copyOfRange(0, IV_SIZE_BYTES)
+        val cipherText = payload.copyOfRange(IV_SIZE_BYTES, payload.size)
+        val cipher = Cipher.getInstance(TRANSFORMATION)
+        cipher.init(Cipher.DECRYPT_MODE, key, GCMParameterSpec(TAG_SIZE_BITS, iv))
+        return String(cipher.doFinal(cipherText), Charsets.UTF_8)
+    }
+
+    private fun loadOrCreateKey(): SecretKey {
+        val keyStore = KeyStore.getInstance(KEYSTORE).apply { load(null) }
+        (keyStore.getKey(keyAlias, null) as? SecretKey)?.let { return it }
+
+        val spec = KeyGenParameterSpec.Builder(
+            keyAlias,
+            KeyProperties.PURPOSE_ENCRYPT or KeyProperties.PURPOSE_DECRYPT,
+        )
+            .setBlockModes(KeyProperties.BLOCK_MODE_GCM)
+            .setEncryptionPaddings(KeyProperties.ENCRYPTION_PADDING_NONE)
+            .setKeySize(KEY_SIZE_BITS)
+            .build()
+        return KeyGenerator.getInstance(KeyProperties.KEY_ALGORITHM_AES, KEYSTORE)
+            .apply { init(spec) }
+            .generateKey()
+    }
+
+    private companion object {
+        const val DEFAULT_KEY_ALIAS = "md3agent.settings"
+        const val KEYSTORE = "AndroidKeyStore"
+        const val TRANSFORMATION = "AES/GCM/NoPadding"
+        const val KEY_SIZE_BITS = 256
+        const val TAG_SIZE_BITS = 128
+        const val IV_SIZE_BYTES = 12
+    }
+}

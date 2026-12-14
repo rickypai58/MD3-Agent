@@ -1,1 +1,33 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmZpbGVzCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZmlsZXMuUmVtb3ZhbEZhbGxiYWNrCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnNoZWxsLlNoZWxsCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuVGltZW91dENhbmNlbGxhdGlvbkV4Y2VwdGlvbgppbXBvcnQgamF2YS5pby5GaWxlCgpjbGFzcyBTaGVsbFJlbW92YWwoCiAgICBwcml2YXRlIHZhbCBhcHBGaWxlczogRmlsZSwKICAgIHByaXZhdGUgdmFsIHNoZWxsRm9yOiBzdXNwZW5kICgpIC0+IFNoZWxsPywKKSA6IFJlbW92YWxGYWxsYmFjayB7CiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biByZW1vdmUoZmlsZTogRmlsZSk6IEJvb2xlYW4gewogICAgICAgIGlmICghZmlsZS5pc0luc2lkZShhcHBGaWxlcykpIHJldHVybiBmYWxzZQogICAgICAgIHZhbCBzaGVsbCA9IHNoZWxsRm9yKCkgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgdmFsIGZpbmlzaGVkID0gdHJ5IHsKICAgICAgICAgICAgc2hlbGwucnVuKCJybSAtcmYgLS0gJHtSb290RmlsZVN0cmVhbXMucXVvdGVkKGZpbGUucGF0aCl9IiwgVElNRU9VVF9NUykuZXhpdENvZGUgPT0gMAogICAgICAgIH0gY2F0Y2ggKGU6IElsbGVnYWxTdGF0ZUV4Y2VwdGlvbikgewogICAgICAgICAgICBmYWxzZQogICAgICAgIH0gY2F0Y2ggKGU6IFRpbWVvdXRDYW5jZWxsYXRpb25FeGNlcHRpb24pIHsKICAgICAgICAgICAgZmFsc2UKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZpbmlzaGVkICYmICFmaWxlLmV4aXN0cygpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gRmlsZS5pc0luc2lkZShmb2xkZXI6IEZpbGUpOiBCb29sZWFuIHsKICAgICAgICB2YWwgYmFzZSA9IGZvbGRlci5jYW5vbmljYWxGaWxlLnBhdGgKICAgICAgICByZXR1cm4gY2Fub25pY2FsRmlsZS5wYXRoLnN0YXJ0c1dpdGgoYmFzZSArIEZpbGUuc2VwYXJhdG9yKQogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIFRJTUVPVVRfTVMgPSA2MF8wMDBMCiAgICB9Cn0K
+package dev.huecoder.md3agent.system.files
+
+import dev.huecoder.md3agent.data.files.RemovalFallback
+import dev.huecoder.md3agent.system.shell.Shell
+import kotlinx.coroutines.TimeoutCancellationException
+import java.io.File
+
+class ShellRemoval(
+    private val appFiles: File,
+    private val shellFor: suspend () -> Shell?,
+) : RemovalFallback {
+    override suspend fun remove(file: File): Boolean {
+        if (!file.isInside(appFiles)) return false
+        val shell = shellFor() ?: return false
+        val finished = try {
+            shell.run("rm -rf -- ${RootFileStreams.quoted(file.path)}", TIMEOUT_MS).exitCode == 0
+        } catch (e: IllegalStateException) {
+            false
+        } catch (e: TimeoutCancellationException) {
+            false
+        }
+        return finished && !file.exists()
+    }
+
+    private fun File.isInside(folder: File): Boolean {
+        val base = folder.canonicalFile.path
+        return canonicalFile.path.startsWith(base + File.separator)
+    }
+
+    private companion object {
+        const val TIMEOUT_MS = 60_000L
+    }
+}

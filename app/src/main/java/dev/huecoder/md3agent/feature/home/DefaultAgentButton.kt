@@ -1,1 +1,32 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5ob21lCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmNsaWNrYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLkNpcmNsZVNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZHJhdy5jbGlwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdSZXNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5zZW1hbnRpY3MuUm9sZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmF2YXRhci5BZ2VudExvb2sKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLkFnZW50QXZhdGFyCgpAQ29tcG9zYWJsZQpmdW4gRGVmYXVsdEFnZW50QnV0dG9uKGxvb2s6IEFnZW50TG9vaywgb25DbGljazogKCkgLT4gVW5pdCwgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIpIHsKICAgIEJveCgKICAgICAgICBjb250ZW50QWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlciwKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyCiAgICAgICAgICAgIC5zaXplKFRPVUNIX1RBUkdFVCkKICAgICAgICAgICAgLmNsaXAoQ2lyY2xlU2hhcGUpCiAgICAgICAgICAgIC5jbGlja2FibGUob25DbGlja0xhYmVsID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuaG9tZV9hZ2VudF9waWNrZXIpLCByb2xlID0gUm9sZS5CdXR0b24sIG9uQ2xpY2sgPSBvbkNsaWNrKSwKICAgICkgewogICAgICAgIEFnZW50QXZhdGFyKGlzV29ya2luZyA9IGZhbHNlLCBzaXplID0gQVZBVEFSX1NJWkUsIGxvb2sgPSBsb29rLCB3YXRjaGluZ0JlbG93ID0gdHJ1ZSkKICAgIH0KfQoKcHJpdmF0ZSB2YWwgVE9VQ0hfVEFSR0VUID0gNDguZHAKcHJpdmF0ZSB2YWwgQVZBVEFSX1NJWkUgPSA0MC5kcAo=
+package dev.huecoder.md3agent.feature.home
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.unit.dp
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.ui.avatar.AgentLook
+import dev.huecoder.md3agent.ui.components.AgentAvatar
+
+@Composable
+fun DefaultAgentButton(look: AgentLook, onClick: () -> Unit, modifier: Modifier = Modifier) {
+    Box(
+        contentAlignment = Alignment.Center,
+        modifier = modifier
+            .size(TOUCH_TARGET)
+            .clip(CircleShape)
+            .clickable(onClickLabel = stringResource(R.string.home_agent_picker), role = Role.Button, onClick = onClick),
+    ) {
+        AgentAvatar(isWorking = false, size = AVATAR_SIZE, look = look, watchingBelow = true)
+    }
+}
+
+private val TOUCH_TARGET = 48.dp
+private val AVATAR_SIZE = 40.dp

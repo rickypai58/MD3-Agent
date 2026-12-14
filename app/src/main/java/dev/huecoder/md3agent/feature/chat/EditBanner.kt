@@ -1,1 +1,36 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbkJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdSZXNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLk1hdGVyaWFsU3ltYm9scwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkNsb3NlCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuRWRpdAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LlIKCkBDb21wb3NhYmxlCmZ1biBFZGl0QmFubmVyKG9uQ2FuY2VsOiAoKSAtPiBVbml0LCBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllcikgewogICAgdmFsIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50CiAgICBSb3codmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwgbW9kaWZpZXIgPSBtb2RpZmllci5maWxsTWF4V2lkdGgoKS5wYWRkaW5nKHN0YXJ0ID0gMTYuZHApKSB7CiAgICAgICAgSWNvbihNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5FZGl0LCBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsLCB0aW50ID0gY29sb3IsIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSgxOC5kcCkpCiAgICAgICAgVGV4dCgKICAgICAgICAgICAgc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuY2hhdF9lZGl0aW5nKSwKICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkubGFiZWxMYXJnZSwKICAgICAgICAgICAgY29sb3IgPSBjb2xvciwKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpLnBhZGRpbmcoc3RhcnQgPSA4LmRwKSwKICAgICAgICApCiAgICAgICAgSWNvbkJ1dHRvbihvbkNsaWNrID0gb25DYW5jZWwsIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSg0MC5kcCkpIHsKICAgICAgICAgICAgSWNvbihNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5DbG9zZSwgY29udGVudERlc2NyaXB0aW9uID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuY2hhdF9lZGl0X2NhbmNlbCksIHRpbnQgPSBjb2xvciwgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDIwLmRwKSkKICAgICAgICB9CiAgICB9Cn0K
+package dev.huecoder.md3agent.feature.chat
+
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Close
+import com.composables.icons.materialsymbols.rounded.Edit
+import dev.huecoder.md3agent.R
+
+@Composable
+fun EditBanner(onCancel: () -> Unit, modifier: Modifier = Modifier) {
+    val color = MaterialTheme.colorScheme.onSurfaceVariant
+    Row(verticalAlignment = Alignment.CenterVertically, modifier = modifier.fillMaxWidth().padding(start = 16.dp)) {
+        Icon(MaterialSymbols.Rounded.Edit, contentDescription = null, tint = color, modifier = Modifier.size(18.dp))
+        Text(
+            stringResource(R.string.chat_editing),
+            style = MaterialTheme.typography.labelLarge,
+            color = color,
+            modifier = Modifier.weight(1f).padding(start = 8.dp),
+        )
+        IconButton(onClick = onCancel, modifier = Modifier.size(40.dp)) {
+            Icon(MaterialSymbols.Rounded.Close, contentDescription = stringResource(R.string.chat_edit_cancel), tint = color, modifier = Modifier.size(20.dp))
+        }
+    }
+}

@@ -1,1 +1,64 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuYXZhdGFyCgppbXBvcnQga290bGluLm1hdGguY29zCmltcG9ydCBrb3RsaW4ubWF0aC5zaW4KaW1wb3J0IGtvdGxpbi5tYXRoLnNxcnQKCmRhdGEgY2xhc3MgVmVjMyh2YWwgeDogRmxvYXQsIHZhbCB5OiBGbG9hdCwgdmFsIHo6IEZsb2F0KSB7CiAgICB2YWwgbGVuZ3RoOiBGbG9hdCBnZXQoKSA9IHNxcnQoeCAqIHggKyB5ICogeSArIHogKiB6KQoKICAgIG9wZXJhdG9yIGZ1biBwbHVzKG90aGVyOiBWZWMzKSA9IFZlYzMoeCArIG90aGVyLngsIHkgKyBvdGhlci55LCB6ICsgb3RoZXIueikKICAgIG9wZXJhdG9yIGZ1biBtaW51cyhvdGhlcjogVmVjMykgPSBWZWMzKHggLSBvdGhlci54LCB5IC0gb3RoZXIueSwgeiAtIG90aGVyLnopCiAgICBvcGVyYXRvciBmdW4gdGltZXMoc2NhbGU6IEZsb2F0KSA9IFZlYzMoeCAqIHNjYWxlLCB5ICogc2NhbGUsIHogKiBzY2FsZSkKICAgIG9wZXJhdG9yIGZ1biB1bmFyeU1pbnVzKCkgPSBWZWMzKC14LCAteSwgLXopCgogICAgaW5maXggZnVuIGNyb3NzKG90aGVyOiBWZWMzKSA9IFZlYzMoeSAqIG90aGVyLnogLSB6ICogb3RoZXIueSwgeiAqIG90aGVyLnggLSB4ICogb3RoZXIueiwgeCAqIG90aGVyLnkgLSB5ICogb3RoZXIueCkKCiAgICBmdW4gbm9ybWFsaXplZCgpOiBWZWMzID0gbGVuZ3RoLmxldCB7IGlmIChpdCA+IDBmKSB0aGlzICogKDFmIC8gaXQpIGVsc2UgdGhpcyB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgdmFsIFplcm8gPSBWZWMzKDBmLCAwZiwgMGYpCiAgICAgICAgdmFsIFJpZ2h0ID0gVmVjMygxZiwgMGYsIDBmKQogICAgICAgIHZhbCBEb3duID0gVmVjMygwZiwgMWYsIDBmKQogICAgICAgIHZhbCBGcm9udCA9IFZlYzMoMGYsIDBmLCAxZikKICAgIH0KfQoKZGF0YSBjbGFzcyBPcmllbnRhdGlvbih2YWwgdzogRmxvYXQsIHZhbCB4OiBGbG9hdCwgdmFsIHk6IEZsb2F0LCB2YWwgejogRmxvYXQpIHsKICAgIG9wZXJhdG9yIGZ1biB0aW1lcyhvdGhlcjogT3JpZW50YXRpb24pID0gT3JpZW50YXRpb24oCiAgICAgICAgdyAqIG90aGVyLncgLSB4ICogb3RoZXIueCAtIHkgKiBvdGhlci55IC0geiAqIG90aGVyLnosCiAgICAgICAgdyAqIG90aGVyLnggKyB4ICogb3RoZXIudyArIHkgKiBvdGhlci56IC0geiAqIG90aGVyLnksCiAgICAgICAgdyAqIG90aGVyLnkgLSB4ICogb3RoZXIueiArIHkgKiBvdGhlci53ICsgeiAqIG90aGVyLngsCiAgICAgICAgdyAqIG90aGVyLnogKyB4ICogb3RoZXIueSAtIHkgKiBvdGhlci54ICsgeiAqIG90aGVyLncsCiAgICApCgogICAgZnVuIHJvdGF0ZSh2ZWN0b3I6IFZlYzMpOiBWZWMzIHsKICAgICAgICB2YWwgYXhpcyA9IFZlYzMoeCwgeSwgeikKICAgICAgICB2YWwgdHdpY2UgPSAoYXhpcyBjcm9zcyB2ZWN0b3IpICogMmYKICAgICAgICByZXR1cm4gdmVjdG9yICsgdHdpY2UgKiB3ICsgKGF4aXMgY3Jvc3MgdHdpY2UpCiAgICB9CgogICAgZnVuIHNwdW4oYW5ndWxhclZlbG9jaXR5OiBWZWMzLCBzZWNvbmRzOiBGbG9hdCk6IE9yaWVudGF0aW9uIHsKICAgICAgICB2YWwgc3BlZWQgPSBhbmd1bGFyVmVsb2NpdHkubGVuZ3RoCiAgICAgICAgaWYgKHNwZWVkICogc2Vjb25kcyA8IEVQU0lMT04pIHJldHVybiB0aGlzCiAgICAgICAgcmV0dXJuIChhcm91bmQoYW5ndWxhclZlbG9jaXR5ICogKDFmIC8gc3BlZWQpLCBzcGVlZCAqIHNlY29uZHMpICogdGhpcykubm9ybWFsaXplZCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbm9ybWFsaXplZCgpOiBPcmllbnRhdGlvbiB7CiAgICAgICAgdmFsIG5vcm0gPSBzcXJ0KHcgKiB3ICsgeCAqIHggKyB5ICogeSArIHogKiB6KQogICAgICAgIHJldHVybiBPcmllbnRhdGlvbih3IC8gbm9ybSwgeCAvIG5vcm0sIHkgLyBub3JtLCB6IC8gbm9ybSkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBFUFNJTE9OID0gMWUtNmYKCiAgICAgICAgdmFsIElkZW50aXR5ID0gT3JpZW50YXRpb24oMWYsIDBmLCAwZiwgMGYpCgogICAgICAgIGZ1biBhcm91bmQoYXhpczogVmVjMywgcmFkaWFuczogRmxvYXQpOiBPcmllbnRhdGlvbiB7CiAgICAgICAgICAgIHZhbCB1bml0ID0gYXhpcy5ub3JtYWxpemVkKCkKICAgICAgICAgICAgdmFsIGhhbGYgPSByYWRpYW5zIC8gMmYKICAgICAgICAgICAgdmFsIHMgPSBzaW4oaGFsZikKICAgICAgICAgICAgcmV0dXJuIE9yaWVudGF0aW9uKGNvcyhoYWxmKSwgdW5pdC54ICogcywgdW5pdC55ICogcywgdW5pdC56ICogcykKICAgICAgICB9CiAgICB9Cn0K
+package dev.huecoder.md3agent.ui.avatar
+
+import kotlin.math.cos
+import kotlin.math.sin
+import kotlin.math.sqrt
+
+data class Vec3(val x: Float, val y: Float, val z: Float) {
+    val length: Float get() = sqrt(x * x + y * y + z * z)
+
+    operator fun plus(other: Vec3) = Vec3(x + other.x, y + other.y, z + other.z)
+    operator fun minus(other: Vec3) = Vec3(x - other.x, y - other.y, z - other.z)
+    operator fun times(scale: Float) = Vec3(x * scale, y * scale, z * scale)
+    operator fun unaryMinus() = Vec3(-x, -y, -z)
+
+    infix fun cross(other: Vec3) = Vec3(y * other.z - z * other.y, z * other.x - x * other.z, x * other.y - y * other.x)
+
+    fun normalized(): Vec3 = length.let { if (it > 0f) this * (1f / it) else this }
+
+    companion object {
+        val Zero = Vec3(0f, 0f, 0f)
+        val Right = Vec3(1f, 0f, 0f)
+        val Down = Vec3(0f, 1f, 0f)
+        val Front = Vec3(0f, 0f, 1f)
+    }
+}
+
+data class Orientation(val w: Float, val x: Float, val y: Float, val z: Float) {
+    operator fun times(other: Orientation) = Orientation(
+        w * other.w - x * other.x - y * other.y - z * other.z,
+        w * other.x + x * other.w + y * other.z - z * other.y,
+        w * other.y - x * other.z + y * other.w + z * other.x,
+        w * other.z + x * other.y - y * other.x + z * other.w,
+    )
+
+    fun rotate(vector: Vec3): Vec3 {
+        val axis = Vec3(x, y, z)
+        val twice = (axis cross vector) * 2f
+        return vector + twice * w + (axis cross twice)
+    }
+
+    fun spun(angularVelocity: Vec3, seconds: Float): Orientation {
+        val speed = angularVelocity.length
+        if (speed * seconds < EPSILON) return this
+        return (around(angularVelocity * (1f / speed), speed * seconds) * this).normalized()
+    }
+
+    private fun normalized(): Orientation {
+        val norm = sqrt(w * w + x * x + y * y + z * z)
+        return Orientation(w / norm, x / norm, y / norm, z / norm)
+    }
+
+    companion object {
+        private const val EPSILON = 1e-6f
+
+        val Identity = Orientation(1f, 0f, 0f, 0f)
+
+        fun around(axis: Vec3, radians: Float): Orientation {
+            val unit = axis.normalized()
+            val half = radians / 2f
+            val s = sin(half)
+            return Orientation(cos(half), unit.x * s, unit.y * s, unit.z * s)
+        }
+    }
+}

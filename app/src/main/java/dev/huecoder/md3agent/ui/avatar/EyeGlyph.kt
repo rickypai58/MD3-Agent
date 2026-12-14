@@ -1,1 +1,35 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuYXZhdGFyCgpkYXRhIGNsYXNzIEdseXBoU3Ryb2tlKHZhbCBzdGFydFg6IEZsb2F0LCB2YWwgc3RhcnRZOiBGbG9hdCwgdmFsIGVuZFg6IEZsb2F0LCB2YWwgZW5kWTogRmxvYXQpIHsKICAgIGZ1biBtaXJyb3JlZCgpID0gR2x5cGhTdHJva2UoLXN0YXJ0WCwgc3RhcnRZLCAtZW5kWCwgZW5kWSkKfQoKZW51bSBjbGFzcyBFeWVHbHlwaCB7CiAgICBQbGFpbiwKICAgIFNxdWludCwKICAgIENyb3NzOwoKICAgIGZ1biBzdHJva2VzKG1pcnJvcmVkOiBCb29sZWFuKTogTGlzdDxHbHlwaFN0cm9rZT4gewogICAgICAgIHZhbCBzdHJva2VzID0gd2hlbiAodGhpcykgewogICAgICAgICAgICBQbGFpbiAtPiBlbXB0eUxpc3QoKQogICAgICAgICAgICBTcXVpbnQgLT4gU1FVSU5UCiAgICAgICAgICAgIENyb3NzIC0+IENST1NTCiAgICAgICAgfQogICAgICAgIHJldHVybiBpZiAobWlycm9yZWQpIHN0cm9rZXMubWFwKEdseXBoU3Ryb2tlOjptaXJyb3JlZCkgZWxzZSBzdHJva2VzCiAgICB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgU1FVSU5UX0hBTEZfV0lEVEggPSAwLjE2ZgogICAgICAgIGNvbnN0IHZhbCBTUVVJTlRfSEFMRl9IRUlHSFQgPSAwLjJmCiAgICAgICAgY29uc3QgdmFsIENST1NTX0hBTEZfU0laRSA9IDAuMTlmCgogICAgICAgIHZhbCBTUVVJTlQgPSBsaXN0T2YoCiAgICAgICAgICAgIEdseXBoU3Ryb2tlKC1TUVVJTlRfSEFMRl9XSURUSCwgLVNRVUlOVF9IQUxGX0hFSUdIVCwgU1FVSU5UX0hBTEZfV0lEVEgsIDBmKSwKICAgICAgICAgICAgR2x5cGhTdHJva2UoU1FVSU5UX0hBTEZfV0lEVEgsIDBmLCAtU1FVSU5UX0hBTEZfV0lEVEgsIFNRVUlOVF9IQUxGX0hFSUdIVCksCiAgICAgICAgKQogICAgICAgIHZhbCBDUk9TUyA9IGxpc3RPZigKICAgICAgICAgICAgR2x5cGhTdHJva2UoLUNST1NTX0hBTEZfU0laRSwgLUNST1NTX0hBTEZfU0laRSwgQ1JPU1NfSEFMRl9TSVpFLCBDUk9TU19IQUxGX1NJWkUpLAogICAgICAgICAgICBHbHlwaFN0cm9rZShDUk9TU19IQUxGX1NJWkUsIC1DUk9TU19IQUxGX1NJWkUsIC1DUk9TU19IQUxGX1NJWkUsIENST1NTX0hBTEZfU0laRSksCiAgICAgICAgKQogICAgfQp9Cg==
+package dev.huecoder.md3agent.ui.avatar
+
+data class GlyphStroke(val startX: Float, val startY: Float, val endX: Float, val endY: Float) {
+    fun mirrored() = GlyphStroke(-startX, startY, -endX, endY)
+}
+
+enum class EyeGlyph {
+    Plain,
+    Squint,
+    Cross;
+
+    fun strokes(mirrored: Boolean): List<GlyphStroke> {
+        val strokes = when (this) {
+            Plain -> emptyList()
+            Squint -> SQUINT
+            Cross -> CROSS
+        }
+        return if (mirrored) strokes.map(GlyphStroke::mirrored) else strokes
+    }
+
+    private companion object {
+        const val SQUINT_HALF_WIDTH = 0.16f
+        const val SQUINT_HALF_HEIGHT = 0.2f
+        const val CROSS_HALF_SIZE = 0.19f
+
+        val SQUINT = listOf(
+            GlyphStroke(-SQUINT_HALF_WIDTH, -SQUINT_HALF_HEIGHT, SQUINT_HALF_WIDTH, 0f),
+            GlyphStroke(SQUINT_HALF_WIDTH, 0f, -SQUINT_HALF_WIDTH, SQUINT_HALF_HEIGHT),
+        )
+        val CROSS = listOf(
+            GlyphStroke(-CROSS_HALF_SIZE, -CROSS_HALF_SIZE, CROSS_HALF_SIZE, CROSS_HALF_SIZE),
+            GlyphStroke(CROSS_HALF_SIZE, -CROSS_HALF_SIZE, -CROSS_HALF_SIZE, CROSS_HALF_SIZE),
+        )
+    }
+}

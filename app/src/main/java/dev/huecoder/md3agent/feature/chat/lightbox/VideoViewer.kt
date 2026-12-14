@@ -1,1 +1,58 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0LmxpZ2h0Ym94CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJhY2tncm91bmQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQm94CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4U2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQubmF2aWdhdGlvbkJhcnNQYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc3lzdGVtQmFyc1BhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuTGF1bmNoZWRFZmZlY3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuaW5wdXQucG9pbnRlci5wb2ludGVySW5wdXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxDb250ZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdSZXNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLk1hdGVyaWFsU3ltYm9scwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkNsb3NlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuQXBwCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEubWVkaWEuTWVkaWFTb3VyY2UKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLmNoYXQuVmlkZW9TdXJmYWNlCgpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gVmlkZW9WaWV3ZXIobG9jYXRpb246IFN0cmluZywgdGl0bGU6IFN0cmluZywgb25EaXNtaXNzOiAoKSAtPiBVbml0KSB7CiAgICB2YWwgbWVkaWEgPSAoTG9jYWxDb250ZXh0LmN1cnJlbnQuYXBwbGljYXRpb25Db250ZXh0IGFzIEFwcCkuY29udGFpbmVyLmlubGluZU1lZGlhCiAgICB2YWwgc291cmNlID0gcmVtZW1iZXIobG9jYXRpb24pIHsgTWVkaWFTb3VyY2UobG9jYXRpb24pIH0KICAgIHZhciBmYWlsZWQgYnkgcmVtZW1iZXIobG9jYXRpb24pIHsgbXV0YWJsZVN0YXRlT2YoIXNvdXJjZS5pc1BsYXlhYmxlKSB9CiAgICBMYXVuY2hlZEVmZmVjdChsb2NhdGlvbikgeyBtZWRpYS5hdWRpby5zdG9wKCkgfQoKICAgIEJveChNb2RpZmllci5maWxsTWF4U2l6ZSgpLmJhY2tncm91bmQoQ29sb3IuQmxhY2spLnBvaW50ZXJJbnB1dChVbml0KSB7fSkgewogICAgICAgIGlmIChmYWlsZWQpIHsKICAgICAgICAgICAgVGV4dChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5tZWRpYV91bmF2YWlsYWJsZSksIGNvbG9yID0gQ29sb3IuV2hpdGUsIG1vZGlmaWVyID0gTW9kaWZpZXIuYWxpZ24oQWxpZ25tZW50LkNlbnRlcikpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgQm94KE1vZGlmaWVyLmZpbGxNYXhTaXplKCkubmF2aWdhdGlvbkJhcnNQYWRkaW5nKCkpIHsKICAgICAgICAgICAgICAgIFZpZGVvU3VyZmFjZShzb3VyY2UsIG1lZGlhLCBvbkZhaWxlZCA9IHsgZmFpbGVkID0gdHJ1ZSB9KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIFJvdygKICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwKICAgICAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCksCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuYWxpZ24oQWxpZ25tZW50LlRvcENlbnRlcikuZmlsbE1heFdpZHRoKCkuc3lzdGVtQmFyc1BhZGRpbmcoKS5wYWRkaW5nKGhvcml6b250YWwgPSAxMi5kcCwgdmVydGljYWwgPSA4LmRwKSwKICAgICAgICApIHsKICAgICAgICAgICAgQ2hyb21lQnV0dG9uKE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLkNsb3NlLCBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5saWdodGJveF9jbG9zZSksIG9uRGlzbWlzcykKICAgICAgICAgICAgVGV4dCh0aXRsZSwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkudGl0bGVNZWRpdW0sIGNvbG9yID0gQ29sb3IuV2hpdGUsIG1heExpbmVzID0gMSwgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpKQogICAgICAgIH0KICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.chat.lightbox
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.systemBarsPadding
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Close
+import dev.huecoder.md3agent.App
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.media.MediaSource
+import dev.huecoder.md3agent.feature.chat.VideoSurface
+
+@Composable
+internal fun VideoViewer(location: String, title: String, onDismiss: () -> Unit) {
+    val media = (LocalContext.current.applicationContext as App).container.inlineMedia
+    val source = remember(location) { MediaSource(location) }
+    var failed by remember(location) { mutableStateOf(!source.isPlayable) }
+    LaunchedEffect(location) { media.audio.stop() }
+
+    Box(Modifier.fillMaxSize().background(Color.Black).pointerInput(Unit) {}) {
+        if (failed) {
+            Text(stringResource(R.string.media_unavailable), color = Color.White, modifier = Modifier.align(Alignment.Center))
+        } else {
+            Box(Modifier.fillMaxSize().navigationBarsPadding()) {
+                VideoSurface(source, media, onFailed = { failed = true })
+            }
+        }
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            modifier = Modifier.align(Alignment.TopCenter).fillMaxWidth().systemBarsPadding().padding(horizontal = 12.dp, vertical = 8.dp),
+        ) {
+            ChromeButton(MaterialSymbols.Rounded.Close, stringResource(R.string.lightbox_close), onDismiss)
+            Text(title, style = MaterialTheme.typography.titleMedium, color = Color.White, maxLines = 1, modifier = Modifier.weight(1f))
+        }
+    }
+}

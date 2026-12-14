@@ -1,1 +1,120 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0QnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zYXZlYWJsZS5yZW1lbWJlclNhdmVhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxSZXNvdXJjZXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5jb21wb3NlLmNvbGxlY3RBc1N0YXRlV2l0aExpZmVjeWNsZQppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5NYXRlcmlhbFN5bWJvbHMKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5HcmFwaGljX2VxCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuUmVjb3JkX3ZvaWNlX292ZXIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5SCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5BZ2VudFZvaWNlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Wb2ljZVByb3ZpZGVyCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Wb2ljZVNldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5tb2RlbHMuT3B0aW9uUGlja2VyU2hlZXQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLm1vZGVscy5QaWNrZXJQYWdlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlNwZWVjaFZvaWNlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlZvaWNlTGlzdENsaWVudAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuRHJvcGRvd25PcHRpb24KCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBBZ2VudFZvaWNlU2VjdGlvbih2b2ljZTogVm9pY2VTZXR0aW5ncywgY2hvaWNlOiBBZ2VudFZvaWNlLCB2b2ljZUxpc3Q6IFZvaWNlTGlzdENsaWVudCwgb25DaGFuZ2U6IChBZ2VudFZvaWNlKSAtPiBVbml0KSB7CiAgICB2YWwgc2NvcGUgPSByZW1lbWJlckNvcm91dGluZVNjb3BlKCkKICAgIHZhbCBsb2FkZXIgPSByZW1lbWJlcihzY29wZSwgdm9pY2VMaXN0KSB7IENhdGFsb2dMb2FkZXIoc2NvcGUsIFIuc3RyaW5nLnByb3ZpZGVyX3ZvaWNlc19mZXRjaF9mYWlsZWQpIHsgdm9pY2VMaXN0Lmxpc3QoaXQpIH0gfQogICAgdmFsIHZvaWNlcyBieSBsb2FkZXIuc3RhdGUuY29sbGVjdEFzU3RhdGVXaXRoTGlmZWN5Y2xlKCkKICAgIHZhciBwaWNraW5nIGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQogICAgdmFsIHJlc291cmNlcyA9IExvY2FsUmVzb3VyY2VzLmN1cnJlbnQKICAgIHZhbCBsYWJlbHMgPSByZW1lbWJlcihyZXNvdXJjZXMpIHsgT3B0aW9uTGFiZWxzKHJlc291cmNlcykgfQoKICAgIENvbHVtbih2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMTIuZHApKSB7CiAgICAgICAgSGludFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYWdlbnRfdm9pY2VfaGludCkpCiAgICAgICAgaWYgKHZvaWNlLnNwZWVjaFByb3ZpZGVycy5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgSGludFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYWdlbnRfdm9pY2Vfbm9fcHJvdmlkZXJzKSkKICAgICAgICAgICAgcmV0dXJuQENvbHVtbgogICAgICAgIH0KICAgICAgICB2YWwgY2hvc2VuSWQgPSBjaG9pY2UucHJvdmlkZXJJZC50YWtlSWYgeyBpZCAtPiB2b2ljZS5zcGVlY2hQcm92aWRlcnMuYW55IHsgaXQuaWQgPT0gaWQgfSB9CiAgICAgICAgdmFsIHByb3ZpZGVyID0gdm9pY2Uuc3BlZWNoUHJvdmlkZXJGb3IoQWdlbnRWb2ljZShwcm92aWRlcklkID0gY2hvc2VuSWQpKQogICAgICAgIHZhbCBkZWZhdWx0UHJvdmlkZXJMYWJlbCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmFnZW50X3ZvaWNlX2RlZmF1bHRfcHJvdmlkZXIpCiAgICAgICAgdmFsIHByb3ZpZGVyT3B0aW9ucyA9IGJ1aWxkTGlzdDxEcm9wZG93bk9wdGlvbjxTdHJpbmc/Pj4gewogICAgICAgICAgICBhZGQoRHJvcGRvd25PcHRpb24obnVsbCwgZGVmYXVsdFByb3ZpZGVyTGFiZWwpKQogICAgICAgICAgICB2b2ljZS5zcGVlY2hQcm92aWRlcnMuZm9yRWFjaCB7IGFkZChEcm9wZG93bk9wdGlvbihpdC5pZCwgaXQubmFtZSkpIH0KICAgICAgICB9CiAgICAgICAgQ2FyZEdyb3VwIHsKICAgICAgICAgICAgY2FyZCB7IHNoYXBlIC0+CiAgICAgICAgICAgICAgICBNZW51Q2FyZCgKICAgICAgICAgICAgICAgICAgICBpY29uID0gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuR3JhcGhpY19lcSwKICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmFnZW50X3ZvaWNlX3Byb3ZpZGVyKSwKICAgICAgICAgICAgICAgICAgICBvcHRpb25zID0gcHJvdmlkZXJPcHRpb25zLAogICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkID0gY2hvc2VuSWQsCiAgICAgICAgICAgICAgICAgICAgb25TZWxlY3QgPSB7IGlkIC0+IG9uQ2hhbmdlKEFnZW50Vm9pY2UocHJvdmlkZXJJZCA9IGlkKSkgfSwKICAgICAgICAgICAgICAgICAgICBzaGFwZSA9IHNoYXBlLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChwcm92aWRlciAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBjYXJkIHsgc2hhcGUgLT4KICAgICAgICAgICAgICAgICAgICB2YWwgdXNlc1Byb3ZpZGVyVm9pY2UgPSBjaG9pY2Uudm9pY2VJZC5pc0JsYW5rKCkKICAgICAgICAgICAgICAgICAgICB2YWwgdm9pY2VJZCA9IGNob2ljZS52b2ljZUlkLmlmQmxhbmsgeyBwcm92aWRlci5zcGVlY2hWb2ljZSB9CiAgICAgICAgICAgICAgICAgICAgdmFsIHZvaWNlTmFtZSA9IGlmICh1c2VzUHJvdmlkZXJWb2ljZSkgcHJvdmlkZXIuc3BlZWNoVm9pY2VOYW1lIGVsc2UgY2hvaWNlLnZvaWNlTmFtZQogICAgICAgICAgICAgICAgICAgIFBpY2tlckNhcmQoCiAgICAgICAgICAgICAgICAgICAgICAgIGljb24gPSBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5SZWNvcmRfdm9pY2Vfb3ZlciwKICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5hZ2VudF92b2ljZV92b2ljZSksCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlID0gdm9pY2VOYW1lLmlmQmxhbmsgeyB2b2ljZUlkIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIGRldGFpbCA9IGlmICh1c2VzUHJvdmlkZXJWb2ljZSkgc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYWdlbnRfdm9pY2VfZnJvbV9wcm92aWRlcikgZWxzZSB2b2ljZUlkLnRha2VJZiB7IHZvaWNlTmFtZS5pc05vdEJsYW5rKCkgfSwKICAgICAgICAgICAgICAgICAgICAgICAgc2hhcGUgPSBzaGFwZSwKICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxvYWRlci5sb2FkKHByb3ZpZGVyLmFzRW5kcG9pbnRQcm9maWxlKCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwaWNraW5nID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAocHJvdmlkZXIgPT0gbnVsbCkgewogICAgICAgICAgICBIaW50VGV4dChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5hZ2VudF92b2ljZV9zeXN0ZW0pKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IHsgb25DaGFuZ2UoY2hvaWNlLmNvcHkodm9pY2VJZCA9ICIiLCB2b2ljZU5hbWUgPSAiIikpIH0sIGVuYWJsZWQgPSBjaG9pY2Uudm9pY2VJZC5pc05vdEJsYW5rKCkpIHsKICAgICAgICAgICAgICAgIFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYWdlbnRfdm9pY2VfcmVzZXQpKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGlmIChwaWNraW5nICYmIHByb3ZpZGVyICE9IG51bGwpIHsKICAgICAgICAgICAgQWdlbnRWb2ljZVNoZWV0KHByb3ZpZGVyLCBjaG9pY2UsIHZvaWNlcywgbGFiZWxzLCBsb2FkZXIsIG9uQ2hhbmdlKSB7IHBpY2tpbmcgPSBmYWxzZSB9CiAgICAgICAgfQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBBZ2VudFZvaWNlU2hlZXQoCiAgICBwcm92aWRlcjogVm9pY2VQcm92aWRlciwKICAgIGNob2ljZTogQWdlbnRWb2ljZSwKICAgIHZvaWNlczogTG9hZGVkPFNwZWVjaFZvaWNlPiwKICAgIGxhYmVsczogT3B0aW9uTGFiZWxzLAogICAgbG9hZGVyOiBDYXRhbG9nTG9hZGVyPFNwZWVjaFZvaWNlPiwKICAgIG9uQ2hhbmdlOiAoQWdlbnRWb2ljZSkgLT4gVW5pdCwKICAgIG9uRGlzbWlzczogKCkgLT4gVW5pdCwKKSB7CiAgICB2YWwgb3B0aW9ucyA9IHJlbWVtYmVyKHZvaWNlcy5pdGVtcykgeyB2b2ljZXMuaXRlbXMubWFwKGxhYmVsczo6dm9pY2UpIH0KICAgIHZhbCB0YWIgPSBQaWNrZXJQYWdlKAogICAgICAgIHRpdGxlID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcudm9pY2VfcGlja190YWJfdm9pY2UpLAogICAgICAgIGljb24gPSBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5SZWNvcmRfdm9pY2Vfb3ZlciwKICAgICAgICBzZWxlY3RlZElkID0gY2hvaWNlLnZvaWNlSWQuaWZCbGFuayB7IHByb3ZpZGVyLnNwZWVjaFZvaWNlIH0sCiAgICAgICAgb3B0aW9ucyA9IG9wdGlvbnMsCiAgICAgICAgY291bnRMYWJlbCA9IFIucGx1cmFscy52b2ljZV9waWNrZXJfY291bnQsCiAgICAgICAgZW1wdHlIaW50ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcucGlja2VyX3ZvaWNlc19lbXB0eSksCiAgICAgICAgbG9hZGluZyA9IHZvaWNlcy5sb2FkaW5nLAogICAgICAgIGVycm9yID0gdm9pY2VzLmVycm9yLAogICAgICAgIG9uUmVmcmVzaCA9IHsgbG9hZGVyLmxvYWQocHJvdmlkZXIuYXNFbmRwb2ludFByb2ZpbGUoKSwgZm9yY2UgPSB0cnVlKSB9LnRha2VJZiB7IHByb3ZpZGVyLmZvcm1hdC5saXN0c1ZvaWNlcyB9LAogICAgICAgIG9uUGljayA9IHsgb3B0aW9uIC0+IG9uQ2hhbmdlKGNob2ljZS5jb3B5KHZvaWNlSWQgPSBvcHRpb24uaWQsIHZvaWNlTmFtZSA9IG9wdGlvbi50aXRsZS50YWtlSWYgeyBpdCAhPSBvcHRpb24uaWQgfS5vckVtcHR5KCkpKSB9LAogICAgKQogICAgT3B0aW9uUGlja2VyU2hlZXQodGFicyA9IGxpc3RPZih0YWIpLCBpbml0aWFsVGFiID0gMCwgb25EaXNtaXNzID0gb25EaXNtaXNzKQp9Cg==
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.platform.LocalResources
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Graphic_eq
+import com.composables.icons.materialsymbols.rounded.Record_voice_over
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.settings.AgentVoice
+import dev.huecoder.md3agent.data.settings.VoiceProvider
+import dev.huecoder.md3agent.data.settings.VoiceSettings
+import dev.huecoder.md3agent.feature.models.OptionPickerSheet
+import dev.huecoder.md3agent.feature.models.PickerPage
+import dev.huecoder.md3agent.llm.SpeechVoice
+import dev.huecoder.md3agent.llm.VoiceListClient
+import dev.huecoder.md3agent.ui.components.DropdownOption
+
+@Composable
+internal fun AgentVoiceSection(voice: VoiceSettings, choice: AgentVoice, voiceList: VoiceListClient, onChange: (AgentVoice) -> Unit) {
+    val scope = rememberCoroutineScope()
+    val loader = remember(scope, voiceList) { CatalogLoader(scope, R.string.provider_voices_fetch_failed) { voiceList.list(it) } }
+    val voices by loader.state.collectAsStateWithLifecycle()
+    var picking by rememberSaveable { mutableStateOf(false) }
+    val resources = LocalResources.current
+    val labels = remember(resources) { OptionLabels(resources) }
+
+    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        HintText(stringResource(R.string.agent_voice_hint))
+        if (voice.speechProviders.isEmpty()) {
+            HintText(stringResource(R.string.agent_voice_no_providers))
+            return@Column
+        }
+        val chosenId = choice.providerId.takeIf { id -> voice.speechProviders.any { it.id == id } }
+        val provider = voice.speechProviderFor(AgentVoice(providerId = chosenId))
+        val defaultProviderLabel = stringResource(R.string.agent_voice_default_provider)
+        val providerOptions = buildList<DropdownOption<String?>> {
+            add(DropdownOption(null, defaultProviderLabel))
+            voice.speechProviders.forEach { add(DropdownOption(it.id, it.name)) }
+        }
+        CardGroup {
+            card { shape ->
+                MenuCard(
+                    icon = MaterialSymbols.Rounded.Graphic_eq,
+                    title = stringResource(R.string.agent_voice_provider),
+                    options = providerOptions,
+                    selected = chosenId,
+                    onSelect = { id -> onChange(AgentVoice(providerId = id)) },
+                    shape = shape,
+                )
+            }
+            if (provider != null) {
+                card { shape ->
+                    val usesProviderVoice = choice.voiceId.isBlank()
+                    val voiceId = choice.voiceId.ifBlank { provider.speechVoice }
+                    val voiceName = if (usesProviderVoice) provider.speechVoiceName else choice.voiceName
+                    PickerCard(
+                        icon = MaterialSymbols.Rounded.Record_voice_over,
+                        title = stringResource(R.string.agent_voice_voice),
+                        value = voiceName.ifBlank { voiceId },
+                        detail = if (usesProviderVoice) stringResource(R.string.agent_voice_from_provider) else voiceId.takeIf { voiceName.isNotBlank() },
+                        shape = shape,
+                        onClick = {
+                            loader.load(provider.asEndpointProfile())
+                            picking = true
+                        },
+                    )
+                }
+            }
+        }
+        if (provider == null) {
+            HintText(stringResource(R.string.agent_voice_system))
+        } else {
+            TextButton(onClick = { onChange(choice.copy(voiceId = "", voiceName = "")) }, enabled = choice.voiceId.isNotBlank()) {
+                Text(stringResource(R.string.agent_voice_reset))
+            }
+        }
+        if (picking && provider != null) {
+            AgentVoiceSheet(provider, choice, voices, labels, loader, onChange) { picking = false }
+        }
+    }
+}
+
+@Composable
+private fun AgentVoiceSheet(
+    provider: VoiceProvider,
+    choice: AgentVoice,
+    voices: Loaded<SpeechVoice>,
+    labels: OptionLabels,
+    loader: CatalogLoader<SpeechVoice>,
+    onChange: (AgentVoice) -> Unit,
+    onDismiss: () -> Unit,
+) {
+    val options = remember(voices.items) { voices.items.map(labels::voice) }
+    val tab = PickerPage(
+        title = stringResource(R.string.voice_pick_tab_voice),
+        icon = MaterialSymbols.Rounded.Record_voice_over,
+        selectedId = choice.voiceId.ifBlank { provider.speechVoice },
+        options = options,
+        countLabel = R.plurals.voice_picker_count,
+        emptyHint = stringResource(R.string.picker_voices_empty),
+        loading = voices.loading,
+        error = voices.error,
+        onRefresh = { loader.load(provider.asEndpointProfile(), force = true) }.takeIf { provider.format.listsVoices },
+        onPick = { option -> onChange(choice.copy(voiceId = option.id, voiceName = option.title.takeIf { it != option.id }.orEmpty())) },
+    )
+    OptionPickerSheet(tabs = listOf(tab), initialTab = 0, onDismiss = onDismiss)
+}

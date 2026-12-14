@@ -1,1 +1,62 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuYXNzaXN0YW50CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5UcmFuc2Zvcm1PcmlnaW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuZ3JhcGhpY3NMYXllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5sYXlvdXQuTGF5b3V0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuc3R5bGUuVGV4dEFsaWduCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuQ29uc3RyYWludHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51dGlsLmxlcnAKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLmNoYXQucmVtZW1iZXJHcmVldGluZwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuQWdlbnRBdmF0YXIKCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBBc3Npc3RhbnRJbnRybyhjaHJvbWU6ICgpIC0+IEZsb2F0LCByZXN0c0F0Qm90dG9tOiBCb29sZWFuLCBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllcikgewogICAgTGF5b3V0KAogICAgICAgIGNvbnRlbnQgPSB7CiAgICAgICAgICAgIEFnZW50QXZhdGFyKAogICAgICAgICAgICAgICAgaXNXb3JraW5nID0gZmFsc2UsCiAgICAgICAgICAgICAgICBzaXplID0gQVZBVEFSX1NJWkUsCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmdyYXBoaWNzTGF5ZXIgewogICAgICAgICAgICAgICAgICAgIHZhbCBzY2FsZSA9IGxlcnAoUkVTVElOR19TQ0FMRSwgMWYsIGNocm9tZSgpKQogICAgICAgICAgICAgICAgICAgIHNjYWxlWCA9IHNjYWxlCiAgICAgICAgICAgICAgICAgICAgc2NhbGVZID0gc2NhbGUKICAgICAgICAgICAgICAgICAgICB0cmFuc2Zvcm1PcmlnaW4gPSBUcmFuc2Zvcm1PcmlnaW4oMC41ZiwgMWYpCiAgICAgICAgICAgICAgICAgICAgYWxwaGEgPSBpZiAocmVzdHNBdEJvdHRvbSkgMWYgZWxzZSBjaHJvbWUoKQogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgKQogICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgcmVtZW1iZXJHcmVldGluZygpLAogICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuaGVhZGxpbmVTbWFsbEVtcGhhc2l6ZWQsCiAgICAgICAgICAgICAgICB0ZXh0QWxpZ24gPSBUZXh0QWxpZ24uQ2VudGVyLAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKGhvcml6b250YWwgPSBHUkVFVElOR19NQVJHSU4pLmdyYXBoaWNzTGF5ZXIgeyBhbHBoYSA9IGNocm9tZSgpIH0sCiAgICAgICAgICAgICkKICAgICAgICB9LAogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIsCiAgICApIHsgbWVhc3VyYWJsZXMsIGNvbnN0cmFpbnRzIC0+CiAgICAgICAgdmFsIGxvb3NlID0gQ29uc3RyYWludHMobWF4V2lkdGggPSBjb25zdHJhaW50cy5tYXhXaWR0aCwgbWF4SGVpZ2h0ID0gY29uc3RyYWludHMubWF4SGVpZ2h0KQogICAgICAgIHZhbCBhdmF0YXIgPSBtZWFzdXJhYmxlc1swXS5tZWFzdXJlKGxvb3NlKQogICAgICAgIHZhbCBncmVldGluZyA9IG1lYXN1cmFibGVzWzFdLm1lYXN1cmUobG9vc2UpCiAgICAgICAgdmFsIGdyZWV0aW5nR2FwID0gR1JFRVRJTkdfR0FQLnJvdW5kVG9QeCgpCiAgICAgICAgdmFsIHJlc3RpbmdHYXAgPSBSRVNUSU5HX0dBUC5yb3VuZFRvUHgoKQogICAgICAgIGxheW91dChjb25zdHJhaW50cy5tYXhXaWR0aCwgY29uc3RyYWludHMubWF4SGVpZ2h0KSB7CiAgICAgICAgICAgIHZhbCBzZXR0bGVkID0gKChjb25zdHJhaW50cy5tYXhIZWlnaHQgLSAoYXZhdGFyLmhlaWdodCArIGdyZWV0aW5nR2FwICsgZ3JlZXRpbmcuaGVpZ2h0KSkgLyAyKS5jb2VyY2VBdExlYXN0KDApCiAgICAgICAgICAgIHZhbCByZXN0aW5nID0gaWYgKHJlc3RzQXRCb3R0b20pIGNvbnN0cmFpbnRzLm1heEhlaWdodCAtIGF2YXRhci5oZWlnaHQgLSByZXN0aW5nR2FwIGVsc2Ugc2V0dGxlZAogICAgICAgICAgICB2YWwgdG9wID0gbGVycChyZXN0aW5nLCBzZXR0bGVkLCBjaHJvbWUoKSkKICAgICAgICAgICAgYXZhdGFyLnBsYWNlKChjb25zdHJhaW50cy5tYXhXaWR0aCAtIGF2YXRhci53aWR0aCkgLyAyLCB0b3ApCiAgICAgICAgICAgIGdyZWV0aW5nLnBsYWNlKChjb25zdHJhaW50cy5tYXhXaWR0aCAtIGdyZWV0aW5nLndpZHRoKSAvIDIsIHRvcCArIGF2YXRhci5oZWlnaHQgKyBncmVldGluZ0dhcCkKICAgICAgICB9CiAgICB9Cn0KCnByaXZhdGUgdmFsIEFWQVRBUl9TSVpFID0gNjQuZHAKcHJpdmF0ZSB2YWwgT1JCX1NJWkUgPSA1Ni5kcApwcml2YXRlIHZhbCBSRVNUSU5HX1NDQUxFID0gT1JCX1NJWkUgLyBBVkFUQVJfU0laRQpwcml2YXRlIHZhbCBSRVNUSU5HX0dBUCA9IDEyLmRwCnByaXZhdGUgdmFsIEdSRUVUSU5HX0dBUCA9IDIwLmRwCnByaXZhdGUgdmFsIEdSRUVUSU5HX01BUkdJTiA9IDMyLmRwCg==
+package dev.huecoder.md3agent.assistant
+
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.TransformOrigin
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.layout.Layout
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.util.lerp
+import dev.huecoder.md3agent.feature.chat.rememberGreeting
+import dev.huecoder.md3agent.ui.components.AgentAvatar
+
+@Composable
+internal fun AssistantIntro(chrome: () -> Float, restsAtBottom: Boolean, modifier: Modifier = Modifier) {
+    Layout(
+        content = {
+            AgentAvatar(
+                isWorking = false,
+                size = AVATAR_SIZE,
+                modifier = Modifier.graphicsLayer {
+                    val scale = lerp(RESTING_SCALE, 1f, chrome())
+                    scaleX = scale
+                    scaleY = scale
+                    transformOrigin = TransformOrigin(0.5f, 1f)
+                    alpha = if (restsAtBottom) 1f else chrome()
+                },
+            )
+            Text(
+                rememberGreeting(),
+                style = MaterialTheme.typography.headlineSmallEmphasized,
+                textAlign = TextAlign.Center,
+                modifier = Modifier.padding(horizontal = GREETING_MARGIN).graphicsLayer { alpha = chrome() },
+            )
+        },
+        modifier = modifier,
+    ) { measurables, constraints ->
+        val loose = Constraints(maxWidth = constraints.maxWidth, maxHeight = constraints.maxHeight)
+        val avatar = measurables[0].measure(loose)
+        val greeting = measurables[1].measure(loose)
+        val greetingGap = GREETING_GAP.roundToPx()
+        val restingGap = RESTING_GAP.roundToPx()
+        layout(constraints.maxWidth, constraints.maxHeight) {
+            val settled = ((constraints.maxHeight - (avatar.height + greetingGap + greeting.height)) / 2).coerceAtLeast(0)
+            val resting = if (restsAtBottom) constraints.maxHeight - avatar.height - restingGap else settled
+            val top = lerp(resting, settled, chrome())
+            avatar.place((constraints.maxWidth - avatar.width) / 2, top)
+            greeting.place((constraints.maxWidth - greeting.width) / 2, top + avatar.height + greetingGap)
+        }
+    }
+}
+
+private val AVATAR_SIZE = 64.dp
+private val ORB_SIZE = 56.dp
+private val RESTING_SCALE = ORB_SIZE / AVATAR_SIZE
+private val RESTING_GAP = 12.dp
+private val GREETING_GAP = 20.dp
+private val GREETING_MARGIN = 32.dp

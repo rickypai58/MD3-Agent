@@ -1,1 +1,121 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkucGh5c2ljcwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuT2Zmc2V0CmltcG9ydCBhbmRyb2lkeC5ncmFwaGljcy5zaGFwZXMuQ3ViaWMKaW1wb3J0IGFuZHJvaWR4LmdyYXBoaWNzLnNoYXBlcy5Sb3VuZGVkUG9seWdvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuQWdlbnRTaGFwZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmF2YXRhci5Cb3RHZW9tZXRyeQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmF2YXRhci5wb2x5Z29uCmltcG9ydCBvcmcuZHluNGouZ2VvbWV0cnkuUG9seWdvbgppbXBvcnQgb3JnLmR5bjRqLmdlb21ldHJ5LlZlY3RvcjIKaW1wb3J0IG9yZy5keW40ai5nZW9tZXRyeS5kZWNvbXBvc2UuQmF5YXppdAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuQ29uY3VycmVudEhhc2hNYXAKaW1wb3J0IGtvdGxpbi5tYXRoLmFicwppbXBvcnQga290bGluLm1hdGguaHlwb3QKCm9iamVjdCBTaGFwZVBhcnRzIHsKICAgIHByaXZhdGUgdmFsIGNhY2hlID0gQ29uY3VycmVudEhhc2hNYXA8QWdlbnRTaGFwZSwgTGlzdDxMaXN0PE9mZnNldD4+PigpCgogICAgZnVuIG9mKHNoYXBlOiBBZ2VudFNoYXBlKTogTGlzdDxMaXN0PE9mZnNldD4+ID0gY2FjaGUuZ2V0T3JQdXQoc2hhcGUpIHsgZGVjb21wb3NlKG91dGxpbmUoc2hhcGUucG9seWdvbikpIH0KCiAgICBmdW4gb3V0bGluZShwb2x5Z29uOiBSb3VuZGVkUG9seWdvbik6IExpc3Q8T2Zmc2V0PiB7CiAgICAgICAgdmFsIGZsYXR0ZW5lZCA9IEFycmF5TGlzdDxPZmZzZXQ+KCkKICAgICAgICBwb2x5Z29uLmN1Ymljcy5mb3JFYWNoIHsgZmxhdHRlbihpdCwgMCwgZmxhdHRlbmVkKSB9CiAgICAgICAgcmV0dXJuIGNvdW50ZXJDbG9ja3dpc2Uoc3BhY2VkKGZsYXR0ZW5lZCkpCiAgICB9CgogICAgZnVuIGRlY29tcG9zZShvdXRsaW5lOiBMaXN0PE9mZnNldD4pOiBMaXN0PExpc3Q8T2Zmc2V0Pj4gPSBtZXJnZUNvbnZleCgKICAgICAgICBCYXlheml0KCkuZGVjb21wb3NlKG91dGxpbmUubWFwIHsgVmVjdG9yMihpdC54LnRvRG91YmxlKCksIGl0LnkudG9Eb3VibGUoKSkgfSkKICAgICAgICAgICAgLm1hcCB7IGNvbnZleCAtPiAoY29udmV4IGFzIFBvbHlnb24pLnZlcnRpY2VzLm1hcCB7IE9mZnNldChpdC54LnRvRmxvYXQoKSwgaXQueS50b0Zsb2F0KCkpIH0gfSwKICAgICkKCiAgICBmdW4gYXJlYShwb2ludHM6IExpc3Q8T2Zmc2V0Pik6IEZsb2F0ID0gYWJzKHNpZ25lZEFyZWEocG9pbnRzKSkKCiAgICBwcml2YXRlIGZ1biBmbGF0dGVuKGN1YmljOiBDdWJpYywgZGVwdGg6IEludCwgaW50bzogTXV0YWJsZUxpc3Q8T2Zmc2V0PikgewogICAgICAgIGlmIChkZXB0aCA+PSBNQVhfU1BMSVRfREVQVEggfHwgY3ViaWMuaXNGbGF0KCkpIHsKICAgICAgICAgICAgaW50byArPSBPZmZzZXQoY3ViaWMuYW5jaG9yMFggLSBCb3RHZW9tZXRyeS5DRU5URVIsIGN1YmljLmFuY2hvcjBZIC0gQm90R2VvbWV0cnkuQ0VOVEVSKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgdmFsIChoZWFkLCB0YWlsKSA9IGN1YmljLnNwbGl0KEhBTEYpCiAgICAgICAgZmxhdHRlbihoZWFkLCBkZXB0aCArIDEsIGludG8pCiAgICAgICAgZmxhdHRlbih0YWlsLCBkZXB0aCArIDEsIGludG8pCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gQ3ViaWMuaXNGbGF0KCk6IEJvb2xlYW4gewogICAgICAgIHZhbCBjaG9yZFggPSBhbmNob3IxWCAtIGFuY2hvcjBYCiAgICAgICAgdmFsIGNob3JkWSA9IGFuY2hvcjFZIC0gYW5jaG9yMFkKICAgICAgICB2YWwgY2hvcmQgPSBoeXBvdChjaG9yZFgsIGNob3JkWSkKICAgICAgICByZXR1cm4gbWF4T2YoCiAgICAgICAgICAgIGRldmlhdGlvbihjb250cm9sMFggLSBhbmNob3IwWCwgY29udHJvbDBZIC0gYW5jaG9yMFksIGNob3JkWCwgY2hvcmRZLCBjaG9yZCksCiAgICAgICAgICAgIGRldmlhdGlvbihjb250cm9sMVggLSBhbmNob3IwWCwgY29udHJvbDFZIC0gYW5jaG9yMFksIGNob3JkWCwgY2hvcmRZLCBjaG9yZCksCiAgICAgICAgKSA8PSBGTEFUTkVTUwogICAgfQoKICAgIHByaXZhdGUgZnVuIGRldmlhdGlvbihwb2ludFg6IEZsb2F0LCBwb2ludFk6IEZsb2F0LCBjaG9yZFg6IEZsb2F0LCBjaG9yZFk6IEZsb2F0LCBjaG9yZDogRmxvYXQpOiBGbG9hdCA9CiAgICAgICAgaWYgKGNob3JkIDwgTUlOX0VER0UpIGh5cG90KHBvaW50WCwgcG9pbnRZKSBlbHNlIGFicyhwb2ludFggKiBjaG9yZFkgLSBwb2ludFkgKiBjaG9yZFgpIC8gY2hvcmQKCiAgICBwcml2YXRlIGZ1biBtZXJnZUNvbnZleChwYXJ0czogTGlzdDxMaXN0PE9mZnNldD4+KTogTGlzdDxMaXN0PE9mZnNldD4+IHsKICAgICAgICB2YWwgbWVyZ2VkID0gcGFydHMudG9NdXRhYmxlTGlzdCgpCiAgICAgICAgdmFyIGNoYW5nZWQgPSB0cnVlCiAgICAgICAgd2hpbGUgKGNoYW5nZWQpIHsKICAgICAgICAgICAgY2hhbmdlZCA9IGZhbHNlCiAgICAgICAgICAgIHNlYXJjaEAgZm9yIChmaXJzdCBpbiBtZXJnZWQuaW5kaWNlcykgewogICAgICAgICAgICAgICAgZm9yIChzZWNvbmQgaW4gZmlyc3QgKyAxIHVudGlsIG1lcmdlZC5zaXplKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHVuaW9uID0gdW5pb24obWVyZ2VkW2ZpcnN0XSwgbWVyZ2VkW3NlY29uZF0pID86IGNvbnRpbnVlCiAgICAgICAgICAgICAgICAgICAgbWVyZ2VkW2ZpcnN0XSA9IHVuaW9uCiAgICAgICAgICAgICAgICAgICAgbWVyZ2VkLnJlbW92ZUF0KHNlY29uZCkKICAgICAgICAgICAgICAgICAgICBjaGFuZ2VkID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgIGJyZWFrQHNlYXJjaAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBtZXJnZWQKICAgIH0KCiAgICBwcml2YXRlIGZ1biB1bmlvbihmaXJzdDogTGlzdDxPZmZzZXQ+LCBzZWNvbmQ6IExpc3Q8T2Zmc2V0Pik6IExpc3Q8T2Zmc2V0Pj8gewogICAgICAgIGZvciAocCBpbiBmaXJzdC5pbmRpY2VzKSB7CiAgICAgICAgICAgIHZhbCBmcm9tID0gZmlyc3RbcF0KICAgICAgICAgICAgdmFsIHRvID0gZmlyc3RbKHAgKyAxKSAlIGZpcnN0LnNpemVdCiAgICAgICAgICAgIHZhbCBxID0gc2Vjb25kLmluZGljZXMuZmlyc3RPck51bGwgeyBpbmRleCAtPiBzYW1lKHNlY29uZFtpbmRleF0sIHRvKSAmJiBzYW1lKHNlY29uZFsoaW5kZXggKyAxKSAlIHNlY29uZC5zaXplXSwgZnJvbSkgfSA/OiBjb250aW51ZQogICAgICAgICAgICB2YWwgcmluZyA9ICgxLi5maXJzdC5zaXplKS5tYXAgeyBmaXJzdFsocCArIGl0KSAlIGZpcnN0LnNpemVdIH0gKyAoMiB1bnRpbCBzZWNvbmQuc2l6ZSkubWFwIHsgc2Vjb25kWyhxICsgaXQpICUgc2Vjb25kLnNpemVdIH0KICAgICAgICAgICAgcmV0dXJuIHdpdGhvdXRGbGF0Q29ybmVycyhyaW5nKS50YWtlSWYgeyBpc0NvbnZleChpdCkgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbAogICAgfQoKICAgIHByaXZhdGUgZnVuIHdpdGhvdXRGbGF0Q29ybmVycyhyaW5nOiBMaXN0PE9mZnNldD4pOiBMaXN0PE9mZnNldD4gPSByaW5nLmZpbHRlckluZGV4ZWQgeyBpbmRleCwgY29ybmVyIC0+CiAgICAgICAgYWJzKHR1cm4ocmluZ1soaW5kZXggKyByaW5nLnNpemUgLSAxKSAlIHJpbmcuc2l6ZV0sIGNvcm5lciwgcmluZ1soaW5kZXggKyAxKSAlIHJpbmcuc2l6ZV0pKSA+IEZMQVRfQ09STkVSCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNDb252ZXgocmluZzogTGlzdDxPZmZzZXQ+KTogQm9vbGVhbiA9CiAgICAgICAgcmluZy5zaXplID49IE1JTl9DT1JORVJTICYmIHJpbmcuaW5kaWNlcy5hbGwgeyB0dXJuKHJpbmdbaXRdLCByaW5nWyhpdCArIDEpICUgcmluZy5zaXplXSwgcmluZ1soaXQgKyAyKSAlIHJpbmcuc2l6ZV0pID4gMGYgfQoKICAgIHByaXZhdGUgZnVuIHR1cm4oYTogT2Zmc2V0LCBiOiBPZmZzZXQsIGM6IE9mZnNldCk6IEZsb2F0ID0gKGIueCAtIGEueCkgKiAoYy55IC0gYi55KSAtIChiLnkgLSBhLnkpICogKGMueCAtIGIueCkKCiAgICBwcml2YXRlIGZ1biBzYW1lKGE6IE9mZnNldCwgYjogT2Zmc2V0KTogQm9vbGVhbiA9IChhIC0gYikuZ2V0RGlzdGFuY2UoKSA8IE1JTl9FREdFCgogICAgcHJpdmF0ZSBmdW4gc3BhY2VkKHBvaW50czogTGlzdDxPZmZzZXQ+KTogTGlzdDxPZmZzZXQ+IHsKICAgICAgICB2YWwga2VwdCA9IEFycmF5TGlzdDxPZmZzZXQ+KHBvaW50cy5zaXplKQogICAgICAgIHBvaW50cy5mb3JFYWNoIHsgcG9pbnQgLT4gaWYgKGtlcHQuaXNFbXB0eSgpIHx8IChwb2ludCAtIGtlcHQubGFzdCgpKS5nZXREaXN0YW5jZSgpID49IE1JTl9FREdFKSBrZXB0ICs9IHBvaW50IH0KICAgICAgICBpZiAoa2VwdC5zaXplID4gMSAmJiAoa2VwdC5sYXN0KCkgLSBrZXB0LmZpcnN0KCkpLmdldERpc3RhbmNlKCkgPCBNSU5fRURHRSkga2VwdC5yZW1vdmVBdChrZXB0Lmxhc3RJbmRleCkKICAgICAgICByZXR1cm4ga2VwdAogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvdW50ZXJDbG9ja3dpc2UocG9pbnRzOiBMaXN0PE9mZnNldD4pOiBMaXN0PE9mZnNldD4gPSBpZiAoc2lnbmVkQXJlYShwb2ludHMpIDwgMGYpIHBvaW50cy5yZXZlcnNlZCgpIGVsc2UgcG9pbnRzCgogICAgcHJpdmF0ZSBmdW4gc2lnbmVkQXJlYShwb2ludHM6IExpc3Q8T2Zmc2V0Pik6IEZsb2F0IHsKICAgICAgICB2YXIgdHdpY2UgPSAwZgogICAgICAgIHBvaW50cy5mb3JFYWNoSW5kZXhlZCB7IGluZGV4LCBmcm9tIC0+CiAgICAgICAgICAgIHZhbCB0byA9IHBvaW50c1soaW5kZXggKyAxKSAlIHBvaW50cy5zaXplXQogICAgICAgICAgICB0d2ljZSArPSBmcm9tLnggKiB0by55IC0gdG8ueCAqIGZyb20ueQogICAgICAgIH0KICAgICAgICByZXR1cm4gdHdpY2UgLyAyZgogICAgfQoKICAgIHByaXZhdGUgY29uc3QgdmFsIEZMQVRORVNTID0gMC4wMDA5ZgogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUlOX0VER0UgPSAwLjAwMDFmCiAgICBwcml2YXRlIGNvbnN0IHZhbCBGTEFUX0NPUk5FUiA9IDFlLTdmCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNSU5fQ09STkVSUyA9IDMKICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9TUExJVF9ERVBUSCA9IDEyCiAgICBwcml2YXRlIGNvbnN0IHZhbCBIQUxGID0gMC41Zgp9Cg==
+package dev.huecoder.md3agent.ui.physics
+
+import androidx.compose.ui.geometry.Offset
+import androidx.graphics.shapes.Cubic
+import androidx.graphics.shapes.RoundedPolygon
+import dev.huecoder.md3agent.data.settings.AgentShape
+import dev.huecoder.md3agent.ui.avatar.BotGeometry
+import dev.huecoder.md3agent.ui.avatar.polygon
+import org.dyn4j.geometry.Polygon
+import org.dyn4j.geometry.Vector2
+import org.dyn4j.geometry.decompose.Bayazit
+import java.util.concurrent.ConcurrentHashMap
+import kotlin.math.abs
+import kotlin.math.hypot
+
+object ShapeParts {
+    private val cache = ConcurrentHashMap<AgentShape, List<List<Offset>>>()
+
+    fun of(shape: AgentShape): List<List<Offset>> = cache.getOrPut(shape) { decompose(outline(shape.polygon)) }
+
+    fun outline(polygon: RoundedPolygon): List<Offset> {
+        val flattened = ArrayList<Offset>()
+        polygon.cubics.forEach { flatten(it, 0, flattened) }
+        return counterClockwise(spaced(flattened))
+    }
+
+    fun decompose(outline: List<Offset>): List<List<Offset>> = mergeConvex(
+        Bayazit().decompose(outline.map { Vector2(it.x.toDouble(), it.y.toDouble()) })
+            .map { convex -> (convex as Polygon).vertices.map { Offset(it.x.toFloat(), it.y.toFloat()) } },
+    )
+
+    fun area(points: List<Offset>): Float = abs(signedArea(points))
+
+    private fun flatten(cubic: Cubic, depth: Int, into: MutableList<Offset>) {
+        if (depth >= MAX_SPLIT_DEPTH || cubic.isFlat()) {
+            into += Offset(cubic.anchor0X - BotGeometry.CENTER, cubic.anchor0Y - BotGeometry.CENTER)
+            return
+        }
+        val (head, tail) = cubic.split(HALF)
+        flatten(head, depth + 1, into)
+        flatten(tail, depth + 1, into)
+    }
+
+    private fun Cubic.isFlat(): Boolean {
+        val chordX = anchor1X - anchor0X
+        val chordY = anchor1Y - anchor0Y
+        val chord = hypot(chordX, chordY)
+        return maxOf(
+            deviation(control0X - anchor0X, control0Y - anchor0Y, chordX, chordY, chord),
+            deviation(control1X - anchor0X, control1Y - anchor0Y, chordX, chordY, chord),
+        ) <= FLATNESS
+    }
+
+    private fun deviation(pointX: Float, pointY: Float, chordX: Float, chordY: Float, chord: Float): Float =
+        if (chord < MIN_EDGE) hypot(pointX, pointY) else abs(pointX * chordY - pointY * chordX) / chord
+
+    private fun mergeConvex(parts: List<List<Offset>>): List<List<Offset>> {
+        val merged = parts.toMutableList()
+        var changed = true
+        while (changed) {
+            changed = false
+            search@ for (first in merged.indices) {
+                for (second in first + 1 until merged.size) {
+                    val union = union(merged[first], merged[second]) ?: continue
+                    merged[first] = union
+                    merged.removeAt(second)
+                    changed = true
+                    break@search
+                }
+            }
+        }
+        return merged
+    }
+
+    private fun union(first: List<Offset>, second: List<Offset>): List<Offset>? {
+        for (p in first.indices) {
+            val from = first[p]
+            val to = first[(p + 1) % first.size]
+            val q = second.indices.firstOrNull { index -> same(second[index], to) && same(second[(index + 1) % second.size], from) } ?: continue
+            val ring = (1..first.size).map { first[(p + it) % first.size] } + (2 until second.size).map { second[(q + it) % second.size] }
+            return withoutFlatCorners(ring).takeIf { isConvex(it) }
+        }
+        return null
+    }
+
+    private fun withoutFlatCorners(ring: List<Offset>): List<Offset> = ring.filterIndexed { index, corner ->
+        abs(turn(ring[(index + ring.size - 1) % ring.size], corner, ring[(index + 1) % ring.size])) > FLAT_CORNER
+    }
+
+    private fun isConvex(ring: List<Offset>): Boolean =
+        ring.size >= MIN_CORNERS && ring.indices.all { turn(ring[it], ring[(it + 1) % ring.size], ring[(it + 2) % ring.size]) > 0f }
+
+    private fun turn(a: Offset, b: Offset, c: Offset): Float = (b.x - a.x) * (c.y - b.y) - (b.y - a.y) * (c.x - b.x)
+
+    private fun same(a: Offset, b: Offset): Boolean = (a - b).getDistance() < MIN_EDGE
+
+    private fun spaced(points: List<Offset>): List<Offset> {
+        val kept = ArrayList<Offset>(points.size)
+        points.forEach { point -> if (kept.isEmpty() || (point - kept.last()).getDistance() >= MIN_EDGE) kept += point }
+        if (kept.size > 1 && (kept.last() - kept.first()).getDistance() < MIN_EDGE) kept.removeAt(kept.lastIndex)
+        return kept
+    }
+
+    private fun counterClockwise(points: List<Offset>): List<Offset> = if (signedArea(points) < 0f) points.reversed() else points
+
+    private fun signedArea(points: List<Offset>): Float {
+        var twice = 0f
+        points.forEachIndexed { index, from ->
+            val to = points[(index + 1) % points.size]
+            twice += from.x * to.y - to.x * from.y
+        }
+        return twice / 2f
+    }
+
+    private const val FLATNESS = 0.0009f
+    private const val MIN_EDGE = 0.0001f
+    private const val FLAT_CORNER = 1e-7f
+    private const val MIN_CORNERS = 3
+    private const val MAX_SPLIT_DEPTH = 12
+    private const val HALF = 0.5f
+}

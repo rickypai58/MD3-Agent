@@ -1,1 +1,35 @@
-IyBUaGlyZC1wYXJ0eSBhc3NldHMKClZlbmRvciBnbHlwaHMgaW4gYGFwcC9zcmMvbWFpbi9yZXMvZHJhd2FibGUvaWNfdmVuZG9yXyoueG1sYCBhcmUgbW9ub2Nocm9tZSB0cmFjZXMgb2YgdGhlIHZlbmRvcnMnIG93biBtYXJrcy4gVHJhZGVtYXJrcyBiZWxvbmcgdG8gdGhlaXIgb3duZXJzIGFuZCBhcmUgdXNlZCBvbmx5IHRvIGlkZW50aWZ5IHRoZSBtb2RlbCBwcm92aWRlci4KCi0gW1NpbXBsZSBJY29uc10oaHR0cHM6Ly9naXRodWIuY29tL3NpbXBsZS1pY29ucy9zaW1wbGUtaWNvbnMpIChDQzAtMS4wKTogYW50aHJvcGljLCBnZW1pbmksIG1ldGEsIG1pc3RyYWwsIGRlZXBzZWVrLCBxd2VuLCBtb29uc2hvdCwgcGVycGxleGl0eSwgbWluaW1heCwgYnl0ZWRhbmNlLCB4aWFvbWksIG52aWRpYQotIFtMb2JlIEljb25zXShodHRwczovL2dpdGh1Yi5jb20vbG9iZWh1Yi9sb2JlLWljb25zKSAoTUlULCBDb3B5cmlnaHQgKGMpIExvYmVIdWIpOiBvcGVuYWksIGdlbW1hLCB6YWksIHhhaSwgc3RlcGZ1biwgY29oZXJlLCBtaWNyb3NvZnQKCiMgRm9udHMKCi0gW0dvb2dsZSBTYW5zXShodHRwczovL2dpdGh1Yi5jb20vZ29vZ2xlZm9udHMvZ29vZ2xlc2FucykgKFNJTCBPRkwgMS4xLCBDb3B5cmlnaHQgMjAyNSBUaGUgR29vZ2xlIFNhbnMgUHJvamVjdCBBdXRob3JzKTogYGFwcC9zcmMvbWFpbi9yZXMvZm9udC9nb29nbGVfc2Fucy50dGZgLCBsaWNlbnNlIHRleHQgaW4gYGxpY2Vuc2VzL0dvb2dsZVNhbnMtT0ZMLnR4dGAKCiMgQ3Vyc29ycwoKLSBbQmliYXRhIEN1cnNvcl0oaHR0cHM6Ly9naXRodWIuY29tL2Z1bDFlNS9CaWJhdGFfQ3Vyc29yKSAoR1BMLTMuMCwgQ29weXJpZ2h0IChjKSBmdWwxZTUpOiB0aGUgTW9kZXJuIGFuZCBPcmlnaW5hbCBhcnJvdyBvdXRsaW5lcyAoYGxlZnRfcHRyYCkgYW5kIHRoZWlyIGhvdHNwb3QsIGRyYXduIGJ5IHRoZSBwaG9uZSB1c2Ugb3ZlcmxheSBpbiBgYXBwL3NyYy9tYWluL2phdmEvZGV2L2h1ZWNvZGVyL21kM2FnZW50L2ZlYXR1cmUvcGhvbmV1c2UvQ3Vyc29yU2hhcGVzLmt0YAoKIyBTb3VuZHMKCi0gW1BpeGFiYXldKGh0dHBzOi8vcGl4YWJheS5jb20pIHNvdW5kIGVmZmVjdHMgdW5kZXIgdGhlIFBpeGFiYXkgQ29udGVudCBMaWNlbnNlOiBzb2Z0IGFwcCBidXR0b24gdGFwIHNvdW5kcyAyIGFuZCA1IGJ5IHZhZGltX21ha2VzX3NvdW5kLCBtb3VzZSBjbGljayBieSB1bml2ZXJzZmllbGQsIGluIGBhcHAvc3JjL21haW4vcmVzL3Jhdy9gCgojIFNjcmVlbnNob3RzCgotIGBkb2NzL3NjcmVlbnNob3RzL2Fzc2lzdGFudC5wbmdgIHNob3dzIGEgcGhvdG9ncmFwaCBieSBDYXNzaWR5IEphbWVzIG9uIFVuc3BsYXNoIChDQzAtMS4wKSBiZWhpbmQgdGhlIGFzc2lzdGFudCBzaGVldAoKIyBMaWJyYXJpZXMKCi0gW2R5bjRqXShodHRwczovL2dpdGh1Yi5jb20vZHluNGovZHluNGopIChCU0QtMy1DbGF1c2UsIENvcHlyaWdodCAoYykgV2lsbGlhbSBCaXR0bGUpOiAyRCBwaHlzaWNzIGZvciB0aGUgYXZhdGFyIGtub2Nrb3V0IGFuZCB0aGUgYWJvdXQgc2NyZWVuIHBsYXlncm91bmQKLSBbamxhdGV4bWF0aC1hbmRyb2lkXShodHRwczovL2dpdGh1Yi5jb20vbm90aWVzL2psYXRleG1hdGgtYW5kcm9pZCkgKEdQTC0yLjAsIEpMYVRlWE1hdGgpOiBMYVRlWCBmb3JtdWxhIHJlbmRlcmluZyBpbiByZXBsaWVzCgojIE5hdGl2ZSBiaW5hcmllcwoKLSBbUFJvb3RdKGh0dHBzOi8vZ2l0aHViLmNvbS9wcm9vdC1tZS9wcm9vdCkgKEdQTC0yLjAtb3ItbGF0ZXIsIENvcHlyaWdodCAoQykgMjAxNSBTVE1pY3JvZWxlY3Ryb25pY3MpLCBbdGFsbG9jXShodHRwczovL3RhbGxvYy5zYW1iYS5vcmcpIChMR1BMLTMuMC1vci1sYXRlcikgYW5kIFtsaWJhbmRyb2lkLXNobWVtXShodHRwczovL2dpdGh1Yi5jb20vdGVybXV4L2xpYmFuZHJvaWQtc2htZW0pIChCU0QtMy1DbGF1c2UpLCBwcmVidWlsdCBmb3IgYWFyY2g2NCBBbmRyb2lkIGFzIHBhY2thZ2VkIGJ5IFtUZXJtdXhdKGh0dHBzOi8vZ2l0aHViLmNvbS90ZXJtdXgvdGVybXV4LXBhY2thZ2VzKTogYGxpYnByb290LnNvYCwgYGxpYnByb290LWxvYWRlci5zb2AsIGBsaWJ0YWxsb2Muc29gIGFuZCBgbGliYW5kcm9pZC1zaG1lbS5zb2AgaW4gYGFwcC9zcmMvbWFpbi9qbmlMaWJzL2FybTY0LXY4YS9gLCBzdGFydGVkIGJ5IHRoZSBMaW51eCBzaGVsbCBpbiBgYXBwL3NyYy9tYWluL2phdmEvZGV2L2h1ZWNvZGVyL21kM2FnZW50L3N5c3RlbS9zaGVsbC9MaW51eFNoZWxsLmt0YCBhcyBzZXBhcmF0ZSBwcm9jZXNzZXMKCiMgQWdlbnQgZGVzaWduCgotIFtvcGVuY29kZV0oaHR0cHM6Ly9naXRodWIuY29tL2Fub21hbHljby9vcGVuY29kZSkgKE1JVCwgQ29weXJpZ2h0IChjKSAyMDI1IG9wZW5jb2RlKTogaWRlYXMgYmVoaW5kIHRoZSBoaWRkZW4gd29ya2luZy1zdHlsZSBwcm9tcHQgbGF5ZXIgY2hvc2VuIGJ5IG1vZGVsIGZhbWlseSwgdGhlIGB0b2RvX3dyaXRlYCBhbmQgYGVkaXRfZmlsZWAgdG9vbHMsIGN1dHRpbmcgbG9uZyB0b29sIG91dHB1dCBpbnRvIGEgc2F2ZWQgZmlsZSwgYW5kIHRoZSBhbnN3ZXIgdG8gdW5rbm93biB0b29sIG5hbWVzOyB0aGUgdGV4dHMgYXJlIHdyaXR0ZW4gYW5ldywgbGljZW5zZSB0ZXh0IGluIGBsaWNlbnNlcy9vcGVuY29kZS1NSVQudHh0YAo=
+# Third-party assets
+
+Vendor glyphs in `app/src/main/res/drawable/ic_vendor_*.xml` are monochrome traces of the vendors' own marks. Trademarks belong to their owners and are used only to identify the model provider.
+
+- [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0-1.0): anthropic, gemini, meta, mistral, deepseek, qwen, moonshot, perplexity, minimax, bytedance, xiaomi, nvidia
+- [Lobe Icons](https://github.com/lobehub/lobe-icons) (MIT, Copyright (c) LobeHub): openai, gemma, zai, xai, stepfun, cohere, microsoft
+
+# Fonts
+
+- [Google Sans](https://github.com/googlefonts/googlesans) (SIL OFL 1.1, Copyright 2025 The Google Sans Project Authors): `app/src/main/res/font/google_sans.ttf`, license text in `licenses/GoogleSans-OFL.txt`
+
+# Cursors
+
+- [Bibata Cursor](https://github.com/ful1e5/Bibata_Cursor) (GPL-3.0, Copyright (c) ful1e5): the Modern and Original arrow outlines (`left_ptr`) and their hotspot, drawn by the phone use overlay in `app/src/main/java/dev/huecoder/md3agent/feature/phoneuse/CursorShapes.kt`
+
+# Sounds
+
+- [Pixabay](https://pixabay.com) sound effects under the Pixabay Content License: soft app button tap sounds 2 and 5 by vadim_makes_sound, mouse click by universfield, in `app/src/main/res/raw/`
+
+# Screenshots
+
+- `docs/screenshots/assistant.png` shows a photograph by Cassidy James on Unsplash (CC0-1.0) behind the assistant sheet
+
+# Libraries
+
+- [dyn4j](https://github.com/dyn4j/dyn4j) (BSD-3-Clause, Copyright (c) William Bittle): 2D physics for the avatar knockout and the about screen playground
+- [jlatexmath-android](https://github.com/noties/jlatexmath-android) (GPL-2.0, JLaTeXMath): LaTeX formula rendering in replies
+
+# Native binaries
+
+- [PRoot](https://github.com/proot-me/proot) (GPL-2.0-or-later, Copyright (C) 2015 STMicroelectronics), [talloc](https://talloc.samba.org) (LGPL-3.0-or-later) and [libandroid-shmem](https://github.com/termux/libandroid-shmem) (BSD-3-Clause), prebuilt for aarch64 Android as packaged by [Termux](https://github.com/termux/termux-packages): `libproot.so`, `libproot-loader.so`, `libtalloc.so` and `libandroid-shmem.so` in `app/src/main/jniLibs/arm64-v8a/`, started by the Linux shell in `app/src/main/java/dev/huecoder/md3agent/system/shell/LinuxShell.kt` as separate processes
+
+# Agent design
+
+- [opencode](https://github.com/anomalyco/opencode) (MIT, Copyright (c) 2025 opencode): ideas behind the hidden working-style prompt layer chosen by model family, the `todo_write` and `edit_file` tools, cutting long tool output into a saved file, and the answer to unknown tool names; the texts are written anew, license text in `licenses/opencode-MIT.txt`

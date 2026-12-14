@@ -1,1 +1,123 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmZpbGVzCgppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC5vcy5FbnZpcm9ubWVudAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuRmlsZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBqYXZhLnV0aWwuVVVJRAoKY2xhc3MgRmlsZUFjY2Vzc0V4Y2VwdGlvbihtZXNzYWdlOiBTdHJpbmcpIDogSWxsZWdhbFN0YXRlRXhjZXB0aW9uKG1lc3NhZ2UpCgpkYXRhIGNsYXNzIEZpbGVFbnRyeSh2YWwgbmFtZTogU3RyaW5nLCB2YWwgaXNEaXJlY3Rvcnk6IEJvb2xlYW4sIHZhbCBzaXplQnl0ZXM6IExvbmcsIHZhbCBtb2RpZmllZEF0OiBMb25nKQoKY2xhc3MgRGV2aWNlRmlsZXMoCiAgICB3b3Jrc3BhY2U6IEZpbGUsCiAgICBhdHRhY2htZW50czogRmlsZSwKICAgIHByaXZhdGUgdmFsIHN0YWdpbmc6IEZpbGUsCiAgICB1cGxvYWRzOiBGaWxlLAogICAgcHJpdmF0ZSB2YWwgc2hhcmVkU3RvcmFnZTogRmlsZSA9IEVudmlyb25tZW50LmdldEV4dGVybmFsU3RvcmFnZURpcmVjdG9yeSgpLAogICAgcHJpdmF0ZSB2YWwgcm9vdDogUm9vdEZpbGVTdHJlYW1zID0gUm9vdEZpbGVTdHJlYW1zKCksCikgewogICAgdmFsIHdvcmtzcGFjZTogRmlsZSBieSBsYXp5IHsgd29ya3NwYWNlLmFwcGx5IHsgbWtkaXJzKCkgfS5jYW5vbmljYWxGaWxlIH0KICAgIHZhbCBhdHRhY2htZW50czogRmlsZSBieSBsYXp5IHsgYXR0YWNobWVudHMuY2Fub25pY2FsRmlsZSB9CiAgICB2YWwgdXBsb2FkczogRmlsZSBieSBsYXp5IHsgdXBsb2Fkcy5hcHBseSB7IG1rZGlycygpIH0uY2Fub25pY2FsRmlsZSB9CiAgICB2YWwgc2hhcmVkU3RvcmFnZVBhdGg6IFN0cmluZyBnZXQoKSA9IHNoYXJlZFN0b3JhZ2UucGF0aAoKICAgIGZ1biBoYXNTaGFyZWRTdG9yYWdlQWNjZXNzKCk6IEJvb2xlYW4gPSBCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5SICYmIEVudmlyb25tZW50LmlzRXh0ZXJuYWxTdG9yYWdlTWFuYWdlcigpCgogICAgZnVuIHJlc29sdmUocmF3OiBTdHJpbmcpOiBGaWxlIHsKICAgICAgICB2YWwgcGF0aCA9IHJhdy50cmltKCkuaWZFbXB0eSB7ICIuIiB9CiAgICAgICAgdmFsIGZpbGUgPSBGaWxlKHBhdGgpLmxldCB7IGlmIChpdC5pc0Fic29sdXRlKSBpdCBlbHNlIEZpbGUod29ya3NwYWNlLCBwYXRoKSB9CiAgICAgICAgcmV0dXJuIHRyeSB7CiAgICAgICAgICAgIGZpbGUuY2Fub25pY2FsRmlsZQogICAgICAgIH0gY2F0Y2ggKGU6IElPRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGZpbGUuYWJzb2x1dGVGaWxlCiAgICAgICAgfQogICAgfQoKICAgIHN1c3BlbmQgZnVuIGxpc3QoZmlsZTogRmlsZSwgc2NvcGU6IEZpbGVTY29wZSk6IExpc3Q8RmlsZUVudHJ5PiA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgcmVxdWlyZUFsbG93ZWQoZmlsZSwgc2NvcGUsIHdyaXRlID0gZmFsc2UpCiAgICAgICAgdmFsIGNoaWxkcmVuID0gZmlsZS5saXN0RmlsZXMoKQogICAgICAgIHdoZW4gewogICAgICAgICAgICBjaGlsZHJlbiAhPSBudWxsIC0+IGNoaWxkcmVuLm1hcCB7IEZpbGVFbnRyeShpdC5uYW1lLCBpdC5pc0RpcmVjdG9yeSwgaWYgKGl0LmlzRGlyZWN0b3J5KSAwIGVsc2UgaXQubGVuZ3RoKCksIGl0Lmxhc3RNb2RpZmllZCgpKSB9CiAgICAgICAgICAgIHNjb3BlID09IEZpbGVTY29wZS5ST09UIC0+IGxpc3RBc1Jvb3QoZmlsZSkKICAgICAgICAgICAgIWZpbGUuZXhpc3RzKCkgLT4gdGhyb3cgRmlsZUFjY2Vzc0V4Y2VwdGlvbigiJHtmaWxlLnBhdGh9IGRvZXMgbm90IGV4aXN0IikKICAgICAgICAgICAgIWZpbGUuaXNEaXJlY3RvcnkgLT4gdGhyb3cgRmlsZUFjY2Vzc0V4Y2VwdGlvbigiJHtmaWxlLnBhdGh9IGlzIGEgZmlsZSwgbm90IGEgZm9sZGVyIikKICAgICAgICAgICAgZWxzZSAtPiB0aHJvdyBGaWxlQWNjZXNzRXhjZXB0aW9uKCIke2ZpbGUucGF0aH0gY2Fubm90IGJlIG9wZW5lZCB3aXRob3V0IHJvb3QiKQogICAgICAgIH0KICAgIH0KCiAgICBzdXNwZW5kIGZ1biA8VD4gd2l0aExvY2FsQ29weShmaWxlOiBGaWxlLCBzY29wZTogRmlsZVNjb3BlLCBtYXhCeXRlczogTG9uZywgYmxvY2s6IHN1c3BlbmQgKEZpbGUpIC0+IFQpOiBUIHsKICAgICAgICByZXF1aXJlQWxsb3dlZChmaWxlLCBzY29wZSwgd3JpdGUgPSBmYWxzZSkKICAgICAgICB2YWwgZGlyZWN0ID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsgZmlsZS5pc0ZpbGUgJiYgZmlsZS5jYW5SZWFkKCkgfQogICAgICAgIGlmIChkaXJlY3QpIHsKICAgICAgICAgICAgaWYgKGZpbGUubGVuZ3RoKCkgPiBtYXhCeXRlcykgdGhyb3cgRmlsZUFjY2Vzc0V4Y2VwdGlvbigiJHtmaWxlLm5hbWV9IGlzIGxhcmdlciB0aGFuICR7bWF4Qnl0ZXMgLyBCWVRFU19QRVJfTUJ9IE1CIikKICAgICAgICAgICAgcmV0dXJuIGJsb2NrKGZpbGUpCiAgICAgICAgfQogICAgICAgIGlmIChzY29wZSAhPSBGaWxlU2NvcGUuUk9PVCkgdGhyb3cgRmlsZUFjY2Vzc0V4Y2VwdGlvbigiJHtmaWxlLnBhdGh9IGRvZXMgbm90IGV4aXN0IG9yIGNhbm5vdCBiZSByZWFkIikKICAgICAgICB2YWwgZm9sZGVyID0gRmlsZShzdGFnaW5nLCBVVUlELnJhbmRvbVVVSUQoKS50b1N0cmluZygpKS5hcHBseSB7IG1rZGlycygpIH0KICAgICAgICByZXR1cm4gdHJ5IHsKICAgICAgICAgICAgdmFsIGNvcHkgPSBGaWxlKGZvbGRlciwgZmlsZS5uYW1lKQogICAgICAgICAgICByb290LmNvcHlPdXQoZmlsZS5wYXRoLCBjb3B5LCBtYXhCeXRlcykKICAgICAgICAgICAgYmxvY2soY29weSkKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgeyBmb2xkZXIuZGVsZXRlUmVjdXJzaXZlbHkoKSB9CiAgICAgICAgfQogICAgfQoKICAgIHN1c3BlbmQgZnVuIHdyaXRlKGZpbGU6IEZpbGUsIHNjb3BlOiBGaWxlU2NvcGUsIGJ5dGVzOiBCeXRlQXJyYXksIGFwcGVuZDogQm9vbGVhbikgewogICAgICAgIHJlcXVpcmVBbGxvd2VkKGZpbGUsIHNjb3BlLCB3cml0ZSA9IHRydWUpCiAgICAgICAgdmFsIHdyaXR0ZW4gPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICBmaWxlLnBhcmVudEZpbGU/Lm1rZGlycygpCiAgICAgICAgICAgICAgICBpZiAoYXBwZW5kKSBmaWxlLmFwcGVuZEJ5dGVzKGJ5dGVzKSBlbHNlIGZpbGUud3JpdGVCeXRlcyhieXRlcykKICAgICAgICAgICAgfS5pc1N1Y2Nlc3MKICAgICAgICB9CiAgICAgICAgaWYgKHdyaXR0ZW4pIHJldHVybgogICAgICAgIGlmIChzY29wZSAhPSBGaWxlU2NvcGUuUk9PVCkgdGhyb3cgRmlsZUFjY2Vzc0V4Y2VwdGlvbigiQ2Fubm90IHdyaXRlICR7ZmlsZS5wYXRofSIpCiAgICAgICAgcm9vdC53cml0ZShmaWxlLnBhdGgsIGJ5dGVzLCBhcHBlbmQpCiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBsaXN0QXNSb290KGZvbGRlcjogRmlsZSk6IExpc3Q8RmlsZUVudHJ5PiB7CiAgICAgICAgdmFsIG91dHB1dCA9IHJvb3QucnVuKCJjZCAtLSAke1Jvb3RGaWxlU3RyZWFtcy5xdW90ZWQoZm9sZGVyLnBhdGgpfSAmJiAkU1RBVF9FQUNIX0VOVFJZIikKICAgICAgICByZXR1cm4gb3V0cHV0LmxpbmVTZXF1ZW5jZSgpLm1hcE5vdE51bGwoOjpwYXJzZVN0YXRMaW5lKS50b0xpc3QoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhcnNlU3RhdExpbmUobGluZTogU3RyaW5nKTogRmlsZUVudHJ5PyB7CiAgICAgICAgdmFsIHBhcnRzID0gbGluZS5zcGxpdChTVEFUX1NFUEFSQVRPUiwgbGltaXQgPSBTVEFUX0ZJRUxEUykKICAgICAgICBpZiAocGFydHMuc2l6ZSAhPSBTVEFUX0ZJRUxEUykgcmV0dXJuIG51bGwKICAgICAgICB2YWwgKHR5cGUsIHNpemUsIG1vZGlmaWVkLCBuYW1lKSA9IHBhcnRzCiAgICAgICAgcmV0dXJuIEZpbGVFbnRyeSgKICAgICAgICAgICAgbmFtZSA9IG5hbWUsCiAgICAgICAgICAgIGlzRGlyZWN0b3J5ID0gdHlwZSA9PSBTVEFUX0RJUkVDVE9SWV9UWVBFLAogICAgICAgICAgICBzaXplQnl0ZXMgPSBzaXplLnRvTG9uZ09yTnVsbCgpID86IDAsCiAgICAgICAgICAgIG1vZGlmaWVkQXQgPSAobW9kaWZpZWQudG9Mb25nT3JOdWxsKCkgPzogMCkgKiBNU19QRVJfU0VDT05ELAogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZXF1aXJlQWxsb3dlZChmaWxlOiBGaWxlLCBzY29wZTogRmlsZVNjb3BlLCB3cml0ZTogQm9vbGVhbikgewogICAgICAgIGlmIChzY29wZSA9PSBGaWxlU2NvcGUuUk9PVCB8fCBmaWxlLmlzV2l0aGluKHdvcmtzcGFjZSkgfHwgKCF3cml0ZSAmJiAoZmlsZS5pc1dpdGhpbihhdHRhY2htZW50cykgfHwgZmlsZS5pc1dpdGhpbih1cGxvYWRzKSkpKSByZXR1cm4KICAgICAgICBpZiAoc2NvcGUgPT0gRmlsZVNjb3BlLlNIQVJFRF9TVE9SQUdFICYmIGZpbGUuaXNXaXRoaW4oc2hhcmVkU3RvcmFnZSkpIHsKICAgICAgICAgICAgaWYgKCFoYXNTaGFyZWRTdG9yYWdlQWNjZXNzKCkpIHRocm93IEZpbGVBY2Nlc3NFeGNlcHRpb24oIkFsbCBmaWxlcyBhY2Nlc3MgaXMgbm90IGdyYW50ZWQuIFRoZSB1c2VyIGNhbiB0dXJuIGl0IG9uIGluIERldmljZSBhY2Nlc3Mgc2V0dGluZ3MiKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgdmFsIGFjdGlvbiA9IGlmICh3cml0ZSkgIndyaXRlIiBlbHNlICJyZWFkIgogICAgICAgIHRocm93IEZpbGVBY2Nlc3NFeGNlcHRpb24oIiR7ZmlsZS5wYXRofSBpcyBvdXRzaWRlIHRoZSBmb2xkZXJzIHRoZSBhc3Npc3RhbnQgbWF5ICRhY3Rpb24iKQogICAgfQoKICAgIHByaXZhdGUgZnVuIEZpbGUuaXNXaXRoaW4oZm9sZGVyOiBGaWxlKTogQm9vbGVhbiA9IHBhdGggPT0gZm9sZGVyLnBhdGggfHwgcGF0aC5zdGFydHNXaXRoKGZvbGRlci5wYXRoICsgRmlsZS5zZXBhcmF0b3IpCgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgQllURVNfUEVSX01CID0gMTAyNEwgKiAxMDI0CiAgICAgICAgY29uc3QgdmFsIE1TX1BFUl9TRUNPTkQgPSAxXzAwMEwKICAgICAgICBjb25zdCB2YWwgU1RBVF9TRVBBUkFUT1IgPSAifCIKICAgICAgICBjb25zdCB2YWwgU1RBVF9GSUVMRFMgPSA0CiAgICAgICAgY29uc3QgdmFsIFNUQVRfRElSRUNUT1JZX1RZUEUgPSAiZGlyZWN0b3J5IgogICAgICAgIGNvbnN0IHZhbCBTVEFUX0VBQ0hfRU5UUlkgPSAiZm9yIGYgaW4gKiAuKjsgZG8gIiArCiAgICAgICAgICAgICJ7IFsgXCJcJGZcIiA9IC4gXSB8fCBbIFwiXCRmXCIgPSAuLiBdIHx8IFsgISAtZSBcIlwkZlwiIF07IH0gJiYgY29udGludWU7ICIgKwogICAgICAgICAgICAic3RhdCAtYyAnJUZ8JXN8JVl8JW4nIC0tIFwiXCRmXCI7IGRvbmUiCiAgICB9Cn0K
+package dev.huecoder.md3agent.system.files
+
+import android.os.Build
+import android.os.Environment
+import dev.huecoder.md3agent.data.settings.FileScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import java.io.File
+import java.io.IOException
+import java.util.UUID
+
+class FileAccessException(message: String) : IllegalStateException(message)
+
+data class FileEntry(val name: String, val isDirectory: Boolean, val sizeBytes: Long, val modifiedAt: Long)
+
+class DeviceFiles(
+    workspace: File,
+    attachments: File,
+    private val staging: File,
+    uploads: File,
+    private val sharedStorage: File = Environment.getExternalStorageDirectory(),
+    private val root: RootFileStreams = RootFileStreams(),
+) {
+    val workspace: File by lazy { workspace.apply { mkdirs() }.canonicalFile }
+    val attachments: File by lazy { attachments.canonicalFile }
+    val uploads: File by lazy { uploads.apply { mkdirs() }.canonicalFile }
+    val sharedStoragePath: String get() = sharedStorage.path
+
+    fun hasSharedStorageAccess(): Boolean = Build.VERSION.SDK_INT >= Build.VERSION_CODES.R && Environment.isExternalStorageManager()
+
+    fun resolve(raw: String): File {
+        val path = raw.trim().ifEmpty { "." }
+        val file = File(path).let { if (it.isAbsolute) it else File(workspace, path) }
+        return try {
+            file.canonicalFile
+        } catch (e: IOException) {
+            file.absoluteFile
+        }
+    }
+
+    suspend fun list(file: File, scope: FileScope): List<FileEntry> = withContext(Dispatchers.IO) {
+        requireAllowed(file, scope, write = false)
+        val children = file.listFiles()
+        when {
+            children != null -> children.map { FileEntry(it.name, it.isDirectory, if (it.isDirectory) 0 else it.length(), it.lastModified()) }
+            scope == FileScope.ROOT -> listAsRoot(file)
+            !file.exists() -> throw FileAccessException("${file.path} does not exist")
+            !file.isDirectory -> throw FileAccessException("${file.path} is a file, not a folder")
+            else -> throw FileAccessException("${file.path} cannot be opened without root")
+        }
+    }
+
+    suspend fun <T> withLocalCopy(file: File, scope: FileScope, maxBytes: Long, block: suspend (File) -> T): T {
+        requireAllowed(file, scope, write = false)
+        val direct = withContext(Dispatchers.IO) { file.isFile && file.canRead() }
+        if (direct) {
+            if (file.length() > maxBytes) throw FileAccessException("${file.name} is larger than ${maxBytes / BYTES_PER_MB} MB")
+            return block(file)
+        }
+        if (scope != FileScope.ROOT) throw FileAccessException("${file.path} does not exist or cannot be read")
+        val folder = File(staging, UUID.randomUUID().toString()).apply { mkdirs() }
+        return try {
+            val copy = File(folder, file.name)
+            root.copyOut(file.path, copy, maxBytes)
+            block(copy)
+        } finally {
+            withContext(Dispatchers.IO) { folder.deleteRecursively() }
+        }
+    }
+
+    suspend fun write(file: File, scope: FileScope, bytes: ByteArray, append: Boolean) {
+        requireAllowed(file, scope, write = true)
+        val written = withContext(Dispatchers.IO) {
+            runCatching {
+                file.parentFile?.mkdirs()
+                if (append) file.appendBytes(bytes) else file.writeBytes(bytes)
+            }.isSuccess
+        }
+        if (written) return
+        if (scope != FileScope.ROOT) throw FileAccessException("Cannot write ${file.path}")
+        root.write(file.path, bytes, append)
+    }
+
+    private suspend fun listAsRoot(folder: File): List<FileEntry> {
+        val output = root.run("cd -- ${RootFileStreams.quoted(folder.path)} && $STAT_EACH_ENTRY")
+        return output.lineSequence().mapNotNull(::parseStatLine).toList()
+    }
+
+    private fun parseStatLine(line: String): FileEntry? {
+        val parts = line.split(STAT_SEPARATOR, limit = STAT_FIELDS)
+        if (parts.size != STAT_FIELDS) return null
+        val (type, size, modified, name) = parts
+        return FileEntry(
+            name = name,
+            isDirectory = type == STAT_DIRECTORY_TYPE,
+            sizeBytes = size.toLongOrNull() ?: 0,
+            modifiedAt = (modified.toLongOrNull() ?: 0) * MS_PER_SECOND,
+        )
+    }
+
+    private fun requireAllowed(file: File, scope: FileScope, write: Boolean) {
+        if (scope == FileScope.ROOT || file.isWithin(workspace) || (!write && (file.isWithin(attachments) || file.isWithin(uploads)))) return
+        if (scope == FileScope.SHARED_STORAGE && file.isWithin(sharedStorage)) {
+            if (!hasSharedStorageAccess()) throw FileAccessException("All files access is not granted. The user can turn it on in Device access settings")
+            return
+        }
+        val action = if (write) "write" else "read"
+        throw FileAccessException("${file.path} is outside the folders the assistant may $action")
+    }
+
+    private fun File.isWithin(folder: File): Boolean = path == folder.path || path.startsWith(folder.path + File.separator)
+
+    private companion object {
+        const val BYTES_PER_MB = 1024L * 1024
+        const val MS_PER_SECOND = 1_000L
+        const val STAT_SEPARATOR = "|"
+        const val STAT_FIELDS = 4
+        const val STAT_DIRECTORY_TYPE = "directory"
+        const val STAT_EACH_ENTRY = "for f in * .*; do " +
+            "{ [ \"\$f\" = . ] || [ \"\$f\" = .. ] || [ ! -e \"\$f\" ]; } && continue; " +
+            "stat -c '%F|%s|%Y|%n' -- \"\$f\"; done"
+    }
+}

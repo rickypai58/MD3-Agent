@@ -1,1 +1,108 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuc3lzdGVtCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5zaGVsbC5TaGVsbAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5zaGVsbC5TaGVsbFJlc3VsdAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNhbmNlbGxhdGlvbkV4Y2VwdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGVmZXJyZWQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5hc3luYwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuTXV0YWJsZVNoYXJlZEZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lk11dGFibGVTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LlNoYXJlZEZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LlN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuYXNTaGFyZWRGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5hc1N0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhUaW1lb3V0T3JOdWxsCgpjbGFzcyBCYWNrZ3JvdW5kQ29tbWFuZHMocHJpdmF0ZSB2YWwgc2NvcGU6IENvcm91dGluZVNjb3BlKSB7CiAgICBjbGFzcyBSZXBvcnQodmFsIGNoYXRJZDogU3RyaW5nLCB2YWwgdGV4dDogU3RyaW5nKQoKICAgIHNlYWxlZCBpbnRlcmZhY2UgT3V0Y29tZSB7CiAgICAgICAgY2xhc3MgRmluaXNoZWQodmFsIHJlc3VsdDogU2hlbGxSZXN1bHQpIDogT3V0Y29tZQoKICAgICAgICBjbGFzcyBEZXRhY2hlZCh2YWwgaWQ6IEludCkgOiBPdXRjb21lCiAgICB9CgogICAgcHJpdmF0ZSBjbGFzcyBFbnRyeSh2YWwgaWQ6IEludCwgdmFsIGNoYXRJZDogU3RyaW5nLCB2YWwgY29tbWFuZDogU3RyaW5nLCB2YWwgcmVzdWx0OiBEZWZlcnJlZDxTaGVsbFJlc3VsdD4pIHsKICAgICAgICB2YXIgZGV0YWNoZWQgPSBmYWxzZQogICAgfQoKICAgIHByaXZhdGUgdmFsIGxvY2sgPSBBbnkoKQogICAgcHJpdmF0ZSB2YWwgZW50cmllcyA9IExpbmtlZEhhc2hNYXA8SW50LCBFbnRyeT4oKQogICAgcHJpdmF0ZSB2YXIgbmV4dElkID0gMQogICAgcHJpdmF0ZSB2YWwgX3J1bm5pbmcgPSBNdXRhYmxlU3RhdGVGbG93PFNldDxTdHJpbmc+PihlbXB0eVNldCgpKQogICAgcHJpdmF0ZSB2YWwgX2ZpbmlzaGVkID0gTXV0YWJsZVNoYXJlZEZsb3c8UmVwb3J0PihleHRyYUJ1ZmZlckNhcGFjaXR5ID0gRklOSVNIRURfQlVGRkVSKQoKICAgIHZhbCBydW5uaW5nOiBTdGF0ZUZsb3c8U2V0PFN0cmluZz4+ID0gX3J1bm5pbmcuYXNTdGF0ZUZsb3coKQoKICAgIHZhbCBmaW5pc2hlZDogU2hhcmVkRmxvdzxSZXBvcnQ+ID0gX2ZpbmlzaGVkLmFzU2hhcmVkRmxvdygpCgogICAgc3VzcGVuZCBmdW4gcnVuKGNoYXRJZDogU3RyaW5nLCBjb21tYW5kOiBTdHJpbmcsIHNoZWxsOiBTaGVsbCwgd2FpdE1zOiBMb25nKTogT3V0Y29tZSB7CiAgICAgICAgdmFsIHJlc3VsdCA9IHNjb3BlLmFzeW5jIHsgc2hlbGwuY2FwdHVyZShjb21tYW5kKSB9CiAgICAgICAgdmFsIGVudHJ5ID0gc3luY2hyb25pemVkKGxvY2spIHsgRW50cnkobmV4dElkKyssIGNoYXRJZCwgY29tbWFuZCwgcmVzdWx0KS5hbHNvIHsgZW50cmllc1tpdC5pZF0gPSBpdCB9IH0KICAgICAgICB2YWwgZWFybHkgPSB0cnkgewogICAgICAgICAgICB3aXRoVGltZW91dE9yTnVsbCh3YWl0TXMpIHsgcmVzdWx0LmF3YWl0KCkgfQogICAgICAgIH0gY2F0Y2ggKGU6IENhbmNlbGxhdGlvbkV4Y2VwdGlvbikgewogICAgICAgICAgICByZXN1bHQuY2FuY2VsKCkKICAgICAgICAgICAgc3luY2hyb25pemVkKGxvY2spIHsgZW50cmllcy5yZW1vdmUoZW50cnkuaWQpIH0KICAgICAgICAgICAgdGhyb3cgZQogICAgICAgIH0KICAgICAgICB2YWwgZGV0YWNoID0gc3luY2hyb25pemVkKGxvY2spIHsKICAgICAgICAgICAgdmFsIHN0aWxsUnVubmluZyA9IGVhcmx5ID09IG51bGwgJiYgIXJlc3VsdC5pc0NvbXBsZXRlZAogICAgICAgICAgICBpZiAoc3RpbGxSdW5uaW5nKSB7CiAgICAgICAgICAgICAgICBlbnRyeS5kZXRhY2hlZCA9IHRydWUKICAgICAgICAgICAgICAgIHB1Ymxpc2hSdW5uaW5nKCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGVudHJpZXMucmVtb3ZlKGVudHJ5LmlkKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHN0aWxsUnVubmluZwogICAgICAgIH0KICAgICAgICBpZiAoIWRldGFjaCkgcmV0dXJuIE91dGNvbWUuRmluaXNoZWQoZWFybHkgPzogcmVzdWx0LmF3YWl0KCkpCiAgICAgICAgc2NvcGUubGF1bmNoIHsgd2F0Y2goZW50cnkpIH0KICAgICAgICByZXR1cm4gT3V0Y29tZS5EZXRhY2hlZChlbnRyeS5pZCkKICAgIH0KCiAgICBmdW4gc3RvcChjaGF0SWQ6IFN0cmluZywgaWQ6IEludCk6IEJvb2xlYW4gewogICAgICAgIHZhbCBlbnRyeSA9IHN5bmNocm9uaXplZChsb2NrKSB7IGVudHJpZXNbaWRdPy50YWtlSWYgeyBpdC5jaGF0SWQgPT0gY2hhdElkICYmIGl0LmRldGFjaGVkIH0gfSA/OiByZXR1cm4gZmFsc2UKICAgICAgICBlbnRyeS5yZXN1bHQuY2FuY2VsKCkKICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gd2F0Y2goZW50cnk6IEVudHJ5KSB7CiAgICAgICAgdmFsIHJlc3VsdCA9IHRyeSB7CiAgICAgICAgICAgIGVudHJ5LnJlc3VsdC5hd2FpdCgpCiAgICAgICAgfSBjYXRjaCAoZTogQ2FuY2VsbGF0aW9uRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIG51bGwKICAgICAgICB9CiAgICAgICAgc3luY2hyb25pemVkKGxvY2spIHsKICAgICAgICAgICAgZW50cmllcy5yZW1vdmUoZW50cnkuaWQpCiAgICAgICAgICAgIHB1Ymxpc2hSdW5uaW5nKCkKICAgICAgICB9CiAgICAgICAgaWYgKHJlc3VsdCAhPSBudWxsKSBfZmluaXNoZWQudHJ5RW1pdChSZXBvcnQoZW50cnkuY2hhdElkLCByZXBvcnQoZW50cnksIHJlc3VsdCkpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlcG9ydChlbnRyeTogRW50cnksIHJlc3VsdDogU2hlbGxSZXN1bHQpOiBTdHJpbmcgewogICAgICAgIHZhbCBwcmV2aWV3ID0gZW50cnkuY29tbWFuZC5saW5lU2VxdWVuY2UoKS5maXJzdCgpLnRha2UoUFJFVklFV19DSEFSUykKICAgICAgICByZXR1cm4gIkJhY2tncm91bmQgY29tbWFuZCAjJHtlbnRyeS5pZH0gZmluaXNoZWQ6ICRwcmV2aWV3XG4ke3Jlc3VsdC5kZXNjcmliZShMSU1JVF9NUyAvIE1TX1BFUl9TRUNPTkQpfSIKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwdWJsaXNoUnVubmluZygpIHsKICAgICAgICBfcnVubmluZy52YWx1ZSA9IGVudHJpZXMudmFsdWVzLmZpbHRlciB7IGl0LmRldGFjaGVkIH0ubWFwVG8oSGFzaFNldCgpKSB7IGl0LmNoYXRJZCB9CiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBTaGVsbC5jYXB0dXJlKGNvbW1hbmQ6IFN0cmluZyk6IFNoZWxsUmVzdWx0ID0gdHJ5IHsKICAgICAgICBydW4oY29tbWFuZCwgTElNSVRfTVMpCiAgICB9IGNhdGNoIChlOiBDYW5jZWxsYXRpb25FeGNlcHRpb24pIHsKICAgICAgICB0aHJvdyBlCiAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICBTaGVsbFJlc3VsdChleGl0Q29kZSA9IG51bGwsIHN0ZG91dCA9ICIiLCBzdGRlcnIgPSBlLm1lc3NhZ2UgPzogZS5qYXZhQ2xhc3Muc2ltcGxlTmFtZSkKICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBMSU1JVF9NUyA9IDMwICogNjBfMDAwTAogICAgICAgIGNvbnN0IHZhbCBNU19QRVJfU0VDT05EID0gMV8wMDBMCiAgICAgICAgY29uc3QgdmFsIFBSRVZJRVdfQ0hBUlMgPSA4MAogICAgICAgIGNvbnN0IHZhbCBGSU5JU0hFRF9CVUZGRVIgPSAxNgogICAgfQp9Cg==
+package dev.huecoder.md3agent.tools.system
+
+import dev.huecoder.md3agent.system.shell.Shell
+import dev.huecoder.md3agent.system.shell.ShellResult
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Deferred
+import kotlinx.coroutines.async
+import kotlinx.coroutines.flow.MutableSharedFlow
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharedFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asSharedFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withTimeoutOrNull
+
+class BackgroundCommands(private val scope: CoroutineScope) {
+    class Report(val chatId: String, val text: String)
+
+    sealed interface Outcome {
+        class Finished(val result: ShellResult) : Outcome
+
+        class Detached(val id: Int) : Outcome
+    }
+
+    private class Entry(val id: Int, val chatId: String, val command: String, val result: Deferred<ShellResult>) {
+        var detached = false
+    }
+
+    private val lock = Any()
+    private val entries = LinkedHashMap<Int, Entry>()
+    private var nextId = 1
+    private val _running = MutableStateFlow<Set<String>>(emptySet())
+    private val _finished = MutableSharedFlow<Report>(extraBufferCapacity = FINISHED_BUFFER)
+
+    val running: StateFlow<Set<String>> = _running.asStateFlow()
+
+    val finished: SharedFlow<Report> = _finished.asSharedFlow()
+
+    suspend fun run(chatId: String, command: String, shell: Shell, waitMs: Long): Outcome {
+        val result = scope.async { shell.capture(command) }
+        val entry = synchronized(lock) { Entry(nextId++, chatId, command, result).also { entries[it.id] = it } }
+        val early = try {
+            withTimeoutOrNull(waitMs) { result.await() }
+        } catch (e: CancellationException) {
+            result.cancel()
+            synchronized(lock) { entries.remove(entry.id) }
+            throw e
+        }
+        val detach = synchronized(lock) {
+            val stillRunning = early == null && !result.isCompleted
+            if (stillRunning) {
+                entry.detached = true
+                publishRunning()
+            } else {
+                entries.remove(entry.id)
+            }
+            stillRunning
+        }
+        if (!detach) return Outcome.Finished(early ?: result.await())
+        scope.launch { watch(entry) }
+        return Outcome.Detached(entry.id)
+    }
+
+    fun stop(chatId: String, id: Int): Boolean {
+        val entry = synchronized(lock) { entries[id]?.takeIf { it.chatId == chatId && it.detached } } ?: return false
+        entry.result.cancel()
+        return true
+    }
+
+    private suspend fun watch(entry: Entry) {
+        val result = try {
+            entry.result.await()
+        } catch (e: CancellationException) {
+            null
+        }
+        synchronized(lock) {
+            entries.remove(entry.id)
+            publishRunning()
+        }
+        if (result != null) _finished.tryEmit(Report(entry.chatId, report(entry, result)))
+    }
+
+    private fun report(entry: Entry, result: ShellResult): String {
+        val preview = entry.command.lineSequence().first().take(PREVIEW_CHARS)
+        return "Background command #${entry.id} finished: $preview\n${result.describe(LIMIT_MS / MS_PER_SECOND)}"
+    }
+
+    private fun publishRunning() {
+        _running.value = entries.values.filter { it.detached }.mapTo(HashSet()) { it.chatId }
+    }
+
+    private suspend fun Shell.capture(command: String): ShellResult = try {
+        run(command, LIMIT_MS)
+    } catch (e: CancellationException) {
+        throw e
+    } catch (e: Exception) {
+        ShellResult(exitCode = null, stdout = "", stderr = e.message ?: e.javaClass.simpleName)
+    }
+
+    private companion object {
+        const val LIMIT_MS = 30 * 60_000L
+        const val MS_PER_SECOND = 1_000L
+        const val PREVIEW_CHARS = 80
+        const val FINISHED_BUFFER = 16
+    }
+}

@@ -1,1 +1,67 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkubWF0aAoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgTWF0aEV4dHJhY3RvclRlc3QgewogICAgcHJpdmF0ZSBmdW4gZXh0cmFjdChzb3VyY2U6IFN0cmluZywgYWNjZXB0czogKE1hdGhGb3JtdWxhKSAtPiBCb29sZWFuID0geyB0cnVlIH0pID0gTWF0aEV4dHJhY3Rvci5leHRyYWN0KHNvdXJjZSwgYWNjZXB0cykKCiAgICBAVGVzdAogICAgZnVuIGBpbmxpbmUgZG9sbGFycyBiZWNvbWUgYSBzbG90YCgpIHsKICAgICAgICB2YWwgcmVzdWx0ID0gZXh0cmFjdCgiZW5lcmd5ICR7JyQnfUU9bWNeMiR7JyQnfSBoZXJlIikKICAgICAgICBhc3NlcnRFcXVhbHMoImVuZXJneSBNQVRIU0xPVDBYIGhlcmUiLCByZXN1bHQubWFya2Rvd24pCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihNYXRoRm9ybXVsYSgiRT1tY14yIiwgaXNEaXNwbGF5ID0gZmFsc2UpKSwgcmVzdWx0LmZvcm11bGFzKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGRpc3BsYXkgZG9sbGFycyBzcGFuIGxpbmVzYCgpIHsKICAgICAgICB2YWwgcmVzdWx0ID0gZXh0cmFjdCgiYVxuJHsnJCd9JHsnJCd9XG5cXGludF8wXjEgeFxcLGR4XG4keyckJ30keyckJ31cbmIiKQogICAgICAgIGFzc2VydEVxdWFscygiYVxuTUFUSFNMT1QwWFxuYiIsIHJlc3VsdC5tYXJrZG93bikKICAgICAgICBhc3NlcnRFcXVhbHMoTWF0aEZvcm11bGEoIlxcaW50XzBeMSB4XFwsZHgiLCBpc0Rpc3BsYXkgPSB0cnVlKSwgcmVzdWx0LmZvcm11bGFzLnNpbmdsZSgpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGxhdGV4IGJyYWNrZXQgZGVsaW1pdGVyc2AoKSB7CiAgICAgICAgdmFsIHJlc3VsdCA9IGV4dHJhY3QoIlxcKGErYlxcKSBhbmQgXFxbY1xcXSIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJNQVRIU0xPVDBYIGFuZCBNQVRIU0xPVDFYIiwgcmVzdWx0Lm1hcmtkb3duKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoZmFsc2UsIHRydWUpLCByZXN1bHQuZm9ybXVsYXMubWFwIHsgaXQuaXNEaXNwbGF5IH0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgY3VycmVuY3kgaXMgbGVmdCBhbG9uZWAoKSB7CiAgICAgICAgdmFsIHRleHQgPSAiaXQgY29zdHMgJHsnJCd9NSBhbmQgJHsnJCd9MTAgdG90YWwiCiAgICAgICAgYXNzZXJ0RXF1YWxzKHRleHQsIGV4dHJhY3QodGV4dCkubWFya2Rvd24pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgY29kZSBpcyBsZWZ0IGFsb25lYCgpIHsKICAgICAgICB2YWwgdGV4dCA9ICJgJHsnJCd9eCR7JyQnfWAgYW5kXG5gYGBcbiR7JyQnfSR7JyQnfXkkeyckJ30keyckJ31cbmBgYFxuYW5kICR7JyQnfXokeyckJ30iCiAgICAgICAgdmFsIHJlc3VsdCA9IGV4dHJhY3QodGV4dCkKICAgICAgICBhc3NlcnRFcXVhbHMoImAkeyckJ314JHsnJCd9YCBhbmRcbmBgYFxuJHsnJCd9JHsnJCd9eSR7JyQnfSR7JyQnfVxuYGBgXG5hbmQgTUFUSFNMT1QwWCIsIHJlc3VsdC5tYXJrZG93bikKICAgICAgICBhc3NlcnRFcXVhbHMoInoiLCByZXN1bHQuZm9ybXVsYXMuc2luZ2xlKCkubGF0ZXgpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdW5maW5pc2hlZCBmb3JtdWxhIHN0YXlzIGxpdGVyYWxgKCkgewogICAgICAgIHZhbCB0ZXh0ID0gInNvICR7JyQnfSR7JyQnfXheMiArIgogICAgICAgIGFzc2VydEVxdWFscyh0ZXh0LCBleHRyYWN0KHRleHQpLm1hcmtkb3duKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGVzY2FwZWQgZG9sbGFyIGlzIG5vdCBhIGRlbGltaXRlcmAoKSB7CiAgICAgICAgdmFsIHRleHQgPSAicGF5IFxcJHsnJCd9NSBvciBcXCR7JyQnfTYiCiAgICAgICAgYXNzZXJ0RXF1YWxzKHRleHQsIGV4dHJhY3QodGV4dCkubWFya2Rvd24pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcmVqZWN0ZWQgZm9ybXVsYXMga2VlcCB0aGVpciBzb3VyY2VgKCkgewogICAgICAgIHZhbCByZXN1bHQgPSBleHRyYWN0KCJiYWQgJHsnJCd9XFxvb3BzJHsnJCd9IG9rICR7JyQnfXgkeyckJ30iKSB7IGl0LmxhdGV4ICE9ICJcXG9vcHMiIH0KICAgICAgICBhc3NlcnRFcXVhbHMoImJhZCAkeyckJ31cXG9vcHMkeyckJ30gb2sgTUFUSFNMT1QwWCIsIHJlc3VsdC5tYXJrZG93bikKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhbHQgdGV4dCBvZiBhIG11bHRpbGluZSBmb3JtdWxhIGlzIG9uZSBsaW5lYCgpIHsKICAgICAgICB2YWwgcmVzdWx0ID0gZXh0cmFjdCgiJHsnJCd9JHsnJCd9XG5cXGJlZ2lue2Nhc2VzfVxuIHggKyB5ID0gNSBcXFxcXG4geCAtIHkgPSAxXG5cXGVuZHtjYXNlc31cbiR7JyQnfSR7JyQnfSIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJcXGJlZ2lue2Nhc2VzfSB4ICsgeSA9IDUgXFxcXCB4IC0geSA9IDEgXFxlbmR7Y2FzZXN9IiwgcmVzdWx0LmZvcm11bGFzLnNpbmdsZSgpLmFsdFRleHQpCiAgICB9Cn0K
+package dev.huecoder.md3agent.ui.math
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class MathExtractorTest {
+    private fun extract(source: String, accepts: (MathFormula) -> Boolean = { true }) = MathExtractor.extract(source, accepts)
+
+    @Test
+    fun `inline dollars become a slot`() {
+        val result = extract("energy ${'$'}E=mc^2${'$'} here")
+        assertEquals("energy MATHSLOT0X here", result.markdown)
+        assertEquals(listOf(MathFormula("E=mc^2", isDisplay = false)), result.formulas)
+    }
+
+    @Test
+    fun `display dollars span lines`() {
+        val result = extract("a\n${'$'}${'$'}\n\\int_0^1 x\\,dx\n${'$'}${'$'}\nb")
+        assertEquals("a\nMATHSLOT0X\nb", result.markdown)
+        assertEquals(MathFormula("\\int_0^1 x\\,dx", isDisplay = true), result.formulas.single())
+    }
+
+    @Test
+    fun `latex bracket delimiters`() {
+        val result = extract("\\(a+b\\) and \\[c\\]")
+        assertEquals("MATHSLOT0X and MATHSLOT1X", result.markdown)
+        assertEquals(listOf(false, true), result.formulas.map { it.isDisplay })
+    }
+
+    @Test
+    fun `currency is left alone`() {
+        val text = "it costs ${'$'}5 and ${'$'}10 total"
+        assertEquals(text, extract(text).markdown)
+    }
+
+    @Test
+    fun `code is left alone`() {
+        val text = "`${'$'}x${'$'}` and\n```\n${'$'}${'$'}y${'$'}${'$'}\n```\nand ${'$'}z${'$'}"
+        val result = extract(text)
+        assertEquals("`${'$'}x${'$'}` and\n```\n${'$'}${'$'}y${'$'}${'$'}\n```\nand MATHSLOT0X", result.markdown)
+        assertEquals("z", result.formulas.single().latex)
+    }
+
+    @Test
+    fun `unfinished formula stays literal`() {
+        val text = "so ${'$'}${'$'}x^2 +"
+        assertEquals(text, extract(text).markdown)
+    }
+
+    @Test
+    fun `escaped dollar is not a delimiter`() {
+        val text = "pay \\${'$'}5 or \\${'$'}6"
+        assertEquals(text, extract(text).markdown)
+    }
+
+    @Test
+    fun `rejected formulas keep their source`() {
+        val result = extract("bad ${'$'}\\oops${'$'} ok ${'$'}x${'$'}") { it.latex != "\\oops" }
+        assertEquals("bad ${'$'}\\oops${'$'} ok MATHSLOT0X", result.markdown)
+    }
+
+    @Test
+    fun `alt text of a multiline formula is one line`() {
+        val result = extract("${'$'}${'$'}\n\\begin{cases}\n x + y = 5 \\\\\n x - y = 1\n\\end{cases}\n${'$'}${'$'}")
+        assertEquals("\\begin{cases} x + y = 5 \\\\ x - y = 1 \\end{cases}", result.formulas.single().altText)
+    }
+}

@@ -1,1 +1,149 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuYXZhdGFyCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5BbmltYXRhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLkFuaW1hdGlvblNwZWMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuU3ByaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLlZlY3RvckNvbnZlcnRlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5zcHJpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUudHdlZW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5TdGFibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuT2Zmc2V0CmltcG9ydCBhbmRyb2lkeC5ncmFwaGljcy5zaGFwZXMuTW9ycGgKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5DYW5jZWxsYXRpb25FeGNlcHRpb24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jdXJyZW50Q29yb3V0aW5lQ29udGV4dAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmVuc3VyZUFjdGl2ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGtvdGxpbi5tYXRoLnJvdW5kVG9JbnQKaW1wb3J0IGtvdGxpbi5yYW5kb20uUmFuZG9tCgpAU3RhYmxlCmNsYXNzIEJvdE1vdGlvbihwcml2YXRlIHZhbCBzaGFwZXM6IEJvdFNoYXBlcywgc3RhcnRXb3JraW5nOiBCb29sZWFuKSB7CiAgICBwcml2YXRlIGVudW0gY2xhc3MgUGhhc2UgeyBSRVNUSU5HLCBXQUtJTkcsIFNURVBQSU5HLCBTRVRUTElORyB9CgogICAgcHJpdmF0ZSB2YXIgcGhhc2UgPSBpZiAoc3RhcnRXb3JraW5nKSBQaGFzZS5TVEVQUElORyBlbHNlIFBoYXNlLlJFU1RJTkcKICAgIHByaXZhdGUgdmFyIHNoYXBlSW5kZXggPSAwCiAgICBwcml2YXRlIHZhciBlbmRJbmRleCA9IGlmIChzdGFydFdvcmtpbmcpIDEgZWxzZSAwCgogICAgdmFyIG1vcnBoOiBNb3JwaCBieSBtdXRhYmxlU3RhdGVPZihpZiAoc3RhcnRXb3JraW5nKSBzaGFwZXMuc3RlcCgwKSBlbHNlIHNoYXBlcy5zdGlsbCgpKQogICAgICAgIHByaXZhdGUgc2V0CiAgICB2YWwgcHJvZ3Jlc3MgPSBBbmltYXRhYmxlKDBmKQogICAgdmFsIHJvdGF0aW9uID0gQW5pbWF0YWJsZSgwZikKICAgIHZhbCBnYXplID0gQW5pbWF0YWJsZShPZmZzZXQuWmVybywgT2Zmc2V0LlZlY3RvckNvbnZlcnRlcikKICAgIHZhbCBibGluayA9IEFuaW1hdGFibGUoMGYpCgogICAgdmFsIHdvYmJsZTogRmxvYXQKICAgICAgICBnZXQoKSA9IChnYXplLnZlbG9jaXR5LmdldERpc3RhbmNlKCkgLyBXT0JCTEVfU1BFRUQpLmNvZXJjZUluKDBmLCAxZikKCiAgICBzdXNwZW5kIGZ1biB3b3JrKCkgPSBjb3JvdXRpbmVTY29wZSB7CiAgICAgICAgbGF1bmNoIHsgbG9va0Fyb3VuZCgpIH0KICAgICAgICBmaW5pc2hDdXJyZW50KCkKICAgICAgICBpZiAocGhhc2UgPT0gUGhhc2UuUkVTVElORyB8fCBwaGFzZSA9PSBQaGFzZS5TRVRUTElORykgewogICAgICAgICAgICBwaGFzZSA9IFBoYXNlLldBS0lORwogICAgICAgICAgICBtb3JwaCA9IHNoYXBlcy53YWtlKCkKICAgICAgICAgICAgZW5kSW5kZXggPSAwCiAgICAgICAgICAgIHByb2dyZXNzLnNuYXBUbygwZikKICAgICAgICAgICAgbGF1bmNoIHsgcm90YXRpb24uYW5pbWF0ZVRvKHJvdGF0aW9uLnZhbHVlICsgU1RFUF9UVVJOLCBUVVJOX1NQRUMpIH0KICAgICAgICAgICAgcHJvZ3Jlc3MuYW5pbWF0ZVRvKDFmLCBNT1JQSF9TUEVDKQogICAgICAgICAgICBzaGFwZUluZGV4ID0gZW5kSW5kZXgKICAgICAgICB9CiAgICAgICAgcGhhc2UgPSBQaGFzZS5TVEVQUElORwogICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgIG1vcnBoID0gc2hhcGVzLnN0ZXAoc2hhcGVJbmRleCkKICAgICAgICAgICAgZW5kSW5kZXggPSAoc2hhcGVJbmRleCArIDEpICUgc2hhcGVzLndvcmtpbmcuc2l6ZQogICAgICAgICAgICBwcm9ncmVzcy5zbmFwVG8oMGYpCiAgICAgICAgICAgIGxhdW5jaCB7IHJvdGF0aW9uLmFuaW1hdGVUbyhyb3RhdGlvbi52YWx1ZSArIFNURVBfVFVSTiwgVFVSTl9TUEVDKSB9CiAgICAgICAgICAgIHByb2dyZXNzLmFuaW1hdGVUbygxZiwgTU9SUEhfU1BFQykKICAgICAgICAgICAgc2hhcGVJbmRleCA9IGVuZEluZGV4CiAgICAgICAgICAgIGRlbGF5KFNURVBfSE9MRF9NUykKICAgICAgICB9CiAgICB9CgogICAgc3VzcGVuZCBmdW4gcmVzdCgpID0gY29yb3V0aW5lU2NvcGUgewogICAgICAgIGxhdW5jaCB7IGxvb2tUbyhPZmZzZXQuWmVybywgR2F6ZVNwcmluZ3MuSG9tZSkgfQogICAgICAgIGlmIChwaGFzZSA9PSBQaGFzZS5SRVNUSU5HKSByZXR1cm5AY29yb3V0aW5lU2NvcGUKICAgICAgICBmaW5pc2hDdXJyZW50KCkKICAgICAgICBpZiAocGhhc2UgPT0gUGhhc2UuU1RFUFBJTkcgfHwgcGhhc2UgPT0gUGhhc2UuV0FLSU5HKSB7CiAgICAgICAgICAgIHBoYXNlID0gUGhhc2UuU0VUVExJTkcKICAgICAgICAgICAgbW9ycGggPSBzaGFwZXMuc2V0dGxlKHNoYXBlSW5kZXgpCiAgICAgICAgICAgIHByb2dyZXNzLnNuYXBUbygwZikKICAgICAgICAgICAgbGF1bmNoIHsgcm90YXRpb24uYW5pbWF0ZVRvKHNldHRsZWRSb3RhdGlvbigpLCBTRVRUTEVfU1BFQykgfQogICAgICAgICAgICBwcm9ncmVzcy5hbmltYXRlVG8oMWYsIFNFVFRMRV9TUEVDKQogICAgICAgIH0KICAgICAgICBwaGFzZSA9IFBoYXNlLlJFU1RJTkcKICAgICAgICBtb3JwaCA9IHNoYXBlcy5zdGlsbCgpCiAgICAgICAgcHJvZ3Jlc3Muc25hcFRvKDBmKQogICAgfQoKICAgIHN1c3BlbmQgZnVuIGJyYWNlKCkgewogICAgICAgIGdhemUuc3RvcCgpCiAgICB9CgogICAgc3VzcGVuZCBmdW4gbG9va1RvKHRhcmdldDogT2Zmc2V0LCBzcGVjOiBBbmltYXRpb25TcGVjPE9mZnNldD4pIHsKICAgICAgICB0cnkgewogICAgICAgICAgICBnYXplLmFuaW1hdGVUbyh0YXJnZXQsIHNwZWMpCiAgICAgICAgfSBjYXRjaCAoaW50ZXJydXB0ZWQ6IENhbmNlbGxhdGlvbkV4Y2VwdGlvbikgewogICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgfQogICAgfQoKICAgIHN1c3BlbmQgZnVuIGJsaW5rRm9yZXZlcigpIHsKICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICBkZWxheShSYW5kb20ubmV4dExvbmcoQkxJTktfTUlOX0dBUF9NUywgQkxJTktfTUFYX0dBUF9NUykpCiAgICAgICAgICAgIGJsaW5rT25jZSgpCiAgICAgICAgICAgIGlmIChSYW5kb20ubmV4dEZsb2F0KCkgPCBET1VCTEVfQkxJTktfQ0hBTkNFKSB7CiAgICAgICAgICAgICAgICBkZWxheShET1VCTEVfQkxJTktfR0FQX01TKQogICAgICAgICAgICAgICAgYmxpbmtPbmNlKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGJsaW5rT25jZSgpIHsKICAgICAgICBibGluay5hbmltYXRlVG8oMWYsIHR3ZWVuKEJMSU5LX0NMT1NFX01TKSkKICAgICAgICBibGluay5hbmltYXRlVG8oMGYsIHR3ZWVuKEJMSU5LX09QRU5fTVMpKQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gbG9va0Fyb3VuZCgpIHsKICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICB2YWwgcXVpY2sgPSBSYW5kb20ubmV4dEZsb2F0KCkgPCBTQUNDQURFX0NIQU5DRQogICAgICAgICAgICB2YWwgdGFyZ2V0ID0gT2Zmc2V0KFJhbmRvbS5uZXh0RmxvYXQoKSAqIDJmIC0gMWYsIChSYW5kb20ubmV4dEZsb2F0KCkgKiAyZiAtIDFmKSAqIFZFUlRJQ0FMX1JBTkdFKQogICAgICAgICAgICBsb29rVG8odGFyZ2V0LCBpZiAocXVpY2spIEdhemVTcHJpbmdzLlNhY2NhZGUgZWxzZSBHYXplU3ByaW5ncy5HbGFuY2UpCiAgICAgICAgICAgIGRlbGF5KFJhbmRvbS5uZXh0TG9uZyhHQVpFX0hPTERfTUlOX01TLCBHQVpFX0hPTERfTUFYX01TKSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBmaW5pc2hDdXJyZW50KCkgewogICAgICAgIGlmIChwaGFzZSAhPSBQaGFzZS5SRVNUSU5HICYmIHByb2dyZXNzLnZhbHVlIDwgMWYpIHByb2dyZXNzLmFuaW1hdGVUbygxZiwgRklOSVNIX1NQRUMpCiAgICAgICAgaWYgKHBoYXNlID09IFBoYXNlLlNURVBQSU5HIHx8IHBoYXNlID09IFBoYXNlLldBS0lORykgc2hhcGVJbmRleCA9IGVuZEluZGV4CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2V0dGxlZFJvdGF0aW9uKCk6IEZsb2F0IHsKICAgICAgICB2YWwgc3ltbWV0cnkgPSBzaGFwZXMucmVzdFN5bW1ldHJ5RGVncmVlcwogICAgICAgIGlmIChzeW1tZXRyeSA9PSAwZikgcmV0dXJuIHJvdGF0aW9uLnZhbHVlCiAgICAgICAgcmV0dXJuIChyb3RhdGlvbi52YWx1ZSAvIHN5bW1ldHJ5KS5yb3VuZFRvSW50KCkgKiBzeW1tZXRyeQogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIFNURVBfVFVSTiA9IDkwZgogICAgICAgIGNvbnN0IHZhbCBTVEVQX0hPTERfTVMgPSAxMjBMCiAgICAgICAgY29uc3QgdmFsIFdPQkJMRV9TUEVFRCA9IDZmCiAgICAgICAgY29uc3QgdmFsIFZFUlRJQ0FMX1JBTkdFID0gMC44ZgogICAgICAgIGNvbnN0IHZhbCBTQUNDQURFX0NIQU5DRSA9IDAuM2YKICAgICAgICBjb25zdCB2YWwgR0FaRV9IT0xEX01JTl9NUyA9IDMwMEwKICAgICAgICBjb25zdCB2YWwgR0FaRV9IT0xEX01BWF9NUyA9IDFfNDAwTAogICAgICAgIGNvbnN0IHZhbCBCTElOS19NSU5fR0FQX01TID0gMl8yMDBMCiAgICAgICAgY29uc3QgdmFsIEJMSU5LX01BWF9HQVBfTVMgPSA1XzIwMEwKICAgICAgICBjb25zdCB2YWwgQkxJTktfQ0xPU0VfTVMgPSA3MAogICAgICAgIGNvbnN0IHZhbCBCTElOS19PUEVOX01TID0gMTIwCiAgICAgICAgY29uc3QgdmFsIERPVUJMRV9CTElOS19DSEFOQ0UgPSAwLjJmCiAgICAgICAgY29uc3QgdmFsIERPVUJMRV9CTElOS19HQVBfTVMgPSAxNDBMCiAgICAgICAgdmFsIE1PUlBIX1NQRUMgPSBzcHJpbmc8RmxvYXQ+KGRhbXBpbmdSYXRpbyA9IDAuNmYsIHN0aWZmbmVzcyA9IDI2MGYpCiAgICAgICAgdmFsIFRVUk5fU1BFQyA9IHNwcmluZzxGbG9hdD4oZGFtcGluZ1JhdGlvID0gMC43Ziwgc3RpZmZuZXNzID0gMTIwZikKICAgICAgICB2YWwgRklOSVNIX1NQRUMgPSBzcHJpbmc8RmxvYXQ+KHN0aWZmbmVzcyA9IFNwcmluZy5TdGlmZm5lc3NNZWRpdW0pCiAgICAgICAgdmFsIFNFVFRMRV9TUEVDID0gc3ByaW5nPEZsb2F0PihkYW1waW5nUmF0aW8gPSAwLjc1Ziwgc3RpZmZuZXNzID0gMTgwZikKICAgIH0KfQo=
+package dev.huecoder.md3agent.ui.avatar
+
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.AnimationSpec
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.VectorConverter
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
+import androidx.compose.runtime.Stable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.geometry.Offset
+import androidx.graphics.shapes.Morph
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import kotlin.math.roundToInt
+import kotlin.random.Random
+
+@Stable
+class BotMotion(private val shapes: BotShapes, startWorking: Boolean) {
+    private enum class Phase { RESTING, WAKING, STEPPING, SETTLING }
+
+    private var phase = if (startWorking) Phase.STEPPING else Phase.RESTING
+    private var shapeIndex = 0
+    private var endIndex = if (startWorking) 1 else 0
+
+    var morph: Morph by mutableStateOf(if (startWorking) shapes.step(0) else shapes.still())
+        private set
+    val progress = Animatable(0f)
+    val rotation = Animatable(0f)
+    val gaze = Animatable(Offset.Zero, Offset.VectorConverter)
+    val blink = Animatable(0f)
+
+    val wobble: Float
+        get() = (gaze.velocity.getDistance() / WOBBLE_SPEED).coerceIn(0f, 1f)
+
+    suspend fun work() = coroutineScope {
+        launch { lookAround() }
+        finishCurrent()
+        if (phase == Phase.RESTING || phase == Phase.SETTLING) {
+            phase = Phase.WAKING
+            morph = shapes.wake()
+            endIndex = 0
+            progress.snapTo(0f)
+            launch { rotation.animateTo(rotation.value + STEP_TURN, TURN_SPEC) }
+            progress.animateTo(1f, MORPH_SPEC)
+            shapeIndex = endIndex
+        }
+        phase = Phase.STEPPING
+        while (true) {
+            morph = shapes.step(shapeIndex)
+            endIndex = (shapeIndex + 1) % shapes.working.size
+            progress.snapTo(0f)
+            launch { rotation.animateTo(rotation.value + STEP_TURN, TURN_SPEC) }
+            progress.animateTo(1f, MORPH_SPEC)
+            shapeIndex = endIndex
+            delay(STEP_HOLD_MS)
+        }
+    }
+
+    suspend fun rest() = coroutineScope {
+        launch { lookTo(Offset.Zero, GazeSprings.Home) }
+        if (phase == Phase.RESTING) return@coroutineScope
+        finishCurrent()
+        if (phase == Phase.STEPPING || phase == Phase.WAKING) {
+            phase = Phase.SETTLING
+            morph = shapes.settle(shapeIndex)
+            progress.snapTo(0f)
+            launch { rotation.animateTo(settledRotation(), SETTLE_SPEC) }
+            progress.animateTo(1f, SETTLE_SPEC)
+        }
+        phase = Phase.RESTING
+        morph = shapes.still()
+        progress.snapTo(0f)
+    }
+
+    suspend fun brace() {
+        gaze.stop()
+    }
+
+    suspend fun lookTo(target: Offset, spec: AnimationSpec<Offset>) {
+        try {
+            gaze.animateTo(target, spec)
+        } catch (interrupted: CancellationException) {
+            currentCoroutineContext().ensureActive()
+        }
+    }
+
+    suspend fun blinkForever() {
+        while (true) {
+            delay(Random.nextLong(BLINK_MIN_GAP_MS, BLINK_MAX_GAP_MS))
+            blinkOnce()
+            if (Random.nextFloat() < DOUBLE_BLINK_CHANCE) {
+                delay(DOUBLE_BLINK_GAP_MS)
+                blinkOnce()
+            }
+        }
+    }
+
+    private suspend fun blinkOnce() {
+        blink.animateTo(1f, tween(BLINK_CLOSE_MS))
+        blink.animateTo(0f, tween(BLINK_OPEN_MS))
+    }
+
+    private suspend fun lookAround() {
+        while (true) {
+            val quick = Random.nextFloat() < SACCADE_CHANCE
+            val target = Offset(Random.nextFloat() * 2f - 1f, (Random.nextFloat() * 2f - 1f) * VERTICAL_RANGE)
+            lookTo(target, if (quick) GazeSprings.Saccade else GazeSprings.Glance)
+            delay(Random.nextLong(GAZE_HOLD_MIN_MS, GAZE_HOLD_MAX_MS))
+        }
+    }
+
+    private suspend fun finishCurrent() {
+        if (phase != Phase.RESTING && progress.value < 1f) progress.animateTo(1f, FINISH_SPEC)
+        if (phase == Phase.STEPPING || phase == Phase.WAKING) shapeIndex = endIndex
+    }
+
+    private fun settledRotation(): Float {
+        val symmetry = shapes.restSymmetryDegrees
+        if (symmetry == 0f) return rotation.value
+        return (rotation.value / symmetry).roundToInt() * symmetry
+    }
+
+    private companion object {
+        const val STEP_TURN = 90f
+        const val STEP_HOLD_MS = 120L
+        const val WOBBLE_SPEED = 6f
+        const val VERTICAL_RANGE = 0.8f
+        const val SACCADE_CHANCE = 0.3f
+        const val GAZE_HOLD_MIN_MS = 300L
+        const val GAZE_HOLD_MAX_MS = 1_400L
+        const val BLINK_MIN_GAP_MS = 2_200L
+        const val BLINK_MAX_GAP_MS = 5_200L
+        const val BLINK_CLOSE_MS = 70
+        const val BLINK_OPEN_MS = 120
+        const val DOUBLE_BLINK_CHANCE = 0.2f
+        const val DOUBLE_BLINK_GAP_MS = 140L
+        val MORPH_SPEC = spring<Float>(dampingRatio = 0.6f, stiffness = 260f)
+        val TURN_SPEC = spring<Float>(dampingRatio = 0.7f, stiffness = 120f)
+        val FINISH_SPEC = spring<Float>(stiffness = Spring.StiffnessMedium)
+        val SETTLE_SPEC = spring<Float>(dampingRatio = 0.75f, stiffness = 180f)
+    }
+}

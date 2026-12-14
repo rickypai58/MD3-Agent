@@ -1,1 +1,20 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5maWxlcwoKaW1wb3J0IGtvdGxpbi5tYXRoLm1heAppbXBvcnQga290bGluLm1hdGgubWluCgppbnRlcm5hbCBjbGFzcyBSYW5nZVNlbGVjdCB7CiAgICBwcml2YXRlIHZhciBiYXNlOiBTZXQ8U3RyaW5nPj8gPSBudWxsCgogICAgZnVuIGV4dGVuZChzZWxlY3Rpb246IFNldDxTdHJpbmc+LCBvcmRlcmVkOiBMaXN0PFN0cmluZz4sIGFuY2hvcjogU3RyaW5nLCBjdXJyZW50OiBTdHJpbmcpOiBTZXQ8U3RyaW5nPiB7CiAgICAgICAgdmFsIGZyb20gPSBvcmRlcmVkLmluZGV4T2YoYW5jaG9yKQogICAgICAgIHZhbCB0byA9IG9yZGVyZWQuaW5kZXhPZihjdXJyZW50KQogICAgICAgIGlmIChmcm9tIDwgMCB8fCB0byA8IDApIHJldHVybiBzZWxlY3Rpb24KICAgICAgICB2YWwgdW50b3VjaGVkID0gYmFzZSA/OiBzZWxlY3Rpb24uYWxzbyB7IGJhc2UgPSBpdCB9CiAgICAgICAgcmV0dXJuIHVudG91Y2hlZCArIG9yZGVyZWQuc3ViTGlzdChtaW4oZnJvbSwgdG8pLCBtYXgoZnJvbSwgdG8pICsgMSkKICAgIH0KCiAgICBmdW4gZW5kKCkgewogICAgICAgIGJhc2UgPSBudWxsCiAgICB9Cn0K
+package dev.huecoder.md3agent.feature.files
+
+import kotlin.math.max
+import kotlin.math.min
+
+internal class RangeSelect {
+    private var base: Set<String>? = null
+
+    fun extend(selection: Set<String>, ordered: List<String>, anchor: String, current: String): Set<String> {
+        val from = ordered.indexOf(anchor)
+        val to = ordered.indexOf(current)
+        if (from < 0 || to < 0) return selection
+        val untouched = base ?: selection.also { base = it }
+        return untouched + ordered.subList(min(from, to), max(from, to) + 1)
+    }
+
+    fun end() {
+        base = null
+    }
+}

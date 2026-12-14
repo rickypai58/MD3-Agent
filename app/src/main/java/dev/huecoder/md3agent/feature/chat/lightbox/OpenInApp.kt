@@ -1,1 +1,21 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0LmxpZ2h0Ym94CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxDb250ZXh0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5maWxlcy5WaWV3YWJsZUZpbGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5maWxlcy5vcGVuRmlsZQoKZnVuIExpZ2h0Ym94Py5vcGVuKGNvbnRleHQ6IENvbnRleHQsIGZpbGU6IFZpZXdhYmxlRmlsZSkgPSB3aGVuIHsKICAgIHRoaXMgIT0gbnVsbCAmJiBmaWxlLmlzSW1hZ2UgLT4gc2hvdyhsaXN0T2YoZmlsZSksIDApCiAgICB0aGlzICE9IG51bGwgJiYgRG9jdW1lbnRGb3JtYXRzLmlzVmlld2FibGUoZmlsZSkgLT4gc2hvd0RvY3VtZW50KGZpbGUpCiAgICBlbHNlIC0+IGNvbnRleHQub3BlbkZpbGUoZmlsZSkKfQoKQENvbXBvc2FibGUKZnVuIHJlbWVtYmVyRmlsZU9wZW5lcigpOiAoVmlld2FibGVGaWxlKSAtPiBVbml0IHsKICAgIHZhbCBjb250ZXh0ID0gTG9jYWxDb250ZXh0LmN1cnJlbnQKICAgIHZhbCBsaWdodGJveCA9IExvY2FsTGlnaHRib3guY3VycmVudAogICAgcmV0dXJuIHJlbWVtYmVyKGNvbnRleHQsIGxpZ2h0Ym94KSB7IHsgZmlsZSAtPiBsaWdodGJveC5vcGVuKGNvbnRleHQsIGZpbGUpIH0gfQp9Cg==
+package dev.huecoder.md3agent.feature.chat.lightbox
+
+import android.content.Context
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.platform.LocalContext
+import dev.huecoder.md3agent.data.files.ViewableFile
+import dev.huecoder.md3agent.ui.files.openFile
+
+fun Lightbox?.open(context: Context, file: ViewableFile) = when {
+    this != null && file.isImage -> show(listOf(file), 0)
+    this != null && DocumentFormats.isViewable(file) -> showDocument(file)
+    else -> context.openFile(file)
+}
+
+@Composable
+fun rememberFileOpener(): (ViewableFile) -> Unit {
+    val context = LocalContext.current
+    val lightbox = LocalLightbox.current
+    return remember(context, lightbox) { { file -> lightbox.open(context, file) } }
+}

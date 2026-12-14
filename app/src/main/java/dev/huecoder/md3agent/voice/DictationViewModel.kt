@@ -1,1 +1,137 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudm9pY2UKCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuVmlld01vZGVsCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUudmlld01vZGVsU2NvcGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5SCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5BcGlGb3JtYXQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlNldHRpbmdzUmVwb3NpdG9yeQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5Qcm92aWRlckV4Y2VwdGlvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5UcmFuc2NyaXB0aW9uQ2xpZW50CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkudGV4dC5VaVRleHQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Kb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jaGFubmVscy5DaGFubmVsCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LkZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lk11dGFibGVTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LlN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuYXNTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LnJlY2VpdmVBc0Zsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgoKc2VhbGVkIGludGVyZmFjZSBEaWN0YXRpb25TdGF0ZSB7CiAgICBkYXRhIG9iamVjdCBJZGxlIDogRGljdGF0aW9uU3RhdGUKCiAgICBkYXRhIGNsYXNzIFJlY29yZGluZyh2YWwgZWxhcHNlZE1zOiBMb25nLCB2YWwgbGV2ZWxzOiBMaXN0PEZsb2F0PikgOiBEaWN0YXRpb25TdGF0ZQoKICAgIGRhdGEgb2JqZWN0IFRyYW5zY3JpYmluZyA6IERpY3RhdGlvblN0YXRlCgogICAgZGF0YSBjbGFzcyBGYWlsZWQodmFsIG1lc3NhZ2U6IFVpVGV4dCkgOiBEaWN0YXRpb25TdGF0ZQp9CgpjbGFzcyBEaWN0YXRpb25WaWV3TW9kZWwoCiAgICBwcml2YXRlIHZhbCByZWNvcmRlcjogVm9pY2VSZWNvcmRlciwKICAgIHByaXZhdGUgdmFsIHRyYW5zY3JpYmVyOiBUcmFuc2NyaXB0aW9uQ2xpZW50LAogICAgcHJpdmF0ZSB2YWwgc2V0dGluZ3M6IFNldHRpbmdzUmVwb3NpdG9yeSwKICAgIHByaXZhdGUgdmFsIGNsb2NrOiAoKSAtPiBMb25nID0gU3lzdGVtOjpjdXJyZW50VGltZU1pbGxpcywKKSA6IFZpZXdNb2RlbCgpIHsKICAgIHByaXZhdGUgdmFsIF9zdGF0ZSA9IE11dGFibGVTdGF0ZUZsb3c8RGljdGF0aW9uU3RhdGU+KERpY3RhdGlvblN0YXRlLklkbGUpCiAgICBwcml2YXRlIHZhbCBfdHJhbnNjcmlwdHMgPSBDaGFubmVsPFN0cmluZz4oQ2hhbm5lbC5CVUZGRVJFRCkKICAgIHByaXZhdGUgdmFyIGpvYjogSm9iPyA9IG51bGwKCiAgICB2YWwgc3RhdGU6IFN0YXRlRmxvdzxEaWN0YXRpb25TdGF0ZT4gPSBfc3RhdGUuYXNTdGF0ZUZsb3coKQoKICAgIHZhbCB0cmFuc2NyaXB0czogRmxvdzxTdHJpbmc+ID0gX3RyYW5zY3JpcHRzLnJlY2VpdmVBc0Zsb3coKQoKICAgIGZ1biBzdGFydCgpIHsKICAgICAgICBpZiAoX3N0YXRlLnZhbHVlIGlzIERpY3RhdGlvblN0YXRlLlJlY29yZGluZyB8fCBfc3RhdGUudmFsdWUgaXMgRGljdGF0aW9uU3RhdGUuVHJhbnNjcmliaW5nKSByZXR1cm4KICAgICAgICB0cnkgewogICAgICAgICAgICByZWNvcmRlci5zdGFydCgpCiAgICAgICAgfSBjYXRjaCAoZTogSU9FeGNlcHRpb24pIHsKICAgICAgICAgICAgX3N0YXRlLnZhbHVlID0gRGljdGF0aW9uU3RhdGUuRmFpbGVkKFVpVGV4dC5SZXNvdXJjZShSLnN0cmluZy5kaWN0YXRpb25fZXJyb3JfbWljcm9waG9uZV91bmF2YWlsYWJsZSkpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBqb2IgPSB2aWV3TW9kZWxTY29wZS5sYXVuY2ggeyB0cmFja1JlY29yZGluZyhzdGFydGVkQXQgPSBjbG9jaygpKSB9CiAgICB9CgogICAgZnVuIGZpbmlzaCgpIHsKICAgICAgICBpZiAoX3N0YXRlLnZhbHVlICFpcyBEaWN0YXRpb25TdGF0ZS5SZWNvcmRpbmcpIHJldHVybgogICAgICAgIGpvYj8uY2FuY2VsKCkKICAgICAgICB2YWwgYXVkaW8gPSB0cnkgewogICAgICAgICAgICByZWNvcmRlci5zdG9wKCkKICAgICAgICB9IGNhdGNoIChlOiBSZWNvcmRpbmdUb29TaG9ydEV4Y2VwdGlvbikgewogICAgICAgICAgICBfc3RhdGUudmFsdWUgPSBEaWN0YXRpb25TdGF0ZS5GYWlsZWQoVWlUZXh0LlJlc291cmNlKFIuc3RyaW5nLmRpY3RhdGlvbl9lcnJvcl90b29fc2hvcnQpKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9IGNhdGNoIChlOiBJT0V4Y2VwdGlvbikgewogICAgICAgICAgICBfc3RhdGUudmFsdWUgPSBEaWN0YXRpb25TdGF0ZS5GYWlsZWQoVWlUZXh0LlJlc291cmNlKFIuc3RyaW5nLmRpY3RhdGlvbl9lcnJvcl9yZWNvcmRpbmdfZmFpbGVkKSkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIF9zdGF0ZS52YWx1ZSA9IERpY3RhdGlvblN0YXRlLlRyYW5zY3JpYmluZwogICAgICAgIGpvYiA9IHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICB2YWwgdGV4dCA9IHRyYW5zY3JpYmUoYXVkaW8pCiAgICAgICAgICAgICAgICBpZiAodGV4dC5pc05vdEVtcHR5KCkpIF90cmFuc2NyaXB0cy5zZW5kKHRleHQpCiAgICAgICAgICAgICAgICBfc3RhdGUudmFsdWUgPSBpZiAodGV4dC5pc0VtcHR5KCkpIERpY3RhdGlvblN0YXRlLkZhaWxlZChVaVRleHQuUmVzb3VyY2UoUi5zdHJpbmcuZGljdGF0aW9uX2Vycm9yX25vX3NwZWVjaCkpIGVsc2UgRGljdGF0aW9uU3RhdGUuSWRsZQogICAgICAgICAgICB9IGNhdGNoIChlOiBOb1NwZWVjaFByb3ZpZGVyRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBfc3RhdGUudmFsdWUgPSBEaWN0YXRpb25TdGF0ZS5GYWlsZWQoVWlUZXh0LlJlc291cmNlKFIuc3RyaW5nLmRpY3RhdGlvbl9lcnJvcl9ub19wcm92aWRlcikpCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IElPRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBfc3RhdGUudmFsdWUgPSBEaWN0YXRpb25TdGF0ZS5GYWlsZWQoCiAgICAgICAgICAgICAgICAgICAgVWlUZXh0LlJlc291cmNlKFIuc3RyaW5nLmRpY3RhdGlvbl9lcnJvcl90cmFuc2NyaXB0aW9uX2ZhaWxlZF9yZWFzb24sIGxpc3RPZihlLm1lc3NhZ2UgPzogZS5qYXZhQ2xhc3Muc2ltcGxlTmFtZSkpLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9IGNhdGNoIChlOiBQcm92aWRlckV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgX3N0YXRlLnZhbHVlID0gRGljdGF0aW9uU3RhdGUuRmFpbGVkKGUubWVzc2FnZT8ubGV0KFVpVGV4dDo6UmF3KSA/OiBVaVRleHQuUmVzb3VyY2UoUi5zdHJpbmcuZGljdGF0aW9uX2Vycm9yX3RyYW5zY3JpcHRpb25fZmFpbGVkKSkKICAgICAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgICAgIGF1ZGlvLmRlbGV0ZSgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIGNhbmNlbCgpIHsKICAgICAgICBqb2I/LmNhbmNlbCgpCiAgICAgICAgcmVjb3JkZXIuY2FuY2VsKCkKICAgICAgICBfc3RhdGUudmFsdWUgPSBEaWN0YXRpb25TdGF0ZS5JZGxlCiAgICB9CgogICAgZnVuIGZhaWwobWVzc2FnZTogVWlUZXh0KSB7CiAgICAgICAgX3N0YXRlLnZhbHVlID0gRGljdGF0aW9uU3RhdGUuRmFpbGVkKG1lc3NhZ2UpCiAgICB9CgogICAgZnVuIGRpc21pc3NFcnJvcigpIHsKICAgICAgICBpZiAoX3N0YXRlLnZhbHVlIGlzIERpY3RhdGlvblN0YXRlLkZhaWxlZCkgX3N0YXRlLnZhbHVlID0gRGljdGF0aW9uU3RhdGUuSWRsZQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gdHJhY2tSZWNvcmRpbmcoc3RhcnRlZEF0OiBMb25nKSB7CiAgICAgICAgdmFsIGxpbWl0ID0gcmVjb3JkaW5nTGltaXRNcygpCiAgICAgICAgdmFyIGxldmVscyA9IGVtcHR5TGlzdDxGbG9hdD4oKQogICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgIHZhbCBlbGFwc2VkID0gY2xvY2soKSAtIHN0YXJ0ZWRBdAogICAgICAgICAgICBsZXZlbHMgPSAobGV2ZWxzICsgcmVjb3JkZXIubGV2ZWwoKSkudGFrZUxhc3QoV0FWRUZPUk1fQkFSUykKICAgICAgICAgICAgX3N0YXRlLnZhbHVlID0gRGljdGF0aW9uU3RhdGUuUmVjb3JkaW5nKGVsYXBzZWQsIGxldmVscykKICAgICAgICAgICAgaWYgKGVsYXBzZWQgPj0gbGltaXQpIHJldHVybiBmaW5pc2goKQogICAgICAgICAgICBkZWxheShMRVZFTF9QT0xMX01TKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIHJlY29yZGluZ0xpbWl0TXMoKTogTG9uZyA9CiAgICAgICAgaWYgKHNldHRpbmdzLmN1cnJlbnQoKS52b2ljZS50cmFuc2NyaXB0aW9uUHJvdmlkZXI/LmZvcm1hdCA9PSBBcGlGb3JtYXQuREVFUFNFRUspIERFRVBTRUVLX01BWF9SRUNPUkRJTkdfTVMgZWxzZSBNQVhfUkVDT1JESU5HX01TCgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biB0cmFuc2NyaWJlKGF1ZGlvOiBGaWxlKTogU3RyaW5nIHsKICAgICAgICB2YWwgdm9pY2UgPSBzZXR0aW5ncy5jdXJyZW50KCkudm9pY2UKICAgICAgICB2YWwgcHJvdmlkZXIgPSB2b2ljZS50cmFuc2NyaXB0aW9uUHJvdmlkZXIgPzogdGhyb3cgTm9TcGVlY2hQcm92aWRlckV4Y2VwdGlvbigpCiAgICAgICAgcmV0dXJuIHRyYW5zY3JpYmVyLnRyYW5zY3JpYmUocHJvdmlkZXIuYXNFbmRwb2ludFByb2ZpbGUoKSwgcHJvdmlkZXIudHJhbnNjcmlwdGlvbk1vZGVsLCB2b2ljZS5sYW5ndWFnZSwgYXVkaW8sIFZvaWNlUmVjb3JkZXIuTUlNRV9UWVBFKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkNsZWFyZWQoKSB7CiAgICAgICAgcmVjb3JkZXIuY2FuY2VsKCkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgV0FWRUZPUk1fQkFSUyA9IDMyCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTEVWRUxfUE9MTF9NUyA9IDgwTAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9SRUNPUkRJTkdfTVMgPSA1ICogNjAgKiAxXzAwMEwKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBERUVQU0VFS19NQVhfUkVDT1JESU5HX01TID0gMiAqIDYwICogMV8wMDBMCiAgICB9Cn0KCmNsYXNzIE5vU3BlZWNoUHJvdmlkZXJFeGNlcHRpb24gOiBJbGxlZ2FsU3RhdGVFeGNlcHRpb24oIk5vIHNwZWVjaCByZWNvZ25pdGlvbiBwcm92aWRlciBjb25maWd1cmVkIikK
+package dev.huecoder.md3agent.voice
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.settings.ApiFormat
+import dev.huecoder.md3agent.data.settings.SettingsRepository
+import dev.huecoder.md3agent.llm.ProviderException
+import dev.huecoder.md3agent.llm.TranscriptionClient
+import dev.huecoder.md3agent.ui.text.UiText
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.channels.Channel
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.receiveAsFlow
+import kotlinx.coroutines.launch
+import java.io.File
+import java.io.IOException
+
+sealed interface DictationState {
+    data object Idle : DictationState
+
+    data class Recording(val elapsedMs: Long, val levels: List<Float>) : DictationState
+
+    data object Transcribing : DictationState
+
+    data class Failed(val message: UiText) : DictationState
+}
+
+class DictationViewModel(
+    private val recorder: VoiceRecorder,
+    private val transcriber: TranscriptionClient,
+    private val settings: SettingsRepository,
+    private val clock: () -> Long = System::currentTimeMillis,
+) : ViewModel() {
+    private val _state = MutableStateFlow<DictationState>(DictationState.Idle)
+    private val _transcripts = Channel<String>(Channel.BUFFERED)
+    private var job: Job? = null
+
+    val state: StateFlow<DictationState> = _state.asStateFlow()
+
+    val transcripts: Flow<String> = _transcripts.receiveAsFlow()
+
+    fun start() {
+        if (_state.value is DictationState.Recording || _state.value is DictationState.Transcribing) return
+        try {
+            recorder.start()
+        } catch (e: IOException) {
+            _state.value = DictationState.Failed(UiText.Resource(R.string.dictation_error_microphone_unavailable))
+            return
+        }
+        job = viewModelScope.launch { trackRecording(startedAt = clock()) }
+    }
+
+    fun finish() {
+        if (_state.value !is DictationState.Recording) return
+        job?.cancel()
+        val audio = try {
+            recorder.stop()
+        } catch (e: RecordingTooShortException) {
+            _state.value = DictationState.Failed(UiText.Resource(R.string.dictation_error_too_short))
+            return
+        } catch (e: IOException) {
+            _state.value = DictationState.Failed(UiText.Resource(R.string.dictation_error_recording_failed))
+            return
+        }
+        _state.value = DictationState.Transcribing
+        job = viewModelScope.launch {
+            try {
+                val text = transcribe(audio)
+                if (text.isNotEmpty()) _transcripts.send(text)
+                _state.value = if (text.isEmpty()) DictationState.Failed(UiText.Resource(R.string.dictation_error_no_speech)) else DictationState.Idle
+            } catch (e: NoSpeechProviderException) {
+                _state.value = DictationState.Failed(UiText.Resource(R.string.dictation_error_no_provider))
+            } catch (e: IOException) {
+                _state.value = DictationState.Failed(
+                    UiText.Resource(R.string.dictation_error_transcription_failed_reason, listOf(e.message ?: e.javaClass.simpleName)),
+                )
+            } catch (e: ProviderException) {
+                _state.value = DictationState.Failed(e.message?.let(UiText::Raw) ?: UiText.Resource(R.string.dictation_error_transcription_failed))
+            } finally {
+                audio.delete()
+            }
+        }
+    }
+
+    fun cancel() {
+        job?.cancel()
+        recorder.cancel()
+        _state.value = DictationState.Idle
+    }
+
+    fun fail(message: UiText) {
+        _state.value = DictationState.Failed(message)
+    }
+
+    fun dismissError() {
+        if (_state.value is DictationState.Failed) _state.value = DictationState.Idle
+    }
+
+    private suspend fun trackRecording(startedAt: Long) {
+        val limit = recordingLimitMs()
+        var levels = emptyList<Float>()
+        while (true) {
+            val elapsed = clock() - startedAt
+            levels = (levels + recorder.level()).takeLast(WAVEFORM_BARS)
+            _state.value = DictationState.Recording(elapsed, levels)
+            if (elapsed >= limit) return finish()
+            delay(LEVEL_POLL_MS)
+        }
+    }
+
+    private suspend fun recordingLimitMs(): Long =
+        if (settings.current().voice.transcriptionProvider?.format == ApiFormat.DEEPSEEK) DEEPSEEK_MAX_RECORDING_MS else MAX_RECORDING_MS
+
+    private suspend fun transcribe(audio: File): String {
+        val voice = settings.current().voice
+        val provider = voice.transcriptionProvider ?: throw NoSpeechProviderException()
+        return transcriber.transcribe(provider.asEndpointProfile(), provider.transcriptionModel, voice.language, audio, VoiceRecorder.MIME_TYPE)
+    }
+
+    override fun onCleared() {
+        recorder.cancel()
+    }
+
+    companion object {
+        const val WAVEFORM_BARS = 32
+        private const val LEVEL_POLL_MS = 80L
+        private const val MAX_RECORDING_MS = 5 * 60 * 1_000L
+        private const val DEEPSEEK_MAX_RECORDING_MS = 2 * 60 * 1_000L
+    }
+}
+
+class NoSpeechProviderException : IllegalStateException("No speech recognition provider configured")

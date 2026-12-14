@@ -1,1 +1,24 @@
-cGx1Z2luTWFuYWdlbWVudCB7CiAgICByZXBvc2l0b3JpZXMgewogICAgICAgIGdvb2dsZSB7CiAgICAgICAgICAgIGNvbnRlbnQgewogICAgICAgICAgICAgICAgaW5jbHVkZUdyb3VwQnlSZWdleCgiY29tXFwuYW5kcm9pZC4qIikKICAgICAgICAgICAgICAgIGluY2x1ZGVHcm91cEJ5UmVnZXgoImNvbVxcLmdvb2dsZS4qIikKICAgICAgICAgICAgICAgIGluY2x1ZGVHcm91cEJ5UmVnZXgoImFuZHJvaWR4LioiKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIG1hdmVuQ2VudHJhbCgpCiAgICAgICAgZ3JhZGxlUGx1Z2luUG9ydGFsKCkKICAgIH0KfQoKZGVwZW5kZW5jeVJlc29sdXRpb25NYW5hZ2VtZW50IHsKICAgIHJlcG9zaXRvcmllc01vZGUuc2V0KFJlcG9zaXRvcmllc01vZGUuRkFJTF9PTl9QUk9KRUNUX1JFUE9TKQogICAgcmVwb3NpdG9yaWVzIHsKICAgICAgICBnb29nbGUoKQogICAgICAgIG1hdmVuQ2VudHJhbCgpCiAgICB9Cn0KCnJvb3RQcm9qZWN0Lm5hbWUgPSAiTUQzQWdlbnQiCmluY2x1ZGUoIjphcHAiKQo=
+pluginManagement {
+    repositories {
+        google {
+            content {
+                includeGroupByRegex("com\\.android.*")
+                includeGroupByRegex("com\\.google.*")
+                includeGroupByRegex("androidx.*")
+            }
+        }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "MD3Agent"
+include(":app")

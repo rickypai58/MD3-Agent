@@ -1,1 +1,23 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnNoZWxsCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgUHJvY2Vzc1J1bm5lclRlc3QgewogICAgQFRlc3QKICAgIGZ1biBjYXB0dXJlc0JvdGhTdHJlYW1zQW5kRXhpdENvZGUoKSB7CiAgICAgICAgdmFsIHJlc3VsdCA9IFByb2Nlc3NSdW5uZXIucnVuKGxpc3RPZigic2giLCAiLWMiLCAiZWNobyBvdXQ7IGVjaG8gZXJyID4mMjsgZXhpdCAzIiksIHRpbWVvdXRNcyA9IDVfMDAwKQogICAgICAgIGFzc2VydEVxdWFscygzLCByZXN1bHQuZXhpdENvZGUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJvdXRcbiIsIHJlc3VsdC5zdGRvdXQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJlcnJcbiIsIHJlc3VsdC5zdGRlcnIpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBraWxsc0NvbW1hbmRzVGhhdFJ1blRvb0xvbmcoKSB7CiAgICAgICAgdmFsIHJlc3VsdCA9IFByb2Nlc3NSdW5uZXIucnVuKGxpc3RPZigic2giLCAiLWMiLCAic2xlZXAgNSIpLCB0aW1lb3V0TXMgPSAyMDApCiAgICAgICAgYXNzZXJ0VHJ1ZShyZXN1bHQudGltZWRPdXQpCiAgICAgICAgYXNzZXJ0TnVsbChyZXN1bHQuZXhpdENvZGUpCiAgICB9Cn0K
+package dev.huecoder.md3agent.system.shell
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ProcessRunnerTest {
+    @Test
+    fun capturesBothStreamsAndExitCode() {
+        val result = ProcessRunner.run(listOf("sh", "-c", "echo out; echo err >&2; exit 3"), timeoutMs = 5_000)
+        assertEquals(3, result.exitCode)
+        assertEquals("out\n", result.stdout)
+        assertEquals("err\n", result.stderr)
+    }
+
+    @Test
+    fun killsCommandsThatRunTooLong() {
+        val result = ProcessRunner.run(listOf("sh", "-c", "sleep 5"), timeoutMs = 200)
+        assertTrue(result.timedOut)
+        assertNull(result.exitCode)
+    }
+}

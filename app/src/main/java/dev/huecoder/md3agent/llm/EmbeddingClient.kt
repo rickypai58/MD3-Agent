@@ -1,1 +1,107 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuRW1iZWRkaW5nS2luZAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuTWVtb3J5U2V0dGluZ3MKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5uZXQuSHR0cENsaWVudFByb3ZpZGVyCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubmV0LmZldGNoVGV4dAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbgppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbkFycmF5CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uUHJpbWl0aXZlCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5hZGRKc29uT2JqZWN0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5idWlsZEpzb25PYmplY3QKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLmZsb2F0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5pbnQKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLmpzb25BcnJheQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uanNvbk9iamVjdAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uanNvblByaW1pdGl2ZQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24ucHV0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5wdXRKc29uQXJyYXkKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLnB1dEpzb25PYmplY3QKaW1wb3J0IG9raHR0cDMuSHR0cFVybAppbXBvcnQgb2todHRwMy5NZWRpYVR5cGUuQ29tcGFuaW9uLnRvTWVkaWFUeXBlCmltcG9ydCBva2h0dHAzLkh0dHBVcmwuQ29tcGFuaW9uLnRvSHR0cFVybE9yTnVsbAppbXBvcnQgb2todHRwMy5SZXF1ZXN0CmltcG9ydCBva2h0dHAzLlJlcXVlc3RCb2R5LkNvbXBhbmlvbi50b1JlcXVlc3RCb2R5CmltcG9ydCBrb3RsaW4ubWF0aC5zcXJ0CgplbnVtIGNsYXNzIEVtYmVkZGluZ1B1cnBvc2UgeyBET0NVTUVOVCwgUVVFUlkgfQoKY2xhc3MgRW1iZWRkaW5nQ2xpZW50KHByaXZhdGUgdmFsIGh0dHBDbGllbnRzOiBIdHRwQ2xpZW50UHJvdmlkZXIpIHsKICAgIHByaXZhdGUgdmFsIGpzb24gPSBKc29uIHsgaWdub3JlVW5rbm93bktleXMgPSB0cnVlIH0KCiAgICBzdXNwZW5kIGZ1biBlbWJlZCh0ZXh0czogTGlzdDxTdHJpbmc+LCBwdXJwb3NlOiBFbWJlZGRpbmdQdXJwb3NlLCBzZXR0aW5nczogTWVtb3J5U2V0dGluZ3MpOiBMaXN0PEZsb2F0QXJyYXk+IHsKICAgICAgICBpZiAodGV4dHMuaXNFbXB0eSgpKSByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICBjaGVjayhzZXR0aW5ncy5lbWJlZGRpbmdzUmVhZHkpIHsgIkVtYmVkZGluZ3MgYXJlIG5vdCBjb25maWd1cmVkIiB9CiAgICAgICAgdmFsIHZlY3RvcnMgPSB0ZXh0cy5jaHVua2VkKE1BWF9CQVRDSCkuZmxhdE1hcCB7IGJhdGNoIC0+CiAgICAgICAgICAgIHdoZW4gKHNldHRpbmdzLmVtYmVkZGluZ0tpbmQpIHsKICAgICAgICAgICAgICAgIEVtYmVkZGluZ0tpbmQuR0VNSU5JIC0+IGdlbWluaShiYXRjaCwgcHVycG9zZSwgc2V0dGluZ3MpCiAgICAgICAgICAgICAgICBFbWJlZGRpbmdLaW5kLk9QRU5BSSAtPiBvcGVuQWkoYmF0Y2gsIHNldHRpbmdzKQogICAgICAgICAgICAgICAgRW1iZWRkaW5nS2luZC5PRkYgLT4gZXJyb3IoIkVtYmVkZGluZ3MgYXJlIHR1cm5lZCBvZmYiKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGNoZWNrKHZlY3RvcnMuc2l6ZSA9PSB0ZXh0cy5zaXplKSB7ICJFbWJlZGRpbmcgc2VydmljZSByZXR1cm5lZCAke3ZlY3RvcnMuc2l6ZX0gdmVjdG9ycyBmb3IgJHt0ZXh0cy5zaXplfSB0ZXh0cyIgfQogICAgICAgIHJldHVybiB2ZWN0b3JzLm1hcCg6Om5vcm1hbGl6ZWQpCiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBnZW1pbmkodGV4dHM6IExpc3Q8U3RyaW5nPiwgcHVycG9zZTogRW1iZWRkaW5nUHVycG9zZSwgc2V0dGluZ3M6IE1lbW9yeVNldHRpbmdzKTogTGlzdDxGbG9hdEFycmF5PiB7CiAgICAgICAgdmFsIG1vZGVsID0gc2V0dGluZ3MubW9kZWwucmVtb3ZlUHJlZml4KE1PREVMX1BSRUZJWCkKICAgICAgICB2YWwgdXNlc1ByZWZpeGVzID0gbW9kZWwuc3RhcnRzV2l0aChQUkVGSVhFRF9HRU1JTklfRkFNSUxZKQogICAgICAgIHZhbCBib2R5ID0gYnVpbGRKc29uT2JqZWN0IHsKICAgICAgICAgICAgcHV0SnNvbkFycmF5KCJyZXF1ZXN0cyIpIHsKICAgICAgICAgICAgICAgIHRleHRzLmZvckVhY2ggeyB0ZXh0IC0+CiAgICAgICAgICAgICAgICAgICAgYWRkSnNvbk9iamVjdCB7CiAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgibW9kZWwiLCBNT0RFTF9QUkVGSVggKyBtb2RlbCkKICAgICAgICAgICAgICAgICAgICAgICAgcHV0SnNvbk9iamVjdCgiY29udGVudCIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dEpzb25BcnJheSgicGFydHMiKSB7IGFkZEpzb25PYmplY3QgeyBwdXQoInRleHQiLCBpZiAodXNlc1ByZWZpeGVzKSBwcmVmaXhlZCh0ZXh0LCBwdXJwb3NlKSBlbHNlIHRleHQpIH0gfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghdXNlc1ByZWZpeGVzKSBwdXQoInRhc2tUeXBlIiwgaWYgKHB1cnBvc2UgPT0gRW1iZWRkaW5nUHVycG9zZS5RVUVSWSkgIlJFVFJJRVZBTF9RVUVSWSIgZWxzZSAiUkVUUklFVkFMX0RPQ1VNRU5UIikKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJvdXRwdXREaW1lbnNpb25hbGl0eSIsIEdFTUlOSV9ESU1FTlNJT05TKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICB2YWwgdXJsID0gZW5kcG9pbnQoc2V0dGluZ3MuYmFzZVVybCkubmV3QnVpbGRlcigpLmFkZFBhdGhTZWdtZW50KCJtb2RlbHMiKS5hZGRQYXRoU2VnbWVudCgiJG1vZGVsOmJhdGNoRW1iZWRDb250ZW50cyIpLmJ1aWxkKCkKICAgICAgICB2YWwgcmVxdWVzdCA9IFJlcXVlc3QuQnVpbGRlcigpLnVybCh1cmwpLmhlYWRlcigieC1nb29nLWFwaS1rZXkiLCBzZXR0aW5ncy5lbWJlZGRpbmdBcGlLZXkudHJpbSgpKQogICAgICAgICAgICAucG9zdChib2R5LnRvU3RyaW5nKCkudG9SZXF1ZXN0Qm9keShKU09OX01FRElBX1RZUEUpKS5idWlsZCgpCiAgICAgICAgdmFsIHJlc3BvbnNlID0ganNvbi5wYXJzZVRvSnNvbkVsZW1lbnQoaHR0cENsaWVudHMuY3VycmVudCgpLmZldGNoVGV4dChyZXF1ZXN0KSkuanNvbk9iamVjdAogICAgICAgIHJldHVybiByZXNwb25zZS5nZXRWYWx1ZSgiZW1iZWRkaW5ncyIpLmpzb25BcnJheS5tYXAgeyB2ZWN0b3IoaXQuanNvbk9iamVjdC5nZXRWYWx1ZSgidmFsdWVzIikuanNvbkFycmF5KSB9CiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBvcGVuQWkodGV4dHM6IExpc3Q8U3RyaW5nPiwgc2V0dGluZ3M6IE1lbW9yeVNldHRpbmdzKTogTGlzdDxGbG9hdEFycmF5PiB7CiAgICAgICAgdmFsIGJvZHkgPSBidWlsZEpzb25PYmplY3QgewogICAgICAgICAgICBwdXQoIm1vZGVsIiwgc2V0dGluZ3MubW9kZWwpCiAgICAgICAgICAgIHB1dCgiaW5wdXQiLCBKc29uQXJyYXkodGV4dHMubWFwKDo6SnNvblByaW1pdGl2ZSkpKQogICAgICAgIH0KICAgICAgICB2YWwgdXJsID0gZW5kcG9pbnQoc2V0dGluZ3MuYmFzZVVybC5yZW1vdmVTdWZmaXgoIi8iKS5yZW1vdmVTdWZmaXgoIi9lbWJlZGRpbmdzIikpLm5ld0J1aWxkZXIoKS5hZGRQYXRoU2VnbWVudCgiZW1iZWRkaW5ncyIpLmJ1aWxkKCkKICAgICAgICB2YWwgcmVxdWVzdCA9IFJlcXVlc3QuQnVpbGRlcigpLnVybCh1cmwpLmhlYWRlcigiQXV0aG9yaXphdGlvbiIsICJCZWFyZXIgJHtzZXR0aW5ncy5lbWJlZGRpbmdBcGlLZXkudHJpbSgpfSIpCiAgICAgICAgICAgIC5wb3N0KGJvZHkudG9TdHJpbmcoKS50b1JlcXVlc3RCb2R5KEpTT05fTUVESUFfVFlQRSkpLmJ1aWxkKCkKICAgICAgICB2YWwgcmVzcG9uc2UgPSBqc29uLnBhcnNlVG9Kc29uRWxlbWVudChodHRwQ2xpZW50cy5jdXJyZW50KCkuZmV0Y2hUZXh0KHJlcXVlc3QpKS5qc29uT2JqZWN0CiAgICAgICAgcmV0dXJuIHJlc3BvbnNlLmdldFZhbHVlKCJkYXRhIikuanNvbkFycmF5CiAgICAgICAgICAgIC5tYXAgeyBpdC5qc29uT2JqZWN0IH0KICAgICAgICAgICAgLnNvcnRlZEJ5IHsgaXRbImluZGV4Il0/Lmpzb25QcmltaXRpdmU/LmludCA/OiAwIH0KICAgICAgICAgICAgLm1hcCB7IHZlY3RvcihpdC5nZXRWYWx1ZSgiZW1iZWRkaW5nIikuanNvbkFycmF5KSB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcHJlZml4ZWQodGV4dDogU3RyaW5nLCBwdXJwb3NlOiBFbWJlZGRpbmdQdXJwb3NlKSA9IHdoZW4gKHB1cnBvc2UpIHsKICAgICAgICBFbWJlZGRpbmdQdXJwb3NlLlFVRVJZIC0+ICJ0YXNrOiBzZWFyY2ggcmVzdWx0IHwgcXVlcnk6ICR0ZXh0IgogICAgICAgIEVtYmVkZGluZ1B1cnBvc2UuRE9DVU1FTlQgLT4gInRpdGxlOiBub25lIHwgdGV4dDogJHRleHQiCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZW5kcG9pbnQocmF3OiBTdHJpbmcpOiBIdHRwVXJsID0KICAgICAgICByYXcudHJpbSgpLnJlbW92ZVN1ZmZpeCgiLyIpLnRvSHR0cFVybE9yTnVsbCgpID86IHRocm93IElsbGVnYWxTdGF0ZUV4Y2VwdGlvbigiSW52YWxpZCBlbWJlZGRpbmdzIGFkZHJlc3M6IFwiJHJhd1wiIikKCiAgICBwcml2YXRlIGZ1biB2ZWN0b3IodmFsdWVzOiBKc29uQXJyYXkpID0gRmxvYXRBcnJheSh2YWx1ZXMuc2l6ZSkgeyB2YWx1ZXNbaXRdLmpzb25QcmltaXRpdmUuZmxvYXQgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIE1PREVMX1BSRUZJWCA9ICJtb2RlbHMvIgogICAgICAgIGNvbnN0IHZhbCBQUkVGSVhFRF9HRU1JTklfRkFNSUxZID0gImdlbWluaS1lbWJlZGRpbmctMiIKICAgICAgICBjb25zdCB2YWwgR0VNSU5JX0RJTUVOU0lPTlMgPSA3NjgKICAgICAgICBjb25zdCB2YWwgTUFYX0JBVENIID0gMzIKICAgICAgICB2YWwgSlNPTl9NRURJQV9UWVBFID0gImFwcGxpY2F0aW9uL2pzb24iLnRvTWVkaWFUeXBlKCkKICAgIH0KfQoKaW50ZXJuYWwgZnVuIG5vcm1hbGl6ZWQodmVjdG9yOiBGbG9hdEFycmF5KTogRmxvYXRBcnJheSB7CiAgICB2YWwgbGVuZ3RoID0gc3FydCh2ZWN0b3IuZm9sZCgwZikgeyBzdW0sIHZhbHVlIC0+IHN1bSArIHZhbHVlICogdmFsdWUgfSkKICAgIHJldHVybiBpZiAobGVuZ3RoID09IDBmKSB2ZWN0b3IgZWxzZSBGbG9hdEFycmF5KHZlY3Rvci5zaXplKSB7IHZlY3RvcltpdF0gLyBsZW5ndGggfQp9Cg==
+package dev.huecoder.md3agent.llm
+
+import dev.huecoder.md3agent.data.settings.EmbeddingKind
+import dev.huecoder.md3agent.data.settings.MemorySettings
+import dev.huecoder.md3agent.net.HttpClientProvider
+import dev.huecoder.md3agent.net.fetchText
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.addJsonObject
+import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.float
+import kotlinx.serialization.json.int
+import kotlinx.serialization.json.jsonArray
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
+import kotlinx.serialization.json.put
+import kotlinx.serialization.json.putJsonArray
+import kotlinx.serialization.json.putJsonObject
+import okhttp3.HttpUrl
+import okhttp3.MediaType.Companion.toMediaType
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+import okhttp3.Request
+import okhttp3.RequestBody.Companion.toRequestBody
+import kotlin.math.sqrt
+
+enum class EmbeddingPurpose { DOCUMENT, QUERY }
+
+class EmbeddingClient(private val httpClients: HttpClientProvider) {
+    private val json = Json { ignoreUnknownKeys = true }
+
+    suspend fun embed(texts: List<String>, purpose: EmbeddingPurpose, settings: MemorySettings): List<FloatArray> {
+        if (texts.isEmpty()) return emptyList()
+        check(settings.embeddingsReady) { "Embeddings are not configured" }
+        val vectors = texts.chunked(MAX_BATCH).flatMap { batch ->
+            when (settings.embeddingKind) {
+                EmbeddingKind.GEMINI -> gemini(batch, purpose, settings)
+                EmbeddingKind.OPENAI -> openAi(batch, settings)
+                EmbeddingKind.OFF -> error("Embeddings are turned off")
+            }
+        }
+        check(vectors.size == texts.size) { "Embedding service returned ${vectors.size} vectors for ${texts.size} texts" }
+        return vectors.map(::normalized)
+    }
+
+    private suspend fun gemini(texts: List<String>, purpose: EmbeddingPurpose, settings: MemorySettings): List<FloatArray> {
+        val model = settings.model.removePrefix(MODEL_PREFIX)
+        val usesPrefixes = model.startsWith(PREFIXED_GEMINI_FAMILY)
+        val body = buildJsonObject {
+            putJsonArray("requests") {
+                texts.forEach { text ->
+                    addJsonObject {
+                        put("model", MODEL_PREFIX + model)
+                        putJsonObject("content") {
+                            putJsonArray("parts") { addJsonObject { put("text", if (usesPrefixes) prefixed(text, purpose) else text) } }
+                        }
+                        if (!usesPrefixes) put("taskType", if (purpose == EmbeddingPurpose.QUERY) "RETRIEVAL_QUERY" else "RETRIEVAL_DOCUMENT")
+                        put("outputDimensionality", GEMINI_DIMENSIONS)
+                    }
+                }
+            }
+        }
+        val url = endpoint(settings.baseUrl).newBuilder().addPathSegment("models").addPathSegment("$model:batchEmbedContents").build()
+        val request = Request.Builder().url(url).header("x-goog-api-key", settings.embeddingApiKey.trim())
+            .post(body.toString().toRequestBody(JSON_MEDIA_TYPE)).build()
+        val response = json.parseToJsonElement(httpClients.current().fetchText(request)).jsonObject
+        return response.getValue("embeddings").jsonArray.map { vector(it.jsonObject.getValue("values").jsonArray) }
+    }
+
+    private suspend fun openAi(texts: List<String>, settings: MemorySettings): List<FloatArray> {
+        val body = buildJsonObject {
+            put("model", settings.model)
+            put("input", JsonArray(texts.map(::JsonPrimitive)))
+        }
+        val url = endpoint(settings.baseUrl.removeSuffix("/").removeSuffix("/embeddings")).newBuilder().addPathSegment("embeddings").build()
+        val request = Request.Builder().url(url).header("Authorization", "Bearer ${settings.embeddingApiKey.trim()}")
+            .post(body.toString().toRequestBody(JSON_MEDIA_TYPE)).build()
+        val response = json.parseToJsonElement(httpClients.current().fetchText(request)).jsonObject
+        return response.getValue("data").jsonArray
+            .map { it.jsonObject }
+            .sortedBy { it["index"]?.jsonPrimitive?.int ?: 0 }
+            .map { vector(it.getValue("embedding").jsonArray) }
+    }
+
+    private fun prefixed(text: String, purpose: EmbeddingPurpose) = when (purpose) {
+        EmbeddingPurpose.QUERY -> "task: search result | query: $text"
+        EmbeddingPurpose.DOCUMENT -> "title: none | text: $text"
+    }
+
+    private fun endpoint(raw: String): HttpUrl =
+        raw.trim().removeSuffix("/").toHttpUrlOrNull() ?: throw IllegalStateException("Invalid embeddings address: \"$raw\"")
+
+    private fun vector(values: JsonArray) = FloatArray(values.size) { values[it].jsonPrimitive.float }
+
+    private companion object {
+        const val MODEL_PREFIX = "models/"
+        const val PREFIXED_GEMINI_FAMILY = "gemini-embedding-2"
+        const val GEMINI_DIMENSIONS = 768
+        const val MAX_BATCH = 32
+        val JSON_MEDIA_TYPE = "application/json".toMediaType()
+    }
+}
+
+internal fun normalized(vector: FloatArray): FloatArray {
+    val length = sqrt(vector.fold(0f) { sum, value -> sum + value * value })
+    return if (length == 0f) vector else FloatArray(vector.size) { vector[it] / length }
+}

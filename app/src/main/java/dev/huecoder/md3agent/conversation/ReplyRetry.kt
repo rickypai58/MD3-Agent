@@ -1,1 +1,44 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5Qcm92aWRlckV4Y2VwdGlvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50Lm5ldC5OZXR3b3JrRmFpbHVyZUtpbmQKCm9iamVjdCBSZXBseVJldHJ5IHsKICAgIGRhdGEgY2xhc3MgUGxhbih2YWwgZGVsYXlNczogTG9uZywgdmFsIGxpbWl0OiBJbnQpCgogICAgY29uc3QgdmFsIE1BWF9BVFRFTVBUUyA9IDEwCiAgICBjb25zdCB2YWwgTUFYX0FUVEVNUFRTX01BTEZPUk1FRCA9IDMKICAgIHByaXZhdGUgY29uc3QgdmFsIEZJUlNUX0RFTEFZX01TID0gMl8wMDBMCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfREVMQVlfTVMgPSA2MF8wMDBMCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfRE9VQkxJTkdTID0gNQogICAgcHJpdmF0ZSBjb25zdCB2YWwgUkVRVUVTVF9USU1FT1VUID0gNDA4CiAgICBwcml2YXRlIGNvbnN0IHZhbCBUT09fRUFSTFkgPSA0MjUKICAgIHByaXZhdGUgY29uc3QgdmFsIElOX1NUUkVBTV9FUlJPUiA9IDAKICAgIHByaXZhdGUgdmFsIFNFUlZFUl9FUlJPUlMgPSA1MDAuLjU5OQogICAgcHJpdmF0ZSB2YWwgVFJBTlNJRU5UX01BUktFUlMgPSBsaXN0T2YoIm92ZXJsb2FkZWQiLCAiaW50ZXJuYWwgc2VydmVyIGVycm9yIiwgInRlbXBvcmFyaWx5IiwgInRyeSBhZ2FpbiIsICJ1bmF2YWlsYWJsZSIsICJ0aW1lb3V0IiwgInRpbWVkIG91dCIsICJjYXBhY2l0eSIpCiAgICBwcml2YXRlIHZhbCBRVU9UQV9NQVJLRVJTID0gbGlzdE9mKCJxdW90YSIsICJiaWxsaW5nIiwgImNyZWRpdCIsICJpbnN1ZmZpY2llbnQiLCAicmF0ZSBsaW1pdCIsICJ0b28gbWFueSByZXF1ZXN0cyIpCgogICAgZnVuIHBsYW4oZmFpbHVyZTogVGhyb3dhYmxlLCBhdHRlbXB0OiBJbnQpOiBQbGFuPyB7CiAgICAgICAgdmFsIGxpbWl0ID0gbGltaXRGb3IoZmFpbHVyZSkKICAgICAgICBpZiAobGltaXQgPT0gMCB8fCBhdHRlbXB0ICFpbiAxLi5saW1pdCkgcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gUGxhbihkZWxheU1zKGF0dGVtcHQpLCBsaW1pdCkKICAgIH0KCiAgICBmdW4gZGVsYXlNcyhhdHRlbXB0OiBJbnQpOiBMb25nID0KICAgICAgICAoRklSU1RfREVMQVlfTVMgc2hsIChhdHRlbXB0IC0gMSkuY29lcmNlSW4oMCwgTUFYX0RPVUJMSU5HUykpLmNvZXJjZUF0TW9zdChNQVhfREVMQVlfTVMpCgogICAgcHJpdmF0ZSBmdW4gbGltaXRGb3IoZmFpbHVyZTogVGhyb3dhYmxlKTogSW50ID0gd2hlbiAoZmFpbHVyZSkgewogICAgICAgIGlzIFByb3ZpZGVyRXhjZXB0aW9uLk5ldHdvcmsgLT4gaWYgKGZhaWx1cmUua2luZCA9PSBOZXR3b3JrRmFpbHVyZUtpbmQuSU5TRUNVUkUpIDAgZWxzZSBNQVhfQVRURU1QVFMKICAgICAgICBpcyBQcm92aWRlckV4Y2VwdGlvbi5IdHRwIC0+IGlmIChpc1RyYW5zaWVudChmYWlsdXJlKSkgTUFYX0FUVEVNUFRTIGVsc2UgMAogICAgICAgIGlzIFByb3ZpZGVyRXhjZXB0aW9uLk1hbGZvcm1lZFJlc3BvbnNlIC0+IE1BWF9BVFRFTVBUU19NQUxGT1JNRUQKICAgICAgICBlbHNlIC0+IDAKICAgIH0KCiAgICBwcml2YXRlIGZ1biBpc1RyYW5zaWVudChmYWlsdXJlOiBQcm92aWRlckV4Y2VwdGlvbi5IdHRwKTogQm9vbGVhbiA9IHdoZW4gKGZhaWx1cmUuY29kZSkgewogICAgICAgIElOX1NUUkVBTV9FUlJPUiAtPiBmYWlsdXJlLm1lc3NhZ2Uub3JFbXB0eSgpLmxldCB7IHRleHQgLT4KICAgICAgICAgICAgUVVPVEFfTUFSS0VSUy5ub25lIHsgdGV4dC5jb250YWlucyhpdCwgaWdub3JlQ2FzZSA9IHRydWUpIH0gJiYgVFJBTlNJRU5UX01BUktFUlMuYW55IHsgdGV4dC5jb250YWlucyhpdCwgaWdub3JlQ2FzZSA9IHRydWUpIH0KICAgICAgICB9CiAgICAgICAgUkVRVUVTVF9USU1FT1VULCBUT09fRUFSTFkgLT4gdHJ1ZQogICAgICAgIGVsc2UgLT4gZmFpbHVyZS5jb2RlIGluIFNFUlZFUl9FUlJPUlMKICAgIH0KfQo=
+package dev.huecoder.md3agent.conversation
+
+import dev.huecoder.md3agent.llm.ProviderException
+import dev.huecoder.md3agent.net.NetworkFailureKind
+
+object ReplyRetry {
+    data class Plan(val delayMs: Long, val limit: Int)
+
+    const val MAX_ATTEMPTS = 10
+    const val MAX_ATTEMPTS_MALFORMED = 3
+    private const val FIRST_DELAY_MS = 2_000L
+    private const val MAX_DELAY_MS = 60_000L
+    private const val MAX_DOUBLINGS = 5
+    private const val REQUEST_TIMEOUT = 408
+    private const val TOO_EARLY = 425
+    private const val IN_STREAM_ERROR = 0
+    private val SERVER_ERRORS = 500..599
+    private val TRANSIENT_MARKERS = listOf("overloaded", "internal server error", "temporarily", "try again", "unavailable", "timeout", "timed out", "capacity")
+    private val QUOTA_MARKERS = listOf("quota", "billing", "credit", "insufficient", "rate limit", "too many requests")
+
+    fun plan(failure: Throwable, attempt: Int): Plan? {
+        val limit = limitFor(failure)
+        if (limit == 0 || attempt !in 1..limit) return null
+        return Plan(delayMs(attempt), limit)
+    }
+
+    fun delayMs(attempt: Int): Long =
+        (FIRST_DELAY_MS shl (attempt - 1).coerceIn(0, MAX_DOUBLINGS)).coerceAtMost(MAX_DELAY_MS)
+
+    private fun limitFor(failure: Throwable): Int = when (failure) {
+        is ProviderException.Network -> if (failure.kind == NetworkFailureKind.INSECURE) 0 else MAX_ATTEMPTS
+        is ProviderException.Http -> if (isTransient(failure)) MAX_ATTEMPTS else 0
+        is ProviderException.MalformedResponse -> MAX_ATTEMPTS_MALFORMED
+        else -> 0
+    }
+
+    private fun isTransient(failure: ProviderException.Http): Boolean = when (failure.code) {
+        IN_STREAM_ERROR -> failure.message.orEmpty().let { text ->
+            QUOTA_MARKERS.none { text.contains(it, ignoreCase = true) } && TRANSIENT_MARKERS.any { text.contains(it, ignoreCase = true) }
+        }
+        REQUEST_TIMEOUT, TOO_EARLY -> true
+        else -> failure.code in SERVER_ERRORS
+    }
+}

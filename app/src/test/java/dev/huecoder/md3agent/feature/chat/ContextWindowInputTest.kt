@@ -1,1 +1,30 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIENvbnRleHRXaW5kb3dJbnB1dFRlc3QgewogICAgQFRlc3QKICAgIGZ1biBgcGxhaW4gbnVtYmVycyBhbmQgc2VwYXJhdG9ycyBhcmUgcmVhZCBhcyB0b2tlbnNgKCkgewogICAgICAgIGFzc2VydEVxdWFscygyNjJfMTQ0LCBDb250ZXh0V2luZG93SW5wdXQucGFyc2UoIjI2MjE0NCIpKQogICAgICAgIGFzc2VydEVxdWFscygyNjJfMTQ0LCBDb250ZXh0V2luZG93SW5wdXQucGFyc2UoIjI2MiAxNDQiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMjYyXzE0NCwgQ29udGV4dFdpbmRvd0lucHV0LnBhcnNlKCIyNjIsMTQ0IikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgayBhbmQgbSBzdWZmaXhlcyBpbiBib3RoIGFscGhhYmV0cyBzY2FsZSB0aGUgbnVtYmVyYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoMjU2XzAwMCwgQ29udGV4dFdpbmRvd0lucHV0LnBhcnNlKCIyNTZrIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDI1Nl8wMDAsIENvbnRleHRXaW5kb3dJbnB1dC5wYXJzZSgiMjU20JoiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMV81MDBfMDAwLCBDb250ZXh0V2luZG93SW5wdXQucGFyc2UoIjEsNW0iKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMl8wMDBfMDAwLCBDb250ZXh0V2luZG93SW5wdXQucGFyc2UoIjIg0JwiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB0ZXh0IGFuZCBvdXQgb2YgcmFuZ2UgdmFsdWVzIGFyZSByZWplY3RlZGAoKSB7CiAgICAgICAgYXNzZXJ0TnVsbChDb250ZXh0V2luZG93SW5wdXQucGFyc2UoIiIpKQogICAgICAgIGFzc2VydE51bGwoQ29udGV4dFdpbmRvd0lucHV0LnBhcnNlKCJiaWciKSkKICAgICAgICBhc3NlcnROdWxsKENvbnRleHRXaW5kb3dJbnB1dC5wYXJzZSgiMTIiKSkKICAgICAgICBhc3NlcnROdWxsKENvbnRleHRXaW5kb3dJbnB1dC5wYXJzZSgiMTAwMG0iKSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.chat
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class ContextWindowInputTest {
+    @Test
+    fun `plain numbers and separators are read as tokens`() {
+        assertEquals(262_144, ContextWindowInput.parse("262144"))
+        assertEquals(262_144, ContextWindowInput.parse("262 144"))
+        assertEquals(262_144, ContextWindowInput.parse("262,144"))
+    }
+
+    @Test
+    fun `k and m suffixes in both alphabets scale the number`() {
+        assertEquals(256_000, ContextWindowInput.parse("256k"))
+        assertEquals(256_000, ContextWindowInput.parse("256К"))
+        assertEquals(1_500_000, ContextWindowInput.parse("1,5m"))
+        assertEquals(2_000_000, ContextWindowInput.parse("2 М"))
+    }
+
+    @Test
+    fun `text and out of range values are rejected`() {
+        assertNull(ContextWindowInput.parse(""))
+        assertNull(ContextWindowInput.parse("big"))
+        assertNull(ContextWindowInput.parse("12"))
+        assertNull(ContextWindowInput.parse("1000m"))
+    }
+}

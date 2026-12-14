@@ -1,1 +1,108 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuQXBpRm9ybWF0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Qcm92aWRlclByb2ZpbGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0ud2lyZS5HZW1pbmlHZW5lcmF0ZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50Lm5ldC5IdHRwQ2xpZW50UHJvdmlkZXIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5uZXQuZmV0Y2hUZXh0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbgppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvblByaW1pdGl2ZQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uYWRkSnNvbk9iamVjdAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uYnVpbGRKc29uT2JqZWN0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5jb250ZW50T3JOdWxsCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5qc29uT2JqZWN0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5wdXQKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLnB1dEpzb25BcnJheQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24ucHV0SnNvbk9iamVjdAppbXBvcnQgb2todHRwMy5NZWRpYVR5cGUuQ29tcGFuaW9uLnRvTWVkaWFUeXBlCmltcG9ydCBva2h0dHAzLk11bHRpcGFydEJvZHkKaW1wb3J0IG9raHR0cDMuUmVxdWVzdEJvZHkuQ29tcGFuaW9uLmFzUmVxdWVzdEJvZHkKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS51dGlsLkJhc2U2NAoKY2xhc3MgVHJhbnNjcmlwdGlvbkNsaWVudChwcml2YXRlIHZhbCBodHRwQ2xpZW50czogSHR0cENsaWVudFByb3ZpZGVyKSB7CiAgICBwcml2YXRlIHZhbCBqc29uID0gSnNvbiB7IGlnbm9yZVVua25vd25LZXlzID0gdHJ1ZSB9CgogICAgc3VzcGVuZCBmdW4gdHJhbnNjcmliZShwcm92aWRlcjogUHJvdmlkZXJQcm9maWxlLCBtb2RlbDogU3RyaW5nLCBsYW5ndWFnZTogU3RyaW5nLCBhdWRpbzogRmlsZSwgbWltZVR5cGU6IFN0cmluZyk6IFN0cmluZyA9CiAgICAgICAgd2hlbiAocHJvdmlkZXIuZm9ybWF0KSB7CiAgICAgICAgICAgIEFwaUZvcm1hdC5PUEVOQUksIEFwaUZvcm1hdC5PUEVOQUlfUkVTUE9OU0VTIC0+IG9wZW5BaShwcm92aWRlciwgbW9kZWwsIGxhbmd1YWdlLCBhdWRpbywgbWltZVR5cGUpCiAgICAgICAgICAgIEFwaUZvcm1hdC5HRU1JTkkgLT4gZ2VtaW5pKHByb3ZpZGVyLCBtb2RlbCwgbGFuZ3VhZ2UsIGF1ZGlvLCBtaW1lVHlwZSkKICAgICAgICAgICAgQXBpRm9ybWF0LkVMRVZFTkxBQlMgLT4gZWxldmVuTGFicyhwcm92aWRlciwgbW9kZWwsIGxhbmd1YWdlLCBhdWRpbywgbWltZVR5cGUpCiAgICAgICAgICAgIEFwaUZvcm1hdC5ERUVQU0VFSyAtPiBkZWVwU2Vlayhwcm92aWRlciwgYXVkaW8sIG1pbWVUeXBlKQogICAgICAgICAgICBBcGlGb3JtYXQuQU5USFJPUElDIC0+IHRocm93IFByb3ZpZGVyRXhjZXB0aW9uLkludmFsaWRDb25maWd1cmF0aW9uKCJBbnRocm9waWMgaGFzIG5vIHNwZWVjaCByZWNvZ25pdGlvbiBBUEkiKQogICAgICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIG9wZW5BaShwcm92aWRlcjogUHJvdmlkZXJQcm9maWxlLCBtb2RlbDogU3RyaW5nLCBsYW5ndWFnZTogU3RyaW5nLCBhdWRpbzogRmlsZSwgbWltZVR5cGU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIGJvZHkgPSBNdWx0aXBhcnRCb2R5LkJ1aWxkZXIoKQogICAgICAgICAgICAuc2V0VHlwZShNdWx0aXBhcnRCb2R5LkZPUk0pCiAgICAgICAgICAgIC5hZGRGb3JtRGF0YVBhcnQoIm1vZGVsIiwgbW9kZWwpCiAgICAgICAgICAgIC5hZGRGb3JtRGF0YVBhcnQoInJlc3BvbnNlX2Zvcm1hdCIsICJqc29uIikKICAgICAgICAgICAgLmFwcGx5IHsgaWYgKGxhbmd1YWdlLmlzTm90QmxhbmsoKSkgYWRkRm9ybURhdGFQYXJ0KCJsYW5ndWFnZSIsIGxhbmd1YWdlLnRyaW0oKSkgfQogICAgICAgICAgICAuYWRkRm9ybURhdGFQYXJ0KCJmaWxlIiwgYXVkaW8ubmFtZSwgYXVkaW8uYXNSZXF1ZXN0Qm9keShtaW1lVHlwZS50b01lZGlhVHlwZSgpKSkKICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICB2YWwgcmVxdWVzdCA9IFByb3ZpZGVyRW5kcG9pbnQocHJvdmlkZXIpLmF1dGhvcml6ZWRSZXF1ZXN0KFRSQU5TQ1JJUFRJT05TX1BBVEgpLnBvc3QoYm9keSkuYnVpbGQoKQogICAgICAgIHJldHVybiB0ZXh0T2YoaHR0cENsaWVudHMuY3VycmVudCgpLmZldGNoVGV4dChyZXF1ZXN0KSkKICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGVsZXZlbkxhYnMocHJvdmlkZXI6IFByb3ZpZGVyUHJvZmlsZSwgbW9kZWw6IFN0cmluZywgbGFuZ3VhZ2U6IFN0cmluZywgYXVkaW86IEZpbGUsIG1pbWVUeXBlOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBib2R5ID0gTXVsdGlwYXJ0Qm9keS5CdWlsZGVyKCkKICAgICAgICAgICAgLnNldFR5cGUoTXVsdGlwYXJ0Qm9keS5GT1JNKQogICAgICAgICAgICAuYWRkRm9ybURhdGFQYXJ0KCJtb2RlbF9pZCIsIG1vZGVsKQogICAgICAgICAgICAuYWRkRm9ybURhdGFQYXJ0KCJ0YWdfYXVkaW9fZXZlbnRzIiwgImZhbHNlIikKICAgICAgICAgICAgLmFkZEZvcm1EYXRhUGFydCgidGltZXN0YW1wc19ncmFudWxhcml0eSIsICJub25lIikKICAgICAgICAgICAgLmFwcGx5IHsgaWYgKGxhbmd1YWdlLmlzTm90QmxhbmsoKSkgYWRkRm9ybURhdGFQYXJ0KCJsYW5ndWFnZV9jb2RlIiwgbGFuZ3VhZ2UudHJpbSgpKSB9CiAgICAgICAgICAgIC5hZGRGb3JtRGF0YVBhcnQoImZpbGUiLCBhdWRpby5uYW1lLCBhdWRpby5hc1JlcXVlc3RCb2R5KG1pbWVUeXBlLnRvTWVkaWFUeXBlKCkpKQogICAgICAgICAgICAuYnVpbGQoKQogICAgICAgIHZhbCByZXF1ZXN0ID0gUHJvdmlkZXJFbmRwb2ludChwcm92aWRlcikuYXV0aG9yaXplZFJlcXVlc3QoRUxFVkVOTEFCU19UUkFOU0NSSVBUSU9OU19QQVRIKS5wb3N0KGJvZHkpLmJ1aWxkKCkKICAgICAgICByZXR1cm4gdGV4dE9mKGh0dHBDbGllbnRzLmN1cnJlbnQoKS5mZXRjaFRleHQocmVxdWVzdCkpCiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBkZWVwU2Vlayhwcm92aWRlcjogUHJvdmlkZXJQcm9maWxlLCBhdWRpbzogRmlsZSwgbWltZVR5cGU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIGJvZHkgPSBNdWx0aXBhcnRCb2R5LkJ1aWxkZXIoKQogICAgICAgICAgICAuc2V0VHlwZShNdWx0aXBhcnRCb2R5LkZPUk0pCiAgICAgICAgICAgIC5hZGRGb3JtRGF0YVBhcnQoImZpbGUiLCBhdWRpby5uYW1lLCBhdWRpby5hc1JlcXVlc3RCb2R5KG1pbWVUeXBlLnRvTWVkaWFUeXBlKCkpKQogICAgICAgICAgICAuYnVpbGQoKQogICAgICAgIHZhbCByZXF1ZXN0ID0gUHJvdmlkZXJFbmRwb2ludChwcm92aWRlcikuYXV0aG9yaXplZFJlcXVlc3QoREVFUFNFRUtfVFJBTlNDUklQVElPTlNfUEFUSCkucG9zdChib2R5KS5idWlsZCgpCiAgICAgICAgcmV0dXJuIHRleHRPZihodHRwQ2xpZW50cy5jdXJyZW50KCkuZmV0Y2hUZXh0KHJlcXVlc3QpKQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gZ2VtaW5pKHByb3ZpZGVyOiBQcm92aWRlclByb2ZpbGUsIG1vZGVsOiBTdHJpbmcsIGxhbmd1YWdlOiBTdHJpbmcsIGF1ZGlvOiBGaWxlLCBtaW1lVHlwZTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgZW5jb2RlZCA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7IEJhc2U2NC5nZXRFbmNvZGVyKCkuZW5jb2RlVG9TdHJpbmcoYXVkaW8ucmVhZEJ5dGVzKCkpIH0KICAgICAgICB2YWwgYm9keSA9IGJ1aWxkSnNvbk9iamVjdCB7CiAgICAgICAgICAgIHB1dEpzb25BcnJheSgiY29udGVudHMiKSB7CiAgICAgICAgICAgICAgICBhZGRKc29uT2JqZWN0IHsKICAgICAgICAgICAgICAgICAgICBwdXQoInJvbGUiLCAidXNlciIpCiAgICAgICAgICAgICAgICAgICAgcHV0SnNvbkFycmF5KCJwYXJ0cyIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgYWRkSnNvbk9iamVjdCB7IHB1dCgidGV4dCIsIHRyYW5zY3JpcHRpb25Qcm9tcHQobGFuZ3VhZ2UpKSB9CiAgICAgICAgICAgICAgICAgICAgICAgIGFkZEpzb25PYmplY3QgeyBwdXRKc29uT2JqZWN0KCJpbmxpbmVEYXRhIikgeyBwdXQoIm1pbWVUeXBlIiwgbWltZVR5cGUpOyBwdXQoImRhdGEiLCBlbmNvZGVkKSB9IH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdmFsIHJlcXVlc3QgPSBHZW1pbmlHZW5lcmF0ZS5yZXF1ZXN0KFByb3ZpZGVyRW5kcG9pbnQocHJvdmlkZXIpLCBtb2RlbCwgYm9keSkKICAgICAgICByZXR1cm4gR2VtaW5pR2VuZXJhdGUudGV4dChHZW1pbmlHZW5lcmF0ZS5wYXJ0cyhodHRwQ2xpZW50cy5jdXJyZW50KCkuZmV0Y2hUZXh0KHJlcXVlc3QpKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB0cmFuc2NyaXB0aW9uUHJvbXB0KGxhbmd1YWdlOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBoaW50ID0gbGFuZ3VhZ2UudHJpbSgpLnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9Py5sZXQgeyAiIFRoZSBzcGVlY2ggaXMgaW4gXCIkaXRcIi4iIH0ub3JFbXB0eSgpCiAgICAgICAgcmV0dXJuIEdFTUlOSV9QUk9NUFQgKyBoaW50CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdGV4dE9mKHJhdzogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgcGFyc2VkID0gcnVuQ2F0Y2hpbmcgeyBqc29uLnBhcnNlVG9Kc29uRWxlbWVudChyYXcpLmpzb25PYmplY3QgfS5nZXRPck51bGwoKQogICAgICAgICAgICA/OiB0aHJvdyBQcm92aWRlckV4Y2VwdGlvbi5NYWxmb3JtZWRSZXNwb25zZSgiVHJhbnNjcmlwdGlvbiBzZXJ2ZXIgcmV0dXJuZWQgbm9uLUpTT046ICR7cmF3LnRha2UoRVJST1JfUFJFVklFV19DSEFSUyl9IikKICAgICAgICByZXR1cm4gKHBhcnNlZFsidGV4dCJdIGFzPyBKc29uUHJpbWl0aXZlKT8uY29udGVudE9yTnVsbD8udHJpbSgpCiAgICAgICAgICAgID86IHRocm93IFByb3ZpZGVyRXhjZXB0aW9uLk1hbGZvcm1lZFJlc3BvbnNlKCJUcmFuc2NyaXB0aW9uIHJlc3BvbnNlIGhhcyBubyB0ZXh0IGZpZWxkIikKICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBUUkFOU0NSSVBUSU9OU19QQVRIID0gImF1ZGlvL3RyYW5zY3JpcHRpb25zIgogICAgICAgIGNvbnN0IHZhbCBFTEVWRU5MQUJTX1RSQU5TQ1JJUFRJT05TX1BBVEggPSAic3BlZWNoLXRvLXRleHQiCiAgICAgICAgY29uc3QgdmFsIERFRVBTRUVLX1RSQU5TQ1JJUFRJT05TX1BBVEggPSAidG9vbHMvYXNyIgogICAgICAgIGNvbnN0IHZhbCBFUlJPUl9QUkVWSUVXX0NIQVJTID0gMjAwCiAgICAgICAgY29uc3QgdmFsIEdFTUlOSV9QUk9NUFQgPSAiVHJhbnNjcmliZSB0aGUgc3BlZWNoIGluIHRoaXMgYXVkaW8gd29yZCBmb3Igd29yZC4gUmVwbHkgd2l0aCB0aGUgdHJhbnNjcmlwdCBvbmx5LCB3aXRob3V0IHF1b3RlcyBvciBjb21tZW50YXJ5LiAiICsKICAgICAgICAgICAgIklmIHRoZXJlIGlzIG5vIHNwZWVjaCwgcmVwbHkgd2l0aCBhbiBlbXB0eSBtZXNzYWdlLiIKICAgIH0KfQo=
+package dev.huecoder.md3agent.llm
+
+import dev.huecoder.md3agent.data.settings.ApiFormat
+import dev.huecoder.md3agent.data.settings.ProviderProfile
+import dev.huecoder.md3agent.llm.wire.GeminiGenerate
+import dev.huecoder.md3agent.net.HttpClientProvider
+import dev.huecoder.md3agent.net.fetchText
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.addJsonObject
+import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.contentOrNull
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.put
+import kotlinx.serialization.json.putJsonArray
+import kotlinx.serialization.json.putJsonObject
+import okhttp3.MediaType.Companion.toMediaType
+import okhttp3.MultipartBody
+import okhttp3.RequestBody.Companion.asRequestBody
+import java.io.File
+import java.util.Base64
+
+class TranscriptionClient(private val httpClients: HttpClientProvider) {
+    private val json = Json { ignoreUnknownKeys = true }
+
+    suspend fun transcribe(provider: ProviderProfile, model: String, language: String, audio: File, mimeType: String): String =
+        when (provider.format) {
+            ApiFormat.OPENAI, ApiFormat.OPENAI_RESPONSES -> openAi(provider, model, language, audio, mimeType)
+            ApiFormat.GEMINI -> gemini(provider, model, language, audio, mimeType)
+            ApiFormat.ELEVENLABS -> elevenLabs(provider, model, language, audio, mimeType)
+            ApiFormat.DEEPSEEK -> deepSeek(provider, audio, mimeType)
+            ApiFormat.ANTHROPIC -> throw ProviderException.InvalidConfiguration("Anthropic has no speech recognition API")
+        }
+
+    private suspend fun openAi(provider: ProviderProfile, model: String, language: String, audio: File, mimeType: String): String {
+        val body = MultipartBody.Builder()
+            .setType(MultipartBody.FORM)
+            .addFormDataPart("model", model)
+            .addFormDataPart("response_format", "json")
+            .apply { if (language.isNotBlank()) addFormDataPart("language", language.trim()) }
+            .addFormDataPart("file", audio.name, audio.asRequestBody(mimeType.toMediaType()))
+            .build()
+        val request = ProviderEndpoint(provider).authorizedRequest(TRANSCRIPTIONS_PATH).post(body).build()
+        return textOf(httpClients.current().fetchText(request))
+    }
+
+    private suspend fun elevenLabs(provider: ProviderProfile, model: String, language: String, audio: File, mimeType: String): String {
+        val body = MultipartBody.Builder()
+            .setType(MultipartBody.FORM)
+            .addFormDataPart("model_id", model)
+            .addFormDataPart("tag_audio_events", "false")
+            .addFormDataPart("timestamps_granularity", "none")
+            .apply { if (language.isNotBlank()) addFormDataPart("language_code", language.trim()) }
+            .addFormDataPart("file", audio.name, audio.asRequestBody(mimeType.toMediaType()))
+            .build()
+        val request = ProviderEndpoint(provider).authorizedRequest(ELEVENLABS_TRANSCRIPTIONS_PATH).post(body).build()
+        return textOf(httpClients.current().fetchText(request))
+    }
+
+    private suspend fun deepSeek(provider: ProviderProfile, audio: File, mimeType: String): String {
+        val body = MultipartBody.Builder()
+            .setType(MultipartBody.FORM)
+            .addFormDataPart("file", audio.name, audio.asRequestBody(mimeType.toMediaType()))
+            .build()
+        val request = ProviderEndpoint(provider).authorizedRequest(DEEPSEEK_TRANSCRIPTIONS_PATH).post(body).build()
+        return textOf(httpClients.current().fetchText(request))
+    }
+
+    private suspend fun gemini(provider: ProviderProfile, model: String, language: String, audio: File, mimeType: String): String {
+        val encoded = withContext(Dispatchers.IO) { Base64.getEncoder().encodeToString(audio.readBytes()) }
+        val body = buildJsonObject {
+            putJsonArray("contents") {
+                addJsonObject {
+                    put("role", "user")
+                    putJsonArray("parts") {
+                        addJsonObject { put("text", transcriptionPrompt(language)) }
+                        addJsonObject { putJsonObject("inlineData") { put("mimeType", mimeType); put("data", encoded) } }
+                    }
+                }
+            }
+        }
+        val request = GeminiGenerate.request(ProviderEndpoint(provider), model, body)
+        return GeminiGenerate.text(GeminiGenerate.parts(httpClients.current().fetchText(request)))
+    }
+
+    private fun transcriptionPrompt(language: String): String {
+        val hint = language.trim().takeIf { it.isNotEmpty() }?.let { " The speech is in \"$it\"." }.orEmpty()
+        return GEMINI_PROMPT + hint
+    }
+
+    private fun textOf(raw: String): String {
+        val parsed = runCatching { json.parseToJsonElement(raw).jsonObject }.getOrNull()
+            ?: throw ProviderException.MalformedResponse("Transcription server returned non-JSON: ${raw.take(ERROR_PREVIEW_CHARS)}")
+        return (parsed["text"] as? JsonPrimitive)?.contentOrNull?.trim()
+            ?: throw ProviderException.MalformedResponse("Transcription response has no text field")
+    }
+
+    private companion object {
+        const val TRANSCRIPTIONS_PATH = "audio/transcriptions"
+        const val ELEVENLABS_TRANSCRIPTIONS_PATH = "speech-to-text"
+        const val DEEPSEEK_TRANSCRIPTIONS_PATH = "tools/asr"
+        const val ERROR_PREVIEW_CHARS = 200
+        const val GEMINI_PROMPT = "Transcribe the speech in this audio word for word. Reply with the transcript only, without quotes or commentary. " +
+            "If there is no speech, reply with an empty message."
+    }
+}

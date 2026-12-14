@@ -1,1 +1,85 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgU3dpcGVQbGFubmVyVGVzdCB7CiAgICBwcml2YXRlIHZhbCB3aWR0aCA9IDEwMDAKICAgIHByaXZhdGUgdmFsIGhlaWdodCA9IDIwMDAKCiAgICBwcml2YXRlIGZ1biBwbGFuKHNwZWM6IFN3aXBlU3BlYykgPSBTd2lwZVBsYW5uZXIucGxhbihzcGVjLCB3aWR0aCwgaGVpZ2h0KQoKICAgIEBUZXN0CiAgICBmdW4gYHN3aXBpbmcgdXAgbW92ZXMgdGhlIGZpbmdlciBmcm9tIGJlbG93IHRoZSBjZW50ZXIgdG8gYWJvdmUgaXRgKCkgewogICAgICAgIHZhbCBwbGFuID0gcGxhbihTd2lwZVNwZWMoZGlyZWN0aW9uID0gU3dpcGVEaXJlY3Rpb24uVVApKQoKICAgICAgICBhc3NlcnRFcXVhbHMoNTAwLCBwbGFuLmZyb20ueCkKICAgICAgICBhc3NlcnRFcXVhbHMoNTAwLCBwbGFuLnRvLngpCiAgICAgICAgYXNzZXJ0VHJ1ZShwbGFuLmZyb20ueSA+IDEwMDAgJiYgcGxhbi50by55IDwgMTAwMCkKICAgICAgICBhc3NlcnRFcXVhbHMoMTYwMCwgcGxhbi5mcm9tLnkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDQwMCwgcGxhbi50by55KQogICAgICAgIGFzc2VydEVxdWFscyhTd2lwZVBsYW5uZXIuREVGQVVMVF9NUywgcGxhbi5kdXJhdGlvbk1zKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHN3aXBpbmcgbGVmdCBtb3ZlcyB0aGUgZmluZ2VyIGZyb20gdGhlIHJpZ2h0IHRvIHRoZSBsZWZ0YCgpIHsKICAgICAgICB2YWwgcGxhbiA9IHBsYW4oU3dpcGVTcGVjKGRpcmVjdGlvbiA9IFN3aXBlRGlyZWN0aW9uLkxFRlQpKQoKICAgICAgICBhc3NlcnRFcXVhbHMoODAwLCBwbGFuLmZyb20ueCkKICAgICAgICBhc3NlcnRFcXVhbHMoMjAwLCBwbGFuLnRvLngpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEwMDAsIHBsYW4uZnJvbS55KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgZGlhZ29uYWwgc3dpcGUgbW92ZXMgb24gYm90aCBheGVzYCgpIHsKICAgICAgICB2YWwgcGxhbiA9IHBsYW4oU3dpcGVTcGVjKGRpcmVjdGlvbiA9IFN3aXBlRGlyZWN0aW9uLlVQX1JJR0hUKSkKCiAgICAgICAgYXNzZXJ0VHJ1ZShwbGFuLnRvLnggPiBwbGFuLmZyb20ueCkKICAgICAgICBhc3NlcnRUcnVlKHBsYW4udG8ueSA8IHBsYW4uZnJvbS55KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGRpc3RhbmNlIHNjYWxlcyB0aGUgc3dpcGUgYW5kIHN0YXlzIG9mZiB0aGUgc2NyZWVuIGVkZ2VgKCkgewogICAgICAgIHZhbCBzaG9ydCA9IHBsYW4oU3dpcGVTcGVjKGRpcmVjdGlvbiA9IFN3aXBlRGlyZWN0aW9uLkRPV04sIGRpc3RhbmNlID0gMC4yZikpCiAgICAgICAgdmFsIGh1Z2UgPSBwbGFuKFN3aXBlU3BlYyhkaXJlY3Rpb24gPSBTd2lwZURpcmVjdGlvbi5ET1dOLCBkaXN0YW5jZSA9IDAuOTVmKSkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDQwMCwgc2hvcnQudG8ueSAtIHNob3J0LmZyb20ueSkKICAgICAgICBhc3NlcnRUcnVlKGh1Z2UuZnJvbS55ID49IFN3aXBlUGxhbm5lci5FREdFX01BUkdJTl9QWCkKICAgICAgICBhc3NlcnRUcnVlKGh1Z2UudG8ueSA8PSBoZWlnaHQgLSBTd2lwZVBsYW5uZXIuRURHRV9NQVJHSU5fUFgpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZXhwbGljaXQgcG9pbnRzIGFyZSBrZXB0IGJ1dCBwdWxsZWQgaW5zaWRlIHRoZSBzY3JlZW5gKCkgewogICAgICAgIHZhbCBwbGFuID0gcGxhbihTd2lwZVNwZWMoZnJvbSA9IFNjcmVlblBvaW50KDEwMCwgMTgwMCksIHRvID0gU2NyZWVuUG9pbnQoMjAwMCwgLTUwKSwgZHVyYXRpb25NcyA9IDcwMCkpCgogICAgICAgIGFzc2VydEVxdWFscyhTY3JlZW5Qb2ludCgxMDAsIDE4MDApLCBwbGFuLmZyb20pCiAgICAgICAgYXNzZXJ0RXF1YWxzKFNjcmVlblBvaW50KDk5OSwgMCksIHBsYW4udG8pCiAgICAgICAgYXNzZXJ0RXF1YWxzKDcwMEwsIHBsYW4uZHVyYXRpb25NcykKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIHN3aXBlIGluc2lkZSBhIGNvbnRhaW5lciBzdGF5cyBpbnNpZGUgaXRgKCkgewogICAgICAgIHZhbCBsaXN0ID0gU2NyZWVuQm94KDEwMCwgNDAwLCA5MDAsIDE2MDApCgogICAgICAgIHZhbCBwbGFuID0gU3dpcGVQbGFubmVyLmluc2lkZShsaXN0LCBTd2lwZURpcmVjdGlvbi5VUCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDUwMCwgcGxhbi5mcm9tLngpCiAgICAgICAgYXNzZXJ0VHJ1ZShwbGFuLmZyb20ueSBpbiA0MDAuLjE2MDAgJiYgcGxhbi50by55IGluIDQwMC4uMTYwMCkKICAgICAgICBhc3NlcnRUcnVlKHBsYW4uZnJvbS55ID4gcGxhbi50by55KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRoZSBmaW5nZXIgZGlyZWN0aW9uIGZvbGxvd3MgdGhlIGRvbWluYW50IGF4aXNgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhTd2lwZURpcmVjdGlvbi5VUCwgcGxhbihTd2lwZVNwZWMoZGlyZWN0aW9uID0gU3dpcGVEaXJlY3Rpb24uVVApKS5maW5nZXIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFN3aXBlRGlyZWN0aW9uLkRPV04sIHBsYW4oU3dpcGVTcGVjKGRpcmVjdGlvbiA9IFN3aXBlRGlyZWN0aW9uLkRPV04pKS5maW5nZXIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFN3aXBlRGlyZWN0aW9uLkxFRlQsIHBsYW4oU3dpcGVTcGVjKGRpcmVjdGlvbiA9IFN3aXBlRGlyZWN0aW9uLkxFRlQpKS5maW5nZXIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFN3aXBlRGlyZWN0aW9uLlJJR0hULCBwbGFuKFN3aXBlU3BlYyhmcm9tID0gU2NyZWVuUG9pbnQoMTAwLCA5MDApLCB0byA9IFNjcmVlblBvaW50KDgwMCwgNzAwKSkpLmZpbmdlcikKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIGZpbmdlciBtb3ZpbmcgdXAgcmV2ZWFscyB3aGF0IGlzIGZ1cnRoZXIgZG93bmAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKFN3aXBlRGlyZWN0aW9uLkRPV04ucmV2ZWFsZWQsIFN3aXBlRGlyZWN0aW9uLlVQLm9wcG9zaXRlLnJldmVhbGVkKQogICAgICAgIGFzc2VydEVxdWFscygid2hhdCBpcyBmdXJ0aGVyIGRvd24iLCBTd2lwZURpcmVjdGlvbi5VUC5vcHBvc2l0ZS5yZXZlYWxlZCkKICAgIH0KfQo=
+package dev.huecoder.md3agent.system.control
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class SwipePlannerTest {
+    private val width = 1000
+    private val height = 2000
+
+    private fun plan(spec: SwipeSpec) = SwipePlanner.plan(spec, width, height)
+
+    @Test
+    fun `swiping up moves the finger from below the center to above it`() {
+        val plan = plan(SwipeSpec(direction = SwipeDirection.UP))
+
+        assertEquals(500, plan.from.x)
+        assertEquals(500, plan.to.x)
+        assertTrue(plan.from.y > 1000 && plan.to.y < 1000)
+        assertEquals(1600, plan.from.y)
+        assertEquals(400, plan.to.y)
+        assertEquals(SwipePlanner.DEFAULT_MS, plan.durationMs)
+    }
+
+    @Test
+    fun `swiping left moves the finger from the right to the left`() {
+        val plan = plan(SwipeSpec(direction = SwipeDirection.LEFT))
+
+        assertEquals(800, plan.from.x)
+        assertEquals(200, plan.to.x)
+        assertEquals(1000, plan.from.y)
+    }
+
+    @Test
+    fun `a diagonal swipe moves on both axes`() {
+        val plan = plan(SwipeSpec(direction = SwipeDirection.UP_RIGHT))
+
+        assertTrue(plan.to.x > plan.from.x)
+        assertTrue(plan.to.y < plan.from.y)
+    }
+
+    @Test
+    fun `distance scales the swipe and stays off the screen edge`() {
+        val short = plan(SwipeSpec(direction = SwipeDirection.DOWN, distance = 0.2f))
+        val huge = plan(SwipeSpec(direction = SwipeDirection.DOWN, distance = 0.95f))
+
+        assertEquals(400, short.to.y - short.from.y)
+        assertTrue(huge.from.y >= SwipePlanner.EDGE_MARGIN_PX)
+        assertTrue(huge.to.y <= height - SwipePlanner.EDGE_MARGIN_PX)
+    }
+
+    @Test
+    fun `explicit points are kept but pulled inside the screen`() {
+        val plan = plan(SwipeSpec(from = ScreenPoint(100, 1800), to = ScreenPoint(2000, -50), durationMs = 700))
+
+        assertEquals(ScreenPoint(100, 1800), plan.from)
+        assertEquals(ScreenPoint(999, 0), plan.to)
+        assertEquals(700L, plan.durationMs)
+    }
+
+    @Test
+    fun `a swipe inside a container stays inside it`() {
+        val list = ScreenBox(100, 400, 900, 1600)
+
+        val plan = SwipePlanner.inside(list, SwipeDirection.UP)
+
+        assertEquals(500, plan.from.x)
+        assertTrue(plan.from.y in 400..1600 && plan.to.y in 400..1600)
+        assertTrue(plan.from.y > plan.to.y)
+    }
+
+    @Test
+    fun `the finger direction follows the dominant axis`() {
+        assertEquals(SwipeDirection.UP, plan(SwipeSpec(direction = SwipeDirection.UP)).finger)
+        assertEquals(SwipeDirection.DOWN, plan(SwipeSpec(direction = SwipeDirection.DOWN)).finger)
+        assertEquals(SwipeDirection.LEFT, plan(SwipeSpec(direction = SwipeDirection.LEFT)).finger)
+        assertEquals(SwipeDirection.RIGHT, plan(SwipeSpec(from = ScreenPoint(100, 900), to = ScreenPoint(800, 700))).finger)
+    }
+
+    @Test
+    fun `a finger moving up reveals what is further down`() {
+        assertEquals(SwipeDirection.DOWN.revealed, SwipeDirection.UP.opposite.revealed)
+        assertEquals("what is further down", SwipeDirection.UP.opposite.revealed)
+    }
+}

@@ -1,1 +1,59 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wKCmRhdGEgY2xhc3MgRWxlbWVudFNlbGVjdG9yKAogICAgdmFsIHRleHQ6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIGlkOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCByb2xlOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBleGFjdDogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIGluZGV4OiBJbnQ/ID0gbnVsbCwKKSB7CiAgICB2YWwgaXNCbGFuazogQm9vbGVhbiBnZXQoKSA9IHRleHQgPT0gbnVsbCAmJiBpZCA9PSBudWxsICYmIHJvbGUgPT0gbnVsbAoKICAgIGZ1biBkZXNjcmliZSgpOiBTdHJpbmcgPSBsaXN0T2ZOb3ROdWxsKAogICAgICAgIHRleHQ/LmxldCB7ICJ0ZXh0IFwiJGl0XCIiIH0sCiAgICAgICAgaWQ/LmxldCB7ICJpZCAkaXQiIH0sCiAgICAgICAgcm9sZT8ubGV0IHsgInJvbGUgJGl0IiB9LAogICAgICAgIGluZGV4Py5sZXQgeyAiIyRpdCIgfSwKICAgICkuam9pblRvU3RyaW5nKCIgIikKfQoKc2VhbGVkIGludGVyZmFjZSBQaWNrIHsKICAgIGRhdGEgY2xhc3MgRm91bmQodmFsIGVsZW1lbnQ6IFNjcmVlbkVsZW1lbnQpIDogUGljawogICAgZGF0YSBjbGFzcyBBbWJpZ3VvdXModmFsIGNhbmRpZGF0ZXM6IExpc3Q8U2NyZWVuRWxlbWVudD4pIDogUGljawogICAgZGF0YSBjbGFzcyBNaXNzaW5nKHZhbCBtYXRjaGVzOiBJbnQpIDogUGljawp9CgpvYmplY3QgRWxlbWVudFBpY2tlciB7CiAgICBjb25zdCB2YWwgTUFYX0NBTkRJREFURVMgPSA4CgogICAgZnVuIG1hdGNoZXMoc2VsZWN0b3I6IEVsZW1lbnRTZWxlY3RvciwgZWxlbWVudDogU2NyZWVuRWxlbWVudCk6IEJvb2xlYW4gewogICAgICAgIHNlbGVjdG9yLnRleHQ/LmxldCB7IHdhbnRlZCAtPgogICAgICAgICAgICB2YWwgbWF0Y2hlZCA9IGlmIChzZWxlY3Rvci5leGFjdCkgZWxlbWVudC5sYWJlbFBhcnRzLmFueSB7IGl0LmVxdWFscyh3YW50ZWQsIGlnbm9yZUNhc2UgPSB0cnVlKSB9IGVsc2UgZWxlbWVudC5sYWJlbC5jb250YWlucyh3YW50ZWQsIGlnbm9yZUNhc2UgPSB0cnVlKQogICAgICAgICAgICBpZiAoIW1hdGNoZWQpIHJldHVybiBmYWxzZQogICAgICAgIH0KICAgICAgICBzZWxlY3Rvci5pZD8ubGV0IHsgd2FudGVkIC0+CiAgICAgICAgICAgIHZhbCBzaG9ydElkID0gd2FudGVkLnN1YnN0cmluZ0FmdGVyKCI6aWQvIikKICAgICAgICAgICAgaWYgKGVsZW1lbnQudmlld0lkPy5lcXVhbHMoc2hvcnRJZCwgaWdub3JlQ2FzZSA9IHRydWUpICE9IHRydWUpIHJldHVybiBmYWxzZQogICAgICAgIH0KICAgICAgICBzZWxlY3Rvci5yb2xlPy5sZXQgeyB3YW50ZWQgLT4gaWYgKCFlbGVtZW50LnJvbGUuZXF1YWxzKHdhbnRlZCwgaWdub3JlQ2FzZSA9IHRydWUpKSByZXR1cm4gZmFsc2UgfQogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgZnVuIGZpbHRlcihzZWxlY3RvcjogRWxlbWVudFNlbGVjdG9yLCBlbGVtZW50czogTGlzdDxTY3JlZW5FbGVtZW50Pik6IExpc3Q8U2NyZWVuRWxlbWVudD4gPQogICAgICAgIGlmIChzZWxlY3Rvci5pc0JsYW5rKSBlbGVtZW50cyBlbHNlIGVsZW1lbnRzLmZpbHRlciB7IG1hdGNoZXMoc2VsZWN0b3IsIGl0KSB9CgogICAgZnVuIHBpY2soc2VsZWN0b3I6IEVsZW1lbnRTZWxlY3RvciwgZWxlbWVudHM6IExpc3Q8U2NyZWVuRWxlbWVudD4pOiBQaWNrIHsKICAgICAgICB2YWwgbWF0Y2hpbmcgPSBmaWx0ZXIoc2VsZWN0b3IsIGVsZW1lbnRzKQogICAgICAgIHNlbGVjdG9yLmluZGV4Py5sZXQgeyBpbmRleCAtPiByZXR1cm4gbWF0Y2hpbmcuZ2V0T3JOdWxsKGluZGV4IC0gMSk/LmxldChQaWNrOjpGb3VuZCkgPzogUGljay5NaXNzaW5nKG1hdGNoaW5nLnNpemUpIH0KICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgIG1hdGNoaW5nLmlzRW1wdHkoKSAtPiBQaWNrLk1pc3NpbmcoMCkKICAgICAgICAgICAgbWF0Y2hpbmcuc2l6ZSA9PSAxIC0+IFBpY2suRm91bmQobWF0Y2hpbmcuc2luZ2xlKCkpCiAgICAgICAgICAgIGVsc2UgLT4gZXhhY3RseU9uZShzZWxlY3RvciwgbWF0Y2hpbmcpPy5sZXQoUGljazo6Rm91bmQpID86IFBpY2suQW1iaWd1b3VzKG1hdGNoaW5nLnRha2UoTUFYX0NBTkRJREFURVMpKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBleGFjdGx5T25lKHNlbGVjdG9yOiBFbGVtZW50U2VsZWN0b3IsIG1hdGNoaW5nOiBMaXN0PFNjcmVlbkVsZW1lbnQ+KTogU2NyZWVuRWxlbWVudD8gewogICAgICAgIHZhbCB3YW50ZWQgPSBzZWxlY3Rvci50ZXh0ID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIG1hdGNoaW5nLmZpbHRlciB7IGVsZW1lbnQgLT4gZWxlbWVudC5sYWJlbFBhcnRzLmFueSB7IGl0LmVxdWFscyh3YW50ZWQsIGlnbm9yZUNhc2UgPSB0cnVlKSB9IH0uc2luZ2xlT3JOdWxsKCkKICAgIH0KfQo=
+package dev.huecoder.md3agent.system.control
+
+data class ElementSelector(
+    val text: String? = null,
+    val id: String? = null,
+    val role: String? = null,
+    val exact: Boolean = false,
+    val index: Int? = null,
+) {
+    val isBlank: Boolean get() = text == null && id == null && role == null
+
+    fun describe(): String = listOfNotNull(
+        text?.let { "text \"$it\"" },
+        id?.let { "id $it" },
+        role?.let { "role $it" },
+        index?.let { "#$it" },
+    ).joinToString(" ")
+}
+
+sealed interface Pick {
+    data class Found(val element: ScreenElement) : Pick
+    data class Ambiguous(val candidates: List<ScreenElement>) : Pick
+    data class Missing(val matches: Int) : Pick
+}
+
+object ElementPicker {
+    const val MAX_CANDIDATES = 8
+
+    fun matches(selector: ElementSelector, element: ScreenElement): Boolean {
+        selector.text?.let { wanted ->
+            val matched = if (selector.exact) element.labelParts.any { it.equals(wanted, ignoreCase = true) } else element.label.contains(wanted, ignoreCase = true)
+            if (!matched) return false
+        }
+        selector.id?.let { wanted ->
+            val shortId = wanted.substringAfter(":id/")
+            if (element.viewId?.equals(shortId, ignoreCase = true) != true) return false
+        }
+        selector.role?.let { wanted -> if (!element.role.equals(wanted, ignoreCase = true)) return false }
+        return true
+    }
+
+    fun filter(selector: ElementSelector, elements: List<ScreenElement>): List<ScreenElement> =
+        if (selector.isBlank) elements else elements.filter { matches(selector, it) }
+
+    fun pick(selector: ElementSelector, elements: List<ScreenElement>): Pick {
+        val matching = filter(selector, elements)
+        selector.index?.let { index -> return matching.getOrNull(index - 1)?.let(Pick::Found) ?: Pick.Missing(matching.size) }
+        return when {
+            matching.isEmpty() -> Pick.Missing(0)
+            matching.size == 1 -> Pick.Found(matching.single())
+            else -> exactlyOne(selector, matching)?.let(Pick::Found) ?: Pick.Ambiguous(matching.take(MAX_CANDIDATES))
+        }
+    }
+
+    private fun exactlyOne(selector: ElementSelector, matching: List<ScreenElement>): ScreenElement? {
+        val wanted = selector.text ?: return null
+        return matching.filter { element -> element.labelParts.any { it.equals(wanted, ignoreCase = true) } }.singleOrNull()
+    }
+}

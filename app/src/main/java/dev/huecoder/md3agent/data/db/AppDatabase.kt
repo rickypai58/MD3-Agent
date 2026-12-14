@@ -1,1 +1,32 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5kYgoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkeC5yb29tLkF1dG9NaWdyYXRpb24KaW1wb3J0IGFuZHJvaWR4LnJvb20uRGF0YWJhc2UKaW1wb3J0IGFuZHJvaWR4LnJvb20uUm9vbQppbXBvcnQgYW5kcm9pZHgucm9vbS5Sb29tRGF0YWJhc2UKCkBEYXRhYmFzZSgKICAgIGVudGl0aWVzID0gW0NoYXRFbnRpdHk6OmNsYXNzLCBNZXNzYWdlRW50aXR5OjpjbGFzcywgRm9sZGVyRW50aXR5OjpjbGFzcywgTWVtb3J5RW50aXR5OjpjbGFzcywgUmVtaW5kZXJFbnRpdHk6OmNsYXNzLCBSZXZpc2lvbkVudGl0eTo6Y2xhc3NdLAogICAgdmVyc2lvbiA9IDEyLAogICAgZXhwb3J0U2NoZW1hID0gdHJ1ZSwKICAgIGF1dG9NaWdyYXRpb25zID0gW0F1dG9NaWdyYXRpb24oZnJvbSA9IDEsIHRvID0gMiksIEF1dG9NaWdyYXRpb24oZnJvbSA9IDIsIHRvID0gMyksIEF1dG9NaWdyYXRpb24oZnJvbSA9IDMsIHRvID0gNCksIEF1dG9NaWdyYXRpb24oZnJvbSA9IDQsIHRvID0gNSksIEF1dG9NaWdyYXRpb24oZnJvbSA9IDUsIHRvID0gNiksIEF1dG9NaWdyYXRpb24oZnJvbSA9IDYsIHRvID0gNyksIEF1dG9NaWdyYXRpb24oZnJvbSA9IDcsIHRvID0gOCksIEF1dG9NaWdyYXRpb24oZnJvbSA9IDgsIHRvID0gOSksIEF1dG9NaWdyYXRpb24oZnJvbSA9IDksIHRvID0gMTAsIHNwZWMgPSBNZXNzYWdlVGhyZWFkTWlncmF0aW9uOjpjbGFzcyksIEF1dG9NaWdyYXRpb24oZnJvbSA9IDEwLCB0byA9IDExKSwgQXV0b01pZ3JhdGlvbihmcm9tID0gMTEsIHRvID0gMTIpXSwKKQphYnN0cmFjdCBjbGFzcyBBcHBEYXRhYmFzZSA6IFJvb21EYXRhYmFzZSgpIHsKICAgIGFic3RyYWN0IGZ1biBjaGF0RGFvKCk6IENoYXREYW8KICAgIGFic3RyYWN0IGZ1biBtZXNzYWdlRGFvKCk6IE1lc3NhZ2VEYW8KICAgIGFic3RyYWN0IGZ1biBtZW1vcnlEYW8oKTogTWVtb3J5RGFvCiAgICBhYnN0cmFjdCBmdW4gZm9sZGVyRGFvKCk6IEZvbGRlckRhbwogICAgYWJzdHJhY3QgZnVuIHJlbWluZGVyRGFvKCk6IFJlbWluZGVyRGFvCiAgICBhYnN0cmFjdCBmdW4gcmV2aXNpb25EYW8oKTogUmV2aXNpb25EYW8KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBGSUxFX05BTUUgPSAiYXNzaXN0YW50LmRiIgoKICAgICAgICBmdW4gYnVpbGQoY29udGV4dDogQ29udGV4dCk6IEFwcERhdGFiYXNlID0KICAgICAgICAgICAgUm9vbS5kYXRhYmFzZUJ1aWxkZXIoY29udGV4dCwgQXBwRGF0YWJhc2U6OmNsYXNzLmphdmEsIEZJTEVfTkFNRSkuYnVpbGQoKQoKICAgICAgICBmdW4gYnVpbGRJbk1lbW9yeShjb250ZXh0OiBDb250ZXh0KTogQXBwRGF0YWJhc2UgPQogICAgICAgICAgICBSb29tLmluTWVtb3J5RGF0YWJhc2VCdWlsZGVyKGNvbnRleHQsIEFwcERhdGFiYXNlOjpjbGFzcy5qYXZhKS5idWlsZCgpCiAgICB9Cn0K
+package dev.huecoder.md3agent.data.db
+
+import android.content.Context
+import androidx.room.AutoMigration
+import androidx.room.Database
+import androidx.room.Room
+import androidx.room.RoomDatabase
+
+@Database(
+    entities = [ChatEntity::class, MessageEntity::class, FolderEntity::class, MemoryEntity::class, ReminderEntity::class, RevisionEntity::class],
+    version = 12,
+    exportSchema = true,
+    autoMigrations = [AutoMigration(from = 1, to = 2), AutoMigration(from = 2, to = 3), AutoMigration(from = 3, to = 4), AutoMigration(from = 4, to = 5), AutoMigration(from = 5, to = 6), AutoMigration(from = 6, to = 7), AutoMigration(from = 7, to = 8), AutoMigration(from = 8, to = 9), AutoMigration(from = 9, to = 10, spec = MessageThreadMigration::class), AutoMigration(from = 10, to = 11), AutoMigration(from = 11, to = 12)],
+)
+abstract class AppDatabase : RoomDatabase() {
+    abstract fun chatDao(): ChatDao
+    abstract fun messageDao(): MessageDao
+    abstract fun memoryDao(): MemoryDao
+    abstract fun folderDao(): FolderDao
+    abstract fun reminderDao(): ReminderDao
+    abstract fun revisionDao(): RevisionDao
+
+    companion object {
+        private const val FILE_NAME = "assistant.db"
+
+        fun build(context: Context): AppDatabase =
+            Room.databaseBuilder(context, AppDatabase::class.java, FILE_NAME).build()
+
+        fun buildInMemory(context: Context): AppDatabase =
+            Room.inMemoryDatabaseBuilder(context, AppDatabase::class.java).build()
+    }
+}

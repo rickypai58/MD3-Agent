@@ -1,1 +1,57 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuYXNzaXN0YW50CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmdlc3R1cmVzLkRyYWdnYWJsZUFuY2hvcnMKaW1wb3J0IGtvdGxpbi5tYXRoLm1heAppbXBvcnQga290bGluLm1hdGgubWluCgplbnVtIGNsYXNzIFNoZWV0VmFsdWUgeyBIaWRkZW4sIENvbXBhY3QsIEhhbGYsIEZ1bGwgfQoKaW50ZXJuYWwgY2xhc3MgU2hlZXRHZW9tZXRyeSgKICAgIHZhbCB3aW5kb3dIZWlnaHQ6IEZsb2F0LAogICAgcHJpdmF0ZSB2YWwgaGFsZkhlaWdodDogRmxvYXQsCiAgICBwcml2YXRlIHZhbCBjb21wYWN0SGVpZ2h0OiBGbG9hdD8sCikgewogICAgdmFsIGhhbGZPZmZzZXQ6IEZsb2F0ID0gd2luZG93SGVpZ2h0IC0gaGFsZkhlaWdodAogICAgdmFsIGNvbXBhY3RPZmZzZXQ6IEZsb2F0PyA9IGNvbXBhY3RIZWlnaHQ/LmxldCB7IG1heCh3aW5kb3dIZWlnaHQgLSBtaW4oaXQsIGhhbGZIZWlnaHQpLCBoYWxmT2Zmc2V0ICsgTUlOX0FOQ0hPUl9HQVApIH0KCiAgICBmdW4gYW5jaG9ycygpOiBEcmFnZ2FibGVBbmNob3JzPFNoZWV0VmFsdWU+ID0gRHJhZ2dhYmxlQW5jaG9ycyB7CiAgICAgICAgU2hlZXRWYWx1ZS5GdWxsIGF0IDBmCiAgICAgICAgU2hlZXRWYWx1ZS5IYWxmIGF0IGhhbGZPZmZzZXQKICAgICAgICBjb21wYWN0T2Zmc2V0Py5sZXQgeyBTaGVldFZhbHVlLkNvbXBhY3QgYXQgaXQgfQogICAgICAgIFNoZWV0VmFsdWUuSGlkZGVuIGF0IHdpbmRvd0hlaWdodAogICAgfQoKICAgIGZ1biB0b3Aob2Zmc2V0OiBGbG9hdCwga2V5Ym9hcmQ6IEZsb2F0KTogRmxvYXQgewogICAgICAgIHZhbCBhdmFpbGFibGUgPSB3aW5kb3dIZWlnaHQgLSBrZXlib2FyZAogICAgICAgIHZhbCBoYWxmID0gaGFsZlRvcChhdmFpbGFibGUpCiAgICAgICAgdmFsIHBvc2l0aW9uID0gb2Zmc2V0LmNvZXJjZUluKDBmLCB3aW5kb3dIZWlnaHQpCiAgICAgICAgdmFsIGNvbXBhY3QgPSBjb21wYWN0T2Zmc2V0CiAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICBwb3NpdGlvbiA8PSBoYWxmT2Zmc2V0IC0+IGludGVycG9sYXRlKHBvc2l0aW9uLCAwZiwgaGFsZk9mZnNldCwgMGYsIGhhbGYpCiAgICAgICAgICAgIGNvbXBhY3QgPT0gbnVsbCAtPiBpbnRlcnBvbGF0ZShwb3NpdGlvbiwgaGFsZk9mZnNldCwgd2luZG93SGVpZ2h0LCBoYWxmLCB3aW5kb3dIZWlnaHQpCiAgICAgICAgICAgIHBvc2l0aW9uIDw9IGNvbXBhY3QgLT4gaW50ZXJwb2xhdGUocG9zaXRpb24sIGhhbGZPZmZzZXQsIGNvbXBhY3QsIGhhbGYsIGNvbXBhY3RUb3AoYXZhaWxhYmxlLCBoYWxmKSkKICAgICAgICAgICAgZWxzZSAtPiBpbnRlcnBvbGF0ZShwb3NpdGlvbiwgY29tcGFjdCwgd2luZG93SGVpZ2h0LCBjb21wYWN0VG9wKGF2YWlsYWJsZSwgaGFsZiksIHdpbmRvd0hlaWdodCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGNocm9tZShvZmZzZXQ6IEZsb2F0KTogRmxvYXQgewogICAgICAgIHZhbCBjb21wYWN0ID0gY29tcGFjdE9mZnNldCA/OiByZXR1cm4gMWYKICAgICAgICByZXR1cm4gKChjb21wYWN0IC0gb2Zmc2V0KSAvIChjb21wYWN0IC0gaGFsZk9mZnNldCkpLmNvZXJjZUluKDBmLCAxZikKICAgIH0KCiAgICBmdW4gb3Blbm5lc3Mob2Zmc2V0OiBGbG9hdCk6IEZsb2F0ID0gKDFmIC0gb2Zmc2V0IC8gd2luZG93SGVpZ2h0KS5jb2VyY2VJbigwZiwgMWYpCgogICAgcHJpdmF0ZSBmdW4gaGFsZlRvcChhdmFpbGFibGU6IEZsb2F0KTogRmxvYXQgPSBhdmFpbGFibGUgLSBtaW4oaGFsZkhlaWdodCwgYXZhaWxhYmxlICogTUFYX0hBTEZfT0ZfQVZBSUxBQkxFKQoKICAgIHByaXZhdGUgZnVuIGNvbXBhY3RUb3AoYXZhaWxhYmxlOiBGbG9hdCwgaGFsZjogRmxvYXQpOiBGbG9hdCA9CiAgICAgICAgbWF4KGF2YWlsYWJsZSAtIG1pbihjb21wYWN0SGVpZ2h0ID86IDBmLCBhdmFpbGFibGUpLCBoYWxmKQoKICAgIHByaXZhdGUgZnVuIGludGVycG9sYXRlKHg6IEZsb2F0LCB4MDogRmxvYXQsIHgxOiBGbG9hdCwgeTA6IEZsb2F0LCB5MTogRmxvYXQpOiBGbG9hdCA9CiAgICAgICAgaWYgKHgxIDw9IHgwKSB5MSBlbHNlIHkwICsgKHkxIC0geTApICogKHggLSB4MCkgLyAoeDEgLSB4MCkKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgSEFMRl9IRUlHSFRfRlJBQ1RJT04gPSAwLjQ1ZgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9IQUxGX09GX0FWQUlMQUJMRSA9IDAuN2YKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNSU5fQU5DSE9SX0dBUCA9IDFmCiAgICB9Cn0K
+package dev.huecoder.md3agent.assistant
+
+import androidx.compose.foundation.gestures.DraggableAnchors
+import kotlin.math.max
+import kotlin.math.min
+
+enum class SheetValue { Hidden, Compact, Half, Full }
+
+internal class SheetGeometry(
+    val windowHeight: Float,
+    private val halfHeight: Float,
+    private val compactHeight: Float?,
+) {
+    val halfOffset: Float = windowHeight - halfHeight
+    val compactOffset: Float? = compactHeight?.let { max(windowHeight - min(it, halfHeight), halfOffset + MIN_ANCHOR_GAP) }
+
+    fun anchors(): DraggableAnchors<SheetValue> = DraggableAnchors {
+        SheetValue.Full at 0f
+        SheetValue.Half at halfOffset
+        compactOffset?.let { SheetValue.Compact at it }
+        SheetValue.Hidden at windowHeight
+    }
+
+    fun top(offset: Float, keyboard: Float): Float {
+        val available = windowHeight - keyboard
+        val half = halfTop(available)
+        val position = offset.coerceIn(0f, windowHeight)
+        val compact = compactOffset
+        return when {
+            position <= halfOffset -> interpolate(position, 0f, halfOffset, 0f, half)
+            compact == null -> interpolate(position, halfOffset, windowHeight, half, windowHeight)
+            position <= compact -> interpolate(position, halfOffset, compact, half, compactTop(available, half))
+            else -> interpolate(position, compact, windowHeight, compactTop(available, half), windowHeight)
+        }
+    }
+
+    fun chrome(offset: Float): Float {
+        val compact = compactOffset ?: return 1f
+        return ((compact - offset) / (compact - halfOffset)).coerceIn(0f, 1f)
+    }
+
+    fun openness(offset: Float): Float = (1f - offset / windowHeight).coerceIn(0f, 1f)
+
+    private fun halfTop(available: Float): Float = available - min(halfHeight, available * MAX_HALF_OF_AVAILABLE)
+
+    private fun compactTop(available: Float, half: Float): Float =
+        max(available - min(compactHeight ?: 0f, available), half)
+
+    private fun interpolate(x: Float, x0: Float, x1: Float, y0: Float, y1: Float): Float =
+        if (x1 <= x0) y1 else y0 + (y1 - y0) * (x - x0) / (x1 - x0)
+
+    companion object {
+        const val HALF_HEIGHT_FRACTION = 0.45f
+        private const val MAX_HALF_OF_AVAILABLE = 0.7f
+        private const val MIN_ANCHOR_GAP = 1f
+    }
+}

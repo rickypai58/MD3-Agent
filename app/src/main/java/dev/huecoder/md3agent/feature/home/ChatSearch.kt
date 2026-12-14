@@ -1,1 +1,178 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5ob21lCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5kcmF3LmNsaXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUGFkZGluZ1ZhbHVlcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaW1lUGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF6eS5MYXp5Q29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF6eS5pdGVtcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnRleHQuaW5wdXQuY2xlYXJUZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udGV4dC5pbnB1dC5yZW1lbWJlclRleHRGaWVsZFN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udGV4dC5pbnB1dC5zZXRUZXh0QW5kUGxhY2VDdXJzb3JBdEVuZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuRXhwYW5kZWRGdWxsU2NyZWVuU2VhcmNoQmFyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5MaXN0SXRlbQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTGlzdEl0ZW1EZWZhdWx0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU2VhcmNoQmFyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5TZWFyY2hCYXJEZWZhdWx0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU2VhcmNoQmFyU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlNlYXJjaEJhclZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5yZW1lbWJlclNlYXJjaEJhclN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkxhdW5jaGVkRWZmZWN0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlckNvcm91dGluZVNjb3BlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc25hcHNob3RGbG93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsQ29uZmlndXJhdGlvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5Bbm5vdGF0ZWRTdHJpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5TcGFuU3R5bGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5idWlsZEFubm90YXRlZFN0cmluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmZvbnQuRm9udFdlaWdodAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LnN0eWxlLlRleHRPdmVyZmxvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuY29tcG9zZS5jb2xsZWN0QXNTdGF0ZVdpdGhMaWZlY3ljbGUKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMuTWF0ZXJpYWxTeW1ib2xzCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuQXJyb3dfYmFjawppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkNsb3NlCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuSGlzdG9yeQppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLk5vcnRoX3dlc3QKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5TZWFyY2gKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5SCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5DaGF0QmFkZ2UKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLlNlY3Rpb25IZWFkZXIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLmFwcFZpZXdNb2RlbAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAoKQENvbXBvc2FibGUKZnVuIENoYXRTZWFyY2gob25PcGVuQ2hhdDogKFN0cmluZykgLT4gVW5pdCwgb25PcGVuTWVzc2FnZTogKGNoYXRJZDogU3RyaW5nLCBtZXNzYWdlSWQ6IFN0cmluZykgLT4gVW5pdCwgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIpIHsKICAgIHZhbCB2aWV3TW9kZWwgPSBhcHBWaWV3TW9kZWwoa2V5ID0gImNoYXQtc2VhcmNoIikgeyBDaGF0U2VhcmNoVmlld01vZGVsKGl0LmNoYXRzLCBpdC5zZWFyY2hIaXN0b3J5KSB9CiAgICB2YWwgcmVzdWx0cyBieSB2aWV3TW9kZWwucmVzdWx0cy5jb2xsZWN0QXNTdGF0ZVdpdGhMaWZlY3ljbGUoKQogICAgdmFsIHJlY2VudCBieSB2aWV3TW9kZWwucmVjZW50LmNvbGxlY3RBc1N0YXRlV2l0aExpZmVjeWNsZSgpCiAgICB2YWwgdGV4dCA9IHJlbWVtYmVyVGV4dEZpZWxkU3RhdGUoKQogICAgdmFsIGJhciA9IHJlbWVtYmVyU2VhcmNoQmFyU3RhdGUoKQogICAgdmFsIHNjb3BlID0gcmVtZW1iZXJDb3JvdXRpbmVTY29wZSgpCgogICAgTGF1bmNoZWRFZmZlY3QodGV4dCkgeyBzbmFwc2hvdEZsb3cgeyB0ZXh0LnRleHQudG9TdHJpbmcoKSB9LmNvbGxlY3Qodmlld01vZGVsOjpzZXRRdWVyeSkgfQogICAgdmFsIGNsb3NlOiAoKSAtPiBVbml0ID0gewogICAgICAgIHNjb3BlLmxhdW5jaCB7IGJhci5hbmltYXRlVG9Db2xsYXBzZWQoKSB9CiAgICAgICAgdGV4dC5jbGVhclRleHQoKQogICAgfQogICAgdmFsIG9wZW4gPSB7IGFjdGlvbjogKCkgLT4gVW5pdCAtPgogICAgICAgIHZpZXdNb2RlbC5yZW1lbWJlcih0ZXh0LnRleHQudG9TdHJpbmcoKSkKICAgICAgICBjbG9zZSgpCiAgICAgICAgYWN0aW9uKCkKICAgIH0KICAgIHZhbCBpbnB1dEZpZWxkID0gQENvbXBvc2FibGUgewogICAgICAgIFNlYXJjaEJhckRlZmF1bHRzLklucHV0RmllbGQoCiAgICAgICAgICAgIHRleHRGaWVsZFN0YXRlID0gdGV4dCwKICAgICAgICAgICAgc2VhcmNoQmFyU3RhdGUgPSBiYXIsCiAgICAgICAgICAgIG9uU2VhcmNoID0gdmlld01vZGVsOjpyZW1lbWJlciwKICAgICAgICAgICAgcGxhY2Vob2xkZXIgPSB7IFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuaG9tZV9zZWFyY2hfaGludCkpIH0sCiAgICAgICAgICAgIGxlYWRpbmdJY29uID0geyBTZWFyY2hMZWFkaW5nSWNvbihiYXIsIG9uQmFjayA9IGNsb3NlKSB9LAogICAgICAgICAgICB0cmFpbGluZ0ljb24gPSBpZiAodGV4dC50ZXh0LmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIEljb25CdXR0b24ob25DbGljayA9IHsgdGV4dC5jbGVhclRleHQoKSB9KSB7CiAgICAgICAgICAgICAgICAgICAgICAgIEljb24oTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuQ2xvc2UsIGNvbnRlbnREZXNjcmlwdGlvbiA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmhvbWVfc2VhcmNoX2NsZWFyKSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBudWxsCiAgICAgICAgICAgIH0sCiAgICAgICAgKQogICAgfQoKICAgIFNlYXJjaEJhcihzdGF0ZSA9IGJhciwgaW5wdXRGaWVsZCA9IGlucHV0RmllbGQsIG1vZGlmaWVyID0gbW9kaWZpZXIuZmlsbE1heFdpZHRoKCkpCiAgICBFeHBhbmRlZEZ1bGxTY3JlZW5TZWFyY2hCYXIoc3RhdGUgPSBiYXIsIGlucHV0RmllbGQgPSBpbnB1dEZpZWxkKSB7CiAgICAgICAgd2hlbiB7CiAgICAgICAgICAgIHRleHQudGV4dC5pc0JsYW5rKCkgLT4gUmVjZW50U2VhcmNoZXMocmVjZW50LCBvblBpY2sgPSB7IHRleHQuc2V0VGV4dEFuZFBsYWNlQ3Vyc29yQXRFbmQoaXQpIH0sIG9uRm9yZ2V0ID0gdmlld01vZGVsOjpmb3JnZXQpCiAgICAgICAgICAgIHJlc3VsdHMuaXNFbXB0eSAmJiByZXN1bHRzLnF1ZXJ5LmlzTm90RW1wdHkoKSAtPiBUZXh0KAogICAgICAgICAgICAgICAgc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuaG9tZV9zZWFyY2hfZW1wdHkpLAogICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keUxhcmdlLAogICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoMjQuZHApLAogICAgICAgICAgICApCiAgICAgICAgICAgIGVsc2UgLT4gU2VhcmNoUmVzdWx0c0xpc3QoCiAgICAgICAgICAgICAgICByZXN1bHRzID0gcmVzdWx0cywKICAgICAgICAgICAgICAgIG9uQ2hhdCA9IHsgY2hhdElkIC0+IG9wZW4geyBvbk9wZW5DaGF0KGNoYXRJZCkgfSB9LAogICAgICAgICAgICAgICAgb25NZXNzYWdlID0geyBoaXQgLT4gb3BlbiB7IG9uT3Blbk1lc3NhZ2UoaGl0LmNoYXRJZCwgaGl0Lm1lc3NhZ2VJZCkgfSB9LAogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBTZWFyY2hMZWFkaW5nSWNvbihiYXI6IFNlYXJjaEJhclN0YXRlLCBvbkJhY2s6ICgpIC0+IFVuaXQpIHsKICAgIGlmIChiYXIuY3VycmVudFZhbHVlID09IFNlYXJjaEJhclZhbHVlLkV4cGFuZGVkKSB7CiAgICAgICAgSWNvbkJ1dHRvbihvbkNsaWNrID0gb25CYWNrKSB7IEljb24oTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuQXJyb3dfYmFjaywgY29udGVudERlc2NyaXB0aW9uID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuY29tbW9uX2JhY2spKSB9CiAgICB9IGVsc2UgewogICAgICAgIEljb24oTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuU2VhcmNoLCBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsKQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBSZWNlbnRTZWFyY2hlcyhyZWNlbnQ6IExpc3Q8U3RyaW5nPiwgb25QaWNrOiAoU3RyaW5nKSAtPiBVbml0LCBvbkZvcmdldDogKFN0cmluZykgLT4gVW5pdCkgewogICAgTGF6eUNvbHVtbihNb2RpZmllci5pbWVQYWRkaW5nKCkpIHsKICAgICAgICBpdGVtcyhyZWNlbnQsIGtleSA9IHsgaXQgfSkgeyBxdWVyeSAtPgogICAgICAgICAgICBMaXN0SXRlbSgKICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IG9uUGljayhxdWVyeSkgfSwKICAgICAgICAgICAgICAgIG9uTG9uZ0NsaWNrID0geyBvbkZvcmdldChxdWVyeSkgfSwKICAgICAgICAgICAgICAgIGxlYWRpbmdDb250ZW50ID0geyBJY29uKE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLkhpc3RvcnksIGNvbnRlbnREZXNjcmlwdGlvbiA9IG51bGwpIH0sCiAgICAgICAgICAgICAgICB0cmFpbGluZ0NvbnRlbnQgPSB7IEljb24oTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuTm9ydGhfd2VzdCwgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCkgfSwKICAgICAgICAgICAgICAgIGNvbG9ycyA9IExpc3RJdGVtRGVmYXVsdHMuY29sb3JzKGNvbnRhaW5lckNvbG9yID0gQ29sb3IuVHJhbnNwYXJlbnQpLAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5hbmltYXRlSXRlbSgpLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDguZHApLmNsaXAoTWF0ZXJpYWxUaGVtZS5zaGFwZXMubGFyZ2UpLAogICAgICAgICAgICApIHsgVGV4dChxdWVyeSwgbWF4TGluZXMgPSAxLCBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcykgfQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gU2VhcmNoUmVzdWx0c0xpc3QocmVzdWx0czogU2VhcmNoUmVzdWx0cywgb25DaGF0OiAoU3RyaW5nKSAtPiBVbml0LCBvbk1lc3NhZ2U6IChNZXNzYWdlUmVzdWx0KSAtPiBVbml0KSB7CiAgICB2YWwgbG9jYWxlID0gTG9jYWxDb25maWd1cmF0aW9uLmN1cnJlbnQubG9jYWxlc1swXQogICAgdmFsIGhpZ2hsaWdodCA9IFNwYW5TdHlsZShmb250V2VpZ2h0ID0gRm9udFdlaWdodC5Cb2xkLCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSkKICAgIExhenlDb2x1bW4oCiAgICAgICAgY29udGVudFBhZGRpbmcgPSBQYWRkaW5nVmFsdWVzKGhvcml6b250YWwgPSA4LmRwLCB2ZXJ0aWNhbCA9IDguZHApLAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuaW1lUGFkZGluZygpLAogICAgKSB7CiAgICAgICAgaWYgKHJlc3VsdHMuY2hhdHMuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgIGl0ZW0oa2V5ID0gImNoYXRzLWhlYWRlciIpIHsgU2VjdGlvbkhlYWRlcihzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5ob21lX3NlYXJjaF9zZWN0aW9uX2NoYXRzKSwgdG9wUGFkZGluZyA9IDguZHApIH0KICAgICAgICAgICAgaXRlbXMocmVzdWx0cy5jaGF0cywga2V5ID0geyAiY2hhdC0ke2l0LmNoYXRJZH0iIH0pIHsgY2hhdCAtPgogICAgICAgICAgICAgICAgTGlzdEl0ZW0oCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgb25DaGF0KGNoYXQuY2hhdElkKSB9LAogICAgICAgICAgICAgICAgICAgIGxlYWRpbmdDb250ZW50ID0geyBDaGF0QmFkZ2UoY2hhdC5sb29rLCBzaXplID0gNDAuZHApIH0sCiAgICAgICAgICAgICAgICAgICAgY29sb3JzID0gTGlzdEl0ZW1EZWZhdWx0cy5jb2xvcnMoY29udGFpbmVyQ29sb3IgPSBDb2xvci5UcmFuc3BhcmVudCksCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5hbmltYXRlSXRlbSgpLmNsaXAoTWF0ZXJpYWxUaGVtZS5zaGFwZXMubGFyZ2UpLAogICAgICAgICAgICAgICAgKSB7IFRleHQoY2hhdC50aXRsZS5oaWdobGlnaHRlZChjaGF0Lm1hdGNoLCBoaWdobGlnaHQpLCBtYXhMaW5lcyA9IDEsIG92ZXJmbG93ID0gVGV4dE92ZXJmbG93LkVsbGlwc2lzKSB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgKHJlc3VsdHMubWVzc2FnZXMuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgIGl0ZW0oa2V5ID0gIm1lc3NhZ2VzLWhlYWRlciIpIHsgU2VjdGlvbkhlYWRlcihzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5ob21lX3NlYXJjaF9zZWN0aW9uX21lc3NhZ2VzKSkgfQogICAgICAgICAgICBpdGVtcyhyZXN1bHRzLm1lc3NhZ2VzLCBrZXkgPSB7ICJtZXNzYWdlLSR7aXQubWVzc2FnZUlkfSIgfSkgeyBoaXQgLT4KICAgICAgICAgICAgICAgIExpc3RJdGVtKAogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IG9uTWVzc2FnZShoaXQpIH0sCiAgICAgICAgICAgICAgICAgICAgb3ZlcmxpbmVDb250ZW50ID0gewogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RyaW5nUmVzb3VyY2UoaWYgKGhpdC5mcm9tVXNlcikgUi5zdHJpbmcuaG9tZV9zZWFyY2hfZnJvbV95b3UgZWxzZSBSLnN0cmluZy5ob21lX3NlYXJjaF9mcm9tX2FnZW50LCBoaXQuY2hhdFRpdGxlKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1heExpbmVzID0gMSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJmbG93ID0gVGV4dE92ZXJmbG93LkVsbGlwc2lzLAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICBzdXBwb3J0aW5nQ29udGVudCA9IHsgVGV4dChSZWxhdGl2ZVRpbWUuZm9ybWF0KGhpdC5jcmVhdGVkQXQsIGxvY2FsZSkpIH0sCiAgICAgICAgICAgICAgICAgICAgY29sb3JzID0gTGlzdEl0ZW1EZWZhdWx0cy5jb2xvcnMoY29udGFpbmVyQ29sb3IgPSBDb2xvci5UcmFuc3BhcmVudCksCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5hbmltYXRlSXRlbSgpLmNsaXAoTWF0ZXJpYWxUaGVtZS5zaGFwZXMubGFyZ2UpLAogICAgICAgICAgICAgICAgKSB7IFRleHQoaGl0LnNuaXBwZXQudGV4dC5oaWdobGlnaHRlZChoaXQuc25pcHBldC5tYXRjaCwgaGlnaGxpZ2h0KSwgbWF4TGluZXMgPSAzLCBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcykgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cgpwcml2YXRlIGZ1biBTdHJpbmcuaGlnaGxpZ2h0ZWQobWF0Y2g6IEludFJhbmdlPywgc3R5bGU6IFNwYW5TdHlsZSk6IEFubm90YXRlZFN0cmluZyA9IGJ1aWxkQW5ub3RhdGVkU3RyaW5nIHsKICAgIGFwcGVuZCh0aGlzQGhpZ2hsaWdodGVkKQogICAgaWYgKG1hdGNoICE9IG51bGwgJiYgbWF0Y2guZmlyc3QgPj0gMCAmJiBtYXRjaC5sYXN0IDwgbGVuZ3RoKSBhZGRTdHlsZShzdHlsZSwgbWF0Y2guZmlyc3QsIG1hdGNoLmxhc3QgKyAxKQp9Cg==
+package dev.huecoder.md3agent.feature.home
+
+import androidx.compose.ui.draw.clip
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.text.input.clearText
+import androidx.compose.foundation.text.input.rememberTextFieldState
+import androidx.compose.foundation.text.input.setTextAndPlaceCursorAtEnd
+import androidx.compose.material3.ExpandedFullScreenSearchBar
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.ListItem
+import androidx.compose.material3.ListItemDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.SearchBar
+import androidx.compose.material3.SearchBarDefaults
+import androidx.compose.material3.SearchBarState
+import androidx.compose.material3.SearchBarValue
+import androidx.compose.material3.Text
+import androidx.compose.material3.rememberSearchBarState
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.snapshotFlow
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Arrow_back
+import com.composables.icons.materialsymbols.rounded.Close
+import com.composables.icons.materialsymbols.rounded.History
+import com.composables.icons.materialsymbols.rounded.North_west
+import com.composables.icons.materialsymbols.rounded.Search
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.ui.components.ChatBadge
+import dev.huecoder.md3agent.ui.components.SectionHeader
+import dev.huecoder.md3agent.ui.components.appViewModel
+import kotlinx.coroutines.launch
+
+@Composable
+fun ChatSearch(onOpenChat: (String) -> Unit, onOpenMessage: (chatId: String, messageId: String) -> Unit, modifier: Modifier = Modifier) {
+    val viewModel = appViewModel(key = "chat-search") { ChatSearchViewModel(it.chats, it.searchHistory) }
+    val results by viewModel.results.collectAsStateWithLifecycle()
+    val recent by viewModel.recent.collectAsStateWithLifecycle()
+    val text = rememberTextFieldState()
+    val bar = rememberSearchBarState()
+    val scope = rememberCoroutineScope()
+
+    LaunchedEffect(text) { snapshotFlow { text.text.toString() }.collect(viewModel::setQuery) }
+    val close: () -> Unit = {
+        scope.launch { bar.animateToCollapsed() }
+        text.clearText()
+    }
+    val open = { action: () -> Unit ->
+        viewModel.remember(text.text.toString())
+        close()
+        action()
+    }
+    val inputField = @Composable {
+        SearchBarDefaults.InputField(
+            textFieldState = text,
+            searchBarState = bar,
+            onSearch = viewModel::remember,
+            placeholder = { Text(stringResource(R.string.home_search_hint)) },
+            leadingIcon = { SearchLeadingIcon(bar, onBack = close) },
+            trailingIcon = if (text.text.isNotEmpty()) {
+                {
+                    IconButton(onClick = { text.clearText() }) {
+                        Icon(MaterialSymbols.Rounded.Close, contentDescription = stringResource(R.string.home_search_clear))
+                    }
+                }
+            } else {
+                null
+            },
+        )
+    }
+
+    SearchBar(state = bar, inputField = inputField, modifier = modifier.fillMaxWidth())
+    ExpandedFullScreenSearchBar(state = bar, inputField = inputField) {
+        when {
+            text.text.isBlank() -> RecentSearches(recent, onPick = { text.setTextAndPlaceCursorAtEnd(it) }, onForget = viewModel::forget)
+            results.isEmpty && results.query.isNotEmpty() -> Text(
+                stringResource(R.string.home_search_empty),
+                style = MaterialTheme.typography.bodyLarge,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(24.dp),
+            )
+            else -> SearchResultsList(
+                results = results,
+                onChat = { chatId -> open { onOpenChat(chatId) } },
+                onMessage = { hit -> open { onOpenMessage(hit.chatId, hit.messageId) } },
+            )
+        }
+    }
+}
+
+@Composable
+private fun SearchLeadingIcon(bar: SearchBarState, onBack: () -> Unit) {
+    if (bar.currentValue == SearchBarValue.Expanded) {
+        IconButton(onClick = onBack) { Icon(MaterialSymbols.Rounded.Arrow_back, contentDescription = stringResource(R.string.common_back)) }
+    } else {
+        Icon(MaterialSymbols.Rounded.Search, contentDescription = null)
+    }
+}
+
+@Composable
+private fun RecentSearches(recent: List<String>, onPick: (String) -> Unit, onForget: (String) -> Unit) {
+    LazyColumn(Modifier.imePadding()) {
+        items(recent, key = { it }) { query ->
+            ListItem(
+                onClick = { onPick(query) },
+                onLongClick = { onForget(query) },
+                leadingContent = { Icon(MaterialSymbols.Rounded.History, contentDescription = null) },
+                trailingContent = { Icon(MaterialSymbols.Rounded.North_west, contentDescription = null) },
+                colors = ListItemDefaults.colors(containerColor = Color.Transparent),
+                modifier = Modifier.animateItem().padding(horizontal = 8.dp).clip(MaterialTheme.shapes.large),
+            ) { Text(query, maxLines = 1, overflow = TextOverflow.Ellipsis) }
+        }
+    }
+}
+
+@Composable
+private fun SearchResultsList(results: SearchResults, onChat: (String) -> Unit, onMessage: (MessageResult) -> Unit) {
+    val locale = LocalConfiguration.current.locales[0]
+    val highlight = SpanStyle(fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+    LazyColumn(
+        contentPadding = PaddingValues(horizontal = 8.dp, vertical = 8.dp),
+        modifier = Modifier.imePadding(),
+    ) {
+        if (results.chats.isNotEmpty()) {
+            item(key = "chats-header") { SectionHeader(stringResource(R.string.home_search_section_chats), topPadding = 8.dp) }
+            items(results.chats, key = { "chat-${it.chatId}" }) { chat ->
+                ListItem(
+                    onClick = { onChat(chat.chatId) },
+                    leadingContent = { ChatBadge(chat.look, size = 40.dp) },
+                    colors = ListItemDefaults.colors(containerColor = Color.Transparent),
+                    modifier = Modifier.animateItem().clip(MaterialTheme.shapes.large),
+                ) { Text(chat.title.highlighted(chat.match, highlight), maxLines = 1, overflow = TextOverflow.Ellipsis) }
+            }
+        }
+        if (results.messages.isNotEmpty()) {
+            item(key = "messages-header") { SectionHeader(stringResource(R.string.home_search_section_messages)) }
+            items(results.messages, key = { "message-${it.messageId}" }) { hit ->
+                ListItem(
+                    onClick = { onMessage(hit) },
+                    overlineContent = {
+                        Text(
+                            stringResource(if (hit.fromUser) R.string.home_search_from_you else R.string.home_search_from_agent, hit.chatTitle),
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                    },
+                    supportingContent = { Text(RelativeTime.format(hit.createdAt, locale)) },
+                    colors = ListItemDefaults.colors(containerColor = Color.Transparent),
+                    modifier = Modifier.animateItem().clip(MaterialTheme.shapes.large),
+                ) { Text(hit.snippet.text.highlighted(hit.snippet.match, highlight), maxLines = 3, overflow = TextOverflow.Ellipsis) }
+            }
+        }
+    }
+}
+
+private fun String.highlighted(match: IntRange?, style: SpanStyle): AnnotatedString = buildAnnotatedString {
+    append(this@highlighted)
+    if (match != null && match.first >= 0 && match.last < length) addStyle(style, match.first, match.last + 1)
+}

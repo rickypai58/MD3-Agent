@@ -1,1 +1,15 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkubWVkaWEKCm9iamVjdCBNZWRpYVRpbWUgewogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUlMTElTX1BFUl9TRUNPTkQgPSAxMDAwTAogICAgcHJpdmF0ZSBjb25zdCB2YWwgU0VDT05EU19QRVJfTUlOVVRFID0gNjBMCiAgICBwcml2YXRlIGNvbnN0IHZhbCBTRUNPTkRTX1BFUl9IT1VSID0gMzYwMEwKCiAgICBmdW4gZm9ybWF0KG1pbGxpczogTG9uZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIHRvdGFsID0gKG1pbGxpcy5jb2VyY2VBdExlYXN0KDApIC8gTUlMTElTX1BFUl9TRUNPTkQpCiAgICAgICAgdmFsIGhvdXJzID0gdG90YWwgLyBTRUNPTkRTX1BFUl9IT1VSCiAgICAgICAgdmFsIG1pbnV0ZXMgPSB0b3RhbCAlIFNFQ09ORFNfUEVSX0hPVVIgLyBTRUNPTkRTX1BFUl9NSU5VVEUKICAgICAgICB2YWwgc2Vjb25kcyA9IHRvdGFsICUgU0VDT05EU19QRVJfTUlOVVRFCiAgICAgICAgcmV0dXJuIGlmIChob3VycyA+IDApICIlZDolMDJkOiUwMmQiLmZvcm1hdChob3VycywgbWludXRlcywgc2Vjb25kcykgZWxzZSAiJWQ6JTAyZCIuZm9ybWF0KG1pbnV0ZXMsIHNlY29uZHMpCiAgICB9Cn0K
+package dev.huecoder.md3agent.ui.media
+
+object MediaTime {
+    private const val MILLIS_PER_SECOND = 1000L
+    private const val SECONDS_PER_MINUTE = 60L
+    private const val SECONDS_PER_HOUR = 3600L
+
+    fun format(millis: Long): String {
+        val total = (millis.coerceAtLeast(0) / MILLIS_PER_SECOND)
+        val hours = total / SECONDS_PER_HOUR
+        val minutes = total % SECONDS_PER_HOUR / SECONDS_PER_MINUTE
+        val seconds = total % SECONDS_PER_MINUTE
+        return if (hours > 0) "%d:%02d:%02d".format(hours, minutes, seconds) else "%d:%02d".format(minutes, seconds)
+    }
+}

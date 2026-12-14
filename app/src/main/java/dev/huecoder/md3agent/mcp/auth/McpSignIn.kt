@@ -1,1 +1,77 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubWNwLmF1dGgKCmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLk1jcFNlcnZlcgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuU2V0dGluZ3NSZXBvc2l0b3J5CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5NdXRhYmxlU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmFzU3RhdGVGbG93CmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBqYXZhLnV0aWwuVVVJRAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuYXRvbWljLkF0b21pY1JlZmVyZW5jZQoKc2VhbGVkIGludGVyZmFjZSBTaWduSW5TdGF0dXMgewogICAgZGF0YSBvYmplY3QgSWRsZSA6IFNpZ25JblN0YXR1cwogICAgZGF0YSBjbGFzcyBJblByb2dyZXNzKHZhbCBzZXJ2ZXJJZDogU3RyaW5nKSA6IFNpZ25JblN0YXR1cwogICAgZGF0YSBjbGFzcyBGYWlsZWQodmFsIHNlcnZlcklkOiBTdHJpbmcsIHZhbCBtZXNzYWdlOiBTdHJpbmcpIDogU2lnbkluU3RhdHVzCn0KCmNsYXNzIE1jcFNpZ25Jbihwcml2YXRlIHZhbCBvYXV0aDogTWNwT0F1dGgsIHByaXZhdGUgdmFsIHNldHRpbmdzOiBTZXR0aW5nc1JlcG9zaXRvcnkpIHsKICAgIHByaXZhdGUgdmFsIHBlbmRpbmcgPSBBdG9taWNSZWZlcmVuY2U8UGVuZGluZ1NpZ25Jbj8+KG51bGwpCiAgICBwcml2YXRlIHZhbCBfc3RhdHVzID0gTXV0YWJsZVN0YXRlRmxvdzxTaWduSW5TdGF0dXM+KFNpZ25JblN0YXR1cy5JZGxlKQoKICAgIHZhbCBzdGF0dXM6IFN0YXRlRmxvdzxTaWduSW5TdGF0dXM+ID0gX3N0YXR1cy5hc1N0YXRlRmxvdygpCgogICAgc3VzcGVuZCBmdW4gYmVnaW4oc2VydmVyOiBNY3BTZXJ2ZXIsIHJlc291cmNlTWV0YWRhdGFVcmw6IFN0cmluZz8pOiBTdHJpbmcgewogICAgICAgIF9zdGF0dXMudmFsdWUgPSBTaWduSW5TdGF0dXMuSW5Qcm9ncmVzcyhzZXJ2ZXIuaWQpCiAgICAgICAgcmV0dXJuIHRyeSB7CiAgICAgICAgICAgIHZhbCBhdXRoU2VydmVyID0gb2F1dGguZGlzY292ZXIoc2VydmVyLnVybCwgcmVzb3VyY2VNZXRhZGF0YVVybCkKICAgICAgICAgICAgdmFsIGNsaWVudCA9IG9hdXRoLnJlZ2lzdGVyKGF1dGhTZXJ2ZXIsIFJFRElSRUNUX1VSSSwgQ0xJRU5UX05BTUUpCiAgICAgICAgICAgIHZhbCBwa2NlID0gUGtjZS5jcmVhdGUoKQogICAgICAgICAgICB2YWwgc3RhdGUgPSBVVUlELnJhbmRvbVVVSUQoKS50b1N0cmluZygpCiAgICAgICAgICAgIHBlbmRpbmcuc2V0KFBlbmRpbmdTaWduSW4oc2VydmVyLmlkLCBhdXRoU2VydmVyLCBjbGllbnQsIHBrY2UsIHN0YXRlKSkKICAgICAgICAgICAgb2F1dGguYXV0aG9yaXphdGlvblVybChhdXRoU2VydmVyLCBjbGllbnQsIFJFRElSRUNUX1VSSSwgcGtjZSwgc3RhdGUpCiAgICAgICAgfSBjYXRjaCAoZTogSU9FeGNlcHRpb24pIHsKICAgICAgICAgICAgX3N0YXR1cy52YWx1ZSA9IFNpZ25JblN0YXR1cy5GYWlsZWQoc2VydmVyLmlkLCBlLm1lc3NhZ2UgPzogZS5qYXZhQ2xhc3Muc2ltcGxlTmFtZSkKICAgICAgICAgICAgdGhyb3cgZQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gaXNDYWxsYmFjayh1cmk6IFVyaT8pOiBCb29sZWFuID0gdXJpPy5zY2hlbWUgPT0gUkVESVJFQ1RfU0NIRU1FICYmIHVyaS5ob3N0ID09IFJFRElSRUNUX0hPU1QKCiAgICBzdXNwZW5kIGZ1biBjb21wbGV0ZSh1cmk6IFVyaSkgewogICAgICAgIHZhbCBzaWduSW4gPSBwZW5kaW5nLmdldEFuZFNldChudWxsKSA/OiByZXR1cm4KICAgICAgICB2YWwgZmFpbHVyZSA9IHdoZW4gewogICAgICAgICAgICB1cmkuZ2V0UXVlcnlQYXJhbWV0ZXIoInN0YXRlIikgIT0gc2lnbkluLnN0YXRlIC0+ICJUaGUgc2lnbi1pbiByZXBseSBkb2VzIG5vdCBtYXRjaCB0aGUgcmVxdWVzdCwgdHJ5IGFnYWluIgogICAgICAgICAgICB1cmkuZ2V0UXVlcnlQYXJhbWV0ZXIoImVycm9yIikgIT0gbnVsbCAtPiB1cmkuZ2V0UXVlcnlQYXJhbWV0ZXIoImVycm9yX2Rlc2NyaXB0aW9uIikgPzogdXJpLmdldFF1ZXJ5UGFyYW1ldGVyKCJlcnJvciIpCiAgICAgICAgICAgIHVyaS5nZXRRdWVyeVBhcmFtZXRlcigiY29kZSIpID09IG51bGwgLT4gIlRoZSBzaWduLWluIHJlcGx5IGhhcyBubyBjb2RlIgogICAgICAgICAgICBlbHNlIC0+IG51bGwKICAgICAgICB9CiAgICAgICAgaWYgKGZhaWx1cmUgIT0gbnVsbCkgewogICAgICAgICAgICBfc3RhdHVzLnZhbHVlID0gU2lnbkluU3RhdHVzLkZhaWxlZChzaWduSW4uc2VydmVySWQsIGZhaWx1cmUpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgc2Vzc2lvbiA9IG9hdXRoLmV4Y2hhbmdlKHNpZ25Jbi5zZXJ2ZXIsIHNpZ25Jbi5jbGllbnQsIHVyaS5nZXRRdWVyeVBhcmFtZXRlcigiY29kZSIpLm9yRW1wdHkoKSwgUkVESVJFQ1RfVVJJLCBzaWduSW4ucGtjZSkKICAgICAgICAgICAgc2V0dGluZ3MudXBkYXRlVG9vbHMgeyB0b29scyAtPgogICAgICAgICAgICAgICAgdG9vbHMuY29weShtY3BTZXJ2ZXJzID0gdG9vbHMubWNwU2VydmVycy5tYXAgeyBpZiAoaXQuaWQgPT0gc2lnbkluLnNlcnZlcklkKSBpdC5jb3B5KG9hdXRoID0gc2Vzc2lvbikgZWxzZSBpdCB9KQogICAgICAgICAgICB9CiAgICAgICAgICAgIF9zdGF0dXMudmFsdWUgPSBTaWduSW5TdGF0dXMuSWRsZQogICAgICAgIH0gY2F0Y2ggKGU6IElPRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIF9zdGF0dXMudmFsdWUgPSBTaWduSW5TdGF0dXMuRmFpbGVkKHNpZ25Jbi5zZXJ2ZXJJZCwgZS5tZXNzYWdlID86IGUuamF2YUNsYXNzLnNpbXBsZU5hbWUpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBkaXNtaXNzRmFpbHVyZSgpIHsKICAgICAgICBpZiAoX3N0YXR1cy52YWx1ZSBpcyBTaWduSW5TdGF0dXMuRmFpbGVkKSBfc3RhdHVzLnZhbHVlID0gU2lnbkluU3RhdHVzLklkbGUKICAgIH0KCiAgICBwcml2YXRlIGNsYXNzIFBlbmRpbmdTaWduSW4odmFsIHNlcnZlcklkOiBTdHJpbmcsIHZhbCBzZXJ2ZXI6IEF1dGhTZXJ2ZXIsIHZhbCBjbGllbnQ6IE9BdXRoQ2xpZW50LCB2YWwgcGtjZTogUGtjZSwgdmFsIHN0YXRlOiBTdHJpbmcpCgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgUkVESVJFQ1RfU0NIRU1FID0gIm1kM2FnZW50IgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFJFRElSRUNUX0hPU1QgPSAib2F1dGgiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgUkVESVJFQ1RfVVJJID0gIiRSRURJUkVDVF9TQ0hFTUU6Ly8kUkVESVJFQ1RfSE9TVC9jYWxsYmFjayIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBDTElFTlRfTkFNRSA9ICJNRDMgQWdlbnQiCiAgICB9Cn0K
+package dev.huecoder.md3agent.mcp.auth
+
+import android.net.Uri
+import dev.huecoder.md3agent.data.settings.McpServer
+import dev.huecoder.md3agent.data.settings.SettingsRepository
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import java.io.IOException
+import java.util.UUID
+import java.util.concurrent.atomic.AtomicReference
+
+sealed interface SignInStatus {
+    data object Idle : SignInStatus
+    data class InProgress(val serverId: String) : SignInStatus
+    data class Failed(val serverId: String, val message: String) : SignInStatus
+}
+
+class McpSignIn(private val oauth: McpOAuth, private val settings: SettingsRepository) {
+    private val pending = AtomicReference<PendingSignIn?>(null)
+    private val _status = MutableStateFlow<SignInStatus>(SignInStatus.Idle)
+
+    val status: StateFlow<SignInStatus> = _status.asStateFlow()
+
+    suspend fun begin(server: McpServer, resourceMetadataUrl: String?): String {
+        _status.value = SignInStatus.InProgress(server.id)
+        return try {
+            val authServer = oauth.discover(server.url, resourceMetadataUrl)
+            val client = oauth.register(authServer, REDIRECT_URI, CLIENT_NAME)
+            val pkce = Pkce.create()
+            val state = UUID.randomUUID().toString()
+            pending.set(PendingSignIn(server.id, authServer, client, pkce, state))
+            oauth.authorizationUrl(authServer, client, REDIRECT_URI, pkce, state)
+        } catch (e: IOException) {
+            _status.value = SignInStatus.Failed(server.id, e.message ?: e.javaClass.simpleName)
+            throw e
+        }
+    }
+
+    fun isCallback(uri: Uri?): Boolean = uri?.scheme == REDIRECT_SCHEME && uri.host == REDIRECT_HOST
+
+    suspend fun complete(uri: Uri) {
+        val signIn = pending.getAndSet(null) ?: return
+        val failure = when {
+            uri.getQueryParameter("state") != signIn.state -> "The sign-in reply does not match the request, try again"
+            uri.getQueryParameter("error") != null -> uri.getQueryParameter("error_description") ?: uri.getQueryParameter("error")
+            uri.getQueryParameter("code") == null -> "The sign-in reply has no code"
+            else -> null
+        }
+        if (failure != null) {
+            _status.value = SignInStatus.Failed(signIn.serverId, failure)
+            return
+        }
+        try {
+            val session = oauth.exchange(signIn.server, signIn.client, uri.getQueryParameter("code").orEmpty(), REDIRECT_URI, signIn.pkce)
+            settings.updateTools { tools ->
+                tools.copy(mcpServers = tools.mcpServers.map { if (it.id == signIn.serverId) it.copy(oauth = session) else it })
+            }
+            _status.value = SignInStatus.Idle
+        } catch (e: IOException) {
+            _status.value = SignInStatus.Failed(signIn.serverId, e.message ?: e.javaClass.simpleName)
+        }
+    }
+
+    fun dismissFailure() {
+        if (_status.value is SignInStatus.Failed) _status.value = SignInStatus.Idle
+    }
+
+    private class PendingSignIn(val serverId: String, val server: AuthServer, val client: OAuthClient, val pkce: Pkce, val state: String)
+
+    companion object {
+        private const val REDIRECT_SCHEME = "md3agent"
+        private const val REDIRECT_HOST = "oauth"
+        private const val REDIRECT_URI = "$REDIRECT_SCHEME://$REDIRECT_HOST/callback"
+        private const val CLIENT_NAME = "MD3 Agent"
+    }
+}

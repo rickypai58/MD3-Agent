@@ -1,1 +1,20 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncwoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBBcGlGb3JtYXRUZXN0IHsKICAgIEBUZXN0CiAgICBmdW4gYGNoYXQgcHJvdmlkZXJzIG5ldmVyIG9mZmVyIGVsZXZlbmxhYnMgb3IgZGVlcHNlZWsgYW5kIHZvaWNlIHByb3ZpZGVycyBuZXZlciBvZmZlciBhbnRocm9waWMgb3IgcmVzcG9uc2VzYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKEFwaUZvcm1hdC5PUEVOQUksIEFwaUZvcm1hdC5PUEVOQUlfUkVTUE9OU0VTLCBBcGlGb3JtYXQuQU5USFJPUElDLCBBcGlGb3JtYXQuR0VNSU5JKSwgQXBpRm9ybWF0LkNIQVQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihBcGlGb3JtYXQuT1BFTkFJLCBBcGlGb3JtYXQuR0VNSU5JLCBBcGlGb3JtYXQuRUxFVkVOTEFCUywgQXBpRm9ybWF0LkRFRVBTRUVLKSwgQXBpRm9ybWF0LlZPSUNFKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRoZSBkZWZhdWx0IGVsZXZlbmxhYnMgYWRkcmVzcyBpcyByZWNvZ25pc2VkIGFuZCByZXBsYWNlZCB3aGVuIHRoZSBmb3JtYXQgY2hhbmdlc2AoKSB7CiAgICAgICAgYXNzZXJ0VHJ1ZShBcGlGb3JtYXQuaXNEZWZhdWx0QmFzZVVybCgiaHR0cHM6Ly9hcGkuZWxldmVubGFicy5pby92MS8iKSkKICAgICAgICBhc3NlcnRFcXVhbHMoImh0dHBzOi8vYXBpLmVsZXZlbmxhYnMuaW8vdjEiLCBBcGlGb3JtYXQuRUxFVkVOTEFCUy5hZG9wdEJhc2VVcmwoImh0dHBzOi8vYXBpLm9wZW5haS5jb20vdjEiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoImh0dHBzOi8vbXkucHJveHkvdjEiLCBBcGlGb3JtYXQuRUxFVkVOTEFCUy5hZG9wdEJhc2VVcmwoImh0dHBzOi8vbXkucHJveHkvdjEiKSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.data.settings
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ApiFormatTest {
+    @Test
+    fun `chat providers never offer elevenlabs or deepseek and voice providers never offer anthropic or responses`() {
+        assertEquals(listOf(ApiFormat.OPENAI, ApiFormat.OPENAI_RESPONSES, ApiFormat.ANTHROPIC, ApiFormat.GEMINI), ApiFormat.CHAT)
+        assertEquals(listOf(ApiFormat.OPENAI, ApiFormat.GEMINI, ApiFormat.ELEVENLABS, ApiFormat.DEEPSEEK), ApiFormat.VOICE)
+    }
+
+    @Test
+    fun `the default elevenlabs address is recognised and replaced when the format changes`() {
+        assertTrue(ApiFormat.isDefaultBaseUrl("https://api.elevenlabs.io/v1/"))
+        assertEquals("https://api.elevenlabs.io/v1", ApiFormat.ELEVENLABS.adoptBaseUrl("https://api.openai.com/v1"))
+        assertEquals("https://my.proxy/v1", ApiFormat.ELEVENLABS.adoptBaseUrl("https://my.proxy/v1"))
+    }
+}

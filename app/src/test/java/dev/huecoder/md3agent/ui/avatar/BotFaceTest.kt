@@ -1,1 +1,152 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuYXZhdGFyCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLk1vbm90b25pY0ZyYW1lQ2xvY2sKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zbmFwc2hvdHMuU25hcHNob3QKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Kb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5kZWxheQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnRlc3QuVGVzdFNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMudGVzdC5jdXJyZW50VGltZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnRlc3QucnVuVGVzdAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IGtvdGxpbi5tYXRoLmFicwoKY2xhc3MgQm90RmFjZVRlc3QgewogICAgcHJpdmF0ZSBjbGFzcyBGcmFtZSh2YWwgYXQ6IExvbmcsIHZhbCBnbHlwaDogRXllR2x5cGgsIHZhbCBzY2FsZTogRmxvYXQpCgogICAgcHJpdmF0ZSBjbGFzcyBTdGFnZSB7CiAgICAgICAgdmFsIGZhY2UgPSBCb3RGYWNlKCkKICAgICAgICB2YWwgZnJhbWVzID0gbXV0YWJsZUxpc3RPZjxGcmFtZT4oKQogICAgICAgIHZhciB3YW50ZWQgYnkgbXV0YWJsZVN0YXRlT2YoRXllR2x5cGguUGxhaW4pCgogICAgICAgIGZ1biB3YW50KGdseXBoOiBFeWVHbHlwaCkgewogICAgICAgICAgICB3YW50ZWQgPSBnbHlwaAogICAgICAgICAgICBTbmFwc2hvdC5zZW5kQXBwbHlOb3RpZmljYXRpb25zKCkKICAgICAgICB9CgogICAgICAgIGZ1biBmcmFtZXNBZnRlcihhdDogTG9uZykgPSBmcmFtZXMuZmlsdGVyIHsgaXQuYXQgPj0gYXQgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIFRlc3RTY29wZS5mcmFtZUNsb2NrKHRpY2s6ICgpIC0+IFVuaXQpID0gb2JqZWN0IDogTW9ub3RvbmljRnJhbWVDbG9jayB7CiAgICAgICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gPFI+IHdpdGhGcmFtZU5hbm9zKG9uRnJhbWU6IChMb25nKSAtPiBSKTogUiB7CiAgICAgICAgICAgIGRlbGF5KEZSQU1FX01TKQogICAgICAgICAgICB0aWNrKCkKICAgICAgICAgICAgcmV0dXJuIG9uRnJhbWUoY3VycmVudFRpbWUgKiBOQU5PU19QRVJfTUlMTEkpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIFRlc3RTY29wZS5mb2xsb3coc3RhZ2U6IFN0YWdlKTogSm9iIHsKICAgICAgICB2YWwgY2xvY2sgPSBmcmFtZUNsb2NrIHsgc3RhZ2UuZnJhbWVzICs9IEZyYW1lKGN1cnJlbnRUaW1lLCBzdGFnZS5mYWNlLmdseXBoLCBzdGFnZS5mYWNlLnNjYWxlLnZhbHVlKSB9CiAgICAgICAgcmV0dXJuIGxhdW5jaChjbG9jaykgeyBzdGFnZS5mYWNlLmZvbGxvdyB7IHN0YWdlLndhbnRlZCB9IH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIGZhY2Ugc3RhcnRzIHBsYWluIGF0IGZ1bGwgc2l6ZWAoKSA9IHJ1blRlc3QgewogICAgICAgIHZhbCBzdGFnZSA9IFN0YWdlKCkKICAgICAgICB2YWwgZm9sbG93aW5nID0gZm9sbG93KHN0YWdlKQogICAgICAgIGRlbGF5KDIwMCkKICAgICAgICBhc3NlcnRFcXVhbHMoRXllR2x5cGguUGxhaW4sIHN0YWdlLmZhY2UuZ2x5cGgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDFmLCBzdGFnZS5mYWNlLnNjYWxlLnZhbHVlLCAxZS00ZikKICAgICAgICBmb2xsb3dpbmcuY2FuY2VsKCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB0aGUgb2xkIGV5ZXMgc2hyaW5rIHRvIGEgZG90IGJlZm9yZSB0aGUgbmV3IGdseXBoIHBvcHMgb3V0IG9mIGl0IGFuZCBvdmVyc2hvb3RzYCgpID0gcnVuVGVzdCB7CiAgICAgICAgdmFsIHN0YWdlID0gU3RhZ2UoKQogICAgICAgIHZhbCBmb2xsb3dpbmcgPSBmb2xsb3coc3RhZ2UpCiAgICAgICAgZGVsYXkoMTAwKQogICAgICAgIHZhbCByZXF1ZXN0ZWRBdCA9IGN1cnJlbnRUaW1lCiAgICAgICAgc3RhZ2Uud2FudChFeWVHbHlwaC5TcXVpbnQpCiAgICAgICAgZGVsYXkoNzAwKQogICAgICAgIHZhbCBhZnRlciA9IHN0YWdlLmZyYW1lc0FmdGVyKHJlcXVlc3RlZEF0KQogICAgICAgIHZhbCBmaXJzdE5ldyA9IGFmdGVyLmZpcnN0IHsgaXQuZ2x5cGggPT0gRXllR2x5cGguU3F1aW50IH0KICAgICAgICBhc3NlcnRUcnVlKCJvbGQgZXllcyBzdGlsbCBiaWcgYXQgJHtmaXJzdE5ldy5zY2FsZX0iLCBmaXJzdE5ldy5zY2FsZSA8IDAuMmYpCiAgICAgICAgYXNzZXJ0VHJ1ZSgiZ2x5cGggY2FtZSAke2ZpcnN0TmV3LmF0IC0gcmVxdWVzdGVkQXR9bXMgbGF0ZSIsIGZpcnN0TmV3LmF0IC0gcmVxdWVzdGVkQXQgPD0gTEFURVNUX1NXQVBfTVMpCiAgICAgICAgdmFsIHBlYWsgPSBhZnRlci5maWx0ZXIgeyBpdC5nbHlwaCA9PSBFeWVHbHlwaC5TcXVpbnQgfS5tYXhPZiB7IGl0LnNjYWxlIH0KICAgICAgICBhc3NlcnRUcnVlKCJvdmVyc2hvb3QgJHBlYWsiLCBwZWFrIGluIDEuMDhmLi4xLjI1ZikKICAgICAgICBhc3NlcnRFcXVhbHMoRXllR2x5cGguU3F1aW50LCBzdGFnZS5mYWNlLmdseXBoKQogICAgICAgIGFzc2VydEVxdWFscygxZiwgc3RhZ2UuZmFjZS5zY2FsZS52YWx1ZSwgMC4wMWYpCiAgICAgICAgZm9sbG93aW5nLmNhbmNlbCgpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdGhlIGZhY2UgaXMgbmV2ZXIgZW1wdHkgd2hpbGUgb25lIGdseXBoIGhhbmRzIG92ZXIgdG8gYW5vdGhlcmAoKSA9IHJ1blRlc3QgewogICAgICAgIHZhbCBzdGFnZSA9IFN0YWdlKCkKICAgICAgICB2YWwgZm9sbG93aW5nID0gZm9sbG93KHN0YWdlKQogICAgICAgIGRlbGF5KDEwMCkKICAgICAgICB2YWwgcmVxdWVzdGVkQXQgPSBjdXJyZW50VGltZQogICAgICAgIHN0YWdlLndhbnQoRXllR2x5cGguQ3Jvc3MpCiAgICAgICAgZGVsYXkoNzAwKQogICAgICAgIHZhbCBzbWFsbGVzdCA9IHN0YWdlLmZyYW1lc0FmdGVyKHJlcXVlc3RlZEF0KS5taW5PZiB7IGl0LnNjYWxlIH0KICAgICAgICBhc3NlcnRUcnVlKCJmYWNlIHdlbnQgZG93biB0byAkc21hbGxlc3QiLCBzbWFsbGVzdCA+PSAwLjFmKQogICAgICAgIGZvbGxvd2luZy5jYW5jZWwoKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRoZSBnbHlwaCBzZXR0bGVzIGF0IGZ1bGwgc2l6ZSBxdWlja2x5YCgpID0gcnVuVGVzdCB7CiAgICAgICAgdmFsIHN0YWdlID0gU3RhZ2UoKQogICAgICAgIHZhbCBmb2xsb3dpbmcgPSBmb2xsb3coc3RhZ2UpCiAgICAgICAgZGVsYXkoMTAwKQogICAgICAgIHZhbCByZXF1ZXN0ZWRBdCA9IGN1cnJlbnRUaW1lCiAgICAgICAgc3RhZ2Uud2FudChFeWVHbHlwaC5Dcm9zcykKICAgICAgICBkZWxheSg3MDApCiAgICAgICAgdmFsIHNldHRsZWRBdCA9IHN0YWdlLmZyYW1lc0FmdGVyKHJlcXVlc3RlZEF0KS5sYXN0IHsgYWJzKGl0LnNjYWxlIC0gMWYpID4gMC4wM2YgfS5hdAogICAgICAgIGFzc2VydFRydWUoInNldHRsZWQgYWZ0ZXIgJHtzZXR0bGVkQXQgLSByZXF1ZXN0ZWRBdH1tcyIsIHNldHRsZWRBdCAtIHJlcXVlc3RlZEF0IDw9IExBVEVTVF9TRVRUTEVfTVMpCiAgICAgICAgZm9sbG93aW5nLmNhbmNlbCgpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBzcXVpbnQgY2FuIGhhbmQgb3ZlciB0byBhIGNyb3NzIGFuZCB0aGVuIGJhY2sgdG8gcGxhaW4gZXllc2AoKSA9IHJ1blRlc3QgewogICAgICAgIHZhbCBzdGFnZSA9IFN0YWdlKCkKICAgICAgICB2YWwgZm9sbG93aW5nID0gZm9sbG93KHN0YWdlKQogICAgICAgIHN0YWdlLndhbnQoRXllR2x5cGguU3F1aW50KQogICAgICAgIGRlbGF5KDUwMCkKICAgICAgICBzdGFnZS53YW50KEV5ZUdseXBoLkNyb3NzKQogICAgICAgIGRlbGF5KDUwMCkKICAgICAgICBhc3NlcnRFcXVhbHMoRXllR2x5cGguQ3Jvc3MsIHN0YWdlLmZhY2UuZ2x5cGgpCiAgICAgICAgc3RhZ2Uud2FudChFeWVHbHlwaC5QbGFpbikKICAgICAgICBkZWxheSg1MDApCiAgICAgICAgYXNzZXJ0RXF1YWxzKEV5ZUdseXBoLlBsYWluLCBzdGFnZS5mYWNlLmdseXBoKQogICAgICAgIGFzc2VydEVxdWFscygxZiwgc3RhZ2UuZmFjZS5zY2FsZS52YWx1ZSwgMC4wMWYpCiAgICAgICAgZm9sbG93aW5nLmNhbmNlbCgpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgY2hhbmdpbmcgeW91ciBtaW5kIG1pZCBwb3AgbmV2ZXIgbGVhdmVzIHRoZSBleWVzIGludmlzaWJsZWAoKSA9IHJ1blRlc3QgewogICAgICAgIHZhbCBzdGFnZSA9IFN0YWdlKCkKICAgICAgICB2YWwgZm9sbG93aW5nID0gZm9sbG93KHN0YWdlKQogICAgICAgIGRlbGF5KDEwMCkKICAgICAgICBsaXN0T2YoRXllR2x5cGguU3F1aW50LCBFeWVHbHlwaC5QbGFpbiwgRXllR2x5cGguQ3Jvc3MsIEV5ZUdseXBoLlNxdWludCwgRXllR2x5cGguUGxhaW4sIEV5ZUdseXBoLlNxdWludCkuZm9yRWFjaCB7IGdseXBoIC0+CiAgICAgICAgICAgIHN0YWdlLndhbnQoZ2x5cGgpCiAgICAgICAgICAgIGRlbGF5KDI1KQogICAgICAgIH0KICAgICAgICBkZWxheSg3MDApCiAgICAgICAgYXNzZXJ0RXF1YWxzKEV5ZUdseXBoLlNxdWludCwgc3RhZ2UuZmFjZS5nbHlwaCkKICAgICAgICBhc3NlcnRFcXVhbHMoMWYsIHN0YWdlLmZhY2Uuc2NhbGUudmFsdWUsIDAuMDFmKQogICAgICAgIGZvbGxvd2luZy5jYW5jZWwoKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGFza2luZyBmb3IgdGhlIGdseXBoIHRoYXQgaXMgYWxyZWFkeSBzaG93biBkb2VzIG5vdCBtYWtlIGl0IGJsaW5rYCgpID0gcnVuVGVzdCB7CiAgICAgICAgdmFsIHN0YWdlID0gU3RhZ2UoKQogICAgICAgIHZhbCBmb2xsb3dpbmcgPSBmb2xsb3coc3RhZ2UpCiAgICAgICAgZGVsYXkoMTAwKQogICAgICAgIHZhbCByZXF1ZXN0ZWRBdCA9IGN1cnJlbnRUaW1lCiAgICAgICAgc3RhZ2Uud2FudChFeWVHbHlwaC5QbGFpbikKICAgICAgICBkZWxheSgzMDApCiAgICAgICAgYXNzZXJ0VHJ1ZShzdGFnZS5mcmFtZXNBZnRlcihyZXF1ZXN0ZWRBdCkuYWxsIHsgaXQuc2NhbGUgPj0gMC45OWYgfSkKICAgICAgICBmb2xsb3dpbmcuY2FuY2VsKCkKICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBGUkFNRV9NUyA9IDE2TAogICAgICAgIGNvbnN0IHZhbCBOQU5PU19QRVJfTUlMTEkgPSAxXzAwMF8wMDBMCiAgICAgICAgY29uc3QgdmFsIExBVEVTVF9TV0FQX01TID0gMTAwTAogICAgICAgIGNvbnN0IHZhbCBMQVRFU1RfU0VUVExFX01TID0gNDAwTAogICAgfQp9Cg==
+package dev.huecoder.md3agent.ui.avatar
+
+import androidx.compose.runtime.MonotonicFrameClock
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshots.Snapshot
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.test.TestScope
+import kotlinx.coroutines.test.currentTime
+import kotlinx.coroutines.test.runTest
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import kotlin.math.abs
+
+class BotFaceTest {
+    private class Frame(val at: Long, val glyph: EyeGlyph, val scale: Float)
+
+    private class Stage {
+        val face = BotFace()
+        val frames = mutableListOf<Frame>()
+        var wanted by mutableStateOf(EyeGlyph.Plain)
+
+        fun want(glyph: EyeGlyph) {
+            wanted = glyph
+            Snapshot.sendApplyNotifications()
+        }
+
+        fun framesAfter(at: Long) = frames.filter { it.at >= at }
+    }
+
+    private fun TestScope.frameClock(tick: () -> Unit) = object : MonotonicFrameClock {
+        override suspend fun <R> withFrameNanos(onFrame: (Long) -> R): R {
+            delay(FRAME_MS)
+            tick()
+            return onFrame(currentTime * NANOS_PER_MILLI)
+        }
+    }
+
+    private fun TestScope.follow(stage: Stage): Job {
+        val clock = frameClock { stage.frames += Frame(currentTime, stage.face.glyph, stage.face.scale.value) }
+        return launch(clock) { stage.face.follow { stage.wanted } }
+    }
+
+    @Test
+    fun `a face starts plain at full size`() = runTest {
+        val stage = Stage()
+        val following = follow(stage)
+        delay(200)
+        assertEquals(EyeGlyph.Plain, stage.face.glyph)
+        assertEquals(1f, stage.face.scale.value, 1e-4f)
+        following.cancel()
+    }
+
+    @Test
+    fun `the old eyes shrink to a dot before the new glyph pops out of it and overshoots`() = runTest {
+        val stage = Stage()
+        val following = follow(stage)
+        delay(100)
+        val requestedAt = currentTime
+        stage.want(EyeGlyph.Squint)
+        delay(700)
+        val after = stage.framesAfter(requestedAt)
+        val firstNew = after.first { it.glyph == EyeGlyph.Squint }
+        assertTrue("old eyes still big at ${firstNew.scale}", firstNew.scale < 0.2f)
+        assertTrue("glyph came ${firstNew.at - requestedAt}ms late", firstNew.at - requestedAt <= LATEST_SWAP_MS)
+        val peak = after.filter { it.glyph == EyeGlyph.Squint }.maxOf { it.scale }
+        assertTrue("overshoot $peak", peak in 1.08f..1.25f)
+        assertEquals(EyeGlyph.Squint, stage.face.glyph)
+        assertEquals(1f, stage.face.scale.value, 0.01f)
+        following.cancel()
+    }
+
+    @Test
+    fun `the face is never empty while one glyph hands over to another`() = runTest {
+        val stage = Stage()
+        val following = follow(stage)
+        delay(100)
+        val requestedAt = currentTime
+        stage.want(EyeGlyph.Cross)
+        delay(700)
+        val smallest = stage.framesAfter(requestedAt).minOf { it.scale }
+        assertTrue("face went down to $smallest", smallest >= 0.1f)
+        following.cancel()
+    }
+
+    @Test
+    fun `the glyph settles at full size quickly`() = runTest {
+        val stage = Stage()
+        val following = follow(stage)
+        delay(100)
+        val requestedAt = currentTime
+        stage.want(EyeGlyph.Cross)
+        delay(700)
+        val settledAt = stage.framesAfter(requestedAt).last { abs(it.scale - 1f) > 0.03f }.at
+        assertTrue("settled after ${settledAt - requestedAt}ms", settledAt - requestedAt <= LATEST_SETTLE_MS)
+        following.cancel()
+    }
+
+    @Test
+    fun `a squint can hand over to a cross and then back to plain eyes`() = runTest {
+        val stage = Stage()
+        val following = follow(stage)
+        stage.want(EyeGlyph.Squint)
+        delay(500)
+        stage.want(EyeGlyph.Cross)
+        delay(500)
+        assertEquals(EyeGlyph.Cross, stage.face.glyph)
+        stage.want(EyeGlyph.Plain)
+        delay(500)
+        assertEquals(EyeGlyph.Plain, stage.face.glyph)
+        assertEquals(1f, stage.face.scale.value, 0.01f)
+        following.cancel()
+    }
+
+    @Test
+    fun `changing your mind mid pop never leaves the eyes invisible`() = runTest {
+        val stage = Stage()
+        val following = follow(stage)
+        delay(100)
+        listOf(EyeGlyph.Squint, EyeGlyph.Plain, EyeGlyph.Cross, EyeGlyph.Squint, EyeGlyph.Plain, EyeGlyph.Squint).forEach { glyph ->
+            stage.want(glyph)
+            delay(25)
+        }
+        delay(700)
+        assertEquals(EyeGlyph.Squint, stage.face.glyph)
+        assertEquals(1f, stage.face.scale.value, 0.01f)
+        following.cancel()
+    }
+
+    @Test
+    fun `asking for the glyph that is already shown does not make it blink`() = runTest {
+        val stage = Stage()
+        val following = follow(stage)
+        delay(100)
+        val requestedAt = currentTime
+        stage.want(EyeGlyph.Plain)
+        delay(300)
+        assertTrue(stage.framesAfter(requestedAt).all { it.scale >= 0.99f })
+        following.cancel()
+    }
+
+    private companion object {
+        const val FRAME_MS = 16L
+        const val NANOS_PER_MILLI = 1_000_000L
+        const val LATEST_SWAP_MS = 100L
+        const val LATEST_SETTLE_MS = 400L
+    }
+}

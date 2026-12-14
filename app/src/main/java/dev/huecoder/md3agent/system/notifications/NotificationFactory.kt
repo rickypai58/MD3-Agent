@@ -1,1 +1,190 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLm5vdGlmaWNhdGlvbnMKCmltcG9ydCBhbmRyb2lkLmFwcC5Ob3RpZmljYXRpb24KaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLnV0aWwuTG9nCmltcG9ydCBhbmRyb2lkeC5jb3JlLmFwcC5Ob3RpZmljYXRpb25Db21wYXQKaW1wb3J0IGFuZHJvaWR4LmNvcmUuYXBwLlJlbW90ZUlucHV0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmNvbnZlcnNhdGlvbi5BcHByb3ZhbERlY2lzaW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uLkFwcHJvdmFsUmlzawppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmNvbnZlcnNhdGlvbi5Vc2VyUXVlc3Rpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkxvY2tTY3JlZW5EZXRhaWwKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLmNoYXQuVG9vbFN0YXR1cwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUuY2hhdC50b1VpCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0LnJlYWRhYmxlQXJndW1lbnRzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlRvb2xDYWxsCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5Ub29sQ2F0YWxvZwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLnRleHQucmVzb2x2ZQoKZGF0YSBjbGFzcyBBcHByb3ZhbE5vdGljZSh2YWwgY2hhdElkOiBTdHJpbmcsIHZhbCBjaGF0VGl0bGU6IFN0cmluZywgdmFsIGNhbGw6IFRvb2xDYWxsKQoKZGF0YSBjbGFzcyBRdWVzdGlvbk5vdGljZSh2YWwgY2hhdElkOiBTdHJpbmcsIHZhbCBjaGF0VGl0bGU6IFN0cmluZywgdmFsIHByb21wdElkOiBTdHJpbmcsIHZhbCBxdWVzdGlvbjogVXNlclF1ZXN0aW9uKQoKZGF0YSBjbGFzcyBMaXZlQ29udGVudCgKICAgIHZhbCBjaGF0SWQ6IFN0cmluZz8sCiAgICB2YWwgdGl0bGU6IFN0cmluZywKICAgIHZhbCB0ZXh0OiBTdHJpbmcsCiAgICB2YWwgZGV0YWlsczogU3RyaW5nLAogICAgdmFsIGNoaXA6IFN0cmluZywKICAgIHZhbCBwdWJsaWNUaXRsZTogU3RyaW5nLAogICAgdmFsIGFjY2VudDogSW50LAogICAgdmFsIGZpbmlzaGVkOiBCb29sZWFuID0gZmFsc2UsCikKCmVudW0gY2xhc3MgUHJvbW90aW9uUnVsZSB7IE9QVF9JTiwgQ09MT1JJWkVELCBOT05FIH0KCmNsYXNzIE5vdGlmaWNhdGlvbkZhY3RvcnkocHJpdmF0ZSB2YWwgY29udGV4dDogQ29udGV4dCkgewogICAgcHJpdmF0ZSB2YXIgbGFzdFJ1bGU6IFByb21vdGlvblJ1bGU/ID0gbnVsbAoKICAgIGZ1biBzaW1wbGVXb3JrKGNvdW50OiBJbnQpOiBOb3RpZmljYXRpb24gPQogICAgICAgIE5vdGlmaWNhdGlvbkNvbXBhdC5CdWlsZGVyKGNvbnRleHQsIEFwcENoYW5uZWwuQkFDS0dST1VORF9XT1JLLmlkKQogICAgICAgICAgICAuc2V0U21hbGxJY29uKFIuZHJhd2FibGUuaWNfbm90aWZpY2F0aW9uKQogICAgICAgICAgICAuc2V0Q29udGVudFRpdGxlKGNvbnRleHQucmVzb3VyY2VzLmdldFF1YW50aXR5U3RyaW5nKFIucGx1cmFscy5ub3RpZmljYXRpb25fd29ya190aXRsZSwgY291bnQsIGNvdW50KSkKICAgICAgICAgICAgLnNldENvbnRlbnRUZXh0KGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLm5vdGlmaWNhdGlvbl93b3JrX3RleHQpKQogICAgICAgICAgICAuc2V0Q29udGVudEludGVudChBcHBOb3RpZmljYXRpb25zLm9wZW5DaGF0SW50ZW50KGNvbnRleHQsIGNoYXRJZCA9IG51bGwsIE5vdGlmaWNhdGlvbklkcy5PUEVOX0FQUF9SRVFVRVNUKSkKICAgICAgICAgICAgLmFkZEFjdGlvbigwLCBjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5ub3RpZmljYXRpb25fd29ya19zdG9wKSwgQXBwTm90aWZpY2F0aW9ucy5zdG9wQWxsSW50ZW50KGNvbnRleHQpKQogICAgICAgICAgICAuc2V0T25nb2luZyh0cnVlKQogICAgICAgICAgICAuc2V0U2lsZW50KHRydWUpCiAgICAgICAgICAgIC5zZXRGb3JlZ3JvdW5kU2VydmljZUJlaGF2aW9yKE5vdGlmaWNhdGlvbkNvbXBhdC5GT1JFR1JPVU5EX1NFUlZJQ0VfSU1NRURJQVRFKQogICAgICAgICAgICAuYnVpbGQoKQoKICAgIGZ1biBsaXZlKGNvbnRlbnQ6IExpdmVDb250ZW50LCBsb2NrU2NyZWVuOiBMb2NrU2NyZWVuRGV0YWlsKTogTm90aWZpY2F0aW9uIHsKICAgICAgICB2YWwgb3B0SW4gPSBsaXZlQnVpbGRlcihjb250ZW50LCBsb2NrU2NyZWVuKS5zZXRSZXF1ZXN0UHJvbW90ZWRPbmdvaW5nKHRydWUpLmJ1aWxkKCkKICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UIDwgQnVpbGQuVkVSU0lPTl9DT0RFUy5CQUtMQVZBKSByZXR1cm4gb3B0SW4KICAgICAgICBpZiAoTm90aWZpY2F0aW9uQ29tcGF0Lmhhc1Byb21vdGFibGVDaGFyYWN0ZXJpc3RpY3Mob3B0SW4pKSByZXR1cm4gb3B0SW4uYWxzbyB7IG5vdGUoUHJvbW90aW9uUnVsZS5PUFRfSU4pIH0KICAgICAgICB2YWwgY29sb3JpemVkID0gbGl2ZUJ1aWxkZXIoY29udGVudCwgbG9ja1NjcmVlbikuc2V0Q29sb3JpemVkKHRydWUpLmJ1aWxkKCkKICAgICAgICByZXR1cm4gaWYgKE5vdGlmaWNhdGlvbkNvbXBhdC5oYXNQcm9tb3RhYmxlQ2hhcmFjdGVyaXN0aWNzKGNvbG9yaXplZCkpIGNvbG9yaXplZC5hbHNvIHsgbm90ZShQcm9tb3Rpb25SdWxlLkNPTE9SSVpFRCkgfSBlbHNlIG9wdEluLmFsc28geyBub3RlKFByb21vdGlvblJ1bGUuTk9ORSkgfQogICAgfQoKICAgIGZ1biBhcHByb3ZhbChub3RpY2U6IEFwcHJvdmFsTm90aWNlLCB3aXRoQnV0dG9uczogQm9vbGVhbiwgbG9ja1NjcmVlbjogTG9ja1NjcmVlbkRldGFpbCk6IE5vdGlmaWNhdGlvbiB7CiAgICAgICAgdmFsIHRvb2xUaXRsZSA9IFRvb2xDYXRhbG9nLm9mKG5vdGljZS5jYWxsLm5hbWUpLnRpdGxlLnJlc29sdmUoY29udGV4dCkKICAgICAgICB2YWwgZGV0YWlscyA9IHJlYWRhYmxlQXJndW1lbnRzKG5vdGljZS5jYWxsLnRvVWkoVG9vbFN0YXR1cy5BV0FJVElOR19BUFBST1ZBTCkuYXJndW1lbnRzKS50YWtlKERFVEFJTFNfTUFYX0NIQVJTKQogICAgICAgIHZhbCBidWlsZGVyID0gTm90aWZpY2F0aW9uQ29tcGF0LkJ1aWxkZXIoY29udGV4dCwgQXBwQ2hhbm5lbC5BUFBST1ZBTFMuaWQpCiAgICAgICAgICAgIC5zZXRTbWFsbEljb24oUi5kcmF3YWJsZS5pY19ub3RpZmljYXRpb24pCiAgICAgICAgICAgIC5zZXRDb250ZW50VGl0bGUoY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcuYXBwcm92YWxfdGl0bGUsIHRvb2xUaXRsZSkpCiAgICAgICAgICAgIC5zZXRDb250ZW50VGV4dChkZXRhaWxzLmxpbmVTZXF1ZW5jZSgpLmZpcnN0T3JOdWxsKCkub3JFbXB0eSgpLmlmRW1wdHkgeyBub3RpY2UuY2hhdFRpdGxlIH0pCiAgICAgICAgICAgIC5zZXRTdHlsZShOb3RpZmljYXRpb25Db21wYXQuQmlnVGV4dFN0eWxlKCkuYmlnVGV4dChkZXRhaWxzLmlmRW1wdHkgeyBub3RpY2UuY2hhdFRpdGxlIH0pLnNldFN1bW1hcnlUZXh0KG5vdGljZS5jaGF0VGl0bGUpKQogICAgICAgICAgICAuc2V0Q29udGVudEludGVudChBcHBOb3RpZmljYXRpb25zLm9wZW5DaGF0SW50ZW50KGNvbnRleHQsIG5vdGljZS5jaGF0SWQsIG5vdGljZS5jaGF0SWQuaGFzaENvZGUoKSkpCiAgICAgICAgICAgIC5zZXRBdXRvQ2FuY2VsKHRydWUpCiAgICAgICAgICAgIC5zZXRDYXRlZ29yeShOb3RpZmljYXRpb25Db21wYXQuQ0FURUdPUllfUkVNSU5ERVIpCiAgICAgICAgICAgIC53aXRoTG9ja1NjcmVlbihsb2NrU2NyZWVuLCBjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5ub3RpZmljYXRpb25fYXBwcm92YWxfdGl0bGUpKQogICAgICAgIGlmICh3aXRoQnV0dG9ucykgewogICAgICAgICAgICB2YWwgbmVlZHNVbmxvY2sgPSBBcHByb3ZhbFJpc2sucmVxdWlyZXNVbmxvY2sobm90aWNlLmNhbGwubmFtZSkKICAgICAgICAgICAgYnVpbGRlci5hZGRBY3Rpb24oYXBwcm92YWxBY3Rpb24obm90aWNlLCBBcHByb3ZhbERlY2lzaW9uLkFMTE9XLCBSLnN0cmluZy5hcHByb3ZhbF9hbGxvdywgbmVlZHNVbmxvY2spKQogICAgICAgICAgICBidWlsZGVyLmFkZEFjdGlvbihhcHByb3ZhbEFjdGlvbihub3RpY2UsIEFwcHJvdmFsRGVjaXNpb24uREVOWSwgUi5zdHJpbmcuYXBwcm92YWxfZGVueSwgYXV0aGVudGljYXRlID0gZmFsc2UpKQogICAgICAgICAgICBidWlsZGVyLmFkZEFjdGlvbihhcHByb3ZhbEFjdGlvbihub3RpY2UsIEFwcHJvdmFsRGVjaXNpb24uQUxMT1dfRk9SX1NFU1NJT04sIFIuc3RyaW5nLm5vdGlmaWNhdGlvbl9hcHByb3ZhbF9hbHdheXMsIG5lZWRzVW5sb2NrKSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGJ1aWxkZXIuYnVpbGQoKQogICAgfQoKICAgIGZ1biBxdWVzdGlvbihub3RpY2U6IFF1ZXN0aW9uTm90aWNlLCBsb2NrU2NyZWVuOiBMb2NrU2NyZWVuRGV0YWlsKTogTm90aWZpY2F0aW9uIHsKICAgICAgICB2YWwgcXVlc3Rpb24gPSBub3RpY2UucXVlc3Rpb24KICAgICAgICB2YWwgb3B0aW9uTGluZXMgPSBxdWVzdGlvbi5vcHRpb25zLm1hcEluZGV4ZWQgeyBpbmRleCwgb3B0aW9uIC0+ICIke2luZGV4ICsgMX0uICR7b3B0aW9uLmxhYmVsfSR7b3B0aW9uLmRlc2NyaXB0aW9uPy5sZXQgeyAiIOKAlCAkaXQiIH0ub3JFbXB0eSgpfSIgfQogICAgICAgIHZhbCBidXR0b25zID0gaWYgKHF1ZXN0aW9uLm11bHRpU2VsZWN0KSBlbXB0eUxpc3QoKSBlbHNlIHF1ZXN0aW9uLm9wdGlvbnMudGFrZShkaXJlY3RCdXR0b25zKHF1ZXN0aW9uKSkKICAgICAgICB2YWwgYnVpbGRlciA9IE5vdGlmaWNhdGlvbkNvbXBhdC5CdWlsZGVyKGNvbnRleHQsIEFwcENoYW5uZWwuQVBQUk9WQUxTLmlkKQogICAgICAgICAgICAuc2V0U21hbGxJY29uKFIuZHJhd2FibGUuaWNfbm90aWZpY2F0aW9uKQogICAgICAgICAgICAuc2V0Q29udGVudFRpdGxlKHF1ZXN0aW9uLnF1ZXN0aW9uKQogICAgICAgICAgICAuc2V0Q29udGVudFRleHQocXVlc3Rpb24ub3B0aW9ucy5qb2luVG9TdHJpbmcoIiDCtyAiKSB7IGl0LmxhYmVsIH0pCiAgICAgICAgICAgIC5zZXRTdHlsZShOb3RpZmljYXRpb25Db21wYXQuQmlnVGV4dFN0eWxlKCkuYmlnVGV4dCgobGlzdE9mKHF1ZXN0aW9uLnF1ZXN0aW9uKSArIG9wdGlvbkxpbmVzKS5qb2luVG9TdHJpbmcoIlxuIikpLnNldFN1bW1hcnlUZXh0KG5vdGljZS5jaGF0VGl0bGUpKQogICAgICAgICAgICAuc2V0Q29udGVudEludGVudChBcHBOb3RpZmljYXRpb25zLm9wZW5DaGF0SW50ZW50KGNvbnRleHQsIG5vdGljZS5jaGF0SWQsIG5vdGljZS5jaGF0SWQuaGFzaENvZGUoKSkpCiAgICAgICAgICAgIC5zZXRBdXRvQ2FuY2VsKHRydWUpCiAgICAgICAgICAgIC5zZXRDYXRlZ29yeShOb3RpZmljYXRpb25Db21wYXQuQ0FURUdPUllfUkVNSU5ERVIpCiAgICAgICAgICAgIC53aXRoTG9ja1NjcmVlbihsb2NrU2NyZWVuLCBjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5ub3RpZmljYXRpb25fYXBwcm92YWxfdGl0bGUpKQogICAgICAgIGJ1dHRvbnMuZm9yRWFjaEluZGV4ZWQgeyBzbG90LCBvcHRpb24gLT4gYnVpbGRlci5hZGRBY3Rpb24oYW5zd2VyQWN0aW9uKG5vdGljZSwgb3B0aW9uLmxhYmVsLCBzbG90KSkgfQogICAgICAgIGlmIChxdWVzdGlvbi5hbGxvd0N1c3RvbSB8fCBxdWVzdGlvbi5vcHRpb25zLnNpemUgPiBidXR0b25zLnNpemUpIGJ1aWxkZXIuYWRkQWN0aW9uKHR5cGVkQWN0aW9uKG5vdGljZSkpCiAgICAgICAgcmV0dXJuIGJ1aWxkZXIuYnVpbGQoKQogICAgfQoKICAgIGZ1biByZXN1bHQoY2hhdElkOiBTdHJpbmcsIGNoYXRUaXRsZTogU3RyaW5nLCBwcmV2aWV3OiBTdHJpbmcsIHN1Y2NlZWRlZDogQm9vbGVhbiwgbG9ja1NjcmVlbjogTG9ja1NjcmVlbkRldGFpbCk6IE5vdGlmaWNhdGlvbiB7CiAgICAgICAgdmFsIHRpdGxlID0gY29udGV4dC5nZXRTdHJpbmcoaWYgKHN1Y2NlZWRlZCkgUi5zdHJpbmcubm90aWZpY2F0aW9uX2RvbmVfdGl0bGUgZWxzZSBSLnN0cmluZy5ub3RpZmljYXRpb25fZmFpbGVkX3RpdGxlKQogICAgICAgIHJldHVybiBOb3RpZmljYXRpb25Db21wYXQuQnVpbGRlcihjb250ZXh0LCBBcHBDaGFubmVsLlJFU1VMVFMuaWQpCiAgICAgICAgICAgIC5zZXRTbWFsbEljb24oUi5kcmF3YWJsZS5pY19ub3RpZmljYXRpb24pCiAgICAgICAgICAgIC5zZXRDb2xvcihjb250ZXh0LmdldENvbG9yKGlmIChzdWNjZWVkZWQpIFIuY29sb3Iubm90aWZpY2F0aW9uX2FjY2VudF9kb25lIGVsc2UgUi5jb2xvci5ub3RpZmljYXRpb25fYWNjZW50X2ZhaWxlZCkpCiAgICAgICAgICAgIC5zZXRDb250ZW50VGl0bGUodGl0bGUpCiAgICAgICAgICAgIC5zZXRDb250ZW50VGV4dChjaGF0VGl0bGUpCiAgICAgICAgICAgIC5zZXRTdHlsZShOb3RpZmljYXRpb25Db21wYXQuQmlnVGV4dFN0eWxlKCkuYmlnVGV4dChwcmV2aWV3LmlmRW1wdHkgeyBjaGF0VGl0bGUgfSkuc2V0U3VtbWFyeVRleHQoY2hhdFRpdGxlKSkKICAgICAgICAgICAgLnNldENvbnRlbnRJbnRlbnQoQXBwTm90aWZpY2F0aW9ucy5vcGVuQ2hhdEludGVudChjb250ZXh0LCBjaGF0SWQsIGNoYXRJZC5oYXNoQ29kZSgpKSkKICAgICAgICAgICAgLnNldEF1dG9DYW5jZWwodHJ1ZSkKICAgICAgICAgICAgLnNldENhdGVnb3J5KE5vdGlmaWNhdGlvbkNvbXBhdC5DQVRFR09SWV9TVEFUVVMpCiAgICAgICAgICAgIC53aXRoTG9ja1NjcmVlbihsb2NrU2NyZWVuLCB0aXRsZSkKICAgICAgICAgICAgLmJ1aWxkKCkKICAgIH0KCiAgICBmdW4gd2FpdGluZyhjaGF0SWQ6IFN0cmluZywgY2hhdFRpdGxlOiBTdHJpbmcsIGxvY2tTY3JlZW46IExvY2tTY3JlZW5EZXRhaWwpOiBOb3RpZmljYXRpb24gPQogICAgICAgIE5vdGlmaWNhdGlvbkNvbXBhdC5CdWlsZGVyKGNvbnRleHQsIEFwcENoYW5uZWwuQVBQUk9WQUxTLmlkKQogICAgICAgICAgICAuc2V0U21hbGxJY29uKFIuZHJhd2FibGUuaWNfbm90aWZpY2F0aW9uKQogICAgICAgICAgICAuc2V0Q29udGVudFRpdGxlKGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLm5vdGlmaWNhdGlvbl9hcHByb3ZhbF90aXRsZSkpCiAgICAgICAgICAgIC5zZXRDb250ZW50VGV4dChjaGF0VGl0bGUpCiAgICAgICAgICAgIC5zZXRDb250ZW50SW50ZW50KEFwcE5vdGlmaWNhdGlvbnMub3BlbkNoYXRJbnRlbnQoY29udGV4dCwgY2hhdElkLCBjaGF0SWQuaGFzaENvZGUoKSkpCiAgICAgICAgICAgIC5zZXRBdXRvQ2FuY2VsKHRydWUpCiAgICAgICAgICAgIC5zZXRDYXRlZ29yeShOb3RpZmljYXRpb25Db21wYXQuQ0FURUdPUllfUkVNSU5ERVIpCiAgICAgICAgICAgIC53aXRoTG9ja1NjcmVlbihsb2NrU2NyZWVuLCBjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5ub3RpZmljYXRpb25fYXBwcm92YWxfdGl0bGUpKQogICAgICAgICAgICAuYnVpbGQoKQoKICAgIHByaXZhdGUgZnVuIGxpdmVCdWlsZGVyKGNvbnRlbnQ6IExpdmVDb250ZW50LCBsb2NrU2NyZWVuOiBMb2NrU2NyZWVuRGV0YWlsKTogTm90aWZpY2F0aW9uQ29tcGF0LkJ1aWxkZXIgPQogICAgICAgIE5vdGlmaWNhdGlvbkNvbXBhdC5CdWlsZGVyKGNvbnRleHQsIEFwcENoYW5uZWwuQkFDS0dST1VORF9XT1JLLmlkKQogICAgICAgICAgICAuc2V0U21hbGxJY29uKFIuZHJhd2FibGUuaWNfbm90aWZpY2F0aW9uKQogICAgICAgICAgICAuc2V0Q29sb3IoY29udGVudC5hY2NlbnQpCiAgICAgICAgICAgIC5zZXRDb250ZW50VGl0bGUoY29udGVudC50aXRsZSkKICAgICAgICAgICAgLnNldENvbnRlbnRUZXh0KGNvbnRlbnQudGV4dCkKICAgICAgICAgICAgLnNldFN0eWxlKE5vdGlmaWNhdGlvbkNvbXBhdC5CaWdUZXh0U3R5bGUoKS5iaWdUZXh0KGNvbnRlbnQuZGV0YWlscykpCiAgICAgICAgICAgIC5zZXRTaG9ydENyaXRpY2FsVGV4dChjb250ZW50LmNoaXApCiAgICAgICAgICAgIC5zZXRDb250ZW50SW50ZW50KEFwcE5vdGlmaWNhdGlvbnMub3BlbkNoYXRJbnRlbnQoY29udGV4dCwgY29udGVudC5jaGF0SWQsIE5vdGlmaWNhdGlvbklkcy5PUEVOX0FQUF9SRVFVRVNUKSkKICAgICAgICAgICAgLmFwcGx5IHsKICAgICAgICAgICAgICAgIGlmIChjb250ZW50LmZpbmlzaGVkKSByZXR1cm5AYXBwbHkKICAgICAgICAgICAgICAgIHNldFByb2dyZXNzKDAsIDAsIHRydWUpCiAgICAgICAgICAgICAgICBhZGRBY3Rpb24oMCwgY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcubm90aWZpY2F0aW9uX3dvcmtfc3RvcCksIEFwcE5vdGlmaWNhdGlvbnMuc3RvcEFsbEludGVudChjb250ZXh0KSkKICAgICAgICAgICAgfQogICAgICAgICAgICAuc2V0Q2F0ZWdvcnkoTm90aWZpY2F0aW9uQ29tcGF0LkNBVEVHT1JZX1BST0dSRVNTKQogICAgICAgICAgICAuc2V0T25nb2luZyh0cnVlKQogICAgICAgICAgICAuc2V0U2lsZW50KHRydWUpCiAgICAgICAgICAgIC5zZXRPbmx5QWxlcnRPbmNlKHRydWUpCiAgICAgICAgICAgIC5zZXRGb3JlZ3JvdW5kU2VydmljZUJlaGF2aW9yKE5vdGlmaWNhdGlvbkNvbXBhdC5GT1JFR1JPVU5EX1NFUlZJQ0VfSU1NRURJQVRFKQogICAgICAgICAgICAud2l0aExvY2tTY3JlZW4obG9ja1NjcmVlbiwgY29udGVudC5wdWJsaWNUaXRsZSwgY29udGVudC5jaGlwKQoKICAgIHByaXZhdGUgZnVuIE5vdGlmaWNhdGlvbkNvbXBhdC5CdWlsZGVyLndpdGhMb2NrU2NyZWVuKGxvY2tTY3JlZW46IExvY2tTY3JlZW5EZXRhaWwsIHB1YmxpY1RpdGxlOiBTdHJpbmcsIGNoaXA6IFN0cmluZz8gPSBudWxsKTogTm90aWZpY2F0aW9uQ29tcGF0LkJ1aWxkZXIgPQogICAgICAgIHdoZW4gKGxvY2tTY3JlZW4pIHsKICAgICAgICAgICAgTG9ja1NjcmVlbkRldGFpbC5FVkVSWVRISU5HIC0+IHNldFZpc2liaWxpdHkoTm90aWZpY2F0aW9uQ29tcGF0LlZJU0lCSUxJVFlfUFVCTElDKQogICAgICAgICAgICBMb2NrU2NyZWVuRGV0YWlsLlNUQVRVU19PTkxZIC0+IHNldFZpc2liaWxpdHkoTm90aWZpY2F0aW9uQ29tcGF0LlZJU0lCSUxJVFlfUFJJVkFURSkuc2V0UHVibGljVmVyc2lvbihwdWJsaWNWZXJzaW9uKHB1YmxpY1RpdGxlLCBjaGlwKSkKICAgICAgICAgICAgTG9ja1NjcmVlbkRldGFpbC5OT1RISU5HIC0+IHNldFZpc2liaWxpdHkoTm90aWZpY2F0aW9uQ29tcGF0LlZJU0lCSUxJVFlfU0VDUkVUKQogICAgICAgIH0KCiAgICBwcml2YXRlIGZ1biBwdWJsaWNWZXJzaW9uKHRpdGxlOiBTdHJpbmcsIGNoaXA6IFN0cmluZz8pOiBOb3RpZmljYXRpb24gPQogICAgICAgIE5vdGlmaWNhdGlvbkNvbXBhdC5CdWlsZGVyKGNvbnRleHQsIEFwcENoYW5uZWwuQVBQUk9WQUxTLmlkKQogICAgICAgICAgICAuc2V0U21hbGxJY29uKFIuZHJhd2FibGUuaWNfbm90aWZpY2F0aW9uKQogICAgICAgICAgICAuc2V0Q29udGVudFRpdGxlKHRpdGxlKQogICAgICAgICAgICAuYXBwbHkgeyBjaGlwPy5sZXQgeyBzZXRTaG9ydENyaXRpY2FsVGV4dChpdCkgfSB9CiAgICAgICAgICAgIC5idWlsZCgpCgogICAgcHJpdmF0ZSBmdW4gZGlyZWN0QnV0dG9ucyhxdWVzdGlvbjogVXNlclF1ZXN0aW9uKTogSW50ID0KICAgICAgICBpZiAocXVlc3Rpb24uYWxsb3dDdXN0b20gfHwgcXVlc3Rpb24ub3B0aW9ucy5zaXplID4gTUFYX0FDVElPTlMpIE1BWF9BQ1RJT05TIC0gMSBlbHNlIE1BWF9BQ1RJT05TCgogICAgcHJpdmF0ZSBmdW4gYW5zd2VyQWN0aW9uKG5vdGljZTogUXVlc3Rpb25Ob3RpY2UsIG9wdGlvbjogU3RyaW5nLCBzbG90OiBJbnQpOiBOb3RpZmljYXRpb25Db21wYXQuQWN0aW9uID0KICAgICAgICBOb3RpZmljYXRpb25Db21wYXQuQWN0aW9uLkJ1aWxkZXIoMCwgb3B0aW9uLCBBcHBOb3RpZmljYXRpb25zLmFuc3dlckludGVudChjb250ZXh0LCBub3RpY2UuY2hhdElkLCBub3RpY2UucHJvbXB0SWQsIG9wdGlvbiwgc2xvdCkpLmJ1aWxkKCkKCiAgICBwcml2YXRlIGZ1biB0eXBlZEFjdGlvbihub3RpY2U6IFF1ZXN0aW9uTm90aWNlKTogTm90aWZpY2F0aW9uQ29tcGF0LkFjdGlvbiB7CiAgICAgICAgdmFsIGlucHV0ID0gUmVtb3RlSW5wdXQuQnVpbGRlcihBcHBOb3RpZmljYXRpb25zLlJFUExZX0tFWSkuc2V0TGFiZWwoY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcubm90aWZpY2F0aW9uX3F1ZXN0aW9uX3JlcGx5KSkuYnVpbGQoKQogICAgICAgIHJldHVybiBOb3RpZmljYXRpb25Db21wYXQuQWN0aW9uLkJ1aWxkZXIoMCwgY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcubm90aWZpY2F0aW9uX3F1ZXN0aW9uX290aGVyKSwgQXBwTm90aWZpY2F0aW9ucy5hbnN3ZXJJbnRlbnQoY29udGV4dCwgbm90aWNlLmNoYXRJZCwgbm90aWNlLnByb21wdElkLCBvcHRpb24gPSBudWxsLCBzbG90ID0gTUFYX0FDVElPTlMpKQogICAgICAgICAgICAuYWRkUmVtb3RlSW5wdXQoaW5wdXQpCiAgICAgICAgICAgIC5zZXRBbGxvd0dlbmVyYXRlZFJlcGxpZXMoZmFsc2UpCiAgICAgICAgICAgIC5idWlsZCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYXBwcm92YWxBY3Rpb24obm90aWNlOiBBcHByb3ZhbE5vdGljZSwgZGVjaXNpb246IEFwcHJvdmFsRGVjaXNpb24sIGxhYmVsOiBJbnQsIGF1dGhlbnRpY2F0ZTogQm9vbGVhbik6IE5vdGlmaWNhdGlvbkNvbXBhdC5BY3Rpb24gPQogICAgICAgIE5vdGlmaWNhdGlvbkNvbXBhdC5BY3Rpb24uQnVpbGRlcigwLCBjb250ZXh0LmdldFN0cmluZyhsYWJlbCksIEFwcE5vdGlmaWNhdGlvbnMuYXBwcm92YWxJbnRlbnQoY29udGV4dCwgbm90aWNlLmNoYXRJZCwgbm90aWNlLmNhbGwuaWQsIGRlY2lzaW9uKSkKICAgICAgICAgICAgLnNldEF1dGhlbnRpY2F0aW9uUmVxdWlyZWQoYXV0aGVudGljYXRlKQogICAgICAgICAgICAuYnVpbGQoKQoKICAgIHByaXZhdGUgZnVuIG5vdGUocnVsZTogUHJvbW90aW9uUnVsZSkgewogICAgICAgIGlmIChydWxlID09IGxhc3RSdWxlKSByZXR1cm4KICAgICAgICBsYXN0UnVsZSA9IHJ1bGUKICAgICAgICBMb2cuaShBcHBOb3RpZmljYXRpb25zLlRBRywgImxpdmUgdXBkYXRlIHJ1bGU9JHJ1bGUiKQogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIERFVEFJTFNfTUFYX0NIQVJTID0gNDAwCiAgICAgICAgY29uc3QgdmFsIE1BWF9BQ1RJT05TID0gMwogICAgfQp9Cg==
+package dev.huecoder.md3agent.system.notifications
+
+import android.app.Notification
+import android.content.Context
+import android.os.Build
+import android.util.Log
+import androidx.core.app.NotificationCompat
+import androidx.core.app.RemoteInput
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.conversation.ApprovalDecision
+import dev.huecoder.md3agent.conversation.ApprovalRisk
+import dev.huecoder.md3agent.conversation.UserQuestion
+import dev.huecoder.md3agent.data.settings.LockScreenDetail
+import dev.huecoder.md3agent.feature.chat.ToolStatus
+import dev.huecoder.md3agent.feature.chat.toUi
+import dev.huecoder.md3agent.feature.chat.readableArguments
+import dev.huecoder.md3agent.llm.ToolCall
+import dev.huecoder.md3agent.ui.components.ToolCatalog
+import dev.huecoder.md3agent.ui.text.resolve
+
+data class ApprovalNotice(val chatId: String, val chatTitle: String, val call: ToolCall)
+
+data class QuestionNotice(val chatId: String, val chatTitle: String, val promptId: String, val question: UserQuestion)
+
+data class LiveContent(
+    val chatId: String?,
+    val title: String,
+    val text: String,
+    val details: String,
+    val chip: String,
+    val publicTitle: String,
+    val accent: Int,
+    val finished: Boolean = false,
+)
+
+enum class PromotionRule { OPT_IN, COLORIZED, NONE }
+
+class NotificationFactory(private val context: Context) {
+    private var lastRule: PromotionRule? = null
+
+    fun simpleWork(count: Int): Notification =
+        NotificationCompat.Builder(context, AppChannel.BACKGROUND_WORK.id)
+            .setSmallIcon(R.drawable.ic_notification)
+            .setContentTitle(context.resources.getQuantityString(R.plurals.notification_work_title, count, count))
+            .setContentText(context.getString(R.string.notification_work_text))
+            .setContentIntent(AppNotifications.openChatIntent(context, chatId = null, NotificationIds.OPEN_APP_REQUEST))
+            .addAction(0, context.getString(R.string.notification_work_stop), AppNotifications.stopAllIntent(context))
+            .setOngoing(true)
+            .setSilent(true)
+            .setForegroundServiceBehavior(NotificationCompat.FOREGROUND_SERVICE_IMMEDIATE)
+            .build()
+
+    fun live(content: LiveContent, lockScreen: LockScreenDetail): Notification {
+        val optIn = liveBuilder(content, lockScreen).setRequestPromotedOngoing(true).build()
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.BAKLAVA) return optIn
+        if (NotificationCompat.hasPromotableCharacteristics(optIn)) return optIn.also { note(PromotionRule.OPT_IN) }
+        val colorized = liveBuilder(content, lockScreen).setColorized(true).build()
+        return if (NotificationCompat.hasPromotableCharacteristics(colorized)) colorized.also { note(PromotionRule.COLORIZED) } else optIn.also { note(PromotionRule.NONE) }
+    }
+
+    fun approval(notice: ApprovalNotice, withButtons: Boolean, lockScreen: LockScreenDetail): Notification {
+        val toolTitle = ToolCatalog.of(notice.call.name).title.resolve(context)
+        val details = readableArguments(notice.call.toUi(ToolStatus.AWAITING_APPROVAL).arguments).take(DETAILS_MAX_CHARS)
+        val builder = NotificationCompat.Builder(context, AppChannel.APPROVALS.id)
+            .setSmallIcon(R.drawable.ic_notification)
+            .setContentTitle(context.getString(R.string.approval_title, toolTitle))
+            .setContentText(details.lineSequence().firstOrNull().orEmpty().ifEmpty { notice.chatTitle })
+            .setStyle(NotificationCompat.BigTextStyle().bigText(details.ifEmpty { notice.chatTitle }).setSummaryText(notice.chatTitle))
+            .setContentIntent(AppNotifications.openChatIntent(context, notice.chatId, notice.chatId.hashCode()))
+            .setAutoCancel(true)
+            .setCategory(NotificationCompat.CATEGORY_REMINDER)
+            .withLockScreen(lockScreen, context.getString(R.string.notification_approval_title))
+        if (withButtons) {
+            val needsUnlock = ApprovalRisk.requiresUnlock(notice.call.name)
+            builder.addAction(approvalAction(notice, ApprovalDecision.ALLOW, R.string.approval_allow, needsUnlock))
+            builder.addAction(approvalAction(notice, ApprovalDecision.DENY, R.string.approval_deny, authenticate = false))
+            builder.addAction(approvalAction(notice, ApprovalDecision.ALLOW_FOR_SESSION, R.string.notification_approval_always, needsUnlock))
+        }
+        return builder.build()
+    }
+
+    fun question(notice: QuestionNotice, lockScreen: LockScreenDetail): Notification {
+        val question = notice.question
+        val optionLines = question.options.mapIndexed { index, option -> "${index + 1}. ${option.label}${option.description?.let { " — $it" }.orEmpty()}" }
+        val buttons = if (question.multiSelect) emptyList() else question.options.take(directButtons(question))
+        val builder = NotificationCompat.Builder(context, AppChannel.APPROVALS.id)
+            .setSmallIcon(R.drawable.ic_notification)
+            .setContentTitle(question.question)
+            .setContentText(question.options.joinToString(" · ") { it.label })
+            .setStyle(NotificationCompat.BigTextStyle().bigText((listOf(question.question) + optionLines).joinToString("\n")).setSummaryText(notice.chatTitle))
+            .setContentIntent(AppNotifications.openChatIntent(context, notice.chatId, notice.chatId.hashCode()))
+            .setAutoCancel(true)
+            .setCategory(NotificationCompat.CATEGORY_REMINDER)
+            .withLockScreen(lockScreen, context.getString(R.string.notification_approval_title))
+        buttons.forEachIndexed { slot, option -> builder.addAction(answerAction(notice, option.label, slot)) }
+        if (question.allowCustom || question.options.size > buttons.size) builder.addAction(typedAction(notice))
+        return builder.build()
+    }
+
+    fun result(chatId: String, chatTitle: String, preview: String, succeeded: Boolean, lockScreen: LockScreenDetail): Notification {
+        val title = context.getString(if (succeeded) R.string.notification_done_title else R.string.notification_failed_title)
+        return NotificationCompat.Builder(context, AppChannel.RESULTS.id)
+            .setSmallIcon(R.drawable.ic_notification)
+            .setColor(context.getColor(if (succeeded) R.color.notification_accent_done else R.color.notification_accent_failed))
+            .setContentTitle(title)
+            .setContentText(chatTitle)
+            .setStyle(NotificationCompat.BigTextStyle().bigText(preview.ifEmpty { chatTitle }).setSummaryText(chatTitle))
+            .setContentIntent(AppNotifications.openChatIntent(context, chatId, chatId.hashCode()))
+            .setAutoCancel(true)
+            .setCategory(NotificationCompat.CATEGORY_STATUS)
+            .withLockScreen(lockScreen, title)
+            .build()
+    }
+
+    fun waiting(chatId: String, chatTitle: String, lockScreen: LockScreenDetail): Notification =
+        NotificationCompat.Builder(context, AppChannel.APPROVALS.id)
+            .setSmallIcon(R.drawable.ic_notification)
+            .setContentTitle(context.getString(R.string.notification_approval_title))
+            .setContentText(chatTitle)
+            .setContentIntent(AppNotifications.openChatIntent(context, chatId, chatId.hashCode()))
+            .setAutoCancel(true)
+            .setCategory(NotificationCompat.CATEGORY_REMINDER)
+            .withLockScreen(lockScreen, context.getString(R.string.notification_approval_title))
+            .build()
+
+    private fun liveBuilder(content: LiveContent, lockScreen: LockScreenDetail): NotificationCompat.Builder =
+        NotificationCompat.Builder(context, AppChannel.BACKGROUND_WORK.id)
+            .setSmallIcon(R.drawable.ic_notification)
+            .setColor(content.accent)
+            .setContentTitle(content.title)
+            .setContentText(content.text)
+            .setStyle(NotificationCompat.BigTextStyle().bigText(content.details))
+            .setShortCriticalText(content.chip)
+            .setContentIntent(AppNotifications.openChatIntent(context, content.chatId, NotificationIds.OPEN_APP_REQUEST))
+            .apply {
+                if (content.finished) return@apply
+                setProgress(0, 0, true)
+                addAction(0, context.getString(R.string.notification_work_stop), AppNotifications.stopAllIntent(context))
+            }
+            .setCategory(NotificationCompat.CATEGORY_PROGRESS)
+            .setOngoing(true)
+            .setSilent(true)
+            .setOnlyAlertOnce(true)
+            .setForegroundServiceBehavior(NotificationCompat.FOREGROUND_SERVICE_IMMEDIATE)
+            .withLockScreen(lockScreen, content.publicTitle, content.chip)
+
+    private fun NotificationCompat.Builder.withLockScreen(lockScreen: LockScreenDetail, publicTitle: String, chip: String? = null): NotificationCompat.Builder =
+        when (lockScreen) {
+            LockScreenDetail.EVERYTHING -> setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
+            LockScreenDetail.STATUS_ONLY -> setVisibility(NotificationCompat.VISIBILITY_PRIVATE).setPublicVersion(publicVersion(publicTitle, chip))
+            LockScreenDetail.NOTHING -> setVisibility(NotificationCompat.VISIBILITY_SECRET)
+        }
+
+    private fun publicVersion(title: String, chip: String?): Notification =
+        NotificationCompat.Builder(context, AppChannel.APPROVALS.id)
+            .setSmallIcon(R.drawable.ic_notification)
+            .setContentTitle(title)
+            .apply { chip?.let { setShortCriticalText(it) } }
+            .build()
+
+    private fun directButtons(question: UserQuestion): Int =
+        if (question.allowCustom || question.options.size > MAX_ACTIONS) MAX_ACTIONS - 1 else MAX_ACTIONS
+
+    private fun answerAction(notice: QuestionNotice, option: String, slot: Int): NotificationCompat.Action =
+        NotificationCompat.Action.Builder(0, option, AppNotifications.answerIntent(context, notice.chatId, notice.promptId, option, slot)).build()
+
+    private fun typedAction(notice: QuestionNotice): NotificationCompat.Action {
+        val input = RemoteInput.Builder(AppNotifications.REPLY_KEY).setLabel(context.getString(R.string.notification_question_reply)).build()
+        return NotificationCompat.Action.Builder(0, context.getString(R.string.notification_question_other), AppNotifications.answerIntent(context, notice.chatId, notice.promptId, option = null, slot = MAX_ACTIONS))
+            .addRemoteInput(input)
+            .setAllowGeneratedReplies(false)
+            .build()
+    }
+
+    private fun approvalAction(notice: ApprovalNotice, decision: ApprovalDecision, label: Int, authenticate: Boolean): NotificationCompat.Action =
+        NotificationCompat.Action.Builder(0, context.getString(label), AppNotifications.approvalIntent(context, notice.chatId, notice.call.id, decision))
+            .setAuthenticationRequired(authenticate)
+            .build()
+
+    private fun note(rule: PromotionRule) {
+        if (rule == lastRule) return
+        lastRule = rule
+        Log.i(AppNotifications.TAG, "live update rule=$rule")
+    }
+
+    private companion object {
+        const val DETAILS_MAX_CHARS = 400
+        const val MAX_ACTIONS = 3
+    }
+}

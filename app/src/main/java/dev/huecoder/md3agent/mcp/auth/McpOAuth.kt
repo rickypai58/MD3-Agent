@@ -1,1 +1,172 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubWNwLmF1dGgKCmltcG9ydCBhbmRyb2lkLnV0aWwuQmFzZTY0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5NY3BPQXV0aFNlc3Npb24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uQXJyYXkKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25PYmplY3QKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25QcmltaXRpdmUKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLmJ1aWxkSnNvbk9iamVjdAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uY29udGVudE9yTnVsbAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24ubG9uZ09yTnVsbAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24ucHV0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5wdXRKc29uQXJyYXkKaW1wb3J0IG9raHR0cDMuRm9ybUJvZHkKaW1wb3J0IG9raHR0cDMuSHR0cFVybAppbXBvcnQgb2todHRwMy5IdHRwVXJsLkNvbXBhbmlvbi50b0h0dHBVcmwKaW1wb3J0IG9raHR0cDMuSHR0cFVybC5Db21wYW5pb24udG9IdHRwVXJsT3JOdWxsCmltcG9ydCBva2h0dHAzLk1lZGlhVHlwZS5Db21wYW5pb24udG9NZWRpYVR5cGUKaW1wb3J0IG9raHR0cDMuT2tIdHRwQ2xpZW50CmltcG9ydCBva2h0dHAzLlJlcXVlc3QKaW1wb3J0IG9raHR0cDMuUmVxdWVzdEJvZHkuQ29tcGFuaW9uLnRvUmVxdWVzdEJvZHkKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KaW1wb3J0IGphdmEuc2VjdXJpdHkuTWVzc2FnZURpZ2VzdAppbXBvcnQgamF2YS5zZWN1cml0eS5TZWN1cmVSYW5kb20KCmNsYXNzIE1jcE9BdXRoRXhjZXB0aW9uKG1lc3NhZ2U6IFN0cmluZykgOiBJT0V4Y2VwdGlvbihtZXNzYWdlKQoKZGF0YSBjbGFzcyBBdXRoU2VydmVyKAogICAgdmFsIGF1dGhvcml6YXRpb25FbmRwb2ludDogU3RyaW5nLAogICAgdmFsIHRva2VuRW5kcG9pbnQ6IFN0cmluZywKICAgIHZhbCByZWdpc3RyYXRpb25FbmRwb2ludDogU3RyaW5nPywKICAgIHZhbCBzY29wZXM6IExpc3Q8U3RyaW5nPiwKICAgIHZhbCByZXNvdXJjZTogU3RyaW5nLAopCgpkYXRhIGNsYXNzIE9BdXRoQ2xpZW50KHZhbCBjbGllbnRJZDogU3RyaW5nLCB2YWwgY2xpZW50U2VjcmV0OiBTdHJpbmc/KQoKY2xhc3MgUGtjZSBwcml2YXRlIGNvbnN0cnVjdG9yKHZhbCB2ZXJpZmllcjogU3RyaW5nLCB2YWwgY2hhbGxlbmdlOiBTdHJpbmcpIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFZFUklGSUVSX0JZVEVTID0gNDgKCiAgICAgICAgZnVuIGNyZWF0ZShyYW5kb206IFNlY3VyZVJhbmRvbSA9IFNlY3VyZVJhbmRvbSgpKTogUGtjZSB7CiAgICAgICAgICAgIHZhbCB2ZXJpZmllciA9IGJhc2U2NFVybChCeXRlQXJyYXkoVkVSSUZJRVJfQllURVMpLmFsc28ocmFuZG9tOjpuZXh0Qnl0ZXMpKQogICAgICAgICAgICB2YWwgY2hhbGxlbmdlID0gYmFzZTY0VXJsKE1lc3NhZ2VEaWdlc3QuZ2V0SW5zdGFuY2UoIlNIQS0yNTYiKS5kaWdlc3QodmVyaWZpZXIudG9CeXRlQXJyYXkoKSkpCiAgICAgICAgICAgIHJldHVybiBQa2NlKHZlcmlmaWVyLCBjaGFsbGVuZ2UpCiAgICAgICAgfQoKICAgICAgICBmdW4gYmFzZTY0VXJsKGJ5dGVzOiBCeXRlQXJyYXkpOiBTdHJpbmcgPSBCYXNlNjQuZW5jb2RlVG9TdHJpbmcoYnl0ZXMsIEJhc2U2NC5VUkxfU0FGRSBvciBCYXNlNjQuTk9fUEFERElORyBvciBCYXNlNjQuTk9fV1JBUCkKICAgIH0KfQoKY2xhc3MgTWNwT0F1dGgocHJpdmF0ZSB2YWwgaHR0cDogKCkgLT4gT2tIdHRwQ2xpZW50LCBwcml2YXRlIHZhbCBjbG9jazogKCkgLT4gTG9uZyA9IFN5c3RlbTo6Y3VycmVudFRpbWVNaWxsaXMpIHsKICAgIHByaXZhdGUgdmFsIGpzb24gPSBKc29uIHsgaWdub3JlVW5rbm93bktleXMgPSB0cnVlIH0KCiAgICBzdXNwZW5kIGZ1biBkaXNjb3ZlcihzZXJ2ZXJVcmw6IFN0cmluZywgcmVzb3VyY2VNZXRhZGF0YVVybDogU3RyaW5nPyk6IEF1dGhTZXJ2ZXIgewogICAgICAgIHZhbCBzZXJ2ZXIgPSBzZXJ2ZXJVcmwudHJpbSgpLnRvSHR0cFVybE9yTnVsbCgpID86IHRocm93IE1jcE9BdXRoRXhjZXB0aW9uKCJUaGUgc2VydmVyIGFkZHJlc3MgaXMgbm90IHZhbGlkIikKICAgICAgICB2YWwgcmVzb3VyY2VNZXRhZGF0YSA9IChsaXN0T2ZOb3ROdWxsKHJlc291cmNlTWV0YWRhdGFVcmwpICsgd2VsbEtub3duKHNlcnZlciwgUFJPVEVDVEVEX1JFU09VUkNFKSkKICAgICAgICAgICAgLmZpcnN0Tm90TnVsbE9mT3JOdWxsIHsgZmV0Y2hKc29uKGl0KSB9CiAgICAgICAgdmFsIGlzc3VlciA9IChyZXNvdXJjZU1ldGFkYXRhPy5nZXQoImF1dGhvcml6YXRpb25fc2VydmVycyIpIGFzPyBKc29uQXJyYXkpPy5maXJzdE9yTnVsbCgpPy5sZXQgeyAoaXQgYXM/IEpzb25QcmltaXRpdmUpPy5jb250ZW50T3JOdWxsIH0KICAgICAgICAgICAgPy50b0h0dHBVcmxPck51bGwoKSA/OiBzZXJ2ZXIubmV3QnVpbGRlcigpLmVuY29kZWRQYXRoKCIvIikuYnVpbGQoKQogICAgICAgIHZhbCBtZXRhZGF0YSA9ICh3ZWxsS25vd24oaXNzdWVyLCBBVVRIT1JJWkFUSU9OX1NFUlZFUikgKyB3ZWxsS25vd24oaXNzdWVyLCBPUEVOSURfQ09ORklHVVJBVElPTikpLmZpcnN0Tm90TnVsbE9mT3JOdWxsIHsgZmV0Y2hKc29uKGl0KSB9CiAgICAgICAgICAgID86IHRocm93IE1jcE9BdXRoRXhjZXB0aW9uKCJUaGUgc2VydmVyIGRvZXMgbm90IHB1Ymxpc2ggaG93IHRvIHNpZ24gaW4iKQogICAgICAgIHJldHVybiBBdXRoU2VydmVyKAogICAgICAgICAgICBhdXRob3JpemF0aW9uRW5kcG9pbnQgPSBtZXRhZGF0YS5zdHJpbmcoImF1dGhvcml6YXRpb25fZW5kcG9pbnQiKSA/OiB0aHJvdyBNY3BPQXV0aEV4Y2VwdGlvbigiTm8gYXV0aG9yaXphdGlvbiBlbmRwb2ludCIpLAogICAgICAgICAgICB0b2tlbkVuZHBvaW50ID0gbWV0YWRhdGEuc3RyaW5nKCJ0b2tlbl9lbmRwb2ludCIpID86IHRocm93IE1jcE9BdXRoRXhjZXB0aW9uKCJObyB0b2tlbiBlbmRwb2ludCIpLAogICAgICAgICAgICByZWdpc3RyYXRpb25FbmRwb2ludCA9IG1ldGFkYXRhLnN0cmluZygicmVnaXN0cmF0aW9uX2VuZHBvaW50IiksCiAgICAgICAgICAgIHNjb3BlcyA9IChyZXNvdXJjZU1ldGFkYXRhPy5nZXQoInNjb3Blc19zdXBwb3J0ZWQiKSBhcz8gSnNvbkFycmF5KS5vckVtcHR5KCkubWFwTm90TnVsbCB7IChpdCBhcz8gSnNvblByaW1pdGl2ZSk/LmNvbnRlbnRPck51bGwgfSwKICAgICAgICAgICAgcmVzb3VyY2UgPSByZXNvdXJjZU1ldGFkYXRhPy5zdHJpbmcoInJlc291cmNlIikgPzogc2VydmVyVXJsLnRyaW0oKSwKICAgICAgICApCiAgICB9CgogICAgc3VzcGVuZCBmdW4gcmVnaXN0ZXIoc2VydmVyOiBBdXRoU2VydmVyLCByZWRpcmVjdFVyaTogU3RyaW5nLCBjbGllbnROYW1lOiBTdHJpbmcpOiBPQXV0aENsaWVudCB7CiAgICAgICAgdmFsIGVuZHBvaW50ID0gc2VydmVyLnJlZ2lzdHJhdGlvbkVuZHBvaW50ID86IHRocm93IE1jcE9BdXRoRXhjZXB0aW9uKCJUaGUgc2VydmVyIGRvZXMgbm90IHN1cHBvcnQgYXV0b21hdGljIGFwcCByZWdpc3RyYXRpb24iKQogICAgICAgIHZhbCBib2R5ID0gYnVpbGRKc29uT2JqZWN0IHsKICAgICAgICAgICAgcHV0KCJjbGllbnRfbmFtZSIsIGNsaWVudE5hbWUpCiAgICAgICAgICAgIHB1dEpzb25BcnJheSgicmVkaXJlY3RfdXJpcyIpIHsgYWRkKEpzb25QcmltaXRpdmUocmVkaXJlY3RVcmkpKSB9CiAgICAgICAgICAgIHB1dEpzb25BcnJheSgiZ3JhbnRfdHlwZXMiKSB7IGFkZChKc29uUHJpbWl0aXZlKCJhdXRob3JpemF0aW9uX2NvZGUiKSk7IGFkZChKc29uUHJpbWl0aXZlKCJyZWZyZXNoX3Rva2VuIikpIH0KICAgICAgICAgICAgcHV0SnNvbkFycmF5KCJyZXNwb25zZV90eXBlcyIpIHsgYWRkKEpzb25QcmltaXRpdmUoImNvZGUiKSkgfQogICAgICAgICAgICBwdXQoInRva2VuX2VuZHBvaW50X2F1dGhfbWV0aG9kIiwgIm5vbmUiKQogICAgICAgIH0KICAgICAgICB2YWwgcmVwbHkgPSBwb3N0KFJlcXVlc3QuQnVpbGRlcigpLnVybChlbmRwb2ludCkucG9zdChib2R5LnRvU3RyaW5nKCkudG9SZXF1ZXN0Qm9keShKU09OX01FRElBKSkuYnVpbGQoKSkKICAgICAgICByZXR1cm4gT0F1dGhDbGllbnQocmVwbHkuc3RyaW5nKCJjbGllbnRfaWQiKSA/OiB0aHJvdyBNY3BPQXV0aEV4Y2VwdGlvbigiUmVnaXN0cmF0aW9uIHJldHVybmVkIG5vIGNsaWVudCBpZCIpLCByZXBseS5zdHJpbmcoImNsaWVudF9zZWNyZXQiKSkKICAgIH0KCiAgICBmdW4gYXV0aG9yaXphdGlvblVybChzZXJ2ZXI6IEF1dGhTZXJ2ZXIsIGNsaWVudDogT0F1dGhDbGllbnQsIHJlZGlyZWN0VXJpOiBTdHJpbmcsIHBrY2U6IFBrY2UsIHN0YXRlOiBTdHJpbmcpOiBTdHJpbmcgPQogICAgICAgIHNlcnZlci5hdXRob3JpemF0aW9uRW5kcG9pbnQudG9IdHRwVXJsKCkubmV3QnVpbGRlcigpCiAgICAgICAgICAgIC5hZGRRdWVyeVBhcmFtZXRlcigicmVzcG9uc2VfdHlwZSIsICJjb2RlIikKICAgICAgICAgICAgLmFkZFF1ZXJ5UGFyYW1ldGVyKCJjbGllbnRfaWQiLCBjbGllbnQuY2xpZW50SWQpCiAgICAgICAgICAgIC5hZGRRdWVyeVBhcmFtZXRlcigicmVkaXJlY3RfdXJpIiwgcmVkaXJlY3RVcmkpCiAgICAgICAgICAgIC5hZGRRdWVyeVBhcmFtZXRlcigiY29kZV9jaGFsbGVuZ2UiLCBwa2NlLmNoYWxsZW5nZSkKICAgICAgICAgICAgLmFkZFF1ZXJ5UGFyYW1ldGVyKCJjb2RlX2NoYWxsZW5nZV9tZXRob2QiLCAiUzI1NiIpCiAgICAgICAgICAgIC5hZGRRdWVyeVBhcmFtZXRlcigic3RhdGUiLCBzdGF0ZSkKICAgICAgICAgICAgLmFkZFF1ZXJ5UGFyYW1ldGVyKCJyZXNvdXJjZSIsIHNlcnZlci5yZXNvdXJjZSkKICAgICAgICAgICAgLmFwcGx5IHsgaWYgKHNlcnZlci5zY29wZXMuaXNOb3RFbXB0eSgpKSBhZGRRdWVyeVBhcmFtZXRlcigic2NvcGUiLCBzZXJ2ZXIuc2NvcGVzLmpvaW5Ub1N0cmluZygiICIpKSB9CiAgICAgICAgICAgIC5idWlsZCgpCiAgICAgICAgICAgIC50b1N0cmluZygpCgogICAgc3VzcGVuZCBmdW4gZXhjaGFuZ2Uoc2VydmVyOiBBdXRoU2VydmVyLCBjbGllbnQ6IE9BdXRoQ2xpZW50LCBjb2RlOiBTdHJpbmcsIHJlZGlyZWN0VXJpOiBTdHJpbmcsIHBrY2U6IFBrY2UpOiBNY3BPQXV0aFNlc3Npb24gewogICAgICAgIHZhbCBmb3JtID0gRm9ybUJvZHkuQnVpbGRlcigpCiAgICAgICAgICAgIC5hZGQoImdyYW50X3R5cGUiLCAiYXV0aG9yaXphdGlvbl9jb2RlIikKICAgICAgICAgICAgLmFkZCgiY29kZSIsIGNvZGUpCiAgICAgICAgICAgIC5hZGQoInJlZGlyZWN0X3VyaSIsIHJlZGlyZWN0VXJpKQogICAgICAgICAgICAuYWRkKCJjbGllbnRfaWQiLCBjbGllbnQuY2xpZW50SWQpCiAgICAgICAgICAgIC5hZGQoImNvZGVfdmVyaWZpZXIiLCBwa2NlLnZlcmlmaWVyKQogICAgICAgICAgICAuYWRkKCJyZXNvdXJjZSIsIHNlcnZlci5yZXNvdXJjZSkKICAgICAgICAgICAgLmFwcGx5IHsgY2xpZW50LmNsaWVudFNlY3JldD8ubGV0IHsgYWRkKCJjbGllbnRfc2VjcmV0IiwgaXQpIH0gfQogICAgICAgICAgICAuYnVpbGQoKQogICAgICAgIHZhbCByZXBseSA9IHBvc3QoUmVxdWVzdC5CdWlsZGVyKCkudXJsKHNlcnZlci50b2tlbkVuZHBvaW50KS5wb3N0KGZvcm0pLmJ1aWxkKCkpCiAgICAgICAgcmV0dXJuIHNlc3Npb24ocmVwbHksIGNsaWVudCwgc2VydmVyLnRva2VuRW5kcG9pbnQsIHByZXZpb3VzUmVmcmVzaCA9IG51bGwpCiAgICB9CgogICAgc3VzcGVuZCBmdW4gcmVmcmVzaChzZXNzaW9uOiBNY3BPQXV0aFNlc3Npb24sIHJlc291cmNlOiBTdHJpbmcpOiBNY3BPQXV0aFNlc3Npb24gewogICAgICAgIHZhbCByZWZyZXNoVG9rZW4gPSBzZXNzaW9uLnJlZnJlc2hUb2tlbiA/OiB0aHJvdyBNY3BPQXV0aEV4Y2VwdGlvbigiU2lnbiBpbiBhZ2FpbiwgdGhlcmUgaXMgbm8gcmVmcmVzaCB0b2tlbiIpCiAgICAgICAgdmFsIGZvcm0gPSBGb3JtQm9keS5CdWlsZGVyKCkKICAgICAgICAgICAgLmFkZCgiZ3JhbnRfdHlwZSIsICJyZWZyZXNoX3Rva2VuIikKICAgICAgICAgICAgLmFkZCgicmVmcmVzaF90b2tlbiIsIHJlZnJlc2hUb2tlbikKICAgICAgICAgICAgLmFkZCgiY2xpZW50X2lkIiwgc2Vzc2lvbi5jbGllbnRJZCkKICAgICAgICAgICAgLmFkZCgicmVzb3VyY2UiLCByZXNvdXJjZSkKICAgICAgICAgICAgLmFwcGx5IHsgc2Vzc2lvbi5jbGllbnRTZWNyZXQ/LmxldCB7IGFkZCgiY2xpZW50X3NlY3JldCIsIGl0KSB9IH0KICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICB2YWwgcmVwbHkgPSBwb3N0KFJlcXVlc3QuQnVpbGRlcigpLnVybChzZXNzaW9uLnRva2VuRW5kcG9pbnQpLnBvc3QoZm9ybSkuYnVpbGQoKSkKICAgICAgICByZXR1cm4gc2Vzc2lvbihyZXBseSwgT0F1dGhDbGllbnQoc2Vzc2lvbi5jbGllbnRJZCwgc2Vzc2lvbi5jbGllbnRTZWNyZXQpLCBzZXNzaW9uLnRva2VuRW5kcG9pbnQsIHByZXZpb3VzUmVmcmVzaCA9IHJlZnJlc2hUb2tlbikKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzZXNzaW9uKHJlcGx5OiBKc29uT2JqZWN0LCBjbGllbnQ6IE9BdXRoQ2xpZW50LCB0b2tlbkVuZHBvaW50OiBTdHJpbmcsIHByZXZpb3VzUmVmcmVzaDogU3RyaW5nPykgPSBNY3BPQXV0aFNlc3Npb24oCiAgICAgICAgY2xpZW50SWQgPSBjbGllbnQuY2xpZW50SWQsCiAgICAgICAgY2xpZW50U2VjcmV0ID0gY2xpZW50LmNsaWVudFNlY3JldCwKICAgICAgICB0b2tlbkVuZHBvaW50ID0gdG9rZW5FbmRwb2ludCwKICAgICAgICBhY2Nlc3NUb2tlbiA9IHJlcGx5LnN0cmluZygiYWNjZXNzX3Rva2VuIikgPzogdGhyb3cgTWNwT0F1dGhFeGNlcHRpb24ocmVwbHkuc3RyaW5nKCJlcnJvcl9kZXNjcmlwdGlvbiIpID86ICJObyBhY2Nlc3MgdG9rZW4gaW4gdGhlIHJlcGx5IiksCiAgICAgICAgcmVmcmVzaFRva2VuID0gcmVwbHkuc3RyaW5nKCJyZWZyZXNoX3Rva2VuIikgPzogcHJldmlvdXNSZWZyZXNoLAogICAgICAgIGV4cGlyZXNBdCA9IChyZXBseVsiZXhwaXJlc19pbiJdIGFzPyBKc29uUHJpbWl0aXZlKT8ubG9uZ09yTnVsbD8ubGV0IHsgY2xvY2soKSArIGl0ICogTVNfUEVSX1NFQ09ORCB9LAogICAgKQoKICAgIHByaXZhdGUgZnVuIHdlbGxLbm93bihiYXNlOiBIdHRwVXJsLCBzdWZmaXg6IFN0cmluZyk6IExpc3Q8U3RyaW5nPiB7CiAgICAgICAgdmFsIHBhdGggPSBiYXNlLmVuY29kZWRQYXRoLnRyaW1FbmQoJy8nKQogICAgICAgIHZhbCB3aXRoUGF0aCA9IGJhc2UubmV3QnVpbGRlcigpLmVuY29kZWRQYXRoKCIvLndlbGwta25vd24vJHN1ZmZpeCRwYXRoIikucXVlcnkobnVsbCkuYnVpbGQoKQogICAgICAgIHZhbCBhdFJvb3QgPSBiYXNlLm5ld0J1aWxkZXIoKS5lbmNvZGVkUGF0aCgiLy53ZWxsLWtub3duLyRzdWZmaXgiKS5xdWVyeShudWxsKS5idWlsZCgpCiAgICAgICAgcmV0dXJuIGxpc3RPZih3aXRoUGF0aCwgYXRSb290KS5tYXAgeyBpdC50b1N0cmluZygpIH0uZGlzdGluY3QoKQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gZmV0Y2hKc29uKHVybDogU3RyaW5nKTogSnNvbk9iamVjdD8gPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgIHZhbCByZXF1ZXN0ID0gUmVxdWVzdC5CdWlsZGVyKCkudXJsKHVybCkuaGVhZGVyKCJBY2NlcHQiLCAiYXBwbGljYXRpb24vanNvbiIpLmJ1aWxkKCkKICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIGh0dHAoKS5uZXdDYWxsKHJlcXVlc3QpLmV4ZWN1dGUoKS51c2UgeyByZXNwb25zZSAtPgogICAgICAgICAgICAgICAgaWYgKHJlc3BvbnNlLmlzU3VjY2Vzc2Z1bCkganNvbi5wYXJzZVRvSnNvbkVsZW1lbnQocmVzcG9uc2UuYm9keS5zdHJpbmcoKSkgYXM/IEpzb25PYmplY3QgZWxzZSBudWxsCiAgICAgICAgICAgIH0KICAgICAgICB9LmdldE9yTnVsbCgpCiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBwb3N0KHJlcXVlc3Q6IFJlcXVlc3QpOiBKc29uT2JqZWN0ID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICBodHRwKCkubmV3Q2FsbChyZXF1ZXN0Lm5ld0J1aWxkZXIoKS5oZWFkZXIoIkFjY2VwdCIsICJhcHBsaWNhdGlvbi9qc29uIikuYnVpbGQoKSkuZXhlY3V0ZSgpLnVzZSB7IHJlc3BvbnNlIC0+CiAgICAgICAgICAgIHZhbCB0ZXh0ID0gcmVzcG9uc2UuYm9keS5zdHJpbmcoKQogICAgICAgICAgICB2YWwgcGFyc2VkID0gcnVuQ2F0Y2hpbmcgeyBqc29uLnBhcnNlVG9Kc29uRWxlbWVudCh0ZXh0KSBhcz8gSnNvbk9iamVjdCB9LmdldE9yTnVsbCgpCiAgICAgICAgICAgIGlmICghcmVzcG9uc2UuaXNTdWNjZXNzZnVsKSB7CiAgICAgICAgICAgICAgICB0aHJvdyBNY3BPQXV0aEV4Y2VwdGlvbihwYXJzZWQ/LnN0cmluZygiZXJyb3JfZGVzY3JpcHRpb24iKSA/OiBwYXJzZWQ/LnN0cmluZygiZXJyb3IiKSA/OiAiSFRUUCAke3Jlc3BvbnNlLmNvZGV9IikKICAgICAgICAgICAgfQogICAgICAgICAgICBwYXJzZWQgPzogdGhyb3cgTWNwT0F1dGhFeGNlcHRpb24oIlRoZSBzZXJ2ZXIgYW5zd2VyZWQgd2l0aCBzb21ldGhpbmcgdGhhdCBpcyBub3QgSlNPTiIpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIEpzb25PYmplY3Quc3RyaW5nKG5hbWU6IFN0cmluZykgPSAodGhpc1tuYW1lXSBhcz8gSnNvblByaW1pdGl2ZSk/LmNvbnRlbnRPck51bGw/LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgUFJPVEVDVEVEX1JFU09VUkNFID0gIm9hdXRoLXByb3RlY3RlZC1yZXNvdXJjZSIKICAgICAgICBjb25zdCB2YWwgQVVUSE9SSVpBVElPTl9TRVJWRVIgPSAib2F1dGgtYXV0aG9yaXphdGlvbi1zZXJ2ZXIiCiAgICAgICAgY29uc3QgdmFsIE9QRU5JRF9DT05GSUdVUkFUSU9OID0gIm9wZW5pZC1jb25maWd1cmF0aW9uIgogICAgICAgIGNvbnN0IHZhbCBNU19QRVJfU0VDT05EID0gMV8wMDBMCiAgICAgICAgdmFsIEpTT05fTUVESUEgPSAiYXBwbGljYXRpb24vanNvbiIudG9NZWRpYVR5cGUoKQogICAgfQp9Cg==
+package dev.huecoder.md3agent.mcp.auth
+
+import android.util.Base64
+import dev.huecoder.md3agent.data.settings.McpOAuthSession
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.contentOrNull
+import kotlinx.serialization.json.longOrNull
+import kotlinx.serialization.json.put
+import kotlinx.serialization.json.putJsonArray
+import okhttp3.FormBody
+import okhttp3.HttpUrl
+import okhttp3.HttpUrl.Companion.toHttpUrl
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+import okhttp3.MediaType.Companion.toMediaType
+import okhttp3.OkHttpClient
+import okhttp3.Request
+import okhttp3.RequestBody.Companion.toRequestBody
+import java.io.IOException
+import java.security.MessageDigest
+import java.security.SecureRandom
+
+class McpOAuthException(message: String) : IOException(message)
+
+data class AuthServer(
+    val authorizationEndpoint: String,
+    val tokenEndpoint: String,
+    val registrationEndpoint: String?,
+    val scopes: List<String>,
+    val resource: String,
+)
+
+data class OAuthClient(val clientId: String, val clientSecret: String?)
+
+class Pkce private constructor(val verifier: String, val challenge: String) {
+    companion object {
+        private const val VERIFIER_BYTES = 48
+
+        fun create(random: SecureRandom = SecureRandom()): Pkce {
+            val verifier = base64Url(ByteArray(VERIFIER_BYTES).also(random::nextBytes))
+            val challenge = base64Url(MessageDigest.getInstance("SHA-256").digest(verifier.toByteArray()))
+            return Pkce(verifier, challenge)
+        }
+
+        fun base64Url(bytes: ByteArray): String = Base64.encodeToString(bytes, Base64.URL_SAFE or Base64.NO_PADDING or Base64.NO_WRAP)
+    }
+}
+
+class McpOAuth(private val http: () -> OkHttpClient, private val clock: () -> Long = System::currentTimeMillis) {
+    private val json = Json { ignoreUnknownKeys = true }
+
+    suspend fun discover(serverUrl: String, resourceMetadataUrl: String?): AuthServer {
+        val server = serverUrl.trim().toHttpUrlOrNull() ?: throw McpOAuthException("The server address is not valid")
+        val resourceMetadata = (listOfNotNull(resourceMetadataUrl) + wellKnown(server, PROTECTED_RESOURCE))
+            .firstNotNullOfOrNull { fetchJson(it) }
+        val issuer = (resourceMetadata?.get("authorization_servers") as? JsonArray)?.firstOrNull()?.let { (it as? JsonPrimitive)?.contentOrNull }
+            ?.toHttpUrlOrNull() ?: server.newBuilder().encodedPath("/").build()
+        val metadata = (wellKnown(issuer, AUTHORIZATION_SERVER) + wellKnown(issuer, OPENID_CONFIGURATION)).firstNotNullOfOrNull { fetchJson(it) }
+            ?: throw McpOAuthException("The server does not publish how to sign in")
+        return AuthServer(
+            authorizationEndpoint = metadata.string("authorization_endpoint") ?: throw McpOAuthException("No authorization endpoint"),
+            tokenEndpoint = metadata.string("token_endpoint") ?: throw McpOAuthException("No token endpoint"),
+            registrationEndpoint = metadata.string("registration_endpoint"),
+            scopes = (resourceMetadata?.get("scopes_supported") as? JsonArray).orEmpty().mapNotNull { (it as? JsonPrimitive)?.contentOrNull },
+            resource = resourceMetadata?.string("resource") ?: serverUrl.trim(),
+        )
+    }
+
+    suspend fun register(server: AuthServer, redirectUri: String, clientName: String): OAuthClient {
+        val endpoint = server.registrationEndpoint ?: throw McpOAuthException("The server does not support automatic app registration")
+        val body = buildJsonObject {
+            put("client_name", clientName)
+            putJsonArray("redirect_uris") { add(JsonPrimitive(redirectUri)) }
+            putJsonArray("grant_types") { add(JsonPrimitive("authorization_code")); add(JsonPrimitive("refresh_token")) }
+            putJsonArray("response_types") { add(JsonPrimitive("code")) }
+            put("token_endpoint_auth_method", "none")
+        }
+        val reply = post(Request.Builder().url(endpoint).post(body.toString().toRequestBody(JSON_MEDIA)).build())
+        return OAuthClient(reply.string("client_id") ?: throw McpOAuthException("Registration returned no client id"), reply.string("client_secret"))
+    }
+
+    fun authorizationUrl(server: AuthServer, client: OAuthClient, redirectUri: String, pkce: Pkce, state: String): String =
+        server.authorizationEndpoint.toHttpUrl().newBuilder()
+            .addQueryParameter("response_type", "code")
+            .addQueryParameter("client_id", client.clientId)
+            .addQueryParameter("redirect_uri", redirectUri)
+            .addQueryParameter("code_challenge", pkce.challenge)
+            .addQueryParameter("code_challenge_method", "S256")
+            .addQueryParameter("state", state)
+            .addQueryParameter("resource", server.resource)
+            .apply { if (server.scopes.isNotEmpty()) addQueryParameter("scope", server.scopes.joinToString(" ")) }
+            .build()
+            .toString()
+
+    suspend fun exchange(server: AuthServer, client: OAuthClient, code: String, redirectUri: String, pkce: Pkce): McpOAuthSession {
+        val form = FormBody.Builder()
+            .add("grant_type", "authorization_code")
+            .add("code", code)
+            .add("redirect_uri", redirectUri)
+            .add("client_id", client.clientId)
+            .add("code_verifier", pkce.verifier)
+            .add("resource", server.resource)
+            .apply { client.clientSecret?.let { add("client_secret", it) } }
+            .build()
+        val reply = post(Request.Builder().url(server.tokenEndpoint).post(form).build())
+        return session(reply, client, server.tokenEndpoint, previousRefresh = null)
+    }
+
+    suspend fun refresh(session: McpOAuthSession, resource: String): McpOAuthSession {
+        val refreshToken = session.refreshToken ?: throw McpOAuthException("Sign in again, there is no refresh token")
+        val form = FormBody.Builder()
+            .add("grant_type", "refresh_token")
+            .add("refresh_token", refreshToken)
+            .add("client_id", session.clientId)
+            .add("resource", resource)
+            .apply { session.clientSecret?.let { add("client_secret", it) } }
+            .build()
+        val reply = post(Request.Builder().url(session.tokenEndpoint).post(form).build())
+        return session(reply, OAuthClient(session.clientId, session.clientSecret), session.tokenEndpoint, previousRefresh = refreshToken)
+    }
+
+    private fun session(reply: JsonObject, client: OAuthClient, tokenEndpoint: String, previousRefresh: String?) = McpOAuthSession(
+        clientId = client.clientId,
+        clientSecret = client.clientSecret,
+        tokenEndpoint = tokenEndpoint,
+        accessToken = reply.string("access_token") ?: throw McpOAuthException(reply.string("error_description") ?: "No access token in the reply"),
+        refreshToken = reply.string("refresh_token") ?: previousRefresh,
+        expiresAt = (reply["expires_in"] as? JsonPrimitive)?.longOrNull?.let { clock() + it * MS_PER_SECOND },
+    )
+
+    private fun wellKnown(base: HttpUrl, suffix: String): List<String> {
+        val path = base.encodedPath.trimEnd('/')
+        val withPath = base.newBuilder().encodedPath("/.well-known/$suffix$path").query(null).build()
+        val atRoot = base.newBuilder().encodedPath("/.well-known/$suffix").query(null).build()
+        return listOf(withPath, atRoot).map { it.toString() }.distinct()
+    }
+
+    private suspend fun fetchJson(url: String): JsonObject? = withContext(Dispatchers.IO) {
+        val request = Request.Builder().url(url).header("Accept", "application/json").build()
+        runCatching {
+            http().newCall(request).execute().use { response ->
+                if (response.isSuccessful) json.parseToJsonElement(response.body.string()) as? JsonObject else null
+            }
+        }.getOrNull()
+    }
+
+    private suspend fun post(request: Request): JsonObject = withContext(Dispatchers.IO) {
+        http().newCall(request.newBuilder().header("Accept", "application/json").build()).execute().use { response ->
+            val text = response.body.string()
+            val parsed = runCatching { json.parseToJsonElement(text) as? JsonObject }.getOrNull()
+            if (!response.isSuccessful) {
+                throw McpOAuthException(parsed?.string("error_description") ?: parsed?.string("error") ?: "HTTP ${response.code}")
+            }
+            parsed ?: throw McpOAuthException("The server answered with something that is not JSON")
+        }
+    }
+
+    private fun JsonObject.string(name: String) = (this[name] as? JsonPrimitive)?.contentOrNull?.takeIf { it.isNotBlank() }
+
+    private companion object {
+        const val PROTECTED_RESOURCE = "oauth-protected-resource"
+        const val AUTHORIZATION_SERVER = "oauth-authorization-server"
+        const val OPENID_CONFIGURATION = "openid-configuration"
+        const val MS_PER_SECOND = 1_000L
+        val JSON_MEDIA = "application/json".toMediaType()
+    }
+}

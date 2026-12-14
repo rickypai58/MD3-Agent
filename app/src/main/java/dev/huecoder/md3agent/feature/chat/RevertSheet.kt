@@ -1,1 +1,116 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uYW5pbWF0ZUNvbnRlbnRTaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4SGVpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXp5LkxhenlDb2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXp5Lml0ZW1zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5CdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN1cmZhY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnByb2R1Y2VTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNhdmVhYmxlLnJlbWVtYmVyU2F2ZWFibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0T3ZlcmZsb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5NYXRlcmlhbFN5bWJvbHMKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5VbmRvCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuY2hhbmdlcy5EaWZmTGluZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuY2hhbmdlcy5GaWxlQ2hhbmdlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGFuZ2VzLlJlcGx5Q2hhbmdlcwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuQXBwQm90dG9tU2hlZXQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS50ZXh0LlF1b3RlTWFya3MKCkBDb21wb3NhYmxlCmZ1biBSZXZlcnRTaGVldCgKICAgIG1lc3NhZ2VzOiBMaXN0PENoYXRJdGVtLlVzZXI+LAogICAgZmlsZXNBZnRlcjogKFN0cmluZykgLT4gSW50LAogICAgbG9hZENoYW5nZXM6IHN1c3BlbmQgKFN0cmluZykgLT4gUmVwbHlDaGFuZ2VzPywKICAgIGxvYWREaWZmOiBzdXNwZW5kIChGaWxlQ2hhbmdlKSAtPiBMaXN0PERpZmZMaW5lPj8sCiAgICBvblJldmVydDogKG1lc3NhZ2VJZDogU3RyaW5nKSAtPiBVbml0LAogICAgb25EaXNtaXNzOiAoKSAtPiBVbml0LAopIHsKICAgIHZhciBzZWxlY3RlZCBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2Y8U3RyaW5nPz4obnVsbCkgfQogICAgQXBwQm90dG9tU2hlZXQob25EaXNtaXNzUmVxdWVzdCA9IG9uRGlzbWlzcykgewogICAgICAgIENvbHVtbihNb2RpZmllci5maWxsTWF4SGVpZ2h0KFNIRUVUX0hFSUdIVCkpIHsKICAgICAgICAgICAgVGV4dChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5jaGF0X3JldmVydF90aXRsZSksIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlTWVkaXVtLCBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDI0LmRwLCB2ZXJ0aWNhbCA9IDguZHApKQogICAgICAgICAgICBpZiAobWVzc2FnZXMuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgIHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmNoYXRfcmV2ZXJ0X2VtcHR5KSwKICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TWVkaXVtLAogICAgICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyhob3Jpem9udGFsID0gMjQuZHAsIHZlcnRpY2FsID0gMTYuZHApLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgICAgIExhenlDb2x1bW4oCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZiksCiAgICAgICAgICAgICAgICBjb250ZW50UGFkZGluZyA9IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUGFkZGluZ1ZhbHVlcyhzdGFydCA9IDE2LmRwLCBlbmQgPSAxNi5kcCwgdG9wID0gOC5kcCwgYm90dG9tID0gMjQuZHApLAogICAgICAgICAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApLAogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIGl0ZW1zKG1lc3NhZ2VzLCBrZXkgPSB7IGl0LmlkIH0pIHsgbWVzc2FnZSAtPgogICAgICAgICAgICAgICAgICAgIHZhbCBvcGVuID0gbWVzc2FnZS5pZCA9PSBzZWxlY3RlZAogICAgICAgICAgICAgICAgICAgIENvbHVtbihNb2RpZmllci5hbmltYXRlQ29udGVudFNpemUoKSwgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIE1lc3NhZ2VSb3cobWVzc2FnZSwgZmlsZXNBZnRlcihtZXNzYWdlLmlkKSwgb3BlbikgeyBzZWxlY3RlZCA9IGlmIChvcGVuKSBudWxsIGVsc2UgbWVzc2FnZS5pZCB9CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChvcGVuKSBSZXZlcnREZXRhaWwobWVzc2FnZS5pZCwgbG9hZENoYW5nZXMsIGxvYWREaWZmLCBvblJldmVydCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIE1lc3NhZ2VSb3cobWVzc2FnZTogQ2hhdEl0ZW0uVXNlciwgZmlsZXM6IEludCwgb3BlbjogQm9vbGVhbiwgb25DbGljazogKCkgLT4gVW5pdCkgewogICAgdmFsIHByZXZpZXcgPSBRdW90ZU1hcmtzLnBsYWluKG1lc3NhZ2UuY29udGVudCkudHJpbSgpLmlmRW1wdHkgeyBtZXNzYWdlLmF0dGFjaG1lbnRzLmpvaW5Ub1N0cmluZyB7IGl0Lm5hbWUgfSB9CiAgICBTdXJmYWNlKAogICAgICAgIG9uQ2xpY2sgPSBvbkNsaWNrLAogICAgICAgIHNoYXBlID0gTWF0ZXJpYWxUaGVtZS5zaGFwZXMubGFyZ2UsCiAgICAgICAgY29sb3IgPSBpZiAob3BlbikgTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zZWNvbmRhcnlDb250YWluZXIgZWxzZSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnN1cmZhY2VDb250YWluZXJIaWdoLAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICApIHsKICAgICAgICBDb2x1bW4oTW9kaWZpZXIucGFkZGluZyhob3Jpem9udGFsID0gMTYuZHAsIHZlcnRpY2FsID0gMTIuZHApLCB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoNC5kcCkpIHsKICAgICAgICAgICAgVGV4dChwcmV2aWV3LCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TGFyZ2UsIG1heExpbmVzID0gaWYgKG9wZW4pIDYgZWxzZSAyLCBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcykKICAgICAgICAgICAgaWYgKGZpbGVzID4gMCkgewogICAgICAgICAgICAgICAgVGV4dChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5jaGF0X3JldmVydF9maWxlcywgZmlsZXMpLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbE1lZGl1bSwgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIFJldmVydERldGFpbCgKICAgIG1lc3NhZ2VJZDogU3RyaW5nLAogICAgbG9hZENoYW5nZXM6IHN1c3BlbmQgKFN0cmluZykgLT4gUmVwbHlDaGFuZ2VzPywKICAgIGxvYWREaWZmOiBzdXNwZW5kIChGaWxlQ2hhbmdlKSAtPiBMaXN0PERpZmZMaW5lPj8sCiAgICBvblJldmVydDogKFN0cmluZykgLT4gVW5pdCwKKSB7CiAgICB2YWwgY2hhbmdlcyBieSBwcm9kdWNlU3RhdGU8UmVwbHlDaGFuZ2VzPz4obnVsbCwgbWVzc2FnZUlkKSB7IHZhbHVlID0gbG9hZENoYW5nZXMobWVzc2FnZUlkKSB9CiAgICB2YWwgbGl2ZSA9IGNoYW5nZXM/LmZpbGVzLm9yRW1wdHkoKS5maWx0ZXJOb3QgeyBpdC5yb2xsZWRCYWNrIH0KICAgIENvbHVtbih2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCksIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyhzdGFydCA9IDguZHApKSB7CiAgICAgICAgbGl2ZS5mb3JFYWNoIHsgY2hhbmdlIC0+IEZpbGVDYXJkKGNoYW5nZSwgbG9hZERpZmYsIG9uVG9nZ2xlID0gbnVsbCkgfQogICAgICAgIFRleHQoCiAgICAgICAgICAgIHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmNoYXRfcmV2ZXJ0X2hpbnQpLAogICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsCiAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDguZHApLAogICAgICAgICkKICAgICAgICBCdXR0b24ob25DbGljayA9IHsgb25SZXZlcnQobWVzc2FnZUlkKSB9LCBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKSB7CiAgICAgICAgICAgIEljb24oTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuVW5kbywgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCwgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDE4LmRwKSkKICAgICAgICAgICAgVGV4dChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5jaGF0X3JldmVydF9hY3Rpb24pLCBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoc3RhcnQgPSA4LmRwKSkKICAgICAgICB9CiAgICB9Cn0KCnByaXZhdGUgY29uc3QgdmFsIFNIRUVUX0hFSUdIVCA9IDAuODVmCg==
+package dev.huecoder.md3agent.feature.chat
+
+import androidx.compose.animation.animateContentSize
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.Button
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Undo
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.changes.DiffLine
+import dev.huecoder.md3agent.data.changes.FileChange
+import dev.huecoder.md3agent.data.changes.ReplyChanges
+import dev.huecoder.md3agent.ui.components.AppBottomSheet
+import dev.huecoder.md3agent.ui.text.QuoteMarks
+
+@Composable
+fun RevertSheet(
+    messages: List<ChatItem.User>,
+    filesAfter: (String) -> Int,
+    loadChanges: suspend (String) -> ReplyChanges?,
+    loadDiff: suspend (FileChange) -> List<DiffLine>?,
+    onRevert: (messageId: String) -> Unit,
+    onDismiss: () -> Unit,
+) {
+    var selected by rememberSaveable { mutableStateOf<String?>(null) }
+    AppBottomSheet(onDismissRequest = onDismiss) {
+        Column(Modifier.fillMaxHeight(SHEET_HEIGHT)) {
+            Text(stringResource(R.string.chat_revert_title), style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(horizontal = 24.dp, vertical = 8.dp))
+            if (messages.isEmpty()) {
+                Text(
+                    stringResource(R.string.chat_revert_empty),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(horizontal = 24.dp, vertical = 16.dp),
+                )
+            }
+            LazyColumn(
+                modifier = Modifier.weight(1f),
+                contentPadding = androidx.compose.foundation.layout.PaddingValues(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 24.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                items(messages, key = { it.id }) { message ->
+                    val open = message.id == selected
+                    Column(Modifier.animateContentSize(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        MessageRow(message, filesAfter(message.id), open) { selected = if (open) null else message.id }
+                        if (open) RevertDetail(message.id, loadChanges, loadDiff, onRevert)
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun MessageRow(message: ChatItem.User, files: Int, open: Boolean, onClick: () -> Unit) {
+    val preview = QuoteMarks.plain(message.content).trim().ifEmpty { message.attachments.joinToString { it.name } }
+    Surface(
+        onClick = onClick,
+        shape = MaterialTheme.shapes.large,
+        color = if (open) MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.surfaceContainerHigh,
+        modifier = Modifier.fillMaxWidth(),
+    ) {
+        Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            Text(preview, style = MaterialTheme.typography.bodyLarge, maxLines = if (open) 6 else 2, overflow = TextOverflow.Ellipsis)
+            if (files > 0) {
+                Text(stringResource(R.string.chat_revert_files, files), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
+            }
+        }
+    }
+}
+
+@Composable
+private fun RevertDetail(
+    messageId: String,
+    loadChanges: suspend (String) -> ReplyChanges?,
+    loadDiff: suspend (FileChange) -> List<DiffLine>?,
+    onRevert: (String) -> Unit,
+) {
+    val changes by produceState<ReplyChanges?>(null, messageId) { value = loadChanges(messageId) }
+    val live = changes?.files.orEmpty().filterNot { it.rolledBack }
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(start = 8.dp)) {
+        live.forEach { change -> FileCard(change, loadDiff, onToggle = null) }
+        Text(
+            stringResource(R.string.chat_revert_hint),
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.padding(horizontal = 8.dp),
+        )
+        Button(onClick = { onRevert(messageId) }, modifier = Modifier.fillMaxWidth()) {
+            Icon(MaterialSymbols.Rounded.Undo, contentDescription = null, modifier = Modifier.size(18.dp))
+            Text(stringResource(R.string.chat_revert_action), modifier = Modifier.padding(start = 8.dp))
+        }
+    }
+}
+
+private const val SHEET_HEIGHT = 0.85f

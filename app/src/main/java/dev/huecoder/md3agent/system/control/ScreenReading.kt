@@ -1,1 +1,3 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wKCmNsYXNzIFNjcmVlblJlYWRpbmcodmFsIHNuYXBzaG90OiBTY3JlZW5TbmFwc2hvdCwgdmFsIHRleHQ6IFN0cmluZykK
+package dev.huecoder.md3agent.system.control
+
+class ScreenReading(val snapshot: ScreenSnapshot, val text: String)

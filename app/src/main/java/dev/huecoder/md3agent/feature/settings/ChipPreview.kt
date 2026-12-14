@@ -1,1 +1,78 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5iYWNrZ3JvdW5kCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5zaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuQ2lyY2xlU2hhcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN1cmZhY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5wcm9kdWNlU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmRyYXcuY2xpcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbFJlc291cmNlcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMucGFpbnRlclJlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdSZXNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LnN0eWxlLlRleHRPdmVyZmxvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuQ2hpcENvbnRlbnQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5zeXN0ZW0ubm90aWZpY2F0aW9ucy5DaGlwVGV4dAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5ub3RpZmljYXRpb25zLkNoaXBVbml0cwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmRlbGF5CgpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gQ2hpcFByZXZpZXcoY29udGVudDogQ2hpcENvbnRlbnQsIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyKSB7CiAgICB2YWwgdW5pdHMgPSBDaGlwVW5pdHMub2YoTG9jYWxSZXNvdXJjZXMuY3VycmVudCkKICAgIHZhbCBzdGVwIGJ5IHByb2R1Y2VTdGF0ZSgwKSB7CiAgICAgICAgd2hpbGUgKHRydWUpIHsKICAgICAgICAgICAgZGVsYXkoU0FNUExFX01TKQogICAgICAgICAgICB2YWx1ZSA9ICh2YWx1ZSArIDEpICUgU0FNUExFUy5zaXplCiAgICAgICAgfQogICAgfQogICAgdmFsIHNhbXBsZSA9IFNBTVBMRVNbc3RlcF0KICAgIFN1cmZhY2UoY29sb3IgPSBDb2xvci5CbGFjaywgc2hhcGUgPSBNYXRlcmlhbFRoZW1lLnNoYXBlcy5sYXJnZSwgbW9kaWZpZXIgPSBtb2RpZmllci5maWxsTWF4V2lkdGgoKSkgewogICAgICAgIFJvdygKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKGhvcml6b250YWwgPSAxNi5kcCwgdmVydGljYWwgPSAxMi5kcCksCiAgICAgICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApLAogICAgICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5LAogICAgICAgICkgewogICAgICAgICAgICBDaGlwKENoaXBUZXh0LndvcmtpbmcoY29udGVudCwgc2FtcGxlLmVsYXBzZWRNcywgc2FtcGxlLnRva2VucywgdW5pdHMpKQogICAgICAgICAgICBDaGlwKHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmNoaXBfYXNrKSkKICAgICAgICAgICAgQ2hpcChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5jaGlwX2RvbmUpKQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gQ2hpcCh0ZXh0OiBTdHJpbmcpIHsKICAgIHZhbCBjb2xvcnMgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lCiAgICBSb3coCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5jbGlwKENpcmNsZVNoYXBlKS5iYWNrZ3JvdW5kKGNvbG9ycy5wcmltYXJ5Q29udGFpbmVyKS5wYWRkaW5nKGhvcml6b250YWwgPSAxMC5kcCwgdmVydGljYWwgPSA1LmRwKSwKICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg2LmRwKSwKICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5LAogICAgKSB7CiAgICAgICAgSWNvbihwYWludGVyUmVzb3VyY2UoUi5kcmF3YWJsZS5pY19ub3RpZmljYXRpb24pLCBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsLCB0aW50ID0gY29sb3JzLm9uUHJpbWFyeUNvbnRhaW5lciwgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDE0LmRwKSkKICAgICAgICBUZXh0KHRleHQsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsTWVkaXVtLCBjb2xvciA9IGNvbG9ycy5vblByaW1hcnlDb250YWluZXIsIG1heExpbmVzID0gMSwgb3ZlcmZsb3cgPSBUZXh0T3ZlcmZsb3cuQ2xpcCkKICAgIH0KfQoKcHJpdmF0ZSBkYXRhIGNsYXNzIFNhbXBsZSh2YWwgZWxhcHNlZE1zOiBMb25nLCB2YWwgdG9rZW5zOiBJbnQpCgpwcml2YXRlIHZhbCBTQU1QTEVTID0gbGlzdE9mKAogICAgU2FtcGxlKGVsYXBzZWRNcyA9IDEyXzAwMCwgdG9rZW5zID0gMjEwKSwKICAgIFNhbXBsZShlbGFwc2VkTXMgPSA0NV8wMDAsIHRva2VucyA9IDFfMjM0KSwKICAgIFNhbXBsZShlbGFwc2VkTXMgPSAxMzBfMDAwLCB0b2tlbnMgPSA2XzQwMCksCiAgICBTYW1wbGUoZWxhcHNlZE1zID0gMTQgKiA2MF8wMDBMLCB0b2tlbnMgPSA0OF8wMDApLAogICAgU2FtcGxlKGVsYXBzZWRNcyA9IDY1ICogNjBfMDAwTCwgdG9rZW5zID0gMzEwXzAwMCksCikKCnByaXZhdGUgY29uc3QgdmFsIFNBTVBMRV9NUyA9IDFfNjAwTAo=
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.produceState
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalResources
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.settings.ChipContent
+import dev.huecoder.md3agent.system.notifications.ChipText
+import dev.huecoder.md3agent.system.notifications.ChipUnits
+import kotlinx.coroutines.delay
+
+@Composable
+internal fun ChipPreview(content: ChipContent, modifier: Modifier = Modifier) {
+    val units = ChipUnits.of(LocalResources.current)
+    val step by produceState(0) {
+        while (true) {
+            delay(SAMPLE_MS)
+            value = (value + 1) % SAMPLES.size
+        }
+    }
+    val sample = SAMPLES[step]
+    Surface(color = Color.Black, shape = MaterialTheme.shapes.large, modifier = modifier.fillMaxWidth()) {
+        Row(
+            modifier = Modifier.padding(horizontal = 16.dp, vertical = 12.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Chip(ChipText.working(content, sample.elapsedMs, sample.tokens, units))
+            Chip(stringResource(R.string.chip_ask))
+            Chip(stringResource(R.string.chip_done))
+        }
+    }
+}
+
+@Composable
+private fun Chip(text: String) {
+    val colors = MaterialTheme.colorScheme
+    Row(
+        modifier = Modifier.clip(CircleShape).background(colors.primaryContainer).padding(horizontal = 10.dp, vertical = 5.dp),
+        horizontalArrangement = Arrangement.spacedBy(6.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Icon(painterResource(R.drawable.ic_notification), contentDescription = null, tint = colors.onPrimaryContainer, modifier = Modifier.size(14.dp))
+        Text(text, style = MaterialTheme.typography.labelMedium, color = colors.onPrimaryContainer, maxLines = 1, overflow = TextOverflow.Clip)
+    }
+}
+
+private data class Sample(val elapsedMs: Long, val tokens: Int)
+
+private val SAMPLES = listOf(
+    Sample(elapsedMs = 12_000, tokens = 210),
+    Sample(elapsedMs = 45_000, tokens = 1_234),
+    Sample(elapsedMs = 130_000, tokens = 6_400),
+    Sample(elapsedMs = 14 * 60_000L, tokens = 48_000),
+    Sample(elapsedMs = 65 * 60_000L, tokens = 310_000),
+)
+
+private const val SAMPLE_MS = 1_600L

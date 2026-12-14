@@ -1,1 +1,169 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuY2hhdHMKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0LkNoYXRSZXBvc2l0b3J5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0LkNoYXRUcmFuc2NyaXB0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0LlNlYXJjaFNuaXBwZXQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmRiLk1lc3NhZ2VSb2xlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Ub29sUGVybWlzc2lvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuVG9vbFNldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlRvb2xTcGVjCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmZpbGVzLkRldmljZUZpbGVzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuQ29udGV4dHVhbFRvb2wKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5Ub29sQXJndW1lbnRFeGNlcHRpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5Ub29sQ29udGV4dAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2xPdXRjb21lCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuaW50ZWdlclByb3BlcnR5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMub2JqZWN0U2NoZW1hCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMub3B0aW9uYWxJbnQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5vcHRpb25hbFN0cmluZwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLnN0cmluZ1Byb3BlcnR5CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5maXJzdAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbk9iamVjdAppbXBvcnQgamF2YS50ZXh0LlNpbXBsZURhdGVGb3JtYXQKaW1wb3J0IGphdmEudXRpbC5EYXRlCmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlCgpjbGFzcyBMaXN0Q2hhdHNUb29sKHByaXZhdGUgdmFsIGNoYXRzOiBDaGF0UmVwb3NpdG9yeSkgOiBDb250ZXh0dWFsVG9vbCB7CiAgICBvdmVycmlkZSB2YWwgc3BlYyA9IFRvb2xTcGVjKAogICAgICAgIG5hbWUgPSBOQU1FLAogICAgICAgIGRlc2NyaXB0aW9uID0gIkxpc3RzIHRoZSB1c2VyJ3Mgb3RoZXIgY2hhdHMgaW4gdGhpcyBhcHAsIG5ld2VzdCBmaXJzdCwgd2l0aCBpZCwgdGl0bGUsIGxhc3QgYWN0aXZpdHkgYW5kIGEgcHJldmlldyBvZiB0aGUgbGFzdCBtZXNzYWdlLiAiICsKICAgICAgICAgICAgIlVzZSBpdCB3aGVuIHRoZSB1c2VyIHJlZmVycyB0byBhbiBlYXJsaWVyIGNvbnZlcnNhdGlvbi4gUGFzcyBhIHF1ZXJ5IHRvIHNlYXJjaCB0aXRsZXMgYW5kIG1lc3NhZ2UgdGV4dC4iLAogICAgICAgIHBhcmFtZXRlcnMgPSBvYmplY3RTY2hlbWEocmVxdWlyZWQgPSBlbXB0eUxpc3QoKSkgewogICAgICAgICAgICBzdHJpbmdQcm9wZXJ0eSgicXVlcnkiLCAiT3B0aW9uYWwgd29yZHMgdG8gc2VhcmNoIGZvciBpbiB0aXRsZXMgYW5kIG1lc3NhZ2VzIikKICAgICAgICAgICAgaW50ZWdlclByb3BlcnR5KCJsaW1pdCIsICJIb3cgbWFueSBjaGF0cyB0byByZXR1cm4sIGRlZmF1bHQgJERFRkFVTFRfTElNSVQiLCBtaW5pbXVtID0gMSwgbWF4aW11bSA9IE1BWF9MSU1JVCkKICAgICAgICB9LAogICAgKQoKICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIGV4ZWN1dGUoYXJndW1lbnRzOiBKc29uT2JqZWN0LCBzZXR0aW5nczogVG9vbFNldHRpbmdzLCBjb250ZXh0OiBUb29sQ29udGV4dCk6IFRvb2xPdXRjb21lIHsKICAgICAgICB2YWwgcXVlcnkgPSBhcmd1bWVudHMub3B0aW9uYWxTdHJpbmcoInF1ZXJ5IikKICAgICAgICB2YWwgbGltaXQgPSAoYXJndW1lbnRzLm9wdGlvbmFsSW50KCJsaW1pdCIpID86IERFRkFVTFRfTElNSVQpLmNvZXJjZUluKDEsIE1BWF9MSU1JVCkKICAgICAgICB2YWwgbWF0Y2hpbmcgPSBxdWVyeT8ubGV0IHsgY2hhdHMuc2VhcmNoQ2hhdElkcyhpdCkgfQogICAgICAgIHZhbCBmb3VuZCA9IGNoYXRzLm9ic2VydmVTdW1tYXJpZXMoKS5maXJzdCgpLmZpbHRlciB7IGl0LnRyYXNoZWRBdCA9PSBudWxsICYmIChtYXRjaGluZyA9PSBudWxsIHx8IGl0LmlkIGluIG1hdGNoaW5nKSB9LnRha2UobGltaXQpCiAgICAgICAgaWYgKGZvdW5kLmlzRW1wdHkoKSkgcmV0dXJuIFRvb2xPdXRjb21lKGlmIChxdWVyeSA9PSBudWxsKSAiVGhlcmUgYXJlIG5vIGNoYXRzIHlldCIgZWxzZSAiTm8gY2hhdHMgbWF0Y2ggXCIkcXVlcnlcIiIpCiAgICAgICAgdmFsIGRhdGVzID0gU2ltcGxlRGF0ZUZvcm1hdChEQVRFX1BBVFRFUk4sIExvY2FsZS5ST09UKQogICAgICAgIHJldHVybiBUb29sT3V0Y29tZSgKICAgICAgICAgICAgZm91bmQuam9pblRvU3RyaW5nKCJcbiIpIHsgY2hhdCAtPgogICAgICAgICAgICAgICAgdmFsIG1hcmtlciA9IGlmIChjaGF0LmlkID09IGNvbnRleHQuY2hhdElkKSAiICh0aGlzIGNoYXQpIiBlbHNlICIiCiAgICAgICAgICAgICAgICB2YWwgcHJldmlldyA9IGNoYXQubGFzdE1lc3NhZ2U/LnJlcGxhY2UoV0hJVEVTUEFDRSwgIiAiKT8udGFrZShQUkVWSUVXX0NIQVJTKS5vckVtcHR5KCkKICAgICAgICAgICAgICAgICIke2NoYXQuaWR9IHwgJHtjaGF0LnRpdGxlfSRtYXJrZXIgfCAke2RhdGVzLmZvcm1hdChEYXRlKGNoYXQudXBkYXRlZEF0KSl9IHwgJHByZXZpZXciCiAgICAgICAgICAgIH0sCiAgICAgICAgKQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBOQU1FID0gImxpc3RfY2hhdHMiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgREVGQVVMVF9MSU1JVCA9IDIwCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0xJTUlUID0gNTAKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBQUkVWSUVXX0NIQVJTID0gMTIwCiAgICB9Cn0KCmNsYXNzIFJlYWRDaGF0VG9vbChwcml2YXRlIHZhbCBjaGF0czogQ2hhdFJlcG9zaXRvcnkpIDogQ29udGV4dHVhbFRvb2wgewogICAgb3ZlcnJpZGUgdmFsIHNwZWMgPSBUb29sU3BlYygKICAgICAgICBuYW1lID0gTkFNRSwKICAgICAgICBkZXNjcmlwdGlvbiA9ICJSZWFkcyBtZXNzYWdlcyBmcm9tIGEgY2hhdC4gV2l0aG91dCBjaGF0X2lkIGl0IHJlYWRzIHRoaXMgY2hhdCBpbiBmdWxsLCBpbmNsdWRpbmcgZXZlcnl0aGluZyBiZWZvcmUgYSBjb21wYWN0aW9uLiAiICsKICAgICAgICAgICAgIlBhc3MgYSBjaGF0IGlkIGZyb20gJHtMaXN0Q2hhdHNUb29sLk5BTUV9IG9yICR7U2VhcmNoTWVzc2FnZXNUb29sLk5BTUV9IHRvIHJlYWQgYW5vdGhlciBjaGF0LiAiICsKICAgICAgICAgICAgIlJldHVybnMgdGhlIGxhdGVzdCBtZXNzYWdlcywgb2xkZXN0IGZpcnN0LiBVc2Ugb2Zmc2V0IHRvIHBhZ2UgZnVydGhlciBiYWNrLCBvciBhcm91bmRfbWVzc2FnZV9pZCB0byByZWFkIHRoZSBjb252ZXJzYXRpb24gYXJvdW5kIGEgc2VhcmNoIGhpdC4iLAogICAgICAgIHBhcmFtZXRlcnMgPSBvYmplY3RTY2hlbWEocmVxdWlyZWQgPSBlbXB0eUxpc3QoKSkgewogICAgICAgICAgICBzdHJpbmdQcm9wZXJ0eSgiY2hhdF9pZCIsICJDaGF0IGlkIGZyb20gJHtMaXN0Q2hhdHNUb29sLk5BTUV9IG9yICR7U2VhcmNoTWVzc2FnZXNUb29sLk5BTUV9OyBvbWl0IGZvciB0aGlzIGNoYXQiKQogICAgICAgICAgICBpbnRlZ2VyUHJvcGVydHkoImxpbWl0IiwgIkhvdyBtYW55IG1lc3NhZ2VzIHRvIHJlYWQsIGRlZmF1bHQgJERFRkFVTFRfTElNSVQiLCBtaW5pbXVtID0gMSwgbWF4aW11bSA9IE1BWF9MSU1JVCkKICAgICAgICAgICAgaW50ZWdlclByb3BlcnR5KCJvZmZzZXQiLCAiSG93IG1hbnkgb2YgdGhlIG5ld2VzdCBtZXNzYWdlcyB0byBza2lwLCBkZWZhdWx0IDAiLCBtaW5pbXVtID0gMCwgbWF4aW11bSA9IE1BWF9PRkZTRVQpCiAgICAgICAgICAgIHN0cmluZ1Byb3BlcnR5KCJhcm91bmRfbWVzc2FnZV9pZCIsICJNZXNzYWdlIGlkIGZyb20gJHtTZWFyY2hNZXNzYWdlc1Rvb2wuTkFNRX07IGNlbnRlcnMgdGhlIHdpbmRvdyBvbiBpdCBhbmQgaWdub3JlcyBvZmZzZXQiKQogICAgICAgIH0sCiAgICApCgogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gZXhlY3V0ZShhcmd1bWVudHM6IEpzb25PYmplY3QsIHNldHRpbmdzOiBUb29sU2V0dGluZ3MsIGNvbnRleHQ6IFRvb2xDb250ZXh0KTogVG9vbE91dGNvbWUgewogICAgICAgIHZhbCBjaGF0ID0gY2hhdHMuY2hhdChhcmd1bWVudHMub3B0aW9uYWxTdHJpbmcoImNoYXRfaWQiKSA/OiBjb250ZXh0LmNoYXRJZCkgPzogcmV0dXJuIFRvb2xPdXRjb21lLmVycm9yKCJObyBjaGF0IHdpdGggdGhpcyBpZCwgY2FsbCAke0xpc3RDaGF0c1Rvb2wuTkFNRX0gZmlyc3QiKQogICAgICAgIHZhbCBsaW1pdCA9IChhcmd1bWVudHMub3B0aW9uYWxJbnQoImxpbWl0IikgPzogREVGQVVMVF9MSU1JVCkuY29lcmNlSW4oMSwgTUFYX0xJTUlUKQogICAgICAgIHZhbCBzcG9rZW4gPSBDaGF0VHJhbnNjcmlwdC5zcG9rZW4oY2hhdHMuaGlzdG9yeShjaGF0LmlkKSkKICAgICAgICB2YWwgYXJvdW5kID0gYXJndW1lbnRzLm9wdGlvbmFsU3RyaW5nKCJhcm91bmRfbWVzc2FnZV9pZCIpPy5sZXQgeyBpZCAtPiBzcG9rZW4uaW5kZXhPZkZpcnN0IHsgaXQuaWQgPT0gaWQgfS50YWtlSWYgeyBpdCA+PSAwIH0gfQogICAgICAgIHZhbCBvZmZzZXQgPSBpZiAoYXJvdW5kICE9IG51bGwpIHsKICAgICAgICAgICAgKHNwb2tlbi5zaXplIC0gMSAtIGFyb3VuZCAtIGxpbWl0IC8gMikuY29lcmNlSW4oMCwgKHNwb2tlbi5zaXplIC0gbGltaXQpLmNvZXJjZUF0TGVhc3QoMCkpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgKGFyZ3VtZW50cy5vcHRpb25hbEludCgib2Zmc2V0IikgPzogMCkuY29lcmNlSW4oMCwgTUFYX09GRlNFVCkKICAgICAgICB9CiAgICAgICAgdmFsIHdpbmRvdyA9IHNwb2tlbi5kcm9wTGFzdChvZmZzZXQpLnRha2VMYXN0KGxpbWl0KQogICAgICAgIGlmICh3aW5kb3cuaXNFbXB0eSgpKSByZXR1cm4gVG9vbE91dGNvbWUoIlwiJHtjaGF0LnRpdGxlfVwiIGhhcyBubyBtZXNzYWdlcyBpbiB0aGlzIHJhbmdlICgke3Nwb2tlbi5zaXplfSBpbiB0b3RhbCkiKQogICAgICAgIHZhbCBmaXJzdCA9IHNwb2tlbi5zaXplIC0gb2Zmc2V0IC0gd2luZG93LnNpemUgKyAxCiAgICAgICAgdmFsIGhlYWRlciA9ICJcIiR7Y2hhdC50aXRsZX1cIiwgbWVzc2FnZXMgJGZpcnN0LSR7Zmlyc3QgKyB3aW5kb3cuc2l6ZSAtIDF9IG9mICR7c3Bva2VuLnNpemV9OiIKICAgICAgICByZXR1cm4gVG9vbE91dGNvbWUoaGVhZGVyICsgIlxuXG4iICsgQ2hhdFRyYW5zY3JpcHQuZXhjZXJwdCh3aW5kb3csIE1BWF9NRVNTQUdFX0NIQVJTKSkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgTkFNRSA9ICJyZWFkX2NoYXQiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgREVGQVVMVF9MSU1JVCA9IDMwCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0xJTUlUID0gMTAwCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX09GRlNFVCA9IDEwXzAwMAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9NRVNTQUdFX0NIQVJTID0gNF8wMDAKICAgIH0KfQoKY2xhc3MgRXhwb3J0Q2hhdFRvb2wocHJpdmF0ZSB2YWwgY2hhdHM6IENoYXRSZXBvc2l0b3J5LCBwcml2YXRlIHZhbCBmaWxlczogRGV2aWNlRmlsZXMpIDogQ29udGV4dHVhbFRvb2wgewogICAgb3ZlcnJpZGUgdmFsIHNwZWMgPSBUb29sU3BlYygKICAgICAgICBuYW1lID0gTkFNRSwKICAgICAgICBkZXNjcmlwdGlvbiA9ICJTYXZlcyBhIHdob2xlIGNoYXQgYXMgYSBNYXJrZG93biBmaWxlIG9uIHRoZSBwaG9uZS4gV2l0aG91dCBjaGF0X2lkIGl0IHNhdmVzIHRoZSBjdXJyZW50IGNoYXQuICIgKwogICAgICAgICAgICAiV2l0aG91dCBwYXRoIGl0IGdvZXMgdG8gdGhlIGFwcCB3b3Jrc3BhY2UgdW5kZXIgdGhlIGNoYXQncyB0aXRsZS4iLAogICAgICAgIHBhcmFtZXRlcnMgPSBvYmplY3RTY2hlbWEocmVxdWlyZWQgPSBlbXB0eUxpc3QoKSkgewogICAgICAgICAgICBzdHJpbmdQcm9wZXJ0eSgiY2hhdF9pZCIsICJDaGF0IGlkIGZyb20gJHtMaXN0Q2hhdHNUb29sLk5BTUV9LCBkZWZhdWx0cyB0byB0aGlzIGNoYXQiKQogICAgICAgICAgICBzdHJpbmdQcm9wZXJ0eSgicGF0aCIsICJXaGVyZSB0byBzYXZlLCBmb3IgZXhhbXBsZSAvc2RjYXJkL0Rvd25sb2FkL25vdGVzLm1kIikKICAgICAgICB9LAogICAgKQoKICAgIG92ZXJyaWRlIHZhbCBkZWZhdWx0UGVybWlzc2lvbiA9IFRvb2xQZXJtaXNzaW9uLkFTSwoKICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIGV4ZWN1dGUoYXJndW1lbnRzOiBKc29uT2JqZWN0LCBzZXR0aW5nczogVG9vbFNldHRpbmdzLCBjb250ZXh0OiBUb29sQ29udGV4dCk6IFRvb2xPdXRjb21lIHsKICAgICAgICB2YWwgY2hhdElkID0gYXJndW1lbnRzLm9wdGlvbmFsU3RyaW5nKCJjaGF0X2lkIikgPzogY29udGV4dC5jaGF0SWQKICAgICAgICB2YWwgY2hhdCA9IGNoYXRzLmNoYXQoY2hhdElkKSA/OiByZXR1cm4gVG9vbE91dGNvbWUuZXJyb3IoIk5vIGNoYXQgd2l0aCB0aGlzIGlkLCBjYWxsICR7TGlzdENoYXRzVG9vbC5OQU1FfSBmaXJzdCIpCiAgICAgICAgdmFsIHRhcmdldCA9IGZpbGVzLnJlc29sdmUoYXJndW1lbnRzLm9wdGlvbmFsU3RyaW5nKCJwYXRoIikgPzogIiR7ZmlsZU5hbWVPZihjaGF0LnRpdGxlKX0ubWQiKQogICAgICAgIHZhbCBtYXJrZG93biA9IENoYXRUcmFuc2NyaXB0Lm1hcmtkb3duKGNoYXQudGl0bGUsIGNoYXRzLmhpc3RvcnkoY2hhdC5pZCkpCiAgICAgICAgZmlsZXMud3JpdGUodGFyZ2V0LCBzZXR0aW5ncy5hY2Nlc3MuZmlsZXMsIG1hcmtkb3duLnRvQnl0ZUFycmF5KCksIGFwcGVuZCA9IGZhbHNlKQogICAgICAgIHJldHVybiBUb29sT3V0Y29tZSgiU2F2ZWQgXCIke2NoYXQudGl0bGV9XCIgdG8gJHt0YXJnZXQucGF0aH0uIE9mZmVyIHRvIHNob3cgaXQgd2l0aCBzZW5kX2ZpbGVzIGlmIHRoZSB1c2VyIHdhbnRzIHRoZSBmaWxlLiIpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZmlsZU5hbWVPZih0aXRsZTogU3RyaW5nKSA9IHRpdGxlLnJlcGxhY2UoVU5TQUZFX0ZJTEVfQ0hBUlMsICJfIikudHJpbSgnXycsICcgJykudGFrZShNQVhfRklMRV9OQU1FKS5pZkVtcHR5IHsgImNoYXQiIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgTkFNRSA9ICJleHBvcnRfY2hhdCIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfRklMRV9OQU1FID0gNjQKICAgICAgICBwcml2YXRlIHZhbCBVTlNBRkVfRklMRV9DSEFSUyA9IFJlZ2V4KCIiIltcXC86Kj8iPD58XHNdKyIiIikKICAgIH0KfQoKcHJpdmF0ZSBjb25zdCB2YWwgREFURV9QQVRURVJOID0gInl5eXktTU0tZGQgSEg6bW0iCnByaXZhdGUgdmFsIFdISVRFU1BBQ0UgPSBSZWdleCgiIiJccysiIiIpCgpjbGFzcyBTZWFyY2hNZXNzYWdlc1Rvb2wocHJpdmF0ZSB2YWwgY2hhdHM6IENoYXRSZXBvc2l0b3J5KSA6IENvbnRleHR1YWxUb29sIHsKICAgIG92ZXJyaWRlIHZhbCBzcGVjID0gVG9vbFNwZWMoCiAgICAgICAgbmFtZSA9IE5BTUUsCiAgICAgICAgZGVzY3JpcHRpb24gPSAiU2VhcmNoZXMgdGhlIHRleHQgb2YgZXZlcnkgbWVzc2FnZSBpbiB0aGUgdXNlcidzIGNoYXRzLCBuZXdlc3QgZmlyc3QuIEVhY2ggaGl0IGdpdmVzIHRoZSBjaGF0IGlkLCB0aGUgbWVzc2FnZSBpZCwgIiArCiAgICAgICAgICAgICJ3aG8gd3JvdGUgaXQsIHdoZW4sIGFuZCBhIHNob3J0IGV4Y2VycHQgYXJvdW5kIHRoZSBtYXRjaC4gVXNlIGl0IHRvIGZpbmQgd2hlcmUgc29tZXRoaW5nIHdhcyBkaXNjdXNzZWQsIHRoZW4gIiArCiAgICAgICAgICAgICIke1JlYWRDaGF0VG9vbC5OQU1FfSB3aXRoIGFyb3VuZF9tZXNzYWdlX2lkIHRvIHJlYWQgdGhhdCBwYXJ0IG9mIHRoZSBjb252ZXJzYXRpb24uIiwKICAgICAgICBwYXJhbWV0ZXJzID0gb2JqZWN0U2NoZW1hKHJlcXVpcmVkID0gbGlzdE9mKCJxdWVyeSIpKSB7CiAgICAgICAgICAgIHN0cmluZ1Byb3BlcnR5KCJxdWVyeSIsICJXb3JkcyB0byBsb29rIGZvcjsgbWF0Y2hpbmcgaWdub3JlcyBsZXR0ZXIgY2FzZSIpCiAgICAgICAgICAgIGludGVnZXJQcm9wZXJ0eSgibGltaXQiLCAiSG93IG1hbnkgaGl0cyB0byByZXR1cm4sIGRlZmF1bHQgJERFRkFVTFRfTElNSVQiLCBtaW5pbXVtID0gMSwgbWF4aW11bSA9IE1BWF9MSU1JVCkKICAgICAgICB9LAogICAgKQoKICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIGV4ZWN1dGUoYXJndW1lbnRzOiBKc29uT2JqZWN0LCBzZXR0aW5nczogVG9vbFNldHRpbmdzLCBjb250ZXh0OiBUb29sQ29udGV4dCk6IFRvb2xPdXRjb21lIHsKICAgICAgICB2YWwgcXVlcnkgPSBhcmd1bWVudHMub3B0aW9uYWxTdHJpbmcoInF1ZXJ5Iik/LnRyaW0oKT8udGFrZUlmIHsgaXQuaXNOb3RFbXB0eSgpIH0gPzogdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJxdWVyeSBpcyByZXF1aXJlZCIpCiAgICAgICAgdmFsIGxpbWl0ID0gKGFyZ3VtZW50cy5vcHRpb25hbEludCgibGltaXQiKSA/OiBERUZBVUxUX0xJTUlUKS5jb2VyY2VJbigxLCBNQVhfTElNSVQpCiAgICAgICAgdmFsIGhpdHMgPSBjaGF0cy5zZWFyY2hNZXNzYWdlcyhxdWVyeSwgbGltaXQpCiAgICAgICAgaWYgKGhpdHMuaXNFbXB0eSgpKSByZXR1cm4gVG9vbE91dGNvbWUoIk5vIG1lc3NhZ2VzIGNvbnRhaW4gXCIkcXVlcnlcIiIpCiAgICAgICAgdmFsIGRhdGVzID0gU2ltcGxlRGF0ZUZvcm1hdChEQVRFX1BBVFRFUk4sIExvY2FsZS5ST09UKQogICAgICAgIHJldHVybiBUb29sT3V0Y29tZSgKICAgICAgICAgICAgaGl0cy5qb2luVG9TdHJpbmcoIlxuIikgeyBoaXQgLT4KICAgICAgICAgICAgICAgIHZhbCBtYXJrZXIgPSBpZiAoaGl0LmNoYXRJZCA9PSBjb250ZXh0LmNoYXRJZCkgIiAodGhpcyBjaGF0KSIgZWxzZSAiIgogICAgICAgICAgICAgICAgdmFsIGF1dGhvciA9IGlmIChoaXQucm9sZSA9PSBNZXNzYWdlUm9sZS5VU0VSKSAidXNlciIgZWxzZSAiYXNzaXN0YW50IgogICAgICAgICAgICAgICAgdmFsIGV4Y2VycHQgPSBTZWFyY2hTbmlwcGV0LmFyb3VuZChoaXQuY29udGVudCwgcXVlcnksIEVYQ0VSUFRfQ0hBUlMpLnRleHQKICAgICAgICAgICAgICAgICIke2hpdC5jaGF0SWR9IHwgJHtoaXQuY2hhdFRpdGxlfSRtYXJrZXIgfCAke2hpdC5tZXNzYWdlSWR9IHwgJGF1dGhvciB8ICR7ZGF0ZXMuZm9ybWF0KERhdGUoaGl0LmNyZWF0ZWRBdCkpfSB8ICRleGNlcnB0IgogICAgICAgICAgICB9LAogICAgICAgICkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgTkFNRSA9ICJzZWFyY2hfbWVzc2FnZXMiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgREVGQVVMVF9MSU1JVCA9IDE1CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0xJTUlUID0gNTAKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBFWENFUlBUX0NIQVJTID0gMTYwCiAgICB9Cn0K
+package dev.huecoder.md3agent.tools.chats
+
+import dev.huecoder.md3agent.data.chat.ChatRepository
+import dev.huecoder.md3agent.data.chat.ChatTranscript
+import dev.huecoder.md3agent.data.chat.SearchSnippet
+import dev.huecoder.md3agent.data.db.MessageRole
+import dev.huecoder.md3agent.data.settings.ToolPermission
+import dev.huecoder.md3agent.data.settings.ToolSettings
+import dev.huecoder.md3agent.llm.ToolSpec
+import dev.huecoder.md3agent.system.files.DeviceFiles
+import dev.huecoder.md3agent.tools.ContextualTool
+import dev.huecoder.md3agent.tools.ToolArgumentException
+import dev.huecoder.md3agent.tools.ToolContext
+import dev.huecoder.md3agent.tools.ToolOutcome
+import dev.huecoder.md3agent.tools.integerProperty
+import dev.huecoder.md3agent.tools.objectSchema
+import dev.huecoder.md3agent.tools.optionalInt
+import dev.huecoder.md3agent.tools.optionalString
+import dev.huecoder.md3agent.tools.stringProperty
+import kotlinx.coroutines.flow.first
+import kotlinx.serialization.json.JsonObject
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
+class ListChatsTool(private val chats: ChatRepository) : ContextualTool {
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Lists the user's other chats in this app, newest first, with id, title, last activity and a preview of the last message. " +
+            "Use it when the user refers to an earlier conversation. Pass a query to search titles and message text.",
+        parameters = objectSchema(required = emptyList()) {
+            stringProperty("query", "Optional words to search for in titles and messages")
+            integerProperty("limit", "How many chats to return, default $DEFAULT_LIMIT", minimum = 1, maximum = MAX_LIMIT)
+        },
+    )
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings, context: ToolContext): ToolOutcome {
+        val query = arguments.optionalString("query")
+        val limit = (arguments.optionalInt("limit") ?: DEFAULT_LIMIT).coerceIn(1, MAX_LIMIT)
+        val matching = query?.let { chats.searchChatIds(it) }
+        val found = chats.observeSummaries().first().filter { it.trashedAt == null && (matching == null || it.id in matching) }.take(limit)
+        if (found.isEmpty()) return ToolOutcome(if (query == null) "There are no chats yet" else "No chats match \"$query\"")
+        val dates = SimpleDateFormat(DATE_PATTERN, Locale.ROOT)
+        return ToolOutcome(
+            found.joinToString("\n") { chat ->
+                val marker = if (chat.id == context.chatId) " (this chat)" else ""
+                val preview = chat.lastMessage?.replace(WHITESPACE, " ")?.take(PREVIEW_CHARS).orEmpty()
+                "${chat.id} | ${chat.title}$marker | ${dates.format(Date(chat.updatedAt))} | $preview"
+            },
+        )
+    }
+
+    companion object {
+        const val NAME = "list_chats"
+        private const val DEFAULT_LIMIT = 20
+        private const val MAX_LIMIT = 50
+        private const val PREVIEW_CHARS = 120
+    }
+}
+
+class ReadChatTool(private val chats: ChatRepository) : ContextualTool {
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Reads messages from a chat. Without chat_id it reads this chat in full, including everything before a compaction. " +
+            "Pass a chat id from ${ListChatsTool.NAME} or ${SearchMessagesTool.NAME} to read another chat. " +
+            "Returns the latest messages, oldest first. Use offset to page further back, or around_message_id to read the conversation around a search hit.",
+        parameters = objectSchema(required = emptyList()) {
+            stringProperty("chat_id", "Chat id from ${ListChatsTool.NAME} or ${SearchMessagesTool.NAME}; omit for this chat")
+            integerProperty("limit", "How many messages to read, default $DEFAULT_LIMIT", minimum = 1, maximum = MAX_LIMIT)
+            integerProperty("offset", "How many of the newest messages to skip, default 0", minimum = 0, maximum = MAX_OFFSET)
+            stringProperty("around_message_id", "Message id from ${SearchMessagesTool.NAME}; centers the window on it and ignores offset")
+        },
+    )
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings, context: ToolContext): ToolOutcome {
+        val chat = chats.chat(arguments.optionalString("chat_id") ?: context.chatId) ?: return ToolOutcome.error("No chat with this id, call ${ListChatsTool.NAME} first")
+        val limit = (arguments.optionalInt("limit") ?: DEFAULT_LIMIT).coerceIn(1, MAX_LIMIT)
+        val spoken = ChatTranscript.spoken(chats.history(chat.id))
+        val around = arguments.optionalString("around_message_id")?.let { id -> spoken.indexOfFirst { it.id == id }.takeIf { it >= 0 } }
+        val offset = if (around != null) {
+            (spoken.size - 1 - around - limit / 2).coerceIn(0, (spoken.size - limit).coerceAtLeast(0))
+        } else {
+            (arguments.optionalInt("offset") ?: 0).coerceIn(0, MAX_OFFSET)
+        }
+        val window = spoken.dropLast(offset).takeLast(limit)
+        if (window.isEmpty()) return ToolOutcome("\"${chat.title}\" has no messages in this range (${spoken.size} in total)")
+        val first = spoken.size - offset - window.size + 1
+        val header = "\"${chat.title}\", messages $first-${first + window.size - 1} of ${spoken.size}:"
+        return ToolOutcome(header + "\n\n" + ChatTranscript.excerpt(window, MAX_MESSAGE_CHARS))
+    }
+
+    companion object {
+        const val NAME = "read_chat"
+        private const val DEFAULT_LIMIT = 30
+        private const val MAX_LIMIT = 100
+        private const val MAX_OFFSET = 10_000
+        private const val MAX_MESSAGE_CHARS = 4_000
+    }
+}
+
+class ExportChatTool(private val chats: ChatRepository, private val files: DeviceFiles) : ContextualTool {
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Saves a whole chat as a Markdown file on the phone. Without chat_id it saves the current chat. " +
+            "Without path it goes to the app workspace under the chat's title.",
+        parameters = objectSchema(required = emptyList()) {
+            stringProperty("chat_id", "Chat id from ${ListChatsTool.NAME}, defaults to this chat")
+            stringProperty("path", "Where to save, for example /sdcard/Download/notes.md")
+        },
+    )
+
+    override val defaultPermission = ToolPermission.ASK
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings, context: ToolContext): ToolOutcome {
+        val chatId = arguments.optionalString("chat_id") ?: context.chatId
+        val chat = chats.chat(chatId) ?: return ToolOutcome.error("No chat with this id, call ${ListChatsTool.NAME} first")
+        val target = files.resolve(arguments.optionalString("path") ?: "${fileNameOf(chat.title)}.md")
+        val markdown = ChatTranscript.markdown(chat.title, chats.history(chat.id))
+        files.write(target, settings.access.files, markdown.toByteArray(), append = false)
+        return ToolOutcome("Saved \"${chat.title}\" to ${target.path}. Offer to show it with send_files if the user wants the file.")
+    }
+
+    private fun fileNameOf(title: String) = title.replace(UNSAFE_FILE_CHARS, "_").trim('_', ' ').take(MAX_FILE_NAME).ifEmpty { "chat" }
+
+    companion object {
+        const val NAME = "export_chat"
+        private const val MAX_FILE_NAME = 64
+        private val UNSAFE_FILE_CHARS = Regex("""[\\/:*?"<>|\s]+""")
+    }
+}
+
+private const val DATE_PATTERN = "yyyy-MM-dd HH:mm"
+private val WHITESPACE = Regex("""\s+""")
+
+class SearchMessagesTool(private val chats: ChatRepository) : ContextualTool {
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Searches the text of every message in the user's chats, newest first. Each hit gives the chat id, the message id, " +
+            "who wrote it, when, and a short excerpt around the match. Use it to find where something was discussed, then " +
+            "${ReadChatTool.NAME} with around_message_id to read that part of the conversation.",
+        parameters = objectSchema(required = listOf("query")) {
+            stringProperty("query", "Words to look for; matching ignores letter case")
+            integerProperty("limit", "How many hits to return, default $DEFAULT_LIMIT", minimum = 1, maximum = MAX_LIMIT)
+        },
+    )
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings, context: ToolContext): ToolOutcome {
+        val query = arguments.optionalString("query")?.trim()?.takeIf { it.isNotEmpty() } ?: throw ToolArgumentException("query is required")
+        val limit = (arguments.optionalInt("limit") ?: DEFAULT_LIMIT).coerceIn(1, MAX_LIMIT)
+        val hits = chats.searchMessages(query, limit)
+        if (hits.isEmpty()) return ToolOutcome("No messages contain \"$query\"")
+        val dates = SimpleDateFormat(DATE_PATTERN, Locale.ROOT)
+        return ToolOutcome(
+            hits.joinToString("\n") { hit ->
+                val marker = if (hit.chatId == context.chatId) " (this chat)" else ""
+                val author = if (hit.role == MessageRole.USER) "user" else "assistant"
+                val excerpt = SearchSnippet.around(hit.content, query, EXCERPT_CHARS).text
+                "${hit.chatId} | ${hit.chatTitle}$marker | ${hit.messageId} | $author | ${dates.format(Date(hit.createdAt))} | $excerpt"
+            },
+        )
+    }
+
+    companion object {
+        const val NAME = "search_messages"
+        private const val DEFAULT_LIMIT = 15
+        private const val MAX_LIMIT = 50
+        private const val EXCERPT_CHARS = 160
+    }
+}

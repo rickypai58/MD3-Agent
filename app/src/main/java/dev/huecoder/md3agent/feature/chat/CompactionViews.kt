@@ -1,1 +1,96 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmNsaWNrYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodEluCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLkNpcmNsZVNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Ib3Jpem9udGFsRGl2aWRlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU3VyZmFjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLnZlY3Rvci5JbWFnZVZlY3RvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5NYXRlcmlhbFN5bWJvbHMKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5DbG9zZQppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkNvbXByZXNzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgamF2YS51dGlsLkxvY2FsZQppbXBvcnQga290bGluLm1hdGgucm91bmRUb0ludAoKaW50ZXJuYWwgb2JqZWN0IFRva2VuVGV4dCB7CiAgICBmdW4gc2hvcnQoY291bnQ6IEludCwgc3VmZml4OiBTdHJpbmcgPSAiayIpOiBTdHJpbmcgPSB3aGVuIHsKICAgICAgICBjb3VudCA8IFRIT1VTQU5EIC0+IGNvdW50LnRvU3RyaW5nKCkKICAgICAgICBjb3VudCA+PSBST1VORF9GUk9NIC0+IChjb3VudCAvIFRIT1VTQU5ELnRvRG91YmxlKCkpLnJvdW5kVG9JbnQoKS50b1N0cmluZygpICsgc3VmZml4CiAgICAgICAgZWxzZSAtPiBTdHJpbmcuZm9ybWF0KExvY2FsZS5ST09ULCAiJS4xZiIsIGNvdW50IC8gVEhPVVNBTkQudG9Eb3VibGUoKSkucmVtb3ZlU3VmZml4KCIuMCIpICsgc3VmZml4CiAgICB9CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgVEhPVVNBTkQgPSAxXzAwMAogICAgcHJpdmF0ZSBjb25zdCB2YWwgUk9VTkRfRlJPTSA9IDEwMF8wMDAKfQoKQENvbXBvc2FibGUKZnVuIENvbXBhY3Rpb25EaXZpZGVyKGl0ZW06IENoYXRJdGVtLkNvbXBhY3Rpb24sIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyKSB7CiAgICB2YWwgdGV4dCA9IGlmIChpdGVtLmJlZm9yZSAhPSBudWxsICYmIGl0ZW0uYWZ0ZXIgIT0gbnVsbCkgewogICAgICAgIHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmNoYXRfY29tcGFjdGVkLCBUb2tlblRleHQuc2hvcnQoaXRlbS5iZWZvcmUsICJLIiksIFRva2VuVGV4dC5zaG9ydChpdGVtLmFmdGVyLCAiSyIpKQogICAgfSBlbHNlIHsKICAgICAgICBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5jaGF0X2NvbXBhY3RpbmcpCiAgICB9CiAgICBMYWJlbGVkRGl2aWRlcih0ZXh0LCBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5Db21wcmVzcywgbW9kaWZpZXIpCn0KCkBDb21wb3NhYmxlCmZ1biBMb2FkRWFybGllclJvdyhvbkNsaWNrOiAoKSAtPiBVbml0LCBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllcikgewogICAgTGFiZWxlZERpdmlkZXIoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuY2hhdF9sb2FkX2VhcmxpZXIpLCBpY29uID0gbnVsbCwgbW9kaWZpZXIgPSBtb2RpZmllci5jbGlja2FibGUob25DbGljayA9IG9uQ2xpY2spKQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBMYWJlbGVkRGl2aWRlcih0ZXh0OiBTdHJpbmcsIGljb246IEltYWdlVmVjdG9yPywgbW9kaWZpZXI6IE1vZGlmaWVyKSB7CiAgICB2YWwgdGludCA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudC5jb3B5KGFscGhhID0gRElNKQogICAgdmFsIGxpbmUgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm91dGxpbmVWYXJpYW50LmNvcHkoYWxwaGEgPSBESU0pCiAgICBSb3coCiAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwKICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSgxMC5kcCksCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllci5maWxsTWF4V2lkdGgoKS5oZWlnaHRJbihtaW4gPSA0MC5kcCksCiAgICApIHsKICAgICAgICBIb3Jpem9udGFsRGl2aWRlcihNb2RpZmllci53ZWlnaHQoMWYpLCBjb2xvciA9IGxpbmUpCiAgICAgICAgaWYgKGljb24gIT0gbnVsbCkgSWNvbihpY29uLCBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsLCB0aW50ID0gdGludCwgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDE2LmRwKSkKICAgICAgICBUZXh0KHRleHQsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsTGFyZ2UsIGNvbG9yID0gdGludCwgbWF4TGluZXMgPSAxKQogICAgICAgIEhvcml6b250YWxEaXZpZGVyKE1vZGlmaWVyLndlaWdodCgxZiksIGNvbG9yID0gbGluZSkKICAgIH0KfQoKQENvbXBvc2FibGUKZnVuIENvbXBhY3RPZmZlcih0b2tlbnM6IEludCwgb25Db21wYWN0OiAoKSAtPiBVbml0LCBvbkRpc21pc3M6ICgpIC0+IFVuaXQsIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyKSB7CiAgICBSb3codmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoNi5kcCksIG1vZGlmaWVyID0gbW9kaWZpZXIuZmlsbE1heFdpZHRoKCkucGFkZGluZyhib3R0b20gPSA4LmRwKSkgewogICAgICAgIFN1cmZhY2Uob25DbGljayA9IG9uQ29tcGFjdCwgc2hhcGUgPSBDaXJjbGVTaGFwZSwgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnN1cmZhY2VDb250YWluZXJIaWdoKSB7CiAgICAgICAgICAgIFJvdygKICAgICAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHksCiAgICAgICAgICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg4LmRwKSwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0SW4obWluID0gNDAuZHApLnBhZGRpbmcoc3RhcnQgPSAxNC5kcCwgZW5kID0gMTYuZHApLAogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIEljb24oTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuQ29tcHJlc3MsIGNvbnRlbnREZXNjcmlwdGlvbiA9IG51bGwsIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSgxOC5kcCkpCiAgICAgICAgICAgICAgICBUZXh0KHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmNoYXRfY29tcGFjdF9jaGlwKSwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkubGFiZWxMYXJnZSkKICAgICAgICAgICAgICAgIFRleHQoVG9rZW5UZXh0LnNob3J0KHRva2VucyksIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsTGFyZ2UsIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIFN1cmZhY2Uob25DbGljayA9IG9uRGlzbWlzcywgc2hhcGUgPSBDaXJjbGVTaGFwZSwgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnN1cmZhY2VDb250YWluZXJIaWdoLCBtb2RpZmllciA9IE1vZGlmaWVyLnNpemUoNDAuZHApKSB7CiAgICAgICAgICAgIEljb24oCiAgICAgICAgICAgICAgICBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5DbG9zZSwKICAgICAgICAgICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmNvbW1vbl9jbG9zZSksCiAgICAgICAgICAgICAgICB0aW50ID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKDExLmRwKSwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KfQoKcHJpdmF0ZSBjb25zdCB2YWwgRElNID0gMC43Zgo=
+package dev.huecoder.md3agent.feature.chat
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Close
+import com.composables.icons.materialsymbols.rounded.Compress
+import dev.huecoder.md3agent.R
+import java.util.Locale
+import kotlin.math.roundToInt
+
+internal object TokenText {
+    fun short(count: Int, suffix: String = "k"): String = when {
+        count < THOUSAND -> count.toString()
+        count >= ROUND_FROM -> (count / THOUSAND.toDouble()).roundToInt().toString() + suffix
+        else -> String.format(Locale.ROOT, "%.1f", count / THOUSAND.toDouble()).removeSuffix(".0") + suffix
+    }
+
+    private const val THOUSAND = 1_000
+    private const val ROUND_FROM = 100_000
+}
+
+@Composable
+fun CompactionDivider(item: ChatItem.Compaction, modifier: Modifier = Modifier) {
+    val text = if (item.before != null && item.after != null) {
+        stringResource(R.string.chat_compacted, TokenText.short(item.before, "K"), TokenText.short(item.after, "K"))
+    } else {
+        stringResource(R.string.chat_compacting)
+    }
+    LabeledDivider(text, MaterialSymbols.Rounded.Compress, modifier)
+}
+
+@Composable
+fun LoadEarlierRow(onClick: () -> Unit, modifier: Modifier = Modifier) {
+    LabeledDivider(stringResource(R.string.chat_load_earlier), icon = null, modifier = modifier.clickable(onClick = onClick))
+}
+
+@Composable
+private fun LabeledDivider(text: String, icon: ImageVector?, modifier: Modifier) {
+    val tint = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = DIM)
+    val line = MaterialTheme.colorScheme.outlineVariant.copy(alpha = DIM)
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(10.dp),
+        modifier = modifier.fillMaxWidth().heightIn(min = 40.dp),
+    ) {
+        HorizontalDivider(Modifier.weight(1f), color = line)
+        if (icon != null) Icon(icon, contentDescription = null, tint = tint, modifier = Modifier.size(16.dp))
+        Text(text, style = MaterialTheme.typography.labelLarge, color = tint, maxLines = 1)
+        HorizontalDivider(Modifier.weight(1f), color = line)
+    }
+}
+
+@Composable
+fun CompactOffer(tokens: Int, onCompact: () -> Unit, onDismiss: () -> Unit, modifier: Modifier = Modifier) {
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp), modifier = modifier.fillMaxWidth().padding(bottom = 8.dp)) {
+        Surface(onClick = onCompact, shape = CircleShape, color = MaterialTheme.colorScheme.surfaceContainerHigh) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                modifier = Modifier.heightIn(min = 40.dp).padding(start = 14.dp, end = 16.dp),
+            ) {
+                Icon(MaterialSymbols.Rounded.Compress, contentDescription = null, modifier = Modifier.size(18.dp))
+                Text(stringResource(R.string.chat_compact_chip), style = MaterialTheme.typography.labelLarge)
+                Text(TokenText.short(tokens), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+        }
+        Surface(onClick = onDismiss, shape = CircleShape, color = MaterialTheme.colorScheme.surfaceContainerHigh, modifier = Modifier.size(40.dp)) {
+            Icon(
+                MaterialSymbols.Rounded.Close,
+                contentDescription = stringResource(R.string.common_close),
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(11.dp),
+            )
+        }
+    }
+}
+
+private const val DIM = 0.7f

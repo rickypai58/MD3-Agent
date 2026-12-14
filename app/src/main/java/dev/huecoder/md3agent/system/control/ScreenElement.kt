@@ -1,1 +1,23 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wKCmRhdGEgY2xhc3MgU2NyZWVuRWxlbWVudCgKICAgIHZhbCBudW1iZXI6IEludCwKICAgIHZhbCByb2xlOiBTdHJpbmcsCiAgICB2YWwgbGFiZWw6IFN0cmluZywKICAgIHZhbCBib3VuZHM6IFNjcmVlbkJveCwKICAgIHZhbCBjbGlja2FibGU6IEJvb2xlYW4sCiAgICB2YWwgZWRpdGFibGU6IEJvb2xlYW4sCiAgICB2YWwgc2Nyb2xsYWJsZTogQm9vbGVhbiwKICAgIHZhbCBjaGVja2VkOiBCb29sZWFuPywKICAgIHZhbCBmb2N1c2VkOiBCb29sZWFuLAogICAgdmFsIHZpZXdJZDogU3RyaW5nPywKICAgIHZhbCBjbGFzc05hbWU6IFN0cmluZywKICAgIHZhbCBwYXJ0aWFsOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgc2Nyb2xsTW92ZXM6IFN0cmluZyA9ICIiLAopIHsKICAgIHZhbCBsYWJlbFBhcnRzOiBMaXN0PFN0cmluZz4gZ2V0KCkgPSBsYWJlbC5zcGxpdChMQUJFTF9TRVBBUkFUT1IpLm1hcCB7IGl0LnRyaW0oKSB9LmZpbHRlciB7IGl0LmlzTm90RW1wdHkoKSB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIExBQkVMX1NFUEFSQVRPUiA9ICIgwrcgIgogICAgfQp9Cg==
+package dev.huecoder.md3agent.system.control
+
+data class ScreenElement(
+    val number: Int,
+    val role: String,
+    val label: String,
+    val bounds: ScreenBox,
+    val clickable: Boolean,
+    val editable: Boolean,
+    val scrollable: Boolean,
+    val checked: Boolean?,
+    val focused: Boolean,
+    val viewId: String?,
+    val className: String,
+    val partial: Boolean = false,
+    val scrollMoves: String = "",
+) {
+    val labelParts: List<String> get() = label.split(LABEL_SEPARATOR).map { it.trim() }.filter { it.isNotEmpty() }
+
+    companion object {
+        const val LABEL_SEPARATOR = " · "
+    }
+}

@@ -1,1 +1,43 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkucGljdHVyZXMKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFBpY3R1cmVTaXppbmdUZXN0IHsKICAgIEBUZXN0CiAgICBmdW4gYG9uZSBwaWN0dXJlIGlzIGFsd2F5cyBzaW5nbGVgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhHcm91cExheW91dC5TSU5HTEUsIEdyb3VwTGF5b3V0Lm9mKDEsIG51bGwpKQogICAgICAgIGFzc2VydEVxdWFscyhHcm91cExheW91dC5TSU5HTEUsIEdyb3VwTGF5b3V0Lm9mKDEsIFBpY3R1cmVHcm91cGluZy5TTElERVIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgZmV3IHBpY3R1cmVzIG1ha2UgYW4gYWxidW0gYW5kIG1hbnkgbWFrZSBhIHNsaWRlcmAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKEdyb3VwTGF5b3V0LkFMQlVNLCBHcm91cExheW91dC5vZigyLCBudWxsKSkKICAgICAgICBhc3NlcnRFcXVhbHMoR3JvdXBMYXlvdXQuQUxCVU0sIEdyb3VwTGF5b3V0Lm9mKDQsIG51bGwpKQogICAgICAgIGFzc2VydEVxdWFscyhHcm91cExheW91dC5TTElERVIsIEdyb3VwTGF5b3V0Lm9mKDUsIG51bGwpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgcmVxdWVzdGVkIGdyb3VwaW5nIGJlYXRzIHRoZSBjb3VudGAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKEdyb3VwTGF5b3V0LlNMSURFUiwgR3JvdXBMYXlvdXQub2YoMiwgUGljdHVyZUdyb3VwaW5nLlNMSURFUikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKEdyb3VwTGF5b3V0LkFMQlVNLCBHcm91cExheW91dC5vZig5LCBQaWN0dXJlR3JvdXBpbmcuQUxCVU0pKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRoZSBkZWZhdWx0IHdpZHRoIHN0b3BzIGF0IHRoZSBhdHRhY2htZW50IHdpZHRoYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoMzYwZiwgUGljdHVyZVNpemluZy53aWR0aENhcCg1MDBmLCBudWxsLCBudWxsKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMzAwZiwgUGljdHVyZVNpemluZy53aWR0aENhcCgzMDBmLCBudWxsLCBudWxsKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhbiBleHBsaWNpdCBzaGFyZSBpcyB0YWtlbiBmcm9tIHRoZSBhdmFpbGFibGUgd2lkdGhgKCkgewogICAgICAgIGFzc2VydEVxdWFscygyNTBmLCBQaWN0dXJlU2l6aW5nLndpZHRoQ2FwKDUwMGYsIDAuNWYsIG51bGwpKQogICAgICAgIGFzc2VydEVxdWFscyg1MDBmLCBQaWN0dXJlU2l6aW5nLndpZHRoQ2FwKDUwMGYsIDFmLCBudWxsKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzbWFsbCBwaWN0dXJlcyBhcmUgbm90IGJsb3duIHVwIHBhc3QgdHdpY2UgdGhlaXIgc2l6ZWAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKDE0OGYsIFBpY3R1cmVTaXppbmcud2lkdGhDYXAoMzYwZiwgMWYsIDc0ZikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDM2MGYsIFBpY3R1cmVTaXppbmcud2lkdGhDYXAoMzYwZiwgMWYsIDgwMGYpKQogICAgfQp9Cg==
+package dev.huecoder.md3agent.ui.pictures
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class PictureSizingTest {
+    @Test
+    fun `one picture is always single`() {
+        assertEquals(GroupLayout.SINGLE, GroupLayout.of(1, null))
+        assertEquals(GroupLayout.SINGLE, GroupLayout.of(1, PictureGrouping.SLIDER))
+    }
+
+    @Test
+    fun `a few pictures make an album and many make a slider`() {
+        assertEquals(GroupLayout.ALBUM, GroupLayout.of(2, null))
+        assertEquals(GroupLayout.ALBUM, GroupLayout.of(4, null))
+        assertEquals(GroupLayout.SLIDER, GroupLayout.of(5, null))
+    }
+
+    @Test
+    fun `a requested grouping beats the count`() {
+        assertEquals(GroupLayout.SLIDER, GroupLayout.of(2, PictureGrouping.SLIDER))
+        assertEquals(GroupLayout.ALBUM, GroupLayout.of(9, PictureGrouping.ALBUM))
+    }
+
+    @Test
+    fun `the default width stops at the attachment width`() {
+        assertEquals(360f, PictureSizing.widthCap(500f, null, null))
+        assertEquals(300f, PictureSizing.widthCap(300f, null, null))
+    }
+
+    @Test
+    fun `an explicit share is taken from the available width`() {
+        assertEquals(250f, PictureSizing.widthCap(500f, 0.5f, null))
+        assertEquals(500f, PictureSizing.widthCap(500f, 1f, null))
+    }
+
+    @Test
+    fun `small pictures are not blown up past twice their size`() {
+        assertEquals(148f, PictureSizing.widthCap(360f, 1f, 74f))
+        assertEquals(360f, PictureSizing.widthCap(360f, 1f, 800f))
+    }
+}

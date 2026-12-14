@@ -1,1 +1,211 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuQXBpRm9ybWF0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5OZXR3b3JrU2V0dGluZ3MKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlByb3ZpZGVyUHJvZmlsZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5tb2RlbHMuUmVhc29uaW5nRWZmb3J0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubmV0Lkh0dHBDbGllbnRQcm92aWRlcgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZmxvd09mCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy50b0xpc3QKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy50ZXN0LlRlc3RTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnRlc3QucnVuVGVzdAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbgppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbk9iamVjdAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uanNvbkFycmF5CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5qc29uT2JqZWN0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5qc29uUHJpbWl0aXZlCmltcG9ydCBtb2Nrd2Vic2VydmVyMy5Nb2NrUmVzcG9uc2UKaW1wb3J0IG1vY2t3ZWJzZXJ2ZXIzLk1vY2tXZWJTZXJ2ZXIKaW1wb3J0IG9yZy5qdW5pdC5BZnRlcgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkJlZm9yZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIE5hdGl2ZUNoYXRGb3JtYXRzVGVzdCB7CiAgICBwcml2YXRlIHZhbCBzZXJ2ZXIgPSBNb2NrV2ViU2VydmVyKCkKICAgIHByaXZhdGUgbGF0ZWluaXQgdmFyIGNsaWVudDogQ2hhdENvbXBsZXRpb25DbGllbnQKCiAgICBAQmVmb3JlCiAgICBmdW4gc2V0VXAoKSB7CiAgICAgICAgc2VydmVyLnN0YXJ0KCkKICAgICAgICBjbGllbnQgPSBDaGF0Q29tcGxldGlvbkNsaWVudChIdHRwQ2xpZW50UHJvdmlkZXIoZmxvd09mKE5ldHdvcmtTZXR0aW5ncygpKSwgVGVzdFNjb3BlKCkpKQogICAgfQoKICAgIEBBZnRlcgogICAgZnVuIHRlYXJEb3duKCkgPSBzZXJ2ZXIuY2xvc2UoKQoKICAgIHByaXZhdGUgZnVuIHByb3ZpZGVyKGZvcm1hdDogQXBpRm9ybWF0KSA9CiAgICAgICAgUHJvdmlkZXJQcm9maWxlKGlkID0gInAiLCBuYW1lID0gIlRlc3QiLCBiYXNlVXJsID0gc2VydmVyLnVybCgiL3YxIikudG9TdHJpbmcoKSwgYXBpS2V5ID0gImtleS0xIiwgZm9ybWF0ID0gZm9ybWF0KQoKICAgIHByaXZhdGUgZnVuIHNzZSh2YXJhcmcgZXZlbnRzOiBTdHJpbmcpID0gTW9ja1Jlc3BvbnNlLkJ1aWxkZXIoKQogICAgICAgIC5hZGRIZWFkZXIoIkNvbnRlbnQtVHlwZSIsICJ0ZXh0L2V2ZW50LXN0cmVhbSIpCiAgICAgICAgLmJvZHkoZXZlbnRzLmpvaW5Ub1N0cmluZygiIikgeyAiZGF0YTogJGl0XG5cbiIgfSkKICAgICAgICAuYnVpbGQoKQoKICAgIHByaXZhdGUgZnVuIHNlbnRCb2R5KCk6IFBhaXI8U3RyaW5nLCBKc29uT2JqZWN0PiB7CiAgICAgICAgdmFsIHJlcXVlc3QgPSBzZXJ2ZXIudGFrZVJlcXVlc3QoKQogICAgICAgIHJldHVybiByZXF1ZXN0LnVybC5lbmNvZGVkUGF0aCB0byBKc29uLnBhcnNlVG9Kc29uRWxlbWVudChyZXF1ZXN0LmJvZHkhIS51dGY4KCkpLmpzb25PYmplY3QKICAgIH0KCiAgICBwcml2YXRlIHZhbCB0b29sSGlzdG9yeSA9IGxpc3RPZigKICAgICAgICBDaGF0VHVybihDaGF0VHVybi5Sb2xlLlNZU1RFTSwgInN5cyIpLAogICAgICAgIENoYXRUdXJuKENoYXRUdXJuLlJvbGUuVVNFUiwgItGH0YLQviDRgtGD0YI/IiwgaW1hZ2VVcmxzID0gbGlzdE9mKCJkYXRhOmltYWdlL2pwZWc7YmFzZTY0LEFBQSIpKSwKICAgICAgICBDaGF0VHVybihDaGF0VHVybi5Sb2xlLkFTU0lTVEFOVCwgIiIsIHRvb2xDYWxscyA9IGxpc3RPZihUb29sQ2FsbCgiYzEiLCAicmVhZF9zY3JlZW4iLCAiIiJ7ImZ1bGwiOnRydWV9IiIiKSkpLAogICAgICAgIENoYXRUdXJuKENoYXRUdXJuLlJvbGUuVE9PTCwgItGC0LXQutGB0YIg0Y3QutGA0LDQvdCwIiwgdG9vbENhbGxJZCA9ICJjMSIpLAogICAgICAgIENoYXRUdXJuKENoYXRUdXJuLlJvbGUuVVNFUiwgItC60LDRgNGC0LjQvdC60Lgg0L7RgiDRgtGD0LvQsCIsIGltYWdlVXJscyA9IGxpc3RPZigiZGF0YTppbWFnZS9wbmc7YmFzZTY0LEJCQiIpLCBjYWNoZUJyZWFrcG9pbnQgPSB0cnVlKSwKICAgICkKCiAgICBwcml2YXRlIHZhbCB0b29sID0gVG9vbFNwZWMoInJlYWRfc2NyZWVuIiwgItCn0LjRgtCw0LXRgiDRjdC60YDQsNC9IiwgSnNvbi5wYXJzZVRvSnNvbkVsZW1lbnQoIiIieyJ0eXBlIjoib2JqZWN0IiwicHJvcGVydGllcyI6e319IiIiKS5qc29uT2JqZWN0KQoKICAgIEBUZXN0CiAgICBmdW4gYGFudGhyb3BpYyByZXF1ZXN0IHVzZXMgbWVzc2FnZXMgYXBpIHdpdGggbmF0aXZlIGJsb2NrcyBhbmQgY2FjaGVgKCkgPSBydW5UZXN0IHsKICAgICAgICBzZXJ2ZXIuZW5xdWV1ZShzc2UoIiIieyJ0eXBlIjoibWVzc2FnZV9zdG9wIn0iIiIpKQoKICAgICAgICBjbGllbnQuc3RyZWFtKHByb3ZpZGVyKEFwaUZvcm1hdC5BTlRIUk9QSUMpLCAiY2xhdWRlLXgiLCB0b29sSGlzdG9yeSwgbGlzdE9mKHRvb2wpKS50b0xpc3QoKQoKICAgICAgICB2YWwgcmVxdWVzdCA9IHNlcnZlci50YWtlUmVxdWVzdCgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIvdjEvbWVzc2FnZXMiLCByZXF1ZXN0LnVybC5lbmNvZGVkUGF0aCkKICAgICAgICBhc3NlcnRFcXVhbHMoImtleS0xIiwgcmVxdWVzdC5oZWFkZXJzWyJ4LWFwaS1rZXkiXSkKICAgICAgICBhc3NlcnROdWxsKHJlcXVlc3QuaGVhZGVyc1siQXV0aG9yaXphdGlvbiJdKQogICAgICAgIHZhbCBib2R5ID0gSnNvbi5wYXJzZVRvSnNvbkVsZW1lbnQocmVxdWVzdC5ib2R5ISEudXRmOCgpKS5qc29uT2JqZWN0CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJzeXMiLCBib2R5WyJzeXN0ZW0iXSEhLmpzb25BcnJheVswXS5qc29uT2JqZWN0WyJ0ZXh0Il0hIS5qc29uUHJpbWl0aXZlLmNvbnRlbnQpCiAgICAgICAgdmFsIG1lc3NhZ2VzID0gYm9keVsibWVzc2FnZXMiXSEhLmpzb25BcnJheS5tYXAgeyBpdC5qc29uT2JqZWN0IH0KICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJ1c2VyIiwgImFzc2lzdGFudCIsICJ1c2VyIiksIG1lc3NhZ2VzLm1hcCB7IGl0WyJyb2xlIl0hIS5qc29uUHJpbWl0aXZlLmNvbnRlbnQgfSkKICAgICAgICB2YWwgaW1hZ2UgPSBtZXNzYWdlc1swXVsiY29udGVudCJdISEuanNvbkFycmF5WzFdLmpzb25PYmplY3RbInNvdXJjZSJdISEuanNvbk9iamVjdAogICAgICAgIGFzc2VydEVxdWFscygiaW1hZ2UvanBlZyIsIGltYWdlWyJtZWRpYV90eXBlIl0hIS5qc29uUHJpbWl0aXZlLmNvbnRlbnQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJBQUEiLCBpbWFnZVsiZGF0YSJdISEuanNvblByaW1pdGl2ZS5jb250ZW50KQogICAgICAgIHZhbCB0b29sVXNlID0gbWVzc2FnZXNbMV1bImNvbnRlbnQiXSEhLmpzb25BcnJheS5zaW5nbGUoKS5qc29uT2JqZWN0CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJ0cnVlIiwgdG9vbFVzZVsiaW5wdXQiXSEhLmpzb25PYmplY3RbImZ1bGwiXSEhLmpzb25QcmltaXRpdmUuY29udGVudCkKICAgICAgICB2YWwgZm9sbG93VXAgPSBtZXNzYWdlc1syXVsiY29udGVudCJdISEuanNvbkFycmF5Lm1hcCB7IGl0Lmpzb25PYmplY3QgfQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoInRvb2xfcmVzdWx0IiwgInRleHQiLCAiaW1hZ2UiKSwgZm9sbG93VXAubWFwIHsgaXRbInR5cGUiXSEhLmpzb25QcmltaXRpdmUuY29udGVudCB9KQogICAgICAgIGFzc2VydEVxdWFscygiYzEiLCBmb2xsb3dVcFswXVsidG9vbF91c2VfaWQiXSEhLmpzb25QcmltaXRpdmUuY29udGVudCkKICAgICAgICBhc3NlcnRFcXVhbHMoImVwaGVtZXJhbCIsIGZvbGxvd1VwLmxhc3QoKVsiY2FjaGVfY29udHJvbCJdISEuanNvbk9iamVjdFsidHlwZSJdISEuanNvblByaW1pdGl2ZS5jb250ZW50KQogICAgICAgIGFzc2VydEVxdWFscygicmVhZF9zY3JlZW4iLCBib2R5WyJ0b29scyJdISEuanNvbkFycmF5WzBdLmpzb25PYmplY3RbIm5hbWUiXSEhLmpzb25QcmltaXRpdmUuY29udGVudCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhbnRocm9waWMgdGhpbmtpbmcgaXMgc2tpcHBlZCBpbiB0aGUgbWlkZGxlIG9mIGEgdG9vbCBsb29wYCgpID0gcnVuVGVzdCB7CiAgICAgICAgc2VydmVyLmVucXVldWUoc3NlKCIiInsidHlwZSI6Im1lc3NhZ2Vfc3RvcCJ9IiIiKSkKICAgICAgICBzZXJ2ZXIuZW5xdWV1ZShzc2UoIiIieyJ0eXBlIjoibWVzc2FnZV9zdG9wIn0iIiIpKQogICAgICAgIHZhbCBvcHRpb25zID0gQ29tcGxldGlvbk9wdGlvbnMocmVhc29uaW5nRWZmb3J0ID0gUmVhc29uaW5nRWZmb3J0Lk1FRElVTSkKCiAgICAgICAgY2xpZW50LnN0cmVhbShwcm92aWRlcihBcGlGb3JtYXQuQU5USFJPUElDKSwgImNsYXVkZS14IiwgdG9vbEhpc3RvcnkudGFrZSgyKSwgb3B0aW9ucyA9IG9wdGlvbnMpLnRvTGlzdCgpCiAgICAgICAgY2xpZW50LnN0cmVhbShwcm92aWRlcihBcGlGb3JtYXQuQU5USFJPUElDKSwgImNsYXVkZS14IiwgdG9vbEhpc3RvcnksIG9wdGlvbnMgPSBvcHRpb25zKS50b0xpc3QoKQoKICAgICAgICB2YWwgZnJlc2ggPSBzZW50Qm9keSgpLnNlY29uZAogICAgICAgIGFzc2VydEVxdWFscygiODE5MiIsIGZyZXNoWyJ0aGlua2luZyJdISEuanNvbk9iamVjdFsiYnVkZ2V0X3Rva2VucyJdISEuanNvblByaW1pdGl2ZS5jb250ZW50KQogICAgICAgIGFzc2VydE51bGwoc2VudEJvZHkoKS5zZWNvbmRbInRoaW5raW5nIl0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbWF4IGVmZm9ydCB1c2VzIHRoZSBoaWdoZXN0IGNvbmZpZ3VyZWQgdGhpbmtpbmcgYnVkZ2V0c2AoKSA9IHJ1blRlc3QgewogICAgICAgIHNlcnZlci5lbnF1ZXVlKHNzZSgiIiJ7InR5cGUiOiJtZXNzYWdlX3N0b3AifSIiIikpCiAgICAgICAgc2VydmVyLmVucXVldWUoc3NlKCIiInsiY2FuZGlkYXRlcyI6W3siZmluaXNoUmVhc29uIjoiU1RPUCJ9XX0iIiIpKQogICAgICAgIHZhbCBvcHRpb25zID0gQ29tcGxldGlvbk9wdGlvbnMocmVhc29uaW5nRWZmb3J0ID0gUmVhc29uaW5nRWZmb3J0Lk1BWCkKCiAgICAgICAgY2xpZW50LnN0cmVhbShwcm92aWRlcihBcGlGb3JtYXQuQU5USFJPUElDKSwgImNsYXVkZS14IiwgdG9vbEhpc3RvcnkudGFrZSgyKSwgb3B0aW9ucyA9IG9wdGlvbnMpLnRvTGlzdCgpCiAgICAgICAgY2xpZW50LnN0cmVhbShwcm92aWRlcihBcGlGb3JtYXQuR0VNSU5JKSwgImdlbWluaS0yLjUtcHJvIiwgdG9vbEhpc3RvcnkudGFrZSgyKSwgb3B0aW9ucyA9IG9wdGlvbnMpLnRvTGlzdCgpCgogICAgICAgIGFzc2VydEVxdWFscygiMzIwMDAiLCBzZW50Qm9keSgpLnNlY29uZFsidGhpbmtpbmciXSEhLmpzb25PYmplY3RbImJ1ZGdldF90b2tlbnMiXSEhLmpzb25QcmltaXRpdmUuY29udGVudCkKICAgICAgICB2YWwgdGhpbmtpbmcgPSBzZW50Qm9keSgpLnNlY29uZFsiZ2VuZXJhdGlvbkNvbmZpZyJdISEuanNvbk9iamVjdFsidGhpbmtpbmdDb25maWciXSEhLmpzb25PYmplY3QKICAgICAgICBhc3NlcnRFcXVhbHMoIjMyNzY4IiwgdGhpbmtpbmdbInRoaW5raW5nQnVkZ2V0Il0hIS5qc29uUHJpbWl0aXZlLmNvbnRlbnQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbWF4IGVmZm9ydCBzdGF5cyB3aXRoaW4gdGhlIHRoaW5raW5nIGxpbWl0IG9mIGdlbWluaSBtb2RlbHMgdGhhdCBhcmUgbm90IHByb2AoKSA9IHJ1blRlc3QgewogICAgICAgIHNlcnZlci5lbnF1ZXVlKHNzZSgiIiJ7ImNhbmRpZGF0ZXMiOlt7ImZpbmlzaFJlYXNvbiI6IlNUT1AifV19IiIiKSkKICAgICAgICB2YWwgb3B0aW9ucyA9IENvbXBsZXRpb25PcHRpb25zKHJlYXNvbmluZ0VmZm9ydCA9IFJlYXNvbmluZ0VmZm9ydC5NQVgpCgogICAgICAgIGNsaWVudC5zdHJlYW0ocHJvdmlkZXIoQXBpRm9ybWF0LkdFTUlOSSksICJnZW1pbmktMi41LWZsYXNoIiwgdG9vbEhpc3RvcnkudGFrZSgyKSwgb3B0aW9ucyA9IG9wdGlvbnMpLnRvTGlzdCgpCgogICAgICAgIHZhbCB0aGlua2luZyA9IHNlbnRCb2R5KCkuc2Vjb25kWyJnZW5lcmF0aW9uQ29uZmlnIl0hIS5qc29uT2JqZWN0WyJ0aGlua2luZ0NvbmZpZyJdISEuanNvbk9iamVjdAogICAgICAgIGFzc2VydEVxdWFscygiMjQ1NzYiLCB0aGlua2luZ1sidGhpbmtpbmdCdWRnZXQiXSEhLmpzb25QcmltaXRpdmUuY29udGVudCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhbnRocm9waWMgc3RyZWFtIG1hcHMgdGV4dCwgdGhpbmtpbmcsIHRvb2wgaW5wdXQgYW5kIHVzYWdlYCgpID0gcnVuVGVzdCB7CiAgICAgICAgc2VydmVyLmVucXVldWUoCiAgICAgICAgICAgIHNzZSgKICAgICAgICAgICAgICAgICIiInsidHlwZSI6Im1lc3NhZ2Vfc3RhcnQiLCJtZXNzYWdlIjp7InVzYWdlIjp7ImlucHV0X3Rva2VucyI6MTAsImNhY2hlX3JlYWRfaW5wdXRfdG9rZW5zIjo5MH19fSIiIiwKICAgICAgICAgICAgICAgICIiInsidHlwZSI6ImNvbnRlbnRfYmxvY2tfc3RhcnQiLCJpbmRleCI6MCwiY29udGVudF9ibG9jayI6eyJ0eXBlIjoidGhpbmtpbmciLCJ0aGlua2luZyI6IiJ9fSIiIiwKICAgICAgICAgICAgICAgICIiInsidHlwZSI6ImNvbnRlbnRfYmxvY2tfZGVsdGEiLCJpbmRleCI6MCwiZGVsdGEiOnsidHlwZSI6InRoaW5raW5nX2RlbHRhIiwidGhpbmtpbmciOiJobW0ifX0iIiIsCiAgICAgICAgICAgICAgICAiIiJ7InR5cGUiOiJjb250ZW50X2Jsb2NrX3N0YXJ0IiwiaW5kZXgiOjEsImNvbnRlbnRfYmxvY2siOnsidHlwZSI6InRleHQiLCJ0ZXh0IjoiIn19IiIiLAogICAgICAgICAgICAgICAgIiIieyJ0eXBlIjoiY29udGVudF9ibG9ja19kZWx0YSIsImluZGV4IjoxLCJkZWx0YSI6eyJ0eXBlIjoidGV4dF9kZWx0YSIsInRleHQiOiLQn9GA0LgifX0iIiIsCiAgICAgICAgICAgICAgICAiIiJ7InR5cGUiOiJjb250ZW50X2Jsb2NrX3N0YXJ0IiwiaW5kZXgiOjIsImNvbnRlbnRfYmxvY2siOnsidHlwZSI6InRvb2xfdXNlIiwiaWQiOiJ0MSIsIm5hbWUiOiJnZXRfd2VhdGhlciIsImlucHV0Ijp7fX19IiIiLAogICAgICAgICAgICAgICAgIiIieyJ0eXBlIjoiY29udGVudF9ibG9ja19kZWx0YSIsImluZGV4IjoyLCJkZWx0YSI6eyJ0eXBlIjoiaW5wdXRfanNvbl9kZWx0YSIsInBhcnRpYWxfanNvbiI6IntcImNpdHlcIjoifX0iIiIsCiAgICAgICAgICAgICAgICAiIiJ7InR5cGUiOiJjb250ZW50X2Jsb2NrX2RlbHRhIiwiaW5kZXgiOjIsImRlbHRhIjp7InR5cGUiOiJpbnB1dF9qc29uX2RlbHRhIiwicGFydGlhbF9qc29uIjoiXCLQnNC+0YHQutCy0LBcIn0ifX0iIiIsCiAgICAgICAgICAgICAgICAiIiJ7InR5cGUiOiJtZXNzYWdlX2RlbHRhIiwiZGVsdGEiOnsic3RvcF9yZWFzb24iOiJ0b29sX3VzZSJ9LCJ1c2FnZSI6eyJvdXRwdXRfdG9rZW5zIjo0Mn19IiIiLAogICAgICAgICAgICAgICAgIiIieyJ0eXBlIjoibWVzc2FnZV9zdG9wIn0iIiIsCiAgICAgICAgICAgICksCiAgICAgICAgKQoKICAgICAgICB2YWwgZXZlbnRzID0gY2xpZW50LnN0cmVhbShwcm92aWRlcihBcGlGb3JtYXQuQU5USFJPUElDKSwgImNsYXVkZS14IiwgdG9vbEhpc3RvcnkudGFrZSgyKSkudG9MaXN0KCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKENvbXBsZXRpb25FdmVudC5SZWFzb25pbmdEZWx0YSgiaG1tIiksIGV2ZW50c1swXSkKICAgICAgICBhc3NlcnRFcXVhbHMoQ29tcGxldGlvbkV2ZW50LkNvbnRlbnREZWx0YSgi0J/RgNC4IiksIGV2ZW50c1sxXSkKICAgICAgICB2YWwgYWNjdW11bGF0b3IgPSBUb29sQ2FsbEFjY3VtdWxhdG9yKCkKICAgICAgICBldmVudHMuZmlsdGVySXNJbnN0YW5jZTxDb21wbGV0aW9uRXZlbnQuVG9vbENhbGxEZWx0YT4oKS5mb3JFYWNoKGFjY3VtdWxhdG9yOjphZGQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihUb29sQ2FsbCgidDEiLCAiZ2V0X3dlYXRoZXIiLCAiIiJ7ImNpdHkiOiLQnNC+0YHQutCy0LAifSIiIikpLCBhY2N1bXVsYXRvci5jYWxscygpKQogICAgICAgIGFzc2VydEVxdWFscyhDb21wbGV0aW9uRXZlbnQuVXNhZ2UoVG9rZW5Vc2FnZSgxMDAsIDQyLCA5MCkpLCBldmVudHMuZmlsdGVySXNJbnN0YW5jZTxDb21wbGV0aW9uRXZlbnQuVXNhZ2U+KCkuc2luZ2xlKCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKENvbXBsZXRpb25FdmVudC5GaW5pc2hlZCgidG9vbF91c2UiKSwgZXZlbnRzLmxhc3QoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBnZW1pbmkgcmVxdWVzdCB1c2VzIHN0cmVhbUdlbmVyYXRlQ29udGVudCB3aXRoIG5hdGl2ZSBwYXJ0c2AoKSA9IHJ1blRlc3QgewogICAgICAgIHNlcnZlci5lbnF1ZXVlKHNzZSgiIiJ7ImNhbmRpZGF0ZXMiOlt7ImZpbmlzaFJlYXNvbiI6IlNUT1AifV19IiIiKSkKCiAgICAgICAgY2xpZW50LnN0cmVhbShwcm92aWRlcihBcGlGb3JtYXQuR0VNSU5JKSwgIm1vZGVscy9nZW1pbmktMi41LWZsYXNoIiwgdG9vbEhpc3RvcnksIGxpc3RPZih0b29sKSwgQ29tcGxldGlvbk9wdGlvbnMoUmVhc29uaW5nRWZmb3J0LkxPVykpLnRvTGlzdCgpCgogICAgICAgIHZhbCByZXF1ZXN0ID0gc2VydmVyLnRha2VSZXF1ZXN0KCkKICAgICAgICBhc3NlcnRFcXVhbHMoIi92MS9tb2RlbHMvZ2VtaW5pLTIuNS1mbGFzaDpzdHJlYW1HZW5lcmF0ZUNvbnRlbnQiLCByZXF1ZXN0LnVybC5lbmNvZGVkUGF0aCkKICAgICAgICBhc3NlcnRFcXVhbHMoInNzZSIsIHJlcXVlc3QudXJsLnF1ZXJ5UGFyYW1ldGVyKCJhbHQiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoImtleS0xIiwgcmVxdWVzdC5oZWFkZXJzWyJ4LWdvb2ctYXBpLWtleSJdKQogICAgICAgIHZhbCBib2R5ID0gSnNvbi5wYXJzZVRvSnNvbkVsZW1lbnQocmVxdWVzdC5ib2R5ISEudXRmOCgpKS5qc29uT2JqZWN0CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJzeXMiLCBib2R5WyJzeXN0ZW1JbnN0cnVjdGlvbiJdISEuanNvbk9iamVjdFsicGFydHMiXSEhLmpzb25BcnJheVswXS5qc29uT2JqZWN0WyJ0ZXh0Il0hIS5qc29uUHJpbWl0aXZlLmNvbnRlbnQpCiAgICAgICAgdmFsIGNvbnRlbnRzID0gYm9keVsiY29udGVudHMiXSEhLmpzb25BcnJheS5tYXAgeyBpdC5qc29uT2JqZWN0IH0KICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJ1c2VyIiwgIm1vZGVsIiwgInVzZXIiKSwgY29udGVudHMubWFwIHsgaXRbInJvbGUiXSEhLmpzb25QcmltaXRpdmUuY29udGVudCB9KQogICAgICAgIGFzc2VydEVxdWFscygiQUFBIiwgY29udGVudHNbMF1bInBhcnRzIl0hIS5qc29uQXJyYXlbMV0uanNvbk9iamVjdFsiaW5saW5lRGF0YSJdISEuanNvbk9iamVjdFsiZGF0YSJdISEuanNvblByaW1pdGl2ZS5jb250ZW50KQogICAgICAgIHZhbCBjYWxsID0gY29udGVudHNbMV1bInBhcnRzIl0hIS5qc29uQXJyYXkuc2luZ2xlKCkuanNvbk9iamVjdAogICAgICAgIGFzc2VydEVxdWFscygicmVhZF9zY3JlZW4iLCBjYWxsWyJmdW5jdGlvbkNhbGwiXSEhLmpzb25PYmplY3RbIm5hbWUiXSEhLmpzb25QcmltaXRpdmUuY29udGVudCkKICAgICAgICB2YWwgcmVzcG9uc2UgPSBjb250ZW50c1syXVsicGFydHMiXSEhLmpzb25BcnJheVswXS5qc29uT2JqZWN0WyJmdW5jdGlvblJlc3BvbnNlIl0hIS5qc29uT2JqZWN0CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJyZWFkX3NjcmVlbiIsIHJlc3BvbnNlWyJuYW1lIl0hIS5qc29uUHJpbWl0aXZlLmNvbnRlbnQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCLRgtC10LrRgdGCINGN0LrRgNCw0L3QsCIsIHJlc3BvbnNlWyJyZXNwb25zZSJdISEuanNvbk9iamVjdFsicmVzdWx0Il0hIS5qc29uUHJpbWl0aXZlLmNvbnRlbnQpCiAgICAgICAgdmFsIGRlY2xhcmF0aW9uID0gYm9keVsidG9vbHMiXSEhLmpzb25BcnJheVswXS5qc29uT2JqZWN0WyJmdW5jdGlvbkRlY2xhcmF0aW9ucyJdISEuanNvbkFycmF5WzBdLmpzb25PYmplY3QKICAgICAgICBhc3NlcnRFcXVhbHMoIm9iamVjdCIsIGRlY2xhcmF0aW9uWyJwYXJhbWV0ZXJzSnNvblNjaGVtYSJdISEuanNvbk9iamVjdFsidHlwZSJdISEuanNvblByaW1pdGl2ZS5jb250ZW50KQogICAgICAgIHZhbCB0aGlua2luZyA9IGJvZHlbImdlbmVyYXRpb25Db25maWciXSEhLmpzb25PYmplY3RbInRoaW5raW5nQ29uZmlnIl0hIS5qc29uT2JqZWN0CiAgICAgICAgYXNzZXJ0RXF1YWxzKCIxMDI0IiwgdGhpbmtpbmdbInRoaW5raW5nQnVkZ2V0Il0hIS5qc29uUHJpbWl0aXZlLmNvbnRlbnQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZ2VtaW5pIHN0cmVhbSBtYXBzIHRob3VnaHRzLCB0ZXh0LCBmdW5jdGlvbiBjYWxscyBhbmQgdXNhZ2VgKCkgPSBydW5UZXN0IHsKICAgICAgICBzZXJ2ZXIuZW5xdWV1ZSgKICAgICAgICAgICAgc3NlKAogICAgICAgICAgICAgICAgIiIieyJjYW5kaWRhdGVzIjpbeyJjb250ZW50Ijp7InBhcnRzIjpbeyJ0ZXh0IjoiaG1tIiwidGhvdWdodCI6dHJ1ZX1dfX1dLCJ1c2FnZU1ldGFkYXRhIjp7InByb21wdFRva2VuQ291bnQiOjV9fSIiIiwKICAgICAgICAgICAgICAgICIiInsiY2FuZGlkYXRlcyI6W3siY29udGVudCI6eyJwYXJ0cyI6W3sidGV4dCI6ItCf0YDQuNCy0LXRgiJ9LHsiZnVuY3Rpb25DYWxsIjp7Im5hbWUiOiJnZXRfd2VhdGhlciIsImFyZ3MiOnsiY2l0eSI6ItCc0L7RgdC60LLQsCJ9fX1dfSwiZmluaXNoUmVhc29uIjoiU1RPUCJ9XSwiIiIgKwogICAgICAgICAgICAgICAgICAgICIiIiJ1c2FnZU1ldGFkYXRhIjp7InByb21wdFRva2VuQ291bnQiOjUwLCJjYW5kaWRhdGVzVG9rZW5Db3VudCI6NywidGhvdWdodHNUb2tlbkNvdW50IjozLCJjYWNoZWRDb250ZW50VG9rZW5Db3VudCI6MjB9fSIiIiwKICAgICAgICAgICAgKSwKICAgICAgICApCgogICAgICAgIHZhbCBldmVudHMgPSBjbGllbnQuc3RyZWFtKHByb3ZpZGVyKEFwaUZvcm1hdC5HRU1JTkkpLCAiZ2VtaW5pLTIuNS1mbGFzaCIsIHRvb2xIaXN0b3J5LnRha2UoMikpLnRvTGlzdCgpCgogICAgICAgIGFzc2VydEVxdWFscyhDb21wbGV0aW9uRXZlbnQuUmVhc29uaW5nRGVsdGEoImhtbSIpLCBldmVudHNbMF0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKENvbXBsZXRpb25FdmVudC5Db250ZW50RGVsdGEoItCf0YDQuNCy0LXRgiIpLCBldmVudHMuZmlsdGVySXNJbnN0YW5jZTxDb21wbGV0aW9uRXZlbnQuQ29udGVudERlbHRhPigpLnNpbmdsZSgpKQogICAgICAgIHZhbCBjYWxsID0gZXZlbnRzLmZpbHRlcklzSW5zdGFuY2U8Q29tcGxldGlvbkV2ZW50LlRvb2xDYWxsRGVsdGE+KCkuc2luZ2xlKCkKICAgICAgICBhc3NlcnRFcXVhbHMoImdldF93ZWF0aGVyIiwgY2FsbC5uYW1lKQogICAgICAgIGFzc2VydEVxdWFscygiIiJ7ImNpdHkiOiLQnNC+0YHQutCy0LAifSIiIiwgY2FsbC5hcmd1bWVudHMpCiAgICAgICAgYXNzZXJ0RXF1YWxzKENvbXBsZXRpb25FdmVudC5Vc2FnZShUb2tlblVzYWdlKDUwLCAxMCwgMjApKSwgZXZlbnRzLmZpbHRlcklzSW5zdGFuY2U8Q29tcGxldGlvbkV2ZW50LlVzYWdlPigpLmxhc3QoKSkKICAgICAgICBhc3NlcnRFcXVhbHMoQ29tcGxldGlvbkV2ZW50LkZpbmlzaGVkKCJTVE9QIiksIGV2ZW50cy5sYXN0KCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZ2VtaW5pIDMgbW9kZWxzIGdldCBhIHRoaW5raW5nIGxldmVsIGluc3RlYWQgb2YgYSBidWRnZXRgKCkgPSBydW5UZXN0IHsKICAgICAgICBzZXJ2ZXIuZW5xdWV1ZShzc2UoIiIieyJjYW5kaWRhdGVzIjpbeyJmaW5pc2hSZWFzb24iOiJTVE9QIn1dfSIiIikpCgogICAgICAgIGNsaWVudC5zdHJlYW0ocHJvdmlkZXIoQXBpRm9ybWF0LkdFTUlOSSksICJnZW1pbmktMy1wcm8tcHJldmlldyIsIHRvb2xIaXN0b3J5LnRha2UoMiksIG9wdGlvbnMgPSBDb21wbGV0aW9uT3B0aW9ucyhSZWFzb25pbmdFZmZvcnQuSElHSCkpLnRvTGlzdCgpCgogICAgICAgIHZhbCB0aGlua2luZyA9IHNlbnRCb2R5KCkuc2Vjb25kWyJnZW5lcmF0aW9uQ29uZmlnIl0hIS5qc29uT2JqZWN0WyJ0aGlua2luZ0NvbmZpZyJdISEuanNvbk9iamVjdAogICAgICAgIGFzc2VydEVxdWFscygiaGlnaCIsIHRoaW5raW5nWyJ0aGlua2luZ0xldmVsIl0hIS5qc29uUHJpbWl0aXZlLmNvbnRlbnQpCiAgICAgICAgYXNzZXJ0TnVsbCh0aGlua2luZ1sidGhpbmtpbmdCdWRnZXQiXSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.llm
+
+import dev.huecoder.md3agent.data.settings.ApiFormat
+import dev.huecoder.md3agent.data.settings.NetworkSettings
+import dev.huecoder.md3agent.data.settings.ProviderProfile
+import dev.huecoder.md3agent.llm.models.ReasoningEffort
+import dev.huecoder.md3agent.net.HttpClientProvider
+import kotlinx.coroutines.flow.flowOf
+import kotlinx.coroutines.flow.toList
+import kotlinx.coroutines.test.TestScope
+import kotlinx.coroutines.test.runTest
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.jsonArray
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
+import mockwebserver3.MockResponse
+import mockwebserver3.MockWebServer
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Before
+import org.junit.Test
+
+class NativeChatFormatsTest {
+    private val server = MockWebServer()
+    private lateinit var client: ChatCompletionClient
+
+    @Before
+    fun setUp() {
+        server.start()
+        client = ChatCompletionClient(HttpClientProvider(flowOf(NetworkSettings()), TestScope()))
+    }
+
+    @After
+    fun tearDown() = server.close()
+
+    private fun provider(format: ApiFormat) =
+        ProviderProfile(id = "p", name = "Test", baseUrl = server.url("/v1").toString(), apiKey = "key-1", format = format)
+
+    private fun sse(vararg events: String) = MockResponse.Builder()
+        .addHeader("Content-Type", "text/event-stream")
+        .body(events.joinToString("") { "data: $it\n\n" })
+        .build()
+
+    private fun sentBody(): Pair<String, JsonObject> {
+        val request = server.takeRequest()
+        return request.url.encodedPath to Json.parseToJsonElement(request.body!!.utf8()).jsonObject
+    }
+
+    private val toolHistory = listOf(
+        ChatTurn(ChatTurn.Role.SYSTEM, "sys"),
+        ChatTurn(ChatTurn.Role.USER, "что тут?", imageUrls = listOf("data:image/jpeg;base64,AAA")),
+        ChatTurn(ChatTurn.Role.ASSISTANT, "", toolCalls = listOf(ToolCall("c1", "read_screen", """{"full":true}"""))),
+        ChatTurn(ChatTurn.Role.TOOL, "текст экрана", toolCallId = "c1"),
+        ChatTurn(ChatTurn.Role.USER, "картинки от тула", imageUrls = listOf("data:image/png;base64,BBB"), cacheBreakpoint = true),
+    )
+
+    private val tool = ToolSpec("read_screen", "Читает экран", Json.parseToJsonElement("""{"type":"object","properties":{}}""").jsonObject)
+
+    @Test
+    fun `anthropic request uses messages api with native blocks and cache`() = runTest {
+        server.enqueue(sse("""{"type":"message_stop"}"""))
+
+        client.stream(provider(ApiFormat.ANTHROPIC), "claude-x", toolHistory, listOf(tool)).toList()
+
+        val request = server.takeRequest()
+        assertEquals("/v1/messages", request.url.encodedPath)
+        assertEquals("key-1", request.headers["x-api-key"])
+        assertNull(request.headers["Authorization"])
+        val body = Json.parseToJsonElement(request.body!!.utf8()).jsonObject
+        assertEquals("sys", body["system"]!!.jsonArray[0].jsonObject["text"]!!.jsonPrimitive.content)
+        val messages = body["messages"]!!.jsonArray.map { it.jsonObject }
+        assertEquals(listOf("user", "assistant", "user"), messages.map { it["role"]!!.jsonPrimitive.content })
+        val image = messages[0]["content"]!!.jsonArray[1].jsonObject["source"]!!.jsonObject
+        assertEquals("image/jpeg", image["media_type"]!!.jsonPrimitive.content)
+        assertEquals("AAA", image["data"]!!.jsonPrimitive.content)
+        val toolUse = messages[1]["content"]!!.jsonArray.single().jsonObject
+        assertEquals("true", toolUse["input"]!!.jsonObject["full"]!!.jsonPrimitive.content)
+        val followUp = messages[2]["content"]!!.jsonArray.map { it.jsonObject }
+        assertEquals(listOf("tool_result", "text", "image"), followUp.map { it["type"]!!.jsonPrimitive.content })
+        assertEquals("c1", followUp[0]["tool_use_id"]!!.jsonPrimitive.content)
+        assertEquals("ephemeral", followUp.last()["cache_control"]!!.jsonObject["type"]!!.jsonPrimitive.content)
+        assertEquals("read_screen", body["tools"]!!.jsonArray[0].jsonObject["name"]!!.jsonPrimitive.content)
+    }
+
+    @Test
+    fun `anthropic thinking is skipped in the middle of a tool loop`() = runTest {
+        server.enqueue(sse("""{"type":"message_stop"}"""))
+        server.enqueue(sse("""{"type":"message_stop"}"""))
+        val options = CompletionOptions(reasoningEffort = ReasoningEffort.MEDIUM)
+
+        client.stream(provider(ApiFormat.ANTHROPIC), "claude-x", toolHistory.take(2), options = options).toList()
+        client.stream(provider(ApiFormat.ANTHROPIC), "claude-x", toolHistory, options = options).toList()
+
+        val fresh = sentBody().second
+        assertEquals("8192", fresh["thinking"]!!.jsonObject["budget_tokens"]!!.jsonPrimitive.content)
+        assertNull(sentBody().second["thinking"])
+    }
+
+    @Test
+    fun `max effort uses the highest configured thinking budgets`() = runTest {
+        server.enqueue(sse("""{"type":"message_stop"}"""))
+        server.enqueue(sse("""{"candidates":[{"finishReason":"STOP"}]}"""))
+        val options = CompletionOptions(reasoningEffort = ReasoningEffort.MAX)
+
+        client.stream(provider(ApiFormat.ANTHROPIC), "claude-x", toolHistory.take(2), options = options).toList()
+        client.stream(provider(ApiFormat.GEMINI), "gemini-2.5-pro", toolHistory.take(2), options = options).toList()
+
+        assertEquals("32000", sentBody().second["thinking"]!!.jsonObject["budget_tokens"]!!.jsonPrimitive.content)
+        val thinking = sentBody().second["generationConfig"]!!.jsonObject["thinkingConfig"]!!.jsonObject
+        assertEquals("32768", thinking["thinkingBudget"]!!.jsonPrimitive.content)
+    }
+
+    @Test
+    fun `max effort stays within the thinking limit of gemini models that are not pro`() = runTest {
+        server.enqueue(sse("""{"candidates":[{"finishReason":"STOP"}]}"""))
+        val options = CompletionOptions(reasoningEffort = ReasoningEffort.MAX)
+
+        client.stream(provider(ApiFormat.GEMINI), "gemini-2.5-flash", toolHistory.take(2), options = options).toList()
+
+        val thinking = sentBody().second["generationConfig"]!!.jsonObject["thinkingConfig"]!!.jsonObject
+        assertEquals("24576", thinking["thinkingBudget"]!!.jsonPrimitive.content)
+    }
+
+    @Test
+    fun `anthropic stream maps text, thinking, tool input and usage`() = runTest {
+        server.enqueue(
+            sse(
+                """{"type":"message_start","message":{"usage":{"input_tokens":10,"cache_read_input_tokens":90}}}""",
+                """{"type":"content_block_start","index":0,"content_block":{"type":"thinking","thinking":""}}""",
+                """{"type":"content_block_delta","index":0,"delta":{"type":"thinking_delta","thinking":"hmm"}}""",
+                """{"type":"content_block_start","index":1,"content_block":{"type":"text","text":""}}""",
+                """{"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":"При"}}""",
+                """{"type":"content_block_start","index":2,"content_block":{"type":"tool_use","id":"t1","name":"get_weather","input":{}}}""",
+                """{"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"{\"city\":"}}""",
+                """{"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"\"Москва\"}"}}""",
+                """{"type":"message_delta","delta":{"stop_reason":"tool_use"},"usage":{"output_tokens":42}}""",
+                """{"type":"message_stop"}""",
+            ),
+        )
+
+        val events = client.stream(provider(ApiFormat.ANTHROPIC), "claude-x", toolHistory.take(2)).toList()
+
+        assertEquals(CompletionEvent.ReasoningDelta("hmm"), events[0])
+        assertEquals(CompletionEvent.ContentDelta("При"), events[1])
+        val accumulator = ToolCallAccumulator()
+        events.filterIsInstance<CompletionEvent.ToolCallDelta>().forEach(accumulator::add)
+        assertEquals(listOf(ToolCall("t1", "get_weather", """{"city":"Москва"}""")), accumulator.calls())
+        assertEquals(CompletionEvent.Usage(TokenUsage(100, 42, 90)), events.filterIsInstance<CompletionEvent.Usage>().single())
+        assertEquals(CompletionEvent.Finished("tool_use"), events.last())
+    }
+
+    @Test
+    fun `gemini request uses streamGenerateContent with native parts`() = runTest {
+        server.enqueue(sse("""{"candidates":[{"finishReason":"STOP"}]}"""))
+
+        client.stream(provider(ApiFormat.GEMINI), "models/gemini-2.5-flash", toolHistory, listOf(tool), CompletionOptions(ReasoningEffort.LOW)).toList()
+
+        val request = server.takeRequest()
+        assertEquals("/v1/models/gemini-2.5-flash:streamGenerateContent", request.url.encodedPath)
+        assertEquals("sse", request.url.queryParameter("alt"))
+        assertEquals("key-1", request.headers["x-goog-api-key"])
+        val body = Json.parseToJsonElement(request.body!!.utf8()).jsonObject
+        assertEquals("sys", body["systemInstruction"]!!.jsonObject["parts"]!!.jsonArray[0].jsonObject["text"]!!.jsonPrimitive.content)
+        val contents = body["contents"]!!.jsonArray.map { it.jsonObject }
+        assertEquals(listOf("user", "model", "user"), contents.map { it["role"]!!.jsonPrimitive.content })
+        assertEquals("AAA", contents[0]["parts"]!!.jsonArray[1].jsonObject["inlineData"]!!.jsonObject["data"]!!.jsonPrimitive.content)
+        val call = contents[1]["parts"]!!.jsonArray.single().jsonObject
+        assertEquals("read_screen", call["functionCall"]!!.jsonObject["name"]!!.jsonPrimitive.content)
+        val response = contents[2]["parts"]!!.jsonArray[0].jsonObject["functionResponse"]!!.jsonObject
+        assertEquals("read_screen", response["name"]!!.jsonPrimitive.content)
+        assertEquals("текст экрана", response["response"]!!.jsonObject["result"]!!.jsonPrimitive.content)
+        val declaration = body["tools"]!!.jsonArray[0].jsonObject["functionDeclarations"]!!.jsonArray[0].jsonObject
+        assertEquals("object", declaration["parametersJsonSchema"]!!.jsonObject["type"]!!.jsonPrimitive.content)
+        val thinking = body["generationConfig"]!!.jsonObject["thinkingConfig"]!!.jsonObject
+        assertEquals("1024", thinking["thinkingBudget"]!!.jsonPrimitive.content)
+    }
+
+    @Test
+    fun `gemini stream maps thoughts, text, function calls and usage`() = runTest {
+        server.enqueue(
+            sse(
+                """{"candidates":[{"content":{"parts":[{"text":"hmm","thought":true}]}}],"usageMetadata":{"promptTokenCount":5}}""",
+                """{"candidates":[{"content":{"parts":[{"text":"Привет"},{"functionCall":{"name":"get_weather","args":{"city":"Москва"}}}]},"finishReason":"STOP"}],""" +
+                    """"usageMetadata":{"promptTokenCount":50,"candidatesTokenCount":7,"thoughtsTokenCount":3,"cachedContentTokenCount":20}}""",
+            ),
+        )
+
+        val events = client.stream(provider(ApiFormat.GEMINI), "gemini-2.5-flash", toolHistory.take(2)).toList()
+
+        assertEquals(CompletionEvent.ReasoningDelta("hmm"), events[0])
+        assertEquals(CompletionEvent.ContentDelta("Привет"), events.filterIsInstance<CompletionEvent.ContentDelta>().single())
+        val call = events.filterIsInstance<CompletionEvent.ToolCallDelta>().single()
+        assertEquals("get_weather", call.name)
+        assertEquals("""{"city":"Москва"}""", call.arguments)
+        assertEquals(CompletionEvent.Usage(TokenUsage(50, 10, 20)), events.filterIsInstance<CompletionEvent.Usage>().last())
+        assertEquals(CompletionEvent.Finished("STOP"), events.last())
+    }
+
+    @Test
+    fun `gemini 3 models get a thinking level instead of a budget`() = runTest {
+        server.enqueue(sse("""{"candidates":[{"finishReason":"STOP"}]}"""))
+
+        client.stream(provider(ApiFormat.GEMINI), "gemini-3-pro-preview", toolHistory.take(2), options = CompletionOptions(ReasoningEffort.HIGH)).toList()
+
+        val thinking = sentBody().second["generationConfig"]!!.jsonObject["thinkingConfig"]!!.jsonObject
+        assertEquals("high", thinking["thinkingLevel"]!!.jsonPrimitive.content)
+        assertNull(thinking["thinkingBudget"])
+    }
+}

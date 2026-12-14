@@ -1,1 +1,117 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkubWF0aAoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uQ2FudmFzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhTaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udGV4dC5JbmxpbmVUZXh0Q29udGVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnRleHQuYXBwZW5kSW5saW5lQ29udGVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5TdGFibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVJbnRTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnN0YXRpY0NvbXBvc2l0aW9uTG9jYWxPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5kcmF3c2NvcGUuZHJhd0ludG9DYW52YXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MubmF0aXZlQ2FudmFzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLnRvQXJnYgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5sYXlvdXQub25TaXplQ2hhbmdlZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxEZW5zaXR5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuQW5ub3RhdGVkU3RyaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuUGxhY2Vob2xkZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5QbGFjZWhvbGRlclZlcnRpY2FsQWxpZ24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5EZW5zaXR5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuVGV4dFVuaXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5pc1Vuc3BlY2lmaWVkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuc3AKaW1wb3J0IGNvbS5taWtlcGVuei5tYXJrZG93bi5tb2RlbC5EZWZhdWx0TWFya2Rvd25JbmxpbmVDb250ZW50CmltcG9ydCBjb20ubWlrZXBlbnoubWFya2Rvd24ubW9kZWwuTWFya2Rvd25Bbm5vdGF0b3IKaW1wb3J0IGNvbS5taWtlcGVuei5tYXJrZG93bi5tb2RlbC5NYXJrZG93bklubGluZUNvbnRlbnQKaW1wb3J0IGNvbS5taWtlcGVuei5tYXJrZG93bi5tb2RlbC5tYXJrZG93bkFubm90YXRvcgppbXBvcnQgb3JnLmludGVsbGlqLm1hcmtkb3duLk1hcmtkb3duVG9rZW5UeXBlcwppbXBvcnQgcnUubm90aWVzLmpsYXRleG1hdGguSkxhdGV4TWF0aERyYXdhYmxlCmltcG9ydCBrb3RsaW4ubWF0aC5taW4KCnZhbCBMb2NhbE1hdGhDb250ZW50ID0gc3RhdGljQ29tcG9zaXRpb25Mb2NhbE9mPE1hdGhDb250ZW50Pz4geyBudWxsIH0KCkBTdGFibGUKY2xhc3MgTWF0aENvbnRlbnQgaW50ZXJuYWwgY29uc3RydWN0b3IoCiAgICB2YWwgbWFya2Rvd246IFN0cmluZywKICAgIHZhbCBpbmxpbmVDb250ZW50OiBNYXJrZG93bklubGluZUNvbnRlbnQsCiAgICB2YWwgbWVhc3VyZTogTW9kaWZpZXIsCiAgICBwcml2YXRlIHZhbCBmb3JtdWxhczogTGlzdDxNYXRoRm9ybXVsYT4sCiAgICBwcml2YXRlIHZhbCBoZWlnaHRzOiBMaXN0PFRleHRVbml0PiwKKSB7CiAgICBmdW4gbGluZUhlaWdodEZvcihtYXJrZG93bjogU3RyaW5nLCBiYXNlOiBUZXh0VW5pdCk6IFRleHRVbml0IHsKICAgICAgICBpZiAoYmFzZS5pc1Vuc3BlY2lmaWVkKSByZXR1cm4gYmFzZQogICAgICAgIHZhbCB0YWxsZXN0ID0gTWF0aEV4dHJhY3Rvci5zbG90UGF0dGVybi5maW5kQWxsKG1hcmtkb3duKQogICAgICAgICAgICAubWFwTm90TnVsbCB7IG1hdGNoIC0+IG1hdGNoLmdyb3VwVmFsdWVzWzFdLnRvSW50T3JOdWxsKCk/LmxldChoZWlnaHRzOjpnZXRPck51bGwpIH0KICAgICAgICAgICAgLm1heE9mT3JOdWxsIHsgaXQudmFsdWUgfSA/OiByZXR1cm4gYmFzZQogICAgICAgIHZhbCBuZWVkZWQgPSB0YWxsZXN0ICsgTElORV9QQURESU5HX1NQCiAgICAgICAgcmV0dXJuIGlmIChuZWVkZWQgPiBiYXNlLnZhbHVlKSBuZWVkZWQuc3AgZWxzZSBiYXNlCiAgICB9CgogICAgZnVuIGFubm90YXRvcihiYXNlOiBNYXJrZG93bkFubm90YXRvcik6IE1hcmtkb3duQW5ub3RhdG9yID0gbWFya2Rvd25Bbm5vdGF0b3IoYmFzZS5jb25maWcpIHsgY29udGVudCwgbm9kZSAtPgogICAgICAgIChub2RlLnR5cGUgPT0gTWFya2Rvd25Ub2tlblR5cGVzLlRFWFQgJiYgYXBwZW5kU2xvdHMoY29udGVudC5zdWJzdHJpbmcobm9kZS5zdGFydE9mZnNldCwgbm9kZS5lbmRPZmZzZXQpKSkgfHwKICAgICAgICAgICAgYmFzZS5hbm5vdGF0ZT8uaW52b2tlKHRoaXMsIGNvbnRlbnQsIG5vZGUpID09IHRydWUKICAgIH0KCiAgICBwcml2YXRlIGZ1biBBbm5vdGF0ZWRTdHJpbmcuQnVpbGRlci5hcHBlbmRTbG90cyh0ZXh0OiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICB2YWwgc2xvdHMgPSBNYXRoRXh0cmFjdG9yLnNsb3RQYXR0ZXJuLmZpbmRBbGwodGV4dCkKICAgICAgICAgICAgLm1hcE5vdE51bGwgeyBtYXRjaCAtPiBtYXRjaC5ncm91cFZhbHVlc1sxXS50b0ludE9yTnVsbCgpPy50YWtlSWYgeyBpdCBpbiBmb3JtdWxhcy5pbmRpY2VzIH0/LmxldCB7IG1hdGNoIHRvIGl0IH0gfQogICAgICAgICAgICAudG9MaXN0KCkKICAgICAgICBpZiAoc2xvdHMuaXNFbXB0eSgpKSByZXR1cm4gZmFsc2UKICAgICAgICB2YXIgY29waWVkID0gMAogICAgICAgIHNsb3RzLmZvckVhY2ggeyAobWF0Y2gsIGluZGV4KSAtPgogICAgICAgICAgICBhcHBlbmQodGV4dC5zdWJzdHJpbmcoY29waWVkLCBtYXRjaC5yYW5nZS5maXJzdCkpCiAgICAgICAgICAgIGFwcGVuZElubGluZUNvbnRlbnQoaW5saW5lSWQoaW5kZXgpLCBmb3JtdWxhc1tpbmRleF0uYWx0VGV4dCkKICAgICAgICAgICAgY29waWVkID0gbWF0Y2gucmFuZ2UubGFzdCArIDEKICAgICAgICB9CiAgICAgICAgYXBwZW5kKHRleHQuc3Vic3RyaW5nKGNvcGllZCkpCiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KfQoKQENvbXBvc2FibGUKZnVuIHJlbWVtYmVyTWF0aENvbnRlbnQodGV4dDogU3RyaW5nKTogTWF0aENvbnRlbnQgewogICAgdmFsIGNvbnRleHQgPSBMb2NhbENvbnRleHQuY3VycmVudAogICAgdmFsIGRlbnNpdHkgPSBMb2NhbERlbnNpdHkuY3VycmVudAogICAgdmFsIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2UudG9BcmdiKCkKICAgIHZhbCBmb250U2l6ZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TGFyZ2UuZm9udFNpemUKICAgIHZhbCBzaXplUHggPSB3aXRoKGRlbnNpdHkpIHsgZm9udFNpemUudG9QeCgpIH0KICAgIHZhciBhdmFpbGFibGVXaWR0aFB4IGJ5IHJlbWVtYmVyIHsgbXV0YWJsZUludFN0YXRlT2YoMCkgfQogICAgdmFsIG1lYXN1cmUgPSByZW1lbWJlciB7IE1vZGlmaWVyLm9uU2l6ZUNoYW5nZWQgeyBhdmFpbGFibGVXaWR0aFB4ID0gaXQud2lkdGggfSB9CiAgICByZXR1cm4gcmVtZW1iZXIodGV4dCwgY29sb3IsIHNpemVQeCwgYXZhaWxhYmxlV2lkdGhQeCwgZGVuc2l0eSkgewogICAgICAgIHZhbCBleHRyYWN0ZWQgPSBNYXRoRXh0cmFjdG9yLmV4dHJhY3QodGV4dCkgeyBGb3JtdWxhRHJhd2FibGVzLm9mKGNvbnRleHQsIGl0LCBzaXplUHgsIGNvbG9yKSAhPSBudWxsIH0KICAgICAgICB2YWwgY29udGVudHMgPSBleHRyYWN0ZWQuZm9ybXVsYXMubWFwIHsgZm9ybXVsYSAtPiBmb3JtdWxhQ29udGVudChjb250ZXh0LCBmb3JtdWxhLCBzaXplUHgsIGNvbG9yLCBhdmFpbGFibGVXaWR0aFB4LCBkZW5zaXR5KSB9CiAgICAgICAgdmFsIGlubGluZSA9IGNvbnRlbnRzLm1hcEluZGV4ZWQgeyBpbmRleCwgY29udGVudCAtPiBpbmxpbmVJZChpbmRleCkgdG8gY29udGVudCB9LnRvTWFwKCkKICAgICAgICBNYXRoQ29udGVudChleHRyYWN0ZWQubWFya2Rvd24sIERlZmF1bHRNYXJrZG93bklubGluZUNvbnRlbnQoaW5saW5lKSwgbWVhc3VyZSwgZXh0cmFjdGVkLmZvcm11bGFzLCBjb250ZW50cy5tYXAgeyBpdC5wbGFjZWhvbGRlci5oZWlnaHQgfSkKICAgIH0KfQoKcHJpdmF0ZSBmdW4gaW5saW5lSWQoaW5kZXg6IEludCkgPSAibWF0aC0kaW5kZXgiCgpwcml2YXRlIGZ1biBmb3JtdWxhQ29udGVudChjb250ZXh0OiBDb250ZXh0LCBmb3JtdWxhOiBNYXRoRm9ybXVsYSwgc2l6ZVB4OiBGbG9hdCwgY29sb3I6IEludCwgYXZhaWxhYmxlV2lkdGhQeDogSW50LCBkZW5zaXR5OiBEZW5zaXR5KTogSW5saW5lVGV4dENvbnRlbnQgewogICAgdmFsIGRyYXdhYmxlID0gY2hlY2tOb3ROdWxsKEZvcm11bGFEcmF3YWJsZXMub2YoY29udGV4dCwgZm9ybXVsYSwgc2l6ZVB4LCBjb2xvcikpCiAgICB2YWwgbmF0dXJhbCA9IGRyYXdhYmxlLmludHJpbnNpY1dpZHRoLnRvRmxvYXQoKQogICAgdmFsIGZpdHRlZCA9IGlmIChhdmFpbGFibGVXaWR0aFB4ID4gMCkgbWluKDFmLCBhdmFpbGFibGVXaWR0aFB4IC8gbmF0dXJhbCkgZWxzZSAxZgogICAgdmFsIHdpZHRoUHggPSBpZiAoZm9ybXVsYS5pc0Rpc3BsYXkgJiYgYXZhaWxhYmxlV2lkdGhQeCA+IDApIGF2YWlsYWJsZVdpZHRoUHgudG9GbG9hdCgpIGVsc2UgbmF0dXJhbCAqIGZpdHRlZAogICAgdmFsIGhlaWdodFB4ID0gZHJhd2FibGUuaW50cmluc2ljSGVpZ2h0ICogZml0dGVkCiAgICB2YWwgcGxhY2Vob2xkZXIgPSB3aXRoKGRlbnNpdHkpIHsKICAgICAgICBQbGFjZWhvbGRlcih3aWR0aFB4LnRvRHAoKS50b1NwKCksIGhlaWdodFB4LnRvRHAoKS50b1NwKCksIFBsYWNlaG9sZGVyVmVydGljYWxBbGlnbi5UZXh0Q2VudGVyKQogICAgfQogICAgcmV0dXJuIElubGluZVRleHRDb250ZW50KHBsYWNlaG9sZGVyKSB7IEZvcm11bGFDYW52YXMoZHJhd2FibGUpIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gRm9ybXVsYUNhbnZhcyhkcmF3YWJsZTogSkxhdGV4TWF0aERyYXdhYmxlKSB7CiAgICBDYW52YXMoTW9kaWZpZXIuZmlsbE1heFNpemUoKSkgewogICAgICAgIGRyYXdhYmxlLnNldEJvdW5kcygwLCAwLCBzaXplLndpZHRoLnRvSW50KCksIHNpemUuaGVpZ2h0LnRvSW50KCkpCiAgICAgICAgZHJhd0ludG9DYW52YXMgeyBkcmF3YWJsZS5kcmF3KGl0Lm5hdGl2ZUNhbnZhcykgfQogICAgfQp9Cgpwcml2YXRlIGNvbnN0IHZhbCBMSU5FX1BBRERJTkdfU1AgPSA2Zgo=
+package dev.huecoder.md3agent.ui.math
+
+import android.content.Context
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.text.InlineTextContent
+import androidx.compose.foundation.text.appendInlineContent
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Stable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.drawscope.drawIntoCanvas
+import androidx.compose.ui.graphics.nativeCanvas
+import androidx.compose.ui.graphics.toArgb
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.Placeholder
+import androidx.compose.ui.text.PlaceholderVerticalAlign
+import androidx.compose.ui.unit.Density
+import androidx.compose.ui.unit.TextUnit
+import androidx.compose.ui.unit.isUnspecified
+import androidx.compose.ui.unit.sp
+import com.mikepenz.markdown.model.DefaultMarkdownInlineContent
+import com.mikepenz.markdown.model.MarkdownAnnotator
+import com.mikepenz.markdown.model.MarkdownInlineContent
+import com.mikepenz.markdown.model.markdownAnnotator
+import org.intellij.markdown.MarkdownTokenTypes
+import ru.noties.jlatexmath.JLatexMathDrawable
+import kotlin.math.min
+
+val LocalMathContent = staticCompositionLocalOf<MathContent?> { null }
+
+@Stable
+class MathContent internal constructor(
+    val markdown: String,
+    val inlineContent: MarkdownInlineContent,
+    val measure: Modifier,
+    private val formulas: List<MathFormula>,
+    private val heights: List<TextUnit>,
+) {
+    fun lineHeightFor(markdown: String, base: TextUnit): TextUnit {
+        if (base.isUnspecified) return base
+        val tallest = MathExtractor.slotPattern.findAll(markdown)
+            .mapNotNull { match -> match.groupValues[1].toIntOrNull()?.let(heights::getOrNull) }
+            .maxOfOrNull { it.value } ?: return base
+        val needed = tallest + LINE_PADDING_SP
+        return if (needed > base.value) needed.sp else base
+    }
+
+    fun annotator(base: MarkdownAnnotator): MarkdownAnnotator = markdownAnnotator(base.config) { content, node ->
+        (node.type == MarkdownTokenTypes.TEXT && appendSlots(content.substring(node.startOffset, node.endOffset))) ||
+            base.annotate?.invoke(this, content, node) == true
+    }
+
+    private fun AnnotatedString.Builder.appendSlots(text: String): Boolean {
+        val slots = MathExtractor.slotPattern.findAll(text)
+            .mapNotNull { match -> match.groupValues[1].toIntOrNull()?.takeIf { it in formulas.indices }?.let { match to it } }
+            .toList()
+        if (slots.isEmpty()) return false
+        var copied = 0
+        slots.forEach { (match, index) ->
+            append(text.substring(copied, match.range.first))
+            appendInlineContent(inlineId(index), formulas[index].altText)
+            copied = match.range.last + 1
+        }
+        append(text.substring(copied))
+        return true
+    }
+}
+
+@Composable
+fun rememberMathContent(text: String): MathContent {
+    val context = LocalContext.current
+    val density = LocalDensity.current
+    val color = MaterialTheme.colorScheme.onSurface.toArgb()
+    val fontSize = MaterialTheme.typography.bodyLarge.fontSize
+    val sizePx = with(density) { fontSize.toPx() }
+    var availableWidthPx by remember { mutableIntStateOf(0) }
+    val measure = remember { Modifier.onSizeChanged { availableWidthPx = it.width } }
+    return remember(text, color, sizePx, availableWidthPx, density) {
+        val extracted = MathExtractor.extract(text) { FormulaDrawables.of(context, it, sizePx, color) != null }
+        val contents = extracted.formulas.map { formula -> formulaContent(context, formula, sizePx, color, availableWidthPx, density) }
+        val inline = contents.mapIndexed { index, content -> inlineId(index) to content }.toMap()
+        MathContent(extracted.markdown, DefaultMarkdownInlineContent(inline), measure, extracted.formulas, contents.map { it.placeholder.height })
+    }
+}
+
+private fun inlineId(index: Int) = "math-$index"
+
+private fun formulaContent(context: Context, formula: MathFormula, sizePx: Float, color: Int, availableWidthPx: Int, density: Density): InlineTextContent {
+    val drawable = checkNotNull(FormulaDrawables.of(context, formula, sizePx, color))
+    val natural = drawable.intrinsicWidth.toFloat()
+    val fitted = if (availableWidthPx > 0) min(1f, availableWidthPx / natural) else 1f
+    val widthPx = if (formula.isDisplay && availableWidthPx > 0) availableWidthPx.toFloat() else natural * fitted
+    val heightPx = drawable.intrinsicHeight * fitted
+    val placeholder = with(density) {
+        Placeholder(widthPx.toDp().toSp(), heightPx.toDp().toSp(), PlaceholderVerticalAlign.TextCenter)
+    }
+    return InlineTextContent(placeholder) { FormulaCanvas(drawable) }
+}
+
+@Composable
+private fun FormulaCanvas(drawable: JLatexMathDrawable) {
+    Canvas(Modifier.fillMaxSize()) {
+        drawable.setBounds(0, 0, size.width.toInt(), size.height.toInt())
+        drawIntoCanvas { drawable.draw(it.nativeCanvas) }
+    }
+}
+
+private const val LINE_PADDING_SP = 6f

@@ -1,1 +1,62 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb25CdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN1cmZhY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUua2V5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0T3ZlcmZsb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5NYXRlcmlhbFN5bWJvbHMKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5DbG9zZQppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLlNjaGVkdWxlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmNvbnZlcnNhdGlvbi5RdWV1ZWRNZXNzYWdlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkudGV4dC5RdW90ZU1hcmtzCgpjbGFzcyBRdWV1ZUNvbnRyb2xzKAogICAgdmFsIGl0ZW1zOiBMaXN0PFF1ZXVlZE1lc3NhZ2U+LAogICAgdmFsIG9uRWRpdDogKFF1ZXVlZE1lc3NhZ2UpIC0+IFVuaXQsCiAgICB2YWwgb25DYW5jZWw6IChRdWV1ZWRNZXNzYWdlKSAtPiBVbml0LAopCgpAQ29tcG9zYWJsZQpmdW4gUXVldWVTdHJpcChjb250cm9sczogUXVldWVDb250cm9scywgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIpIHsKICAgIHZhbCBjb2xvcnMgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lCiAgICBDb2x1bW4obW9kaWZpZXIuZmlsbE1heFdpZHRoKCkucGFkZGluZyhob3Jpem9udGFsID0gNi5kcCwgdmVydGljYWwgPSA0LmRwKSwgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDQuZHApKSB7CiAgICAgICAgY29udHJvbHMuaXRlbXMuZm9yRWFjaCB7IG1lc3NhZ2UgLT4KICAgICAgICAgICAga2V5KG1lc3NhZ2UuaWQpIHsKICAgICAgICAgICAgICAgIFN1cmZhY2Uob25DbGljayA9IHsgY29udHJvbHMub25FZGl0KG1lc3NhZ2UpIH0sIHNoYXBlID0gTWF0ZXJpYWxUaGVtZS5zaGFwZXMubGFyZ2UsIGNvbG9yID0gY29sb3JzLnN1cmZhY2VDb250YWluZXJIaWdoZXN0KSB7CiAgICAgICAgICAgICAgICAgICAgUm93KHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgSWNvbihNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5TY2hlZHVsZSwgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCwgdGludCA9IGNvbG9ycy5vblN1cmZhY2VWYXJpYW50LCBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoc3RhcnQgPSAxMi5kcCkuc2l6ZShJQ09OX1NJWkUpKQogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgUXVvdGVNYXJrcy5wbGFpbihtZXNzYWdlLnRleHQpLmlmQmxhbmsgeyBtZXNzYWdlLmF0dGFjaG1lbnRzLmpvaW5Ub1N0cmluZyB7IGl0Lm5hbWUgfSB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keU1lZGl1bSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gY29sb3JzLm9uU3VyZmFjZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1heExpbmVzID0gMSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJmbG93ID0gVGV4dE92ZXJmbG93LkVsbGlwc2lzLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDguZHAsIHZlcnRpY2FsID0gOC5kcCksCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgSWNvbkJ1dHRvbihvbkNsaWNrID0geyBjb250cm9scy5vbkNhbmNlbChtZXNzYWdlKSB9LCBtb2RpZmllciA9IE1vZGlmaWVyLnNpemUoQlVUVE9OX1NJWkUpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBJY29uKE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLkNsb3NlLCBjb250ZW50RGVzY3JpcHRpb24gPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5jaGF0X3F1ZXVlX3JlbW92ZSksIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZShJQ09OX1NJWkUpKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cgpwcml2YXRlIHZhbCBJQ09OX1NJWkUgPSAxOC5kcApwcml2YXRlIHZhbCBCVVRUT05fU0laRSA9IDM2LmRwCg==
+package dev.huecoder.md3agent.feature.chat
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.key
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Close
+import com.composables.icons.materialsymbols.rounded.Schedule
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.conversation.QueuedMessage
+import dev.huecoder.md3agent.ui.text.QuoteMarks
+
+class QueueControls(
+    val items: List<QueuedMessage>,
+    val onEdit: (QueuedMessage) -> Unit,
+    val onCancel: (QueuedMessage) -> Unit,
+)
+
+@Composable
+fun QueueStrip(controls: QueueControls, modifier: Modifier = Modifier) {
+    val colors = MaterialTheme.colorScheme
+    Column(modifier.fillMaxWidth().padding(horizontal = 6.dp, vertical = 4.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        controls.items.forEach { message ->
+            key(message.id) {
+                Surface(onClick = { controls.onEdit(message) }, shape = MaterialTheme.shapes.large, color = colors.surfaceContainerHighest) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(MaterialSymbols.Rounded.Schedule, contentDescription = null, tint = colors.onSurfaceVariant, modifier = Modifier.padding(start = 12.dp).size(ICON_SIZE))
+                        Text(
+                            QuoteMarks.plain(message.text).ifBlank { message.attachments.joinToString { it.name } },
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = colors.onSurface,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.weight(1f).padding(horizontal = 8.dp, vertical = 8.dp),
+                        )
+                        IconButton(onClick = { controls.onCancel(message) }, modifier = Modifier.size(BUTTON_SIZE)) {
+                            Icon(MaterialSymbols.Rounded.Close, contentDescription = stringResource(R.string.chat_queue_remove), modifier = Modifier.size(ICON_SIZE))
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+private val ICON_SIZE = 18.dp
+private val BUTTON_SIZE = 36.dp

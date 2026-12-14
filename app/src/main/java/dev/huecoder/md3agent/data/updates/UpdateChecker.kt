@@ -1,1 +1,58 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS51cGRhdGVzCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50Lm5ldC5IdHRwQ2xpZW50UHJvdmlkZXIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5uZXQuSHR0cFN0YXR1c0V4Y2VwdGlvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50Lm5ldC5mZXRjaFRleHQKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxOYW1lCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uU2VyaWFsaXphYmxlCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uU2VyaWFsaXphdGlvbkV4Y2VwdGlvbgppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbgppbXBvcnQgb2todHRwMy5SZXF1ZXN0CmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCgpzZWFsZWQgaW50ZXJmYWNlIFVwZGF0ZVN0YXR1cyB7CiAgICBkYXRhIGNsYXNzIFVwVG9EYXRlKHZhbCBsYXRlc3Q6IFN0cmluZykgOiBVcGRhdGVTdGF0dXMKICAgIGRhdGEgY2xhc3MgQXZhaWxhYmxlKHZhbCB2ZXJzaW9uOiBTdHJpbmcsIHZhbCBwYWdlVXJsOiBTdHJpbmcsIHZhbCBhcGtVcmw6IFN0cmluZz8pIDogVXBkYXRlU3RhdHVzCiAgICBkYXRhIG9iamVjdCBOb3RQdWJsaXNoZWQgOiBVcGRhdGVTdGF0dXMKICAgIGRhdGEgb2JqZWN0IFVucmVhY2hhYmxlIDogVXBkYXRlU3RhdHVzCn0KCmNsYXNzIFVwZGF0ZUNoZWNrZXIocHJpdmF0ZSB2YWwgaHR0cDogSHR0cENsaWVudFByb3ZpZGVyLCBpbnN0YWxsZWRWZXJzaW9uOiBTdHJpbmcpIHsKICAgIHByaXZhdGUgdmFsIGluc3RhbGxlZCA9IEFwcFZlcnNpb24ucGFyc2UoaW5zdGFsbGVkVmVyc2lvbikKICAgIHByaXZhdGUgdmFsIGpzb24gPSBKc29uIHsgaWdub3JlVW5rbm93bktleXMgPSB0cnVlIH0KCiAgICBzdXNwZW5kIGZ1biBjaGVjaygpOiBVcGRhdGVTdGF0dXMgewogICAgICAgIHZhbCByZWxlYXNlID0gdHJ5IHsKICAgICAgICAgICAgdmFsIHJlcXVlc3QgPSBSZXF1ZXN0LkJ1aWxkZXIoKS51cmwoTEFURVNUX1JFTEVBU0VfVVJMKS5oZWFkZXIoIkFjY2VwdCIsIEdJVEhVQl9KU09OKS5idWlsZCgpCiAgICAgICAgICAgIGpzb24uZGVjb2RlRnJvbVN0cmluZyhSZWxlYXNlLnNlcmlhbGl6ZXIoKSwgaHR0cC5jdXJyZW50KCkuZmV0Y2hUZXh0KHJlcXVlc3QpKQogICAgICAgIH0gY2F0Y2ggKGU6IEh0dHBTdGF0dXNFeGNlcHRpb24pIHsKICAgICAgICAgICAgcmV0dXJuIGlmIChlLmNvZGUgPT0gSFRUUF9OT1RfRk9VTkQpIFVwZGF0ZVN0YXR1cy5Ob3RQdWJsaXNoZWQgZWxzZSBVcGRhdGVTdGF0dXMuVW5yZWFjaGFibGUKICAgICAgICB9IGNhdGNoIChlOiBJT0V4Y2VwdGlvbikgewogICAgICAgICAgICByZXR1cm4gVXBkYXRlU3RhdHVzLlVucmVhY2hhYmxlCiAgICAgICAgfSBjYXRjaCAoZTogU2VyaWFsaXphdGlvbkV4Y2VwdGlvbikgewogICAgICAgICAgICByZXR1cm4gVXBkYXRlU3RhdHVzLlVucmVhY2hhYmxlCiAgICAgICAgfQogICAgICAgIHZhbCBsYXRlc3QgPSBBcHBWZXJzaW9uLnBhcnNlKHJlbGVhc2UudGFnKSA/OiByZXR1cm4gVXBkYXRlU3RhdHVzLlVucmVhY2hhYmxlCiAgICAgICAgaWYgKGluc3RhbGxlZCAhPSBudWxsICYmIGxhdGVzdCA8PSBpbnN0YWxsZWQpIHJldHVybiBVcGRhdGVTdGF0dXMuVXBUb0RhdGUobGF0ZXN0LmxhYmVsKQogICAgICAgIHZhbCBhcGsgPSByZWxlYXNlLmFzc2V0cy5maXJzdE9yTnVsbCB7IGl0Lm5hbWUuZW5kc1dpdGgoQVBLX1NVRkZJWCkgfT8uZG93bmxvYWRVcmwKICAgICAgICByZXR1cm4gVXBkYXRlU3RhdHVzLkF2YWlsYWJsZShsYXRlc3QubGFiZWwsIHJlbGVhc2UucGFnZVVybCwgYXBrKQogICAgfQoKICAgIEBTZXJpYWxpemFibGUKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBSZWxlYXNlKAogICAgICAgIEBTZXJpYWxOYW1lKCJ0YWdfbmFtZSIpIHZhbCB0YWc6IFN0cmluZywKICAgICAgICBAU2VyaWFsTmFtZSgiaHRtbF91cmwiKSB2YWwgcGFnZVVybDogU3RyaW5nLAogICAgICAgIHZhbCBhc3NldHM6IExpc3Q8QXNzZXQ+ID0gZW1wdHlMaXN0KCksCiAgICApCgogICAgQFNlcmlhbGl6YWJsZQogICAgcHJpdmF0ZSBkYXRhIGNsYXNzIEFzc2V0KHZhbCBuYW1lOiBTdHJpbmcsIEBTZXJpYWxOYW1lKCJicm93c2VyX2Rvd25sb2FkX3VybCIpIHZhbCBkb3dubG9hZFVybDogU3RyaW5nKQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBSRVBPU0lUT1JZX1VSTCA9ICJodHRwczovL2dpdGh1Yi5jb20vaHVlY29kZXIvbWQzLWFnZW50IgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIExBVEVTVF9SRUxFQVNFX1VSTCA9ICJodHRwczovL2FwaS5naXRodWIuY29tL3JlcG9zL2h1ZWNvZGVyL21kMy1hZ2VudC9yZWxlYXNlcy9sYXRlc3QiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgR0lUSFVCX0pTT04gPSAiYXBwbGljYXRpb24vdm5kLmdpdGh1Yitqc29uIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEhUVFBfTk9UX0ZPVU5EID0gNDA0CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQVBLX1NVRkZJWCA9ICIuYXBrIgogICAgfQp9Cg==
+package dev.huecoder.md3agent.data.updates
+
+import dev.huecoder.md3agent.net.HttpClientProvider
+import dev.huecoder.md3agent.net.HttpStatusException
+import dev.huecoder.md3agent.net.fetchText
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.SerializationException
+import kotlinx.serialization.json.Json
+import okhttp3.Request
+import java.io.IOException
+
+sealed interface UpdateStatus {
+    data class UpToDate(val latest: String) : UpdateStatus
+    data class Available(val version: String, val pageUrl: String, val apkUrl: String?) : UpdateStatus
+    data object NotPublished : UpdateStatus
+    data object Unreachable : UpdateStatus
+}
+
+class UpdateChecker(private val http: HttpClientProvider, installedVersion: String) {
+    private val installed = AppVersion.parse(installedVersion)
+    private val json = Json { ignoreUnknownKeys = true }
+
+    suspend fun check(): UpdateStatus {
+        val release = try {
+            val request = Request.Builder().url(LATEST_RELEASE_URL).header("Accept", GITHUB_JSON).build()
+            json.decodeFromString(Release.serializer(), http.current().fetchText(request))
+        } catch (e: HttpStatusException) {
+            return if (e.code == HTTP_NOT_FOUND) UpdateStatus.NotPublished else UpdateStatus.Unreachable
+        } catch (e: IOException) {
+            return UpdateStatus.Unreachable
+        } catch (e: SerializationException) {
+            return UpdateStatus.Unreachable
+        }
+        val latest = AppVersion.parse(release.tag) ?: return UpdateStatus.Unreachable
+        if (installed != null && latest <= installed) return UpdateStatus.UpToDate(latest.label)
+        val apk = release.assets.firstOrNull { it.name.endsWith(APK_SUFFIX) }?.downloadUrl
+        return UpdateStatus.Available(latest.label, release.pageUrl, apk)
+    }
+
+    @Serializable
+    private data class Release(
+        @SerialName("tag_name") val tag: String,
+        @SerialName("html_url") val pageUrl: String,
+        val assets: List<Asset> = emptyList(),
+    )
+
+    @Serializable
+    private data class Asset(val name: String, @SerialName("browser_download_url") val downloadUrl: String)
+
+    companion object {
+        const val REPOSITORY_URL = "https://github.com/huecoder/md3-agent"
+        private const val LATEST_RELEASE_URL = "https://api.github.com/repos/huecoder/md3-agent/releases/latest"
+        private const val GITHUB_JSON = "application/vnd.github+json"
+        private const val HTTP_NOT_FOUND = 404
+        private const val APK_SUFFIX = ".apk"
+    }
+}

@@ -1,1 +1,55 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Ecm9wZG93bk1lbnVJdGVtCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5FeHBvc2VkRHJvcGRvd25NZW51CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5FeHBvc2VkRHJvcGRvd25NZW51QW5jaG9yVHlwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuRXhwb3NlZERyb3Bkb3duTWVudUJveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuRXhwb3NlZERyb3Bkb3duTWVudURlZmF1bHRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5PdXRsaW5lZFRleHRGaWVsZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmhhcHRpY3MuY2xpY2tIYXB0aWNzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAoKZGF0YSBjbGFzcyBEcm9wZG93bk9wdGlvbjxUPih2YWwgdmFsdWU6IFQsIHZhbCBsYWJlbDogU3RyaW5nKQoKQENvbXBvc2FibGUKZnVuIDxUPiBPcHRpb25Ecm9wZG93bigKICAgIGxhYmVsOiBTdHJpbmc/ID0gbnVsbCwKICAgIG9wdGlvbnM6IExpc3Q8RHJvcGRvd25PcHRpb248VD4+LAogICAgc2VsZWN0ZWQ6IFQ/LAogICAgb25TZWxlY3Q6IChUKSAtPiBVbml0LAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsCikgewogICAgdmFyIGV4cGFuZGVkIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0KICAgIEV4cG9zZWREcm9wZG93bk1lbnVCb3goZXhwYW5kZWQgPSBleHBhbmRlZCwgb25FeHBhbmRlZENoYW5nZSA9IHsgZXhwYW5kZWQgPSBpdCB9LCBtb2RpZmllciA9IG1vZGlmaWVyKSB7CiAgICAgICAgT3V0bGluZWRUZXh0RmllbGQoCiAgICAgICAgICAgIHZhbHVlID0gb3B0aW9ucy5maXJzdE9yTnVsbCB7IGl0LnZhbHVlID09IHNlbGVjdGVkIH0/LmxhYmVsLm9yRW1wdHkoKSwKICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHt9LAogICAgICAgICAgICByZWFkT25seSA9IHRydWUsCiAgICAgICAgICAgIGxhYmVsID0gbGFiZWw/LmxldCB7IHRleHQgLT4gQENvbXBvc2FibGUgeyBUZXh0KHRleHQpIH0gfSwKICAgICAgICAgICAgc2hhcGUgPSBNYXRlcmlhbFRoZW1lLnNoYXBlcy5zbWFsbCwKICAgICAgICAgICAgc2luZ2xlTGluZSA9IHRydWUsCiAgICAgICAgICAgIHRyYWlsaW5nSWNvbiA9IHsgRXhwb3NlZERyb3Bkb3duTWVudURlZmF1bHRzLlRyYWlsaW5nSWNvbihleHBhbmRlZCkgfSwKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKS5tZW51QW5jaG9yKEV4cG9zZWREcm9wZG93bk1lbnVBbmNob3JUeXBlLlByaW1hcnlOb3RFZGl0YWJsZSksCiAgICAgICAgKQogICAgICAgIEV4cG9zZWREcm9wZG93bk1lbnUoZXhwYW5kZWQgPSBleHBhbmRlZCwgb25EaXNtaXNzUmVxdWVzdCA9IHsgZXhwYW5kZWQgPSBmYWxzZSB9LCBtb2RpZmllciA9IE1vZGlmaWVyLmNsaWNrSGFwdGljcygpKSB7CiAgICAgICAgICAgIG9wdGlvbnMuZm9yRWFjaCB7IG9wdGlvbiAtPgogICAgICAgICAgICAgICAgRHJvcGRvd25NZW51SXRlbSgKICAgICAgICAgICAgICAgICAgICB0ZXh0ID0geyBUZXh0KG9wdGlvbi5sYWJlbCkgfSwKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgICAgICBvblNlbGVjdChvcHRpb24udmFsdWUpCiAgICAgICAgICAgICAgICAgICAgICAgIGV4cGFuZGVkID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+package dev.huecoder.md3agent.ui.components
+
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.material3.ExposedDropdownMenu
+import androidx.compose.material3.ExposedDropdownMenuAnchorType
+import androidx.compose.material3.ExposedDropdownMenuBox
+import androidx.compose.material3.ExposedDropdownMenuDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import dev.huecoder.md3agent.ui.haptics.clickHaptics
+import androidx.compose.foundation.layout.Box
+
+data class DropdownOption<T>(val value: T, val label: String)
+
+@Composable
+fun <T> OptionDropdown(
+    label: String? = null,
+    options: List<DropdownOption<T>>,
+    selected: T?,
+    onSelect: (T) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    var expanded by remember { mutableStateOf(false) }
+    ExposedDropdownMenuBox(expanded = expanded, onExpandedChange = { expanded = it }, modifier = modifier) {
+        OutlinedTextField(
+            value = options.firstOrNull { it.value == selected }?.label.orEmpty(),
+            onValueChange = {},
+            readOnly = true,
+            label = label?.let { text -> @Composable { Text(text) } },
+            shape = MaterialTheme.shapes.small,
+            singleLine = true,
+            trailingIcon = { ExposedDropdownMenuDefaults.TrailingIcon(expanded) },
+            modifier = Modifier.fillMaxWidth().menuAnchor(ExposedDropdownMenuAnchorType.PrimaryNotEditable),
+        )
+        ExposedDropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }, modifier = Modifier.clickHaptics()) {
+            options.forEach { option ->
+                DropdownMenuItem(
+                    text = { Text(option.label) },
+                    onClick = {
+                        onSelect(option.value)
+                        expanded = false
+                    },
+                )
+            }
+        }
+    }
+}

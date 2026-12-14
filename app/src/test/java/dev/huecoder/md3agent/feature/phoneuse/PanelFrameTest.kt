@@ -1,1 +1,80 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5waG9uZXVzZQoKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlBhbmVsU3BvdAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuUGhvbmVVc2VTZXR0aW5ncwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFBhbmVsRnJhbWVUZXN0IHsKICAgIHByaXZhdGUgdmFsIHNldHRpbmdzID0gUGhvbmVVc2VTZXR0aW5ncygpCgogICAgQFRlc3QKICAgIGZ1biBgZGVmYXVsdHMgYXJlIGZ1bGwgb3BhY2l0eSwgdGhyZWUgcXVhcnRlcnMgd2lkZSBhbmQgYSB0aGlyZCBvZiB0aGUgaGVpZ2h0YCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoMWYsIHNldHRpbmdzLnBhbmVsT3BhY2l0eSkKICAgICAgICBhc3NlcnRFcXVhbHMoMC43NWYsIHNldHRpbmdzLnBhbmVsV2lkdGgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAuM2YsIHNldHRpbmdzLnBhbmVsSGVpZ2h0KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHBvcnRyYWl0IHdpZHRoIGFuZCBsb2cgaGVpZ2h0IGZvbGxvdyB0aGUgc2NyZWVuYCgpIHsKICAgICAgICB2YWwgZnJhbWUgPSBQYW5lbEZyYW1lLm9mKDEwODAsIDI0MDAsIHNldHRpbmdzKQoKICAgICAgICBhc3NlcnRFcXVhbHMoODEwLCBmcmFtZS53aWR0aFB4KQogICAgICAgIGFzc2VydEVxdWFscyg3MjAsIGZyYW1lLmxvZ01heEhlaWdodFB4KQogICAgICAgIGFzc2VydEZhbHNlKGZyYW1lLmlzTGFuZHNjYXBlKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGxhbmRzY2FwZSBrZWVwcyB0aGUgcG9ydHJhaXQgd2lkdGggaW5zdGVhZCBvZiBzdHJldGNoaW5nIGFjcm9zcyB0aGUgc2NyZWVuYCgpIHsKICAgICAgICB2YWwgcG9ydHJhaXQgPSBQYW5lbEZyYW1lLm9mKDEwODAsIDI0MDAsIHNldHRpbmdzKQogICAgICAgIHZhbCBsYW5kc2NhcGUgPSBQYW5lbEZyYW1lLm9mKDI0MDAsIDEwODAsIHNldHRpbmdzKQoKICAgICAgICBhc3NlcnRFcXVhbHMocG9ydHJhaXQud2lkdGhQeCwgbGFuZHNjYXBlLndpZHRoUHgpCiAgICAgICAgYXNzZXJ0VHJ1ZShsYW5kc2NhcGUuaXNMYW5kc2NhcGUpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbGFuZHNjYXBlIGxvZyBuZXZlciB0YWtlcyBtb3JlIHRoYW4gaXRzIHNoYXJlIG9mIHRoZSBzaG9ydCBzY3JlZW5gKCkgewogICAgICAgIHZhbCBsYW5kc2NhcGUgPSBQYW5lbEZyYW1lLm9mKDI0MDAsIDEwODAsIHNldHRpbmdzKQoKICAgICAgICBhc3NlcnRFcXVhbHMoKDEwODAgKiBQYW5lbEZyYW1lLkxBTkRTQ0FQRV9MT0dfU0hBUkUpLnRvSW50KCksIGxhbmRzY2FwZS5sb2dNYXhIZWlnaHRQeCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIHNtYWxsIGxvZyBzdGF5cyBhcyBpdCBpcyBpbiBsYW5kc2NhcGVgKCkgewogICAgICAgIHZhbCBzbWFsbCA9IHNldHRpbmdzLmNvcHkocGFuZWxIZWlnaHQgPSAwLjE1ZikKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDM2MCwgUGFuZWxGcmFtZS5vZigxMDgwLCAyNDAwLCBzbWFsbCkubG9nTWF4SGVpZ2h0UHgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDM2MCwgUGFuZWxGcmFtZS5vZigyNDAwLCAxMDgwLCBzbWFsbCkubG9nTWF4SGVpZ2h0UHgpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbGFuZHNjYXBlIHJlc3RzIGluIHRoZSBib3R0b20gZW5kIGNvcm5lciB1bnRpbCB0aGUgdXNlciBtb3ZlcyBpdGAoKSB7CiAgICAgICAgdmFsIGZyYW1lID0gUGFuZWxGcmFtZS5vZigyNDAwLCAxMDgwLCBzZXR0aW5ncykKCiAgICAgICAgdmFsIHNwb3QgPSBmcmFtZS5yZXN0aW5nU3BvdCgyNDAwLCBzYXZlZCA9IG51bGwpCgogICAgICAgIGFzc2VydEVxdWFscyhmcmFtZS5ob3Jpem9udGFsUmVhY2goMjQwMCkgLSBQYW5lbEZyYW1lLkNPUk5FUl9NQVJHSU5fUFgsIHNwb3QueCkKICAgICAgICBhc3NlcnRFcXVhbHMoMCwgc3BvdC55KQogICAgICAgIGFzc2VydFRydWUoc3BvdC54ID4gMCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBwb3J0cmFpdCByZXN0cyBjZW50ZXJlZCB1bnRpbCB0aGUgdXNlciBtb3ZlcyBpdGAoKSB7CiAgICAgICAgdmFsIGZyYW1lID0gUGFuZWxGcmFtZS5vZigxMDgwLCAyNDAwLCBzZXR0aW5ncykKCiAgICAgICAgYXNzZXJ0RXF1YWxzKFBhbmVsU3BvdCgwLCAwKSwgZnJhbWUucmVzdGluZ1Nwb3QoMTA4MCwgc2F2ZWQgPSBudWxsKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIHNhdmVkIHNwb3Qgd2lucyBidXQgY2Fubm90IGxlYXZlIHRoZSBzY3JlZW5gKCkgewogICAgICAgIHZhbCBmcmFtZSA9IFBhbmVsRnJhbWUub2YoMTA4MCwgMjQwMCwgc2V0dGluZ3MpCiAgICAgICAgdmFsIHJlYWNoID0gZnJhbWUuaG9yaXpvbnRhbFJlYWNoKDEwODApCgogICAgICAgIGFzc2VydEVxdWFscyhQYW5lbFNwb3QoNDAsIDMwMCksIGZyYW1lLnJlc3RpbmdTcG90KDEwODAsIFBhbmVsU3BvdCg0MCwgMzAwKSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFBhbmVsU3BvdChyZWFjaCwgMzAwKSwgZnJhbWUucmVzdGluZ1Nwb3QoMTA4MCwgUGFuZWxTcG90KDUwMDAsIDMwMCkpKQogICAgICAgIGFzc2VydEVxdWFscyhQYW5lbFNwb3QoLXJlYWNoLCAwKSwgZnJhbWUucmVzdGluZ1Nwb3QoMTA4MCwgUGFuZWxTcG90KC01MDAwLCAwKSkpCiAgICB9Cn0K
+package dev.huecoder.md3agent.feature.phoneuse
+
+import dev.huecoder.md3agent.data.settings.PanelSpot
+import dev.huecoder.md3agent.data.settings.PhoneUseSettings
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class PanelFrameTest {
+    private val settings = PhoneUseSettings()
+
+    @Test
+    fun `defaults are full opacity, three quarters wide and a third of the height`() {
+        assertEquals(1f, settings.panelOpacity)
+        assertEquals(0.75f, settings.panelWidth)
+        assertEquals(0.3f, settings.panelHeight)
+    }
+
+    @Test
+    fun `portrait width and log height follow the screen`() {
+        val frame = PanelFrame.of(1080, 2400, settings)
+
+        assertEquals(810, frame.widthPx)
+        assertEquals(720, frame.logMaxHeightPx)
+        assertFalse(frame.isLandscape)
+    }
+
+    @Test
+    fun `landscape keeps the portrait width instead of stretching across the screen`() {
+        val portrait = PanelFrame.of(1080, 2400, settings)
+        val landscape = PanelFrame.of(2400, 1080, settings)
+
+        assertEquals(portrait.widthPx, landscape.widthPx)
+        assertTrue(landscape.isLandscape)
+    }
+
+    @Test
+    fun `landscape log never takes more than its share of the short screen`() {
+        val landscape = PanelFrame.of(2400, 1080, settings)
+
+        assertEquals((1080 * PanelFrame.LANDSCAPE_LOG_SHARE).toInt(), landscape.logMaxHeightPx)
+    }
+
+    @Test
+    fun `a small log stays as it is in landscape`() {
+        val small = settings.copy(panelHeight = 0.15f)
+
+        assertEquals(360, PanelFrame.of(1080, 2400, small).logMaxHeightPx)
+        assertEquals(360, PanelFrame.of(2400, 1080, small).logMaxHeightPx)
+    }
+
+    @Test
+    fun `landscape rests in the bottom end corner until the user moves it`() {
+        val frame = PanelFrame.of(2400, 1080, settings)
+
+        val spot = frame.restingSpot(2400, saved = null)
+
+        assertEquals(frame.horizontalReach(2400) - PanelFrame.CORNER_MARGIN_PX, spot.x)
+        assertEquals(0, spot.y)
+        assertTrue(spot.x > 0)
+    }
+
+    @Test
+    fun `portrait rests centered until the user moves it`() {
+        val frame = PanelFrame.of(1080, 2400, settings)
+
+        assertEquals(PanelSpot(0, 0), frame.restingSpot(1080, saved = null))
+    }
+
+    @Test
+    fun `a saved spot wins but cannot leave the screen`() {
+        val frame = PanelFrame.of(1080, 2400, settings)
+        val reach = frame.horizontalReach(1080)
+
+        assertEquals(PanelSpot(40, 300), frame.restingSpot(1080, PanelSpot(40, 300)))
+        assertEquals(PanelSpot(reach, 300), frame.restingSpot(1080, PanelSpot(5000, 300)))
+        assertEquals(PanelSpot(-reach, 0), frame.restingSpot(1080, PanelSpot(-5000, 0)))
+    }
+}

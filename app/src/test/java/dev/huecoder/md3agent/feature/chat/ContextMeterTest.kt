@@ -1,1 +1,53 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZUVudGl0eQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZVJvbGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmRiLk1lc3NhZ2VTdGF0dXMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE51bGwKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBDb250ZXh0TWV0ZXJUZXN0IHsKICAgIHByaXZhdGUgZnVuIHJvdyhyb2xlOiBNZXNzYWdlUm9sZSwgcHJvbXB0OiBJbnQ/ID0gbnVsbCwgY29tcGxldGlvbjogSW50PyA9IG51bGwpID0gTWVzc2FnZUVudGl0eSgKICAgICAgICBpZCA9ICJtIiwgY2hhdElkID0gImNoYXQiLCByb2xlID0gcm9sZSwgY29udGVudCA9ICIiLCByZWFzb25pbmcgPSBudWxsLCBzdGF0dXMgPSBNZXNzYWdlU3RhdHVzLkNPTVBMRVRFLAogICAgICAgIGVycm9yVGV4dCA9IG51bGwsIGNyZWF0ZWRBdCA9IDAsIG1vZGVsSWQgPSBudWxsLCB0b29sQ2FsbHNKc29uID0gbnVsbCwgdG9vbENhbGxJZCA9IG51bGwsCiAgICAgICAgcHJvbXB0VG9rZW5zID0gcHJvbXB0LCBjb21wbGV0aW9uVG9rZW5zID0gY29tcGxldGlvbiwKICAgICkKCiAgICBAVGVzdAogICAgZnVuIGB0aGUgY29udGV4dCBpcyB0aGUgbGFzdCByb3VuZCwgbm90IHRoZSBzdW0gb2YgYWxsIHJvdW5kc2AoKSB7CiAgICAgICAgdmFsIG1lc3NhZ2VzID0gbGlzdE9mKAogICAgICAgICAgICByb3coTWVzc2FnZVJvbGUuVVNFUiksCiAgICAgICAgICAgIHJvdyhNZXNzYWdlUm9sZS5BU1NJU1RBTlQsIHByb21wdCA9IDFfMDAwLCBjb21wbGV0aW9uID0gMjAwKSwKICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLlRPT0wpLAogICAgICAgICAgICByb3coTWVzc2FnZVJvbGUuQVNTSVNUQU5ULCBwcm9tcHQgPSAxXzQwMCwgY29tcGxldGlvbiA9IDEwMCksCiAgICAgICAgKQoKICAgICAgICBhc3NlcnRFcXVhbHMoMV81MDAsIENvbnRleHRNZXRlci51c2VkQnkobWVzc2FnZXMpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgZmFpbGVkIHJvdW5kIHdpdGhvdXQgdXNhZ2UgZmFsbHMgYmFjayB0byB0aGUgcHJldmlvdXMgb25lYCgpIHsKICAgICAgICB2YWwgbWVzc2FnZXMgPSBsaXN0T2Yocm93KE1lc3NhZ2VSb2xlLkFTU0lTVEFOVCwgcHJvbXB0ID0gOTAwLCBjb21wbGV0aW9uID0gNTApLCByb3coTWVzc2FnZVJvbGUuQVNTSVNUQU5UKSkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDk1MCwgQ29udGV4dE1ldGVyLnVzZWRCeShtZXNzYWdlcykpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbm90aGluZyBpcyBrbm93biBiZWZvcmUgdGhlIGZpcnN0IHJlcGx5IGZpbmlzaGVkYCgpIHsKICAgICAgICBhc3NlcnROdWxsKENvbnRleHRNZXRlci51c2VkQnkobGlzdE9mKHJvdyhNZXNzYWdlUm9sZS5VU0VSKSkpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRoZSBsaW1pdCBjb21lcyBmcm9tIHRoZSBtb2RlbCBvciBmYWxscyBiYWNrIHRvIHRoZSBkZWZhdWx0YCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoMjAwXzAwMCwgQ29udGV4dE1ldGVyLmxpbWl0Rm9yKDIwMF8wMDApKQogICAgICAgIGFzc2VydEVxdWFscyhDb250ZXh0TWV0ZXIuREVGQVVMVF9MSU1JVCwgQ29udGV4dE1ldGVyLmxpbWl0Rm9yKG51bGwpKQogICAgICAgIGFzc2VydEVxdWFscyhDb250ZXh0TWV0ZXIuREVGQVVMVF9MSU1JVCwgQ29udGV4dE1ldGVyLmxpbWl0Rm9yKDApKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRoZSByaW5nIG5ldmVyIG92ZXJmbG93c2AoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKDAuNWYsIENvbnRleHRNZXRlcig2NF8wMDAsIDEyOF8wMDApLmZyYWN0aW9uLCAwZikKICAgICAgICBhc3NlcnRFcXVhbHMoMWYsIENvbnRleHRNZXRlcigxNTBfMDAwLCAxMjhfMDAwKS5mcmFjdGlvbiwgMGYpCiAgICB9Cn0K
+package dev.huecoder.md3agent.feature.chat
+
+import dev.huecoder.md3agent.data.db.MessageEntity
+import dev.huecoder.md3agent.data.db.MessageRole
+import dev.huecoder.md3agent.data.db.MessageStatus
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class ContextMeterTest {
+    private fun row(role: MessageRole, prompt: Int? = null, completion: Int? = null) = MessageEntity(
+        id = "m", chatId = "chat", role = role, content = "", reasoning = null, status = MessageStatus.COMPLETE,
+        errorText = null, createdAt = 0, modelId = null, toolCallsJson = null, toolCallId = null,
+        promptTokens = prompt, completionTokens = completion,
+    )
+
+    @Test
+    fun `the context is the last round, not the sum of all rounds`() {
+        val messages = listOf(
+            row(MessageRole.USER),
+            row(MessageRole.ASSISTANT, prompt = 1_000, completion = 200),
+            row(MessageRole.TOOL),
+            row(MessageRole.ASSISTANT, prompt = 1_400, completion = 100),
+        )
+
+        assertEquals(1_500, ContextMeter.usedBy(messages))
+    }
+
+    @Test
+    fun `a failed round without usage falls back to the previous one`() {
+        val messages = listOf(row(MessageRole.ASSISTANT, prompt = 900, completion = 50), row(MessageRole.ASSISTANT))
+
+        assertEquals(950, ContextMeter.usedBy(messages))
+    }
+
+    @Test
+    fun `nothing is known before the first reply finished`() {
+        assertNull(ContextMeter.usedBy(listOf(row(MessageRole.USER))))
+    }
+
+    @Test
+    fun `the limit comes from the model or falls back to the default`() {
+        assertEquals(200_000, ContextMeter.limitFor(200_000))
+        assertEquals(ContextMeter.DEFAULT_LIMIT, ContextMeter.limitFor(null))
+        assertEquals(ContextMeter.DEFAULT_LIMIT, ContextMeter.limitFor(0))
+    }
+
+    @Test
+    fun `the ring never overflows`() {
+        assertEquals(0.5f, ContextMeter(64_000, 128_000).fraction, 0f)
+        assertEquals(1f, ContextMeter(150_000, 128_000).fraction, 0f)
+    }
+}

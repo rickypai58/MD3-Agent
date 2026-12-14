@@ -1,1 +1,279 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuYXNzaXN0YW50CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5TdHJpbmdSZXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLkFuaW1hdGVkQ29udGVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uQW5pbWF0ZWRWaXNpYmlsaXR5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5TaXplVHJhbnNmb3JtCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLmFuaW1hdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmZhZGVJbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uZmFkZU91dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uc2xpZGVJblZlcnRpY2FsbHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLnNsaWRlT3V0VmVydGljYWxseQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24udG9nZXRoZXJXaXRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uYmFja2dyb3VuZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmNsaWNrYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmdlc3R1cmVzLk9yaWVudGF0aW9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uZ2VzdHVyZXMuZHJhZ2dhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uZ2VzdHVyZXMucmVtZW1iZXJEcmFnZ2FibGVTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmludGVyYWN0aW9uLk11dGFibGVJbnRlcmFjdGlvblNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5TcGFjZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0Lm5hdmlnYXRpb25CYXJzUGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5vZmZzZXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU3VyZmFjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5MYXVuY2hlZEVmZmVjdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLlN0YWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZUZsb2F0U3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MubHVtaW5hbmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLnZlY3Rvci5JbWFnZVZlY3RvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbERlbnNpdHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuSW50T2Zmc2V0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuSW50U2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLk1hdGVyaWFsU3ltYm9scwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkF0dGFjaF9maWxlCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuQ2hldnJvbl9yaWdodAppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkZvbGRlcgppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLlBob3RvX2NhbWVyYQppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLlBob3RvX2xpYnJhcnkKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5TY3JlZW5zaG90CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZmlsZXMuRmlsZUxpYnJhcnkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmZpbGVzLlZpZXdhYmxlRmlsZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuU2hhcGVCYWRnZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLm5hdmlnYXRpb24uU2xpZGVCYWNrCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkubmF2aWdhdGlvbi5TbGlkZUVkZ2UKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5uYXZpZ2F0aW9uLnNsaWRlQmFjawppbXBvcnQga290bGluLm1hdGgucm91bmRUb0ludAoKaW50ZXJuYWwgZW51bSBjbGFzcyBBdHRhY2hQYWdlIHsgU09VUkNFUywgQVBQX0ZJTEVTIH0KCkBTdGFibGUKaW50ZXJuYWwgY2xhc3MgQXR0YWNoTWVudVN0YXRlIHsKICAgIHZhciBpc09wZW4gYnkgbXV0YWJsZVN0YXRlT2YoZmFsc2UpCiAgICAgICAgcHJpdmF0ZSBzZXQKICAgIHZhciBwYWdlIGJ5IG11dGFibGVTdGF0ZU9mKEF0dGFjaFBhZ2UuU09VUkNFUykKICAgICAgICBwcml2YXRlIHNldAogICAgdmFsIGZpbGVzID0gQXBwRmlsZXNTdGF0ZSgpCiAgICB2YWwgc2xpZGUgPSBTbGlkZUJhY2soKQogICAgcHJpdmF0ZSB2YXIgZmlyc3RQYWdlID0gQXR0YWNoUGFnZS5TT1VSQ0VTCgogICAgZnVuIG9wZW4oZmlyc3Q6IEF0dGFjaFBhZ2UgPSBBdHRhY2hQYWdlLlNPVVJDRVMpIHsKICAgICAgICBmaWxlcy5yZXNldCgpCiAgICAgICAgcGFnZSA9IGZpcnN0CiAgICAgICAgZmlyc3RQYWdlID0gZmlyc3QKICAgICAgICBpc09wZW4gPSB0cnVlCiAgICB9CgogICAgZnVuIGNsb3NlKCkgewogICAgICAgIGlzT3BlbiA9IGZhbHNlCiAgICB9CgogICAgZnVuIG9wZW5BcHBGaWxlcygpIHsKICAgICAgICBwYWdlID0gQXR0YWNoUGFnZS5BUFBfRklMRVMKICAgIH0KCiAgICBmdW4gYmFjaygpOiBCb29sZWFuIHsKICAgICAgICBpZiAoIWlzT3BlbikgcmV0dXJuIGZhbHNlCiAgICAgICAgd2hlbiB7CiAgICAgICAgICAgIHBhZ2UgPT0gQXR0YWNoUGFnZS5BUFBfRklMRVMgJiYgZmlsZXMuZ29VcCgpIC0+IFVuaXQKICAgICAgICAgICAgcGFnZSA9PSBBdHRhY2hQYWdlLkFQUF9GSUxFUyAmJiBmaXJzdFBhZ2UgPT0gQXR0YWNoUGFnZS5TT1VSQ0VTIC0+IHBhZ2UgPSBBdHRhY2hQYWdlLlNPVVJDRVMKICAgICAgICAgICAgZWxzZSAtPiBjbG9zZSgpCiAgICAgICAgfQogICAgICAgIHJldHVybiB0cnVlCiAgICB9Cn0KCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBBdHRhY2hNZW51TGF5ZXIoCiAgICBtZW51OiBBdHRhY2hNZW51U3RhdGUsCiAgICBsaWJyYXJ5OiBGaWxlTGlicmFyeSwKICAgIG9uU291cmNlOiAoQXR0YWNoU291cmNlKSAtPiBVbml0LAogICAgb25QaWNrRmlsZXM6IChMaXN0PFZpZXdhYmxlRmlsZT4pIC0+IFVuaXQsCiAgICBvblNjcmVlbnNob3Q6ICgoKSAtPiBVbml0KT8gPSBudWxsLAopIHsKICAgIHZhbCBzcGF0aWFsID0gTWF0ZXJpYWxUaGVtZS5tb3Rpb25TY2hlbWUuZGVmYXVsdFNwYXRpYWxTcGVjPEludE9mZnNldD4oKQogICAgdmFsIGVmZmVjdHMgPSBNYXRlcmlhbFRoZW1lLm1vdGlvblNjaGVtZS5kZWZhdWx0RWZmZWN0c1NwZWM8RmxvYXQ+KCkKICAgIExhdW5jaGVkRWZmZWN0KG1lbnUuaXNPcGVuKSB7IGlmIChtZW51LmlzT3BlbikgbWVudS5zbGlkZS5yZXNldCgpIH0KICAgIEJveChNb2RpZmllci5maWxsTWF4U2l6ZSgpKSB7CiAgICAgICAgTWVudVNjcmltKHZpc2libGUgPSBtZW51LmlzT3Blbiwgb25EaXNtaXNzID0gbWVudTo6Y2xvc2UpCiAgICAgICAgQW5pbWF0ZWRWaXNpYmlsaXR5KAogICAgICAgICAgICB2aXNpYmxlID0gbWVudS5pc09wZW4sCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuYWxpZ24oQWxpZ25tZW50LkJvdHRvbUNlbnRlciksCiAgICAgICAgICAgIGVudGVyID0gc2xpZGVJblZlcnRpY2FsbHkoc3BhdGlhbCkgeyBpdCB9ICsgZmFkZUluKGVmZmVjdHMpLAogICAgICAgICAgICBleGl0ID0gc2xpZGVPdXRWZXJ0aWNhbGx5KHNwYXRpYWwpIHsgaXQgfSArIGZhZGVPdXQoZWZmZWN0cyksCiAgICAgICAgKSB7CiAgICAgICAgICAgIEF0dGFjaFBhbmVsKG1lbnUsIGxpYnJhcnksIG9uU291cmNlLCBvblBpY2tGaWxlcywgb25TY3JlZW5zaG90KQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gTWVudVNjcmltKHZpc2libGU6IEJvb2xlYW4sIG9uRGlzbWlzczogKCkgLT4gVW5pdCkgewogICAgQW5pbWF0ZWRWaXNpYmlsaXR5KHZpc2libGUsIGVudGVyID0gZmFkZUluKE1hdGVyaWFsVGhlbWUubW90aW9uU2NoZW1lLmRlZmF1bHRFZmZlY3RzU3BlYygpKSwgZXhpdCA9IGZhZGVPdXQoTWF0ZXJpYWxUaGVtZS5tb3Rpb25TY2hlbWUuZGVmYXVsdEVmZmVjdHNTcGVjKCkpKSB7CiAgICAgICAgQm94KAogICAgICAgICAgICBNb2RpZmllcgogICAgICAgICAgICAgICAgLmZpbGxNYXhTaXplKCkKICAgICAgICAgICAgICAgIC5iYWNrZ3JvdW5kKENvbG9yLkJsYWNrLmNvcHkoYWxwaGEgPSBTQ1JJTV9BTFBIQSkpCiAgICAgICAgICAgICAgICAuY2xpY2thYmxlKHJlbWVtYmVyIHsgTXV0YWJsZUludGVyYWN0aW9uU291cmNlKCkgfSwgaW5kaWNhdGlvbiA9IG51bGwsIG9uQ2xpY2sgPSBvbkRpc21pc3MpLAogICAgICAgICkKICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gQXR0YWNoUGFuZWwoCiAgICBtZW51OiBBdHRhY2hNZW51U3RhdGUsCiAgICBsaWJyYXJ5OiBGaWxlTGlicmFyeSwKICAgIG9uU291cmNlOiAoQXR0YWNoU291cmNlKSAtPiBVbml0LAogICAgb25QaWNrRmlsZXM6IChMaXN0PFZpZXdhYmxlRmlsZT4pIC0+IFVuaXQsCiAgICBvblNjcmVlbnNob3Q6ICgoKSAtPiBVbml0KT8sCikgewogICAgdmFsIGRlbnNpdHkgPSBMb2NhbERlbnNpdHkuY3VycmVudAogICAgdmFsIGRpc21pc3NEaXN0YW5jZSA9IHdpdGgoZGVuc2l0eSkgeyBESVNNSVNTX0RJU1RBTkNFLnRvUHgoKSB9CiAgICB2YWwgc2V0dGxlID0gTWF0ZXJpYWxUaGVtZS5tb3Rpb25TY2hlbWUuZGVmYXVsdFNwYXRpYWxTcGVjPEZsb2F0PigpCiAgICB2YWwgcGFnZVNpemUgPSBNYXRlcmlhbFRoZW1lLm1vdGlvblNjaGVtZS5kZWZhdWx0U3BhdGlhbFNwZWM8SW50U2l6ZT4oKQogICAgdmFsIHBhZ2VGYWRlID0gTWF0ZXJpYWxUaGVtZS5tb3Rpb25TY2hlbWUuZGVmYXVsdEVmZmVjdHNTcGVjPEZsb2F0PigpCiAgICB2YXIgZHJhZ2dlZCBieSByZW1lbWJlciB7IG11dGFibGVGbG9hdFN0YXRlT2YoMGYpIH0KCiAgICBTdXJmYWNlKAogICAgICAgIHNoYXBlID0gUm91bmRlZENvcm5lclNoYXBlKHRvcFN0YXJ0ID0gUEFORUxfQ09STkVSLCB0b3BFbmQgPSBQQU5FTF9DT1JORVIpLAogICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlQ29udGFpbmVyTG93LAogICAgICAgIGNvbnRlbnRDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlLAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgIC5zbGlkZUJhY2sobWVudS5zbGlkZSwgU2xpZGVFZGdlLkJPVFRPTSkKICAgICAgICAgICAgLm9mZnNldCB7IEludE9mZnNldCgwLCBkcmFnZ2VkLnJvdW5kVG9JbnQoKSkgfQogICAgICAgICAgICAuZHJhZ2dhYmxlKAogICAgICAgICAgICAgICAgc3RhdGUgPSByZW1lbWJlckRyYWdnYWJsZVN0YXRlIHsgZGVsdGEgLT4gZHJhZ2dlZCA9IChkcmFnZ2VkICsgZGVsdGEpLmNvZXJjZUF0TGVhc3QoMGYpIH0sCiAgICAgICAgICAgICAgICBvcmllbnRhdGlvbiA9IE9yaWVudGF0aW9uLlZlcnRpY2FsLAogICAgICAgICAgICAgICAgb25EcmFnU3RvcHBlZCA9IHsgdmVsb2NpdHkgLT4KICAgICAgICAgICAgICAgICAgICBpZiAoZHJhZ2dlZCA+IGRpc21pc3NEaXN0YW5jZSB8fCB2ZWxvY2l0eSA+IERJU01JU1NfVkVMT0NJVFkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgbWVudS5jbG9zZSgpCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgYW5pbWF0ZShkcmFnZ2VkLCAwZiwgYW5pbWF0aW9uU3BlYyA9IHNldHRsZSkgeyB2YWx1ZSwgXyAtPiBkcmFnZ2VkID0gdmFsdWUgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICksCiAgICApIHsKICAgICAgICBDb2x1bW4oTW9kaWZpZXIubmF2aWdhdGlvbkJhcnNQYWRkaW5nKCkpIHsKICAgICAgICAgICAgU2hlZXRIYW5kbGUoTW9kaWZpZXIuYWxpZ24oQWxpZ25tZW50LkNlbnRlckhvcml6b250YWxseSkpCiAgICAgICAgICAgIEFuaW1hdGVkQ29udGVudCgKICAgICAgICAgICAgICAgIHRhcmdldFN0YXRlID0gbWVudS5wYWdlLAogICAgICAgICAgICAgICAgdHJhbnNpdGlvblNwZWMgPSB7IChmYWRlSW4ocGFnZUZhZGUpIHRvZ2V0aGVyV2l0aCBmYWRlT3V0KHBhZ2VGYWRlKSkudXNpbmcoU2l6ZVRyYW5zZm9ybShjbGlwID0gdHJ1ZSkgeyBfLCBfIC0+IHBhZ2VTaXplIH0pIH0sCiAgICAgICAgICAgICAgICBsYWJlbCA9ICJhdHRhY2gtcGFnZSIsCiAgICAgICAgICAgICkgeyBwYWdlIC0+CiAgICAgICAgICAgICAgICB3aGVuIChwYWdlKSB7CiAgICAgICAgICAgICAgICAgICAgQXR0YWNoUGFnZS5TT1VSQ0VTIC0+IFNvdXJjZXNQYWdlKG9uU291cmNlLCBvblNjcmVlbnNob3QgPSBvblNjcmVlbnNob3QsIG9uQXBwRmlsZXMgPSBtZW51OjpvcGVuQXBwRmlsZXMpCiAgICAgICAgICAgICAgICAgICAgQXR0YWNoUGFnZS5BUFBfRklMRVMgLT4gQXBwRmlsZXNQYWdlKG1lbnUuZmlsZXMsIGxpYnJhcnksIG9uQmFjayA9IHsgbWVudS5iYWNrKCkgfSwgb25BdHRhY2ggPSBvblBpY2tGaWxlcykKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gU291cmNlc1BhZ2Uob25Tb3VyY2U6IChBdHRhY2hTb3VyY2UpIC0+IFVuaXQsIG9uU2NyZWVuc2hvdDogKCgpIC0+IFVuaXQpPywgb25BcHBGaWxlczogKCkgLT4gVW5pdCkgewogICAgQ29sdW1uKE1vZGlmaWVyLnBhZGRpbmcoc3RhcnQgPSAxNi5kcCwgZW5kID0gMTYuZHAsIGJvdHRvbSA9IDE2LmRwKSwgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDEyLmRwKSkgewogICAgICAgIFRleHQoCiAgICAgICAgICAgIHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmFzc2lzdGFudF9hdHRhY2hfdGl0bGUpLAogICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZUxhcmdlLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoc3RhcnQgPSA4LmRwLCBib3R0b20gPSA0LmRwKSwKICAgICAgICApCiAgICAgICAgdmFsIHRpbGVzID0gYnVpbGRMaXN0IHsKICAgICAgICAgICAgYWRkKEF0dGFjaFRpbGUoTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuUGhvdG9fbGlicmFyeSwgUi5zdHJpbmcuYXNzaXN0YW50X2F0dGFjaF9waG90b3MpIHsgb25Tb3VyY2UoQXR0YWNoU291cmNlLlBIT1RPUykgfSkKICAgICAgICAgICAgYWRkKEF0dGFjaFRpbGUoTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuUGhvdG9fY2FtZXJhLCBSLnN0cmluZy5hc3Npc3RhbnRfYXR0YWNoX2NhbWVyYSkgeyBvblNvdXJjZShBdHRhY2hTb3VyY2UuQ0FNRVJBKSB9KQogICAgICAgICAgICBhZGQoQXR0YWNoVGlsZShNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5BdHRhY2hfZmlsZSwgUi5zdHJpbmcuYXNzaXN0YW50X2F0dGFjaF9maWxlcykgeyBvblNvdXJjZShBdHRhY2hTb3VyY2UuRklMRVMpIH0pCiAgICAgICAgICAgIGlmIChvblNjcmVlbnNob3QgIT0gbnVsbCkgYWRkKEF0dGFjaFRpbGUoTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuU2NyZWVuc2hvdCwgUi5zdHJpbmcub3ZlcmxheV9zY3JlZW5zaG90LCBvblNjcmVlbnNob3QpKQogICAgICAgIH0KICAgICAgICBUaWxlR3JpZCh0aWxlcywgY29sdW1ucyA9IGlmIChvblNjcmVlbnNob3QgIT0gbnVsbCkgMiBlbHNlIDMpCiAgICAgICAgQXBwRmlsZXNFbnRyeShvbkFwcEZpbGVzKQogICAgfQp9Cgpwcml2YXRlIGNsYXNzIEF0dGFjaFRpbGUodmFsIGljb246IEltYWdlVmVjdG9yLCBAU3RyaW5nUmVzIHZhbCBsYWJlbDogSW50LCB2YWwgb25DbGljazogKCkgLT4gVW5pdCkKCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIFRpbGVHcmlkKHRpbGVzOiBMaXN0PEF0dGFjaFRpbGU+LCBjb2x1bW5zOiBJbnQpIHsKICAgIENvbHVtbih2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMTIuZHApKSB7CiAgICAgICAgdGlsZXMuY2h1bmtlZChjb2x1bW5zKS5mb3JFYWNoIHsgcm93IC0+CiAgICAgICAgICAgIFJvdyhob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSgxMi5kcCkpIHsKICAgICAgICAgICAgICAgIHJvdy5mb3JFYWNoIHsgU291cmNlVGlsZShpdC5pY29uLCBpdC5sYWJlbCwgaXQub25DbGljaywgTW9kaWZpZXIud2VpZ2h0KDFmKSkgfQogICAgICAgICAgICAgICAgcmVwZWF0KGNvbHVtbnMgLSByb3cuc2l6ZSkgeyBTcGFjZXIoTW9kaWZpZXIud2VpZ2h0KDFmKSkgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBTb3VyY2VUaWxlKGljb246IEltYWdlVmVjdG9yLCBAU3RyaW5nUmVzIGxhYmVsOiBJbnQsIG9uQ2xpY2s6ICgpIC0+IFVuaXQsIG1vZGlmaWVyOiBNb2RpZmllcikgewogICAgdmFsIGJhZGdlID0gcHJpbWFyeUJhZGdlKCkKICAgIFN1cmZhY2Uob25DbGljayA9IG9uQ2xpY2ssIHNoYXBlID0gTWF0ZXJpYWxUaGVtZS5zaGFwZXMubGFyZ2UsIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlQ29udGFpbmVySGlnaGVzdCwgbW9kaWZpZXIgPSBtb2RpZmllcikgewogICAgICAgIENvbHVtbigKICAgICAgICAgICAgTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkucGFkZGluZyh2ZXJ0aWNhbCA9IDE2LmRwKSwKICAgICAgICAgICAgaG9yaXpvbnRhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJIb3Jpem9udGFsbHksCiAgICAgICAgICAgIHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSgxMC5kcCksCiAgICAgICAgKSB7CiAgICAgICAgICAgIFNoYXBlQmFkZ2UoaWNvbiwgY29udGFpbmVyQ29sb3IgPSBiYWRnZS5jb250YWluZXIsIGNvbnRlbnRDb2xvciA9IGJhZGdlLmNvbnRlbnQpCiAgICAgICAgICAgIFRleHQoc3RyaW5nUmVzb3VyY2UobGFiZWwpLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbExhcmdlLCBtYXhMaW5lcyA9IDEpCiAgICAgICAgfQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBBcHBGaWxlc0VudHJ5KG9uQ2xpY2s6ICgpIC0+IFVuaXQpIHsKICAgIHZhbCBjb2xvcnMgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lCiAgICB2YWwgYmFkZ2UgPSB0ZXJ0aWFyeUJhZGdlKCkKICAgIFN1cmZhY2Uob25DbGljayA9IG9uQ2xpY2ssIHNoYXBlID0gTWF0ZXJpYWxUaGVtZS5zaGFwZXMubGFyZ2UsIGNvbG9yID0gY29sb3JzLnN1cmZhY2VDb250YWluZXJIaWdoZXN0LCBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKSB7CiAgICAgICAgUm93KAogICAgICAgICAgICBNb2RpZmllci5wYWRkaW5nKGhvcml6b250YWwgPSAxNi5kcCwgdmVydGljYWwgPSAxNC5kcCksCiAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHksCiAgICAgICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDE2LmRwKSwKICAgICAgICApIHsKICAgICAgICAgICAgU2hhcGVCYWRnZShNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5Gb2xkZXIsIGNvbnRhaW5lckNvbG9yID0gYmFkZ2UuY29udGFpbmVyLCBjb250ZW50Q29sb3IgPSBiYWRnZS5jb250ZW50KQogICAgICAgICAgICBDb2x1bW4oTW9kaWZpZXIud2VpZ2h0KDFmKSkgewogICAgICAgICAgICAgICAgVGV4dChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5hc3Npc3RhbnRfYXR0YWNoX2FwcF9maWxlcyksIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlTWVkaXVtKQogICAgICAgICAgICAgICAgVGV4dChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5hc3Npc3RhbnRfYXR0YWNoX2FwcF9maWxlc19oaW50KSwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keU1lZGl1bSwgY29sb3IgPSBjb2xvcnMub25TdXJmYWNlVmFyaWFudCkKICAgICAgICAgICAgfQogICAgICAgICAgICBJY29uKE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLkNoZXZyb25fcmlnaHQsIGNvbnRlbnREZXNjcmlwdGlvbiA9IG51bGwsIHRpbnQgPSBjb2xvcnMub25TdXJmYWNlVmFyaWFudCkKICAgICAgICB9CiAgICB9Cn0KCnByaXZhdGUgY2xhc3MgQmFkZ2VDb2xvcnModmFsIGNvbnRhaW5lcjogQ29sb3IsIHZhbCBjb250ZW50OiBDb2xvcikKCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIHByaW1hcnlCYWRnZSgpOiBCYWRnZUNvbG9ycyA9IHdpdGgoTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZSkgewogICAgYnJpZ2h0ZXIoQmFkZ2VDb2xvcnMocHJpbWFyeSwgb25QcmltYXJ5KSwgQmFkZ2VDb2xvcnMocHJpbWFyeUNvbnRhaW5lciwgb25QcmltYXJ5Q29udGFpbmVyKSkKfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gdGVydGlhcnlCYWRnZSgpOiBCYWRnZUNvbG9ycyA9IHdpdGgoTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZSkgewogICAgYnJpZ2h0ZXIoQmFkZ2VDb2xvcnModGVydGlhcnksIG9uVGVydGlhcnkpLCBCYWRnZUNvbG9ycyh0ZXJ0aWFyeUNvbnRhaW5lciwgb25UZXJ0aWFyeUNvbnRhaW5lcikpCn0KCnByaXZhdGUgZnVuIGJyaWdodGVyKGZpcnN0OiBCYWRnZUNvbG9ycywgc2Vjb25kOiBCYWRnZUNvbG9ycykgPQogICAgaWYgKGZpcnN0LmNvbnRhaW5lci5sdW1pbmFuY2UoKSA+PSBzZWNvbmQuY29udGFpbmVyLmx1bWluYW5jZSgpKSBmaXJzdCBlbHNlIHNlY29uZAoKcHJpdmF0ZSBjb25zdCB2YWwgU0NSSU1fQUxQSEEgPSAwLjRmCnByaXZhdGUgY29uc3QgdmFsIERJU01JU1NfVkVMT0NJVFkgPSAxXzIwMGYKcHJpdmF0ZSB2YWwgRElTTUlTU19ESVNUQU5DRSA9IDk2LmRwCnByaXZhdGUgdmFsIFBBTkVMX0NPUk5FUiA9IDI4LmRwCg==
+package dev.huecoder.md3agent.assistant
+
+import androidx.annotation.StringRes
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.SizeTransform
+import androidx.compose.animation.core.animate
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
+import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.Orientation
+import androidx.compose.foundation.gestures.draggable
+import androidx.compose.foundation.gestures.rememberDraggableState
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.Stable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.IntSize
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Attach_file
+import com.composables.icons.materialsymbols.rounded.Chevron_right
+import com.composables.icons.materialsymbols.rounded.Folder
+import com.composables.icons.materialsymbols.rounded.Photo_camera
+import com.composables.icons.materialsymbols.rounded.Photo_library
+import com.composables.icons.materialsymbols.rounded.Screenshot
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.files.FileLibrary
+import dev.huecoder.md3agent.data.files.ViewableFile
+import dev.huecoder.md3agent.ui.components.ShapeBadge
+import dev.huecoder.md3agent.ui.navigation.SlideBack
+import dev.huecoder.md3agent.ui.navigation.SlideEdge
+import dev.huecoder.md3agent.ui.navigation.slideBack
+import kotlin.math.roundToInt
+
+internal enum class AttachPage { SOURCES, APP_FILES }
+
+@Stable
+internal class AttachMenuState {
+    var isOpen by mutableStateOf(false)
+        private set
+    var page by mutableStateOf(AttachPage.SOURCES)
+        private set
+    val files = AppFilesState()
+    val slide = SlideBack()
+    private var firstPage = AttachPage.SOURCES
+
+    fun open(first: AttachPage = AttachPage.SOURCES) {
+        files.reset()
+        page = first
+        firstPage = first
+        isOpen = true
+    }
+
+    fun close() {
+        isOpen = false
+    }
+
+    fun openAppFiles() {
+        page = AttachPage.APP_FILES
+    }
+
+    fun back(): Boolean {
+        if (!isOpen) return false
+        when {
+            page == AttachPage.APP_FILES && files.goUp() -> Unit
+            page == AttachPage.APP_FILES && firstPage == AttachPage.SOURCES -> page = AttachPage.SOURCES
+            else -> close()
+        }
+        return true
+    }
+}
+
+@Composable
+internal fun AttachMenuLayer(
+    menu: AttachMenuState,
+    library: FileLibrary,
+    onSource: (AttachSource) -> Unit,
+    onPickFiles: (List<ViewableFile>) -> Unit,
+    onScreenshot: (() -> Unit)? = null,
+) {
+    val spatial = MaterialTheme.motionScheme.defaultSpatialSpec<IntOffset>()
+    val effects = MaterialTheme.motionScheme.defaultEffectsSpec<Float>()
+    LaunchedEffect(menu.isOpen) { if (menu.isOpen) menu.slide.reset() }
+    Box(Modifier.fillMaxSize()) {
+        MenuScrim(visible = menu.isOpen, onDismiss = menu::close)
+        AnimatedVisibility(
+            visible = menu.isOpen,
+            modifier = Modifier.align(Alignment.BottomCenter),
+            enter = slideInVertically(spatial) { it } + fadeIn(effects),
+            exit = slideOutVertically(spatial) { it } + fadeOut(effects),
+        ) {
+            AttachPanel(menu, library, onSource, onPickFiles, onScreenshot)
+        }
+    }
+}
+
+@Composable
+private fun MenuScrim(visible: Boolean, onDismiss: () -> Unit) {
+    AnimatedVisibility(visible, enter = fadeIn(MaterialTheme.motionScheme.defaultEffectsSpec()), exit = fadeOut(MaterialTheme.motionScheme.defaultEffectsSpec())) {
+        Box(
+            Modifier
+                .fillMaxSize()
+                .background(Color.Black.copy(alpha = SCRIM_ALPHA))
+                .clickable(remember { MutableInteractionSource() }, indication = null, onClick = onDismiss),
+        )
+    }
+}
+
+@Composable
+private fun AttachPanel(
+    menu: AttachMenuState,
+    library: FileLibrary,
+    onSource: (AttachSource) -> Unit,
+    onPickFiles: (List<ViewableFile>) -> Unit,
+    onScreenshot: (() -> Unit)?,
+) {
+    val density = LocalDensity.current
+    val dismissDistance = with(density) { DISMISS_DISTANCE.toPx() }
+    val settle = MaterialTheme.motionScheme.defaultSpatialSpec<Float>()
+    val pageSize = MaterialTheme.motionScheme.defaultSpatialSpec<IntSize>()
+    val pageFade = MaterialTheme.motionScheme.defaultEffectsSpec<Float>()
+    var dragged by remember { mutableFloatStateOf(0f) }
+
+    Surface(
+        shape = RoundedCornerShape(topStart = PANEL_CORNER, topEnd = PANEL_CORNER),
+        color = MaterialTheme.colorScheme.surfaceContainerLow,
+        contentColor = MaterialTheme.colorScheme.onSurface,
+        modifier = Modifier
+            .fillMaxWidth()
+            .slideBack(menu.slide, SlideEdge.BOTTOM)
+            .offset { IntOffset(0, dragged.roundToInt()) }
+            .draggable(
+                state = rememberDraggableState { delta -> dragged = (dragged + delta).coerceAtLeast(0f) },
+                orientation = Orientation.Vertical,
+                onDragStopped = { velocity ->
+                    if (dragged > dismissDistance || velocity > DISMISS_VELOCITY) {
+                        menu.close()
+                    } else {
+                        animate(dragged, 0f, animationSpec = settle) { value, _ -> dragged = value }
+                    }
+                },
+            ),
+    ) {
+        Column(Modifier.navigationBarsPadding()) {
+            SheetHandle(Modifier.align(Alignment.CenterHorizontally))
+            AnimatedContent(
+                targetState = menu.page,
+                transitionSpec = { (fadeIn(pageFade) togetherWith fadeOut(pageFade)).using(SizeTransform(clip = true) { _, _ -> pageSize }) },
+                label = "attach-page",
+            ) { page ->
+                when (page) {
+                    AttachPage.SOURCES -> SourcesPage(onSource, onScreenshot = onScreenshot, onAppFiles = menu::openAppFiles)
+                    AttachPage.APP_FILES -> AppFilesPage(menu.files, library, onBack = { menu.back() }, onAttach = onPickFiles)
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun SourcesPage(onSource: (AttachSource) -> Unit, onScreenshot: (() -> Unit)?, onAppFiles: () -> Unit) {
+    Column(Modifier.padding(start = 16.dp, end = 16.dp, bottom = 16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        Text(
+            stringResource(R.string.assistant_attach_title),
+            style = MaterialTheme.typography.titleLarge,
+            modifier = Modifier.padding(start = 8.dp, bottom = 4.dp),
+        )
+        val tiles = buildList {
+            add(AttachTile(MaterialSymbols.Rounded.Photo_library, R.string.assistant_attach_photos) { onSource(AttachSource.PHOTOS) })
+            add(AttachTile(MaterialSymbols.Rounded.Photo_camera, R.string.assistant_attach_camera) { onSource(AttachSource.CAMERA) })
+            add(AttachTile(MaterialSymbols.Rounded.Attach_file, R.string.assistant_attach_files) { onSource(AttachSource.FILES) })
+            if (onScreenshot != null) add(AttachTile(MaterialSymbols.Rounded.Screenshot, R.string.overlay_screenshot, onScreenshot))
+        }
+        TileGrid(tiles, columns = if (onScreenshot != null) 2 else 3)
+        AppFilesEntry(onAppFiles)
+    }
+}
+
+private class AttachTile(val icon: ImageVector, @StringRes val label: Int, val onClick: () -> Unit)
+
+@Composable
+private fun TileGrid(tiles: List<AttachTile>, columns: Int) {
+    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        tiles.chunked(columns).forEach { row ->
+            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                row.forEach { SourceTile(it.icon, it.label, it.onClick, Modifier.weight(1f)) }
+                repeat(columns - row.size) { Spacer(Modifier.weight(1f)) }
+            }
+        }
+    }
+}
+
+@Composable
+private fun SourceTile(icon: ImageVector, @StringRes label: Int, onClick: () -> Unit, modifier: Modifier) {
+    val badge = primaryBadge()
+    Surface(onClick = onClick, shape = MaterialTheme.shapes.large, color = MaterialTheme.colorScheme.surfaceContainerHighest, modifier = modifier) {
+        Column(
+            Modifier.fillMaxWidth().padding(vertical = 16.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(10.dp),
+        ) {
+            ShapeBadge(icon, containerColor = badge.container, contentColor = badge.content)
+            Text(stringResource(label), style = MaterialTheme.typography.labelLarge, maxLines = 1)
+        }
+    }
+}
+
+@Composable
+private fun AppFilesEntry(onClick: () -> Unit) {
+    val colors = MaterialTheme.colorScheme
+    val badge = tertiaryBadge()
+    Surface(onClick = onClick, shape = MaterialTheme.shapes.large, color = colors.surfaceContainerHighest, modifier = Modifier.fillMaxWidth()) {
+        Row(
+            Modifier.padding(horizontal = 16.dp, vertical = 14.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(16.dp),
+        ) {
+            ShapeBadge(MaterialSymbols.Rounded.Folder, containerColor = badge.container, contentColor = badge.content)
+            Column(Modifier.weight(1f)) {
+                Text(stringResource(R.string.assistant_attach_app_files), style = MaterialTheme.typography.titleMedium)
+                Text(stringResource(R.string.assistant_attach_app_files_hint), style = MaterialTheme.typography.bodyMedium, color = colors.onSurfaceVariant)
+            }
+            Icon(MaterialSymbols.Rounded.Chevron_right, contentDescription = null, tint = colors.onSurfaceVariant)
+        }
+    }
+}
+
+private class BadgeColors(val container: Color, val content: Color)
+
+@Composable
+private fun primaryBadge(): BadgeColors = with(MaterialTheme.colorScheme) {
+    brighter(BadgeColors(primary, onPrimary), BadgeColors(primaryContainer, onPrimaryContainer))
+}
+
+@Composable
+private fun tertiaryBadge(): BadgeColors = with(MaterialTheme.colorScheme) {
+    brighter(BadgeColors(tertiary, onTertiary), BadgeColors(tertiaryContainer, onTertiaryContainer))
+}
+
+private fun brighter(first: BadgeColors, second: BadgeColors) =
+    if (first.container.luminance() >= second.container.luminance()) first else second
+
+private const val SCRIM_ALPHA = 0.4f
+private const val DISMISS_VELOCITY = 1_200f
+private val DISMISS_DISTANCE = 96.dp
+private val PANEL_CORNER = 28.dp

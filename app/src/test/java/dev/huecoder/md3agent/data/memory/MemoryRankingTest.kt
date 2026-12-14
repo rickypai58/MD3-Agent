@@ -1,1 +1,72 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5tZW1vcnkKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEFycmF5RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBNZW1vcnlSYW5raW5nVGVzdCB7CiAgICBAVGVzdAogICAgZnVuIGBydXNzaWFuIHdvcmQgZm9ybXMgbWF0Y2ggdGhyb3VnaCBzdGVtc2AoKSB7CiAgICAgICAgdmFsIHNjb3JlID0gTWVtb3J5UmFua2luZy5sZXhpY2FsKCLQutC+0YjQutCwIiwgItCf0LjRgtC+0LzQtdGGIiwgItCjINC/0L7Qu9GM0LfQvtCy0LDRgtC10LvRjyDQtdGB0YLRjCDQutC+0YjQutC4INC/0L4g0LjQvNC10L3QuCDQnNC+0YLQuCIpCiAgICAgICAgYXNzZXJ0VHJ1ZShzY29yZSA+IDBmKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRpdGxlIGhpdHMgb3V0d2VpZ2ggY29udGVudCBoaXRzYCgpIHsKICAgICAgICB2YWwgaW5UaXRsZSA9IE1lbW9yeVJhbmtpbmcubGV4aWNhbCgiY29mZmVlIiwgIkNvZmZlZSBvcmRlciIsICJvYXQgZmxhdCB3aGl0ZSIpCiAgICAgICAgdmFsIGluQ29udGVudCA9IE1lbW9yeVJhbmtpbmcubGV4aWNhbCgiY29mZmVlIiwgIk1vcm5pbmciLCAiZHJpbmtzIGNvZmZlZSBkYWlseSIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDFmLCBpblRpdGxlLCAwLjAwMDFmKQogICAgICAgIGFzc2VydFRydWUoaW5Db250ZW50IGluIDBmLi5pblRpdGxlICYmIGluQ29udGVudCA+IDBmKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHNob3J0IGFuZCBlbXB0eSBxdWVyaWVzIHNjb3JlIHplcm9gKCkgewogICAgICAgIGFzc2VydEVxdWFscygwZiwgTWVtb3J5UmFua2luZy5sZXhpY2FsKCJhIiwgImEgdGl0bGUiLCAiYSBib2R5IiksIDBmKQogICAgICAgIGFzc2VydEVxdWFscygwZiwgTWVtb3J5UmFua2luZy5sZXhpY2FsKCIgICIsICJ0aXRsZSIsICJib2R5IiksIDBmKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGtleXdvcmQgcmFuayBkcm9wcyBtaXNzZXMgYW5kIHJlc3BlY3RzIGxpbWl0YCgpIHsKICAgICAgICB2YWwgaXRlbXMgPSBsaXN0T2YoImNhdHMgYW5kIGRvZ3MiLCAiZG9ncyBvbmx5IiwgIm5vdGhpbmcgaGVyZSIsICJkb2dzIGRvZ3MiKQogICAgICAgIHZhbCByYW5rZWQgPSBNZW1vcnlSYW5raW5nLnJhbmsoaXRlbXMsIGxpbWl0ID0gMiwgbGV4aWNhbFNjb3JlID0geyBNZW1vcnlSYW5raW5nLmxleGljYWwoImRvZ3MiLCAiIiwgaXQpIH0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIHJhbmtlZC5zaXplKQogICAgICAgIGFzc2VydFRydWUocmFua2VkLm5vbmUgeyBpdC5pdGVtID09ICJub3RoaW5nIGhlcmUiIH0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgd2VhayBzZW1hbnRpYyBtYXRjaCB3aXRob3V0IGtleXdvcmRzIGlzIGRyb3BwZWRgKCkgewogICAgICAgIHZhbCByYW5rZWQgPSBNZW1vcnlSYW5raW5nLnJhbmsoCiAgICAgICAgICAgIGl0ZW1zID0gbGlzdE9mKCJ3ZWFrIiwgInN0cm9uZyIsICJrZXl3b3JkIiksCiAgICAgICAgICAgIGxpbWl0ID0gMTAsCiAgICAgICAgICAgIGxleGljYWxTY29yZSA9IHsgaWYgKGl0ID09ICJrZXl3b3JkIikgMC41ZiBlbHNlIDBmIH0sCiAgICAgICAgICAgIHNlbWFudGljU2NvcmUgPSB7IG1hcE9mKCJ3ZWFrIiB0byAwLjNmLCAic3Ryb25nIiB0byAwLjhmLCAia2V5d29yZCIgdG8gMC4yZilbaXRdIH0sCiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoInN0cm9uZyIsICJrZXl3b3JkIiksIHJhbmtlZC5tYXAgeyBpdC5pdGVtIH0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbWlzc2luZyB2ZWN0b3IgZmFsbHMgYmFjayB0byBrZXl3b3JkIHNjb3JlYCgpIHsKICAgICAgICB2YWwgcmFua2VkID0gTWVtb3J5UmFua2luZy5yYW5rKAogICAgICAgICAgICBpdGVtcyA9IGxpc3RPZigidW5lbWJlZGRlZCIpLAogICAgICAgICAgICBsaW1pdCA9IDEsCiAgICAgICAgICAgIGxleGljYWxTY29yZSA9IHsgMC40ZiB9LAogICAgICAgICAgICBzZW1hbnRpY1Njb3JlID0geyBudWxsIH0sCiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscygwLjRmLCByYW5rZWQuc2luZ2xlKCkuc2NvcmUsIDAuMDAwMWYpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgY29zaW5lIG9mIG1pc21hdGNoZWQgc2l6ZXMgaXMgemVyb2AoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKDBmLCBNZW1vcnlSYW5raW5nLmNvc2luZShmbG9hdEFycmF5T2YoMWYpLCBmbG9hdEFycmF5T2YoMWYsIDBmKSksIDBmKQogICAgICAgIGFzc2VydEVxdWFscygxZiwgTWVtb3J5UmFua2luZy5jb3NpbmUoZmxvYXRBcnJheU9mKDAuNmYsIDAuOGYpLCBmbG9hdEFycmF5T2YoMC42ZiwgMC44ZikpLCAwLjAwMDFmKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHZlY3RvciBjb2RlYyByb3VuZCB0cmlwcyBhbmQgcmVqZWN0cyBnYXJiYWdlYCgpIHsKICAgICAgICB2YWwgdmVjdG9yID0gZmxvYXRBcnJheU9mKDAuMWYsIC0yLjVmLCAzLjI1ZiwgMGYpCiAgICAgICAgYXNzZXJ0QXJyYXlFcXVhbHModmVjdG9yLCBWZWN0b3JDb2RlYy5kZWNvZGUoVmVjdG9yQ29kZWMuZW5jb2RlKHZlY3RvcikpLCAwZikKICAgICAgICBhc3NlcnROdWxsKFZlY3RvckNvZGVjLmRlY29kZSgibm90IGJhc2U2NCAhISIpKQogICAgfQp9Cg==
+package dev.huecoder.md3agent.data.memory
+
+import org.junit.Assert.assertArrayEquals
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class MemoryRankingTest {
+    @Test
+    fun `russian word forms match through stems`() {
+        val score = MemoryRanking.lexical("кошка", "Питомец", "У пользователя есть кошки по имени Моти")
+        assertTrue(score > 0f)
+    }
+
+    @Test
+    fun `title hits outweigh content hits`() {
+        val inTitle = MemoryRanking.lexical("coffee", "Coffee order", "oat flat white")
+        val inContent = MemoryRanking.lexical("coffee", "Morning", "drinks coffee daily")
+        assertEquals(1f, inTitle, 0.0001f)
+        assertTrue(inContent in 0f..inTitle && inContent > 0f)
+    }
+
+    @Test
+    fun `short and empty queries score zero`() {
+        assertEquals(0f, MemoryRanking.lexical("a", "a title", "a body"), 0f)
+        assertEquals(0f, MemoryRanking.lexical("  ", "title", "body"), 0f)
+    }
+
+    @Test
+    fun `keyword rank drops misses and respects limit`() {
+        val items = listOf("cats and dogs", "dogs only", "nothing here", "dogs dogs")
+        val ranked = MemoryRanking.rank(items, limit = 2, lexicalScore = { MemoryRanking.lexical("dogs", "", it) })
+        assertEquals(2, ranked.size)
+        assertTrue(ranked.none { it.item == "nothing here" })
+    }
+
+    @Test
+    fun `weak semantic match without keywords is dropped`() {
+        val ranked = MemoryRanking.rank(
+            items = listOf("weak", "strong", "keyword"),
+            limit = 10,
+            lexicalScore = { if (it == "keyword") 0.5f else 0f },
+            semanticScore = { mapOf("weak" to 0.3f, "strong" to 0.8f, "keyword" to 0.2f)[it] },
+        )
+        assertEquals(listOf("strong", "keyword"), ranked.map { it.item })
+    }
+
+    @Test
+    fun `missing vector falls back to keyword score`() {
+        val ranked = MemoryRanking.rank(
+            items = listOf("unembedded"),
+            limit = 1,
+            lexicalScore = { 0.4f },
+            semanticScore = { null },
+        )
+        assertEquals(0.4f, ranked.single().score, 0.0001f)
+    }
+
+    @Test
+    fun `cosine of mismatched sizes is zero`() {
+        assertEquals(0f, MemoryRanking.cosine(floatArrayOf(1f), floatArrayOf(1f, 0f)), 0f)
+        assertEquals(1f, MemoryRanking.cosine(floatArrayOf(0.6f, 0.8f), floatArrayOf(0.6f, 0.8f)), 0.0001f)
+    }
+
+    @Test
+    fun `vector codec round trips and rejects garbage`() {
+        val vector = floatArrayOf(0.1f, -2.5f, 3.25f, 0f)
+        assertArrayEquals(vector, VectorCodec.decode(VectorCodec.encode(vector)), 0f)
+        assertNull(VectorCodec.decode("not base64 !!"))
+    }
+}

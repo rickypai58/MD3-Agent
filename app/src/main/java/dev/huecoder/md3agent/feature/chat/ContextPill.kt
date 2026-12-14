@@ -1,1 +1,74 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodEluCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLkNpcmNsZVNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5TdXJmYWNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuc2VtYW50aWNzLmNvbnRlbnREZXNjcmlwdGlvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5zZW1hbnRpY3Muc2VtYW50aWNzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuRHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LlIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLk1vZGVsQ2hpcEhlaWdodAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLnRleHQuVWlUZXh0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkudGV4dC5hc1N0cmluZwoKQENvbXBvc2FibGUKZnVuIENvbnRleHRQaWxsKG1ldGVyOiBDb250ZXh0TWV0ZXIsIG9uQ2xpY2s6ICgpIC0+IFVuaXQsIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyKSB7CiAgICB2YWwgZGVzY3JpcHRpb24gPSBtZXRlci5kZXNjcmlwdGlvbigpCiAgICBTdXJmYWNlKAogICAgICAgIG9uQ2xpY2sgPSBvbkNsaWNrLAogICAgICAgIHNoYXBlID0gQ2lyY2xlU2hhcGUsCiAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnN1cmZhY2VDb250YWluZXJIaWdoLAogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIuc2VtYW50aWNzIHsgY29udGVudERlc2NyaXB0aW9uID0gZGVzY3JpcHRpb24gfSwKICAgICkgewogICAgICAgIFJvdygKICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwKICAgICAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCksCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0SW4obWluID0gTW9kZWxDaGlwSGVpZ2h0KS5wYWRkaW5nKHN0YXJ0ID0gMTAuZHAsIGVuZCA9IDE0LmRwKSwKICAgICAgICApIHsKICAgICAgICAgICAgQ29udGV4dFJpbmcobWV0ZXIuZnJhY3Rpb24sIFJJTkdfU0laRSkKICAgICAgICAgICAgVGV4dChtZXRlci50b2tlbkxhYmVsKCksIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsTGFyZ2UsIG1heExpbmVzID0gMSkKICAgICAgICB9CiAgICB9Cn0KCkBDb21wb3NhYmxlCmZ1biBDb250ZXh0UmluZ0J1dHRvbihtZXRlcjogQ29udGV4dE1ldGVyLCBvbkNsaWNrOiAoKSAtPiBVbml0LCBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllcikgewogICAgdmFsIGRlc2NyaXB0aW9uID0gbWV0ZXIuZGVzY3JpcHRpb24oKQogICAgU3VyZmFjZSgKICAgICAgICBvbkNsaWNrID0gb25DbGljaywKICAgICAgICBzaGFwZSA9IENpcmNsZVNoYXBlLAogICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlQ29udGFpbmVySGlnaCwKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyLnNpemUoUklOR19CVVRUT05fU0laRSkuc2VtYW50aWNzIHsgY29udGVudERlc2NyaXB0aW9uID0gZGVzY3JpcHRpb24gfSwKICAgICkgewogICAgICAgIEJveChjb250ZW50QWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlcikgeyBDb250ZXh0UmluZyhtZXRlci5mcmFjdGlvbiwgUklOR19CVVRUT05fUklORykgfQogICAgfQp9CgpAQ29tcG9zYWJsZQpmdW4gQ29udGV4dFJpbmcoZnJhY3Rpb246IEZsb2F0LCBzaXplOiBEcCwgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIpIHsKICAgIHZhbCBjb2xvcnMgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lCiAgICBQaWVDaGFydChsaXN0T2YoZnJhY3Rpb24udG9Eb3VibGUoKSwgMS4wIC0gZnJhY3Rpb24pLCBsaXN0T2YoY29sb3JzLnByaW1hcnksIGNvbG9ycy5zdXJmYWNlQ29udGFpbmVySGlnaGVzdCksIG1vZGlmaWVyLnNpemUoc2l6ZSkpCn0KCkBDb21wb3NhYmxlCmZ1biBDb250ZXh0TWV0ZXIudG9rZW5MYWJlbCgpOiBTdHJpbmcgPSBVaVRleHQuUmVzb3VyY2UoUi5zdHJpbmcuY2hhdF9jb250ZXh0X2xhYmVsLCB0b2tlblRleHRzKCkpLmFzU3RyaW5nKCkKCkBDb21wb3NhYmxlCmZ1biBDb250ZXh0TWV0ZXIuZGVzY3JpcHRpb24oKTogU3RyaW5nID0gVWlUZXh0LlJlc291cmNlKFIuc3RyaW5nLmNoYXRfY29udGV4dF9kZXNjcmlwdGlvbiwgdG9rZW5UZXh0cygpKS5hc1N0cmluZygpCgpwcml2YXRlIGZ1biBDb250ZXh0TWV0ZXIudG9rZW5UZXh0cygpID0gbGlzdE9mKFJlcGx5TWV0YUZvcm1hdC50b2tlbnModXNlZCksIFJlcGx5TWV0YUZvcm1hdC50b2tlbnMobGltaXQpKQoKcHJpdmF0ZSB2YWwgUklOR19TSVpFID0gMjAuZHAKcHJpdmF0ZSB2YWwgUklOR19CVVRUT05fU0laRSA9IDQwLmRwCnByaXZhdGUgdmFsIFJJTkdfQlVUVE9OX1JJTkcgPSAyMi5kcAo=
+package dev.huecoder.md3agent.feature.chat
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.ui.components.ModelChipHeight
+import dev.huecoder.md3agent.ui.text.UiText
+import dev.huecoder.md3agent.ui.text.asString
+
+@Composable
+fun ContextPill(meter: ContextMeter, onClick: () -> Unit, modifier: Modifier = Modifier) {
+    val description = meter.description()
+    Surface(
+        onClick = onClick,
+        shape = CircleShape,
+        color = MaterialTheme.colorScheme.surfaceContainerHigh,
+        modifier = modifier.semantics { contentDescription = description },
+    ) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            modifier = Modifier.heightIn(min = ModelChipHeight).padding(start = 10.dp, end = 14.dp),
+        ) {
+            ContextRing(meter.fraction, RING_SIZE)
+            Text(meter.tokenLabel(), style = MaterialTheme.typography.labelLarge, maxLines = 1)
+        }
+    }
+}
+
+@Composable
+fun ContextRingButton(meter: ContextMeter, onClick: () -> Unit, modifier: Modifier = Modifier) {
+    val description = meter.description()
+    Surface(
+        onClick = onClick,
+        shape = CircleShape,
+        color = MaterialTheme.colorScheme.surfaceContainerHigh,
+        modifier = modifier.size(RING_BUTTON_SIZE).semantics { contentDescription = description },
+    ) {
+        Box(contentAlignment = Alignment.Center) { ContextRing(meter.fraction, RING_BUTTON_RING) }
+    }
+}
+
+@Composable
+fun ContextRing(fraction: Float, size: Dp, modifier: Modifier = Modifier) {
+    val colors = MaterialTheme.colorScheme
+    PieChart(listOf(fraction.toDouble(), 1.0 - fraction), listOf(colors.primary, colors.surfaceContainerHighest), modifier.size(size))
+}
+
+@Composable
+fun ContextMeter.tokenLabel(): String = UiText.Resource(R.string.chat_context_label, tokenTexts()).asString()
+
+@Composable
+fun ContextMeter.description(): String = UiText.Resource(R.string.chat_context_description, tokenTexts()).asString()
+
+private fun ContextMeter.tokenTexts() = listOf(ReplyMetaFormat.tokens(used), ReplyMetaFormat.tokens(limit))
+
+private val RING_SIZE = 20.dp
+private val RING_BUTTON_SIZE = 40.dp
+private val RING_BUTTON_RING = 22.dp

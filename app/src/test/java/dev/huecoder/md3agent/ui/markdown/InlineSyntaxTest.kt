@@ -1,1 +1,70 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkubWFya2Rvd24KCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIElubGluZVN5bnRheFRlc3QgewogICAgcHJpdmF0ZSB2YWwgb3BlbiA9IElubGluZVN5bnRheC5ISUdITElHSFRfT1BFTgogICAgcHJpdmF0ZSB2YWwgY2xvc2UgPSBJbmxpbmVTeW50YXguSElHSExJR0hUX0NMT1NFCgogICAgcHJpdmF0ZSBmdW4gcHJlcGFyZSh0ZXh0OiBTdHJpbmcpID0gSW5saW5lU3ludGF4LnByZXBhcmUodGV4dCkKCiAgICBAVGVzdAogICAgZnVuIGBkb3VibGUgZXF1YWxzIGFyb3VuZCB3b3JkcyBiZWNvbWUgaGlnaGxpZ2h0IG1hcmtlcnNgKCkgewogICAgICAgIGFzc2VydEVxdWFscygiYSAke29wZW59dHdvIHdvcmRzJGNsb3NlIGIiLCBwcmVwYXJlKCJhID09dHdvIHdvcmRzPT0gYiIpLm1hcmtkb3duKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGNvbXBhcmlzb25zIGFuZCBydWxlcyBhcmUgbGVmdCBhbG9uZWAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJpZiBhID09IGIgdGhlbiIsIHByZXBhcmUoImlmIGEgPT0gYiB0aGVuIikubWFya2Rvd24pCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJUaXRsZVxuPT09PT0iLCBwcmVwYXJlKCJUaXRsZVxuPT09PT0iKS5tYXJrZG93bikKICAgICAgICBhc3NlcnRFcXVhbHMoIng9PXk9PXoiLCBwcmVwYXJlKCJ4PT15PT16IikubWFya2Rvd24pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYW4gdW5jbG9zZWQgaGlnaGxpZ2h0IHN0YXlzIGFzIHR5cGVkYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoInNlZSA9PXRoaXMiLCBwcmVwYXJlKCJzZWUgPT10aGlzIikubWFya2Rvd24pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgY29kZSBzcGFucyBhbmQgZmVuY2VzIGFyZSBza2lwcGVkYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoImA9PWE9PWAgYW5kICR7b3Blbn1iJGNsb3NlIiwgcHJlcGFyZSgiYD09YT09YCBhbmQgPT1iPT0iKS5tYXJrZG93bikKICAgICAgICBhc3NlcnRFcXVhbHMoImBgYFxuPT1hPT1cbmBgYFxuJHtvcGVufWIkY2xvc2UiLCBwcmVwYXJlKCJgYGBcbj09YT09XG5gYGBcbj09Yj09IikubWFya2Rvd24pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgaGlnaGxpZ2h0cyBtYXkgaG9sZCBvdGhlciBtYXJrdXBgKCkgewogICAgICAgIGFzc2VydEVxdWFscygiJHtvcGVufSoqYm9sZCoqIHdvcmQkY2xvc2UiLCBwcmVwYXJlKCI9PSoqYm9sZCoqIHdvcmQ9PSIpLm1hcmtkb3duKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGZvb3Rub3RlcyBhcmUgbnVtYmVyZWQgYnkgZmlyc3QgcmVmZXJlbmNlIGFuZCB0aGVpciBkZWZpbml0aW9ucyBsZWF2ZSB0aGUgdGV4dGAoKSB7CiAgICAgICAgdmFsIHByZXBhcmVkID0gcHJlcGFyZSgiT25lW15iXSBhbmQgdHdvW15hXS5cblxuW15hXTogU2Vjb25kLlxuW15iXTogRmlyc3QsXG4gICAgY29udGludWVkLlxuIikKCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJPbmUke0lubGluZVN5bnRheC5mb290bm90ZU1hcmtlcigxKX0gYW5kIHR3byR7SW5saW5lU3ludGF4LmZvb3Rub3RlTWFya2VyKDIpfS5cblxuIiwgcHJlcGFyZWQubWFya2Rvd24pCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihGb290bm90ZSgxLCAiRmlyc3QsXG5jb250aW51ZWQuIiksIEZvb3Rub3RlKDIsICJTZWNvbmQuIikpLCBwcmVwYXJlZC5mb290bm90ZXMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSByZWZlcmVuY2Ugd2l0aG91dCBhIGRlZmluaXRpb24gc3RheXMgbGl0ZXJhbGAoKSB7CiAgICAgICAgdmFsIHByZXBhcmVkID0gcHJlcGFyZSgiTG9zdFteeF0gbm90ZSIpCgogICAgICAgIGFzc2VydEVxdWFscygiTG9zdFteeF0gbm90ZSIsIHByZXBhcmVkLm1hcmtkb3duKQogICAgICAgIGFzc2VydEVxdWFscyhlbXB0eUxpc3Q8Rm9vdG5vdGU+KCksIHByZXBhcmVkLmZvb3Rub3RlcykKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIGRlZmluaXRpb24gbm9ib2R5IHJlZmVyZW5jZXMgaXMgc3RpbGwgbGlzdGVkYCgpIHsKICAgICAgICB2YWwgcHJlcGFyZWQgPSBwcmVwYXJlKCJUZXh0XG5cbltebl06IE9ycGhhbiIpCgogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoRm9vdG5vdGUoMSwgIk9ycGhhbiIpKSwgcHJlcGFyZWQuZm9vdG5vdGVzKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYG1hcmtlciBjaGFyYWN0ZXJzIGFyZSB0b2xkIGFwYXJ0YCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoMywgSW5saW5lU3ludGF4LmZvb3Rub3RlTnVtYmVyKElubGluZVN5bnRheC5mb290bm90ZU1hcmtlcigzKSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKG51bGwsIElubGluZVN5bnRheC5mb290bm90ZU51bWJlcignYScpKQogICAgICAgIGFzc2VydEVxdWFscyh0cnVlLCBJbmxpbmVTeW50YXguaXNNYXJrZXIob3BlbikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGZhbHNlLCBJbmxpbmVTeW50YXguaXNNYXJrZXIoJz0nKSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.ui.markdown
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class InlineSyntaxTest {
+    private val open = InlineSyntax.HIGHLIGHT_OPEN
+    private val close = InlineSyntax.HIGHLIGHT_CLOSE
+
+    private fun prepare(text: String) = InlineSyntax.prepare(text)
+
+    @Test
+    fun `double equals around words become highlight markers`() {
+        assertEquals("a ${open}two words$close b", prepare("a ==two words== b").markdown)
+    }
+
+    @Test
+    fun `comparisons and rules are left alone`() {
+        assertEquals("if a == b then", prepare("if a == b then").markdown)
+        assertEquals("Title\n=====", prepare("Title\n=====").markdown)
+        assertEquals("x==y==z", prepare("x==y==z").markdown)
+    }
+
+    @Test
+    fun `an unclosed highlight stays as typed`() {
+        assertEquals("see ==this", prepare("see ==this").markdown)
+    }
+
+    @Test
+    fun `code spans and fences are skipped`() {
+        assertEquals("`==a==` and ${open}b$close", prepare("`==a==` and ==b==").markdown)
+        assertEquals("```\n==a==\n```\n${open}b$close", prepare("```\n==a==\n```\n==b==").markdown)
+    }
+
+    @Test
+    fun `highlights may hold other markup`() {
+        assertEquals("${open}**bold** word$close", prepare("==**bold** word==").markdown)
+    }
+
+    @Test
+    fun `footnotes are numbered by first reference and their definitions leave the text`() {
+        val prepared = prepare("One[^b] and two[^a].\n\n[^a]: Second.\n[^b]: First,\n    continued.\n")
+
+        assertEquals("One${InlineSyntax.footnoteMarker(1)} and two${InlineSyntax.footnoteMarker(2)}.\n\n", prepared.markdown)
+        assertEquals(listOf(Footnote(1, "First,\ncontinued."), Footnote(2, "Second.")), prepared.footnotes)
+    }
+
+    @Test
+    fun `a reference without a definition stays literal`() {
+        val prepared = prepare("Lost[^x] note")
+
+        assertEquals("Lost[^x] note", prepared.markdown)
+        assertEquals(emptyList<Footnote>(), prepared.footnotes)
+    }
+
+    @Test
+    fun `a definition nobody references is still listed`() {
+        val prepared = prepare("Text\n\n[^n]: Orphan")
+
+        assertEquals(listOf(Footnote(1, "Orphan")), prepared.footnotes)
+    }
+
+    @Test
+    fun `marker characters are told apart`() {
+        assertEquals(3, InlineSyntax.footnoteNumber(InlineSyntax.footnoteMarker(3)))
+        assertEquals(null, InlineSyntax.footnoteNumber('a'))
+        assertEquals(true, InlineSyntax.isMarker(open))
+        assertEquals(false, InlineSyntax.isMarker('='))
+    }
+}

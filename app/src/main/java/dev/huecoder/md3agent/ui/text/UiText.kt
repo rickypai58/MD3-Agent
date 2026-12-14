@@ -1,1 +1,30 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkudGV4dAoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucmVzLlJlc291cmNlcwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5QbHVyYWxzUmVzCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLlN0cmluZ1JlcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxSZXNvdXJjZXMKCnNlYWxlZCBpbnRlcmZhY2UgVWlUZXh0IHsKICAgIGRhdGEgY2xhc3MgUmVzb3VyY2UoQFN0cmluZ1JlcyB2YWwgaWQ6IEludCwgdmFsIGFyZ3M6IExpc3Q8QW55PiA9IGVtcHR5TGlzdCgpKSA6IFVpVGV4dAoKICAgIGRhdGEgY2xhc3MgUGx1cmFsKEBQbHVyYWxzUmVzIHZhbCBpZDogSW50LCB2YWwgY291bnQ6IEludCwgdmFsIGFyZ3M6IExpc3Q8QW55PiA9IGVtcHR5TGlzdCgpKSA6IFVpVGV4dAoKICAgIGRhdGEgY2xhc3MgUmF3KHZhbCB2YWx1ZTogU3RyaW5nKSA6IFVpVGV4dAp9CgpAQ29tcG9zYWJsZQpmdW4gVWlUZXh0LmFzU3RyaW5nKCk6IFN0cmluZyA9IHJlc29sdmUoTG9jYWxSZXNvdXJjZXMuY3VycmVudCkKCmZ1biBVaVRleHQucmVzb2x2ZShjb250ZXh0OiBDb250ZXh0KTogU3RyaW5nID0gcmVzb2x2ZShjb250ZXh0LnJlc291cmNlcykKCnByaXZhdGUgZnVuIFVpVGV4dC5yZXNvbHZlKHJlc291cmNlczogUmVzb3VyY2VzKTogU3RyaW5nID0gd2hlbiAodGhpcykgewogICAgaXMgVWlUZXh0LlJlc291cmNlIC0+IHJlc291cmNlcy5nZXRTdHJpbmcoaWQsICpyZXNvbHZlZEFyZ3MoYXJncywgcmVzb3VyY2VzKSkKICAgIGlzIFVpVGV4dC5QbHVyYWwgLT4gcmVzb3VyY2VzLmdldFF1YW50aXR5U3RyaW5nKGlkLCBjb3VudCwgKnJlc29sdmVkQXJncyhhcmdzLCByZXNvdXJjZXMpKQogICAgaXMgVWlUZXh0LlJhdyAtPiB2YWx1ZQp9Cgpwcml2YXRlIGZ1biByZXNvbHZlZEFyZ3MoYXJnczogTGlzdDxBbnk+LCByZXNvdXJjZXM6IFJlc291cmNlcyk6IEFycmF5PEFueT4gPQogICAgYXJncy5tYXAgeyBpZiAoaXQgaXMgVWlUZXh0KSBpdC5yZXNvbHZlKHJlc291cmNlcykgZWxzZSBpdCB9LnRvVHlwZWRBcnJheSgpCg==
+package dev.huecoder.md3agent.ui.text
+
+import android.content.Context
+import android.content.res.Resources
+import androidx.annotation.PluralsRes
+import androidx.annotation.StringRes
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.platform.LocalResources
+
+sealed interface UiText {
+    data class Resource(@StringRes val id: Int, val args: List<Any> = emptyList()) : UiText
+
+    data class Plural(@PluralsRes val id: Int, val count: Int, val args: List<Any> = emptyList()) : UiText
+
+    data class Raw(val value: String) : UiText
+}
+
+@Composable
+fun UiText.asString(): String = resolve(LocalResources.current)
+
+fun UiText.resolve(context: Context): String = resolve(context.resources)
+
+private fun UiText.resolve(resources: Resources): String = when (this) {
+    is UiText.Resource -> resources.getString(id, *resolvedArgs(args, resources))
+    is UiText.Plural -> resources.getQuantityString(id, count, *resolvedArgs(args, resources))
+    is UiText.Raw -> value
+}
+
+private fun resolvedArgs(args: List<Any>, resources: Resources): Array<Any> =
+    args.map { if (it is UiText) it.resolve(resources) else it }.toTypedArray()

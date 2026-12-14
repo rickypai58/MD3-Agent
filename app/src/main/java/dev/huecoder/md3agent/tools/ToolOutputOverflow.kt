@@ -1,1 +1,48 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlRvb2xDYWxsCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCgpjbGFzcyBUb29sT3V0cHV0T3ZlcmZsb3coCiAgICBwcml2YXRlIHZhbCBkaXJlY3Rvcnk6IEZpbGUsCiAgICBwcml2YXRlIHZhbCBtYXhDaGFyczogSW50ID0gREVGQVVMVF9NQVhfQ0hBUlMsCiAgICBwcml2YXRlIHZhbCBrZXB0RmlsZXM6IEludCA9IERFRkFVTFRfS0VQVF9GSUxFUywKKSB7CiAgICBzdXNwZW5kIGZ1biBib3VuZChjYWxsOiBUb29sQ2FsbCwgb3V0Y29tZTogVG9vbE91dGNvbWUpOiBUb29sT3V0Y29tZSB7CiAgICAgICAgdmFsIGNvbnRlbnQgPSBvdXRjb21lLmNvbnRlbnQKICAgICAgICBpZiAoY29udGVudC5sZW5ndGggPD0gbWF4Q2hhcnMpIHJldHVybiBvdXRjb21lCiAgICAgICAgdmFsIHNhdmVkID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsgc2F2ZShjYWxsLCBjb250ZW50KSB9CiAgICAgICAgdmFsIGhlYWRDaGFycyA9IG1heENoYXJzICogSEVBRF9TSEFSRSAvIFNIQVJFX1RPVEFMCiAgICAgICAgdmFsIHRhaWxDaGFycyA9IG1heENoYXJzIC0gaGVhZENoYXJzCiAgICAgICAgdmFsIHdoZXJlID0gc2F2ZWQ/LmxldCB7ICJUaGUgZnVsbCBvdXRwdXQgKCR7Y29udGVudC5sZW5ndGh9IGNoYXJhY3RlcnMpIGlzIHNhdmVkIGluICR7aXQucGF0aH06IHJlYWQgdGhlIHBhcnRzIHlvdSBuZWVkIHdpdGggcmVhZF9maWxlIGFuZCBhbiBvZmZzZXQuIiB9CiAgICAgICAgICAgID86ICJUaGUgbWlkZGxlICR7Y29udGVudC5sZW5ndGggLSBtYXhDaGFyc30gY2hhcmFjdGVycyB3ZXJlIGRyb3BwZWQuIgogICAgICAgIHZhbCBib3VuZGVkID0gY29udGVudC50YWtlKGhlYWRDaGFycykgKyAiXG5cbuKApltvdXRwdXQgY3V0LCAkd2hlcmVd4oCmXG5cbiIgKyBjb250ZW50LnRha2VMYXN0KHRhaWxDaGFycykKICAgICAgICByZXR1cm4gb3V0Y29tZS5jb3B5KGNvbnRlbnQgPSBib3VuZGVkKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNhdmUoY2FsbDogVG9vbENhbGwsIGNvbnRlbnQ6IFN0cmluZyk6IEZpbGU/ID0gdHJ5IHsKICAgICAgICBkaXJlY3RvcnkubWtkaXJzKCkKICAgICAgICB2YWwgZmlsZSA9IEZpbGUoZGlyZWN0b3J5LCAiJHtjYWxsLm5hbWV9LSR7Y2FsbC5pZC5maWx0ZXIoQ2hhcjo6aXNMZXR0ZXJPckRpZ2l0KS50YWtlKElEX0NIQVJTKX0udHh0IikKICAgICAgICBmaWxlLndyaXRlVGV4dChjb250ZW50KQogICAgICAgIHBydW5lKCkKICAgICAgICBmaWxlCiAgICB9IGNhdGNoIChlOiBJT0V4Y2VwdGlvbikgewogICAgICAgIG51bGwKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwcnVuZSgpIHsKICAgICAgICBkaXJlY3RvcnkubGlzdEZpbGVzKCkub3JFbXB0eSgpLnNvcnRlZEJ5RGVzY2VuZGluZyB7IGl0Lmxhc3RNb2RpZmllZCgpIH0uZHJvcChrZXB0RmlsZXMpLmZvckVhY2ggeyBpdC5kZWxldGUoKSB9CiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIERJUkVDVE9SWSA9ICIudG9vbC1vdXRwdXQiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgREVGQVVMVF9NQVhfQ0hBUlMgPSAzMF8wMDAKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBERUZBVUxUX0tFUFRfRklMRVMgPSAyMAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEhFQURfU0hBUkUgPSA0CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgU0hBUkVfVE9UQUwgPSA1CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgSURfQ0hBUlMgPSAxNgogICAgfQp9Cg==
+package dev.huecoder.md3agent.tools
+
+import dev.huecoder.md3agent.llm.ToolCall
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import java.io.File
+import java.io.IOException
+
+class ToolOutputOverflow(
+    private val directory: File,
+    private val maxChars: Int = DEFAULT_MAX_CHARS,
+    private val keptFiles: Int = DEFAULT_KEPT_FILES,
+) {
+    suspend fun bound(call: ToolCall, outcome: ToolOutcome): ToolOutcome {
+        val content = outcome.content
+        if (content.length <= maxChars) return outcome
+        val saved = withContext(Dispatchers.IO) { save(call, content) }
+        val headChars = maxChars * HEAD_SHARE / SHARE_TOTAL
+        val tailChars = maxChars - headChars
+        val where = saved?.let { "The full output (${content.length} characters) is saved in ${it.path}: read the parts you need with read_file and an offset." }
+            ?: "The middle ${content.length - maxChars} characters were dropped."
+        val bounded = content.take(headChars) + "\n\n…[output cut, $where]…\n\n" + content.takeLast(tailChars)
+        return outcome.copy(content = bounded)
+    }
+
+    private fun save(call: ToolCall, content: String): File? = try {
+        directory.mkdirs()
+        val file = File(directory, "${call.name}-${call.id.filter(Char::isLetterOrDigit).take(ID_CHARS)}.txt")
+        file.writeText(content)
+        prune()
+        file
+    } catch (e: IOException) {
+        null
+    }
+
+    private fun prune() {
+        directory.listFiles().orEmpty().sortedByDescending { it.lastModified() }.drop(keptFiles).forEach { it.delete() }
+    }
+
+    companion object {
+        const val DIRECTORY = ".tool-output"
+        private const val DEFAULT_MAX_CHARS = 30_000
+        private const val DEFAULT_KEPT_FILES = 20
+        private const val HEAD_SHARE = 4
+        private const val SHARE_TOTAL = 5
+        private const val ID_CHARS = 16
+    }
+}

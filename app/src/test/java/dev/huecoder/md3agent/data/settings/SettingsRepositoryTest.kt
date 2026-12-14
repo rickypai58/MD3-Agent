@@ -1,1 +1,233 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5jb3JlLkRhdGFTdG9yZQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuUHJlZmVyZW5jZURhdGFTdG9yZUZhY3RvcnkKaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5wcmVmZXJlbmNlcy5jb3JlLlByZWZlcmVuY2VzCmltcG9ydCBhbmRyb2lkeC5kYXRhc3RvcmUucHJlZmVyZW5jZXMuY29yZS5lZGl0CmltcG9ydCBhbmRyb2lkeC5kYXRhc3RvcmUucHJlZmVyZW5jZXMuY29yZS5zdHJpbmdQcmVmZXJlbmNlc0tleQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5tb2RlbHMuUmVhc29uaW5nRWZmb3J0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5maXJzdAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnRlc3QuVGVzdFNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMudGVzdC5ydW5DdXJyZW50CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMudGVzdC5ydW5UZXN0CmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5SdWxlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgb3JnLmp1bml0LnJ1bGVzLlRlbXBvcmFyeUZvbGRlcgppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLnNlY3VyaXR5LkdlbmVyYWxTZWN1cml0eUV4Y2VwdGlvbgoKY2xhc3MgU2V0dGluZ3NSZXBvc2l0b3J5VGVzdCB7CiAgICBAZ2V0OlJ1bGUKICAgIHZhbCB0ZW1wID0gVGVtcG9yYXJ5Rm9sZGVyKCkKCiAgICBwcml2YXRlIGNsYXNzIENvdW50aW5nQ2lwaGVyIDogVGV4dENpcGhlciB7CiAgICAgICAgdmFyIGRlY3J5cHRpb25zID0gMAogICAgICAgIHZhciBicm9rZW4gPSBmYWxzZQoKICAgICAgICBvdmVycmlkZSBmdW4gZW5jcnlwdChwbGFpblRleHQ6IFN0cmluZykgPSBQUkVGSVggKyBwbGFpblRleHQKCiAgICAgICAgb3ZlcnJpZGUgZnVuIGRlY3J5cHQoZW5jb2RlZDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICAgICAgZGVjcnlwdGlvbnMrKwogICAgICAgICAgICBpZiAoYnJva2VuKSB0aHJvdyBHZW5lcmFsU2VjdXJpdHlFeGNlcHRpb24oImtleXN0b3JlIHVuYXZhaWxhYmxlIikKICAgICAgICAgICAgcmV0dXJuIGVuY29kZWQucmVtb3ZlUHJlZml4KFBSRUZJWCkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgICAgIGNvbnN0IHZhbCBQUkVGSVggPSAic2VhbGVkOiIKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2YWwgY2lwaGVyID0gQ291bnRpbmdDaXBoZXIoKQoKICAgIHByaXZhdGUgZnVuIFRlc3RTY29wZS5zdG9yZSgpID0gUHJlZmVyZW5jZURhdGFTdG9yZUZhY3RvcnkuY3JlYXRlKHNjb3BlID0gYmFja2dyb3VuZFNjb3BlKSB7CiAgICAgICAgRmlsZSh0ZW1wLnJvb3QsICJzZXR0aW5ncy5wcmVmZXJlbmNlc19wYiIpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gVGVzdFNjb3BlLnJlcG9zaXRvcnkoc3RvcmU6IERhdGFTdG9yZTxQcmVmZXJlbmNlcz4gPSBzdG9yZSgpKSA9IFNldHRpbmdzUmVwb3NpdG9yeShzdG9yZSwgY2lwaGVyLCBiYWNrZ3JvdW5kU2NvcGUpCgogICAgcHJpdmF0ZSB2YWwgcHJvdmlkZXIgPSBQcm92aWRlclByb2ZpbGUoaWQgPSAicDEiLCBuYW1lID0gIkxvY2FsIiwgYmFzZVVybCA9ICJodHRwOi8vbG9jYWxob3N0IiwgYXBpS2V5ID0gInNlY3JldCIpCgogICAgQFRlc3QKICAgIGZ1biBgbWFueSBzdWJzY3JpYmVycyBjb3N0IG9uZSBkZWNyeXB0aW9uIHBlciBzdG9yZWQgYmxvYmAoKSA9IHJ1blRlc3QgewogICAgICAgIHZhbCByZXBvc2l0b3J5ID0gcmVwb3NpdG9yeSgpCiAgICAgICAgcmVwb3NpdG9yeS51cHNlcnRQcm92aWRlcihwcm92aWRlcikKICAgICAgICByZXBvc2l0b3J5LnVwZGF0ZVRvb2xzIHsgaXQuY29weShwaG9uZVVzZSA9IGl0LnBob25lVXNlLmNvcHkoZGltU2NyZWVuID0gdHJ1ZSkpIH0KICAgICAgICByZXBvc2l0b3J5LnVwZGF0ZVZvaWNlIHsgaXQuY29weShsYW5ndWFnZSA9ICJydSIpIH0KICAgICAgICBydW5DdXJyZW50KCkKICAgICAgICBjaXBoZXIuZGVjcnlwdGlvbnMgPSAwCgogICAgICAgIHZhbCBzdWJzY3JpYmVycyA9IExpc3QoU1VCU0NSSUJFUlMpIHsgYmFja2dyb3VuZFNjb3BlLmxhdW5jaCB7IHJlcG9zaXRvcnkuc2V0dGluZ3MuZmlyc3QoKSB9IH0KICAgICAgICBydW5DdXJyZW50KCkKICAgICAgICBzdWJzY3JpYmVycy5mb3JFYWNoIHsgaXQuam9pbigpIH0KCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIGNpcGhlci5kZWNyeXB0aW9ucykKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKHByb3ZpZGVyKSwgcmVwb3NpdG9yeS5zZXR0aW5ncy5maXJzdCgpLnByb3ZpZGVycykKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBjaGFuZ2luZyBjaGF0IHNldHRpbmdzIGRlY3J5cHRzIG5vdGhpbmdgKCkgPSBydW5UZXN0IHsKICAgICAgICB2YWwgcmVwb3NpdG9yeSA9IHJlcG9zaXRvcnkoKQogICAgICAgIHJlcG9zaXRvcnkudXBzZXJ0UHJvdmlkZXIocHJvdmlkZXIpCiAgICAgICAgcmVwb3NpdG9yeS51cGRhdGVUb29scyB7IGl0LmNvcHkocGhvbmVVc2UgPSBpdC5waG9uZVVzZS5jb3B5KGRpbVNjcmVlbiA9IHRydWUpKSB9CiAgICAgICAgcnVuQ3VycmVudCgpCiAgICAgICAgY2lwaGVyLmRlY3J5cHRpb25zID0gMAoKICAgICAgICByZXBvc2l0b3J5LnVwZGF0ZUNoYXQgeyBpdC5jb3B5KHNob3dUb2tlblVzYWdlID0gdHJ1ZSkgfQogICAgICAgIHJ1bkN1cnJlbnQoKQoKICAgICAgICBhc3NlcnRFcXVhbHMoMCwgY2lwaGVyLmRlY3J5cHRpb25zKQogICAgICAgIGFzc2VydFRydWUocmVwb3NpdG9yeS5zZXR0aW5ncy5maXJzdCgpLmNoYXQuc2hvd1Rva2VuVXNhZ2UpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgY2hhbmdpbmcgdG9vbHMgZGVjcnlwdHMgb25seSB0aGUgdG9vbHMgYmxvYiBvbmNlYCgpID0gcnVuVGVzdCB7CiAgICAgICAgdmFsIHJlcG9zaXRvcnkgPSByZXBvc2l0b3J5KCkKICAgICAgICByZXBvc2l0b3J5LnVwc2VydFByb3ZpZGVyKHByb3ZpZGVyKQogICAgICAgIHJlcG9zaXRvcnkudXBkYXRlVG9vbHMgeyBpdC5jb3B5KHBob25lVXNlID0gaXQucGhvbmVVc2UuY29weShkaW1TY3JlZW4gPSBmYWxzZSkpIH0KICAgICAgICBydW5DdXJyZW50KCkKICAgICAgICBjaXBoZXIuZGVjcnlwdGlvbnMgPSAwCgogICAgICAgIHJlcG9zaXRvcnkudXBkYXRlVG9vbHMgeyBpdC5jb3B5KHBob25lVXNlID0gaXQucGhvbmVVc2UuY29weShkaW1TY3JlZW4gPSB0cnVlKSkgfQogICAgICAgIHJ1bkN1cnJlbnQoKQogICAgICAgIHJlcGVhdChTVUJTQ1JJQkVSUykgeyByZXBvc2l0b3J5LnNldHRpbmdzLmZpcnN0KCkgfQoKICAgICAgICBhc3NlcnRUcnVlKCJkZWNyeXB0ZWQgJHtjaXBoZXIuZGVjcnlwdGlvbnN9IHRpbWVzIiwgY2lwaGVyLmRlY3J5cHRpb25zIDw9IDEpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgY3VycmVudCByZWFkcyB0aGUgdmFsdWUgdGhhdCB3YXMganVzdCB3cml0dGVuYCgpID0gcnVuVGVzdCB7CiAgICAgICAgdmFsIHJlcG9zaXRvcnkgPSByZXBvc2l0b3J5KCkKCiAgICAgICAgcmVwb3NpdG9yeS51cGRhdGVUb29scyB7IGl0LmNvcHkocGhvbmVVc2UgPSBpdC5waG9uZVVzZS5jb3B5KGtlZXBBd2FrZSA9IGZhbHNlKSkgfQoKICAgICAgICBhc3NlcnRGYWxzZShyZXBvc2l0b3J5LmN1cnJlbnQoKS50b29scy5waG9uZVVzZS5rZWVwQXdha2UpCiAgICAgICAgcmVwb3NpdG9yeS51cGRhdGVUb29scyB7IGl0LmNvcHkocGhvbmVVc2UgPSBpdC5waG9uZVVzZS5jb3B5KGtlZXBBd2FrZSA9IHRydWUpKSB9CiAgICAgICAgYXNzZXJ0VHJ1ZShyZXBvc2l0b3J5LmN1cnJlbnQoKS50b29scy5waG9uZVVzZS5rZWVwQXdha2UpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBmYWlsZWQgZGVjcnlwdGlvbiBpcyByZXRyaWVkIGluc3RlYWQgb2YgcmVtZW1iZXJlZGAoKSA9IHJ1blRlc3QgewogICAgICAgIHZhbCBzdG9yZSA9IHN0b3JlKCkKICAgICAgICB2YWwgd3JpdGVyID0gcmVwb3NpdG9yeShzdG9yZSkKICAgICAgICB3cml0ZXIudXBzZXJ0UHJvdmlkZXIocHJvdmlkZXIpCiAgICAgICAgcnVuQ3VycmVudCgpCgogICAgICAgIGNpcGhlci5icm9rZW4gPSB0cnVlCiAgICAgICAgdmFsIHJlYWRlciA9IHJlcG9zaXRvcnkoc3RvcmUpCiAgICAgICAgYXNzZXJ0VHJ1ZShyZWFkZXIuY3VycmVudCgpLnByb3ZpZGVycy5pc0VtcHR5KCkpCgogICAgICAgIGNpcGhlci5icm9rZW4gPSBmYWxzZQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YocHJvdmlkZXIpLCByZWFkZXIuY3VycmVudCgpLnByb3ZpZGVycykKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBtb3ZpbmcgdGhlIHBob25lIHBhbmVsIHRvdWNoZXMgbm8gZW5jcnlwdGVkIGJsb2JgKCkgPSBydW5UZXN0IHsKICAgICAgICB2YWwgcmVwb3NpdG9yeSA9IHJlcG9zaXRvcnkoKQogICAgICAgIHJlcG9zaXRvcnkudXBzZXJ0UHJvdmlkZXIocHJvdmlkZXIpCiAgICAgICAgcnVuQ3VycmVudCgpCiAgICAgICAgdmFsIGJlZm9yZSA9IHJlcG9zaXRvcnkuc2V0dGluZ3MuZmlyc3QoKQogICAgICAgIGNpcGhlci5kZWNyeXB0aW9ucyA9IDAKCiAgICAgICAgcmVwb3NpdG9yeS51cGRhdGVQaG9uZVBhbmVsIHsgaXQuY29weShjb2xsYXBzZWQgPSB0cnVlKS53aXRoU3BvdChsYW5kc2NhcGUgPSB0cnVlLCBQYW5lbFNwb3QoMTIsIDM0KSkgfQogICAgICAgIHJ1bkN1cnJlbnQoKQoKICAgICAgICB2YWwgcGFuZWwgPSByZXBvc2l0b3J5LnBob25lUGFuZWwuZmlyc3QoKQogICAgICAgIGFzc2VydFRydWUocGFuZWwuY29sbGFwc2VkKQogICAgICAgIGFzc2VydEVxdWFscyhQYW5lbFNwb3QoMTIsIDM0KSwgcGFuZWwuc3BvdChsYW5kc2NhcGUgPSB0cnVlKSkKICAgICAgICBhc3NlcnRFcXVhbHMobnVsbCwgcGFuZWwuc3BvdChsYW5kc2NhcGUgPSBmYWxzZSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIGNpcGhlci5kZWNyeXB0aW9ucykKICAgICAgICBhc3NlcnRFcXVhbHMoYmVmb3JlLCByZXBvc2l0b3J5LnNldHRpbmdzLmZpcnN0KCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBwcm92aWRlciBzYXZlZCB3aXRoIGEgbW9kZWwgbGlzdCBieSBhbiBvbGRlciBidWlsZCBzdGlsbCBsb2Fkc2AoKSA9IHJ1blRlc3QgewogICAgICAgIHZhbCBzdG9yZSA9IHN0b3JlKCkKICAgICAgICBzdG9yZS5lZGl0IHsgaXRbc3RyaW5nUHJlZmVyZW5jZXNLZXkoUFJPVklERVJTX0tFWSldID0gY2lwaGVyLmVuY3J5cHQoUFJPVklERVJTX1dJVEhfTU9ERUxfTElTVCkgfQoKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKHByb3ZpZGVyKSwgcmVwb3NpdG9yeShzdG9yZSkuY3VycmVudCgpLnByb3ZpZGVycykKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIHByb3ZpZGVyIGFsb25lIHNlbGVjdHMgbm8gbW9kZWxgKCkgPSBydW5UZXN0IHsKICAgICAgICB2YWwgcmVwb3NpdG9yeSA9IHJlcG9zaXRvcnkoKQogICAgICAgIHJlcG9zaXRvcnkudXBzZXJ0UHJvdmlkZXIocHJvdmlkZXIpCgogICAgICAgIGFzc2VydE51bGwocmVwb3NpdG9yeS5jdXJyZW50KCkuYWN0aXZlU2VsZWN0aW9uKQoKICAgICAgICByZXBvc2l0b3J5LnNldEFjdGl2ZVNlbGVjdGlvbihNb2RlbFNlbGVjdGlvbigicDEiLCAibSIpKQogICAgICAgIGFzc2VydEVxdWFscyhNb2RlbFNlbGVjdGlvbigicDEiLCAibSIpLCByZXBvc2l0b3J5LmN1cnJlbnQoKS5hY3RpdmVTZWxlY3Rpb24pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZGVsZXRpbmcgdGhlIGFjdGl2ZSBwcm92aWRlciBsZWF2ZXMgbm8gc2VsZWN0aW9uYCgpID0gcnVuVGVzdCB7CiAgICAgICAgdmFsIHJlcG9zaXRvcnkgPSByZXBvc2l0b3J5KCkKICAgICAgICByZXBvc2l0b3J5LnVwc2VydFByb3ZpZGVyKHByb3ZpZGVyKQogICAgICAgIHJlcG9zaXRvcnkudXBzZXJ0UHJvdmlkZXIocHJvdmlkZXIuY29weShpZCA9ICJwMiIsIG5hbWUgPSAiT3RoZXIiKSkKICAgICAgICByZXBvc2l0b3J5LnNldEFjdGl2ZVNlbGVjdGlvbihNb2RlbFNlbGVjdGlvbigicDEiLCAibSIpKQoKICAgICAgICByZXBvc2l0b3J5LmRlbGV0ZVByb3ZpZGVyKCJwMSIpCgogICAgICAgIGFzc2VydE51bGwocmVwb3NpdG9yeS5jdXJyZW50KCkuYWN0aXZlU2VsZWN0aW9uKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoInAyIiksIHJlcG9zaXRvcnkuY3VycmVudCgpLnByb3ZpZGVycy5tYXAgeyBpdC5pZCB9KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRoZSBsYXN0IG1vZGVsIHBpY2tlZCBpbiBlYWNoIHByb3ZpZGVyIGlzIHJlbWVtYmVyZWRgKCkgPSBydW5UZXN0IHsKICAgICAgICB2YWwgcmVwb3NpdG9yeSA9IHJlcG9zaXRvcnkoKQogICAgICAgIHJlcG9zaXRvcnkudXBzZXJ0UHJvdmlkZXIocHJvdmlkZXIpCiAgICAgICAgcmVwb3NpdG9yeS51cHNlcnRQcm92aWRlcihwcm92aWRlci5jb3B5KGlkID0gInAyIiwgbmFtZSA9ICJDbG91ZCIpKQoKICAgICAgICByZXBvc2l0b3J5LnNldEFjdGl2ZVNlbGVjdGlvbihNb2RlbFNlbGVjdGlvbigicDEiLCAic21hbGwiLCBSZWFzb25pbmdFZmZvcnQuTE9XKSkKICAgICAgICByZXBvc2l0b3J5LnNldEFjdGl2ZVNlbGVjdGlvbihNb2RlbFNlbGVjdGlvbigicDIiLCAiYmlnIikpCiAgICAgICAgcmVwb3NpdG9yeS5zZXRBY3RpdmVTZWxlY3Rpb24oTW9kZWxTZWxlY3Rpb24oInAxIiwgIm1lZGl1bSIpKQoKICAgICAgICB2YWwgc2V0dGluZ3MgPSByZXBvc2l0b3J5LmN1cnJlbnQoKQogICAgICAgIGFzc2VydEVxdWFscyhNb2RlbFNlbGVjdGlvbigicDEiLCAibWVkaXVtIiksIHNldHRpbmdzLmFjdGl2ZVNlbGVjdGlvbikKICAgICAgICBhc3NlcnRFcXVhbHMoTW9kZWxTZWxlY3Rpb24oInAxIiwgIm1lZGl1bSIpLCBzZXR0aW5ncy5yZW1lbWJlcmVkSW4oInAxIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKE1vZGVsU2VsZWN0aW9uKCJwMiIsICJiaWciKSwgc2V0dGluZ3MucmVtZW1iZXJlZEluKCJwMiIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGRlbGV0aW5nIHRoZSBhY3RpdmUgcHJvdmlkZXIgZmFsbHMgYmFjayB0byB0aGUgcmVtZW1iZXJlZCBtb2RlbCBvZiBhbm90aGVyIG9uZWAoKSA9IHJ1blRlc3QgewogICAgICAgIHZhbCByZXBvc2l0b3J5ID0gcmVwb3NpdG9yeSgpCiAgICAgICAgcmVwb3NpdG9yeS51cHNlcnRQcm92aWRlcihwcm92aWRlcikKICAgICAgICByZXBvc2l0b3J5LnVwc2VydFByb3ZpZGVyKHByb3ZpZGVyLmNvcHkoaWQgPSAicDIiLCBuYW1lID0gIkNsb3VkIikpCiAgICAgICAgcmVwb3NpdG9yeS5zZXRBY3RpdmVTZWxlY3Rpb24oTW9kZWxTZWxlY3Rpb24oInAyIiwgImJpZyIsIFJlYXNvbmluZ0VmZm9ydC5ISUdIKSkKICAgICAgICByZXBvc2l0b3J5LnNldEFjdGl2ZVNlbGVjdGlvbihNb2RlbFNlbGVjdGlvbigicDEiLCAic21hbGwiKSkKCiAgICAgICAgcmVwb3NpdG9yeS5kZWxldGVQcm92aWRlcigicDEiKQoKICAgICAgICB2YWwgc2V0dGluZ3MgPSByZXBvc2l0b3J5LmN1cnJlbnQoKQogICAgICAgIGFzc2VydEVxdWFscyhNb2RlbFNlbGVjdGlvbigicDIiLCAiYmlnIiwgUmVhc29uaW5nRWZmb3J0LkhJR0gpLCBzZXR0aW5ncy5hY3RpdmVTZWxlY3Rpb24pCiAgICAgICAgYXNzZXJ0TnVsbChzZXR0aW5ncy5yZW1lbWJlcmVkSW4oInAxIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBzZWxlY3Rpb24gc2F2ZWQgYmVmb3JlIHRoZSBtZW1vcnkgZXhpc3RlZCBpcyBrZXB0IHdoZW4gdGhlIG5leHQgb25lIGlzIG1hZGVgKCkgPSBydW5UZXN0IHsKICAgICAgICB2YWwgc3RvcmUgPSBzdG9yZSgpCiAgICAgICAgc3RvcmUuZWRpdCB7CiAgICAgICAgICAgIGl0W3N0cmluZ1ByZWZlcmVuY2VzS2V5KCJhY3RpdmVfcHJvdmlkZXIiKV0gPSAicDEiCiAgICAgICAgICAgIGl0W3N0cmluZ1ByZWZlcmVuY2VzS2V5KCJhY3RpdmVfbW9kZWwiKV0gPSAib2xkIgogICAgICAgIH0KICAgICAgICB2YWwgcmVwb3NpdG9yeSA9IHJlcG9zaXRvcnkoc3RvcmUpCiAgICAgICAgcmVwb3NpdG9yeS51cHNlcnRQcm92aWRlcihwcm92aWRlcikKICAgICAgICByZXBvc2l0b3J5LnVwc2VydFByb3ZpZGVyKHByb3ZpZGVyLmNvcHkoaWQgPSAicDIiLCBuYW1lID0gIkNsb3VkIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKE1vZGVsU2VsZWN0aW9uKCJwMSIsICJvbGQiKSwgcmVwb3NpdG9yeS5jdXJyZW50KCkuYWN0aXZlU2VsZWN0aW9uKQoKICAgICAgICByZXBvc2l0b3J5LnNldEFjdGl2ZVNlbGVjdGlvbihNb2RlbFNlbGVjdGlvbigicDIiLCAiYmlnIikpCgogICAgICAgIGFzc2VydEVxdWFscyhNb2RlbFNlbGVjdGlvbigicDEiLCAib2xkIiksIHJlcG9zaXRvcnkuY3VycmVudCgpLnJlbWVtYmVyZWRJbigicDEiKSkKICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBTVUJTQ1JJQkVSUyA9IDIwCiAgICAgICAgY29uc3QgdmFsIFBST1ZJREVSU19LRVkgPSAicHJvdmlkZXJzX2VuY3J5cHRlZCIKICAgICAgICBjb25zdCB2YWwgUFJPVklERVJTX1dJVEhfTU9ERUxfTElTVCA9CiAgICAgICAgICAgICIiIlt7ImlkIjoicDEiLCJuYW1lIjoiTG9jYWwiLCJiYXNlVXJsIjoiaHR0cDovL2xvY2FsaG9zdCIsImFwaUtleSI6InNlY3JldCIsIm1vZGVscyI6WyJtIiwibiJdLCJkZWZhdWx0TW9kZWwiOiJtIn1dIiIiCiAgICB9Cn0K
+package dev.huecoder.md3agent.data.settings
+
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.PreferenceDataStoreFactory
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.stringPreferencesKey
+import dev.huecoder.md3agent.llm.models.ReasoningEffort
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.test.TestScope
+import kotlinx.coroutines.test.runCurrent
+import kotlinx.coroutines.test.runTest
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+import java.io.File
+import java.security.GeneralSecurityException
+
+class SettingsRepositoryTest {
+    @get:Rule
+    val temp = TemporaryFolder()
+
+    private class CountingCipher : TextCipher {
+        var decryptions = 0
+        var broken = false
+
+        override fun encrypt(plainText: String) = PREFIX + plainText
+
+        override fun decrypt(encoded: String): String {
+            decryptions++
+            if (broken) throw GeneralSecurityException("keystore unavailable")
+            return encoded.removePrefix(PREFIX)
+        }
+
+        private companion object {
+            const val PREFIX = "sealed:"
+        }
+    }
+
+    private val cipher = CountingCipher()
+
+    private fun TestScope.store() = PreferenceDataStoreFactory.create(scope = backgroundScope) {
+        File(temp.root, "settings.preferences_pb")
+    }
+
+    private fun TestScope.repository(store: DataStore<Preferences> = store()) = SettingsRepository(store, cipher, backgroundScope)
+
+    private val provider = ProviderProfile(id = "p1", name = "Local", baseUrl = "http://localhost", apiKey = "secret")
+
+    @Test
+    fun `many subscribers cost one decryption per stored blob`() = runTest {
+        val repository = repository()
+        repository.upsertProvider(provider)
+        repository.updateTools { it.copy(phoneUse = it.phoneUse.copy(dimScreen = true)) }
+        repository.updateVoice { it.copy(language = "ru") }
+        runCurrent()
+        cipher.decryptions = 0
+
+        val subscribers = List(SUBSCRIBERS) { backgroundScope.launch { repository.settings.first() } }
+        runCurrent()
+        subscribers.forEach { it.join() }
+
+        assertEquals(0, cipher.decryptions)
+        assertEquals(listOf(provider), repository.settings.first().providers)
+    }
+
+    @Test
+    fun `changing chat settings decrypts nothing`() = runTest {
+        val repository = repository()
+        repository.upsertProvider(provider)
+        repository.updateTools { it.copy(phoneUse = it.phoneUse.copy(dimScreen = true)) }
+        runCurrent()
+        cipher.decryptions = 0
+
+        repository.updateChat { it.copy(showTokenUsage = true) }
+        runCurrent()
+
+        assertEquals(0, cipher.decryptions)
+        assertTrue(repository.settings.first().chat.showTokenUsage)
+    }
+
+    @Test
+    fun `changing tools decrypts only the tools blob once`() = runTest {
+        val repository = repository()
+        repository.upsertProvider(provider)
+        repository.updateTools { it.copy(phoneUse = it.phoneUse.copy(dimScreen = false)) }
+        runCurrent()
+        cipher.decryptions = 0
+
+        repository.updateTools { it.copy(phoneUse = it.phoneUse.copy(dimScreen = true)) }
+        runCurrent()
+        repeat(SUBSCRIBERS) { repository.settings.first() }
+
+        assertTrue("decrypted ${cipher.decryptions} times", cipher.decryptions <= 1)
+    }
+
+    @Test
+    fun `current reads the value that was just written`() = runTest {
+        val repository = repository()
+
+        repository.updateTools { it.copy(phoneUse = it.phoneUse.copy(keepAwake = false)) }
+
+        assertFalse(repository.current().tools.phoneUse.keepAwake)
+        repository.updateTools { it.copy(phoneUse = it.phoneUse.copy(keepAwake = true)) }
+        assertTrue(repository.current().tools.phoneUse.keepAwake)
+    }
+
+    @Test
+    fun `a failed decryption is retried instead of remembered`() = runTest {
+        val store = store()
+        val writer = repository(store)
+        writer.upsertProvider(provider)
+        runCurrent()
+
+        cipher.broken = true
+        val reader = repository(store)
+        assertTrue(reader.current().providers.isEmpty())
+
+        cipher.broken = false
+        assertEquals(listOf(provider), reader.current().providers)
+    }
+
+    @Test
+    fun `moving the phone panel touches no encrypted blob`() = runTest {
+        val repository = repository()
+        repository.upsertProvider(provider)
+        runCurrent()
+        val before = repository.settings.first()
+        cipher.decryptions = 0
+
+        repository.updatePhonePanel { it.copy(collapsed = true).withSpot(landscape = true, PanelSpot(12, 34)) }
+        runCurrent()
+
+        val panel = repository.phonePanel.first()
+        assertTrue(panel.collapsed)
+        assertEquals(PanelSpot(12, 34), panel.spot(landscape = true))
+        assertEquals(null, panel.spot(landscape = false))
+        assertEquals(0, cipher.decryptions)
+        assertEquals(before, repository.settings.first())
+    }
+
+    @Test
+    fun `a provider saved with a model list by an older build still loads`() = runTest {
+        val store = store()
+        store.edit { it[stringPreferencesKey(PROVIDERS_KEY)] = cipher.encrypt(PROVIDERS_WITH_MODEL_LIST) }
+
+        assertEquals(listOf(provider), repository(store).current().providers)
+    }
+
+    @Test
+    fun `a provider alone selects no model`() = runTest {
+        val repository = repository()
+        repository.upsertProvider(provider)
+
+        assertNull(repository.current().activeSelection)
+
+        repository.setActiveSelection(ModelSelection("p1", "m"))
+        assertEquals(ModelSelection("p1", "m"), repository.current().activeSelection)
+    }
+
+    @Test
+    fun `deleting the active provider leaves no selection`() = runTest {
+        val repository = repository()
+        repository.upsertProvider(provider)
+        repository.upsertProvider(provider.copy(id = "p2", name = "Other"))
+        repository.setActiveSelection(ModelSelection("p1", "m"))
+
+        repository.deleteProvider("p1")
+
+        assertNull(repository.current().activeSelection)
+        assertEquals(listOf("p2"), repository.current().providers.map { it.id })
+    }
+
+    @Test
+    fun `the last model picked in each provider is remembered`() = runTest {
+        val repository = repository()
+        repository.upsertProvider(provider)
+        repository.upsertProvider(provider.copy(id = "p2", name = "Cloud"))
+
+        repository.setActiveSelection(ModelSelection("p1", "small", ReasoningEffort.LOW))
+        repository.setActiveSelection(ModelSelection("p2", "big"))
+        repository.setActiveSelection(ModelSelection("p1", "medium"))
+
+        val settings = repository.current()
+        assertEquals(ModelSelection("p1", "medium"), settings.activeSelection)
+        assertEquals(ModelSelection("p1", "medium"), settings.rememberedIn("p1"))
+        assertEquals(ModelSelection("p2", "big"), settings.rememberedIn("p2"))
+    }
+
+    @Test
+    fun `deleting the active provider falls back to the remembered model of another one`() = runTest {
+        val repository = repository()
+        repository.upsertProvider(provider)
+        repository.upsertProvider(provider.copy(id = "p2", name = "Cloud"))
+        repository.setActiveSelection(ModelSelection("p2", "big", ReasoningEffort.HIGH))
+        repository.setActiveSelection(ModelSelection("p1", "small"))
+
+        repository.deleteProvider("p1")
+
+        val settings = repository.current()
+        assertEquals(ModelSelection("p2", "big", ReasoningEffort.HIGH), settings.activeSelection)
+        assertNull(settings.rememberedIn("p1"))
+    }
+
+    @Test
+    fun `a selection saved before the memory existed is kept when the next one is made`() = runTest {
+        val store = store()
+        store.edit {
+            it[stringPreferencesKey("active_provider")] = "p1"
+            it[stringPreferencesKey("active_model")] = "old"
+        }
+        val repository = repository(store)
+        repository.upsertProvider(provider)
+        repository.upsertProvider(provider.copy(id = "p2", name = "Cloud"))
+        assertEquals(ModelSelection("p1", "old"), repository.current().activeSelection)
+
+        repository.setActiveSelection(ModelSelection("p2", "big"))
+
+        assertEquals(ModelSelection("p1", "old"), repository.current().rememberedIn("p1"))
+    }
+
+    private companion object {
+        const val SUBSCRIBERS = 20
+        const val PROVIDERS_KEY = "providers_encrypted"
+        const val PROVIDERS_WITH_MODEL_LIST =
+            """[{"id":"p1","name":"Local","baseUrl":"http://localhost","apiKey":"secret","models":["m","n"],"defaultModel":"m"}]"""
+    }
+}

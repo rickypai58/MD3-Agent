@@ -1,1 +1,127 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMud2ViCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuU2VhcmNoQmFja2VuZAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuU2VhcmNoU2V0dGluZ3MKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5uZXQuSHR0cENsaWVudFByb3ZpZGVyCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubmV0LmZldGNoVGV4dAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2xBcmd1bWVudEV4Y2VwdGlvbgppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLlNlcmlhbGl6YWJsZQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbgppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbkFycmF5CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uT2JqZWN0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5qc29uT2JqZWN0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5qc29uUHJpbWl0aXZlCmltcG9ydCBva2h0dHAzLkZvcm1Cb2R5CmltcG9ydCBva2h0dHAzLkh0dHBVcmwuQ29tcGFuaW9uLnRvSHR0cFVybAppbXBvcnQgb2todHRwMy5IdHRwVXJsLkNvbXBhbmlvbi50b0h0dHBVcmxPck51bGwKaW1wb3J0IG9raHR0cDMuUmVxdWVzdAppbXBvcnQgamF2YS5uZXQuVVJMRGVjb2RlcgppbXBvcnQgamF2YS51dGlsLkxvY2FsZQoKQFNlcmlhbGl6YWJsZQpkYXRhIGNsYXNzIFNlYXJjaEhpdCh2YWwgdGl0bGU6IFN0cmluZywgdmFsIHVybDogU3RyaW5nLCB2YWwgc25pcHBldDogU3RyaW5nID0gIiIpCgpAU2VyaWFsaXphYmxlCmRhdGEgY2xhc3MgU2VhcmNoUmVzdWx0cyh2YWwgcXVlcnk6IFN0cmluZywgdmFsIHJlc3VsdHM6IExpc3Q8U2VhcmNoSGl0PikKCmNsYXNzIFdlYlNlYXJjaGVyKHByaXZhdGUgdmFsIGh0dHBDbGllbnRzOiBIdHRwQ2xpZW50UHJvdmlkZXIsIHByaXZhdGUgdmFsIGxvY2FsZTogKCkgLT4gTG9jYWxlID0gTG9jYWxlOjpnZXREZWZhdWx0KSB7CiAgICBwcml2YXRlIHZhbCBqc29uID0gSnNvbiB7IGlnbm9yZVVua25vd25LZXlzID0gdHJ1ZSB9CgogICAgc3VzcGVuZCBmdW4gc2VhcmNoKHF1ZXJ5OiBTdHJpbmcsIGNvdW50OiBJbnQsIHNldHRpbmdzOiBTZWFyY2hTZXR0aW5ncyk6IExpc3Q8U2VhcmNoSGl0PiB7CiAgICAgICAgdmFsIGhpdHMgPSB3aGVuIChzZXR0aW5ncy5iYWNrZW5kKSB7CiAgICAgICAgICAgIFNlYXJjaEJhY2tlbmQuSFRNTF9TQ1JBUEUgLT4gc2NyYXBlSHRtbChxdWVyeSkKICAgICAgICAgICAgU2VhcmNoQmFja2VuZC5TRUFSWE5HIC0+IHNlYXJ4bmcocXVlcnksIHNldHRpbmdzKQogICAgICAgICAgICBTZWFyY2hCYWNrZW5kLkJSQVZFX0FQSSAtPiBicmF2ZUFwaShxdWVyeSwgc2V0dGluZ3MpCiAgICAgICAgICAgIFNlYXJjaEJhY2tlbmQuQ1VTVE9NIC0+IGN1c3RvbUFwaShxdWVyeSwgY291bnQsIHNldHRpbmdzKQogICAgICAgIH0KICAgICAgICByZXR1cm4gaGl0cy5kaXN0aW5jdEJ5IHsgaXQudXJsIH0udGFrZShjb3VudCkKICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIHNjcmFwZUh0bWwocXVlcnk6IFN0cmluZyk6IExpc3Q8U2VhcmNoSGl0PiB7CiAgICAgICAgdmFsIHJlcXVlc3QgPSBSZXF1ZXN0LkJ1aWxkZXIoKQogICAgICAgICAgICAudXJsKEhUTUxfU0VBUkNIX1VSTCkKICAgICAgICAgICAgLmhlYWRlcigiVXNlci1BZ2VudCIsIEJST1dTRVJfVVNFUl9BR0VOVCkKICAgICAgICAgICAgLnBvc3QoRm9ybUJvZHkuQnVpbGRlcigpLmFkZCgicSIsIHF1ZXJ5KS5hcHBseSB7IFNlYXJjaExhbmd1YWdlLmR1Y2tEdWNrR29SZWdpb24obG9jYWxlKCkpPy5sZXQgeyBhZGQoImtsIiwgaXQpIH0gfS5idWlsZCgpKQogICAgICAgICAgICAuYnVpbGQoKQogICAgICAgIHZhbCBodG1sID0gaHR0cENsaWVudHMuY3VycmVudCgpLmZldGNoVGV4dChyZXF1ZXN0KQogICAgICAgIHZhbCBoaXRzID0gRHVja0R1Y2tHb0h0bWwucGFyc2UoaHRtbCkKICAgICAgICBpZiAoaGl0cy5pc0VtcHR5KCkgJiYgaHRtbC5jb250YWlucygiYW5vbWFseSIsIGlnbm9yZUNhc2UgPSB0cnVlKSkgewogICAgICAgICAgICB0aHJvdyBJbGxlZ2FsU3RhdGVFeGNlcHRpb24oIlRoZSBzZWFyY2ggZW5naW5lIGFza2VkIGZvciBhIGNhcHRjaGEuIFRyeSBhZ2FpbiBsYXRlciBvciBzd2l0Y2ggc2VhcmNoIHRvIFNlYXJYTkcgaW4gc2V0dGluZ3MiKQogICAgICAgIH0KICAgICAgICByZXR1cm4gaGl0cwogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gc2VhcnhuZyhxdWVyeTogU3RyaW5nLCBzZXR0aW5nczogU2VhcmNoU2V0dGluZ3MpOiBMaXN0PFNlYXJjaEhpdD4gewogICAgICAgIHZhbCBiYXNlID0gc2V0dGluZ3Muc2VhcnhuZ1VybC50cmltKCkudG9IdHRwVXJsT3JOdWxsKCkKICAgICAgICAgICAgPzogdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJTZWFyWE5HIGFkZHJlc3MgaXMgbm90IHNldCBpbiB0b29sIHNldHRpbmdzIikKICAgICAgICB2YWwgdXJsID0gYmFzZS5uZXdCdWlsZGVyKCkuYWRkUGF0aFNlZ21lbnQoInNlYXJjaCIpCiAgICAgICAgICAgIC5hZGRRdWVyeVBhcmFtZXRlcigicSIsIHF1ZXJ5KQogICAgICAgICAgICAuYWRkUXVlcnlQYXJhbWV0ZXIoImZvcm1hdCIsICJqc29uIikKICAgICAgICAgICAgLmFkZFF1ZXJ5UGFyYW1ldGVyKCJsYW5ndWFnZSIsIGxvY2FsZSgpLnRvTGFuZ3VhZ2VUYWcoKSkKICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICB2YWwgYm9keSA9IGh0dHBDbGllbnRzLmN1cnJlbnQoKS5mZXRjaFRleHQoUmVxdWVzdC5CdWlsZGVyKCkudXJsKHVybCkuYnVpbGQoKSkKICAgICAgICB2YWwgcmVzdWx0cyA9IGpzb24ucGFyc2VUb0pzb25FbGVtZW50KGJvZHkpLmpzb25PYmplY3RbInJlc3VsdHMiXSBhcz8gSnNvbkFycmF5ID86IHJldHVybiBlbXB0eUxpc3QoKQogICAgICAgIHJldHVybiByZXN1bHRzLm1hcE5vdE51bGwgeyAoaXQgYXM/IEpzb25PYmplY3QpPy50b0hpdCh0aXRsZUtleSA9ICJ0aXRsZSIsIHVybEtleSA9ICJ1cmwiLCBzbmlwcGV0S2V5ID0gImNvbnRlbnQiKSB9CiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBicmF2ZUFwaShxdWVyeTogU3RyaW5nLCBzZXR0aW5nczogU2VhcmNoU2V0dGluZ3MpOiBMaXN0PFNlYXJjaEhpdD4gewogICAgICAgIGlmIChzZXR0aW5ncy5hcGlLZXkuaXNCbGFuaygpKSB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oIlNlYXJjaCBBUEkga2V5IGlzIG5vdCBzZXQgaW4gdG9vbCBzZXR0aW5ncyIpCiAgICAgICAgdmFsIHVybCA9IEJSQVZFX1NFQVJDSF9VUkwudG9IdHRwVXJsKCkubmV3QnVpbGRlcigpCiAgICAgICAgICAgIC5hZGRRdWVyeVBhcmFtZXRlcigicSIsIHF1ZXJ5KQogICAgICAgICAgICAuYWRkUXVlcnlQYXJhbWV0ZXIoImNvdW50IiwgTUFYX0FQSV9SRVNVTFRTLnRvU3RyaW5nKCkpCiAgICAgICAgICAgIC5hcHBseSB7IFNlYXJjaExhbmd1YWdlLmJyYXZlTGFuZ3VhZ2UobG9jYWxlKCkpPy5sZXQgeyBhZGRRdWVyeVBhcmFtZXRlcigic2VhcmNoX2xhbmciLCBpdCkgfSB9CiAgICAgICAgICAgIC5idWlsZCgpCiAgICAgICAgdmFsIHJlcXVlc3QgPSBSZXF1ZXN0LkJ1aWxkZXIoKS51cmwodXJsKQogICAgICAgICAgICAuaGVhZGVyKCJBY2NlcHQiLCAiYXBwbGljYXRpb24vanNvbiIpCiAgICAgICAgICAgIC5oZWFkZXIoIlgtU3Vic2NyaXB0aW9uLVRva2VuIiwgc2V0dGluZ3MuYXBpS2V5LnRyaW0oKSkKICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICB2YWwgYm9keSA9IGh0dHBDbGllbnRzLmN1cnJlbnQoKS5mZXRjaFRleHQocmVxdWVzdCkKICAgICAgICB2YWwgd2ViID0ganNvbi5wYXJzZVRvSnNvbkVsZW1lbnQoYm9keSkuanNvbk9iamVjdFsid2ViIl0gYXM/IEpzb25PYmplY3QgPzogcmV0dXJuIGVtcHR5TGlzdCgpCiAgICAgICAgdmFsIHJlc3VsdHMgPSB3ZWJbInJlc3VsdHMiXSBhcz8gSnNvbkFycmF5ID86IHJldHVybiBlbXB0eUxpc3QoKQogICAgICAgIHJldHVybiByZXN1bHRzLm1hcE5vdE51bGwgeyAoaXQgYXM/IEpzb25PYmplY3QpPy50b0hpdCh0aXRsZUtleSA9ICJ0aXRsZSIsIHVybEtleSA9ICJ1cmwiLCBzbmlwcGV0S2V5ID0gImRlc2NyaXB0aW9uIikgfQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gY3VzdG9tQXBpKHF1ZXJ5OiBTdHJpbmcsIGNvdW50OiBJbnQsIHNldHRpbmdzOiBTZWFyY2hTZXR0aW5ncyk6IExpc3Q8U2VhcmNoSGl0PiB7CiAgICAgICAgdmFsIHJlcXVlc3QgPSBDdXN0b21TZWFyY2hBcGkucmVxdWVzdChzZXR0aW5ncy5jdXN0b20sIHF1ZXJ5LCBjb3VudCkKICAgICAgICB2YWwgYm9keSA9IGh0dHBDbGllbnRzLmN1cnJlbnQoKS5mZXRjaFRleHQocmVxdWVzdCkKICAgICAgICByZXR1cm4gQ3VzdG9tU2VhcmNoQXBpLmhpdHMoanNvbi5wYXJzZVRvSnNvbkVsZW1lbnQoYm9keSksIHNldHRpbmdzLmN1c3RvbSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBKc29uT2JqZWN0LnRvSGl0KHRpdGxlS2V5OiBTdHJpbmcsIHVybEtleTogU3RyaW5nLCBzbmlwcGV0S2V5OiBTdHJpbmcpOiBTZWFyY2hIaXQ/IHsKICAgICAgICB2YWwgdXJsID0gdGhpc1t1cmxLZXldPy5qc29uUHJpbWl0aXZlPy5jb250ZW50Py50YWtlSWYgeyBpdC5zdGFydHNXaXRoKCJodHRwIikgfSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCB0aXRsZSA9IHRoaXNbdGl0bGVLZXldPy5qc29uUHJpbWl0aXZlPy5jb250ZW50Py5sZXQoSHRtbFRleHQ6OmlubGluZSkub3JFbXB0eSgpLmlmRW1wdHkgeyB1cmwgfQogICAgICAgIHZhbCBzbmlwcGV0ID0gdGhpc1tzbmlwcGV0S2V5XT8uanNvblByaW1pdGl2ZT8uY29udGVudD8ubGV0KEh0bWxUZXh0OjppbmxpbmUpLm9yRW1wdHkoKQogICAgICAgIHJldHVybiBTZWFyY2hIaXQodGl0bGUsIHVybCwgc25pcHBldCkKICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBIVE1MX1NFQVJDSF9VUkwgPSAiaHR0cHM6Ly9odG1sLmR1Y2tkdWNrZ28uY29tL2h0bWwvIgogICAgICAgIGNvbnN0IHZhbCBCUkFWRV9TRUFSQ0hfVVJMID0gImh0dHBzOi8vYXBpLnNlYXJjaC5icmF2ZS5jb20vcmVzL3YxL3dlYi9zZWFyY2giCiAgICAgICAgY29uc3QgdmFsIE1BWF9BUElfUkVTVUxUUyA9IDEwCiAgICAgICAgY29uc3QgdmFsIEJST1dTRVJfVVNFUl9BR0VOVCA9ICJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTYpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDAuMCBNb2JpbGUgU2FmYXJpLzUzNy4zNiIKICAgIH0KfQoKb2JqZWN0IER1Y2tEdWNrR29IdG1sIHsKICAgIHByaXZhdGUgdmFsIHJlc3VsdEJsb2NrID0gUmVnZXgoImNsYXNzPVwiW15cIl0qXFxicmVzdWx0X19ib2R5XFxiW15cIl0qXCIiKQogICAgcHJpdmF0ZSB2YWwgdGl0bGVMaW5rID0gUmVnZXgoIjxhW14+XSpjbGFzcz1cIlteXCJdKlxcYnJlc3VsdF9fYVxcYlteXCJdKlwiW14+XSo+KFtcXHNcXFNdKj8pPC9hPiIpCiAgICBwcml2YXRlIHZhbCBocmVmID0gUmVnZXgoImhyZWY9XCIoW15cIl0rKVwiIikKICAgIHByaXZhdGUgdmFsIHNuaXBwZXQgPSBSZWdleCgiY2xhc3M9XCJbXlwiXSpcXGJyZXN1bHRfX3NuaXBwZXRcXGJbXlwiXSpcIltePl0qPihbXFxzXFxTXSo/KTwvKGF8ZGl2fHRkKT4iKQoKICAgIGZ1biBwYXJzZShodG1sOiBTdHJpbmcpOiBMaXN0PFNlYXJjaEhpdD4gPSBodG1sLnNwbGl0KHJlc3VsdEJsb2NrKS5kcm9wKDEpLm1hcE5vdE51bGwgeyBibG9jayAtPgogICAgICAgIHZhbCBsaW5rID0gdGl0bGVMaW5rLmZpbmQoYmxvY2spID86IHJldHVybkBtYXBOb3ROdWxsIG51bGwKICAgICAgICB2YWwgdGFyZ2V0ID0gaHJlZi5maW5kKGxpbmsudmFsdWUpPy5ncm91cFZhbHVlcz8uZ2V0KDEpPy5sZXQoSHRtbFRleHQ6OmRlY29kZUVudGl0aWVzKT8ubGV0KDo6dW53cmFwUmVkaXJlY3QpCiAgICAgICAgICAgID86IHJldHVybkBtYXBOb3ROdWxsIG51bGwKICAgICAgICBpZiAoIXRhcmdldC5zdGFydHNXaXRoKCJodHRwIikgfHwgdGFyZ2V0LmNvbnRhaW5zKCJkdWNrZHVja2dvLmNvbS95LmpzIikpIHJldHVybkBtYXBOb3ROdWxsIG51bGwKICAgICAgICBTZWFyY2hIaXQoCiAgICAgICAgICAgIHRpdGxlID0gSHRtbFRleHQuaW5saW5lKGxpbmsuZ3JvdXBWYWx1ZXNbMV0pLmlmRW1wdHkgeyB0YXJnZXQgfSwKICAgICAgICAgICAgdXJsID0gdGFyZ2V0LAogICAgICAgICAgICBzbmlwcGV0ID0gc25pcHBldC5maW5kKGJsb2NrKT8uZ3JvdXBWYWx1ZXM/LmdldCgxKT8ubGV0KEh0bWxUZXh0OjppbmxpbmUpLm9yRW1wdHkoKSwKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdW53cmFwUmVkaXJlY3QobGluazogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgZW5jb2RlZCA9IGxpbmsuc3Vic3RyaW5nQWZ0ZXIoInVkZGc9IiwgbWlzc2luZ0RlbGltaXRlclZhbHVlID0gIiIpLnN1YnN0cmluZ0JlZm9yZSgnJicpCiAgICAgICAgcmV0dXJuIGlmIChlbmNvZGVkLmlzRW1wdHkoKSkgbGluayBlbHNlIFVSTERlY29kZXIuZGVjb2RlKGVuY29kZWQsIENoYXJzZXRzLlVURl84Lm5hbWUoKSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.tools.web
+
+import dev.huecoder.md3agent.data.settings.SearchBackend
+import dev.huecoder.md3agent.data.settings.SearchSettings
+import dev.huecoder.md3agent.net.HttpClientProvider
+import dev.huecoder.md3agent.net.fetchText
+import dev.huecoder.md3agent.tools.ToolArgumentException
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
+import okhttp3.FormBody
+import okhttp3.HttpUrl.Companion.toHttpUrl
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+import okhttp3.Request
+import java.net.URLDecoder
+import java.util.Locale
+
+@Serializable
+data class SearchHit(val title: String, val url: String, val snippet: String = "")
+
+@Serializable
+data class SearchResults(val query: String, val results: List<SearchHit>)
+
+class WebSearcher(private val httpClients: HttpClientProvider, private val locale: () -> Locale = Locale::getDefault) {
+    private val json = Json { ignoreUnknownKeys = true }
+
+    suspend fun search(query: String, count: Int, settings: SearchSettings): List<SearchHit> {
+        val hits = when (settings.backend) {
+            SearchBackend.HTML_SCRAPE -> scrapeHtml(query)
+            SearchBackend.SEARXNG -> searxng(query, settings)
+            SearchBackend.BRAVE_API -> braveApi(query, settings)
+            SearchBackend.CUSTOM -> customApi(query, count, settings)
+        }
+        return hits.distinctBy { it.url }.take(count)
+    }
+
+    private suspend fun scrapeHtml(query: String): List<SearchHit> {
+        val request = Request.Builder()
+            .url(HTML_SEARCH_URL)
+            .header("User-Agent", BROWSER_USER_AGENT)
+            .post(FormBody.Builder().add("q", query).apply { SearchLanguage.duckDuckGoRegion(locale())?.let { add("kl", it) } }.build())
+            .build()
+        val html = httpClients.current().fetchText(request)
+        val hits = DuckDuckGoHtml.parse(html)
+        if (hits.isEmpty() && html.contains("anomaly", ignoreCase = true)) {
+            throw IllegalStateException("The search engine asked for a captcha. Try again later or switch search to SearXNG in settings")
+        }
+        return hits
+    }
+
+    private suspend fun searxng(query: String, settings: SearchSettings): List<SearchHit> {
+        val base = settings.searxngUrl.trim().toHttpUrlOrNull()
+            ?: throw ToolArgumentException("SearXNG address is not set in tool settings")
+        val url = base.newBuilder().addPathSegment("search")
+            .addQueryParameter("q", query)
+            .addQueryParameter("format", "json")
+            .addQueryParameter("language", locale().toLanguageTag())
+            .build()
+        val body = httpClients.current().fetchText(Request.Builder().url(url).build())
+        val results = json.parseToJsonElement(body).jsonObject["results"] as? JsonArray ?: return emptyList()
+        return results.mapNotNull { (it as? JsonObject)?.toHit(titleKey = "title", urlKey = "url", snippetKey = "content") }
+    }
+
+    private suspend fun braveApi(query: String, settings: SearchSettings): List<SearchHit> {
+        if (settings.apiKey.isBlank()) throw ToolArgumentException("Search API key is not set in tool settings")
+        val url = BRAVE_SEARCH_URL.toHttpUrl().newBuilder()
+            .addQueryParameter("q", query)
+            .addQueryParameter("count", MAX_API_RESULTS.toString())
+            .apply { SearchLanguage.braveLanguage(locale())?.let { addQueryParameter("search_lang", it) } }
+            .build()
+        val request = Request.Builder().url(url)
+            .header("Accept", "application/json")
+            .header("X-Subscription-Token", settings.apiKey.trim())
+            .build()
+        val body = httpClients.current().fetchText(request)
+        val web = json.parseToJsonElement(body).jsonObject["web"] as? JsonObject ?: return emptyList()
+        val results = web["results"] as? JsonArray ?: return emptyList()
+        return results.mapNotNull { (it as? JsonObject)?.toHit(titleKey = "title", urlKey = "url", snippetKey = "description") }
+    }
+
+    private suspend fun customApi(query: String, count: Int, settings: SearchSettings): List<SearchHit> {
+        val request = CustomSearchApi.request(settings.custom, query, count)
+        val body = httpClients.current().fetchText(request)
+        return CustomSearchApi.hits(json.parseToJsonElement(body), settings.custom)
+    }
+
+    private fun JsonObject.toHit(titleKey: String, urlKey: String, snippetKey: String): SearchHit? {
+        val url = this[urlKey]?.jsonPrimitive?.content?.takeIf { it.startsWith("http") } ?: return null
+        val title = this[titleKey]?.jsonPrimitive?.content?.let(HtmlText::inline).orEmpty().ifEmpty { url }
+        val snippet = this[snippetKey]?.jsonPrimitive?.content?.let(HtmlText::inline).orEmpty()
+        return SearchHit(title, url, snippet)
+    }
+
+    private companion object {
+        const val HTML_SEARCH_URL = "https://html.duckduckgo.com/html/"
+        const val BRAVE_SEARCH_URL = "https://api.search.brave.com/res/v1/web/search"
+        const val MAX_API_RESULTS = 10
+        const val BROWSER_USER_AGENT = "Mozilla/5.0 (Linux; Android 16) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Mobile Safari/537.36"
+    }
+}
+
+object DuckDuckGoHtml {
+    private val resultBlock = Regex("class=\"[^\"]*\\bresult__body\\b[^\"]*\"")
+    private val titleLink = Regex("<a[^>]*class=\"[^\"]*\\bresult__a\\b[^\"]*\"[^>]*>([\\s\\S]*?)</a>")
+    private val href = Regex("href=\"([^\"]+)\"")
+    private val snippet = Regex("class=\"[^\"]*\\bresult__snippet\\b[^\"]*\"[^>]*>([\\s\\S]*?)</(a|div|td)>")
+
+    fun parse(html: String): List<SearchHit> = html.split(resultBlock).drop(1).mapNotNull { block ->
+        val link = titleLink.find(block) ?: return@mapNotNull null
+        val target = href.find(link.value)?.groupValues?.get(1)?.let(HtmlText::decodeEntities)?.let(::unwrapRedirect)
+            ?: return@mapNotNull null
+        if (!target.startsWith("http") || target.contains("duckduckgo.com/y.js")) return@mapNotNull null
+        SearchHit(
+            title = HtmlText.inline(link.groupValues[1]).ifEmpty { target },
+            url = target,
+            snippet = snippet.find(block)?.groupValues?.get(1)?.let(HtmlText::inline).orEmpty(),
+        )
+    }
+
+    private fun unwrapRedirect(link: String): String {
+        val encoded = link.substringAfter("uddg=", missingDelimiterValue = "").substringBefore('&')
+        return if (encoded.isEmpty()) link else URLDecoder.decode(encoded, Charsets.UTF_8.name())
+    }
+}

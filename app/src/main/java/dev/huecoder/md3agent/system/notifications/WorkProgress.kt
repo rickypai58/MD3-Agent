@@ -1,1 +1,88 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLm5vdGlmaWNhdGlvbnMKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uLlN0cmVhbWluZ0RyYWZ0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlRvb2xDYWxsCgpkYXRhIGNsYXNzIFByb2dyZXNzVmlldygKICAgIHZhbCBlbGFwc2VkTXM6IExvbmcsCiAgICB2YWwgdG9rZW5zOiBJbnQsCiAgICB2YWwgZWFybGllckNhbGxzOiBMaXN0PFRvb2xDYWxsPiwKICAgIHZhbCBjdXJyZW50Q2FsbDogVG9vbENhbGw/LAogICAgdmFsIGlzV3JpdGluZzogQm9vbGVhbiwKICAgIHZhbCB0aG91Z2h0OiBTdHJpbmc/LAopCgpjbGFzcyBDaGF0UHJvZ3Jlc3MocHJpdmF0ZSB2YWwgc3RhcnRlZEF0OiBMb25nKSB7CiAgICBwcml2YXRlIHZhciBlYXJsaWVyUm91bmRzVG9rZW5zID0gMAogICAgcHJpdmF0ZSB2YXIgcm91bmRJZDogU3RyaW5nPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIHJvdW5kVG9rZW5zID0gMAogICAgcHJpdmF0ZSB2YXIgcm91bmRDYWxscyA9IGVtcHR5TGlzdDxUb29sQ2FsbD4oKQogICAgcHJpdmF0ZSB2YWwgZmluaXNoZWRDYWxscyA9IEFycmF5RGVxdWU8VG9vbENhbGw+KCkKICAgIHByaXZhdGUgdmFyIGRyYWZ0OiBTdHJlYW1pbmdEcmFmdD8gPSBudWxsCgogICAgZnVuIG9ic2VydmUobmV4dDogU3RyZWFtaW5nRHJhZnQpIHsKICAgICAgICBpZiAocm91bmRJZCAhPSBudWxsICYmIHJvdW5kSWQgIT0gbmV4dC5tZXNzYWdlSWQpIGNsb3NlUm91bmQoKQogICAgICAgIHJvdW5kSWQgPSBuZXh0Lm1lc3NhZ2VJZAogICAgICAgIHJvdW5kVG9rZW5zID0gbmV4dC51c2FnZT8uY29tcGxldGlvblRva2VucyA/OiBlc3RpbWF0ZWRUb2tlbnMobmV4dCkKICAgICAgICByb3VuZENhbGxzID0gbmV4dC50b29sQ2FsbHMKICAgICAgICBkcmFmdCA9IG5leHQKICAgIH0KCiAgICBmdW4gdmlldyhub3c6IExvbmcpOiBQcm9ncmVzc1ZpZXcgewogICAgICAgIHZhbCBjdXJyZW50ID0gZHJhZnQKICAgICAgICB2YWwgY3VycmVudENhbGwgPSBjdXJyZW50Py5sZXQgeyByb3VuZCAtPgogICAgICAgICAgICByb3VuZC50b29sQ2FsbHMuZmlyc3RPck51bGwgeyBpdC5pZCA9PSByb3VuZC5hd2FpdGluZ0NhbGxJZCB9CiAgICAgICAgICAgICAgICA/OiByb3VuZC50b29sQ2FsbHMuZmlyc3RPck51bGwgeyBpdC5pZCBpbiByb3VuZC5ydW5uaW5nQ2FsbElkcyB9CiAgICAgICAgICAgICAgICA/OiByb3VuZC50b29sQ2FsbHMubGFzdE9yTnVsbCgpCiAgICAgICAgfQogICAgICAgIHZhbCBzYW1lUm91bmRCZWZvcmUgPSBjdXJyZW50Q2FsbD8ubGV0IHsgY2FsbCAtPiByb3VuZENhbGxzLnRha2VXaGlsZSB7IGl0LmlkICE9IGNhbGwuaWQgfSB9Lm9yRW1wdHkoKQogICAgICAgIHZhbCBpc1dyaXRpbmcgPSBjdXJyZW50ICE9IG51bGwgJiYgY3VycmVudC5jb250ZW50LmlzTm90RW1wdHkoKSAmJiBjdXJyZW50Q2FsbCA9PSBudWxsCiAgICAgICAgcmV0dXJuIFByb2dyZXNzVmlldygKICAgICAgICAgICAgZWxhcHNlZE1zID0gbm93IC0gc3RhcnRlZEF0LAogICAgICAgICAgICB0b2tlbnMgPSBlYXJsaWVyUm91bmRzVG9rZW5zICsgcm91bmRUb2tlbnMsCiAgICAgICAgICAgIGVhcmxpZXJDYWxscyA9IChmaW5pc2hlZENhbGxzICsgc2FtZVJvdW5kQmVmb3JlKS50YWtlTGFzdChNQVhfU1RFUFMpLAogICAgICAgICAgICBjdXJyZW50Q2FsbCA9IGN1cnJlbnRDYWxsLAogICAgICAgICAgICBpc1dyaXRpbmcgPSBpc1dyaXRpbmcsCiAgICAgICAgICAgIHRob3VnaHQgPSBjdXJyZW50Py50YWtlSWYgeyBjdXJyZW50Q2FsbCA9PSBudWxsICYmIGl0LmNvbnRlbnQuaXNFbXB0eSgpIH0/LnJlYXNvbmluZz8udGFpbCgpLAogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjbG9zZVJvdW5kKCkgewogICAgICAgIGVhcmxpZXJSb3VuZHNUb2tlbnMgKz0gcm91bmRUb2tlbnMKICAgICAgICByb3VuZENhbGxzLmZvckVhY2ggeyBmaW5pc2hlZENhbGxzLmFkZExhc3QoaXQpIH0KICAgICAgICB3aGlsZSAoZmluaXNoZWRDYWxscy5zaXplID4gTUFYX1NURVBTKSBmaW5pc2hlZENhbGxzLnJlbW92ZUZpcnN0KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBlc3RpbWF0ZWRUb2tlbnMoZHJhZnQ6IFN0cmVhbWluZ0RyYWZ0KTogSW50IHsKICAgICAgICB2YWwgY2hhcmFjdGVycyA9IGRyYWZ0LmNvbnRlbnQubGVuZ3RoICsgZHJhZnQucmVhc29uaW5nLmxlbmd0aCArIGRyYWZ0LnRvb2xDYWxscy5zdW1PZiB7IGl0LmFyZ3VtZW50cy5sZW5ndGggfQogICAgICAgIHJldHVybiBjaGFyYWN0ZXJzIC8gQ0hBUkFDVEVSU19QRVJfVE9LRU4KICAgIH0KCiAgICBwcml2YXRlIGZ1biBTdHJpbmcudGFpbCgpOiBTdHJpbmc/ID0KICAgICAgICByZXBsYWNlKFdISVRFU1BBQ0UsICIgIikudHJpbSgpLnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9Py5sZXQgeyBpZiAoaXQubGVuZ3RoID4gVEhPVUdIVF9DSEFSUykgIuKApiIgKyBpdC50YWtlTGFzdChUSE9VR0hUX0NIQVJTKS50cmltU3RhcnQoKSBlbHNlIGl0IH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBNQVhfU1RFUFMgPSA0CiAgICAgICAgY29uc3QgdmFsIENIQVJBQ1RFUlNfUEVSX1RPS0VOID0gMwogICAgICAgIGNvbnN0IHZhbCBUSE9VR0hUX0NIQVJTID0gMTIwCiAgICAgICAgdmFsIFdISVRFU1BBQ0UgPSBSZWdleCgiIiJccysiIiIpCiAgICB9Cn0KCmNsYXNzIFdvcmtQcm9ncmVzcyhwcml2YXRlIHZhbCBub3c6ICgpIC0+IExvbmcpIHsKICAgIHByaXZhdGUgdmFsIGNoYXRzID0gTGlua2VkSGFzaE1hcDxTdHJpbmcsIENoYXRQcm9ncmVzcz4oKQoKICAgIGZ1biBmaW5pc2hlZCgpOiBTZXQ8U3RyaW5nPiA9IGNoYXRzLmtleXMudG9TZXQoKQoKICAgIGZ1biBjbGVhcigpID0gY2hhdHMuY2xlYXIoKQoKICAgIGZ1biBzeW5jKGRyYWZ0czogTWFwPFN0cmluZywgU3RyZWFtaW5nRHJhZnQ+LCBhY3RpdmU6IFNldDxTdHJpbmc+KTogTWFwPFN0cmluZywgUHJvZ3Jlc3NWaWV3PiB7CiAgICAgICAgY2hhdHMua2V5cy5yZXRhaW5BbGwoYWN0aXZlKQogICAgICAgIGFjdGl2ZS5mb3JFYWNoIHsgY2hhdElkIC0+CiAgICAgICAgICAgIHZhbCBwcm9ncmVzcyA9IGNoYXRzLmdldE9yUHV0KGNoYXRJZCkgeyBDaGF0UHJvZ3Jlc3Mobm93KCkpIH0KICAgICAgICAgICAgZHJhZnRzW2NoYXRJZF0/LmxldChwcm9ncmVzczo6b2JzZXJ2ZSkKICAgICAgICB9CiAgICAgICAgdmFsIG1vbWVudCA9IG5vdygpCiAgICAgICAgcmV0dXJuIGNoYXRzLm1hcFZhbHVlcyB7IChfLCBwcm9ncmVzcykgLT4gcHJvZ3Jlc3Mudmlldyhtb21lbnQpIH0KICAgIH0KfQo=
+package dev.huecoder.md3agent.system.notifications
+
+import dev.huecoder.md3agent.conversation.StreamingDraft
+import dev.huecoder.md3agent.llm.ToolCall
+
+data class ProgressView(
+    val elapsedMs: Long,
+    val tokens: Int,
+    val earlierCalls: List<ToolCall>,
+    val currentCall: ToolCall?,
+    val isWriting: Boolean,
+    val thought: String?,
+)
+
+class ChatProgress(private val startedAt: Long) {
+    private var earlierRoundsTokens = 0
+    private var roundId: String? = null
+    private var roundTokens = 0
+    private var roundCalls = emptyList<ToolCall>()
+    private val finishedCalls = ArrayDeque<ToolCall>()
+    private var draft: StreamingDraft? = null
+
+    fun observe(next: StreamingDraft) {
+        if (roundId != null && roundId != next.messageId) closeRound()
+        roundId = next.messageId
+        roundTokens = next.usage?.completionTokens ?: estimatedTokens(next)
+        roundCalls = next.toolCalls
+        draft = next
+    }
+
+    fun view(now: Long): ProgressView {
+        val current = draft
+        val currentCall = current?.let { round ->
+            round.toolCalls.firstOrNull { it.id == round.awaitingCallId }
+                ?: round.toolCalls.firstOrNull { it.id in round.runningCallIds }
+                ?: round.toolCalls.lastOrNull()
+        }
+        val sameRoundBefore = currentCall?.let { call -> roundCalls.takeWhile { it.id != call.id } }.orEmpty()
+        val isWriting = current != null && current.content.isNotEmpty() && currentCall == null
+        return ProgressView(
+            elapsedMs = now - startedAt,
+            tokens = earlierRoundsTokens + roundTokens,
+            earlierCalls = (finishedCalls + sameRoundBefore).takeLast(MAX_STEPS),
+            currentCall = currentCall,
+            isWriting = isWriting,
+            thought = current?.takeIf { currentCall == null && it.content.isEmpty() }?.reasoning?.tail(),
+        )
+    }
+
+    private fun closeRound() {
+        earlierRoundsTokens += roundTokens
+        roundCalls.forEach { finishedCalls.addLast(it) }
+        while (finishedCalls.size > MAX_STEPS) finishedCalls.removeFirst()
+    }
+
+    private fun estimatedTokens(draft: StreamingDraft): Int {
+        val characters = draft.content.length + draft.reasoning.length + draft.toolCalls.sumOf { it.arguments.length }
+        return characters / CHARACTERS_PER_TOKEN
+    }
+
+    private fun String.tail(): String? =
+        replace(WHITESPACE, " ").trim().takeIf { it.isNotEmpty() }?.let { if (it.length > THOUGHT_CHARS) "…" + it.takeLast(THOUGHT_CHARS).trimStart() else it }
+
+    private companion object {
+        const val MAX_STEPS = 4
+        const val CHARACTERS_PER_TOKEN = 3
+        const val THOUGHT_CHARS = 120
+        val WHITESPACE = Regex("""\s+""")
+    }
+}
+
+class WorkProgress(private val now: () -> Long) {
+    private val chats = LinkedHashMap<String, ChatProgress>()
+
+    fun finished(): Set<String> = chats.keys.toSet()
+
+    fun clear() = chats.clear()
+
+    fun sync(drafts: Map<String, StreamingDraft>, active: Set<String>): Map<String, ProgressView> {
+        chats.keys.retainAll(active)
+        active.forEach { chatId ->
+            val progress = chats.getOrPut(chatId) { ChatProgress(now()) }
+            drafts[chatId]?.let(progress::observe)
+        }
+        val moment = now()
+        return chats.mapValues { (_, progress) -> progress.view(moment) }
+    }
+}

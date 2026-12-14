@@ -1,1 +1,115 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnNoZWxsCgppbXBvcnQgYW5kcm9pZC5hcHAuUGVuZGluZ0ludGVudAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkJyb2FkY2FzdFJlY2VpdmVyCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudEZpbHRlcgppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLlBhY2thZ2VNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZHguY29yZS5jb250ZW50LkNvbnRleHRDb21wYXQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN1c3BlbmRDYW5jZWxsYWJsZUNvcm91dGluZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aFRpbWVvdXRPck51bGwKaW1wb3J0IGphdmEudXRpbC5VVUlECmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5hdG9taWMuQXRvbWljQm9vbGVhbgppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuYXRvbWljLkF0b21pY0ludGVnZXIKaW1wb3J0IGtvdGxpbi5jb3JvdXRpbmVzLnJlc3VtZQoKY2xhc3MgVGVybXV4U2hlbGwocHJpdmF0ZSB2YWwgY29udGV4dDogQ29udGV4dCkgOiBTaGVsbCB7CiAgICBwcml2YXRlIHZhbCByZXF1ZXN0Q29kZXMgPSBBdG9taWNJbnRlZ2VyKCkKCiAgICBmdW4gc3RhdHVzKCk6IEFjY2Vzc1N0YXR1cyA9IHdoZW4gewogICAgICAgICFpc0luc3RhbGxlZCgpIC0+IEFjY2Vzc1N0YXR1cy5OT1RfSU5TVEFMTEVECiAgICAgICAgQ29udGV4dENvbXBhdC5jaGVja1NlbGZQZXJtaXNzaW9uKGNvbnRleHQsIFBFUk1JU1NJT04pICE9IFBhY2thZ2VNYW5hZ2VyLlBFUk1JU1NJT05fR1JBTlRFRCAtPiBBY2Nlc3NTdGF0dXMuTkVFRFNfUEVSTUlTU0lPTgogICAgICAgIGVsc2UgLT4gQWNjZXNzU3RhdHVzLlJFQURZCiAgICB9CgogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gcnVuKGNvbW1hbmQ6IFN0cmluZywgdGltZW91dE1zOiBMb25nKTogU2hlbGxSZXN1bHQgewogICAgICAgIHdoZW4gKHN0YXR1cygpKSB7CiAgICAgICAgICAgIEFjY2Vzc1N0YXR1cy5OT1RfSU5TVEFMTEVEIC0+IGVycm9yKCJUZXJtdXggaXMgbm90IGluc3RhbGxlZCIpCiAgICAgICAgICAgIEFjY2Vzc1N0YXR1cy5ORUVEU19QRVJNSVNTSU9OIC0+IGVycm9yKCJUZXJtdXggUlVOX0NPTU1BTkQgcGVybWlzc2lvbiBpcyBub3QgZ3JhbnRlZCB0byB0aGUgYXNzaXN0YW50IikKICAgICAgICAgICAgZWxzZSAtPiBVbml0CiAgICAgICAgfQogICAgICAgIHJldHVybiB3aXRoVGltZW91dE9yTnVsbCh0aW1lb3V0TXMpIHsgYXdhaXRSZXN1bHQoY29tbWFuZCkgfSA/OiBTaGVsbFJlc3VsdChudWxsLCAiIiwgIiIsIHRpbWVkT3V0ID0gdHJ1ZSkKICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGF3YWl0UmVzdWx0KGNvbW1hbmQ6IFN0cmluZyk6IFNoZWxsUmVzdWx0ID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuTWFpbikgewogICAgICAgIHN1c3BlbmRDYW5jZWxsYWJsZUNvcm91dGluZSB7IGNvbnRpbnVhdGlvbiAtPgogICAgICAgICAgICB2YWwgYWN0aW9uID0gIiR7Y29udGV4dC5wYWNrYWdlTmFtZX0uVEVSTVVYX1JFU1VMVC4ke1VVSUQucmFuZG9tVVVJRCgpfSIKICAgICAgICAgICAgdmFsIHJlZ2lzdGVyZWQgPSBBdG9taWNCb29sZWFuKHRydWUpCiAgICAgICAgICAgIHZhbCByZWNlaXZlciA9IG9iamVjdCA6IEJyb2FkY2FzdFJlY2VpdmVyKCkgewogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUmVjZWl2ZShyZWNlaXZlckNvbnRleHQ6IENvbnRleHQsIGludGVudDogSW50ZW50KSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKHJlZ2lzdGVyZWQuZ2V0QW5kU2V0KGZhbHNlKSkgY29udGV4dC51bnJlZ2lzdGVyUmVjZWl2ZXIodGhpcykKICAgICAgICAgICAgICAgICAgICBjb250aW51YXRpb24ucmVzdW1lKHBhcnNlUmVzdWx0KGludGVudC5nZXRCdW5kbGVFeHRyYShFWFRSQV9SRVNVTFQpKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBDb250ZXh0Q29tcGF0LnJlZ2lzdGVyUmVjZWl2ZXIoY29udGV4dCwgcmVjZWl2ZXIsIEludGVudEZpbHRlcihhY3Rpb24pLCBDb250ZXh0Q29tcGF0LlJFQ0VJVkVSX05PVF9FWFBPUlRFRCkKICAgICAgICAgICAgY29udGludWF0aW9uLmludm9rZU9uQ2FuY2VsbGF0aW9uIHsgaWYgKHJlZ2lzdGVyZWQuZ2V0QW5kU2V0KGZhbHNlKSkgY29udGV4dC51bnJlZ2lzdGVyUmVjZWl2ZXIocmVjZWl2ZXIpIH0KICAgICAgICAgICAgdmFsIGNhbGxiYWNrID0gUGVuZGluZ0ludGVudC5nZXRCcm9hZGNhc3QoCiAgICAgICAgICAgICAgICBjb250ZXh0LAogICAgICAgICAgICAgICAgcmVxdWVzdENvZGVzLmluY3JlbWVudEFuZEdldCgpLAogICAgICAgICAgICAgICAgSW50ZW50KGFjdGlvbikuc2V0UGFja2FnZShjb250ZXh0LnBhY2thZ2VOYW1lKSwKICAgICAgICAgICAgICAgIFBlbmRpbmdJbnRlbnQuRkxBR19NVVRBQkxFIG9yIFBlbmRpbmdJbnRlbnQuRkxBR19PTkVfU0hPVCwKICAgICAgICAgICAgKQogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgY29udGV4dC5zdGFydFNlcnZpY2UocnVuSW50ZW50KGNvbW1hbmQsIGNhbGxiYWNrKSkKICAgICAgICAgICAgfSBjYXRjaCAoZTogSWxsZWdhbFN0YXRlRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBjb250ZXh0LnN0YXJ0Rm9yZWdyb3VuZFNlcnZpY2UocnVuSW50ZW50KGNvbW1hbmQsIGNhbGxiYWNrKSkKICAgICAgICAgICAgfSBjYXRjaCAoZTogU2VjdXJpdHlFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIGlmIChyZWdpc3RlcmVkLmdldEFuZFNldChmYWxzZSkpIGNvbnRleHQudW5yZWdpc3RlclJlY2VpdmVyKHJlY2VpdmVyKQogICAgICAgICAgICAgICAgY29udGludWF0aW9uLnJlc3VtZVdpdGgoUmVzdWx0LmZhaWx1cmUoSWxsZWdhbFN0YXRlRXhjZXB0aW9uKCJUZXJtdXggcmVmdXNlZCB0aGUgY29tbWFuZDogJHtlLm1lc3NhZ2V9IikpKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJ1bkludGVudChjb21tYW5kOiBTdHJpbmcsIGNhbGxiYWNrOiBQZW5kaW5nSW50ZW50KSA9IEludGVudChBQ1RJT05fUlVOX0NPTU1BTkQpCiAgICAgICAgLnNldENsYXNzTmFtZShQQUNLQUdFLCBSVU5fQ09NTUFORF9TRVJWSUNFKQogICAgICAgIC5wdXRFeHRyYShFWFRSQV9QQVRILCBCQVNIKQogICAgICAgIC5wdXRFeHRyYShFWFRSQV9BUkdVTUVOVFMsIGFycmF5T2YoIi1jIiwgY29tbWFuZCkpCiAgICAgICAgLnB1dEV4dHJhKEVYVFJBX1dPUktESVIsIEhPTUUpCiAgICAgICAgLnB1dEV4dHJhKEVYVFJBX0JBQ0tHUk9VTkQsIHRydWUpCiAgICAgICAgLnB1dEV4dHJhKEVYVFJBX1BFTkRJTkdfSU5URU5ULCBjYWxsYmFjaykKCiAgICBwcml2YXRlIGZ1biBwYXJzZVJlc3VsdChidW5kbGU6IEJ1bmRsZT8pOiBTaGVsbFJlc3VsdCB7CiAgICAgICAgaWYgKGJ1bmRsZSA9PSBudWxsKSByZXR1cm4gU2hlbGxSZXN1bHQobnVsbCwgIiIsICJUZXJtdXggcmV0dXJuZWQgbm8gcmVzdWx0IikKICAgICAgICB2YWwgZXJyb3IgPSBidW5kbGUuZ2V0SW50KFJFU1VMVF9FUlIsIFJFU1VMVF9PSykKICAgICAgICB2YWwgZXJyb3JNZXNzYWdlID0gYnVuZGxlLmdldFN0cmluZyhSRVNVTFRfRVJSTVNHKS5vckVtcHR5KCkKICAgICAgICB2YWwgc3RkZXJyID0gYnVuZGxlLmdldFN0cmluZyhSRVNVTFRfU1RERVJSKS5vckVtcHR5KCkKICAgICAgICByZXR1cm4gU2hlbGxSZXN1bHQoCiAgICAgICAgICAgIGV4aXRDb2RlID0gaWYgKGJ1bmRsZS5jb250YWluc0tleShSRVNVTFRfRVhJVF9DT0RFKSkgYnVuZGxlLmdldEludChSRVNVTFRfRVhJVF9DT0RFKSBlbHNlIG51bGwsCiAgICAgICAgICAgIHN0ZG91dCA9IGJ1bmRsZS5nZXRTdHJpbmcoUkVTVUxUX1NURE9VVCkub3JFbXB0eSgpLAogICAgICAgICAgICBzdGRlcnIgPSBpZiAoZXJyb3IgPT0gUkVTVUxUX09LIHx8IGVycm9yTWVzc2FnZS5pc0VtcHR5KCkpIHN0ZGVyciBlbHNlIGxpc3RPZihzdGRlcnIsIGVycm9yTWVzc2FnZSkuZmlsdGVyKFN0cmluZzo6aXNOb3RFbXB0eSkuam9pblRvU3RyaW5nKCJcbiIpLAogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBpc0luc3RhbGxlZCgpOiBCb29sZWFuID0gdHJ5IHsKICAgICAgICBjb250ZXh0LnBhY2thZ2VNYW5hZ2VyLmdldFBhY2thZ2VJbmZvKFBBQ0tBR0UsIDApCiAgICAgICAgdHJ1ZQogICAgfSBjYXRjaCAoZTogUGFja2FnZU1hbmFnZXIuTmFtZU5vdEZvdW5kRXhjZXB0aW9uKSB7CiAgICAgICAgZmFsc2UKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgUEFDS0FHRSA9ICJjb20udGVybXV4IgogICAgICAgIGNvbnN0IHZhbCBQRVJNSVNTSU9OID0gImNvbS50ZXJtdXgucGVybWlzc2lvbi5SVU5fQ09NTUFORCIKICAgICAgICBjb25zdCB2YWwgRU5BQkxFX0VYVEVSTkFMX0FQUFMgPSAibWtkaXIgLXAgfi8udGVybXV4ICYmIGVjaG8gXCJhbGxvdy1leHRlcm5hbC1hcHBzPXRydWVcIiA+PiB+Ly50ZXJtdXgvdGVybXV4LnByb3BlcnRpZXMgJiYgdGVybXV4LXJlbG9hZC1zZXR0aW5ncyIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBSVU5fQ09NTUFORF9TRVJWSUNFID0gImNvbS50ZXJtdXguYXBwLlJ1bkNvbW1hbmRTZXJ2aWNlIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFDVElPTl9SVU5fQ09NTUFORCA9ICJjb20udGVybXV4LlJVTl9DT01NQU5EIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEVYVFJBX1BBVEggPSAiY29tLnRlcm11eC5SVU5fQ09NTUFORF9QQVRIIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEVYVFJBX0FSR1VNRU5UUyA9ICJjb20udGVybXV4LlJVTl9DT01NQU5EX0FSR1VNRU5UUyIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBFWFRSQV9XT1JLRElSID0gImNvbS50ZXJtdXguUlVOX0NPTU1BTkRfV09SS0RJUiIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBFWFRSQV9CQUNLR1JPVU5EID0gImNvbS50ZXJtdXguUlVOX0NPTU1BTkRfQkFDS0dST1VORCIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBFWFRSQV9QRU5ESU5HX0lOVEVOVCA9ICJjb20udGVybXV4LlJVTl9DT01NQU5EX1BFTkRJTkdfSU5URU5UIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEVYVFJBX1JFU1VMVCA9ICJyZXN1bHQiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgUkVTVUxUX1NURE9VVCA9ICJzdGRvdXQiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgUkVTVUxUX1NUREVSUiA9ICJzdGRlcnIiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgUkVTVUxUX0VYSVRfQ09ERSA9ICJleGl0Q29kZSIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBSRVNVTFRfRVJSID0gImVyciIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBSRVNVTFRfRVJSTVNHID0gImVycm1zZyIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBSRVNVTFRfT0sgPSAtMQogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEJBU0ggPSAiL2RhdGEvZGF0YS9jb20udGVybXV4L2ZpbGVzL3Vzci9iaW4vYmFzaCIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBIT01FID0gIi9kYXRhL2RhdGEvY29tLnRlcm11eC9maWxlcy9ob21lIgogICAgfQp9Cg==
+package dev.huecoder.md3agent.system.shell
+
+import android.app.PendingIntent
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import android.content.IntentFilter
+import android.content.pm.PackageManager
+import android.os.Bundle
+import androidx.core.content.ContextCompat
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.suspendCancellableCoroutine
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeoutOrNull
+import java.util.UUID
+import java.util.concurrent.atomic.AtomicBoolean
+import java.util.concurrent.atomic.AtomicInteger
+import kotlin.coroutines.resume
+
+class TermuxShell(private val context: Context) : Shell {
+    private val requestCodes = AtomicInteger()
+
+    fun status(): AccessStatus = when {
+        !isInstalled() -> AccessStatus.NOT_INSTALLED
+        ContextCompat.checkSelfPermission(context, PERMISSION) != PackageManager.PERMISSION_GRANTED -> AccessStatus.NEEDS_PERMISSION
+        else -> AccessStatus.READY
+    }
+
+    override suspend fun run(command: String, timeoutMs: Long): ShellResult {
+        when (status()) {
+            AccessStatus.NOT_INSTALLED -> error("Termux is not installed")
+            AccessStatus.NEEDS_PERMISSION -> error("Termux RUN_COMMAND permission is not granted to the assistant")
+            else -> Unit
+        }
+        return withTimeoutOrNull(timeoutMs) { awaitResult(command) } ?: ShellResult(null, "", "", timedOut = true)
+    }
+
+    private suspend fun awaitResult(command: String): ShellResult = withContext(Dispatchers.Main) {
+        suspendCancellableCoroutine { continuation ->
+            val action = "${context.packageName}.TERMUX_RESULT.${UUID.randomUUID()}"
+            val registered = AtomicBoolean(true)
+            val receiver = object : BroadcastReceiver() {
+                override fun onReceive(receiverContext: Context, intent: Intent) {
+                    if (registered.getAndSet(false)) context.unregisterReceiver(this)
+                    continuation.resume(parseResult(intent.getBundleExtra(EXTRA_RESULT)))
+                }
+            }
+            ContextCompat.registerReceiver(context, receiver, IntentFilter(action), ContextCompat.RECEIVER_NOT_EXPORTED)
+            continuation.invokeOnCancellation { if (registered.getAndSet(false)) context.unregisterReceiver(receiver) }
+            val callback = PendingIntent.getBroadcast(
+                context,
+                requestCodes.incrementAndGet(),
+                Intent(action).setPackage(context.packageName),
+                PendingIntent.FLAG_MUTABLE or PendingIntent.FLAG_ONE_SHOT,
+            )
+            try {
+                context.startService(runIntent(command, callback))
+            } catch (e: IllegalStateException) {
+                context.startForegroundService(runIntent(command, callback))
+            } catch (e: SecurityException) {
+                if (registered.getAndSet(false)) context.unregisterReceiver(receiver)
+                continuation.resumeWith(Result.failure(IllegalStateException("Termux refused the command: ${e.message}")))
+            }
+        }
+    }
+
+    private fun runIntent(command: String, callback: PendingIntent) = Intent(ACTION_RUN_COMMAND)
+        .setClassName(PACKAGE, RUN_COMMAND_SERVICE)
+        .putExtra(EXTRA_PATH, BASH)
+        .putExtra(EXTRA_ARGUMENTS, arrayOf("-c", command))
+        .putExtra(EXTRA_WORKDIR, HOME)
+        .putExtra(EXTRA_BACKGROUND, true)
+        .putExtra(EXTRA_PENDING_INTENT, callback)
+
+    private fun parseResult(bundle: Bundle?): ShellResult {
+        if (bundle == null) return ShellResult(null, "", "Termux returned no result")
+        val error = bundle.getInt(RESULT_ERR, RESULT_OK)
+        val errorMessage = bundle.getString(RESULT_ERRMSG).orEmpty()
+        val stderr = bundle.getString(RESULT_STDERR).orEmpty()
+        return ShellResult(
+            exitCode = if (bundle.containsKey(RESULT_EXIT_CODE)) bundle.getInt(RESULT_EXIT_CODE) else null,
+            stdout = bundle.getString(RESULT_STDOUT).orEmpty(),
+            stderr = if (error == RESULT_OK || errorMessage.isEmpty()) stderr else listOf(stderr, errorMessage).filter(String::isNotEmpty).joinToString("\n"),
+        )
+    }
+
+    private fun isInstalled(): Boolean = try {
+        context.packageManager.getPackageInfo(PACKAGE, 0)
+        true
+    } catch (e: PackageManager.NameNotFoundException) {
+        false
+    }
+
+    companion object {
+        const val PACKAGE = "com.termux"
+        const val PERMISSION = "com.termux.permission.RUN_COMMAND"
+        const val ENABLE_EXTERNAL_APPS = "mkdir -p ~/.termux && echo \"allow-external-apps=true\" >> ~/.termux/termux.properties && termux-reload-settings"
+        private const val RUN_COMMAND_SERVICE = "com.termux.app.RunCommandService"
+        private const val ACTION_RUN_COMMAND = "com.termux.RUN_COMMAND"
+        private const val EXTRA_PATH = "com.termux.RUN_COMMAND_PATH"
+        private const val EXTRA_ARGUMENTS = "com.termux.RUN_COMMAND_ARGUMENTS"
+        private const val EXTRA_WORKDIR = "com.termux.RUN_COMMAND_WORKDIR"
+        private const val EXTRA_BACKGROUND = "com.termux.RUN_COMMAND_BACKGROUND"
+        private const val EXTRA_PENDING_INTENT = "com.termux.RUN_COMMAND_PENDING_INTENT"
+        private const val EXTRA_RESULT = "result"
+        private const val RESULT_STDOUT = "stdout"
+        private const val RESULT_STDERR = "stderr"
+        private const val RESULT_EXIT_CODE = "exitCode"
+        private const val RESULT_ERR = "err"
+        private const val RESULT_ERRMSG = "errmsg"
+        private const val RESULT_OK = -1
+        private const val BASH = "/data/data/com.termux/files/usr/bin/bash"
+        private const val HOME = "/data/data/com.termux/files/home"
+    }
+}

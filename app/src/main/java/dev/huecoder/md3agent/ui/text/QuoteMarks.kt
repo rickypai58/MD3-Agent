@@ -1,1 +1,133 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkudGV4dAoKZGF0YSBjbGFzcyBRdW90ZVNwYW4odmFsIHN0YXJ0OiBJbnQsIHZhbCBlbmQ6IEludCwgdmFsIHF1b3RlOiBTdHJpbmcpCgpkYXRhIGNsYXNzIFF1b3RlUGlsbCh2YWwgdmlzdWFsU3RhcnQ6IEludCwgdmFsIHZpc3VhbEVuZDogSW50LCB2YWwgc3BhbjogUXVvdGVTcGFuKQoKY2xhc3MgUXVvdGVEaXNwbGF5KHZhbCByZXBsYWNlbWVudHM6IExpc3Q8UGFpcjxRdW90ZVNwYW4sIFN0cmluZz4+LCB2YWwgcGlsbHM6IExpc3Q8UXVvdGVQaWxsPikKCm9iamVjdCBRdW90ZU1hcmtzIHsKICAgIGNvbnN0IHZhbCBPUEVOID0gJ1x1RTAyMCcKICAgIGNvbnN0IHZhbCBDTE9TRSA9ICdcdUUwMjEnCiAgICBwcml2YXRlIGNvbnN0IHZhbCBMQUJFTF9DSEFSUyA9IDE1CiAgICBwcml2YXRlIGNvbnN0IHZhbCBFTExJUFNJUyA9ICLigKYiCiAgICBwcml2YXRlIGNvbnN0IHZhbCBPUEVOSU5HX1FVT1RFID0gJ+KAnCcKICAgIHByaXZhdGUgY29uc3QgdmFsIENMT1NJTkdfUVVPVEUgPSAn4oCdJwogICAgcHJpdmF0ZSBjb25zdCB2YWwgSUNPTl9ST09NID0gIlx1MjAwN1x1MjAwN1x1MjAwNyIKICAgIHByaXZhdGUgY29uc3QgdmFsIENMT1NFX1JPT00gPSAiXHUyMDA3XHUyMDA3XHUyMDA3IgogICAgcHJpdmF0ZSBjb25zdCB2YWwgTk9fQlJFQUtfU1BBQ0UgPSAnXHUwMEEwJwogICAgcHJpdmF0ZSB2YWwgV0hJVEVTUEFDRSA9IFJlZ2V4KCIiIlxzKyIiIikKICAgIHByaXZhdGUgdmFsIEVYVFJBX0JMQU5LX0xJTkVTID0gUmVnZXgoIiIiXG57Myx9IiIiKQoKICAgIGZ1biBoYXNRdW90ZXModGV4dDogQ2hhclNlcXVlbmNlKTogQm9vbGVhbiA9IHRleHQuY29udGFpbnMoT1BFTikKCiAgICBmdW4gdG9rZW4ocXVvdGU6IFN0cmluZyk6IFN0cmluZyA9ICIkT1BFTiR7cXVvdGUuZmlsdGVyTm90IHsgaXQgPT0gT1BFTiB8fCBpdCA9PSBDTE9TRSB9LnRyaW0oKX0kQ0xPU0UiCgogICAgZnVuIGFwcGVuZGVkKHRleHQ6IFN0cmluZywgcXVvdGU6IFN0cmluZyk6IFN0cmluZyA9IGJ1aWxkU3RyaW5nIHsKICAgICAgICBhcHBlbmQodGV4dCkKICAgICAgICBpZiAodGV4dC5pc05vdEVtcHR5KCkgJiYgIXRleHQubGFzdCgpLmlzV2hpdGVzcGFjZSgpKSBhcHBlbmQoJyAnKQogICAgICAgIGFwcGVuZCh0b2tlbihxdW90ZSkpCiAgICAgICAgYXBwZW5kKCcgJykKICAgIH0KCiAgICBmdW4gc3BhbnModGV4dDogQ2hhclNlcXVlbmNlKTogTGlzdDxRdW90ZVNwYW4+IHsKICAgICAgICB2YWwgc3BhbnMgPSBtdXRhYmxlTGlzdE9mPFF1b3RlU3Bhbj4oKQogICAgICAgIHZhciBvcGVuID0gLTEKICAgICAgICB0ZXh0LmZvckVhY2hJbmRleGVkIHsgaW5kZXgsIGNoYXIgLT4KICAgICAgICAgICAgd2hlbiAoY2hhcikgewogICAgICAgICAgICAgICAgT1BFTiAtPiBvcGVuID0gaW5kZXgKICAgICAgICAgICAgICAgIENMT1NFIC0+IGlmIChvcGVuID49IDApIHsKICAgICAgICAgICAgICAgICAgICBzcGFucyArPSBRdW90ZVNwYW4ob3BlbiwgaW5kZXggKyAxLCB0ZXh0LnN1YnN0cmluZyhvcGVuICsgMSwgaW5kZXgpKQogICAgICAgICAgICAgICAgICAgIG9wZW4gPSAtMQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBzcGFucwogICAgfQoKICAgIGZ1biBsYWJlbChxdW90ZTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgZmxhdCA9IHF1b3RlLnJlcGxhY2UoV0hJVEVTUEFDRSwgIiAiKS50cmltKCkKICAgICAgICB2YWwgY3V0ID0gaWYgKGZsYXQubGVuZ3RoID4gTEFCRUxfQ0hBUlMpIGZsYXQudGFrZShMQUJFTF9DSEFSUykudHJpbUVuZCgpICsgRUxMSVBTSVMgZWxzZSBmbGF0CiAgICAgICAgcmV0dXJuIGN1dC5yZXBsYWNlKCcgJywgTk9fQlJFQUtfU1BBQ0UpCiAgICB9CgogICAgZnVuIGRpc3BsYXkodGV4dDogQ2hhclNlcXVlbmNlKTogUXVvdGVEaXNwbGF5IHsKICAgICAgICB2YWwgc3BhbnMgPSBzcGFucyh0ZXh0KQogICAgICAgIHZhciBzaGlmdCA9IDAKICAgICAgICB2YWwgcmVwbGFjZW1lbnRzID0gbXV0YWJsZUxpc3RPZjxQYWlyPFF1b3RlU3BhbiwgU3RyaW5nPj4oKQogICAgICAgIHZhbCBwaWxscyA9IHNwYW5zLm1hcCB7IHNwYW4gLT4KICAgICAgICAgICAgdmFsIHNob3duID0gSUNPTl9ST09NICsgbGFiZWwoc3Bhbi5xdW90ZSkgKyBDTE9TRV9ST09NCiAgICAgICAgICAgIHJlcGxhY2VtZW50cyArPSBzcGFuIHRvIHNob3duCiAgICAgICAgICAgIHZhbCBzdGFydCA9IHNwYW4uc3RhcnQgKyBzaGlmdAogICAgICAgICAgICBzaGlmdCArPSBzaG93bi5sZW5ndGggLSAoc3Bhbi5lbmQgLSBzcGFuLnN0YXJ0KQogICAgICAgICAgICBRdW90ZVBpbGwoc3RhcnQsIHN0YXJ0ICsgc2hvd24ubGVuZ3RoLCBzcGFuKQogICAgICAgIH0KICAgICAgICByZXR1cm4gUXVvdGVEaXNwbGF5KHJlcGxhY2VtZW50cywgcGlsbHMpCiAgICB9CgogICAgZnVuIGJyb2tlblJhbmdlcyhiZWZvcmU6IFN0cmluZywgYWZ0ZXI6IFN0cmluZyk6IExpc3Q8SW50UmFuZ2U+PyB7CiAgICAgICAgdmFsIHByZWZpeCA9IGJlZm9yZS5jb21tb25QcmVmaXhXaXRoKGFmdGVyKS5sZW5ndGgKICAgICAgICB2YWwgc3VmZml4ID0gYmVmb3JlLnN1YnN0cmluZyhwcmVmaXgpLmNvbW1vblN1ZmZpeFdpdGgoYWZ0ZXIuc3Vic3RyaW5nKHByZWZpeCkpLmxlbmd0aAogICAgICAgIHZhbCByZW1vdmVkRW5kID0gYmVmb3JlLmxlbmd0aCAtIHN1ZmZpeAogICAgICAgIHZhbCBpbnNlcnRlZEVuZCA9IGFmdGVyLmxlbmd0aCAtIHN1ZmZpeAogICAgICAgIHZhbCB0b3VjaGVkID0gc3BhbnMoYmVmb3JlKS5maWx0ZXIgeyBpdC5zdGFydCA8IHJlbW92ZWRFbmQgJiYgaXQuZW5kID4gcHJlZml4IHx8IChwcmVmaXggPT0gcmVtb3ZlZEVuZCAmJiBwcmVmaXggPiBpdC5zdGFydCAmJiBwcmVmaXggPCBpdC5lbmQpIH0KICAgICAgICBpZiAodG91Y2hlZC5pc0VtcHR5KCkpIHJldHVybiBlbXB0eUxpc3QoKQogICAgICAgIGlmIChwcmVmaXggPT0gcmVtb3ZlZEVuZCkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgcmFuZ2VzID0gdG91Y2hlZC5mbGF0TWFwIHsgc3BhbiAtPgogICAgICAgICAgICBsaXN0T2ZOb3ROdWxsKAogICAgICAgICAgICAgICAgKHNwYW4uc3RhcnQgdW50aWwgcHJlZml4KS50YWtlSWYgeyBzcGFuLnN0YXJ0IDwgcHJlZml4IH0sCiAgICAgICAgICAgICAgICAoaW5zZXJ0ZWRFbmQgdW50aWwgaW5zZXJ0ZWRFbmQgKyAoc3Bhbi5lbmQgLSByZW1vdmVkRW5kKSkudGFrZUlmIHsgc3Bhbi5lbmQgPiByZW1vdmVkRW5kIH0sCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJhbmdlcy5zb3J0ZWRCeSB7IGl0LmZpcnN0IH0KICAgIH0KCiAgICBmdW4gd2l0aG91dFN0cmF5TWFya3ModGV4dDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICBpZiAoIXRleHQuY29udGFpbnMoT1BFTikgJiYgIXRleHQuY29udGFpbnMoQ0xPU0UpKSByZXR1cm4gdGV4dAogICAgICAgIHZhbCBrZXB0ID0gQm9vbGVhbkFycmF5KHRleHQubGVuZ3RoKSB7IHRleHRbaXRdICE9IE9QRU4gJiYgdGV4dFtpdF0gIT0gQ0xPU0UgfQogICAgICAgIHNwYW5zKHRleHQpLmZvckVhY2ggeyBzcGFuIC0+CiAgICAgICAgICAgIGtlcHRbc3Bhbi5zdGFydF0gPSB0cnVlCiAgICAgICAgICAgIGtlcHRbc3Bhbi5lbmQgLSAxXSA9IHRydWUKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRleHQuZmlsdGVySW5kZXhlZCB7IGluZGV4LCBfIC0+IGtlcHRbaW5kZXhdIH0KICAgIH0KCiAgICBmdW4gZXhwYW5kKHRleHQ6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgaWYgKCFoYXNRdW90ZXModGV4dCkpIHJldHVybiB0ZXh0CiAgICAgICAgdmFsIG91dCA9IFN0cmluZ0J1aWxkZXIoKQogICAgICAgIHZhciBjb3BpZWQgPSAwCiAgICAgICAgc3BhbnModGV4dCkuZm9yRWFjaCB7IHNwYW4gLT4KICAgICAgICAgICAgdmFsIGJlZm9yZSA9IHRleHQuc3Vic3RyaW5nKGNvcGllZCwgc3Bhbi5zdGFydCkudHJpbUVuZCgnICcsICdcdCcpCiAgICAgICAgICAgIG91dC5hcHBlbmQoaWYgKGNvcGllZCA+IDApIGJlZm9yZS50cmltU3RhcnQoJyAnLCAnXHQnKSBlbHNlIGJlZm9yZSkKICAgICAgICAgICAgdmFsIGJsb2NrID0gc3Bhbi5xdW90ZS50cmltKCkubGluZXMoKS5qb2luVG9TdHJpbmcoIlxuIikgeyAiPiAkaXQiLnRyaW1FbmQoKSB9CiAgICAgICAgICAgIG91dC5hcHBlbmQoIlxuXG4iKS5hcHBlbmQoYmxvY2spLmFwcGVuZCgiXG5cbiIpCiAgICAgICAgICAgIGNvcGllZCA9IHNwYW4uZW5kCiAgICAgICAgfQogICAgICAgIG91dC5hcHBlbmQodGV4dC5zdWJzdHJpbmcoY29waWVkKS50cmltU3RhcnQoJyAnLCAnXHQnKSkKICAgICAgICByZXR1cm4gd2l0aG91dFN0cmF5TWFya3Mob3V0LnRvU3RyaW5nKCkpLnJlcGxhY2UoRVhUUkFfQkxBTktfTElORVMsICJcblxuIikudHJpbSgpCiAgICB9CgogICAgZnVuIHdpdGhvdXRRdW90ZXModGV4dDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICBpZiAoIWhhc1F1b3Rlcyh0ZXh0KSkgcmV0dXJuIHRleHQKICAgICAgICB2YWwgb3V0ID0gU3RyaW5nQnVpbGRlcigpCiAgICAgICAgdmFyIGNvcGllZCA9IDAKICAgICAgICBzcGFucyh0ZXh0KS5mb3JFYWNoIHsgc3BhbiAtPgogICAgICAgICAgICBvdXQuYXBwZW5kKHRleHQsIGNvcGllZCwgc3Bhbi5zdGFydCkuYXBwZW5kKCcgJykKICAgICAgICAgICAgY29waWVkID0gc3Bhbi5lbmQKICAgICAgICB9CiAgICAgICAgb3V0LmFwcGVuZCh0ZXh0LCBjb3BpZWQsIHRleHQubGVuZ3RoKQogICAgICAgIHJldHVybiB3aXRob3V0U3RyYXlNYXJrcyhvdXQudG9TdHJpbmcoKSkKICAgIH0KCiAgICBmdW4gcGxhaW4odGV4dDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICBpZiAoIWhhc1F1b3Rlcyh0ZXh0KSkgcmV0dXJuIHRleHQKICAgICAgICB2YWwgb3V0ID0gU3RyaW5nQnVpbGRlcigpCiAgICAgICAgdmFyIGNvcGllZCA9IDAKICAgICAgICBzcGFucyh0ZXh0KS5mb3JFYWNoIHsgc3BhbiAtPgogICAgICAgICAgICBvdXQuYXBwZW5kKHRleHQsIGNvcGllZCwgc3Bhbi5zdGFydCkuYXBwZW5kKE9QRU5JTkdfUVVPVEUpLmFwcGVuZChzcGFuLnF1b3RlLnRyaW0oKSkuYXBwZW5kKENMT1NJTkdfUVVPVEUpCiAgICAgICAgICAgIGNvcGllZCA9IHNwYW4uZW5kCiAgICAgICAgfQogICAgICAgIG91dC5hcHBlbmQodGV4dCwgY29waWVkLCB0ZXh0Lmxlbmd0aCkKICAgICAgICByZXR1cm4gd2l0aG91dFN0cmF5TWFya3Mob3V0LnRvU3RyaW5nKCkpCiAgICB9Cn0K
+package dev.huecoder.md3agent.ui.text
+
+data class QuoteSpan(val start: Int, val end: Int, val quote: String)
+
+data class QuotePill(val visualStart: Int, val visualEnd: Int, val span: QuoteSpan)
+
+class QuoteDisplay(val replacements: List<Pair<QuoteSpan, String>>, val pills: List<QuotePill>)
+
+object QuoteMarks {
+    const val OPEN = '\uE020'
+    const val CLOSE = '\uE021'
+    private const val LABEL_CHARS = 15
+    private const val ELLIPSIS = "…"
+    private const val OPENING_QUOTE = '“'
+    private const val CLOSING_QUOTE = '”'
+    private const val ICON_ROOM = "\u2007\u2007\u2007"
+    private const val CLOSE_ROOM = "\u2007\u2007\u2007"
+    private const val NO_BREAK_SPACE = '\u00A0'
+    private val WHITESPACE = Regex("""\s+""")
+    private val EXTRA_BLANK_LINES = Regex("""\n{3,}""")
+
+    fun hasQuotes(text: CharSequence): Boolean = text.contains(OPEN)
+
+    fun token(quote: String): String = "$OPEN${quote.filterNot { it == OPEN || it == CLOSE }.trim()}$CLOSE"
+
+    fun appended(text: String, quote: String): String = buildString {
+        append(text)
+        if (text.isNotEmpty() && !text.last().isWhitespace()) append(' ')
+        append(token(quote))
+        append(' ')
+    }
+
+    fun spans(text: CharSequence): List<QuoteSpan> {
+        val spans = mutableListOf<QuoteSpan>()
+        var open = -1
+        text.forEachIndexed { index, char ->
+            when (char) {
+                OPEN -> open = index
+                CLOSE -> if (open >= 0) {
+                    spans += QuoteSpan(open, index + 1, text.substring(open + 1, index))
+                    open = -1
+                }
+            }
+        }
+        return spans
+    }
+
+    fun label(quote: String): String {
+        val flat = quote.replace(WHITESPACE, " ").trim()
+        val cut = if (flat.length > LABEL_CHARS) flat.take(LABEL_CHARS).trimEnd() + ELLIPSIS else flat
+        return cut.replace(' ', NO_BREAK_SPACE)
+    }
+
+    fun display(text: CharSequence): QuoteDisplay {
+        val spans = spans(text)
+        var shift = 0
+        val replacements = mutableListOf<Pair<QuoteSpan, String>>()
+        val pills = spans.map { span ->
+            val shown = ICON_ROOM + label(span.quote) + CLOSE_ROOM
+            replacements += span to shown
+            val start = span.start + shift
+            shift += shown.length - (span.end - span.start)
+            QuotePill(start, start + shown.length, span)
+        }
+        return QuoteDisplay(replacements, pills)
+    }
+
+    fun brokenRanges(before: String, after: String): List<IntRange>? {
+        val prefix = before.commonPrefixWith(after).length
+        val suffix = before.substring(prefix).commonSuffixWith(after.substring(prefix)).length
+        val removedEnd = before.length - suffix
+        val insertedEnd = after.length - suffix
+        val touched = spans(before).filter { it.start < removedEnd && it.end > prefix || (prefix == removedEnd && prefix > it.start && prefix < it.end) }
+        if (touched.isEmpty()) return emptyList()
+        if (prefix == removedEnd) return null
+        val ranges = touched.flatMap { span ->
+            listOfNotNull(
+                (span.start until prefix).takeIf { span.start < prefix },
+                (insertedEnd until insertedEnd + (span.end - removedEnd)).takeIf { span.end > removedEnd },
+            )
+        }
+        return ranges.sortedBy { it.first }
+    }
+
+    fun withoutStrayMarks(text: String): String {
+        if (!text.contains(OPEN) && !text.contains(CLOSE)) return text
+        val kept = BooleanArray(text.length) { text[it] != OPEN && text[it] != CLOSE }
+        spans(text).forEach { span ->
+            kept[span.start] = true
+            kept[span.end - 1] = true
+        }
+        return text.filterIndexed { index, _ -> kept[index] }
+    }
+
+    fun expand(text: String): String {
+        if (!hasQuotes(text)) return text
+        val out = StringBuilder()
+        var copied = 0
+        spans(text).forEach { span ->
+            val before = text.substring(copied, span.start).trimEnd(' ', '\t')
+            out.append(if (copied > 0) before.trimStart(' ', '\t') else before)
+            val block = span.quote.trim().lines().joinToString("\n") { "> $it".trimEnd() }
+            out.append("\n\n").append(block).append("\n\n")
+            copied = span.end
+        }
+        out.append(text.substring(copied).trimStart(' ', '\t'))
+        return withoutStrayMarks(out.toString()).replace(EXTRA_BLANK_LINES, "\n\n").trim()
+    }
+
+    fun withoutQuotes(text: String): String {
+        if (!hasQuotes(text)) return text
+        val out = StringBuilder()
+        var copied = 0
+        spans(text).forEach { span ->
+            out.append(text, copied, span.start).append(' ')
+            copied = span.end
+        }
+        out.append(text, copied, text.length)
+        return withoutStrayMarks(out.toString())
+    }
+
+    fun plain(text: String): String {
+        if (!hasQuotes(text)) return text
+        val out = StringBuilder()
+        var copied = 0
+        spans(text).forEach { span ->
+            out.append(text, copied, span.start).append(OPENING_QUOTE).append(span.quote.trim()).append(CLOSING_QUOTE)
+            copied = span.end
+        }
+        out.append(text, copied, text.length)
+        return withoutStrayMarks(out.toString())
+    }
+}

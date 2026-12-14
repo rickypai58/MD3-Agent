@@ -1,1 +1,101 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudm9pY2UKCmltcG9ydCBhbmRyb2lkLnV0aWwuTG9nCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ2FuY2VsbGF0aW9uRXhjZXB0aW9uCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jb3JvdXRpbmVTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkpvYgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmNoYW5uZWxzLkNoYW5uZWwKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LkZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lk11dGFibGVTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LlN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuYXNTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LnJlY2VpdmVBc0Zsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKCmNsYXNzIFJlcGx5U3BlYWtlcihwcml2YXRlIHZhbCBzY29wZTogQ29yb3V0aW5lU2NvcGUsIHByaXZhdGUgdmFsIHN5bnRoZXNpemVyRmFjdG9yeTogc3VzcGVuZCAoKSAtPiBTcGVlY2hTeW50aGVzaXplcikgewogICAgcHJpdmF0ZSB2YWwgX3NwZWFraW5nSWQgPSBNdXRhYmxlU3RhdGVGbG93PFN0cmluZz8+KG51bGwpCiAgICBwcml2YXRlIHZhbCBfZmFpbHVyZXMgPSBDaGFubmVsPFN0cmluZz4oQ2hhbm5lbC5CVUZGRVJFRCkKICAgIHByaXZhdGUgdmFyIHNlc3Npb246IFNlc3Npb24/ID0gbnVsbAoKICAgIHZhbCBzcGVha2luZ0lkOiBTdGF0ZUZsb3c8U3RyaW5nPz4gPSBfc3BlYWtpbmdJZC5hc1N0YXRlRmxvdygpCgogICAgdmFsIGZhaWx1cmVzOiBGbG93PFN0cmluZz4gPSBfZmFpbHVyZXMucmVjZWl2ZUFzRmxvdygpCgogICAgZnVuIGZvbGxvdyhyZXBseUlkOiBTdHJpbmcsIHN0cmVhbWVkOiBTdHJpbmcpID0gc2Vzc2lvbkZvcihyZXBseUlkKS5wdXNoIHsgaXQucmVhZHkoc3RyZWFtZWQpIH0KCiAgICBmdW4gZmluaXNoKHJlcGx5SWQ6IFN0cmluZywgZnVsbDogU3RyaW5nKSA9IHNlc3Npb25Gb3IocmVwbHlJZCkuYXBwbHkgeyBwdXNoIHsgaXQucmVzdChmdWxsKSB9IH0uY2xvc2UoKQoKICAgIGZ1biBzcGVhayhyZXBseUlkOiBTdHJpbmcsIGZ1bGw6IFN0cmluZykgewogICAgICAgIHN0b3AoKQogICAgICAgIGZpbmlzaChyZXBseUlkLCBmdWxsKQogICAgfQoKICAgIGZ1biBzdG9wKCkgewogICAgICAgIHNlc3Npb24/LmNhbmNlbCgpCiAgICAgICAgc2Vzc2lvbiA9IG51bGwKICAgICAgICBfc3BlYWtpbmdJZC52YWx1ZSA9IG51bGwKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzZXNzaW9uRm9yKHJlcGx5SWQ6IFN0cmluZyk6IFNlc3Npb24gewogICAgICAgIHNlc3Npb24/LnRha2VJZiB7IGl0LnJlcGx5SWQgPT0gcmVwbHlJZCB9Py5sZXQgeyByZXR1cm4gaXQgfQogICAgICAgIHN0b3AoKQogICAgICAgIHJldHVybiBTZXNzaW9uKHJlcGx5SWQpLmFsc28gewogICAgICAgICAgICBzZXNzaW9uID0gaXQKICAgICAgICAgICAgX3NwZWFraW5nSWQudmFsdWUgPSByZXBseUlkCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgaW5uZXIgY2xhc3MgU2Vzc2lvbih2YWwgcmVwbHlJZDogU3RyaW5nKSB7CiAgICAgICAgcHJpdmF0ZSB2YWwgY2h1bmtlciA9IFNwZWVjaENodW5rZXIoKQogICAgICAgIHByaXZhdGUgdmFsIHRleHRzID0gQ2hhbm5lbDxTdHJpbmc+KENoYW5uZWwuVU5MSU1JVEVEKQogICAgICAgIHByaXZhdGUgdmFsIHByZXBhcmVkID0gQ2hhbm5lbDxQcmVwYXJlZFNwZWVjaD4oUFJFRkVUQ0gpIHsgKGl0IGFzPyBQcmVwYXJlZFNwZWVjaC5BdWRpbyk/LmZpbGU/LmRlbGV0ZSgpIH0KICAgICAgICBwcml2YXRlIHZhciBzeW50aGVzaXplcjogU3BlZWNoU3ludGhlc2l6ZXI/ID0gbnVsbAogICAgICAgIHByaXZhdGUgdmFsIGpvYjogSm9iID0gc2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIHZhbCBlbmdpbmUgPSBzeW50aGVzaXplckZhY3RvcnkoKS5hbHNvIHsgc3ludGhlc2l6ZXIgPSBpdCB9CiAgICAgICAgICAgICAgICBjb3JvdXRpbmVTY29wZSB7CiAgICAgICAgICAgICAgICAgICAgbGF1bmNoIHsKICAgICAgICAgICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvciAodGV4dCBpbiB0ZXh0cykgcHJlcGFyZWQuc2VuZChlbmdpbmUucHJlcGFyZSh0ZXh0KSkKICAgICAgICAgICAgICAgICAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHByZXBhcmVkLmNsb3NlKCkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBmb3IgKHNwZWVjaCBpbiBwcmVwYXJlZCkgZW5naW5lLnBsYXkoc3BlZWNoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGNhdGNoIChlOiBDYW5jZWxsYXRpb25FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIHRocm93IGUKICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBMb2cudyhUQUcsICJTcGVha2luZyBhIHJlcGx5IGZhaWxlZCIsIGUpCiAgICAgICAgICAgICAgICBfZmFpbHVyZXMudHJ5U2VuZChTcGVlY2hGYWlsdXJlLmRlc2NyaWJlKGUpKQogICAgICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICAgICAgZW5kKCkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgZnVuIHB1c2goY2h1bmtzOiAoU3BlZWNoQ2h1bmtlcikgLT4gTGlzdDxTdHJpbmc+KSA9IGNodW5rcyhjaHVua2VyKS5mb3JFYWNoIHsgdGV4dHMudHJ5U2VuZChpdCkgfQoKICAgICAgICBmdW4gY2xvc2UoKSA9IHRleHRzLmNsb3NlKCkKCiAgICAgICAgZnVuIGNhbmNlbCgpIHsKICAgICAgICAgICAgam9iLmNhbmNlbCgpCiAgICAgICAgICAgIHByZXBhcmVkLmNhbmNlbCgpCiAgICAgICAgICAgIHN5bnRoZXNpemVyPy5zdG9wKCkKICAgICAgICAgICAgc3ludGhlc2l6ZXI/LnJlbGVhc2UoKQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gZW5kKCkgewogICAgICAgICAgICBzeW50aGVzaXplcj8ucmVsZWFzZSgpCiAgICAgICAgICAgIGlmIChzZXNzaW9uID09PSB0aGlzKSB7CiAgICAgICAgICAgICAgICBzZXNzaW9uID0gbnVsbAogICAgICAgICAgICAgICAgX3NwZWFraW5nSWQudmFsdWUgPSBudWxsCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgVEFHID0gIlJlcGx5U3BlYWtlciIKICAgICAgICBjb25zdCB2YWwgUFJFRkVUQ0ggPSAxCiAgICB9Cn0K
+package dev.huecoder.md3agent.voice
+
+import android.util.Log
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.channels.Channel
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.receiveAsFlow
+import kotlinx.coroutines.launch
+
+class ReplySpeaker(private val scope: CoroutineScope, private val synthesizerFactory: suspend () -> SpeechSynthesizer) {
+    private val _speakingId = MutableStateFlow<String?>(null)
+    private val _failures = Channel<String>(Channel.BUFFERED)
+    private var session: Session? = null
+
+    val speakingId: StateFlow<String?> = _speakingId.asStateFlow()
+
+    val failures: Flow<String> = _failures.receiveAsFlow()
+
+    fun follow(replyId: String, streamed: String) = sessionFor(replyId).push { it.ready(streamed) }
+
+    fun finish(replyId: String, full: String) = sessionFor(replyId).apply { push { it.rest(full) } }.close()
+
+    fun speak(replyId: String, full: String) {
+        stop()
+        finish(replyId, full)
+    }
+
+    fun stop() {
+        session?.cancel()
+        session = null
+        _speakingId.value = null
+    }
+
+    private fun sessionFor(replyId: String): Session {
+        session?.takeIf { it.replyId == replyId }?.let { return it }
+        stop()
+        return Session(replyId).also {
+            session = it
+            _speakingId.value = replyId
+        }
+    }
+
+    private inner class Session(val replyId: String) {
+        private val chunker = SpeechChunker()
+        private val texts = Channel<String>(Channel.UNLIMITED)
+        private val prepared = Channel<PreparedSpeech>(PREFETCH) { (it as? PreparedSpeech.Audio)?.file?.delete() }
+        private var synthesizer: SpeechSynthesizer? = null
+        private val job: Job = scope.launch {
+            try {
+                val engine = synthesizerFactory().also { synthesizer = it }
+                coroutineScope {
+                    launch {
+                        try {
+                            for (text in texts) prepared.send(engine.prepare(text))
+                        } finally {
+                            prepared.close()
+                        }
+                    }
+                    for (speech in prepared) engine.play(speech)
+                }
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                Log.w(TAG, "Speaking a reply failed", e)
+                _failures.trySend(SpeechFailure.describe(e))
+            } finally {
+                end()
+            }
+        }
+
+        fun push(chunks: (SpeechChunker) -> List<String>) = chunks(chunker).forEach { texts.trySend(it) }
+
+        fun close() = texts.close()
+
+        fun cancel() {
+            job.cancel()
+            prepared.cancel()
+            synthesizer?.stop()
+            synthesizer?.release()
+        }
+
+        private fun end() {
+            synthesizer?.release()
+            if (session === this) {
+                session = null
+                _speakingId.value = null
+            }
+        }
+    }
+
+    private companion object {
+        const val TAG = "ReplySpeaker"
+        const val PREFETCH = 1
+    }
+}

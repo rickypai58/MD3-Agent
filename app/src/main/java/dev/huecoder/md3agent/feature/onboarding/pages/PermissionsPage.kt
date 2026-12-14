@@ -1,1 +1,112 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nLnBhZ2VzCgppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5TdHJpbmdSZXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuTGF1bmNoZWRFZmZlY3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy52ZWN0b3IuSW1hZ2VWZWN0b3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5MaWZlY3ljbGUKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5jb21wb3NlLkxpZmVjeWNsZUV2ZW50RWZmZWN0CmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuY29tcG9zZS5jb2xsZWN0QXNTdGF0ZVdpdGhMaWZlY3ljbGUKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMuTWF0ZXJpYWxTeW1ib2xzCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuRm9sZGVyCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuTWljCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuTm90aWZpY2F0aW9ucwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLlRlcm1pbmFsCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuVG91Y2hfYXBwCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWRmaWxsZWQuQ2hlY2tfY2lyY2xlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUub25ib2FyZGluZy5MQVRFX09SREVSCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nLk9uYm9hcmRpbmdTdGF0ZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUub25ib2FyZGluZy5QYWdlU2NhZmZvbGQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLm9uYm9hcmRpbmcucmV2ZWFsCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncy5EZXZpY2VBY2Nlc3NWaWV3TW9kZWwKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLnNldHRpbmdzLkRldmljZVBlcm1pc3Npb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLnNldHRpbmdzLlBlcm1pc3Npb25BY3Rpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLnNldHRpbmdzLlNldHRpbmdDYXJkCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncy5yZW1lbWJlclBlcm1pc3Npb25BY3Rpb25zCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnNoZWxsLkFjY2Vzc1N0YXR1cwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuYXBwVmlld01vZGVsCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5GaWxsZWRUb25hbEJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQnV0dG9uRGVmYXVsdHMKCkBDb21wb3NhYmxlCmZ1biBQZXJtaXNzaW9uc1BhZ2Uoc3RhdGU6IE9uYm9hcmRpbmdTdGF0ZSwgb25SZWZyZXNoZWQ6ICgpIC0+IFVuaXQpIHsKICAgIHZhbCBhY2Nlc3MgPSBhcHBWaWV3TW9kZWwoa2V5ID0gIm9uYm9hcmRpbmctYWNjZXNzIikgeyBEZXZpY2VBY2Nlc3NWaWV3TW9kZWwoaXQuYXBwQ29udGV4dCwgaXQuc2V0dGluZ3MsIGl0LnNoZWxsQWNjZXNzLCBpdC5kZXZpY2VGaWxlcywgaXQucGhvbmVDb250cm9sLCBpdC5oZWFsdGgpIH0KICAgIHZhbCBzdGF0dXNlcyBieSBhY2Nlc3MucGVybWlzc2lvbnMuY29sbGVjdEFzU3RhdGVXaXRoTGlmZWN5Y2xlKCkKICAgIHZhbCByZWZyZXNoID0geyBhY2Nlc3MucmVmcmVzaCgpOyBvblJlZnJlc2hlZCgpIH0KICAgIHZhbCBhY3Rpb25Gb3IgPSByZW1lbWJlclBlcm1pc3Npb25BY3Rpb25zKHJlZnJlc2ggPSByZWZyZXNoKQogICAgTGF1bmNoZWRFZmZlY3QoVW5pdCkgeyBhY2Nlc3MucmVmcmVzaCgpIH0KICAgIExpZmVjeWNsZUV2ZW50RWZmZWN0KExpZmVjeWNsZS5FdmVudC5PTl9SRVNVTUUpIHsgcmVmcmVzaCgpIH0KCiAgICB2YWwgcmVzdHJpY3RlZCA9IERldmljZVBlcm1pc3Npb24uUEhPTkVfQ09OVFJPTCBpbiBzdGF0ZS5taXNzaW5nUGVybWlzc2lvbnMgJiYKICAgICAgICBzdGF0dXNlc1tEZXZpY2VQZXJtaXNzaW9uLlBIT05FX0NPTlRST0xdICE9IEFjY2Vzc1N0YXR1cy5SRUFEWSAmJgogICAgICAgIEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLlRJUkFNSVNVCgogICAgUGFnZVNjYWZmb2xkKAogICAgICAgIHRpdGxlID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcub25ib2FyZGluZ19wZXJtaXNzaW9uc190aXRsZSksCiAgICAgICAgYm9keSA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLm9uYm9hcmRpbmdfcGVybWlzc2lvbnNfYm9keSksCiAgICApIHsKICAgICAgICBzdGF0ZS5taXNzaW5nUGVybWlzc2lvbnMuZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgcGVybWlzc2lvbiAtPgogICAgICAgICAgICB2YWwgc3RhdHVzID0gc3RhdHVzZXNbcGVybWlzc2lvbl0gPzogQWNjZXNzU3RhdHVzLlVOS05PV04KICAgICAgICAgICAgdmFsIHJlYWR5ID0gc3RhdHVzID09IEFjY2Vzc1N0YXR1cy5SRUFEWQogICAgICAgICAgICB2YWwgYWN0aW9uOiBQZXJtaXNzaW9uQWN0aW9uPyA9IGFjdGlvbkZvcihwZXJtaXNzaW9uLCBzdGF0dXMpCiAgICAgICAgICAgIFNldHRpbmdDYXJkKAogICAgICAgICAgICAgICAgaWNvbiA9IHBlcm1pc3Npb24uaWNvbiwKICAgICAgICAgICAgICAgIHRpdGxlID0gc3RyaW5nUmVzb3VyY2UocGVybWlzc2lvbi50aXRsZSksCiAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gc3RyaW5nUmVzb3VyY2UocGVybWlzc2lvbi5zdW1tYXJ5KSwKICAgICAgICAgICAgICAgIHN1bW1hcnlNYXhMaW5lcyA9IDEsCiAgICAgICAgICAgICAgICBvbkNsaWNrID0gYWN0aW9uPy5vbkNsaWNrPy50YWtlSWYgeyAhcmVhZHkgfSwKICAgICAgICAgICAgICAgIHRyYWlsaW5nID0gewogICAgICAgICAgICAgICAgICAgIGlmIChyZWFkeSkgewogICAgICAgICAgICAgICAgICAgICAgICBJY29uKE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkRmlsbGVkLkNoZWNrX2NpcmNsZSwgY29udGVudERlc2NyaXB0aW9uID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYWNjZXNzX3N0YXR1c19yZWFkeSksIHRpbnQgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnkpCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgYWN0aW9uPy5sZXQgeyBGaWxsZWRUb25hbEJ1dHRvbihvbkNsaWNrID0gaXQub25DbGljaywgY29udGVudFBhZGRpbmcgPSBCdXR0b25EZWZhdWx0cy5FeHRyYVNtYWxsQ29udGVudFBhZGRpbmcpIHsgVGV4dChzdHJpbmdSZXNvdXJjZShpdC5sYWJlbCkpIH0gfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnJldmVhbChtaW5PZigyICsgaW5kZXgsIExBU1RfQ0FSRF9PUkRFUikpLAogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIGlmIChyZXN0cmljdGVkKSB7CiAgICAgICAgICAgIFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcucGVybWlzc2lvbl9waG9uZV9jb250cm9sX3Jlc3RyaWN0ZWQpLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TWVkaXVtLCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwgbW9kaWZpZXIgPSBNb2RpZmllci5yZXZlYWwoTEFURV9PUkRFUikpCiAgICAgICAgfQogICAgfQp9Cgpwcml2YXRlIGNvbnN0IHZhbCBMQVNUX0NBUkRfT1JERVIgPSA1Cgpwcml2YXRlIHZhbCBEZXZpY2VQZXJtaXNzaW9uLmljb246IEltYWdlVmVjdG9yCiAgICBnZXQoKSA9IHdoZW4gKHRoaXMpIHsKICAgICAgICBEZXZpY2VQZXJtaXNzaW9uLk5PVElGSUNBVElPTlMgLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuTm90aWZpY2F0aW9ucwogICAgICAgIERldmljZVBlcm1pc3Npb24uTUlDUk9QSE9ORSAtPiBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5NaWMKICAgICAgICBEZXZpY2VQZXJtaXNzaW9uLlBIT05FX0NPTlRST0wgLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuVG91Y2hfYXBwCiAgICAgICAgRGV2aWNlUGVybWlzc2lvbi5BTExfRklMRVMgLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuRm9sZGVyCiAgICAgICAgZWxzZSAtPiBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5UZXJtaW5hbAogICAgfQoKQGdldDpTdHJpbmdSZXMKcHJpdmF0ZSB2YWwgRGV2aWNlUGVybWlzc2lvbi50aXRsZTogSW50CiAgICBnZXQoKSA9IHdoZW4gKHRoaXMpIHsKICAgICAgICBEZXZpY2VQZXJtaXNzaW9uLk5PVElGSUNBVElPTlMgLT4gUi5zdHJpbmcucGVybWlzc2lvbl9ub3RpZmljYXRpb25zCiAgICAgICAgRGV2aWNlUGVybWlzc2lvbi5NSUNST1BIT05FIC0+IFIuc3RyaW5nLnBlcm1pc3Npb25fbWljcm9waG9uZQogICAgICAgIERldmljZVBlcm1pc3Npb24uUEhPTkVfQ09OVFJPTCAtPiBSLnN0cmluZy5vbmJvYXJkaW5nX3Blcm1pc3Npb25fcGhvbmVfY29udHJvbF90aXRsZQogICAgICAgIERldmljZVBlcm1pc3Npb24uQUxMX0ZJTEVTIC0+IFIuc3RyaW5nLmFjY2Vzc19maWxlc19zaGFyZWQKICAgICAgICBlbHNlIC0+IFIuc3RyaW5nLmFjY2Vzc19tb2RlX3Rlcm11eAogICAgfQoKQGdldDpTdHJpbmdSZXMKcHJpdmF0ZSB2YWwgRGV2aWNlUGVybWlzc2lvbi5zdW1tYXJ5OiBJbnQKICAgIGdldCgpID0gd2hlbiAodGhpcykgewogICAgICAgIERldmljZVBlcm1pc3Npb24uTk9USUZJQ0FUSU9OUyAtPiBSLnN0cmluZy5vbmJvYXJkaW5nX3Blcm1pc3Npb25fbm90aWZpY2F0aW9ucwogICAgICAgIERldmljZVBlcm1pc3Npb24uTUlDUk9QSE9ORSAtPiBSLnN0cmluZy5vbmJvYXJkaW5nX3Blcm1pc3Npb25fbWljcm9waG9uZQogICAgICAgIERldmljZVBlcm1pc3Npb24uUEhPTkVfQ09OVFJPTCAtPiBSLnN0cmluZy5vbmJvYXJkaW5nX3Blcm1pc3Npb25fcGhvbmVfY29udHJvbAogICAgICAgIERldmljZVBlcm1pc3Npb24uQUxMX0ZJTEVTIC0+IFIuc3RyaW5nLm9uYm9hcmRpbmdfcGVybWlzc2lvbl9maWxlcwogICAgICAgIGVsc2UgLT4gUi5zdHJpbmcub25ib2FyZGluZ19wZXJtaXNzaW9uX3Rlcm11eAogICAgfQo=
+package dev.huecoder.md3agent.feature.onboarding.pages
+
+import android.os.Build
+import androidx.annotation.StringRes
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LifecycleEventEffect
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Folder
+import com.composables.icons.materialsymbols.rounded.Mic
+import com.composables.icons.materialsymbols.rounded.Notifications
+import com.composables.icons.materialsymbols.rounded.Terminal
+import com.composables.icons.materialsymbols.rounded.Touch_app
+import com.composables.icons.materialsymbols.roundedfilled.Check_circle
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.feature.onboarding.LATE_ORDER
+import dev.huecoder.md3agent.feature.onboarding.OnboardingState
+import dev.huecoder.md3agent.feature.onboarding.PageScaffold
+import dev.huecoder.md3agent.feature.onboarding.reveal
+import dev.huecoder.md3agent.feature.settings.DeviceAccessViewModel
+import dev.huecoder.md3agent.feature.settings.DevicePermission
+import dev.huecoder.md3agent.feature.settings.PermissionAction
+import dev.huecoder.md3agent.feature.settings.SettingCard
+import dev.huecoder.md3agent.feature.settings.rememberPermissionActions
+import dev.huecoder.md3agent.system.shell.AccessStatus
+import dev.huecoder.md3agent.ui.components.appViewModel
+import androidx.compose.material3.FilledTonalButton
+import androidx.compose.material3.ButtonDefaults
+
+@Composable
+fun PermissionsPage(state: OnboardingState, onRefreshed: () -> Unit) {
+    val access = appViewModel(key = "onboarding-access") { DeviceAccessViewModel(it.appContext, it.settings, it.shellAccess, it.deviceFiles, it.phoneControl, it.health) }
+    val statuses by access.permissions.collectAsStateWithLifecycle()
+    val refresh = { access.refresh(); onRefreshed() }
+    val actionFor = rememberPermissionActions(refresh = refresh)
+    LaunchedEffect(Unit) { access.refresh() }
+    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { refresh() }
+
+    val restricted = DevicePermission.PHONE_CONTROL in state.missingPermissions &&
+        statuses[DevicePermission.PHONE_CONTROL] != AccessStatus.READY &&
+        Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
+
+    PageScaffold(
+        title = stringResource(R.string.onboarding_permissions_title),
+        body = stringResource(R.string.onboarding_permissions_body),
+    ) {
+        state.missingPermissions.forEachIndexed { index, permission ->
+            val status = statuses[permission] ?: AccessStatus.UNKNOWN
+            val ready = status == AccessStatus.READY
+            val action: PermissionAction? = actionFor(permission, status)
+            SettingCard(
+                icon = permission.icon,
+                title = stringResource(permission.title),
+                summary = stringResource(permission.summary),
+                summaryMaxLines = 1,
+                onClick = action?.onClick?.takeIf { !ready },
+                trailing = {
+                    if (ready) {
+                        Icon(MaterialSymbols.RoundedFilled.Check_circle, contentDescription = stringResource(R.string.access_status_ready), tint = MaterialTheme.colorScheme.primary)
+                    } else {
+                        action?.let { FilledTonalButton(onClick = it.onClick, contentPadding = ButtonDefaults.ExtraSmallContentPadding) { Text(stringResource(it.label)) } }
+                    }
+                },
+                modifier = Modifier.reveal(minOf(2 + index, LAST_CARD_ORDER)),
+            )
+        }
+        if (restricted) {
+            Text(stringResource(R.string.permission_phone_control_restricted), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.reveal(LATE_ORDER))
+        }
+    }
+}
+
+private const val LAST_CARD_ORDER = 5
+
+private val DevicePermission.icon: ImageVector
+    get() = when (this) {
+        DevicePermission.NOTIFICATIONS -> MaterialSymbols.Rounded.Notifications
+        DevicePermission.MICROPHONE -> MaterialSymbols.Rounded.Mic
+        DevicePermission.PHONE_CONTROL -> MaterialSymbols.Rounded.Touch_app
+        DevicePermission.ALL_FILES -> MaterialSymbols.Rounded.Folder
+        else -> MaterialSymbols.Rounded.Terminal
+    }
+
+@get:StringRes
+private val DevicePermission.title: Int
+    get() = when (this) {
+        DevicePermission.NOTIFICATIONS -> R.string.permission_notifications
+        DevicePermission.MICROPHONE -> R.string.permission_microphone
+        DevicePermission.PHONE_CONTROL -> R.string.onboarding_permission_phone_control_title
+        DevicePermission.ALL_FILES -> R.string.access_files_shared
+        else -> R.string.access_mode_termux
+    }
+
+@get:StringRes
+private val DevicePermission.summary: Int
+    get() = when (this) {
+        DevicePermission.NOTIFICATIONS -> R.string.onboarding_permission_notifications
+        DevicePermission.MICROPHONE -> R.string.onboarding_permission_microphone
+        DevicePermission.PHONE_CONTROL -> R.string.onboarding_permission_phone_control
+        DevicePermission.ALL_FILES -> R.string.onboarding_permission_files
+        else -> R.string.onboarding_permission_termux
+    }

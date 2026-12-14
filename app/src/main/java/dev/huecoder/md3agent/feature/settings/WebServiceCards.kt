@@ -1,1 +1,204 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5ob3Jpem9udGFsU2Nyb2xsCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5yZW1lbWJlclNjcm9sbFN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udGV4dC5LZXlib2FyZE9wdGlvbnMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN1Z2dlc3Rpb25DaGlwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdSZXNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmlucHV0LktleWJvYXJkVHlwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLk1hdGVyaWFsU3ltYm9scwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkFydGljbGUKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5BdXRvX2ZpeF9oaWdoCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuRGF0YV9vYmplY3QKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5QYXJ0bHlfY2xvdWR5X2RheQppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLlRyYXZlbF9leHBsb3JlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuQ3VzdG9tU2VhcmNoCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5GZXRjaEJhY2tlbmQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkZldGNoU2V0dGluZ3MKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlNlYXJjaEJhY2tlbmQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlNlYXJjaE1ldGhvZAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuU2VhcmNoUHJlc2V0cwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuU2VhcmNoU2V0dGluZ3MKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLldlYXRoZXJTZXR0aW5ncwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuRm9ybUZpZWxkCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5TZWN0aW9uRm9sZHMKCmludGVybmFsIGZ1biBDYXJkR3JvdXBTY29wZS5zZWFyY2hTZXJ2aWNlQ2FyZHMoc2VhcmNoOiBTZWFyY2hTZXR0aW5ncywgZm9sZHM6IFNlY3Rpb25Gb2xkcywgb25DaGFuZ2U6IChTZWFyY2hTZXR0aW5ncykgLT4gVW5pdCkgewogICAgY2FyZCgic2VhcmNoLWJhY2tlbmQiKSB7IHNoYXBlIC0+CiAgICAgICAgU2V0dGluZ0NhcmQoCiAgICAgICAgICAgIGljb24gPSBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5UcmF2ZWxfZXhwbG9yZSwKICAgICAgICAgICAgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy50b29sc19zZWN0aW9uX3NlYXJjaCksCiAgICAgICAgICAgIHNoYXBlID0gc2hhcGUsCiAgICAgICAgICAgIGluZGVudEJlbG93ID0gZmFsc2UsCiAgICAgICAgICAgIGJlbG93ID0geyBDaG9pY2VQaWxsKFNFQVJDSF9DSE9JQ0VTLCBzZWFyY2guYmFja2VuZCwgeyBvbkNoYW5nZShzZWFyY2guY29weShiYWNrZW5kID0gaXQpKSB9LCBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwgZmlsbFdpZHRoID0gdHJ1ZSwgaGVpZ2h0ID0gQ0hPSUNFX0hFSUdIVCkgfSwKICAgICAgICApCiAgICB9CiAgICB3aGVuIChzZWFyY2guYmFja2VuZCkgewogICAgICAgIFNlYXJjaEJhY2tlbmQuSFRNTF9TQ1JBUEUgLT4gVW5pdAogICAgICAgIFNlYXJjaEJhY2tlbmQuU0VBUlhORyAtPiBjYXJkKCJzZWFyY2gtZmllbGRzIikgeyBzaGFwZSAtPgogICAgICAgICAgICBGaWVsZHNDYXJkKHNoYXBlKSB7CiAgICAgICAgICAgICAgICBGb3JtRmllbGQoCiAgICAgICAgICAgICAgICAgICAgdmFsdWUgPSBzZWFyY2guc2VhcnhuZ1VybCwKICAgICAgICAgICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyBvbkNoYW5nZShzZWFyY2guY29weShzZWFyeG5nVXJsID0gaXQpKSB9LAogICAgICAgICAgICAgICAgICAgIGxhYmVsID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcudG9vbHNfc2VhcnhuZ191cmwpLAogICAgICAgICAgICAgICAgICAgIHBsYWNlaG9sZGVyID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcudG9vbHNfc2VhcnhuZ191cmxfcGxhY2Vob2xkZXIpLAogICAgICAgICAgICAgICAgICAgIGtleWJvYXJkT3B0aW9ucyA9IEtleWJvYXJkT3B0aW9ucyhrZXlib2FyZFR5cGUgPSBLZXlib2FyZFR5cGUuVXJpKSwKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIFNlYXJjaEJhY2tlbmQuQlJBVkVfQVBJIC0+IGNhcmQoInNlYXJjaC1maWVsZHMiKSB7IHNoYXBlIC0+CiAgICAgICAgICAgIEZpZWxkc0NhcmQoc2hhcGUpIHsgU2VjcmV0RmllbGQoc2VhcmNoLmFwaUtleSwgeyBvbkNoYW5nZShzZWFyY2guY29weShhcGlLZXkgPSBpdCkpIH0sIHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnRvb2xzX3NlYXJjaF9hcGlfa2V5KSkgfQogICAgICAgIH0KICAgICAgICBTZWFyY2hCYWNrZW5kLkNVU1RPTSAtPiBjdXN0b21TZWFyY2hDYXJkcyhzZWFyY2guY3VzdG9tLCBmb2xkcykgeyBvbkNoYW5nZShzZWFyY2guY29weShjdXN0b20gPSBpdCkpIH0KICAgIH0KfQoKcHJpdmF0ZSBmdW4gQ2FyZEdyb3VwU2NvcGUuY3VzdG9tU2VhcmNoQ2FyZHMoY3VzdG9tOiBDdXN0b21TZWFyY2gsIGZvbGRzOiBTZWN0aW9uRm9sZHMsIG9uQ2hhbmdlOiAoQ3VzdG9tU2VhcmNoKSAtPiBVbml0KSB7CiAgICBjYXJkKCJzZWFyY2gtdGVtcGxhdGVzIikgeyBzaGFwZSAtPgogICAgICAgIFNldHRpbmdDYXJkKAogICAgICAgICAgICBpY29uID0gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuQXV0b19maXhfaGlnaCwKICAgICAgICAgICAgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy50b29sc19zZWFyY2hfY3VzdG9tX3RlbXBsYXRlcyksCiAgICAgICAgICAgIHN1bW1hcnkgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy50b29sc19zZWFyY2hfY3VzdG9tX3RlbXBsYXRlc19oaW50KSwKICAgICAgICAgICAgc2hhcGUgPSBzaGFwZSwKICAgICAgICAgICAgaW5kZW50QmVsb3cgPSBmYWxzZSwKICAgICAgICAgICAgYmVsb3cgPSB7CiAgICAgICAgICAgICAgICBSb3coTW9kaWZpZXIuaG9yaXpvbnRhbFNjcm9sbChyZW1lbWJlclNjcm9sbFN0YXRlKCkpLCBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg4LmRwKSkgewogICAgICAgICAgICAgICAgICAgIFNlYXJjaFByZXNldHMuYWxsLmZvckVhY2ggeyBwcmVzZXQgLT4gU3VnZ2VzdGlvbkNoaXAob25DbGljayA9IHsgb25DaGFuZ2UocHJlc2V0LmFwcGx5VG8oY3VzdG9tKSkgfSwgbGFiZWwgPSB7IFRleHQocHJlc2V0Lm5hbWUpIH0pIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSwKICAgICAgICApCiAgICB9CiAgICBjYXJkKCJzZWFyY2gtY3VzdG9tLXJlcXVlc3QiKSB7IHNoYXBlIC0+CiAgICAgICAgRmllbGRzQ2FyZChzaGFwZSkgewogICAgICAgICAgICBGb3JtRmllbGQoCiAgICAgICAgICAgICAgICB2YWx1ZSA9IGN1c3RvbS51cmwsCiAgICAgICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyBvbkNoYW5nZShjdXN0b20uY29weSh1cmwgPSBpdCkpIH0sCiAgICAgICAgICAgICAgICBsYWJlbCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnRvb2xzX3NlYXJjaF9jdXN0b21fdXJsKSwKICAgICAgICAgICAgICAgIHBsYWNlaG9sZGVyID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcudG9vbHNfc2VhcmNoX2N1c3RvbV91cmxfcGxhY2Vob2xkZXIpLAogICAgICAgICAgICAgICAgc3VwcG9ydGluZ1RleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy50b29sc19zZWFyY2hfY3VzdG9tX3BsYWNlaG9sZGVycyksCiAgICAgICAgICAgICAgICBrZXlib2FyZE9wdGlvbnMgPSBLZXlib2FyZE9wdGlvbnMoa2V5Ym9hcmRUeXBlID0gS2V5Ym9hcmRUeXBlLlVyaSksCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICApCiAgICAgICAgICAgIENob2ljZVBpbGwoTUVUSE9EX0NIT0lDRVMsIGN1c3RvbS5tZXRob2QsIHsgb25DaGFuZ2UoY3VzdG9tLmNvcHkobWV0aG9kID0gaXQpKSB9LCBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwgZmlsbFdpZHRoID0gdHJ1ZSwgaGVpZ2h0ID0gQ0hPSUNFX0hFSUdIVCkKICAgICAgICAgICAgaWYgKGN1c3RvbS5tZXRob2QgPT0gU2VhcmNoTWV0aG9kLlBPU1QpIHsKICAgICAgICAgICAgICAgIEZvcm1GaWVsZCgKICAgICAgICAgICAgICAgICAgICB2YWx1ZSA9IGN1c3RvbS5ib2R5LAogICAgICAgICAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IG9uQ2hhbmdlKGN1c3RvbS5jb3B5KGJvZHkgPSBpdCkpIH0sCiAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy50b29sc19zZWFyY2hfY3VzdG9tX2JvZHkpLAogICAgICAgICAgICAgICAgICAgIHNpbmdsZUxpbmUgPSBmYWxzZSwKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgICAgIFNlY3JldEZpZWxkKGN1c3RvbS5hcGlLZXksIHsgb25DaGFuZ2UoY3VzdG9tLmNvcHkoYXBpS2V5ID0gaXQpKSB9LCBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy50b29sc19zZWFyY2hfYXBpX2tleSkpCiAgICAgICAgfQogICAgfQogICAgaGVhZGVyc0NhcmQoY3VzdG9tLmhlYWRlcnMsIGZvbGRzLmlzT3BlbihIRUFERVJTX0ZPTEQpLCB7IGZvbGRzLnRvZ2dsZShIRUFERVJTX0ZPTEQpIH0pIHsgb25DaGFuZ2UoY3VzdG9tLmNvcHkoaGVhZGVycyA9IGl0KSkgfQogICAgZm9sZENhcmQoCiAgICAgICAgaWNvbiA9IE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLkRhdGFfb2JqZWN0LAogICAgICAgIHRpdGxlID0gUi5zdHJpbmcudG9vbHNfc2VhcmNoX2N1c3RvbV9yZXNwb25zZSwKICAgICAgICBleHBhbmRlZCA9IGZvbGRzLmlzT3BlbihSRVNQT05TRV9GT0xEKSwKICAgICAgICBvblRvZ2dsZSA9IHsgZm9sZHMudG9nZ2xlKFJFU1BPTlNFX0ZPTEQpIH0sCiAgICAgICAgc3VtbWFyeSA9IHsgc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcudG9vbHNfc2VhcmNoX2N1c3RvbV9yZXNwb25zZV9zdW1tYXJ5LCBjdXN0b20ucmVzdWx0c1BhdGguaWZCbGFuayB7ICLCtyIgfSkgfSwKICAgICkgewogICAgICAgIEZvcm1GaWVsZChjdXN0b20ucmVzdWx0c1BhdGgsIHsgb25DaGFuZ2UoY3VzdG9tLmNvcHkocmVzdWx0c1BhdGggPSBpdCkpIH0sIHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnRvb2xzX3NlYXJjaF9jdXN0b21fcmVzdWx0c19wYXRoKSwgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSkKICAgICAgICBGb3JtRmllbGQoY3VzdG9tLnRpdGxlRmllbGQsIHsgb25DaGFuZ2UoY3VzdG9tLmNvcHkodGl0bGVGaWVsZCA9IGl0KSkgfSwgc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcudG9vbHNfc2VhcmNoX2N1c3RvbV90aXRsZV9maWVsZCksIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkpCiAgICAgICAgRm9ybUZpZWxkKGN1c3RvbS5saW5rRmllbGQsIHsgb25DaGFuZ2UoY3VzdG9tLmNvcHkobGlua0ZpZWxkID0gaXQpKSB9LCBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy50b29sc19zZWFyY2hfY3VzdG9tX2xpbmtfZmllbGQpLCBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKQogICAgICAgIEZvcm1GaWVsZChjdXN0b20uc25pcHBldEZpZWxkcywgeyBvbkNoYW5nZShjdXN0b20uY29weShzbmlwcGV0RmllbGRzID0gaXQpKSB9LCBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy50b29sc19zZWFyY2hfY3VzdG9tX3NuaXBwZXRfZmllbGRzKSwgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSkKICAgIH0KfQoKaW50ZXJuYWwgZnVuIENhcmRHcm91cFNjb3BlLmZldGNoU2VydmljZUNhcmRzKGZldGNoOiBGZXRjaFNldHRpbmdzLCBvbkNoYW5nZTogKEZldGNoU2V0dGluZ3MpIC0+IFVuaXQpIHsKICAgIGNhcmQoImZldGNoLWJhY2tlbmQiKSB7IHNoYXBlIC0+CiAgICAgICAgU2V0dGluZ0NhcmQoCiAgICAgICAgICAgIGljb24gPSBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5BcnRpY2xlLAogICAgICAgICAgICB0aXRsZSA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnRvb2xzX3NlY3Rpb25fZmV0Y2gpLAogICAgICAgICAgICBzdW1tYXJ5ID0gc3RyaW5nUmVzb3VyY2UoZmV0Y2guYmFja2VuZC5oaW50KSwKICAgICAgICAgICAgc2hhcGUgPSBzaGFwZSwKICAgICAgICAgICAgaW5kZW50QmVsb3cgPSBmYWxzZSwKICAgICAgICAgICAgYmVsb3cgPSB7IENob2ljZVBpbGwoRkVUQ0hfQ0hPSUNFUywgZmV0Y2guYmFja2VuZCwgeyBvbkNoYW5nZShmZXRjaC5jb3B5KGJhY2tlbmQgPSBpdCkpIH0sIE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLCBmaWxsV2lkdGggPSB0cnVlLCBoZWlnaHQgPSBDSE9JQ0VfSEVJR0hUKSB9LAogICAgICAgICkKICAgIH0KICAgIHdoZW4gKGZldGNoLmJhY2tlbmQpIHsKICAgICAgICBGZXRjaEJhY2tlbmQuRElSRUNUIC0+IFVuaXQKICAgICAgICBGZXRjaEJhY2tlbmQuSklOQV9SRUFERVIgLT4gY2FyZCgiZmV0Y2gtZmllbGRzIikgeyBzaGFwZSAtPgogICAgICAgICAgICBGaWVsZHNDYXJkKHNoYXBlKSB7IFNlY3JldEZpZWxkKGZldGNoLmppbmFBcGlLZXksIHsgb25DaGFuZ2UoZmV0Y2guY29weShqaW5hQXBpS2V5ID0gaXQpKSB9LCBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy50b29sc19mZXRjaF9hcGlfa2V5KSkgfQogICAgICAgIH0KICAgICAgICBGZXRjaEJhY2tlbmQuQ1VTVE9NIC0+IGNhcmQoImZldGNoLWZpZWxkcyIpIHsgc2hhcGUgLT4KICAgICAgICAgICAgRmllbGRzQ2FyZChzaGFwZSkgewogICAgICAgICAgICAgICAgRm9ybUZpZWxkKAogICAgICAgICAgICAgICAgICAgIHZhbHVlID0gZmV0Y2guY3VzdG9tVXJsLAogICAgICAgICAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IG9uQ2hhbmdlKGZldGNoLmNvcHkoY3VzdG9tVXJsID0gaXQpKSB9LAogICAgICAgICAgICAgICAgICAgIGxhYmVsID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcudG9vbHNfZmV0Y2hfY3VzdG9tX3VybCksCiAgICAgICAgICAgICAgICAgICAgcGxhY2Vob2xkZXIgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy50b29sc19mZXRjaF9jdXN0b21fdXJsX3BsYWNlaG9sZGVyKSwKICAgICAgICAgICAgICAgICAgICBrZXlib2FyZE9wdGlvbnMgPSBLZXlib2FyZE9wdGlvbnMoa2V5Ym9hcmRUeXBlID0gS2V5Ym9hcmRUeXBlLlVyaSksCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIFNlY3JldEZpZWxkKGZldGNoLmN1c3RvbUFwaUtleSwgeyBvbkNoYW5nZShmZXRjaC5jb3B5KGN1c3RvbUFwaUtleSA9IGl0KSkgfSwgc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcudG9vbHNfZmV0Y2hfYXBpX2tleSkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCmludGVybmFsIGZ1biBDYXJkR3JvdXBTY29wZS53ZWF0aGVyU2VydmljZUNhcmRzKHdlYXRoZXI6IFdlYXRoZXJTZXR0aW5ncywgb25DaGFuZ2U6IChXZWF0aGVyU2V0dGluZ3MpIC0+IFVuaXQpIHsKICAgIGNhcmQoIndlYXRoZXIiKSB7IHNoYXBlIC0+CiAgICAgICAgRm9ybUNhcmQoCiAgICAgICAgICAgIGljb24gPSBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5QYXJ0bHlfY2xvdWR5X2RheSwKICAgICAgICAgICAgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy50b29sc193ZWF0aGVyX3RpdGxlKSwKICAgICAgICAgICAgc2hhcGUgPSBzaGFwZSwKICAgICAgICApIHsKICAgICAgICAgICAgRm9ybUZpZWxkKAogICAgICAgICAgICAgICAgdmFsdWUgPSB3ZWF0aGVyLmZvcmVjYXN0VXJsLAogICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgb25DaGFuZ2Uod2VhdGhlci5jb3B5KGZvcmVjYXN0VXJsID0gaXQpKSB9LAogICAgICAgICAgICAgICAgbGFiZWwgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy50b29sc193ZWF0aGVyX2ZvcmVjYXN0X3VybCksCiAgICAgICAgICAgICAgICBrZXlib2FyZE9wdGlvbnMgPSBLZXlib2FyZE9wdGlvbnMoa2V5Ym9hcmRUeXBlID0gS2V5Ym9hcmRUeXBlLlVyaSksCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICApCiAgICAgICAgICAgIEZvcm1GaWVsZCgKICAgICAgICAgICAgICAgIHZhbHVlID0gd2VhdGhlci5nZW9jb2RpbmdVcmwsCiAgICAgICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyBvbkNoYW5nZSh3ZWF0aGVyLmNvcHkoZ2VvY29kaW5nVXJsID0gaXQpKSB9LAogICAgICAgICAgICAgICAgbGFiZWwgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy50b29sc193ZWF0aGVyX2dlb2NvZGluZ191cmwpLAogICAgICAgICAgICAgICAga2V5Ym9hcmRPcHRpb25zID0gS2V5Ym9hcmRPcHRpb25zKGtleWJvYXJkVHlwZSA9IEtleWJvYXJkVHlwZS5VcmkpLAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KfQoKcHJpdmF0ZSB2YWwgU0VBUkNIX0NIT0lDRVMgPSBTZWFyY2hCYWNrZW5kLmVudHJpZXMubWFwIHsgQ2hvaWNlKGl0LCBpdC5sYWJlbCkgfQoKcHJpdmF0ZSB2YWwgTUVUSE9EX0NIT0lDRVMgPSBsaXN0T2YoQ2hvaWNlKFNlYXJjaE1ldGhvZC5HRVQsIFIuc3RyaW5nLnRvb2xzX3NlYXJjaF9tZXRob2RfZ2V0KSwgQ2hvaWNlKFNlYXJjaE1ldGhvZC5QT1NULCBSLnN0cmluZy50b29sc19zZWFyY2hfbWV0aG9kX3Bvc3QpKQoKcHJpdmF0ZSBjb25zdCB2YWwgSEVBREVSU19GT0xEID0gInNlYXJjaC1oZWFkZXJzIgpwcml2YXRlIGNvbnN0IHZhbCBSRVNQT05TRV9GT0xEID0gInNlYXJjaC1yZXNwb25zZSIKCnByaXZhdGUgdmFsIEZFVENIX0NIT0lDRVMgPSBGZXRjaEJhY2tlbmQuZW50cmllcy5tYXAgeyBDaG9pY2UoaXQsIGl0LmxhYmVsKSB9Cgpwcml2YXRlIHZhbCBTZWFyY2hCYWNrZW5kLmxhYmVsOiBJbnQKICAgIGdldCgpID0gd2hlbiAodGhpcykgewogICAgICAgIFNlYXJjaEJhY2tlbmQuSFRNTF9TQ1JBUEUgLT4gUi5zdHJpbmcudG9vbHNfc2VhcmNoX2JhY2tlbmRfaHRtbAogICAgICAgIFNlYXJjaEJhY2tlbmQuU0VBUlhORyAtPiBSLnN0cmluZy50b29sc19zZWFyY2hfYmFja2VuZF9zZWFyeG5nCiAgICAgICAgU2VhcmNoQmFja2VuZC5CUkFWRV9BUEkgLT4gUi5zdHJpbmcudG9vbHNfc2VhcmNoX2JhY2tlbmRfYnJhdmUKICAgICAgICBTZWFyY2hCYWNrZW5kLkNVU1RPTSAtPiBSLnN0cmluZy50b29sc19zZWFyY2hfYmFja2VuZF9jdXN0b20KICAgIH0KCnByaXZhdGUgdmFsIEZldGNoQmFja2VuZC5sYWJlbDogSW50CiAgICBnZXQoKSA9IHdoZW4gKHRoaXMpIHsKICAgICAgICBGZXRjaEJhY2tlbmQuRElSRUNUIC0+IFIuc3RyaW5nLnRvb2xzX2ZldGNoX2JhY2tlbmRfZGlyZWN0CiAgICAgICAgRmV0Y2hCYWNrZW5kLkpJTkFfUkVBREVSIC0+IFIuc3RyaW5nLnRvb2xzX2ZldGNoX2JhY2tlbmRfamluYQogICAgICAgIEZldGNoQmFja2VuZC5DVVNUT00gLT4gUi5zdHJpbmcudG9vbHNfZmV0Y2hfYmFja2VuZF9jdXN0b20KICAgIH0KCnByaXZhdGUgdmFsIEZldGNoQmFja2VuZC5oaW50OiBJbnQKICAgIGdldCgpID0gd2hlbiAodGhpcykgewogICAgICAgIEZldGNoQmFja2VuZC5ESVJFQ1QgLT4gUi5zdHJpbmcudG9vbHNfZmV0Y2hfYmFja2VuZF9kaXJlY3RfaGludAogICAgICAgIEZldGNoQmFja2VuZC5KSU5BX1JFQURFUiAtPiBSLnN0cmluZy50b29sc19mZXRjaF9iYWNrZW5kX2ppbmFfaGludAogICAgICAgIEZldGNoQmFja2VuZC5DVVNUT00gLT4gUi5zdHJpbmcudG9vbHNfZmV0Y2hfYmFja2VuZF9jdXN0b21faGludAogICAgfQo=
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material3.SuggestionChip
+import androidx.compose.material3.Text
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Article
+import com.composables.icons.materialsymbols.rounded.Auto_fix_high
+import com.composables.icons.materialsymbols.rounded.Data_object
+import com.composables.icons.materialsymbols.rounded.Partly_cloudy_day
+import com.composables.icons.materialsymbols.rounded.Travel_explore
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.settings.CustomSearch
+import dev.huecoder.md3agent.data.settings.FetchBackend
+import dev.huecoder.md3agent.data.settings.FetchSettings
+import dev.huecoder.md3agent.data.settings.SearchBackend
+import dev.huecoder.md3agent.data.settings.SearchMethod
+import dev.huecoder.md3agent.data.settings.SearchPresets
+import dev.huecoder.md3agent.data.settings.SearchSettings
+import dev.huecoder.md3agent.data.settings.WeatherSettings
+import dev.huecoder.md3agent.ui.components.FormField
+import dev.huecoder.md3agent.ui.components.SectionFolds
+
+internal fun CardGroupScope.searchServiceCards(search: SearchSettings, folds: SectionFolds, onChange: (SearchSettings) -> Unit) {
+    card("search-backend") { shape ->
+        SettingCard(
+            icon = MaterialSymbols.Rounded.Travel_explore,
+            title = stringResource(R.string.tools_section_search),
+            shape = shape,
+            indentBelow = false,
+            below = { ChoicePill(SEARCH_CHOICES, search.backend, { onChange(search.copy(backend = it)) }, Modifier.fillMaxWidth(), fillWidth = true, height = CHOICE_HEIGHT) },
+        )
+    }
+    when (search.backend) {
+        SearchBackend.HTML_SCRAPE -> Unit
+        SearchBackend.SEARXNG -> card("search-fields") { shape ->
+            FieldsCard(shape) {
+                FormField(
+                    value = search.searxngUrl,
+                    onValueChange = { onChange(search.copy(searxngUrl = it)) },
+                    label = stringResource(R.string.tools_searxng_url),
+                    placeholder = stringResource(R.string.tools_searxng_url_placeholder),
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri),
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            }
+        }
+        SearchBackend.BRAVE_API -> card("search-fields") { shape ->
+            FieldsCard(shape) { SecretField(search.apiKey, { onChange(search.copy(apiKey = it)) }, stringResource(R.string.tools_search_api_key)) }
+        }
+        SearchBackend.CUSTOM -> customSearchCards(search.custom, folds) { onChange(search.copy(custom = it)) }
+    }
+}
+
+private fun CardGroupScope.customSearchCards(custom: CustomSearch, folds: SectionFolds, onChange: (CustomSearch) -> Unit) {
+    card("search-templates") { shape ->
+        SettingCard(
+            icon = MaterialSymbols.Rounded.Auto_fix_high,
+            title = stringResource(R.string.tools_search_custom_templates),
+            summary = stringResource(R.string.tools_search_custom_templates_hint),
+            shape = shape,
+            indentBelow = false,
+            below = {
+                Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    SearchPresets.all.forEach { preset -> SuggestionChip(onClick = { onChange(preset.applyTo(custom)) }, label = { Text(preset.name) }) }
+                }
+            },
+        )
+    }
+    card("search-custom-request") { shape ->
+        FieldsCard(shape) {
+            FormField(
+                value = custom.url,
+                onValueChange = { onChange(custom.copy(url = it)) },
+                label = stringResource(R.string.tools_search_custom_url),
+                placeholder = stringResource(R.string.tools_search_custom_url_placeholder),
+                supportingText = stringResource(R.string.tools_search_custom_placeholders),
+                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri),
+                modifier = Modifier.fillMaxWidth(),
+            )
+            ChoicePill(METHOD_CHOICES, custom.method, { onChange(custom.copy(method = it)) }, Modifier.fillMaxWidth(), fillWidth = true, height = CHOICE_HEIGHT)
+            if (custom.method == SearchMethod.POST) {
+                FormField(
+                    value = custom.body,
+                    onValueChange = { onChange(custom.copy(body = it)) },
+                    label = stringResource(R.string.tools_search_custom_body),
+                    singleLine = false,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            }
+            SecretField(custom.apiKey, { onChange(custom.copy(apiKey = it)) }, stringResource(R.string.tools_search_api_key))
+        }
+    }
+    headersCard(custom.headers, folds.isOpen(HEADERS_FOLD), { folds.toggle(HEADERS_FOLD) }) { onChange(custom.copy(headers = it)) }
+    foldCard(
+        icon = MaterialSymbols.Rounded.Data_object,
+        title = R.string.tools_search_custom_response,
+        expanded = folds.isOpen(RESPONSE_FOLD),
+        onToggle = { folds.toggle(RESPONSE_FOLD) },
+        summary = { stringResource(R.string.tools_search_custom_response_summary, custom.resultsPath.ifBlank { "·" }) },
+    ) {
+        FormField(custom.resultsPath, { onChange(custom.copy(resultsPath = it)) }, stringResource(R.string.tools_search_custom_results_path), modifier = Modifier.fillMaxWidth())
+        FormField(custom.titleField, { onChange(custom.copy(titleField = it)) }, stringResource(R.string.tools_search_custom_title_field), modifier = Modifier.fillMaxWidth())
+        FormField(custom.linkField, { onChange(custom.copy(linkField = it)) }, stringResource(R.string.tools_search_custom_link_field), modifier = Modifier.fillMaxWidth())
+        FormField(custom.snippetFields, { onChange(custom.copy(snippetFields = it)) }, stringResource(R.string.tools_search_custom_snippet_fields), modifier = Modifier.fillMaxWidth())
+    }
+}
+
+internal fun CardGroupScope.fetchServiceCards(fetch: FetchSettings, onChange: (FetchSettings) -> Unit) {
+    card("fetch-backend") { shape ->
+        SettingCard(
+            icon = MaterialSymbols.Rounded.Article,
+            title = stringResource(R.string.tools_section_fetch),
+            summary = stringResource(fetch.backend.hint),
+            shape = shape,
+            indentBelow = false,
+            below = { ChoicePill(FETCH_CHOICES, fetch.backend, { onChange(fetch.copy(backend = it)) }, Modifier.fillMaxWidth(), fillWidth = true, height = CHOICE_HEIGHT) },
+        )
+    }
+    when (fetch.backend) {
+        FetchBackend.DIRECT -> Unit
+        FetchBackend.JINA_READER -> card("fetch-fields") { shape ->
+            FieldsCard(shape) { SecretField(fetch.jinaApiKey, { onChange(fetch.copy(jinaApiKey = it)) }, stringResource(R.string.tools_fetch_api_key)) }
+        }
+        FetchBackend.CUSTOM -> card("fetch-fields") { shape ->
+            FieldsCard(shape) {
+                FormField(
+                    value = fetch.customUrl,
+                    onValueChange = { onChange(fetch.copy(customUrl = it)) },
+                    label = stringResource(R.string.tools_fetch_custom_url),
+                    placeholder = stringResource(R.string.tools_fetch_custom_url_placeholder),
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri),
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                SecretField(fetch.customApiKey, { onChange(fetch.copy(customApiKey = it)) }, stringResource(R.string.tools_fetch_api_key))
+            }
+        }
+    }
+}
+
+internal fun CardGroupScope.weatherServiceCards(weather: WeatherSettings, onChange: (WeatherSettings) -> Unit) {
+    card("weather") { shape ->
+        FormCard(
+            icon = MaterialSymbols.Rounded.Partly_cloudy_day,
+            title = stringResource(R.string.tools_weather_title),
+            shape = shape,
+        ) {
+            FormField(
+                value = weather.forecastUrl,
+                onValueChange = { onChange(weather.copy(forecastUrl = it)) },
+                label = stringResource(R.string.tools_weather_forecast_url),
+                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri),
+                modifier = Modifier.fillMaxWidth(),
+            )
+            FormField(
+                value = weather.geocodingUrl,
+                onValueChange = { onChange(weather.copy(geocodingUrl = it)) },
+                label = stringResource(R.string.tools_weather_geocoding_url),
+                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri),
+                modifier = Modifier.fillMaxWidth(),
+            )
+        }
+    }
+}
+
+private val SEARCH_CHOICES = SearchBackend.entries.map { Choice(it, it.label) }
+
+private val METHOD_CHOICES = listOf(Choice(SearchMethod.GET, R.string.tools_search_method_get), Choice(SearchMethod.POST, R.string.tools_search_method_post))
+
+private const val HEADERS_FOLD = "search-headers"
+private const val RESPONSE_FOLD = "search-response"
+
+private val FETCH_CHOICES = FetchBackend.entries.map { Choice(it, it.label) }
+
+private val SearchBackend.label: Int
+    get() = when (this) {
+        SearchBackend.HTML_SCRAPE -> R.string.tools_search_backend_html
+        SearchBackend.SEARXNG -> R.string.tools_search_backend_searxng
+        SearchBackend.BRAVE_API -> R.string.tools_search_backend_brave
+        SearchBackend.CUSTOM -> R.string.tools_search_backend_custom
+    }
+
+private val FetchBackend.label: Int
+    get() = when (this) {
+        FetchBackend.DIRECT -> R.string.tools_fetch_backend_direct
+        FetchBackend.JINA_READER -> R.string.tools_fetch_backend_jina
+        FetchBackend.CUSTOM -> R.string.tools_fetch_backend_custom
+    }
+
+private val FetchBackend.hint: Int
+    get() = when (this) {
+        FetchBackend.DIRECT -> R.string.tools_fetch_backend_direct_hint
+        FetchBackend.JINA_READER -> R.string.tools_fetch_backend_jina_hint
+        FetchBackend.CUSTOM -> R.string.tools_fetch_backend_custom_hint
+    }

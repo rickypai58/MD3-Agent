@@ -1,1 +1,95 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmNsaWNrYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5kcmF3LmNsaXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlNwYWNlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU3VyZmFjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmx1bWluYW5jZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRGYW1pbHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5NYXRlcmlhbFN5bWJvbHMKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5DaGV2cm9uX3JpZ2h0CmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuRGVzY3JpcHRpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5SCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGFuZ2VzLlJlcGx5Q2hhbmdlcwoKQENvbXBvc2FibGUKZnVuIENoYW5nZXNDaGlwKGNoYW5nZXM6IFJlcGx5Q2hhbmdlcywgb25DbGljazogKCkgLT4gVW5pdCwgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIpIHsKICAgIFN1cmZhY2UoCiAgICAgICAgb25DbGljayA9IG9uQ2xpY2ssCiAgICAgICAgc2hhcGUgPSBSb3VuZGVkQ29ybmVyU2hhcGUoMTYuZHApLAogICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlQ29udGFpbmVySGlnaCwKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgKSB7CiAgICAgICAgUm93KE1vZGlmaWVyLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDE0LmRwLCB2ZXJ0aWNhbCA9IDEyLmRwKSwgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMTAuZHApKSB7CiAgICAgICAgICAgIEljb24oTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuRGVzY3JpcHRpb24sIGNvbnRlbnREZXNjcmlwdGlvbiA9IG51bGwsIHRpbnQgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSgyMC5kcCkpCiAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5jaGFuZ2VzX2NoaXAsIGNoYW5nZXMuZmlsZXMuc2l6ZSksCiAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TWVkaXVtLAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpLAogICAgICAgICAgICApCiAgICAgICAgICAgIGlmIChjaGFuZ2VzLnJvbGxlZEJhY2spIHsKICAgICAgICAgICAgICAgIFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuY2hhbmdlc191bmRvbmUpLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbE1lZGl1bSwgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBEaWZmU3RhdChjaGFuZ2VzLmFkZGVkLCBjaGFuZ2VzLnJlbW92ZWQpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgSWNvbihNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5DaGV2cm9uX3JpZ2h0LCBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsLCB0aW50ID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LCBtb2RpZmllciA9IE1vZGlmaWVyLnNpemUoMjAuZHApKQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKZnVuIENoYW5nZXNDb3JuZXIoY2hhbmdlczogUmVwbHlDaGFuZ2VzLCBvbkNsaWNrOiAoKSAtPiBVbml0LCBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllcikgewogICAgUm93KAogICAgICAgIG1vZGlmaWVyLmNsaXAoTWF0ZXJpYWxUaGVtZS5zaGFwZXMuc21hbGwpLmNsaWNrYWJsZShvbkNsaWNrID0gb25DbGljaykucGFkZGluZyhob3Jpem9udGFsID0gNi5kcCwgdmVydGljYWwgPSA2LmRwKSwKICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5LAogICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDQuZHApLAogICAgKSB7CiAgICAgICAgaWYgKGNoYW5nZXMucm9sbGVkQmFjaykgewogICAgICAgICAgICBUZXh0KHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmNoYW5nZXNfdW5kb25lKSwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkubGFiZWxNZWRpdW0sIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50KQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIERpZmZTdGF0KGNoYW5nZXMuYWRkZWQsIGNoYW5nZXMucmVtb3ZlZCkKICAgICAgICB9CiAgICAgICAgSWNvbihNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5DaGV2cm9uX3JpZ2h0LCBjb250ZW50RGVzY3JpcHRpb24gPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5jaGFuZ2VzX3RpdGxlKSwgdGludCA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDE4LmRwKSkKICAgIH0KfQoKQENvbXBvc2FibGUKZnVuIERpZmZTdGF0KGFkZGVkOiBJbnQsIHJlbW92ZWQ6IEludCwgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIpIHsKICAgIFJvdyhtb2RpZmllciwgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCkpIHsKICAgICAgICBUZXh0KCIrJGFkZGVkIiwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkubGFiZWxMYXJnZSwgZm9udEZhbWlseSA9IEZvbnRGYW1pbHkuTW9ub3NwYWNlLCBjb2xvciA9IERpZmZDb2xvcnMuYWRkZWQoKSkKICAgICAgICBUZXh0KCLiiJIkcmVtb3ZlZCIsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsTGFyZ2UsIGZvbnRGYW1pbHkgPSBGb250RmFtaWx5Lk1vbm9zcGFjZSwgY29sb3IgPSBEaWZmQ29sb3JzLnJlbW92ZWQoKSkKICAgIH0KfQoKb2JqZWN0IERpZmZDb2xvcnMgewogICAgQENvbXBvc2FibGUKICAgIHByaXZhdGUgZnVuIGRhcmsoKSA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZS5sdW1pbmFuY2UoKSA8IDAuNWYKCiAgICBAQ29tcG9zYWJsZQogICAgZnVuIGFkZGVkKCk6IENvbG9yID0gaWYgKGRhcmsoKSkgQ29sb3IoMHhGRjU2RDM2NCkgZWxzZSBDb2xvcigweEZGMUE3RjM3KQoKICAgIEBDb21wb3NhYmxlCiAgICBmdW4gcmVtb3ZlZCgpOiBDb2xvciA9IGlmIChkYXJrKCkpIENvbG9yKDB4RkZGRjdCNzIpIGVsc2UgQ29sb3IoMHhGRkNGMjIyRSkKCiAgICBAQ29tcG9zYWJsZQogICAgZnVuIGFkZGVkQmFja2dyb3VuZCgpOiBDb2xvciA9IGFkZGVkKCkuY29weShhbHBoYSA9IDAuMTZmKQoKICAgIEBDb21wb3NhYmxlCiAgICBmdW4gcmVtb3ZlZEJhY2tncm91bmQoKTogQ29sb3IgPSByZW1vdmVkKCkuY29weShhbHBoYSA9IDAuMTZmKQp9Cg==
+package dev.huecoder.md3agent.feature.chat
+
+import androidx.compose.foundation.clickable
+import androidx.compose.ui.draw.clip
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Chevron_right
+import com.composables.icons.materialsymbols.rounded.Description
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.changes.ReplyChanges
+
+@Composable
+fun ChangesChip(changes: ReplyChanges, onClick: () -> Unit, modifier: Modifier = Modifier) {
+    Surface(
+        onClick = onClick,
+        shape = RoundedCornerShape(16.dp),
+        color = MaterialTheme.colorScheme.surfaceContainerHigh,
+        modifier = modifier.fillMaxWidth(),
+    ) {
+        Row(Modifier.padding(horizontal = 14.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            Icon(MaterialSymbols.Rounded.Description, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.size(20.dp))
+            Text(
+                stringResource(R.string.changes_chip, changes.files.size),
+                style = MaterialTheme.typography.bodyMedium,
+                modifier = Modifier.weight(1f),
+            )
+            if (changes.rolledBack) {
+                Text(stringResource(R.string.changes_undone), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            } else {
+                DiffStat(changes.added, changes.removed)
+            }
+            Icon(MaterialSymbols.Rounded.Chevron_right, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.size(20.dp))
+        }
+    }
+}
+
+@Composable
+fun ChangesCorner(changes: ReplyChanges, onClick: () -> Unit, modifier: Modifier = Modifier) {
+    Row(
+        modifier.clip(MaterialTheme.shapes.small).clickable(onClick = onClick).padding(horizontal = 6.dp, vertical = 6.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(4.dp),
+    ) {
+        if (changes.rolledBack) {
+            Text(stringResource(R.string.changes_undone), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        } else {
+            DiffStat(changes.added, changes.removed)
+        }
+        Icon(MaterialSymbols.Rounded.Chevron_right, contentDescription = stringResource(R.string.changes_title), tint = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.size(18.dp))
+    }
+}
+
+@Composable
+fun DiffStat(added: Int, removed: Int, modifier: Modifier = Modifier) {
+    Row(modifier, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text("+$added", style = MaterialTheme.typography.labelLarge, fontFamily = FontFamily.Monospace, color = DiffColors.added())
+        Text("−$removed", style = MaterialTheme.typography.labelLarge, fontFamily = FontFamily.Monospace, color = DiffColors.removed())
+    }
+}
+
+object DiffColors {
+    @Composable
+    private fun dark() = MaterialTheme.colorScheme.surface.luminance() < 0.5f
+
+    @Composable
+    fun added(): Color = if (dark()) Color(0xFF56D364) else Color(0xFF1A7F37)
+
+    @Composable
+    fun removed(): Color = if (dark()) Color(0xFFFF7B72) else Color(0xFFCF222E)
+
+    @Composable
+    fun addedBackground(): Color = added().copy(alpha = 0.16f)
+
+    @Composable
+    fun removedBackground(): Color = removed().copy(alpha = 0.16f)
+}

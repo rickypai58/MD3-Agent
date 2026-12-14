@@ -1,1 +1,75 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuYXNzaXN0YW50Lmdsb3cKCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Bc3Npc3RhbnRHbG93CmltcG9ydCBrb3RsaW4ubWF0aC5QSQppbXBvcnQga290bGluLm1hdGguYXRhbjIKaW1wb3J0IGtvdGxpbi5tYXRoLmNicnQKaW1wb3J0IGtvdGxpbi5tYXRoLmNvcwppbXBvcnQga290bGluLm1hdGguaHlwb3QKaW1wb3J0IGtvdGxpbi5tYXRoLnBvdwppbXBvcnQga290bGluLm1hdGguc2luCgpvYmplY3QgR2xvd1BhbGV0dGUgewogICAgY29uc3QgdmFsIE1BWF9TVE9QUyA9IDUKCiAgICBwcml2YXRlIHZhbCBSQUlOQk9XID0gbGlzdE9mKDB4RkY0Mjg1RjQsIDB4RkY5QjcyQ0IsIDB4RkZEOTY1NzAsIDB4RkZGNEI0MDAsIDB4RkYzNEE4NTMpLm1hcCB7IENvbG9yKGl0KSB9CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgSFVFX1NQUkVBRF9ERUdSRUVTID0gNjBmCiAgICBwcml2YXRlIGNvbnN0IHZhbCBGVUxMX1RVUk5fREVHUkVFUyA9IDM2MGYKCiAgICBmdW4gc3RvcHMoZ2xvdzogQXNzaXN0YW50R2xvdywgYWNjZW50OiBDb2xvcik6IExpc3Q8Q29sb3I+ID0gd2hlbiAoZ2xvdykgewogICAgICAgIEFzc2lzdGFudEdsb3cuUkFJTkJPVyAtPiBSQUlOQk9XCiAgICAgICAgZWxzZSAtPiBhY2NlbnRTdG9wcyhPa2xjaC5odWVPZihhY2NlbnQpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGFjY2VudFN0b3BzKGh1ZTogRmxvYXQpOiBMaXN0PENvbG9yPiA9IGxpc3RPZigKICAgICAgICBPa2xjaC5jb2xvcihsaWdodG5lc3MgPSAwLjg1ZiwgY2hyb21hID0gMC4xOGYsIGh1ZSA9IGh1ZSksCiAgICAgICAgT2tsY2guY29sb3IobGlnaHRuZXNzID0gMC44MGYsIGNocm9tYSA9IDAuMTdmLCBodWUgPSBodWUgKyBIVUVfU1BSRUFEX0RFR1JFRVMpLAogICAgICAgIE9rbGNoLmNvbG9yKGxpZ2h0bmVzcyA9IDAuODhmLCBjaHJvbWEgPSAwLjEwZiwgaHVlID0gaHVlICsgSFVFX1NQUkVBRF9ERUdSRUVTIC8gMiksCiAgICAgICAgT2tsY2guY29sb3IobGlnaHRuZXNzID0gMC43OGYsIGNocm9tYSA9IDAuMTlmLCBodWUgPSBodWUgLSBIVUVfU1BSRUFEX0RFR1JFRVMgLyAyKSwKICAgICkKCiAgICBpbnRlcm5hbCBvYmplY3QgT2tsY2ggewogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEdBTU1BX1RIUkVTSE9MRCA9IDAuMDQwNDUKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBMSU5FQVJfVEhSRVNIT0xEID0gMC4wMDMxMzA4CgogICAgICAgIGZ1biBodWVPZihjb2xvcjogQ29sb3IpOiBGbG9hdCB7CiAgICAgICAgICAgIHZhbCByZWQgPSB0b0xpbmVhcihjb2xvci5yZWQudG9Eb3VibGUoKSkKICAgICAgICAgICAgdmFsIGdyZWVuID0gdG9MaW5lYXIoY29sb3IuZ3JlZW4udG9Eb3VibGUoKSkKICAgICAgICAgICAgdmFsIGJsdWUgPSB0b0xpbmVhcihjb2xvci5ibHVlLnRvRG91YmxlKCkpCiAgICAgICAgICAgIHZhbCBsID0gY2JydCgwLjQxMjIyMTQ3MDggKiByZWQgKyAwLjUzNjMzMjUzNjMgKiBncmVlbiArIDAuMDUxNDQ1OTkyOSAqIGJsdWUpCiAgICAgICAgICAgIHZhbCBtID0gY2JydCgwLjIxMTkwMzQ5ODIgKiByZWQgKyAwLjY4MDY5OTU0NTEgKiBncmVlbiArIDAuMTA3Mzk2OTU2NiAqIGJsdWUpCiAgICAgICAgICAgIHZhbCBzID0gY2JydCgwLjA4ODMwMjQ2MTkgKiByZWQgKyAwLjI4MTcxODgzNzYgKiBncmVlbiArIDAuNjI5OTc4NzAwNSAqIGJsdWUpCiAgICAgICAgICAgIHZhbCBhID0gMS45Nzc5OTg0OTUxICogbCAtIDIuNDI4NTkyMjA1ICogbSArIDAuNDUwNTkzNzA5OSAqIHMKICAgICAgICAgICAgdmFsIGIgPSAwLjAyNTkwNDAzNzEgKiBsICsgMC43ODI3NzE3NjYyICogbSAtIDAuODA4Njc1NzY2ICogcwogICAgICAgICAgICBpZiAoaHlwb3QoYSwgYikgPCBBQ0hST01BVElDX0NIUk9NQSkgcmV0dXJuIEZBTExCQUNLX0hVRQogICAgICAgICAgICByZXR1cm4gKChhdGFuMihiLCBhKSAqIDE4MC4wIC8gUEkgKyBGVUxMX1RVUk5fREVHUkVFUykgJSBGVUxMX1RVUk5fREVHUkVFUykudG9GbG9hdCgpCiAgICAgICAgfQoKICAgICAgICBmdW4gY29sb3IobGlnaHRuZXNzOiBGbG9hdCwgY2hyb21hOiBGbG9hdCwgaHVlOiBGbG9hdCk6IENvbG9yIHsKICAgICAgICAgICAgdmFsIHJhZGlhbnMgPSBodWUudG9Eb3VibGUoKSAqIFBJIC8gMTgwLjAKICAgICAgICAgICAgdmFsIGEgPSBjaHJvbWEgKiBjb3MocmFkaWFucykKICAgICAgICAgICAgdmFsIGIgPSBjaHJvbWEgKiBzaW4ocmFkaWFucykKICAgICAgICAgICAgdmFsIGwgPSAobGlnaHRuZXNzICsgMC4zOTYzMzc3Nzc0ICogYSArIDAuMjE1ODAzNzU3MyAqIGIpLnBvdygzKQogICAgICAgICAgICB2YWwgbSA9IChsaWdodG5lc3MgLSAwLjEwNTU2MTM0NTggKiBhIC0gMC4wNjM4NTQxNzI4ICogYikucG93KDMpCiAgICAgICAgICAgIHZhbCBzID0gKGxpZ2h0bmVzcyAtIDAuMDg5NDg0MTc3NSAqIGEgLSAxLjI5MTQ4NTU0OCAqIGIpLnBvdygzKQogICAgICAgICAgICByZXR1cm4gQ29sb3IoCiAgICAgICAgICAgICAgICBmcm9tTGluZWFyKDQuMDc2NzQxNjYyMSAqIGwgLSAzLjMwNzcxMTU5MTMgKiBtICsgMC4yMzA5Njk5MjkyICogcykudG9GbG9hdCgpLAogICAgICAgICAgICAgICAgZnJvbUxpbmVhcigtMS4yNjg0MzgwMDQ2ICogbCArIDIuNjA5NzU3NDAxMSAqIG0gLSAwLjM0MTMxOTM5NjUgKiBzKS50b0Zsb2F0KCksCiAgICAgICAgICAgICAgICBmcm9tTGluZWFyKC0wLjAwNDE5NjA4NjMgKiBsIC0gMC43MDM0MTg2MTQ3ICogbSArIDEuNzA3NjE0NzAxICogcykudG9GbG9hdCgpLAogICAgICAgICAgICApCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biB0b0xpbmVhcihjaGFubmVsOiBEb3VibGUpOiBEb3VibGUgPQogICAgICAgICAgICBpZiAoY2hhbm5lbCA8PSBHQU1NQV9USFJFU0hPTEQpIGNoYW5uZWwgLyAxMi45MiBlbHNlICgoY2hhbm5lbCArIDAuMDU1KSAvIDEuMDU1KS5wb3coMi40KQoKICAgICAgICBwcml2YXRlIGZ1biBmcm9tTGluZWFyKGNoYW5uZWw6IERvdWJsZSk6IERvdWJsZSB7CiAgICAgICAgICAgIHZhbCBjbGFtcGVkID0gY2hhbm5lbC5jb2VyY2VJbigwLjAsIDEuMCkKICAgICAgICAgICAgcmV0dXJuIGlmIChjbGFtcGVkIDw9IExJTkVBUl9USFJFU0hPTEQpIDEyLjkyICogY2xhbXBlZCBlbHNlIDEuMDU1ICogY2xhbXBlZC5wb3coMSAvIDIuNCkgLSAwLjA1NQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQUNIUk9NQVRJQ19DSFJPTUEgPSAwLjAyCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgRkFMTEJBQ0tfSFVFID0gMTQ1ZgogICAgfQp9Cg==
+package dev.huecoder.md3agent.assistant.glow
+
+import androidx.compose.ui.graphics.Color
+import dev.huecoder.md3agent.data.settings.AssistantGlow
+import kotlin.math.PI
+import kotlin.math.atan2
+import kotlin.math.cbrt
+import kotlin.math.cos
+import kotlin.math.hypot
+import kotlin.math.pow
+import kotlin.math.sin
+
+object GlowPalette {
+    const val MAX_STOPS = 5
+
+    private val RAINBOW = listOf(0xFF4285F4, 0xFF9B72CB, 0xFFD96570, 0xFFF4B400, 0xFF34A853).map { Color(it) }
+
+    private const val HUE_SPREAD_DEGREES = 60f
+    private const val FULL_TURN_DEGREES = 360f
+
+    fun stops(glow: AssistantGlow, accent: Color): List<Color> = when (glow) {
+        AssistantGlow.RAINBOW -> RAINBOW
+        else -> accentStops(Oklch.hueOf(accent))
+    }
+
+    private fun accentStops(hue: Float): List<Color> = listOf(
+        Oklch.color(lightness = 0.85f, chroma = 0.18f, hue = hue),
+        Oklch.color(lightness = 0.80f, chroma = 0.17f, hue = hue + HUE_SPREAD_DEGREES),
+        Oklch.color(lightness = 0.88f, chroma = 0.10f, hue = hue + HUE_SPREAD_DEGREES / 2),
+        Oklch.color(lightness = 0.78f, chroma = 0.19f, hue = hue - HUE_SPREAD_DEGREES / 2),
+    )
+
+    internal object Oklch {
+        private const val GAMMA_THRESHOLD = 0.04045
+        private const val LINEAR_THRESHOLD = 0.0031308
+
+        fun hueOf(color: Color): Float {
+            val red = toLinear(color.red.toDouble())
+            val green = toLinear(color.green.toDouble())
+            val blue = toLinear(color.blue.toDouble())
+            val l = cbrt(0.4122214708 * red + 0.5363325363 * green + 0.0514459929 * blue)
+            val m = cbrt(0.2119034982 * red + 0.6806995451 * green + 0.1073969566 * blue)
+            val s = cbrt(0.0883024619 * red + 0.2817188376 * green + 0.6299787005 * blue)
+            val a = 1.9779984951 * l - 2.428592205 * m + 0.4505937099 * s
+            val b = 0.0259040371 * l + 0.7827717662 * m - 0.808675766 * s
+            if (hypot(a, b) < ACHROMATIC_CHROMA) return FALLBACK_HUE
+            return ((atan2(b, a) * 180.0 / PI + FULL_TURN_DEGREES) % FULL_TURN_DEGREES).toFloat()
+        }
+
+        fun color(lightness: Float, chroma: Float, hue: Float): Color {
+            val radians = hue.toDouble() * PI / 180.0
+            val a = chroma * cos(radians)
+            val b = chroma * sin(radians)
+            val l = (lightness + 0.3963377774 * a + 0.2158037573 * b).pow(3)
+            val m = (lightness - 0.1055613458 * a - 0.0638541728 * b).pow(3)
+            val s = (lightness - 0.0894841775 * a - 1.291485548 * b).pow(3)
+            return Color(
+                fromLinear(4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s).toFloat(),
+                fromLinear(-1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s).toFloat(),
+                fromLinear(-0.0041960863 * l - 0.7034186147 * m + 1.707614701 * s).toFloat(),
+            )
+        }
+
+        private fun toLinear(channel: Double): Double =
+            if (channel <= GAMMA_THRESHOLD) channel / 12.92 else ((channel + 0.055) / 1.055).pow(2.4)
+
+        private fun fromLinear(channel: Double): Double {
+            val clamped = channel.coerceIn(0.0, 1.0)
+            return if (clamped <= LINEAR_THRESHOLD) 12.92 * clamped else 1.055 * clamped.pow(1 / 2.4) - 0.055
+        }
+
+        private const val ACHROMATIC_CHROMA = 0.02
+        private const val FALLBACK_HUE = 145f
+    }
+}

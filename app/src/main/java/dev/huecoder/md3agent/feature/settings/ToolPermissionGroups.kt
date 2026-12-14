@@ -1,1 +1,105 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLkFuaW1hdGVkVmlzaWJpbGl0eQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uZXhwYW5kVmVydGljYWxseQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uZmFkZUluCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5mYWRlT3V0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5zaHJpbmtWZXJ0aWNhbGx5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTGlzdEl0ZW1EZWZhdWx0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuc3R5bGUuVGV4dEFsaWduCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5SCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Ub29sUGVybWlzc2lvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2wKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLkZvbGRhYmxlSGVhZGVyCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5TZWN0aW9uRm9sZHMKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLlRvb2xDYXRhbG9nCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5Ub29sQ2F0ZWdvcnkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLlRvb2xJbmZvCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkudGV4dC5hc1N0cmluZwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLnRoZW1lLkxheW91dE1vdGlvbgoKQENvbXBvc2FibGUKZnVuIFRvb2xQZXJtaXNzaW9uR3JvdXBzKAogICAgdG9vbHM6IExpc3Q8VG9vbD4sCiAgICBwZXJtaXNzaW9uT2Y6IChUb29sKSAtPiBUb29sUGVybWlzc2lvbiwKICAgIG9uQ2hhbmdlOiAoVG9vbCwgVG9vbFBlcm1pc3Npb24pIC0+IFVuaXQsCiAgICBmb2xkczogU2VjdGlvbkZvbGRzLAogICAgcXVlcnk6IFN0cmluZyA9ICIiLAogICAgc2VjdGlvbk1vZGlmaWVyOiBAQ29tcG9zYWJsZSAoVG9vbENhdGVnb3J5KSAtPiBNb2RpZmllciA9IHsgTW9kaWZpZXIgfSwKICAgIGV4dHJhczogQENvbXBvc2FibGUgKFRvb2xDYXRlZ29yeSkgLT4gVW5pdCA9IHt9LAopIHsKICAgIHZhbCBtb2RlcyA9IHJlbWVtYmVyVG9vbE1vZGVzKCkKICAgIHZhbCBzZWFyY2hpbmcgPSBxdWVyeS5pc05vdEJsYW5rKCkKICAgIHZhbCBzZWN0aW9ucyA9IHRvb2xTZWN0aW9ucyh0b29scywgcXVlcnkpCiAgICBpZiAoc2VjdGlvbnMuaXNFbXB0eSgpKSB7CiAgICAgICAgVGV4dCgKICAgICAgICAgICAgc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcudG9vbHNfc2VhcmNoX2VtcHR5KSwKICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keUxhcmdlLAogICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICAgICAgdGV4dEFsaWduID0gVGV4dEFsaWduLkNlbnRlciwKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKS5wYWRkaW5nKHZlcnRpY2FsID0gRU1QVFlfUEFERElORyksCiAgICAgICAgKQogICAgICAgIHJldHVybgogICAgfQogICAgc2VjdGlvbnMuZm9yRWFjaCB7IHNlY3Rpb24gLT4KICAgICAgICB2YWwgb3BlbiA9IHNlYXJjaGluZyB8fCBmb2xkcy5pc09wZW4oc2VjdGlvbi5jYXRlZ29yeS5uYW1lKQogICAgICAgIEZvbGRhYmxlSGVhZGVyKAogICAgICAgICAgICB0aXRsZSA9IHNlY3Rpb24udGl0bGUsCiAgICAgICAgICAgIGV4cGFuZGVkID0gb3BlbiwKICAgICAgICAgICAgb25Ub2dnbGUgPSB7IGlmICghc2VhcmNoaW5nKSBmb2xkcy50b2dnbGUoc2VjdGlvbi5jYXRlZ29yeS5uYW1lKSB9LAogICAgICAgICAgICBzdW1tYXJ5ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcudG9vbHNfY2F0ZWdvcnlfZW5hYmxlZCwgc2VjdGlvbi5hbGwuY291bnQgeyBwZXJtaXNzaW9uT2YoaXQudG9vbCkgIT0gVG9vbFBlcm1pc3Npb24uT0ZGIH0sIHNlY3Rpb24uYWxsLnNpemUpLAogICAgICAgICAgICBtb2RpZmllciA9IHNlY3Rpb25Nb2RpZmllcihzZWN0aW9uLmNhdGVnb3J5KSwKICAgICAgICApCiAgICAgICAgQW5pbWF0ZWRWaXNpYmlsaXR5KAogICAgICAgICAgICB2aXNpYmxlID0gb3BlbiwKICAgICAgICAgICAgZW50ZXIgPSBleHBhbmRWZXJ0aWNhbGx5KExheW91dE1vdGlvbi5zZXR0bGUoKSkgKyBmYWRlSW4oKSwKICAgICAgICAgICAgZXhpdCA9IHNocmlua1ZlcnRpY2FsbHkoTGF5b3V0TW90aW9uLnNldHRsZSgpKSArIGZhZGVPdXQoKSwKICAgICAgICApIHsKICAgICAgICAgICAgQ29sdW1uKHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeShMaXN0SXRlbURlZmF1bHRzLlNlZ21lbnRlZEdhcCkpIHsKICAgICAgICAgICAgICAgIHNlY3Rpb24uc2hvd24uZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgZW50cnkgLT4KICAgICAgICAgICAgICAgICAgICBUb29sUGVybWlzc2lvbkNhcmQoCiAgICAgICAgICAgICAgICAgICAgICAgIHRvb2xOYW1lID0gZW50cnkudG9vbC5zcGVjLm5hbWUsCiAgICAgICAgICAgICAgICAgICAgICAgIGljb24gPSBlbnRyeS5pbmZvLmljb24sCiAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZW50cnkudGl0bGUsCiAgICAgICAgICAgICAgICAgICAgICAgIHN1bW1hcnkgPSBlbnRyeS5zdW1tYXJ5LAogICAgICAgICAgICAgICAgICAgICAgICBwZXJtaXNzaW9uID0gcGVybWlzc2lvbk9mKGVudHJ5LnRvb2wpLAogICAgICAgICAgICAgICAgICAgICAgICBkZWZhdWx0UGVybWlzc2lvbiA9IGVudHJ5LnRvb2wuZGVmYXVsdFBlcm1pc3Npb24sCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGVzID0gbW9kZXMsCiAgICAgICAgICAgICAgICAgICAgICAgIHNoYXBlID0gTGlzdEl0ZW1EZWZhdWx0cy5zZWdtZW50ZWRTaGFwZXMoaW5kZXgsIHNlY3Rpb24uc2hvd24uc2l6ZSkuc2hhcGUsCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2hhbmdlID0geyBvbkNoYW5nZShlbnRyeS50b29sLCBpdCkgfSwKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoIXNlYXJjaGluZykgZXh0cmFzKHNlY3Rpb24uY2F0ZWdvcnkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCnByaXZhdGUgY2xhc3MgVG9vbEVudHJ5KHZhbCB0b29sOiBUb29sLCB2YWwgaW5mbzogVG9vbEluZm8sIHZhbCB0aXRsZTogU3RyaW5nLCB2YWwgc3VtbWFyeTogU3RyaW5nKQoKcHJpdmF0ZSBjbGFzcyBUb29sU2VjdGlvbih2YWwgY2F0ZWdvcnk6IFRvb2xDYXRlZ29yeSwgdmFsIHRpdGxlOiBTdHJpbmcsIHZhbCBhbGw6IExpc3Q8VG9vbEVudHJ5PiwgdmFsIHNob3duOiBMaXN0PFRvb2xFbnRyeT4pCgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biB0b29sU2VjdGlvbnModG9vbHM6IExpc3Q8VG9vbD4sIHF1ZXJ5OiBTdHJpbmcpOiBMaXN0PFRvb2xTZWN0aW9uPiB7CiAgICB2YWwgYnlDYXRlZ29yeSA9IHRvb2xzCiAgICAgICAgLm1hcCB7IHRvb2wgLT4gVG9vbENhdGFsb2cub2YodG9vbCkubGV0IHsgVG9vbEVudHJ5KHRvb2wsIGl0LCBpdC50aXRsZS5hc1N0cmluZygpLCBpdC5zdW1tYXJ5LmFzU3RyaW5nKCkpIH0gfQogICAgICAgIC5ncm91cEJ5IHsgaXQuaW5mby5jYXRlZ29yeSB9CiAgICByZXR1cm4gVG9vbENhdGVnb3J5LmVudHJpZXMubWFwTm90TnVsbCB7IGNhdGVnb3J5IC0+CiAgICAgICAgdmFsIGFsbCA9IGJ5Q2F0ZWdvcnlbY2F0ZWdvcnldID86IHJldHVybkBtYXBOb3ROdWxsIG51bGwKICAgICAgICB2YWwgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZShjYXRlZ29yeS50aXRsZSkKICAgICAgICB2YWwgc2hvd24gPSBhbGwuZmlsdGVyIHsgbWF0Y2hlc1NlYXJjaChxdWVyeSwgdGl0bGUsIGl0LnRpdGxlLCBpdC5zdW1tYXJ5LCBpdC50b29sLnNwZWMubmFtZSkgfQogICAgICAgIFRvb2xTZWN0aW9uKGNhdGVnb3J5LCB0aXRsZSwgYWxsLCBzaG93bikudGFrZUlmIHsgc2hvd24uaXNOb3RFbXB0eSgpIH0KICAgIH0KfQoKcHJpdmF0ZSB2YWwgRU1QVFlfUEFERElORyA9IDQ4LmRwCg==
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.expandVertically
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.shrinkVertically
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.ListItemDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.settings.ToolPermission
+import dev.huecoder.md3agent.tools.Tool
+import dev.huecoder.md3agent.ui.components.FoldableHeader
+import dev.huecoder.md3agent.ui.components.SectionFolds
+import dev.huecoder.md3agent.ui.components.ToolCatalog
+import dev.huecoder.md3agent.ui.components.ToolCategory
+import dev.huecoder.md3agent.ui.components.ToolInfo
+import dev.huecoder.md3agent.ui.text.asString
+import dev.huecoder.md3agent.ui.theme.LayoutMotion
+
+@Composable
+fun ToolPermissionGroups(
+    tools: List<Tool>,
+    permissionOf: (Tool) -> ToolPermission,
+    onChange: (Tool, ToolPermission) -> Unit,
+    folds: SectionFolds,
+    query: String = "",
+    sectionModifier: @Composable (ToolCategory) -> Modifier = { Modifier },
+    extras: @Composable (ToolCategory) -> Unit = {},
+) {
+    val modes = rememberToolModes()
+    val searching = query.isNotBlank()
+    val sections = toolSections(tools, query)
+    if (sections.isEmpty()) {
+        Text(
+            stringResource(R.string.tools_search_empty),
+            style = MaterialTheme.typography.bodyLarge,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            textAlign = TextAlign.Center,
+            modifier = Modifier.fillMaxWidth().padding(vertical = EMPTY_PADDING),
+        )
+        return
+    }
+    sections.forEach { section ->
+        val open = searching || folds.isOpen(section.category.name)
+        FoldableHeader(
+            title = section.title,
+            expanded = open,
+            onToggle = { if (!searching) folds.toggle(section.category.name) },
+            summary = stringResource(R.string.tools_category_enabled, section.all.count { permissionOf(it.tool) != ToolPermission.OFF }, section.all.size),
+            modifier = sectionModifier(section.category),
+        )
+        AnimatedVisibility(
+            visible = open,
+            enter = expandVertically(LayoutMotion.settle()) + fadeIn(),
+            exit = shrinkVertically(LayoutMotion.settle()) + fadeOut(),
+        ) {
+            Column(verticalArrangement = Arrangement.spacedBy(ListItemDefaults.SegmentedGap)) {
+                section.shown.forEachIndexed { index, entry ->
+                    ToolPermissionCard(
+                        toolName = entry.tool.spec.name,
+                        icon = entry.info.icon,
+                        title = entry.title,
+                        summary = entry.summary,
+                        permission = permissionOf(entry.tool),
+                        defaultPermission = entry.tool.defaultPermission,
+                        modes = modes,
+                        shape = ListItemDefaults.segmentedShapes(index, section.shown.size).shape,
+                        onChange = { onChange(entry.tool, it) },
+                    )
+                }
+                if (!searching) extras(section.category)
+            }
+        }
+    }
+}
+
+private class ToolEntry(val tool: Tool, val info: ToolInfo, val title: String, val summary: String)
+
+private class ToolSection(val category: ToolCategory, val title: String, val all: List<ToolEntry>, val shown: List<ToolEntry>)
+
+@Composable
+private fun toolSections(tools: List<Tool>, query: String): List<ToolSection> {
+    val byCategory = tools
+        .map { tool -> ToolCatalog.of(tool).let { ToolEntry(tool, it, it.title.asString(), it.summary.asString()) } }
+        .groupBy { it.info.category }
+    return ToolCategory.entries.mapNotNull { category ->
+        val all = byCategory[category] ?: return@mapNotNull null
+        val title = stringResource(category.title)
+        val shown = all.filter { matchesSearch(query, title, it.title, it.summary, it.tool.spec.name) }
+        ToolSection(category, title, all, shown).takeIf { shown.isNotEmpty() }
+    }
+}
+
+private val EMPTY_PADDING = 48.dp

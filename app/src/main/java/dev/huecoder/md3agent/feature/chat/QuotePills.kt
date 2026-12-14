@@ -1,1 +1,374 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNsaXBEYXRhCmltcG9ydCBhbmRyb2lkLm9zLlBlcnNpc3RhYmxlQnVuZGxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uRXhwZXJpbWVudGFsRm91bmRhdGlvbkFwaQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJhY2tncm91bmQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5jbGlja2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhTaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLkNpcmNsZVNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udGV4dC5JbmxpbmVUZXh0Q29udGVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnRleHQuYXBwZW5kSW5saW5lQ29udGVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnRleHQuaW5wdXQuVGV4dEZpZWxkU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi50ZXh0LnNlbGVjdGlvbi5TZWxlY3Rpb25Db250YWluZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi50ZXh0LnNlbGVjdGlvbi5yZW1lbWJlclNlbGVjdGlvblN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5FeHBlcmltZW50YWxNYXRlcmlhbDNBcGkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlJpY2hUb29sdGlwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Ub29sdGlwQW5jaG9yUG9zaXRpb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRvb2x0aXBCb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRvb2x0aXBEZWZhdWx0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMucmVtZW1iZXJUb29sdGlwU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlckNvcm91dGluZVNjb3BlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5kcmF3LmNsaXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5Bbm5vdGF0ZWRTdHJpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5QbGFjZWhvbGRlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LlBsYWNlaG9sZGVyVmVydGljYWxBbGlnbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LlRleHRSYW5nZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LlRleHRTdHlsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmJ1aWxkQW5ub3RhdGVkU3RyaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQucmVtZW1iZXJUZXh0TWVhc3VyZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0T3ZlcmZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTdGFydAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmdlc3R1cmVzLmF3YWl0RWFjaEdlc3R1cmUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5nZXN0dXJlcy5hd2FpdEZpcnN0RG93bgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmdlc3R1cmVzLndhaXRGb3JVcE9yQ2FuY2VsbGF0aW9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udGV4dC5jb250ZXh0bWVudS5kYXRhLlRleHRDb250ZXh0TWVudUtleXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi50ZXh0LmNvbnRleHRtZW51LmJ1aWxkZXIuaXRlbQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnRleHQuY29udGV4dG1lbnUubW9kaWZpZXIuYXBwZW5kVGV4dENvbnRleHRNZW51Q29tcG9uZW50cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnRleHQuY29udGV4dG1lbnUubW9kaWZpZXIuZmlsdGVyVGV4dENvbnRleHRNZW51Q29tcG9uZW50cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnRleHQuaW5wdXQuT3V0cHV0VHJhbnNmb3JtYXRpb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5TY3JvbGxTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NpdGlvbkxvY2FsUHJvdmlkZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXJVcGRhdGVkU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zdGF0aWNDb21wb3NpdGlvbkxvY2FsT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZHJhdy5jbGlwVG9Cb3VuZHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZHJhdy5kcmF3QmVoaW5kCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdlb21ldHJ5LkNvcm5lclJhZGl1cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5nZW9tZXRyeS5PZmZzZXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuUmVjdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5nZW9tZXRyeS5TaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yRmlsdGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLnBhaW50ZXIuUGFpbnRlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5kcmF3c2NvcGUudHJhbnNsYXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLnZlY3Rvci5yZW1lbWJlclZlY3RvclBhaW50ZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuaW5wdXQucG9pbnRlci5Qb2ludGVyRXZlbnRQYXNzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmlucHV0LnBvaW50ZXIucG9pbnRlcklucHV0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkNsaXBFbnRyeQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENsaXBib2FyZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbERlbnNpdHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuVGV4dExheW91dFJlc3VsdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLk1hdGVyaWFsU3ltYm9scwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkNsb3NlCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuRm9ybWF0X3F1b3RlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLnRleHQuUXVvdGVNYXJrcwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLnRleHQuUXVvdGVQaWxsCgp2YWwgTG9jYWxRdW90ZVNpbmsgPSBzdGF0aWNDb21wb3NpdGlvbkxvY2FsT2Y8KChTdHJpbmcpIC0+IFVuaXQpPz4geyBudWxsIH0KCnZhbCBMb2NhbFF1b3RlSnVtcCA9IHN0YXRpY0NvbXBvc2l0aW9uTG9jYWxPZjwoKHF1b3RlOiBTdHJpbmcsIGZyb21JZDogU3RyaW5nKSAtPiBCb29sZWFuKT8+IHsgbnVsbCB9CgpvYmplY3QgUXVvdGVTb3VyY2UgewogICAgcHJpdmF0ZSB2YWwgTElOS19UQVJHRVQgPSBSZWdleCgiIiJcXVwoW14pXSpcKSIiIikKCiAgICBwcml2YXRlIGZ1biBmbGF0KHRleHQ6IFN0cmluZyk6IFN0cmluZyA9IGJ1aWxkU3RyaW5nIHsKICAgICAgICBmb3IgKGNoYXIgaW4gTElOS19UQVJHRVQucmVwbGFjZSh0ZXh0LCAiIikpIGlmIChjaGFyLmlzTGV0dGVyT3JEaWdpdCgpKSBhcHBlbmQoY2hhci5sb3dlcmNhc2VDaGFyKCkpCiAgICB9CgogICAgZnVuIGZpbmQobWVzc2FnZXM6IExpc3Q8Q2hhdEl0ZW0+LCBxdW90ZTogU3RyaW5nLCBmcm9tSWQ6IFN0cmluZyk6IFN0cmluZz8gewogICAgICAgIHZhbCBuZWVkbGUgPSBmbGF0KHF1b3RlKQogICAgICAgIGlmIChuZWVkbGUuaXNFbXB0eSgpKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBlbmQgPSBtZXNzYWdlcy5pbmRleE9mRmlyc3QgeyBpdC5pZCA9PSBmcm9tSWQgfS50YWtlSWYgeyBpdCA+PSAwIH0gPzogbWVzc2FnZXMuc2l6ZQogICAgICAgIHJldHVybiBtZXNzYWdlcy5zdWJMaXN0KDAsIGVuZCkuYXNSZXZlcnNlZCgpLmZpcnN0T3JOdWxsIHsgaXRlbSAtPgogICAgICAgICAgICBpdGVtIGlzIENoYXRJdGVtLlJlcGx5ICYmIGl0ZW0ucGFydHMuYW55IHsgaXQgaXMgUmVwbHlQYXJ0LlRleHQgJiYgZmxhdChpdC5jb250ZW50KS5jb250YWlucyhuZWVkbGUpIH0KICAgICAgICB9Py5pZAogICAgfQp9Cgp2YWwgUXVvdGVQaWxsc091dHB1dCA9IE91dHB1dFRyYW5zZm9ybWF0aW9uIHsKICAgIFF1b3RlTWFya3MuZGlzcGxheShhc0NoYXJTZXF1ZW5jZSgpKS5yZXBsYWNlbWVudHMuYXNSZXZlcnNlZCgpLmZvckVhY2ggeyAoc3Bhbiwgc2hvd24pIC0+IHJlcGxhY2Uoc3Bhbi5zdGFydCwgc3Bhbi5lbmQsIHNob3duKSB9Cn0KCmZ1biBNb2RpZmllci5xdW90ZVBpbGxzKAogICAgdGV4dDogKCkgLT4gQ2hhclNlcXVlbmNlLAogICAgbGF5b3V0OiAoKSAtPiBUZXh0TGF5b3V0UmVzdWx0PywKICAgIHNjcm9sbDogU2Nyb2xsU3RhdGUsCiAgICBzdHlsZTogUXVvdGVQaWxsU3R5bGUsCiAgICBvblJlbW92ZTogKFF1b3RlUGlsbCkgLT4gVW5pdCwKKTogTW9kaWZpZXIgPSBjbGlwVG9Cb3VuZHMoKQogICAgLmRyYXdCZWhpbmQgewogICAgICAgIHZhbCBsYWlkT3V0ID0gbGF5b3V0KCkgPzogcmV0dXJuQGRyYXdCZWhpbmQKICAgICAgICB2YWwgcGlsbHMgPSBRdW90ZU1hcmtzLmRpc3BsYXkodGV4dCgpKS5waWxscwogICAgICAgIHRyYW5zbGF0ZSh0b3AgPSAtc2Nyb2xsLnZhbHVlLnRvRmxvYXQoKSkgewogICAgICAgICAgICBwaWxscy5mb3JFYWNoIHsgcGlsbCAtPgogICAgICAgICAgICAgICAgdmFsIGJvdW5kcyA9IHBpbGxCb3VuZHMobGFpZE91dCwgcGlsbCkgPzogcmV0dXJuQGZvckVhY2gKICAgICAgICAgICAgICAgIGRyYXdSb3VuZFJlY3Qoc3R5bGUuY29udGFpbmVyLCBib3VuZHMudG9wTGVmdCwgYm91bmRzLnNpemUsIENvcm5lclJhZGl1cyhib3VuZHMuaGVpZ2h0IC8gMikpCiAgICAgICAgICAgICAgICB2YWwgaWNvblNpemUgPSBzdHlsZS5pY29uU2l6ZVB4CiAgICAgICAgICAgICAgICB2YWwgaWNvblRvcCA9IGJvdW5kcy5jZW50ZXIueSAtIGljb25TaXplIC8gMgogICAgICAgICAgICAgICAgdHJhbnNsYXRlKGJvdW5kcy5sZWZ0ICsgc3R5bGUuaWNvbkluc2V0UHgsIGljb25Ub3ApIHsKICAgICAgICAgICAgICAgICAgICB3aXRoKHN0eWxlLnF1b3RlSWNvbikgeyBkcmF3KFNpemUoaWNvblNpemUsIGljb25TaXplKSwgY29sb3JGaWx0ZXIgPSBDb2xvckZpbHRlci50aW50KHN0eWxlLmNvbnRlbnQpKSB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YWwgY2xvc2UgPSBjbG9zZUJvdW5kcyhib3VuZHMsIHN0eWxlKQogICAgICAgICAgICAgICAgdHJhbnNsYXRlKGNsb3NlLmxlZnQsIGNsb3NlLnRvcCkgewogICAgICAgICAgICAgICAgICAgIHdpdGgoc3R5bGUuY2xvc2VJY29uKSB7IGRyYXcoY2xvc2Uuc2l6ZSwgY29sb3JGaWx0ZXIgPSBDb2xvckZpbHRlci50aW50KHN0eWxlLmNvbnRlbnQpKSB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICAucG9pbnRlcklucHV0KHN0eWxlKSB7CiAgICAgICAgYXdhaXRFYWNoR2VzdHVyZSB7CiAgICAgICAgICAgIHZhbCBkb3duID0gYXdhaXRGaXJzdERvd24ocmVxdWlyZVVuY29uc3VtZWQgPSBmYWxzZSwgcGFzcyA9IFBvaW50ZXJFdmVudFBhc3MuSW5pdGlhbCkKICAgICAgICAgICAgdmFsIGxhaWRPdXQgPSBsYXlvdXQoKSA/OiByZXR1cm5AYXdhaXRFYWNoR2VzdHVyZQogICAgICAgICAgICB2YWwgcG9pbnQgPSBkb3duLnBvc2l0aW9uICsgT2Zmc2V0KDBmLCBzY3JvbGwudmFsdWUudG9GbG9hdCgpKQogICAgICAgICAgICB2YWwgaGl0ID0gUXVvdGVNYXJrcy5kaXNwbGF5KHRleHQoKSkucGlsbHMuZmlyc3RPck51bGwgeyBwaWxsIC0+CiAgICAgICAgICAgICAgICBwaWxsQm91bmRzKGxhaWRPdXQsIHBpbGwpPy5sZXQgeyBjbG9zZUJvdW5kcyhpdCwgc3R5bGUpLmluZmxhdGUoc3R5bGUudG91Y2hTbG9wUHgpLmNvbnRhaW5zKHBvaW50KSB9ID09IHRydWUKICAgICAgICAgICAgfSA/OiByZXR1cm5AYXdhaXRFYWNoR2VzdHVyZQogICAgICAgICAgICBkb3duLmNvbnN1bWUoKQogICAgICAgICAgICB2YWwgdXAgPSB3YWl0Rm9yVXBPckNhbmNlbGxhdGlvbihQb2ludGVyRXZlbnRQYXNzLkluaXRpYWwpID86IHJldHVybkBhd2FpdEVhY2hHZXN0dXJlCiAgICAgICAgICAgIHVwLmNvbnN1bWUoKQogICAgICAgICAgICBvblJlbW92ZShoaXQpCiAgICAgICAgfQogICAgfQoKY2xhc3MgUXVvdGVQaWxsU3R5bGUoCiAgICB2YWwgY29udGFpbmVyOiBDb2xvciwKICAgIHZhbCBjb250ZW50OiBDb2xvciwKICAgIHZhbCBxdW90ZUljb246IFBhaW50ZXIsCiAgICB2YWwgY2xvc2VJY29uOiBQYWludGVyLAogICAgdmFsIGljb25TaXplUHg6IEZsb2F0LAogICAgdmFsIGNsb3NlU2l6ZVB4OiBGbG9hdCwKICAgIHZhbCBpY29uSW5zZXRQeDogRmxvYXQsCiAgICB2YWwgdG91Y2hTbG9wUHg6IEZsb2F0LAopCgpAQ29tcG9zYWJsZQpmdW4gcmVtZW1iZXJRdW90ZVBpbGxTdHlsZSgpOiBRdW90ZVBpbGxTdHlsZSB7CiAgICB2YWwgY29sb3JzID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZQogICAgdmFsIHF1b3RlSWNvbiA9IHJlbWVtYmVyVmVjdG9yUGFpbnRlcihNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5Gb3JtYXRfcXVvdGUpCiAgICB2YWwgY2xvc2VJY29uID0gcmVtZW1iZXJWZWN0b3JQYWludGVyKE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLkNsb3NlKQogICAgdmFsIGRlbnNpdHkgPSBMb2NhbERlbnNpdHkuY3VycmVudAogICAgcmV0dXJuIHJlbWVtYmVyKGNvbG9ycy5zZWNvbmRhcnlDb250YWluZXIsIGNvbG9ycy5vblNlY29uZGFyeUNvbnRhaW5lciwgcXVvdGVJY29uLCBjbG9zZUljb24sIGRlbnNpdHkpIHsKICAgICAgICB3aXRoKGRlbnNpdHkpIHsKICAgICAgICAgICAgUXVvdGVQaWxsU3R5bGUoCiAgICAgICAgICAgICAgICBjb250YWluZXIgPSBjb2xvcnMuc2Vjb25kYXJ5Q29udGFpbmVyLAogICAgICAgICAgICAgICAgY29udGVudCA9IGNvbG9ycy5vblNlY29uZGFyeUNvbnRhaW5lciwKICAgICAgICAgICAgICAgIHF1b3RlSWNvbiA9IHF1b3RlSWNvbiwKICAgICAgICAgICAgICAgIGNsb3NlSWNvbiA9IGNsb3NlSWNvbiwKICAgICAgICAgICAgICAgIGljb25TaXplUHggPSBQSUxMX0lDT05fU0laRS50b1B4KCksCiAgICAgICAgICAgICAgICBjbG9zZVNpemVQeCA9IFBJTExfQ0xPU0VfU0laRS50b1B4KCksCiAgICAgICAgICAgICAgICBpY29uSW5zZXRQeCA9IFBJTExfSUNPTl9JTlNFVC50b1B4KCksCiAgICAgICAgICAgICAgICB0b3VjaFNsb3BQeCA9IFBJTExfVE9VQ0hfU0xPUC50b1B4KCksCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9Cn0KCnByaXZhdGUgZnVuIHBpbGxCb3VuZHMobGF5b3V0OiBUZXh0TGF5b3V0UmVzdWx0LCBwaWxsOiBRdW90ZVBpbGwpOiBSZWN0PyB7CiAgICB2YWwgbGVuZ3RoID0gbGF5b3V0LmxheW91dElucHV0LnRleHQubGVuZ3RoCiAgICBpZiAocGlsbC52aXN1YWxFbmQgPiBsZW5ndGggfHwgcGlsbC52aXN1YWxTdGFydCA+PSBwaWxsLnZpc3VhbEVuZCkgcmV0dXJuIG51bGwKICAgIHZhbCBmaXJzdCA9IGxheW91dC5nZXRCb3VuZGluZ0JveChwaWxsLnZpc3VhbFN0YXJ0KQogICAgdmFsIGxhc3QgPSBsYXlvdXQuZ2V0Qm91bmRpbmdCb3gocGlsbC52aXN1YWxFbmQgLSAxKQogICAgdmFsIGxpbmUgPSBsYXlvdXQuZ2V0TGluZUZvck9mZnNldChwaWxsLnZpc3VhbFN0YXJ0KQogICAgdmFsIHJpZ2h0ID0gaWYgKGxheW91dC5nZXRMaW5lRm9yT2Zmc2V0KHBpbGwudmlzdWFsRW5kIC0gMSkgPT0gbGluZSkgbGFzdC5yaWdodCBlbHNlIGxheW91dC5nZXRMaW5lUmlnaHQobGluZSkKICAgIHZhbCB0b3AgPSBsYXlvdXQuZ2V0TGluZVRvcChsaW5lKQogICAgdmFsIGJvdHRvbSA9IGxheW91dC5nZXRMaW5lQm90dG9tKGxpbmUpCiAgICB2YWwgaW5zZXQgPSAoYm90dG9tIC0gdG9wKSAqIExJTkVfSU5TRVRfU0hBUkUKICAgIHJldHVybiBSZWN0KGZpcnN0LmxlZnQsIHRvcCArIGluc2V0LCByaWdodCwgYm90dG9tIC0gaW5zZXQpCn0KCnByaXZhdGUgZnVuIGNsb3NlQm91bmRzKHBpbGw6IFJlY3QsIHN0eWxlOiBRdW90ZVBpbGxTdHlsZSk6IFJlY3QgewogICAgdmFsIHNpemUgPSBzdHlsZS5jbG9zZVNpemVQeAogICAgdmFsIGxlZnQgPSBwaWxsLnJpZ2h0IC0gc3R5bGUuaWNvbkluc2V0UHggLSBzaXplCiAgICB2YWwgdG9wID0gcGlsbC5jZW50ZXIueSAtIHNpemUgLyAyCiAgICByZXR1cm4gUmVjdChsZWZ0LCB0b3AsIGxlZnQgKyBzaXplLCB0b3AgKyBzaXplKQp9CgpAT3B0SW4oRXhwZXJpbWVudGFsRm91bmRhdGlvbkFwaTo6Y2xhc3MpCkBDb21wb3NhYmxlCmZ1biBRdW90YWJsZVNlbGVjdGlvbihjb250ZW50OiBAQ29tcG9zYWJsZSAoKSAtPiBVbml0KSB7CiAgICB2YWwgc2luayA9IExvY2FsUXVvdGVTaW5rLmN1cnJlbnQKICAgIHZhbCBzZWxlY3Rpb24gPSByZW1lbWJlclNlbGVjdGlvblN0YXRlKCkKICAgIHZhbCBsYWJlbCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmNoYXRfcXVvdGUpCiAgICB2YWwgbGF0ZXN0U2luayBieSByZW1lbWJlclVwZGF0ZWRTdGF0ZShzaW5rKQogICAgU2VsZWN0aW9uQ29udGFpbmVyKAogICAgICAgIHNlbGVjdGlvbiwKICAgICAgICBNb2RpZmllci5hcHBlbmRUZXh0Q29udGV4dE1lbnVDb21wb25lbnRzIHsKICAgICAgICAgICAgaWYgKGxhdGVzdFNpbmsgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgaXRlbShRdW90ZU1lbnVLZXksIGxhYmVsKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHF1b3RlZCA9IHNlbGVjdGlvbi5zZWxlY3RlZFRleHRzLmpvaW5Ub1N0cmluZygiXG4iKSB7IGl0LnRleHQgfS50cmltKCkKICAgICAgICAgICAgICAgICAgICBpZiAocXVvdGVkLmlzTm90RW1wdHkoKSkgbGF0ZXN0U2luaz8uaW52b2tlKHF1b3RlZCkKICAgICAgICAgICAgICAgICAgICBzZWxlY3Rpb24uY2xlYXIoKQogICAgICAgICAgICAgICAgICAgIGNsb3NlKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0sCiAgICApIHsgY29udGVudCgpIH0KfQoKcHJpdmF0ZSBvYmplY3QgUXVvdGVNZW51S2V5Cgpwcml2YXRlIG9iamVjdCBRdW90ZUNvcHlLZXkKCnByaXZhdGUgb2JqZWN0IFF1b3RlQ3V0S2V5Cgpwcml2YXRlIG9iamVjdCBRdW90ZVBhc3RlS2V5CgpAQ29tcG9zYWJsZQpmdW4gTW9kaWZpZXIucXVvdGVDbGlwYm9hcmRNZW51KGZpZWxkOiBUZXh0RmllbGRTdGF0ZSwgb25DaGFuZ2VkOiAoU3RyaW5nKSAtPiBVbml0KTogTW9kaWZpZXIgewogICAgdmFsIGNsaXBib2FyZCA9IExvY2FsQ2xpcGJvYXJkLmN1cnJlbnQKICAgIHZhbCBzY29wZSA9IHJlbWVtYmVyQ29yb3V0aW5lU2NvcGUoKQogICAgdmFsIGNvcHlMYWJlbCA9IHN0cmluZ1Jlc291cmNlKGFuZHJvaWQuUi5zdHJpbmcuY29weSkKICAgIHZhbCBjdXRMYWJlbCA9IHN0cmluZ1Jlc291cmNlKGFuZHJvaWQuUi5zdHJpbmcuY3V0KQogICAgdmFsIHBhc3RlTGFiZWwgPSBzdHJpbmdSZXNvdXJjZShhbmRyb2lkLlIuc3RyaW5nLnBhc3RlKQogICAgdmFsIGxhdGVzdE9uQ2hhbmdlZCBieSByZW1lbWJlclVwZGF0ZWRTdGF0ZShvbkNoYW5nZWQpCiAgICBmdW4gc2VsZWN0ZWRSYXcoKTogU3RyaW5nPyB7CiAgICAgICAgdmFsIHJhbmdlID0gZmllbGQuc2VsZWN0aW9uCiAgICAgICAgaWYgKHJhbmdlLmNvbGxhcHNlZCkgcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gZmllbGQudGV4dC5zdWJzdHJpbmcocmFuZ2UubWluLCByYW5nZS5tYXgpLnRha2VJZihRdW90ZU1hcmtzOjpoYXNRdW90ZXMpCiAgICB9CiAgICBmdW4gY29weShyYXc6IFN0cmluZykgewogICAgICAgIHZhbCBjbGlwID0gQ2xpcERhdGEubmV3UGxhaW5UZXh0KENMSVBfTEFCRUwsIFF1b3RlTWFya3MucGxhaW4ocmF3KSkKICAgICAgICBjbGlwLmRlc2NyaXB0aW9uLmV4dHJhcyA9IFBlcnNpc3RhYmxlQnVuZGxlKCkuYXBwbHkgeyBwdXRTdHJpbmcoUkFXX1RFWFRfS0VZLCByYXcpIH0KICAgICAgICBzY29wZS5sYXVuY2ggeyBjbGlwYm9hcmQuc2V0Q2xpcEVudHJ5KENsaXBFbnRyeShjbGlwKSkgfQogICAgfQogICAgZnVuIHBhc3RlZFJhdygpOiBTdHJpbmc/IHsKICAgICAgICB2YWwgbWFuYWdlciA9IGNsaXBib2FyZC5uYXRpdmVDbGlwYm9hcmQKICAgICAgICB2YWwgY2xpcCA9IG1hbmFnZXIucHJpbWFyeUNsaXAgPzogcmV0dXJuIG51bGwKICAgICAgICB2YWwgcmF3ID0gY2xpcC5kZXNjcmlwdGlvbj8uZXh0cmFzPy5nZXRTdHJpbmcoUkFXX1RFWFRfS0VZKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBzaG93biA9IGNsaXAudGFrZUlmIHsgaXQuaXRlbUNvdW50ID4gMCB9Py5nZXRJdGVtQXQoMCk/LnRleHQ/LnRvU3RyaW5nKCkKICAgICAgICByZXR1cm4gcmF3LnRha2VJZiB7IHNob3duID09IFF1b3RlTWFya3MucGxhaW4oaXQpIH0KICAgIH0KICAgIHJldHVybiB0aGlzCiAgICAgICAgLmZpbHRlclRleHRDb250ZXh0TWVudUNvbXBvbmVudHMgeyBjb21wb25lbnQgLT4KICAgICAgICAgICAgd2hlbiAoY29tcG9uZW50LmtleSkgewogICAgICAgICAgICAgICAgVGV4dENvbnRleHRNZW51S2V5cy5Db3B5S2V5LCBUZXh0Q29udGV4dE1lbnVLZXlzLkN1dEtleSAtPiBzZWxlY3RlZFJhdygpID09IG51bGwKICAgICAgICAgICAgICAgIFRleHRDb250ZXh0TWVudUtleXMuUGFzdGVLZXkgLT4gcGFzdGVkUmF3KCkgPT0gbnVsbAogICAgICAgICAgICAgICAgZWxzZSAtPiB0cnVlCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgLmFwcGVuZFRleHRDb250ZXh0TWVudUNvbXBvbmVudHMgewogICAgICAgICAgICB2YWwgcmF3ID0gc2VsZWN0ZWRSYXcoKQogICAgICAgICAgICBpZiAocmF3ICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIGl0ZW0oUXVvdGVDdXRLZXksIGN1dExhYmVsKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHJhbmdlID0gZmllbGQuc2VsZWN0aW9uCiAgICAgICAgICAgICAgICAgICAgY29weShyYXcpCiAgICAgICAgICAgICAgICAgICAgZmllbGQuZWRpdCB7IHJlcGxhY2UocmFuZ2UubWluLCByYW5nZS5tYXgsICIiKSB9CiAgICAgICAgICAgICAgICAgICAgbGF0ZXN0T25DaGFuZ2VkKGZpZWxkLnRleHQudG9TdHJpbmcoKSkKICAgICAgICAgICAgICAgICAgICBjbG9zZSgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpdGVtKFF1b3RlQ29weUtleSwgY29weUxhYmVsKSB7CiAgICAgICAgICAgICAgICAgICAgY29weShyYXcpCiAgICAgICAgICAgICAgICAgICAgZmllbGQuZWRpdCB7IHNlbGVjdGlvbiA9IFRleHRSYW5nZShmaWVsZC5zZWxlY3Rpb24ubWF4KSB9CiAgICAgICAgICAgICAgICAgICAgY2xvc2UoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBwYXN0ZWQgPSBwYXN0ZWRSYXcoKQogICAgICAgICAgICBpZiAocGFzdGVkICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIGl0ZW0oUXVvdGVQYXN0ZUtleSwgcGFzdGVMYWJlbCkgewogICAgICAgICAgICAgICAgICAgIHZhbCByYW5nZSA9IGZpZWxkLnNlbGVjdGlvbgogICAgICAgICAgICAgICAgICAgIGZpZWxkLmVkaXQgewogICAgICAgICAgICAgICAgICAgICAgICByZXBsYWNlKHJhbmdlLm1pbiwgcmFuZ2UubWF4LCBwYXN0ZWQpCiAgICAgICAgICAgICAgICAgICAgICAgIHNlbGVjdGlvbiA9IFRleHRSYW5nZShyYW5nZS5taW4gKyBwYXN0ZWQubGVuZ3RoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBsYXRlc3RPbkNoYW5nZWQoZmllbGQudGV4dC50b1N0cmluZygpKQogICAgICAgICAgICAgICAgICAgIGNsb3NlKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KfQoKQENvbXBvc2FibGUKZnVuIHJlbWVtYmVyUXVvdGVkVGV4dCgKICAgIHRleHQ6IFN0cmluZywKICAgIHN0eWxlOiBUZXh0U3R5bGUsCiAgICBjb250YWluZXI6IENvbG9yLAogICAgY29udGVudDogQ29sb3IsCiAgICBvblF1b3RlQ2xpY2s6ICgoU3RyaW5nKSAtPiBCb29sZWFuKT8gPSBudWxsLAopOiBQYWlyPEFubm90YXRlZFN0cmluZywgTWFwPFN0cmluZywgSW5saW5lVGV4dENvbnRlbnQ+PiB7CiAgICB2YWwgbWVhc3VyZXIgPSByZW1lbWJlclRleHRNZWFzdXJlcigpCiAgICB2YWwgZGVuc2l0eSA9IExvY2FsRGVuc2l0eS5jdXJyZW50CiAgICB2YWwgbGFiZWxTdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbExhcmdlCiAgICByZXR1cm4gcmVtZW1iZXIodGV4dCwgc3R5bGUsIGNvbnRhaW5lciwgY29udGVudCwgZGVuc2l0eSwgbGFiZWxTdHlsZSwgb25RdW90ZUNsaWNrKSB7CiAgICAgICAgdmFsIHNwYW5zID0gUXVvdGVNYXJrcy5zcGFucyh0ZXh0KQogICAgICAgIHZhbCBpbmxpbmUgPSBtdXRhYmxlTWFwT2Y8U3RyaW5nLCBJbmxpbmVUZXh0Q29udGVudD4oKQogICAgICAgIHZhbCBhbm5vdGF0ZWQgPSBidWlsZEFubm90YXRlZFN0cmluZyB7CiAgICAgICAgICAgIHZhciBjb3BpZWQgPSAwCiAgICAgICAgICAgIHNwYW5zLmZvckVhY2hJbmRleGVkIHsgaW5kZXgsIHNwYW4gLT4KICAgICAgICAgICAgICAgIGFwcGVuZChRdW90ZU1hcmtzLndpdGhvdXRTdHJheU1hcmtzKHRleHQuc3Vic3RyaW5nKGNvcGllZCwgc3Bhbi5zdGFydCkpKQogICAgICAgICAgICAgICAgdmFsIGlkID0gIiRRVU9URV9JTkxJTkVfUFJFRklYJGluZGV4IgogICAgICAgICAgICAgICAgdmFsIGxhYmVsID0gUXVvdGVNYXJrcy5sYWJlbChzcGFuLnF1b3RlKQogICAgICAgICAgICAgICAgdmFsIGxhYmVsV2lkdGggPSBtZWFzdXJlci5tZWFzdXJlKGxhYmVsLCBsYWJlbFN0eWxlLCBtYXhMaW5lcyA9IDEpLnNpemUud2lkdGgKICAgICAgICAgICAgICAgIHZhbCB3aWR0aCA9IHdpdGgoZGVuc2l0eSkgeyAobGFiZWxXaWR0aCArIChCVUJCTEVfSUNPTl9TSVpFICsgQlVCQkxFX0dBUCArIEJVQkJMRV9QQURESU5HICogMikucm91bmRUb1B4KCkpLnRvU3AoKSB9CiAgICAgICAgICAgICAgICB2YWwgaGVpZ2h0ID0gd2l0aChkZW5zaXR5KSB7IEJVQkJMRV9QSUxMX0hFSUdIVC50b1NwKCkgfQogICAgICAgICAgICAgICAgaW5saW5lW2lkXSA9IElubGluZVRleHRDb250ZW50KFBsYWNlaG9sZGVyKHdpZHRoLCBoZWlnaHQsIFBsYWNlaG9sZGVyVmVydGljYWxBbGlnbi5UZXh0Q2VudGVyKSkgewogICAgICAgICAgICAgICAgICAgIEJ1YmJsZVF1b3RlUGlsbChsYWJlbCwgc3Bhbi5xdW90ZS50cmltKCksIGxhYmVsU3R5bGUsIGNvbnRhaW5lciwgY29udGVudCwgb25RdW90ZUNsaWNrKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgYXBwZW5kSW5saW5lQ29udGVudChpZCwgT1BFTklOR19NQVJLICsgc3Bhbi5xdW90ZS50cmltKCkgKyBDTE9TSU5HX01BUkspCiAgICAgICAgICAgICAgICBjb3BpZWQgPSBzcGFuLmVuZAogICAgICAgICAgICB9CiAgICAgICAgICAgIGFwcGVuZChRdW90ZU1hcmtzLndpdGhvdXRTdHJheU1hcmtzKHRleHQuc3Vic3RyaW5nKGNvcGllZCkpKQogICAgICAgIH0KICAgICAgICBhbm5vdGF0ZWQgdG8gaW5saW5lCiAgICB9Cn0KCkBPcHRJbihFeHBlcmltZW50YWxNYXRlcmlhbDNBcGk6OmNsYXNzKQpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBCdWJibGVRdW90ZVBpbGwobGFiZWw6IFN0cmluZywgcXVvdGU6IFN0cmluZywgc3R5bGU6IFRleHRTdHlsZSwgY29udGFpbmVyOiBDb2xvciwgY29udGVudDogQ29sb3IsIG9uUXVvdGVDbGljazogKChTdHJpbmcpIC0+IEJvb2xlYW4pPykgewogICAgdmFsIHRvb2x0aXAgPSByZW1lbWJlclRvb2x0aXBTdGF0ZShpc1BlcnNpc3RlbnQgPSB0cnVlKQogICAgdmFsIHNjb3BlID0gcmVtZW1iZXJDb3JvdXRpbmVTY29wZSgpCiAgICBUb29sdGlwQm94KAogICAgICAgIHBvc2l0aW9uUHJvdmlkZXIgPSBUb29sdGlwRGVmYXVsdHMucmVtZW1iZXJUb29sdGlwUG9zaXRpb25Qcm92aWRlcihUb29sdGlwQW5jaG9yUG9zaXRpb24uQWJvdmUpLAogICAgICAgIHRvb2x0aXAgPSB7IFJpY2hUb29sdGlwIHsgVGV4dChxdW90ZSwgbWF4TGluZXMgPSBUT09MVElQX01BWF9MSU5FUywgb3ZlcmZsb3cgPSBUZXh0T3ZlcmZsb3cuRWxsaXBzaXMpIH0gfSwKICAgICAgICBzdGF0ZSA9IHRvb2x0aXAsCiAgICApIHsKICAgICAgICBSb3coCiAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHksCiAgICAgICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KEJVQkJMRV9HQVApLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAuZmlsbE1heFNpemUoKQogICAgICAgICAgICAgICAgLmNsaXAoQ2lyY2xlU2hhcGUpCiAgICAgICAgICAgICAgICAuYmFja2dyb3VuZChjb250YWluZXIpCiAgICAgICAgICAgICAgICAuY2xpY2thYmxlIHsKICAgICAgICAgICAgICAgICAgICBpZiAob25RdW90ZUNsaWNrPy5pbnZva2UocXVvdGUpID09IHRydWUpIHJldHVybkBjbGlja2FibGUKICAgICAgICAgICAgICAgICAgICBpZiAodG9vbHRpcC5pc1Zpc2libGUpIHRvb2x0aXAuZGlzbWlzcygpIGVsc2Ugc2NvcGUubGF1bmNoKHN0YXJ0ID0gQ29yb3V0aW5lU3RhcnQuVU5ESVNQQVRDSEVEKSB7IHRvb2x0aXAuc2hvdygpIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSBCVUJCTEVfUEFERElORyksCiAgICAgICAgKSB7CiAgICAgICAgICAgIEljb24oTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuRm9ybWF0X3F1b3RlLCBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsLCB0aW50ID0gY29udGVudCwgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKEJVQkJMRV9JQ09OX1NJWkUpKQogICAgICAgICAgICBUZXh0KGxhYmVsLCBzdHlsZSA9IHN0eWxlLCBjb2xvciA9IGNvbnRlbnQsIG1heExpbmVzID0gMSkKICAgICAgICB9CiAgICB9Cn0KCnByaXZhdGUgY29uc3QgdmFsIENMSVBfTEFCRUwgPSAibWQzYWdlbnQtdGV4dCIKcHJpdmF0ZSBjb25zdCB2YWwgUkFXX1RFWFRfS0VZID0gImRldi5odWVjb2Rlci5tZDNhZ2VudC5xdW90ZXMiCnByaXZhdGUgY29uc3QgdmFsIFFVT1RFX0lOTElORV9QUkVGSVggPSAicXVvdGUtIgpwcml2YXRlIGNvbnN0IHZhbCBPUEVOSU5HX01BUksgPSAi4oCcIgpwcml2YXRlIGNvbnN0IHZhbCBDTE9TSU5HX01BUksgPSAi4oCdIgpwcml2YXRlIGNvbnN0IHZhbCBUT09MVElQX01BWF9MSU5FUyA9IDEyCnByaXZhdGUgdmFsIEJVQkJMRV9JQ09OX1NJWkUgPSAxNi5kcApwcml2YXRlIHZhbCBCVUJCTEVfR0FQID0gNC5kcApwcml2YXRlIHZhbCBCVUJCTEVfUEFERElORyA9IDguZHAKcHJpdmF0ZSB2YWwgQlVCQkxFX1BJTExfSEVJR0hUID0gMjQuZHAKcHJpdmF0ZSBjb25zdCB2YWwgTElORV9JTlNFVF9TSEFSRSA9IDAuMDZmCnByaXZhdGUgdmFsIFBJTExfSUNPTl9TSVpFID0gMTYuZHAKcHJpdmF0ZSB2YWwgUElMTF9DTE9TRV9TSVpFID0gMTQuZHAKcHJpdmF0ZSB2YWwgUElMTF9JQ09OX0lOU0VUID0gNC5kcApwcml2YXRlIHZhbCBQSUxMX1RPVUNIX1NMT1AgPSAxMC5kcAo=
+package dev.huecoder.md3agent.feature.chat
+
+import android.content.ClipData
+import android.os.PersistableBundle
+import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.text.InlineTextContent
+import androidx.compose.foundation.text.appendInlineContent
+import androidx.compose.foundation.text.input.TextFieldState
+import androidx.compose.foundation.text.selection.SelectionContainer
+import androidx.compose.foundation.text.selection.rememberSelectionState
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.RichTooltip
+import androidx.compose.material3.Text
+import androidx.compose.material3.TooltipAnchorPosition
+import androidx.compose.material3.TooltipBox
+import androidx.compose.material3.TooltipDefaults
+import androidx.compose.material3.rememberTooltipState
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.Placeholder
+import androidx.compose.ui.text.PlaceholderVerticalAlign
+import androidx.compose.ui.text.TextRange
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.rememberTextMeasurer
+import androidx.compose.ui.text.style.TextOverflow
+import kotlinx.coroutines.CoroutineStart
+import kotlinx.coroutines.launch
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.foundation.gestures.waitForUpOrCancellation
+import androidx.compose.foundation.text.contextmenu.data.TextContextMenuKeys
+import androidx.compose.foundation.text.contextmenu.builder.item
+import androidx.compose.foundation.text.contextmenu.modifier.appendTextContextMenuComponents
+import androidx.compose.foundation.text.contextmenu.modifier.filterTextContextMenuComponents
+import androidx.compose.foundation.text.input.OutputTransformation
+import androidx.compose.foundation.ScrollState
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Rect
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ColorFilter
+import androidx.compose.ui.graphics.painter.Painter
+import androidx.compose.ui.graphics.drawscope.translate
+import androidx.compose.ui.graphics.vector.rememberVectorPainter
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.ClipEntry
+import androidx.compose.ui.platform.LocalClipboard
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.TextLayoutResult
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Close
+import com.composables.icons.materialsymbols.rounded.Format_quote
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.ui.text.QuoteMarks
+import dev.huecoder.md3agent.ui.text.QuotePill
+
+val LocalQuoteSink = staticCompositionLocalOf<((String) -> Unit)?> { null }
+
+val LocalQuoteJump = staticCompositionLocalOf<((quote: String, fromId: String) -> Boolean)?> { null }
+
+object QuoteSource {
+    private val LINK_TARGET = Regex("""\]\([^)]*\)""")
+
+    private fun flat(text: String): String = buildString {
+        for (char in LINK_TARGET.replace(text, "")) if (char.isLetterOrDigit()) append(char.lowercaseChar())
+    }
+
+    fun find(messages: List<ChatItem>, quote: String, fromId: String): String? {
+        val needle = flat(quote)
+        if (needle.isEmpty()) return null
+        val end = messages.indexOfFirst { it.id == fromId }.takeIf { it >= 0 } ?: messages.size
+        return messages.subList(0, end).asReversed().firstOrNull { item ->
+            item is ChatItem.Reply && item.parts.any { it is ReplyPart.Text && flat(it.content).contains(needle) }
+        }?.id
+    }
+}
+
+val QuotePillsOutput = OutputTransformation {
+    QuoteMarks.display(asCharSequence()).replacements.asReversed().forEach { (span, shown) -> replace(span.start, span.end, shown) }
+}
+
+fun Modifier.quotePills(
+    text: () -> CharSequence,
+    layout: () -> TextLayoutResult?,
+    scroll: ScrollState,
+    style: QuotePillStyle,
+    onRemove: (QuotePill) -> Unit,
+): Modifier = clipToBounds()
+    .drawBehind {
+        val laidOut = layout() ?: return@drawBehind
+        val pills = QuoteMarks.display(text()).pills
+        translate(top = -scroll.value.toFloat()) {
+            pills.forEach { pill ->
+                val bounds = pillBounds(laidOut, pill) ?: return@forEach
+                drawRoundRect(style.container, bounds.topLeft, bounds.size, CornerRadius(bounds.height / 2))
+                val iconSize = style.iconSizePx
+                val iconTop = bounds.center.y - iconSize / 2
+                translate(bounds.left + style.iconInsetPx, iconTop) {
+                    with(style.quoteIcon) { draw(Size(iconSize, iconSize), colorFilter = ColorFilter.tint(style.content)) }
+                }
+                val close = closeBounds(bounds, style)
+                translate(close.left, close.top) {
+                    with(style.closeIcon) { draw(close.size, colorFilter = ColorFilter.tint(style.content)) }
+                }
+            }
+        }
+    }
+    .pointerInput(style) {
+        awaitEachGesture {
+            val down = awaitFirstDown(requireUnconsumed = false, pass = PointerEventPass.Initial)
+            val laidOut = layout() ?: return@awaitEachGesture
+            val point = down.position + Offset(0f, scroll.value.toFloat())
+            val hit = QuoteMarks.display(text()).pills.firstOrNull { pill ->
+                pillBounds(laidOut, pill)?.let { closeBounds(it, style).inflate(style.touchSlopPx).contains(point) } == true
+            } ?: return@awaitEachGesture
+            down.consume()
+            val up = waitForUpOrCancellation(PointerEventPass.Initial) ?: return@awaitEachGesture
+            up.consume()
+            onRemove(hit)
+        }
+    }
+
+class QuotePillStyle(
+    val container: Color,
+    val content: Color,
+    val quoteIcon: Painter,
+    val closeIcon: Painter,
+    val iconSizePx: Float,
+    val closeSizePx: Float,
+    val iconInsetPx: Float,
+    val touchSlopPx: Float,
+)
+
+@Composable
+fun rememberQuotePillStyle(): QuotePillStyle {
+    val colors = MaterialTheme.colorScheme
+    val quoteIcon = rememberVectorPainter(MaterialSymbols.Rounded.Format_quote)
+    val closeIcon = rememberVectorPainter(MaterialSymbols.Rounded.Close)
+    val density = LocalDensity.current
+    return remember(colors.secondaryContainer, colors.onSecondaryContainer, quoteIcon, closeIcon, density) {
+        with(density) {
+            QuotePillStyle(
+                container = colors.secondaryContainer,
+                content = colors.onSecondaryContainer,
+                quoteIcon = quoteIcon,
+                closeIcon = closeIcon,
+                iconSizePx = PILL_ICON_SIZE.toPx(),
+                closeSizePx = PILL_CLOSE_SIZE.toPx(),
+                iconInsetPx = PILL_ICON_INSET.toPx(),
+                touchSlopPx = PILL_TOUCH_SLOP.toPx(),
+            )
+        }
+    }
+}
+
+private fun pillBounds(layout: TextLayoutResult, pill: QuotePill): Rect? {
+    val length = layout.layoutInput.text.length
+    if (pill.visualEnd > length || pill.visualStart >= pill.visualEnd) return null
+    val first = layout.getBoundingBox(pill.visualStart)
+    val last = layout.getBoundingBox(pill.visualEnd - 1)
+    val line = layout.getLineForOffset(pill.visualStart)
+    val right = if (layout.getLineForOffset(pill.visualEnd - 1) == line) last.right else layout.getLineRight(line)
+    val top = layout.getLineTop(line)
+    val bottom = layout.getLineBottom(line)
+    val inset = (bottom - top) * LINE_INSET_SHARE
+    return Rect(first.left, top + inset, right, bottom - inset)
+}
+
+private fun closeBounds(pill: Rect, style: QuotePillStyle): Rect {
+    val size = style.closeSizePx
+    val left = pill.right - style.iconInsetPx - size
+    val top = pill.center.y - size / 2
+    return Rect(left, top, left + size, top + size)
+}
+
+@OptIn(ExperimentalFoundationApi::class)
+@Composable
+fun QuotableSelection(content: @Composable () -> Unit) {
+    val sink = LocalQuoteSink.current
+    val selection = rememberSelectionState()
+    val label = stringResource(R.string.chat_quote)
+    val latestSink by rememberUpdatedState(sink)
+    SelectionContainer(
+        selection,
+        Modifier.appendTextContextMenuComponents {
+            if (latestSink != null) {
+                item(QuoteMenuKey, label) {
+                    val quoted = selection.selectedTexts.joinToString("\n") { it.text }.trim()
+                    if (quoted.isNotEmpty()) latestSink?.invoke(quoted)
+                    selection.clear()
+                    close()
+                }
+            }
+        },
+    ) { content() }
+}
+
+private object QuoteMenuKey
+
+private object QuoteCopyKey
+
+private object QuoteCutKey
+
+private object QuotePasteKey
+
+@Composable
+fun Modifier.quoteClipboardMenu(field: TextFieldState, onChanged: (String) -> Unit): Modifier {
+    val clipboard = LocalClipboard.current
+    val scope = rememberCoroutineScope()
+    val copyLabel = stringResource(android.R.string.copy)
+    val cutLabel = stringResource(android.R.string.cut)
+    val pasteLabel = stringResource(android.R.string.paste)
+    val latestOnChanged by rememberUpdatedState(onChanged)
+    fun selectedRaw(): String? {
+        val range = field.selection
+        if (range.collapsed) return null
+        return field.text.substring(range.min, range.max).takeIf(QuoteMarks::hasQuotes)
+    }
+    fun copy(raw: String) {
+        val clip = ClipData.newPlainText(CLIP_LABEL, QuoteMarks.plain(raw))
+        clip.description.extras = PersistableBundle().apply { putString(RAW_TEXT_KEY, raw) }
+        scope.launch { clipboard.setClipEntry(ClipEntry(clip)) }
+    }
+    fun pastedRaw(): String? {
+        val manager = clipboard.nativeClipboard
+        val clip = manager.primaryClip ?: return null
+        val raw = clip.description?.extras?.getString(RAW_TEXT_KEY) ?: return null
+        val shown = clip.takeIf { it.itemCount > 0 }?.getItemAt(0)?.text?.toString()
+        return raw.takeIf { shown == QuoteMarks.plain(it) }
+    }
+    return this
+        .filterTextContextMenuComponents { component ->
+            when (component.key) {
+                TextContextMenuKeys.CopyKey, TextContextMenuKeys.CutKey -> selectedRaw() == null
+                TextContextMenuKeys.PasteKey -> pastedRaw() == null
+                else -> true
+            }
+        }
+        .appendTextContextMenuComponents {
+            val raw = selectedRaw()
+            if (raw != null) {
+                item(QuoteCutKey, cutLabel) {
+                    val range = field.selection
+                    copy(raw)
+                    field.edit { replace(range.min, range.max, "") }
+                    latestOnChanged(field.text.toString())
+                    close()
+                }
+                item(QuoteCopyKey, copyLabel) {
+                    copy(raw)
+                    field.edit { selection = TextRange(field.selection.max) }
+                    close()
+                }
+            }
+            val pasted = pastedRaw()
+            if (pasted != null) {
+                item(QuotePasteKey, pasteLabel) {
+                    val range = field.selection
+                    field.edit {
+                        replace(range.min, range.max, pasted)
+                        selection = TextRange(range.min + pasted.length)
+                    }
+                    latestOnChanged(field.text.toString())
+                    close()
+                }
+            }
+        }
+}
+
+@Composable
+fun rememberQuotedText(
+    text: String,
+    style: TextStyle,
+    container: Color,
+    content: Color,
+    onQuoteClick: ((String) -> Boolean)? = null,
+): Pair<AnnotatedString, Map<String, InlineTextContent>> {
+    val measurer = rememberTextMeasurer()
+    val density = LocalDensity.current
+    val labelStyle = MaterialTheme.typography.labelLarge
+    return remember(text, style, container, content, density, labelStyle, onQuoteClick) {
+        val spans = QuoteMarks.spans(text)
+        val inline = mutableMapOf<String, InlineTextContent>()
+        val annotated = buildAnnotatedString {
+            var copied = 0
+            spans.forEachIndexed { index, span ->
+                append(QuoteMarks.withoutStrayMarks(text.substring(copied, span.start)))
+                val id = "$QUOTE_INLINE_PREFIX$index"
+                val label = QuoteMarks.label(span.quote)
+                val labelWidth = measurer.measure(label, labelStyle, maxLines = 1).size.width
+                val width = with(density) { (labelWidth + (BUBBLE_ICON_SIZE + BUBBLE_GAP + BUBBLE_PADDING * 2).roundToPx()).toSp() }
+                val height = with(density) { BUBBLE_PILL_HEIGHT.toSp() }
+                inline[id] = InlineTextContent(Placeholder(width, height, PlaceholderVerticalAlign.TextCenter)) {
+                    BubbleQuotePill(label, span.quote.trim(), labelStyle, container, content, onQuoteClick)
+                }
+                appendInlineContent(id, OPENING_MARK + span.quote.trim() + CLOSING_MARK)
+                copied = span.end
+            }
+            append(QuoteMarks.withoutStrayMarks(text.substring(copied)))
+        }
+        annotated to inline
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun BubbleQuotePill(label: String, quote: String, style: TextStyle, container: Color, content: Color, onQuoteClick: ((String) -> Boolean)?) {
+    val tooltip = rememberTooltipState(isPersistent = true)
+    val scope = rememberCoroutineScope()
+    TooltipBox(
+        positionProvider = TooltipDefaults.rememberTooltipPositionProvider(TooltipAnchorPosition.Above),
+        tooltip = { RichTooltip { Text(quote, maxLines = TOOLTIP_MAX_LINES, overflow = TextOverflow.Ellipsis) } },
+        state = tooltip,
+    ) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(BUBBLE_GAP),
+            modifier = Modifier
+                .fillMaxSize()
+                .clip(CircleShape)
+                .background(container)
+                .clickable {
+                    if (onQuoteClick?.invoke(quote) == true) return@clickable
+                    if (tooltip.isVisible) tooltip.dismiss() else scope.launch(start = CoroutineStart.UNDISPATCHED) { tooltip.show() }
+                }
+                .padding(horizontal = BUBBLE_PADDING),
+        ) {
+            Icon(MaterialSymbols.Rounded.Format_quote, contentDescription = null, tint = content, modifier = Modifier.size(BUBBLE_ICON_SIZE))
+            Text(label, style = style, color = content, maxLines = 1)
+        }
+    }
+}
+
+private const val CLIP_LABEL = "md3agent-text"
+private const val RAW_TEXT_KEY = "dev.huecoder.md3agent.quotes"
+private const val QUOTE_INLINE_PREFIX = "quote-"
+private const val OPENING_MARK = "“"
+private const val CLOSING_MARK = "”"
+private const val TOOLTIP_MAX_LINES = 12
+private val BUBBLE_ICON_SIZE = 16.dp
+private val BUBBLE_GAP = 4.dp
+private val BUBBLE_PADDING = 8.dp
+private val BUBBLE_PILL_HEIGHT = 24.dp
+private const val LINE_INSET_SHARE = 0.06f
+private val PILL_ICON_SIZE = 16.dp
+private val PILL_CLOSE_SIZE = 14.dp
+private val PILL_ICON_INSET = 4.dp
+private val PILL_TOUCH_SLOP = 10.dp

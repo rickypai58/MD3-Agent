@@ -1,1 +1,38 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uU2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnJlbWVtYmVyU2Nyb2xsU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi52ZXJ0aWNhbFNjcm9sbAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAoKQENvbXBvc2FibGUKZnVuIFBhZ2VTY2FmZm9sZCgKICAgIHRpdGxlOiBTdHJpbmcsCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwKICAgIGJvZHk6IFN0cmluZz8gPSBudWxsLAogICAgY29udGVudDogQENvbXBvc2FibGUgQ29sdW1uU2NvcGUuKCkgLT4gVW5pdCA9IHt9LAopIHsKICAgIENvbHVtbigKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyCiAgICAgICAgICAgIC5maWxsTWF4U2l6ZSgpCiAgICAgICAgICAgIC52ZXJ0aWNhbFNjcm9sbChyZW1lbWJlclNjcm9sbFN0YXRlKCkpCiAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSBPbmJvYXJkaW5nTW90aW9uLkNvbnRlbnRQYWRkaW5nLCB2ZXJ0aWNhbCA9IDE2LmRwKSwKICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoT25ib2FyZGluZ01vdGlvbi5TZWN0aW9uR2FwKSwKICAgICkgewogICAgICAgIENvbHVtbih2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoT25ib2FyZGluZ01vdGlvbi5UZXh0R2FwKSkgewogICAgICAgICAgICBUZXh0KHRpdGxlLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5oZWFkbGluZUxhcmdlRW1waGFzaXplZCwgbW9kaWZpZXIgPSBNb2RpZmllci5yZXZlYWwoMCkpCiAgICAgICAgICAgIGJvZHk/LmxldCB7CiAgICAgICAgICAgICAgICBUZXh0KGl0LCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TGFyZ2UsIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LCBtb2RpZmllciA9IE1vZGlmaWVyLnJldmVhbCgxKSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBDb2x1bW4odmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KE9uYm9hcmRpbmdNb3Rpb24uSXRlbUdhcCksIGNvbnRlbnQgPSBjb250ZW50KQogICAgfQp9Cg==
+package dev.huecoder.md3agent.feature.onboarding
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+
+@Composable
+fun PageScaffold(
+    title: String,
+    modifier: Modifier = Modifier,
+    body: String? = null,
+    content: @Composable ColumnScope.() -> Unit = {},
+) {
+    Column(
+        modifier = modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState())
+            .padding(horizontal = OnboardingMotion.ContentPadding, vertical = 16.dp),
+        verticalArrangement = Arrangement.spacedBy(OnboardingMotion.SectionGap),
+    ) {
+        Column(verticalArrangement = Arrangement.spacedBy(OnboardingMotion.TextGap)) {
+            Text(title, style = MaterialTheme.typography.headlineLargeEmphasized, modifier = Modifier.reveal(0))
+            body?.let {
+                Text(it, style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.reveal(1))
+            }
+        }
+        Column(verticalArrangement = Arrangement.spacedBy(OnboardingMotion.ItemGap), content = content)
+    }
+}

@@ -1,1 +1,99 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0CgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuYXR0YWNobWVudHMuQXR0YWNobWVudAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuYXR0YWNobWVudHMuQXR0YWNobWVudFN0b3JlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5kYi5DaGF0RW50aXR5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5kYi5NZXNzYWdlRW50aXR5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5kYi5NZXNzYWdlU3RhdHVzCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uU2VyaWFsaXphYmxlCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uCmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uT3V0cHV0U3RyZWFtCmltcG9ydCBqYXZhLnV0aWwuVVVJRAppbXBvcnQgamF2YS51dGlsLnppcC5aaXBFbnRyeQppbXBvcnQgamF2YS51dGlsLnppcC5aaXBJbnB1dFN0cmVhbQppbXBvcnQgamF2YS51dGlsLnppcC5aaXBPdXRwdXRTdHJlYW0KCkBTZXJpYWxpemFibGUKZGF0YSBjbGFzcyBBcmNoaXZlZENoYXQodmFsIGNoYXQ6IENoYXRFbnRpdHksIHZhbCBtZXNzYWdlczogTGlzdDxNZXNzYWdlRW50aXR5PikKCkBTZXJpYWxpemFibGUKcHJpdmF0ZSBkYXRhIGNsYXNzIE1hbmlmZXN0KHZhbCBmb3JtYXQ6IEludCwgdmFsIGNoYXRzOiBMaXN0PEFyY2hpdmVkQ2hhdD4pCgpvYmplY3QgQ2hhdEFyY2hpdmUgewogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFOSUZFU1QgPSAiY2hhdHMuanNvbiIKICAgIHByaXZhdGUgY29uc3QgdmFsIEZJTEVTID0gImZpbGVzLyIKICAgIHByaXZhdGUgY29uc3QgdmFsIEZPUk1BVCA9IDEKICAgIHByaXZhdGUgdmFsIGpzb24gPSBKc29uIHsgaWdub3JlVW5rbm93bktleXMgPSB0cnVlOyBjb2VyY2VJbnB1dFZhbHVlcyA9IHRydWUgfQoKICAgIGZ1biB3cml0ZShvdXRwdXQ6IE91dHB1dFN0cmVhbSwgY2hhdHM6IExpc3Q8QXJjaGl2ZWRDaGF0PiwgZmlsZU9mOiAoQXR0YWNobWVudCkgLT4gRmlsZSkgewogICAgICAgIFppcE91dHB1dFN0cmVhbShvdXRwdXQpLnVzZSB7IHppcCAtPgogICAgICAgICAgICB6aXAucHV0TmV4dEVudHJ5KFppcEVudHJ5KE1BTklGRVNUKSkKICAgICAgICAgICAgemlwLndyaXRlKGpzb24uZW5jb2RlVG9TdHJpbmcoTWFuaWZlc3QoRk9STUFULCBjaGF0cykpLnRvQnl0ZUFycmF5KCkpCiAgICAgICAgICAgIHppcC5jbG9zZUVudHJ5KCkKICAgICAgICAgICAgYXR0YWNobWVudHNPZihjaGF0cy5mbGF0TWFwIHsgaXQubWVzc2FnZXMgfSkuZGlzdGluY3RCeSB7IGl0LmlkIH0uZm9yRWFjaCB7IGF0dGFjaG1lbnQgLT4KICAgICAgICAgICAgICAgIHZhbCBmaWxlID0gZmlsZU9mKGF0dGFjaG1lbnQpLnRha2VJZiB7IGl0LmV4aXN0cygpIH0gPzogcmV0dXJuQGZvckVhY2gKICAgICAgICAgICAgICAgIHppcC5wdXROZXh0RW50cnkoWmlwRW50cnkoRklMRVMgKyBhdHRhY2htZW50LmlkKSkKICAgICAgICAgICAgICAgIGZpbGUuaW5wdXRTdHJlYW0oKS51c2UgeyBpdC5jb3B5VG8oemlwKSB9CiAgICAgICAgICAgICAgICB6aXAuY2xvc2VFbnRyeSgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgc3VzcGVuZCBmdW4gcmVhZChpbnB1dDogSW5wdXRTdHJlYW0sIHN0b3JlOiBBdHRhY2htZW50U3RvcmUpOiBMaXN0PEFyY2hpdmVkQ2hhdD4gewogICAgICAgIHZhbCByZXN0b3JlZCA9IEhhc2hNYXA8U3RyaW5nLCBBdHRhY2htZW50PigpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIHppcCA9IFppcElucHV0U3RyZWFtKGlucHV0KQogICAgICAgICAgICB2YXIgbWFuaWZlc3Q6IE1hbmlmZXN0PyA9IG51bGwKICAgICAgICAgICAgdmFyIHdhbnRlZCA9IGVtcHR5TWFwPFN0cmluZywgQXR0YWNobWVudD4oKQogICAgICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICAgICAgdmFsIGVudHJ5ID0gemlwLm5leHRFbnRyeSA/OiBicmVhawogICAgICAgICAgICAgICAgaWYgKGVudHJ5Lm5hbWUgPT0gTUFOSUZFU1QpIHsKICAgICAgICAgICAgICAgICAgICBtYW5pZmVzdCA9IGpzb24uZGVjb2RlRnJvbVN0cmluZzxNYW5pZmVzdD4oemlwLnJlYWRCeXRlcygpLmRlY29kZVRvU3RyaW5nKCkpCiAgICAgICAgICAgICAgICAgICAgd2FudGVkID0gYXR0YWNobWVudHNPZihtYW5pZmVzdC5jaGF0cy5mbGF0TWFwIHsgaXQubWVzc2FnZXMgfSkuYXNzb2NpYXRlQnkgeyBpdC5pZCB9CiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKG1hbmlmZXN0ICE9IG51bGwgJiYgZW50cnkubmFtZS5zdGFydHNXaXRoKEZJTEVTKSkgewogICAgICAgICAgICAgICAgICAgIHZhbCBvcmlnaW5hbCA9IHdhbnRlZFtlbnRyeS5uYW1lLnJlbW92ZVByZWZpeChGSUxFUyldID86IGNvbnRpbnVlCiAgICAgICAgICAgICAgICAgICAgcmVzdG9yZWRbb3JpZ2luYWwuaWRdID0gc3RvcmUucmVzdG9yZShvcmlnaW5hbCwgemlwKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBwYXJzZWQgPSBtYW5pZmVzdD8udGFrZUlmIHsgaXQuZm9ybWF0IDw9IEZPUk1BVCB9ID86IHRocm93IElPRXhjZXB0aW9uKCJOb3QgYSBjaGF0IGV4cG9ydCIpCiAgICAgICAgICAgIHJldHVybiBwYXJzZWQuY2hhdHMubWFwIHsgcmViYXNlKGl0LCByZXN0b3JlZCkgfQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBzdG9yZS5kZWxldGUocmVzdG9yZWQudmFsdWVzLnRvTGlzdCgpKQogICAgICAgICAgICB0aHJvdyBlCiAgICAgICAgfQogICAgfQoKICAgIGludGVybmFsIGZ1biByZWJhc2UoCiAgICAgICAgYXJjaGl2ZWQ6IEFyY2hpdmVkQ2hhdCwKICAgICAgICBmaWxlczogTWFwPFN0cmluZywgQXR0YWNobWVudD4sCiAgICAgICAgbmV3SWQ6ICgpIC0+IFN0cmluZyA9IHsgVVVJRC5yYW5kb21VVUlEKCkudG9TdHJpbmcoKSB9LAogICAgKTogQXJjaGl2ZWRDaGF0IHsKICAgICAgICB2YWwgY2hhdElkID0gbmV3SWQoKQogICAgICAgIHZhbCBpZHMgPSBhcmNoaXZlZC5tZXNzYWdlcy5hc3NvY2lhdGUgeyBpdC5pZCB0byBuZXdJZCgpIH0KICAgICAgICB2YWwgbWVzc2FnZXMgPSBhcmNoaXZlZC5tZXNzYWdlcy5tYXAgeyBtZXNzYWdlIC0+CiAgICAgICAgICAgIG1lc3NhZ2UuY29weSgKICAgICAgICAgICAgICAgIGlkID0gaWRzLmdldFZhbHVlKG1lc3NhZ2UuaWQpLAogICAgICAgICAgICAgICAgY2hhdElkID0gY2hhdElkLAogICAgICAgICAgICAgICAgcGFyZW50SWQgPSBtZXNzYWdlLnBhcmVudElkPy5sZXQoaWRzOjpnZXQpLAogICAgICAgICAgICAgICAgc3RhdHVzID0gaWYgKG1lc3NhZ2Uuc3RhdHVzID09IE1lc3NhZ2VTdGF0dXMuU1RSRUFNSU5HKSBNZXNzYWdlU3RhdHVzLkNBTkNFTExFRCBlbHNlIG1lc3NhZ2Uuc3RhdHVzLAogICAgICAgICAgICAgICAgYXR0YWNobWVudHNKc29uID0gQXR0YWNobWVudC5lbmNvZGUoQXR0YWNobWVudC5kZWNvZGUobWVzc2FnZS5hdHRhY2htZW50c0pzb24pLm1hcE5vdE51bGwgeyBmaWxlc1tpdC5pZF0gfSksCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgdmFsIGNoYXQgPSBhcmNoaXZlZC5jaGF0LmNvcHkoCiAgICAgICAgICAgIGlkID0gY2hhdElkLAogICAgICAgICAgICBwcm92aWRlcklkID0gbnVsbCwKICAgICAgICAgICAgbW9kZWxJZCA9IG51bGwsCiAgICAgICAgICAgIHJlYXNvbmluZ0VmZm9ydCA9IG51bGwsCiAgICAgICAgICAgIGZvbGRlcklkID0gbnVsbCwKICAgICAgICAgICAgYXJjaGl2ZWRBdCA9IG51bGwsCiAgICAgICAgICAgIHRyYXNoZWRBdCA9IG51bGwsCiAgICAgICAgICAgIGxlYWZJZCA9IGFyY2hpdmVkLmNoYXQubGVhZklkPy5sZXQoaWRzOjpnZXQpLAogICAgICAgICkKICAgICAgICByZXR1cm4gQXJjaGl2ZWRDaGF0KGNoYXQsIG1lc3NhZ2VzKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGF0dGFjaG1lbnRzT2YobWVzc2FnZXM6IExpc3Q8TWVzc2FnZUVudGl0eT4pID0gbWVzc2FnZXMuZmxhdE1hcCB7IEF0dGFjaG1lbnQuZGVjb2RlKGl0LmF0dGFjaG1lbnRzSnNvbikgfQp9Cg==
+package dev.huecoder.md3agent.data.chat
+
+import dev.huecoder.md3agent.data.attachments.Attachment
+import dev.huecoder.md3agent.data.attachments.AttachmentStore
+import dev.huecoder.md3agent.data.db.ChatEntity
+import dev.huecoder.md3agent.data.db.MessageEntity
+import dev.huecoder.md3agent.data.db.MessageStatus
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.Json
+import java.io.File
+import java.io.IOException
+import java.io.InputStream
+import java.io.OutputStream
+import java.util.UUID
+import java.util.zip.ZipEntry
+import java.util.zip.ZipInputStream
+import java.util.zip.ZipOutputStream
+
+@Serializable
+data class ArchivedChat(val chat: ChatEntity, val messages: List<MessageEntity>)
+
+@Serializable
+private data class Manifest(val format: Int, val chats: List<ArchivedChat>)
+
+object ChatArchive {
+    private const val MANIFEST = "chats.json"
+    private const val FILES = "files/"
+    private const val FORMAT = 1
+    private val json = Json { ignoreUnknownKeys = true; coerceInputValues = true }
+
+    fun write(output: OutputStream, chats: List<ArchivedChat>, fileOf: (Attachment) -> File) {
+        ZipOutputStream(output).use { zip ->
+            zip.putNextEntry(ZipEntry(MANIFEST))
+            zip.write(json.encodeToString(Manifest(FORMAT, chats)).toByteArray())
+            zip.closeEntry()
+            attachmentsOf(chats.flatMap { it.messages }).distinctBy { it.id }.forEach { attachment ->
+                val file = fileOf(attachment).takeIf { it.exists() } ?: return@forEach
+                zip.putNextEntry(ZipEntry(FILES + attachment.id))
+                file.inputStream().use { it.copyTo(zip) }
+                zip.closeEntry()
+            }
+        }
+    }
+
+    suspend fun read(input: InputStream, store: AttachmentStore): List<ArchivedChat> {
+        val restored = HashMap<String, Attachment>()
+        try {
+            val zip = ZipInputStream(input)
+            var manifest: Manifest? = null
+            var wanted = emptyMap<String, Attachment>()
+            while (true) {
+                val entry = zip.nextEntry ?: break
+                if (entry.name == MANIFEST) {
+                    manifest = json.decodeFromString<Manifest>(zip.readBytes().decodeToString())
+                    wanted = attachmentsOf(manifest.chats.flatMap { it.messages }).associateBy { it.id }
+                } else if (manifest != null && entry.name.startsWith(FILES)) {
+                    val original = wanted[entry.name.removePrefix(FILES)] ?: continue
+                    restored[original.id] = store.restore(original, zip)
+                }
+            }
+            val parsed = manifest?.takeIf { it.format <= FORMAT } ?: throw IOException("Not a chat export")
+            return parsed.chats.map { rebase(it, restored) }
+        } catch (e: Exception) {
+            store.delete(restored.values.toList())
+            throw e
+        }
+    }
+
+    internal fun rebase(
+        archived: ArchivedChat,
+        files: Map<String, Attachment>,
+        newId: () -> String = { UUID.randomUUID().toString() },
+    ): ArchivedChat {
+        val chatId = newId()
+        val ids = archived.messages.associate { it.id to newId() }
+        val messages = archived.messages.map { message ->
+            message.copy(
+                id = ids.getValue(message.id),
+                chatId = chatId,
+                parentId = message.parentId?.let(ids::get),
+                status = if (message.status == MessageStatus.STREAMING) MessageStatus.CANCELLED else message.status,
+                attachmentsJson = Attachment.encode(Attachment.decode(message.attachmentsJson).mapNotNull { files[it.id] }),
+            )
+        }
+        val chat = archived.chat.copy(
+            id = chatId,
+            providerId = null,
+            modelId = null,
+            reasoningEffort = null,
+            folderId = null,
+            archivedAt = null,
+            trashedAt = null,
+            leafId = archived.chat.leafId?.let(ids::get),
+        )
+        return ArchivedChat(chat, messages)
+    }
+
+    private fun attachmentsOf(messages: List<MessageEntity>) = messages.flatMap { Attachment.decode(it.attachmentsJson) }
+}

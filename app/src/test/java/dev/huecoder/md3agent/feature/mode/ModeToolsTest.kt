@@ -1,1 +1,49 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5tb2RlCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuTW9kZVByZXNldAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuTW9kZVNldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Ub29sUGVybWlzc2lvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuVG9vbFNldHRpbmdzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgTW9kZVRvb2xzVGVzdCB7CiAgICBwcml2YXRlIHZhbCBldmVyeXRoaW5nID0gTW9kZVNldHRpbmdzKCkKICAgIHByaXZhdGUgdmFsIGV2ZXJ5ZGF5ID0gZXZlcnl0aGluZy53aXRoKE1vZGVQcmVzZXQuRVZFUllEQVksIHBob25lQ29udHJvbCA9IGZhbHNlKQoKICAgIEBUZXN0CiAgICBmdW4gYHN3aXRjaGluZyBhIGdyb3VwIG9mZiBzaWxlbmNlcyBpdHMgdG9vbHNgKCkgewogICAgICAgIHZhbCB0b29scyA9IFRvb2xTZXR0aW5ncygpLmZvbGxvd2luZ01vZGUoZXZlcnl0aGluZywgZXZlcnlkYXkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFRvb2xQZXJtaXNzaW9uLk9GRiwgdG9vbHMucGVybWlzc2lvbnNbInJ1bl9jb21tYW5kIl0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKFRvb2xQZXJtaXNzaW9uLk9GRiwgdG9vbHMucGVybWlzc2lvbnNbInJ1bl9weXRob24iXSkKICAgICAgICBhc3NlcnRFcXVhbHMoVG9vbFBlcm1pc3Npb24uT0ZGLCB0b29scy5wZXJtaXNzaW9uc1sicGhvbmVfYWN0aW9uIl0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBwZXJtaXNzaW9uIHRoZSB1c2VyIGNob3NlIGJ5IGhhbmQgc3Vydml2ZXMgc3dpdGNoaW5nIG9mZmAoKSB7CiAgICAgICAgdmFsIHRvb2xzID0gVG9vbFNldHRpbmdzKCkud2l0aFBlcm1pc3Npb24oInJ1bl9jb21tYW5kIiwgVG9vbFBlcm1pc3Npb24uQVVUTykuZm9sbG93aW5nTW9kZShldmVyeXRoaW5nLCBldmVyeWRheSkKICAgICAgICBhc3NlcnRFcXVhbHMoVG9vbFBlcm1pc3Npb24uQVVUTywgdG9vbHMucGVybWlzc2lvbnNbInJ1bl9jb21tYW5kIl0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc3dpdGNoaW5nIGEgZ3JvdXAgYmFjayBvbiByZXN0b3JlcyB0aGUgZGVmYXVsdHMgYW5kIGtlZXBzIHRoZSByZXN0YCgpIHsKICAgICAgICB2YWwgb2ZmID0gVG9vbFNldHRpbmdzKCkud2l0aFBlcm1pc3Npb24oIndlYl9zZWFyY2giLCBUb29sUGVybWlzc2lvbi5BU0spLmZvbGxvd2luZ01vZGUoZXZlcnl0aGluZywgZXZlcnlkYXkpCiAgICAgICAgdmFsIGJhY2sgPSBvZmYuZm9sbG93aW5nTW9kZShldmVyeWRheSwgZXZlcnl0aGluZykKICAgICAgICBhc3NlcnROdWxsKGJhY2sucGVybWlzc2lvbnNbInJ1bl9jb21tYW5kIl0pCiAgICAgICAgYXNzZXJ0TnVsbChiYWNrLnBlcm1pc3Npb25zWyJwaG9uZV9zY3JlZW4iXSkKICAgICAgICBhc3NlcnRFcXVhbHMoVG9vbFBlcm1pc3Npb24uQVNLLCBiYWNrLnBlcm1pc3Npb25zWyJ3ZWJfc2VhcmNoIl0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYW4gdW5jaGFuZ2VkIG1vZGUgbGVhdmVzIHRoZSB0b29scyBhcyB0aGV5IHdlcmVgKCkgewogICAgICAgIHZhbCB0b29scyA9IFRvb2xTZXR0aW5ncygpLndpdGhQZXJtaXNzaW9uKCJydW5fY29tbWFuZCIsIFRvb2xQZXJtaXNzaW9uLk9GRikKICAgICAgICBhc3NlcnRFcXVhbHModG9vbHMsIHRvb2xzLmZvbGxvd2luZ01vZGUoZXZlcnlkYXksIGV2ZXJ5ZGF5KSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBmbGFncyB3aXRob3V0IHRvb2xzIGRvIG5vdCB0b3VjaCBwZXJtaXNzaW9uc2AoKSB7CiAgICAgICAgdmFsIHRvb2xzID0gVG9vbFNldHRpbmdzKCkKICAgICAgICBhc3NlcnRFcXVhbHModG9vbHMsIHRvb2xzLmZvbGxvd2luZ01vZGUoZXZlcnl0aGluZywgZXZlcnl0aGluZy5jb3B5KG1jcCA9IGZhbHNlLCBtdWx0aXBsZUFnZW50cyA9IGZhbHNlKSkpCiAgICB9Cn0K
+package dev.huecoder.md3agent.feature.mode
+
+import dev.huecoder.md3agent.data.settings.ModePreset
+import dev.huecoder.md3agent.data.settings.ModeSettings
+import dev.huecoder.md3agent.data.settings.ToolPermission
+import dev.huecoder.md3agent.data.settings.ToolSettings
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class ModeToolsTest {
+    private val everything = ModeSettings()
+    private val everyday = everything.with(ModePreset.EVERYDAY, phoneControl = false)
+
+    @Test
+    fun `switching a group off silences its tools`() {
+        val tools = ToolSettings().followingMode(everything, everyday)
+        assertEquals(ToolPermission.OFF, tools.permissions["run_command"])
+        assertEquals(ToolPermission.OFF, tools.permissions["run_python"])
+        assertEquals(ToolPermission.OFF, tools.permissions["phone_action"])
+    }
+
+    @Test
+    fun `a permission the user chose by hand survives switching off`() {
+        val tools = ToolSettings().withPermission("run_command", ToolPermission.AUTO).followingMode(everything, everyday)
+        assertEquals(ToolPermission.AUTO, tools.permissions["run_command"])
+    }
+
+    @Test
+    fun `switching a group back on restores the defaults and keeps the rest`() {
+        val off = ToolSettings().withPermission("web_search", ToolPermission.ASK).followingMode(everything, everyday)
+        val back = off.followingMode(everyday, everything)
+        assertNull(back.permissions["run_command"])
+        assertNull(back.permissions["phone_screen"])
+        assertEquals(ToolPermission.ASK, back.permissions["web_search"])
+    }
+
+    @Test
+    fun `an unchanged mode leaves the tools as they were`() {
+        val tools = ToolSettings().withPermission("run_command", ToolPermission.OFF)
+        assertEquals(tools, tools.followingMode(everyday, everyday))
+    }
+
+    @Test
+    fun `flags without tools do not touch permissions`() {
+        val tools = ToolSettings()
+        assertEquals(tools, tools.followingMode(everything, everything.copy(mcp = false, multipleAgents = false)))
+    }
+}

@@ -1,1 +1,212 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmNvbnZlcnNhdGlvbi5TdHJlYW1pbmdEcmFmdAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmNvbnZlcnNhdGlvbi5UdXJuQXNzZW1ibGVyCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0Lk1lc3NhZ2VWZXJzaW9ucwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZUVudGl0eQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZVJvbGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmRiLk1lc3NhZ2VTdGF0dXMKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0uVG9rZW5Vc2FnZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5Ub29sQ2FsbAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlNob3dVaVRvb2wKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy53ZWIuU2VhcmNoSGl0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMud2ViLlNlYXJjaFJlc3VsdHMKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy53ZWIuV2ViU2VhcmNoVG9vbAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgQ2hhdFRpbWVsaW5lVGVzdCB7CiAgICBwcml2YXRlIHZhciBjbG9jayA9IDBMCgogICAgcHJpdmF0ZSBmdW4gcm93KAogICAgICAgIHJvbGU6IE1lc3NhZ2VSb2xlLAogICAgICAgIGNvbnRlbnQ6IFN0cmluZyA9ICIiLAogICAgICAgIGNhbGxzOiBMaXN0PFRvb2xDYWxsPiA9IGVtcHR5TGlzdCgpLAogICAgICAgIHRvb2xDYWxsSWQ6IFN0cmluZz8gPSBudWxsLAogICAgICAgIHN0YXR1czogTWVzc2FnZVN0YXR1cyA9IE1lc3NhZ2VTdGF0dXMuQ09NUExFVEUsCiAgICApID0gTWVzc2FnZUVudGl0eSgKICAgICAgICBpZCA9ICJtJHsrK2Nsb2NrfSIsIGNoYXRJZCA9ICJjIiwgcm9sZSA9IHJvbGUsIGNvbnRlbnQgPSBjb250ZW50LCByZWFzb25pbmcgPSBudWxsLCBzdGF0dXMgPSBzdGF0dXMsCiAgICAgICAgZXJyb3JUZXh0ID0gbnVsbCwgY3JlYXRlZEF0ID0gY2xvY2ssIG1vZGVsSWQgPSBudWxsLAogICAgICAgIHRvb2xDYWxsc0pzb24gPSBUdXJuQXNzZW1ibGVyLmVuY29kZVRvb2xDYWxscyhjYWxscyksIHRvb2xDYWxsSWQgPSB0b29sQ2FsbElkLAogICAgKQoKICAgIHByaXZhdGUgdmFsIHNlYXJjaCA9IFRvb2xDYWxsKCJzMSIsIFdlYlNlYXJjaFRvb2wuTkFNRSwgIiIieyJxdWVyeSI6ItC/0L7Qs9C+0LTQsCBhcGkifSIiIikKICAgIHByaXZhdGUgdmFsIHVpID0gVG9vbENhbGwoInUxIiwgU2hvd1VpVG9vbC5OQU1FLCAiIiJ7InN1Z2dlc3Rpb25zIjpbItCV0YnRkSJdfSIiIikKICAgIHByaXZhdGUgdmFsIHJlc3VsdHMgPSBKc29uLmVuY29kZVRvU3RyaW5nKAogICAgICAgIFNlYXJjaFJlc3VsdHMuc2VyaWFsaXplcigpLAogICAgICAgIFNlYXJjaFJlc3VsdHMoItC/0L7Qs9C+0LTQsCBhcGkiLCBsaXN0T2YoU2VhcmNoSGl0KCJPcGVuLU1ldGVvIiwgImh0dHBzOi8vd3d3Lm9wZW4tbWV0ZW8uY29tL2RvY3MiKSkpLAogICAgKQoKICAgIEBUZXN0CiAgICBmdW4gYGEgbXVsdGktcm91bmQgcmVwbHkgaXMgb25lIGl0ZW0gZW5kaW5nIHdpdGggc3VnZ2VzdGlvbnMsIHdpdGggc2hvd191aSBoaWRkZW5gKCkgewogICAgICAgIHZhbCBtZXNzYWdlcyA9IGxpc3RPZigKICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLlVTRVIsICLQvdCw0LnQtNC4IiksCiAgICAgICAgICAgIHJvdyhNZXNzYWdlUm9sZS5BU1NJU1RBTlQsIGNhbGxzID0gbGlzdE9mKHNlYXJjaCkpLAogICAgICAgICAgICByb3coTWVzc2FnZVJvbGUuVE9PTCwgcmVzdWx0cywgdG9vbENhbGxJZCA9ICJzMSIpLAogICAgICAgICAgICByb3coTWVzc2FnZVJvbGUuQVNTSVNUQU5ULCAi0JLQvtGCIiwgY2FsbHMgPSBsaXN0T2YodWkpKSwKICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLlRPT0wsICJvayIsIHRvb2xDYWxsSWQgPSAidTEiKSwKICAgICAgICApCgogICAgICAgIHZhbCB0aW1lbGluZSA9IENoYXRUaW1lbGluZS5idWlsZChtZXNzYWdlcywgZHJhZnQgPSBudWxsKQoKICAgICAgICBhc3NlcnRFcXVhbHMoMiwgdGltZWxpbmUuc2l6ZSkKICAgICAgICB2YWwgcmVwbHkgPSB0aW1lbGluZVsxXSBhcyBDaGF0SXRlbS5SZXBseQogICAgICAgIGFzc2VydEVxdWFscyhtZXNzYWdlc1sxXS5pZCwgcmVwbHkuaWQpCiAgICAgICAgdmFsICh0b29scywgdGV4dCkgPSByZXBseS5wYXJ0cwogICAgICAgIGFzc2VydEVxdWFscyhUb29sU3RhdHVzLkRPTkUsICh0b29scyBhcyBSZXBseVBhcnQuV29yaykuY2FsbHMuc2luZ2xlKCkuc3RhdHVzKQogICAgICAgIGFzc2VydEVxdWFscygi0JLQvtGCIiwgKHRleHQgYXMgUmVwbHlQYXJ0LlRleHQpLmNvbnRlbnQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJzaG93X3VpIGlzIHJlbmRlcmVkIGFzIFVJLCBub3QgYXMgYSB0b29sIHN0ZXAiLCAyLCByZXBseS5wYXJ0cy5zaXplKQogICAgICAgIHZhbCBlbmQgPSByZXBseS5lbmQhIQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoItCV0YnRkSIpLCBlbmQudWkuc3VnZ2VzdGlvbnMpCiAgICAgICAgYXNzZXJ0VHJ1ZShlbmQuaXNMYXRlc3QpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYW4gZWRpdGVkIG1lc3NhZ2UgY2FycmllcyBpdHMgdmVyc2lvbiBwb3NpdGlvbiBpbnRvIHRoZSB0aW1lbGluZWAoKSB7CiAgICAgICAgdmFsIG1lc3NhZ2VzID0gbGlzdE9mKHJvdyhNZXNzYWdlUm9sZS5VU0VSLCAi0LLQvtC/0YDQvtGBIiksIHJvdyhNZXNzYWdlUm9sZS5BU1NJU1RBTlQsICLQvtGC0LLQtdGCIikpCiAgICAgICAgdmFsIHZlcnNpb25zID0gbWFwT2YobWVzc2FnZXNbMF0uaWQgdG8gTWVzc2FnZVZlcnNpb25zKHBvc2l0aW9uID0gMiwgY291bnQgPSAzLCBwcmV2aW91c0lkID0gIm9sZCIsIG5leHRJZCA9ICJuZXdlciIpKQoKICAgICAgICB2YWwgdGltZWxpbmUgPSBDaGF0VGltZWxpbmUuYnVpbGQobWVzc2FnZXMsIGRyYWZ0ID0gbnVsbCwgdmVyc2lvbnMgPSB2ZXJzaW9ucykKCiAgICAgICAgYXNzZXJ0RXF1YWxzKE1lc3NhZ2VWZXJzaW9ucygyLCAzLCAib2xkIiwgIm5ld2VyIiksICh0aW1lbGluZVswXSBhcyBDaGF0SXRlbS5Vc2VyKS52ZXJzaW9ucykKICAgICAgICBhc3NlcnROdWxsKCh0aW1lbGluZVsxXSBhcz8gQ2hhdEl0ZW0uVXNlcik/LnZlcnNpb25zKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRvb2wgcm91bmRzIHdpdGhvdXQgdGV4dCBpbiBiZXR3ZWVuIGZvbGQgaW50byBvbmUgZ3JvdXBgKCkgewogICAgICAgIHZhbCByZWFkID0gVG9vbENhbGwoInIxIiwgInJlYWRfd2VicGFnZSIsICIiInsidXJsIjoiaHR0cHM6Ly9hLmIifSIiIikKICAgICAgICB2YWwgbWVzc2FnZXMgPSBsaXN0T2YoCiAgICAgICAgICAgIHJvdyhNZXNzYWdlUm9sZS5VU0VSLCAi0L3QsNC50LTQuCIpLAogICAgICAgICAgICByb3coTWVzc2FnZVJvbGUuQVNTSVNUQU5ULCBjYWxscyA9IGxpc3RPZihzZWFyY2gpKSwKICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLlRPT0wsIHJlc3VsdHMsIHRvb2xDYWxsSWQgPSAiczEiKSwKICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLkFTU0lTVEFOVCwgY2FsbHMgPSBsaXN0T2YocmVhZCkpLAogICAgICAgICAgICByb3coTWVzc2FnZVJvbGUuVE9PTCwgInBhZ2UiLCB0b29sQ2FsbElkID0gInIxIiksCiAgICAgICAgICAgIHJvdyhNZXNzYWdlUm9sZS5BU1NJU1RBTlQsICLQk9C+0YLQvtCy0L4iKSwKICAgICAgICApCgogICAgICAgIHZhbCByZXBseSA9IENoYXRUaW1lbGluZS5idWlsZChtZXNzYWdlcywgZHJhZnQgPSBudWxsKVsxXSBhcyBDaGF0SXRlbS5SZXBseQoKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJzMSIsICJyMSIpLCAocmVwbHkucGFydHNbMF0gYXMgUmVwbHlQYXJ0LldvcmspLmNhbGxzLm1hcCB7IGl0LmlkIH0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKFJlcGx5UGFydC5UZXh0KCLQk9C+0YLQvtCy0L4iLCBpc1N0cmVhbWluZyA9IGZhbHNlKSwgcmVwbHkucGFydHNbMV0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgd2hpdGVzcGFjZSB0aGUgbW9kZWwgc2VuZHMgbmV4dCB0byB0b29sIGNhbGxzIGRvZXMgbm90IHNwbGl0IHRoZSB3b3JrIGdyb3VwYCgpIHsKICAgICAgICB2YWwgcmVhZCA9IFRvb2xDYWxsKCJyMSIsICJyZWFkX3dlYnBhZ2UiLCAiIiJ7InVybCI6Imh0dHBzOi8vYS5iIn0iIiIpCiAgICAgICAgdmFsIG1lc3NhZ2VzID0gbGlzdE9mKAogICAgICAgICAgICByb3coTWVzc2FnZVJvbGUuVVNFUiwgItC90LDQudC00LgiKSwKICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLkFTU0lTVEFOVCwgIlxuXG4iLCBjYWxscyA9IGxpc3RPZihzZWFyY2gpKS5jb3B5KHJlYXNvbmluZyA9ICLQuNGJ0YMiKSwKICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLlRPT0wsIHJlc3VsdHMsIHRvb2xDYWxsSWQgPSAiczEiKSwKICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLkFTU0lTVEFOVCwgIlxuIiwgY2FsbHMgPSBsaXN0T2YocmVhZCkpLmNvcHkocmVhc29uaW5nID0gItGH0LjRgtCw0Y4iKSwKICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLlRPT0wsICJwYWdlIiwgdG9vbENhbGxJZCA9ICJyMSIpLAogICAgICAgICAgICByb3coTWVzc2FnZVJvbGUuQVNTSVNUQU5ULCAi0JPQvtGC0L7QstC+IiksCiAgICAgICAgKQoKICAgICAgICB2YWwgcmVwbHkgPSBDaGF0VGltZWxpbmUuYnVpbGQobWVzc2FnZXMsIGRyYWZ0ID0gbnVsbClbMV0gYXMgQ2hhdEl0ZW0uUmVwbHkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIHJlcGx5LnBhcnRzLnNpemUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiczEiLCAicjEiKSwgKHJlcGx5LnBhcnRzWzBdIGFzIFJlcGx5UGFydC5Xb3JrKS5jYWxscy5tYXAgeyBpdC5pZCB9KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHJlYXNvbmluZyBiZXR3ZWVuIHRvb2wgcm91bmRzIHN0YXlzIGluIHRoZSBzYW1lIHdvcmsgZ3JvdXBgKCkgewogICAgICAgIHZhbCByZWFkID0gVG9vbENhbGwoInIxIiwgInJlYWRfd2VicGFnZSIsICIiInsidXJsIjoiaHR0cHM6Ly9hLmIifSIiIikKICAgICAgICB2YWwgbWVzc2FnZXMgPSBsaXN0T2YoCiAgICAgICAgICAgIHJvdyhNZXNzYWdlUm9sZS5VU0VSLCAi0L3QsNC50LTQuCIpLAogICAgICAgICAgICByb3coTWVzc2FnZVJvbGUuQVNTSVNUQU5ULCBjYWxscyA9IGxpc3RPZihzZWFyY2gpKS5jb3B5KHJlYXNvbmluZyA9ICLQuNGJ0YMiKSwKICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLlRPT0wsIHJlc3VsdHMsIHRvb2xDYWxsSWQgPSAiczEiKSwKICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLkFTU0lTVEFOVCwgY2FsbHMgPSBsaXN0T2YocmVhZCkpLmNvcHkocmVhc29uaW5nID0gItGH0LjRgtCw0Y4iKSwKICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLlRPT0wsICJwYWdlIiwgdG9vbENhbGxJZCA9ICJyMSIpLAogICAgICAgICAgICByb3coTWVzc2FnZVJvbGUuQVNTSVNUQU5ULCAi0JPQvtGC0L7QstC+IikuY29weShyZWFzb25pbmcgPSAi0LjRgtC+0LMiKSwKICAgICAgICApCgogICAgICAgIHZhbCByZXBseSA9IENoYXRUaW1lbGluZS5idWlsZChtZXNzYWdlcywgZHJhZnQgPSBudWxsKVsxXSBhcyBDaGF0SXRlbS5SZXBseQoKICAgICAgICBhc3NlcnRFcXVhbHMoMiwgcmVwbHkucGFydHMuc2l6ZSkKICAgICAgICB2YWwgd29yayA9IHJlcGx5LnBhcnRzWzBdIGFzIFJlcGx5UGFydC5Xb3JrCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigi0LjRidGDIiwgbnVsbCwgItGH0LjRgtCw0Y4iLCBudWxsLCAi0LjRgtC+0LMiKSwgd29yay5zdGVwcy5tYXAgeyAoaXQgYXM/IFdvcmtTdGVwLlRob3VnaHQpPy50ZXh0IH0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiczEiLCAicjEiKSwgd29yay5jYWxscy5tYXAgeyBpdC5pZCB9KQogICAgICAgIGFzc2VydEVxdWFscyhSZXBseVBhcnQuVGV4dCgi0JPQvtGC0L7QstC+IiwgaXNTdHJlYW1pbmcgPSBmYWxzZSksIHJlcGx5LnBhcnRzWzFdKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGNhbGxzIG9mIHRoZSByb3VuZCBiZWluZyB3b3JrZWQgb24gYXJlIHJ1bm5pbmcsIGFuZCB0aGUgcmVwbHkgaGFzIG5vIGVuZCB5ZXRgKCkgewogICAgICAgIHZhbCBtZXNzYWdlcyA9IGxpc3RPZihyb3coTWVzc2FnZVJvbGUuVVNFUiwgItC90LDQudC00LgiKSwgcm93KE1lc3NhZ2VSb2xlLkFTU0lTVEFOVCwgY2FsbHMgPSBsaXN0T2Yoc2VhcmNoKSkpCiAgICAgICAgdmFsIGRyYWZ0ID0gU3RyZWFtaW5nRHJhZnQobWVzc2FnZXNbMV0uaWQsICIiLCAiIiwgbGlzdE9mKHNlYXJjaCksIHJ1bm5pbmdDYWxsSWRzID0gc2V0T2YoInMxIiksIGF3YWl0aW5nQ2FsbElkID0gbnVsbCwgdXNhZ2UgPSBudWxsKQoKICAgICAgICB2YWwgcmVwbHkgPSBDaGF0VGltZWxpbmUuYnVpbGQobWVzc2FnZXMsIGRyYWZ0KVsxXSBhcyBDaGF0SXRlbS5SZXBseQoKICAgICAgICBhc3NlcnRFcXVhbHMoVG9vbFN0YXR1cy5SVU5OSU5HLCAocmVwbHkucGFydHMuc2luZ2xlKCkgYXMgUmVwbHlQYXJ0LldvcmspLmNhbGxzLnNpbmdsZSgpLnN0YXR1cykKICAgICAgICBhc3NlcnRUcnVlKHJlcGx5LmlzQWN0aXZlKQogICAgICAgIGFzc2VydEZhbHNlKHJlcGx5LmlzV2FpdGluZykKICAgICAgICBhc3NlcnROdWxsKHJlcGx5LmVuZCkKICAgICAgICBhc3NlcnROdWxsKHJlcGx5LmZpbmlzaGVkQXQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgd2FpdGluZyBzaG93cyBvbmx5IGJlZm9yZSB0aGUgZmlyc3QgcGFydCBvZiB0aGUgcmVwbHlgKCkgewogICAgICAgIHZhbCBmaXJzdCA9IHJvdyhNZXNzYWdlUm9sZS5VU0VSLCAi0L3QsNC50LTQuCIpCiAgICAgICAgdmFsIGVtcHR5Um91bmQgPSByb3coTWVzc2FnZVJvbGUuQVNTSVNUQU5UKQogICAgICAgIHZhbCBlbXB0eURyYWZ0ID0gU3RyZWFtaW5nRHJhZnQoZW1wdHlSb3VuZC5pZCwgIiIsICIiLCBlbXB0eUxpc3QoKSwgcnVubmluZ0NhbGxJZHMgPSBlbXB0eVNldCgpLCBhd2FpdGluZ0NhbGxJZCA9IG51bGwsIHVzYWdlID0gbnVsbCkKICAgICAgICBhc3NlcnRUcnVlKChDaGF0VGltZWxpbmUuYnVpbGQobGlzdE9mKGZpcnN0LCBlbXB0eVJvdW5kKSwgZW1wdHlEcmFmdClbMV0gYXMgQ2hhdEl0ZW0uUmVwbHkpLmlzV2FpdGluZykKCiAgICAgICAgdmFsIHdvcmtlZFJvdW5kID0gcm93KE1lc3NhZ2VSb2xlLkFTU0lTVEFOVCwgY2FsbHMgPSBsaXN0T2Yoc2VhcmNoKSkKICAgICAgICB2YWwgcmVzdWx0ID0gcm93KE1lc3NhZ2VSb2xlLlRPT0wsICLQvdCw0LnQtNC10L3QviIpLmNvcHkodG9vbENhbGxJZCA9ICJzMSIpCiAgICAgICAgdmFsIG5leHRSb3VuZCA9IHJvdyhNZXNzYWdlUm9sZS5BU1NJU1RBTlQpCiAgICAgICAgdmFsIG5leHREcmFmdCA9IFN0cmVhbWluZ0RyYWZ0KG5leHRSb3VuZC5pZCwgIiIsICIiLCBlbXB0eUxpc3QoKSwgcnVubmluZ0NhbGxJZHMgPSBlbXB0eVNldCgpLCBhd2FpdGluZ0NhbGxJZCA9IG51bGwsIHVzYWdlID0gbnVsbCkKCiAgICAgICAgdmFsIHJlcGx5ID0gQ2hhdFRpbWVsaW5lLmJ1aWxkKGxpc3RPZihmaXJzdCwgd29ya2VkUm91bmQsIHJlc3VsdCwgbmV4dFJvdW5kKSwgbmV4dERyYWZ0KVsxXSBhcyBDaGF0SXRlbS5SZXBseQoKICAgICAgICBhc3NlcnRUcnVlKHJlcGx5LmlzQWN0aXZlKQogICAgICAgIGFzc2VydEZhbHNlKHJlcGx5LmlzV2FpdGluZykKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB1c2FnZSBpcyBzdW1tZWQgb3ZlciByb3VuZHMgYW5kIGR1cmF0aW9uIHNwYW5zIHRoZSB3aG9sZSByZXBseWAoKSB7CiAgICAgICAgdmFsIG1lc3NhZ2VzID0gbGlzdE9mKAogICAgICAgICAgICByb3coTWVzc2FnZVJvbGUuVVNFUiwgItC90LDQudC00LgiKSwKICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLkFTU0lTVEFOVCwgY2FsbHMgPSBsaXN0T2Yoc2VhcmNoKSkuY29weShmaW5pc2hlZEF0ID0gMTAsIHByb21wdFRva2VucyA9IDEwMCwgY29tcGxldGlvblRva2VucyA9IDUpLAogICAgICAgICAgICByb3coTWVzc2FnZVJvbGUuVE9PTCwgcmVzdWx0cywgdG9vbENhbGxJZCA9ICJzMSIpLAogICAgICAgICAgICByb3coTWVzc2FnZVJvbGUuQVNTSVNUQU5ULCAi0JLQvtGCIikuY29weShmaW5pc2hlZEF0ID0gNTAsIHByb21wdFRva2VucyA9IDMwMCwgY29tcGxldGlvblRva2VucyA9IDQwKSwKICAgICAgICApCgogICAgICAgIHZhbCByZXBseSA9IENoYXRUaW1lbGluZS5idWlsZChtZXNzYWdlcywgZHJhZnQgPSBudWxsKVsxXSBhcyBDaGF0SXRlbS5SZXBseQoKICAgICAgICBhc3NlcnRFcXVhbHMoVG9rZW5Vc2FnZSg0MDAsIDQ1KSwgcmVwbHkudXNhZ2UpCiAgICAgICAgYXNzZXJ0RXF1YWxzKG1lc3NhZ2VzWzFdLmNyZWF0ZWRBdCwgcmVwbHkuc3RhcnRlZEF0KQogICAgICAgIGFzc2VydEVxdWFscyg1MEwsIHJlcGx5LmZpbmlzaGVkQXQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgY2FsbHMgbGVmdCB3aXRob3V0IHJlc3VsdHMgYWZ0ZXIgYSBzdG9wIGFyZSBjYW5jZWxsZWQsIGFuZCBvbGRlciByZXBsaWVzIGxvc2Ugc3VnZ2VzdGlvbnNgKCkgewogICAgICAgIHZhbCBtZXNzYWdlcyA9IGxpc3RPZigKICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLlVTRVIsICIxIiksCiAgICAgICAgICAgIHJvdyhNZXNzYWdlUm9sZS5BU1NJU1RBTlQsICJhIiwgY2FsbHMgPSBsaXN0T2YodWkpKSwKICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLlRPT0wsICJvayIsIHRvb2xDYWxsSWQgPSAidTEiKSwKICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLlVTRVIsICIyIiksCiAgICAgICAgICAgIHJvdyhNZXNzYWdlUm9sZS5BU1NJU1RBTlQsIGNhbGxzID0gbGlzdE9mKHNlYXJjaCksIHN0YXR1cyA9IE1lc3NhZ2VTdGF0dXMuQ0FOQ0VMTEVEKSwKICAgICAgICApCgogICAgICAgIHZhbCB0aW1lbGluZSA9IENoYXRUaW1lbGluZS5idWlsZChtZXNzYWdlcywgZHJhZnQgPSBudWxsKQoKICAgICAgICBhc3NlcnRGYWxzZSgodGltZWxpbmVbMV0gYXMgQ2hhdEl0ZW0uUmVwbHkpLmVuZCEhLmlzTGF0ZXN0KQogICAgICAgIHZhbCBzdG9wcGVkID0gdGltZWxpbmVbM10gYXMgQ2hhdEl0ZW0uUmVwbHkKICAgICAgICBhc3NlcnRFcXVhbHMoVG9vbFN0YXR1cy5DQU5DRUxMRUQsIChzdG9wcGVkLnBhcnRzLnNpbmdsZSgpIGFzIFJlcGx5UGFydC5Xb3JrKS5jYWxscy5zaW5nbGUoKS5zdGF0dXMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdGV4dCBvZiBhIHN0b3BwZWQgcm91bmQgaXMgbWFya2VkIHN0b3BwZWQsIGFsc28gd2hpbGUgaXRzIGRyYWZ0IGlzIHN0aWxsIGJlaW5nIHJlbW92ZWRgKCkgewogICAgICAgIHZhbCBtZXNzYWdlcyA9IGxpc3RPZihyb3coTWVzc2FnZVJvbGUuVVNFUiwgIjEiKSwgcm93KE1lc3NhZ2VSb2xlLkFTU0lTVEFOVCwgItCf0YDQuNCy0LXRgiwg0LzQuNGAIiwgc3RhdHVzID0gTWVzc2FnZVN0YXR1cy5DQU5DRUxMRUQpKQogICAgICAgIHZhbCBkcmFmdCA9IFN0cmVhbWluZ0RyYWZ0KG1lc3NhZ2VzWzFdLmlkLCAi0J/RgNC40LLQtdGCLCDQvNC40YAiLCAiIiwgZW1wdHlMaXN0KCksIHJ1bm5pbmdDYWxsSWRzID0gZW1wdHlTZXQoKSwgYXdhaXRpbmdDYWxsSWQgPSBudWxsLCB1c2FnZSA9IG51bGwpCgogICAgICAgIHZhbCBzZXR0bGVkID0gQ2hhdFRpbWVsaW5lLmJ1aWxkKG1lc3NhZ2VzLCBkcmFmdCA9IG51bGwpWzFdIGFzIENoYXRJdGVtLlJlcGx5CiAgICAgICAgdmFsIGxpbmdlcmluZyA9IENoYXRUaW1lbGluZS5idWlsZChtZXNzYWdlcywgZHJhZnQpWzFdIGFzIENoYXRJdGVtLlJlcGx5CgogICAgICAgIGFzc2VydEVxdWFscyhSZXBseVBhcnQuVGV4dCgi0J/RgNC40LLQtdGCLCDQvNC40YAiLCBpc1N0cmVhbWluZyA9IGZhbHNlLCBpc1N0b3BwZWQgPSB0cnVlKSwgc2V0dGxlZC5wYXJ0cy5zaW5nbGUoKSkKICAgICAgICBhc3NlcnRFcXVhbHMoUmVwbHlQYXJ0LlRleHQoItCf0YDQuNCy0LXRgiwg0LzQuNGAIiwgaXNTdHJlYW1pbmcgPSB0cnVlLCBpc1N0b3BwZWQgPSB0cnVlKSwgbGluZ2VyaW5nLnBhcnRzLnNpbmdsZSgpKQogICAgfQp9Cg==
+package dev.huecoder.md3agent.feature.chat
+
+import dev.huecoder.md3agent.conversation.StreamingDraft
+import dev.huecoder.md3agent.conversation.TurnAssembler
+import dev.huecoder.md3agent.data.chat.MessageVersions
+import dev.huecoder.md3agent.data.db.MessageEntity
+import dev.huecoder.md3agent.data.db.MessageRole
+import dev.huecoder.md3agent.data.db.MessageStatus
+import dev.huecoder.md3agent.llm.TokenUsage
+import dev.huecoder.md3agent.llm.ToolCall
+import dev.huecoder.md3agent.tools.ShowUiTool
+import dev.huecoder.md3agent.tools.web.SearchHit
+import dev.huecoder.md3agent.tools.web.SearchResults
+import dev.huecoder.md3agent.tools.web.WebSearchTool
+import kotlinx.serialization.json.Json
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ChatTimelineTest {
+    private var clock = 0L
+
+    private fun row(
+        role: MessageRole,
+        content: String = "",
+        calls: List<ToolCall> = emptyList(),
+        toolCallId: String? = null,
+        status: MessageStatus = MessageStatus.COMPLETE,
+    ) = MessageEntity(
+        id = "m${++clock}", chatId = "c", role = role, content = content, reasoning = null, status = status,
+        errorText = null, createdAt = clock, modelId = null,
+        toolCallsJson = TurnAssembler.encodeToolCalls(calls), toolCallId = toolCallId,
+    )
+
+    private val search = ToolCall("s1", WebSearchTool.NAME, """{"query":"погода api"}""")
+    private val ui = ToolCall("u1", ShowUiTool.NAME, """{"suggestions":["Ещё"]}""")
+    private val results = Json.encodeToString(
+        SearchResults.serializer(),
+        SearchResults("погода api", listOf(SearchHit("Open-Meteo", "https://www.open-meteo.com/docs"))),
+    )
+
+    @Test
+    fun `a multi-round reply is one item ending with suggestions, with show_ui hidden`() {
+        val messages = listOf(
+            row(MessageRole.USER, "найди"),
+            row(MessageRole.ASSISTANT, calls = listOf(search)),
+            row(MessageRole.TOOL, results, toolCallId = "s1"),
+            row(MessageRole.ASSISTANT, "Вот", calls = listOf(ui)),
+            row(MessageRole.TOOL, "ok", toolCallId = "u1"),
+        )
+
+        val timeline = ChatTimeline.build(messages, draft = null)
+
+        assertEquals(2, timeline.size)
+        val reply = timeline[1] as ChatItem.Reply
+        assertEquals(messages[1].id, reply.id)
+        val (tools, text) = reply.parts
+        assertEquals(ToolStatus.DONE, (tools as ReplyPart.Work).calls.single().status)
+        assertEquals("Вот", (text as ReplyPart.Text).content)
+        assertEquals("show_ui is rendered as UI, not as a tool step", 2, reply.parts.size)
+        val end = reply.end!!
+        assertEquals(listOf("Ещё"), end.ui.suggestions)
+        assertTrue(end.isLatest)
+    }
+
+    @Test
+    fun `an edited message carries its version position into the timeline`() {
+        val messages = listOf(row(MessageRole.USER, "вопрос"), row(MessageRole.ASSISTANT, "ответ"))
+        val versions = mapOf(messages[0].id to MessageVersions(position = 2, count = 3, previousId = "old", nextId = "newer"))
+
+        val timeline = ChatTimeline.build(messages, draft = null, versions = versions)
+
+        assertEquals(MessageVersions(2, 3, "old", "newer"), (timeline[0] as ChatItem.User).versions)
+        assertNull((timeline[1] as? ChatItem.User)?.versions)
+    }
+
+    @Test
+    fun `tool rounds without text in between fold into one group`() {
+        val read = ToolCall("r1", "read_webpage", """{"url":"https://a.b"}""")
+        val messages = listOf(
+            row(MessageRole.USER, "найди"),
+            row(MessageRole.ASSISTANT, calls = listOf(search)),
+            row(MessageRole.TOOL, results, toolCallId = "s1"),
+            row(MessageRole.ASSISTANT, calls = listOf(read)),
+            row(MessageRole.TOOL, "page", toolCallId = "r1"),
+            row(MessageRole.ASSISTANT, "Готово"),
+        )
+
+        val reply = ChatTimeline.build(messages, draft = null)[1] as ChatItem.Reply
+
+        assertEquals(listOf("s1", "r1"), (reply.parts[0] as ReplyPart.Work).calls.map { it.id })
+        assertEquals(ReplyPart.Text("Готово", isStreaming = false), reply.parts[1])
+    }
+
+    @Test
+    fun `whitespace the model sends next to tool calls does not split the work group`() {
+        val read = ToolCall("r1", "read_webpage", """{"url":"https://a.b"}""")
+        val messages = listOf(
+            row(MessageRole.USER, "найди"),
+            row(MessageRole.ASSISTANT, "\n\n", calls = listOf(search)).copy(reasoning = "ищу"),
+            row(MessageRole.TOOL, results, toolCallId = "s1"),
+            row(MessageRole.ASSISTANT, "\n", calls = listOf(read)).copy(reasoning = "читаю"),
+            row(MessageRole.TOOL, "page", toolCallId = "r1"),
+            row(MessageRole.ASSISTANT, "Готово"),
+        )
+
+        val reply = ChatTimeline.build(messages, draft = null)[1] as ChatItem.Reply
+
+        assertEquals(2, reply.parts.size)
+        assertEquals(listOf("s1", "r1"), (reply.parts[0] as ReplyPart.Work).calls.map { it.id })
+    }
+
+    @Test
+    fun `reasoning between tool rounds stays in the same work group`() {
+        val read = ToolCall("r1", "read_webpage", """{"url":"https://a.b"}""")
+        val messages = listOf(
+            row(MessageRole.USER, "найди"),
+            row(MessageRole.ASSISTANT, calls = listOf(search)).copy(reasoning = "ищу"),
+            row(MessageRole.TOOL, results, toolCallId = "s1"),
+            row(MessageRole.ASSISTANT, calls = listOf(read)).copy(reasoning = "читаю"),
+            row(MessageRole.TOOL, "page", toolCallId = "r1"),
+            row(MessageRole.ASSISTANT, "Готово").copy(reasoning = "итог"),
+        )
+
+        val reply = ChatTimeline.build(messages, draft = null)[1] as ChatItem.Reply
+
+        assertEquals(2, reply.parts.size)
+        val work = reply.parts[0] as ReplyPart.Work
+        assertEquals(listOf("ищу", null, "читаю", null, "итог"), work.steps.map { (it as? WorkStep.Thought)?.text })
+        assertEquals(listOf("s1", "r1"), work.calls.map { it.id })
+        assertEquals(ReplyPart.Text("Готово", isStreaming = false), reply.parts[1])
+    }
+
+    @Test
+    fun `calls of the round being worked on are running, and the reply has no end yet`() {
+        val messages = listOf(row(MessageRole.USER, "найди"), row(MessageRole.ASSISTANT, calls = listOf(search)))
+        val draft = StreamingDraft(messages[1].id, "", "", listOf(search), runningCallIds = setOf("s1"), awaitingCallId = null, usage = null)
+
+        val reply = ChatTimeline.build(messages, draft)[1] as ChatItem.Reply
+
+        assertEquals(ToolStatus.RUNNING, (reply.parts.single() as ReplyPart.Work).calls.single().status)
+        assertTrue(reply.isActive)
+        assertFalse(reply.isWaiting)
+        assertNull(reply.end)
+        assertNull(reply.finishedAt)
+    }
+
+    @Test
+    fun `waiting shows only before the first part of the reply`() {
+        val first = row(MessageRole.USER, "найди")
+        val emptyRound = row(MessageRole.ASSISTANT)
+        val emptyDraft = StreamingDraft(emptyRound.id, "", "", emptyList(), runningCallIds = emptySet(), awaitingCallId = null, usage = null)
+        assertTrue((ChatTimeline.build(listOf(first, emptyRound), emptyDraft)[1] as ChatItem.Reply).isWaiting)
+
+        val workedRound = row(MessageRole.ASSISTANT, calls = listOf(search))
+        val result = row(MessageRole.TOOL, "найдено").copy(toolCallId = "s1")
+        val nextRound = row(MessageRole.ASSISTANT)
+        val nextDraft = StreamingDraft(nextRound.id, "", "", emptyList(), runningCallIds = emptySet(), awaitingCallId = null, usage = null)
+
+        val reply = ChatTimeline.build(listOf(first, workedRound, result, nextRound), nextDraft)[1] as ChatItem.Reply
+
+        assertTrue(reply.isActive)
+        assertFalse(reply.isWaiting)
+    }
+
+    @Test
+    fun `usage is summed over rounds and duration spans the whole reply`() {
+        val messages = listOf(
+            row(MessageRole.USER, "найди"),
+            row(MessageRole.ASSISTANT, calls = listOf(search)).copy(finishedAt = 10, promptTokens = 100, completionTokens = 5),
+            row(MessageRole.TOOL, results, toolCallId = "s1"),
+            row(MessageRole.ASSISTANT, "Вот").copy(finishedAt = 50, promptTokens = 300, completionTokens = 40),
+        )
+
+        val reply = ChatTimeline.build(messages, draft = null)[1] as ChatItem.Reply
+
+        assertEquals(TokenUsage(400, 45), reply.usage)
+        assertEquals(messages[1].createdAt, reply.startedAt)
+        assertEquals(50L, reply.finishedAt)
+    }
+
+    @Test
+    fun `calls left without results after a stop are cancelled, and older replies lose suggestions`() {
+        val messages = listOf(
+            row(MessageRole.USER, "1"),
+            row(MessageRole.ASSISTANT, "a", calls = listOf(ui)),
+            row(MessageRole.TOOL, "ok", toolCallId = "u1"),
+            row(MessageRole.USER, "2"),
+            row(MessageRole.ASSISTANT, calls = listOf(search), status = MessageStatus.CANCELLED),
+        )
+
+        val timeline = ChatTimeline.build(messages, draft = null)
+
+        assertFalse((timeline[1] as ChatItem.Reply).end!!.isLatest)
+        val stopped = timeline[3] as ChatItem.Reply
+        assertEquals(ToolStatus.CANCELLED, (stopped.parts.single() as ReplyPart.Work).calls.single().status)
+    }
+
+    @Test
+    fun `text of a stopped round is marked stopped, also while its draft is still being removed`() {
+        val messages = listOf(row(MessageRole.USER, "1"), row(MessageRole.ASSISTANT, "Привет, мир", status = MessageStatus.CANCELLED))
+        val draft = StreamingDraft(messages[1].id, "Привет, мир", "", emptyList(), runningCallIds = emptySet(), awaitingCallId = null, usage = null)
+
+        val settled = ChatTimeline.build(messages, draft = null)[1] as ChatItem.Reply
+        val lingering = ChatTimeline.build(messages, draft)[1] as ChatItem.Reply
+
+        assertEquals(ReplyPart.Text("Привет, мир", isStreaming = false, isStopped = true), settled.parts.single())
+        assertEquals(ReplyPart.Text("Привет, мир", isStreaming = true, isStopped = true), lingering.parts.single())
+    }
+}

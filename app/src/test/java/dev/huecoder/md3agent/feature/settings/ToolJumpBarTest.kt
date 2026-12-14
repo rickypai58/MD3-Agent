@@ -1,1 +1,64 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlRvb2xQZXJtaXNzaW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5Ub29sQ2F0ZWdvcnkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLlRvb2xHcm91cAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuZ3JvdXAKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE51bGwKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBUb29sSnVtcEJhclRlc3QgewogICAgcHJpdmF0ZSB2YWwgYm90aCA9IGxpc3RPZihUb29sR3JvdXAuQlVJTFRfSU4gdG8gLTMwMGYsIFRvb2xHcm91cC5NQ1AgdG8gMV8yMDBmKQoKICAgIEBUZXN0CiAgICBmdW4gYG5vdGhpbmcgaXMgc2VsZWN0ZWQgd2hlbiB0aGVyZSBhcmUgbm8gc2VjdGlvbnNgKCkgewogICAgICAgIGFzc2VydE51bGwoc3BpZWRHcm91cChlbXB0eUxpc3QoKSwgYXRCb3R0b20gPSBmYWxzZSwgdGhyZXNob2xkID0gMTAwZikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdGhlIGZpcnN0IGdyb3VwIGlzIHNlbGVjdGVkIHVudGlsIHRoZSBuZXh0IG9uZSByZWFjaGVzIHRoZSB0b3BgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhUb29sR3JvdXAuQlVJTFRfSU4sIHNwaWVkR3JvdXAoYm90aCwgYXRCb3R0b20gPSBmYWxzZSwgdGhyZXNob2xkID0gMTAwZikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBncm91cCBiZWNvbWVzIHNlbGVjdGVkIG9uY2UgaXRzIGhlYWRlciBwYXNzZXMgdGhlIHRocmVzaG9sZGAoKSB7CiAgICAgICAgdmFsIHNjcm9sbGVkID0gbGlzdE9mKFRvb2xHcm91cC5CVUlMVF9JTiB0byAtMl8wMDBmLCBUb29sR3JvdXAuTUNQIHRvIDYwZikKCiAgICAgICAgYXNzZXJ0RXF1YWxzKFRvb2xHcm91cC5NQ1AsIHNwaWVkR3JvdXAoc2Nyb2xsZWQsIGF0Qm90dG9tID0gZmFsc2UsIHRocmVzaG9sZCA9IDEwMGYpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGF0IHRoZSB2ZXJ5IGJvdHRvbSB0aGUgbGFzdCBncm91cCB3aW5zIGV2ZW4gaWYgaXRzIGhlYWRlciBpcyBzdGlsbCBsb3dgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhUb29sR3JvdXAuTUNQLCBzcGllZEdyb3VwKGJvdGgsIGF0Qm90dG9tID0gdHJ1ZSwgdGhyZXNob2xkID0gMTAwZikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgd2hlbiB0aGUgZmlyc3QgaGVhZGVyIGlzIGJlbG93IHRoZSB0aHJlc2hvbGQgdGhlIGZpcnN0IGdyb3VwIGlzIHN0aWxsIHNlbGVjdGVkYCgpIHsKICAgICAgICB2YWwgYXRUb3AgPSBsaXN0T2YoVG9vbEdyb3VwLkJVSUxUX0lOIHRvIDIyMGYsIFRvb2xHcm91cC5NQ1AgdG8gM18wMDBmKQoKICAgICAgICBhc3NlcnRFcXVhbHMoVG9vbEdyb3VwLkJVSUxUX0lOLCBzcGllZEdyb3VwKGF0VG9wLCBhdEJvdHRvbSA9IGZhbHNlLCB0aHJlc2hvbGQgPSAxMDBmKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBvbmx5IHRoZSBNQ1AgY2F0ZWdvcnkgYmVsb25ncyB0byB0aGUgTUNQIGdyb3VwYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoVG9vbEdyb3VwLk1DUCwgVG9vbENhdGVnb3J5Lk1DUC5ncm91cCkKICAgICAgICBhc3NlcnRFcXVhbHMoc2V0T2YoVG9vbEdyb3VwLkJVSUxUX0lOKSwgVG9vbENhdGVnb3J5LmVudHJpZXMuZmlsdGVyIHsgaXQgIT0gVG9vbENhdGVnb3J5Lk1DUCB9Lm1hcCB7IGl0Lmdyb3VwIH0udG9TZXQoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBNQ1AgaXMgbGlzdGVkIGxhc3Qgc28gZWFjaCBncm91cCBpcyBvbmUgYmxvY2tgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhUb29sQ2F0ZWdvcnkuTUNQLCBUb29sQ2F0ZWdvcnkuZW50cmllcy5sYXN0KCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSB0b29sIHRoYXQgd2FzIHN3aXRjaGVkIG9mZiByZW1lbWJlcnMgdGhlIG1vZGUgaXQgaGFkYCgpIHsKICAgICAgICB2YWwgbW9kZXMgPSBUb29sTW9kZU1lbW9yeSgpCgogICAgICAgIG1vZGVzLnJlbWVtYmVyKCJ0b29sIiwgVG9vbFBlcm1pc3Npb24uQVNLKQoKICAgICAgICBhc3NlcnRFcXVhbHMoVG9vbFBlcm1pc3Npb24uQVNLLCBtb2Rlcy5tb2RlT2YoInRvb2wiLCBUb29sUGVybWlzc2lvbi5PRkYsIFRvb2xQZXJtaXNzaW9uLkFVVE8pKQogICAgICAgIGFzc2VydEVxdWFscyhUb29sUGVybWlzc2lvbi5BVVRPLCBtb2Rlcy5tb2RlT2YoIm90aGVyIiwgVG9vbFBlcm1pc3Npb24uT0ZGLCBUb29sUGVybWlzc2lvbi5BVVRPKSkKICAgICAgICBhc3NlcnRFcXVhbHMoVG9vbFBlcm1pc3Npb24uQVVUTywgbW9kZXMubW9kZU9mKCJ0b29sIiwgVG9vbFBlcm1pc3Npb24uQVVUTywgVG9vbFBlcm1pc3Npb24uQVNLKSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.settings
+
+import dev.huecoder.md3agent.data.settings.ToolPermission
+import dev.huecoder.md3agent.ui.components.ToolCategory
+import dev.huecoder.md3agent.ui.components.ToolGroup
+import dev.huecoder.md3agent.ui.components.group
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class ToolJumpBarTest {
+    private val both = listOf(ToolGroup.BUILT_IN to -300f, ToolGroup.MCP to 1_200f)
+
+    @Test
+    fun `nothing is selected when there are no sections`() {
+        assertNull(spiedGroup(emptyList(), atBottom = false, threshold = 100f))
+    }
+
+    @Test
+    fun `the first group is selected until the next one reaches the top`() {
+        assertEquals(ToolGroup.BUILT_IN, spiedGroup(both, atBottom = false, threshold = 100f))
+    }
+
+    @Test
+    fun `a group becomes selected once its header passes the threshold`() {
+        val scrolled = listOf(ToolGroup.BUILT_IN to -2_000f, ToolGroup.MCP to 60f)
+
+        assertEquals(ToolGroup.MCP, spiedGroup(scrolled, atBottom = false, threshold = 100f))
+    }
+
+    @Test
+    fun `at the very bottom the last group wins even if its header is still low`() {
+        assertEquals(ToolGroup.MCP, spiedGroup(both, atBottom = true, threshold = 100f))
+    }
+
+    @Test
+    fun `when the first header is below the threshold the first group is still selected`() {
+        val atTop = listOf(ToolGroup.BUILT_IN to 220f, ToolGroup.MCP to 3_000f)
+
+        assertEquals(ToolGroup.BUILT_IN, spiedGroup(atTop, atBottom = false, threshold = 100f))
+    }
+
+    @Test
+    fun `only the MCP category belongs to the MCP group`() {
+        assertEquals(ToolGroup.MCP, ToolCategory.MCP.group)
+        assertEquals(setOf(ToolGroup.BUILT_IN), ToolCategory.entries.filter { it != ToolCategory.MCP }.map { it.group }.toSet())
+    }
+
+    @Test
+    fun `MCP is listed last so each group is one block`() {
+        assertEquals(ToolCategory.MCP, ToolCategory.entries.last())
+    }
+
+    @Test
+    fun `a tool that was switched off remembers the mode it had`() {
+        val modes = ToolModeMemory()
+
+        modes.remember("tool", ToolPermission.ASK)
+
+        assertEquals(ToolPermission.ASK, modes.modeOf("tool", ToolPermission.OFF, ToolPermission.AUTO))
+        assertEquals(ToolPermission.AUTO, modes.modeOf("other", ToolPermission.OFF, ToolPermission.AUTO))
+        assertEquals(ToolPermission.AUTO, modes.modeOf("tool", ToolPermission.AUTO, ToolPermission.ASK))
+    }
+}

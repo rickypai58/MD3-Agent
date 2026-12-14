@@ -1,1 +1,25 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgamF2YS50ZXh0LkJyZWFrSXRlcmF0b3IKCmNsYXNzIEdyYXBoZW1lQ3V0cyB7CiAgICBwcml2YXRlIHZhbCBpdGVyYXRvcjogQnJlYWtJdGVyYXRvciA9IEJyZWFrSXRlcmF0b3IuZ2V0Q2hhcmFjdGVySW5zdGFuY2UoKQoKICAgIGZ1biBmbG9vcih0ZXh0OiBTdHJpbmcsIG9mZnNldDogSW50KTogSW50IHsKICAgICAgICBpZiAob2Zmc2V0IDw9IDApIHJldHVybiAwCiAgICAgICAgaWYgKG9mZnNldCA+PSB0ZXh0Lmxlbmd0aCkgcmV0dXJuIHRleHQubGVuZ3RoCiAgICAgICAgaXRlcmF0b3Iuc2V0VGV4dCh0ZXh0KQogICAgICAgIHJldHVybiBpZiAoaXRlcmF0b3IuaXNCb3VuZGFyeShvZmZzZXQpKSBvZmZzZXQgZWxzZSBpdGVyYXRvci5wcmVjZWRpbmcob2Zmc2V0KQogICAgfQoKICAgIGZ1biBmb3JFYWNoKHRleHQ6IFN0cmluZywgc3RhcnQ6IEludCwgZW5kOiBJbnQsIGFjdGlvbjogKGZyb206IEludCwgdG86IEludCkgLT4gVW5pdCkgewogICAgICAgIGl0ZXJhdG9yLnNldFRleHQodGV4dCkKICAgICAgICB2YXIgZnJvbSA9IHN0YXJ0CiAgICAgICAgd2hpbGUgKGZyb20gPCBlbmQpIHsKICAgICAgICAgICAgdmFsIGJvdW5kYXJ5ID0gaXRlcmF0b3IuZm9sbG93aW5nKGZyb20pCiAgICAgICAgICAgIHZhbCB0byA9IGlmIChib3VuZGFyeSA9PSBCcmVha0l0ZXJhdG9yLkRPTkUpIGVuZCBlbHNlIG1pbk9mKGJvdW5kYXJ5LCBlbmQpCiAgICAgICAgICAgIGFjdGlvbihmcm9tLCB0bykKICAgICAgICAgICAgZnJvbSA9IHRvCiAgICAgICAgfQogICAgfQp9Cg==
+package dev.huecoder.md3agent.feature.chat
+
+import java.text.BreakIterator
+
+class GraphemeCuts {
+    private val iterator: BreakIterator = BreakIterator.getCharacterInstance()
+
+    fun floor(text: String, offset: Int): Int {
+        if (offset <= 0) return 0
+        if (offset >= text.length) return text.length
+        iterator.setText(text)
+        return if (iterator.isBoundary(offset)) offset else iterator.preceding(offset)
+    }
+
+    fun forEach(text: String, start: Int, end: Int, action: (from: Int, to: Int) -> Unit) {
+        iterator.setText(text)
+        var from = start
+        while (from < end) {
+            val boundary = iterator.following(from)
+            val to = if (boundary == BreakIterator.DONE) end else minOf(boundary, end)
+            action(from, to)
+            from = to
+        }
+    }
+}

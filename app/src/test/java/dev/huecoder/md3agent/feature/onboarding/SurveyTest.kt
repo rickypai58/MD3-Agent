@@ -1,1 +1,75 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuTW9kZVByZXNldAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgU3VydmV5VGVzdCB7CiAgICBAVGVzdAogICAgZnVuIGBubyBhbnN3ZXJzIGdpdmUgbm8gcmVjb21tZW5kYXRpb25gKCkgewogICAgICAgIGFzc2VydE51bGwoU3VydmV5LnJlY29tbWVuZChTdXJ2ZXlBbnN3ZXJzKCkpKQogICAgICAgIGFzc2VydE51bGwoU3VydmV5LnJlY29tbWVuZChTdXJ2ZXlBbnN3ZXJzKHBsYWNlcyA9IHNldE9mKFBsYWNlLkNIQVQpKSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZXZlcnlkYXkgdGFza3Mgd2l0aG91dCBleHBlcmllbmNlIHN0YXkgZXZlcnlkYXlgKCkgewogICAgICAgIHZhbCBhbnN3ZXJzID0gU3VydmV5QW5zd2Vycyhnb2FscyA9IHNldE9mKEdvYWwuQVNLLCBHb2FsLlJFTUlOREVSUyksIGV4cGVyaWVuY2UgPSBzZXRPZihFeHBlcmllbmNlLk5PTkUpKQogICAgICAgIGFzc2VydEVxdWFscyhNb2RlUHJlc2V0LkVWRVJZREFZLCBTdXJ2ZXkucmVjb21tZW5kKGFuc3dlcnMpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHBvd2VyIHRhc2tzIGFsb25lIHBvaW50IHRvIHRoZSBkZXZlbG9wZXIgbW9kZWAoKSB7CiAgICAgICAgdmFsIGFuc3dlcnMgPSBTdXJ2ZXlBbnN3ZXJzKGdvYWxzID0gc2V0T2YoR29hbC5GSUxFU19DT0RFLCBHb2FsLkFVVE9NQVRFKSwgZXhwZXJpZW5jZSA9IHNldE9mKEV4cGVyaWVuY2UuVEVSTUlOQUwpKQogICAgICAgIGFzc2VydEVxdWFscyhNb2RlUHJlc2V0LkRFVkVMT1BFUiwgU3VydmV5LnJlY29tbWVuZChhbnN3ZXJzKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBib3RoIGtpbmRzIG9mIHRhc2tzIGdpdmUgdGhlIG1pZGRsZSBtb2RlYCgpIHsKICAgICAgICB2YWwgYW5zd2VycyA9IFN1cnZleUFuc3dlcnMoZ29hbHMgPSBzZXRPZihHb2FsLkFTSywgR29hbC5GSUxFU19DT0RFKSkKICAgICAgICBhc3NlcnRFcXVhbHMoTW9kZVByZXNldC5CT1RILCBTdXJ2ZXkucmVjb21tZW5kKGFuc3dlcnMpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGV4cGVyaWVuY2UgYWxvbmUgd2l0aG91dCBhbnkgc3RhdGVkIHRhc2sgZ2l2ZXMgdGhlIG1pZGRsZSBtb2RlYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoTW9kZVByZXNldC5CT1RILCBTdXJ2ZXkucmVjb21tZW5kKFN1cnZleUFuc3dlcnMoZXhwZXJpZW5jZSA9IHNldE9mKEV4cGVyaWVuY2UuQVBJX0tFWSkpKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBub25lIG9mIHRoZXNlIGNsZWFycyB0aGUgb3RoZXIgZXhwZXJpZW5jZSBhbnN3ZXJzIGFuZCB0aGUgb3RoZXIgd2F5IHJvdW5kYCgpIHsKICAgICAgICB2YWwgcGlja2VkID0gU3VydmV5QW5zd2VycygpLnRvZ2dsZShFeHBlcmllbmNlLkFQSV9LRVkpLnRvZ2dsZShFeHBlcmllbmNlLlRFUk1JTkFMKQogICAgICAgIGFzc2VydEVxdWFscyhzZXRPZihFeHBlcmllbmNlLkFQSV9LRVksIEV4cGVyaWVuY2UuVEVSTUlOQUwpLCBwaWNrZWQuZXhwZXJpZW5jZSkKICAgICAgICBhc3NlcnRFcXVhbHMoc2V0T2YoRXhwZXJpZW5jZS5OT05FKSwgcGlja2VkLnRvZ2dsZShFeHBlcmllbmNlLk5PTkUpLmV4cGVyaWVuY2UpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHNldE9mKEV4cGVyaWVuY2UuU0lERUxPQUQpLCBwaWNrZWQudG9nZ2xlKEV4cGVyaWVuY2UuTk9ORSkudG9nZ2xlKEV4cGVyaWVuY2UuU0lERUxPQUQpLmV4cGVyaWVuY2UpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBjaG9pY2UgdG9nZ2xlcyBvZmYgd2hlbiBwaWNrZWQgdHdpY2VgKCkgewogICAgICAgIHZhbCB0d2ljZSA9IFN1cnZleUFuc3dlcnMoKS50b2dnbGUoR29hbC5BU0spLnRvZ2dsZShHb2FsLkFTSykudG9nZ2xlKFBsYWNlLlZPSUNFKS50b2dnbGUoUGxhY2UuVk9JQ0UpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFN1cnZleUFuc3dlcnMoKSwgdHdpY2UpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbmVlZHMgZm9sbG93IHRoZSBhbnN3ZXJzYCgpIHsKICAgICAgICB2YWwgbm9uZSA9IFN1cnZleS5uZWVkcyhTdXJ2ZXlBbnN3ZXJzKCkpCiAgICAgICAgYXNzZXJ0RmFsc2Uobm9uZS5waG9uZUNvbnRyb2wgfHwgbm9uZS5hc3Npc3RhbnQgfHwgbm9uZS5hbGxGaWxlcyB8fCBub25lLnRlcm11eCB8fCBub25lLm1pY3JvcGhvbmUpCiAgICAgICAgYXNzZXJ0VHJ1ZShub25lLmtleUhlbHBJbkRldGFpbCkKCiAgICAgICAgdmFsIGJ1c3kgPSBTdXJ2ZXkubmVlZHMoCiAgICAgICAgICAgIFN1cnZleUFuc3dlcnMoCiAgICAgICAgICAgICAgICBnb2FscyA9IHNldE9mKEdvYWwuVk9JQ0VfQ09OVFJPTCwgR29hbC5GSUxFU19DT0RFKSwKICAgICAgICAgICAgICAgIGV4cGVyaWVuY2UgPSBzZXRPZihFeHBlcmllbmNlLkFQSV9LRVksIEV4cGVyaWVuY2UuVEVSTUlOQUwpLAogICAgICAgICAgICAgICAgcGxhY2VzID0gc2V0T2YoUGxhY2UuT1ZFUkxBWSksCiAgICAgICAgICAgICksCiAgICAgICAgKQogICAgICAgIGFzc2VydFRydWUoYnVzeS5waG9uZUNvbnRyb2wgJiYgYnVzeS5hc3Npc3RhbnQgJiYgYnVzeS5hbGxGaWxlcyAmJiBidXN5LnRlcm11eCAmJiBidXN5Lm1pY3JvcGhvbmUpCiAgICAgICAgYXNzZXJ0RmFsc2UoYnVzeS5rZXlIZWxwSW5EZXRhaWwpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbG9va2luZyBhdCB0aGUgc2NyZWVuIGFza3MgZm9yIHRoZSBhc3Npc3RhbnQgZXZlbiB3aXRob3V0IHRoZSBvdmVybGF5IGFuc3dlcmAoKSB7CiAgICAgICAgYXNzZXJ0VHJ1ZShTdXJ2ZXkubmVlZHMoU3VydmV5QW5zd2Vycyhnb2FscyA9IHNldE9mKEdvYWwuU0NSRUVOKSkpLmFzc2lzdGFudCkKICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.onboarding
+
+import dev.huecoder.md3agent.data.settings.ModePreset
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class SurveyTest {
+    @Test
+    fun `no answers give no recommendation`() {
+        assertNull(Survey.recommend(SurveyAnswers()))
+        assertNull(Survey.recommend(SurveyAnswers(places = setOf(Place.CHAT))))
+    }
+
+    @Test
+    fun `everyday tasks without experience stay everyday`() {
+        val answers = SurveyAnswers(goals = setOf(Goal.ASK, Goal.REMINDERS), experience = setOf(Experience.NONE))
+        assertEquals(ModePreset.EVERYDAY, Survey.recommend(answers))
+    }
+
+    @Test
+    fun `power tasks alone point to the developer mode`() {
+        val answers = SurveyAnswers(goals = setOf(Goal.FILES_CODE, Goal.AUTOMATE), experience = setOf(Experience.TERMINAL))
+        assertEquals(ModePreset.DEVELOPER, Survey.recommend(answers))
+    }
+
+    @Test
+    fun `both kinds of tasks give the middle mode`() {
+        val answers = SurveyAnswers(goals = setOf(Goal.ASK, Goal.FILES_CODE))
+        assertEquals(ModePreset.BOTH, Survey.recommend(answers))
+    }
+
+    @Test
+    fun `experience alone without any stated task gives the middle mode`() {
+        assertEquals(ModePreset.BOTH, Survey.recommend(SurveyAnswers(experience = setOf(Experience.API_KEY))))
+    }
+
+    @Test
+    fun `none of these clears the other experience answers and the other way round`() {
+        val picked = SurveyAnswers().toggle(Experience.API_KEY).toggle(Experience.TERMINAL)
+        assertEquals(setOf(Experience.API_KEY, Experience.TERMINAL), picked.experience)
+        assertEquals(setOf(Experience.NONE), picked.toggle(Experience.NONE).experience)
+        assertEquals(setOf(Experience.SIDELOAD), picked.toggle(Experience.NONE).toggle(Experience.SIDELOAD).experience)
+    }
+
+    @Test
+    fun `a choice toggles off when picked twice`() {
+        val twice = SurveyAnswers().toggle(Goal.ASK).toggle(Goal.ASK).toggle(Place.VOICE).toggle(Place.VOICE)
+        assertEquals(SurveyAnswers(), twice)
+    }
+
+    @Test
+    fun `needs follow the answers`() {
+        val none = Survey.needs(SurveyAnswers())
+        assertFalse(none.phoneControl || none.assistant || none.allFiles || none.termux || none.microphone)
+        assertTrue(none.keyHelpInDetail)
+
+        val busy = Survey.needs(
+            SurveyAnswers(
+                goals = setOf(Goal.VOICE_CONTROL, Goal.FILES_CODE),
+                experience = setOf(Experience.API_KEY, Experience.TERMINAL),
+                places = setOf(Place.OVERLAY),
+            ),
+        )
+        assertTrue(busy.phoneControl && busy.assistant && busy.allFiles && busy.termux && busy.microphone)
+        assertFalse(busy.keyHelpInDetail)
+    }
+
+    @Test
+    fun `looking at the screen asks for the assistant even without the overlay answer`() {
+        assertTrue(Survey.needs(SurveyAnswers(goals = setOf(Goal.SCREEN))).assistant)
+    }
+}

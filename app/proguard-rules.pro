@@ -1,1 +1,5 @@
-LWRvbnR3YXJuIG9yZy5zbGY0ai4qKgota2VlcCBjbGFzcyBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnNoZWxsLlNoZWxsVXNlclNlcnZpY2UgeyA8aW5pdD4oKTsgfQota2VlcCBjbGFzcyBvcmcuc2NpbGFiLmZvcmdlLmpsYXRleG1hdGguKiogeyAqOyB9Ci1rZWVwIGNsYXNzIHJ1Lm5vdGllcy5qbGF0ZXhtYXRoLioqIHsgKjsgfQota2VlcCBjbGFzcyBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMucGhvbmUuUGhvbmVTY3JpcHRCcmlkZ2UgeyBwdWJsaWMgKjsgfQo=
+-dontwarn org.slf4j.**
+-keep class dev.huecoder.md3agent.system.shell.ShellUserService { <init>(); }
+-keep class org.scilab.forge.jlatexmath.** { *; }
+-keep class ru.noties.jlatexmath.** { *; }
+-keep class dev.huecoder.md3agent.tools.phone.PhoneScriptBridge { public *; }

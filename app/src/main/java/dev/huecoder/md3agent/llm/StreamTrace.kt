@@ -1,1 +1,75 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtCgppbXBvcnQgYW5kcm9pZC5vcy5TeXN0ZW1DbG9jawppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50Lm5ldC5OZXR3b3JrRmFpbHVyZUtpbmQKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KCmNvbnN0IHZhbCBTVFJFQU1fTE9HX1RBRyA9ICJTdHJlYW1IZWFsdGgiCgpkYXRhIGNsYXNzIFN0cmVhbVRpbWluZ3ModmFsIGFmdGVyTXM6IExvbmcsIHZhbCBzaWxlbnRNczogTG9uZywgdmFsIGFzbGVlcE1zOiBMb25nLCB2YWwgY2h1bmtzOiBJbnQpIHsKICAgIGZ1biBkZXNjcmliZSgpOiBTdHJpbmcgPSAiYWZ0ZXJNcz0kYWZ0ZXJNcyBzaWxlbnRNcz0kc2lsZW50TXMgYXNsZWVwTXM9JGFzbGVlcE1zIGNodW5rcz0kY2h1bmtzIgp9CgpkYXRhIGNsYXNzIFN0cmVhbUZhaWx1cmUoCiAgICB2YWwgZXJyb3I6IElPRXhjZXB0aW9uLAogICAgdmFsIGtpbmQ6IE5ldHdvcmtGYWlsdXJlS2luZCwKICAgIHZhbCB0aW1pbmdzOiBTdHJlYW1UaW1pbmdzLAogICAgdmFsIHJlc3BvbnNlU3RhcnRlZDogQm9vbGVhbiwKKSB7CiAgICBmdW4gZGVzY3JpYmUoKTogU3RyaW5nID0KICAgICAgICAiZXJyb3I9JHtlcnJvci5qYXZhQ2xhc3Muc2ltcGxlTmFtZX0gbWVzc2FnZT0nJHtlcnJvci5tZXNzYWdlPy50YWtlKE1FU1NBR0VfTE9HX0NIQVJTKS5vckVtcHR5KCl9JyAiICsKICAgICAgICAgICAgImtpbmQ9JGtpbmQgcmVzcG9uc2VTdGFydGVkPSRyZXNwb25zZVN0YXJ0ZWQgJHt0aW1pbmdzLmRlc2NyaWJlKCl9IgoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIE1FU1NBR0VfTE9HX0NIQVJTID0gMTIwCiAgICB9Cn0KCmludGVyZmFjZSBTdHJlYW1EaWFnbm9zdGljcyB7CiAgICBmdW4gZmFpbGVkKGZhaWx1cmU6IFN0cmVhbUZhaWx1cmUpCgogICAgZnVuIGVuZGVkV2l0aG91dEZpbmlzaCh0aW1pbmdzOiBTdHJlYW1UaW1pbmdzKQp9CgpvYmplY3QgTm9TdHJlYW1EaWFnbm9zdGljcyA6IFN0cmVhbURpYWdub3N0aWNzIHsKICAgIG92ZXJyaWRlIGZ1biBmYWlsZWQoZmFpbHVyZTogU3RyZWFtRmFpbHVyZSkgPSBVbml0CgogICAgb3ZlcnJpZGUgZnVuIGVuZGVkV2l0aG91dEZpbmlzaCh0aW1pbmdzOiBTdHJlYW1UaW1pbmdzKSA9IFVuaXQKfQoKY2xhc3MgU3RyZWFtVHJhY2UoCiAgICBwcml2YXRlIHZhbCBlbGFwc2VkUmVhbHRpbWU6ICgpIC0+IExvbmcgPSBTeXN0ZW1DbG9jazo6ZWxhcHNlZFJlYWx0aW1lLAogICAgcHJpdmF0ZSB2YWwgdXB0aW1lOiAoKSAtPiBMb25nID0gU3lzdGVtQ2xvY2s6OnVwdGltZU1pbGxpcywKKSB7CiAgICBwcml2YXRlIHZhbCBzdGFydGVkQXQgPSBlbGFwc2VkUmVhbHRpbWUoKQogICAgcHJpdmF0ZSB2YWwgc3RhcnRlZFVwdGltZSA9IHVwdGltZSgpCiAgICBwcml2YXRlIHZhciBsYXN0Qnl0ZUF0ID0gc3RhcnRlZEF0CiAgICBwcml2YXRlIHZhciBjaHVua3MgPSAwCgogICAgdmFyIHJlc3BvbnNlU3RhcnRlZCA9IGZhbHNlCiAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICBmdW4gb25SZXNwb25zZSgpIHsKICAgICAgICByZXNwb25zZVN0YXJ0ZWQgPSB0cnVlCiAgICAgICAgbGFzdEJ5dGVBdCA9IGVsYXBzZWRSZWFsdGltZSgpCiAgICB9CgogICAgZnVuIG9uQ2h1bmsoKSB7CiAgICAgICAgY2h1bmtzICs9IDEKICAgICAgICBsYXN0Qnl0ZUF0ID0gZWxhcHNlZFJlYWx0aW1lKCkKICAgIH0KCiAgICBmdW4gdGltaW5ncygpOiBTdHJlYW1UaW1pbmdzIHsKICAgICAgICB2YWwgbm93ID0gZWxhcHNlZFJlYWx0aW1lKCkKICAgICAgICB2YWwgZWxhcHNlZCA9IG5vdyAtIHN0YXJ0ZWRBdAogICAgICAgIHJldHVybiBTdHJlYW1UaW1pbmdzKAogICAgICAgICAgICBhZnRlck1zID0gZWxhcHNlZCwKICAgICAgICAgICAgc2lsZW50TXMgPSBub3cgLSBsYXN0Qnl0ZUF0LAogICAgICAgICAgICBhc2xlZXBNcyA9IGVsYXBzZWQgLSAodXB0aW1lKCkgLSBzdGFydGVkVXB0aW1lKSwKICAgICAgICAgICAgY2h1bmtzID0gY2h1bmtzLAogICAgICAgICkKICAgIH0KCiAgICBmdW4gZmFpbHVyZShlcnJvcjogSU9FeGNlcHRpb24pOiBTdHJlYW1GYWlsdXJlID0KICAgICAgICBTdHJlYW1GYWlsdXJlKGVycm9yLCBOZXR3b3JrRmFpbHVyZUtpbmQub2YoZXJyb3IsIHJlc3BvbnNlU3RhcnRlZCksIHRpbWluZ3MoKSwgcmVzcG9uc2VTdGFydGVkKQp9Cg==
+package dev.huecoder.md3agent.llm
+
+import android.os.SystemClock
+import dev.huecoder.md3agent.net.NetworkFailureKind
+import java.io.IOException
+
+const val STREAM_LOG_TAG = "StreamHealth"
+
+data class StreamTimings(val afterMs: Long, val silentMs: Long, val asleepMs: Long, val chunks: Int) {
+    fun describe(): String = "afterMs=$afterMs silentMs=$silentMs asleepMs=$asleepMs chunks=$chunks"
+}
+
+data class StreamFailure(
+    val error: IOException,
+    val kind: NetworkFailureKind,
+    val timings: StreamTimings,
+    val responseStarted: Boolean,
+) {
+    fun describe(): String =
+        "error=${error.javaClass.simpleName} message='${error.message?.take(MESSAGE_LOG_CHARS).orEmpty()}' " +
+            "kind=$kind responseStarted=$responseStarted ${timings.describe()}"
+
+    private companion object {
+        const val MESSAGE_LOG_CHARS = 120
+    }
+}
+
+interface StreamDiagnostics {
+    fun failed(failure: StreamFailure)
+
+    fun endedWithoutFinish(timings: StreamTimings)
+}
+
+object NoStreamDiagnostics : StreamDiagnostics {
+    override fun failed(failure: StreamFailure) = Unit
+
+    override fun endedWithoutFinish(timings: StreamTimings) = Unit
+}
+
+class StreamTrace(
+    private val elapsedRealtime: () -> Long = SystemClock::elapsedRealtime,
+    private val uptime: () -> Long = SystemClock::uptimeMillis,
+) {
+    private val startedAt = elapsedRealtime()
+    private val startedUptime = uptime()
+    private var lastByteAt = startedAt
+    private var chunks = 0
+
+    var responseStarted = false
+        private set
+
+    fun onResponse() {
+        responseStarted = true
+        lastByteAt = elapsedRealtime()
+    }
+
+    fun onChunk() {
+        chunks += 1
+        lastByteAt = elapsedRealtime()
+    }
+
+    fun timings(): StreamTimings {
+        val now = elapsedRealtime()
+        val elapsed = now - startedAt
+        return StreamTimings(
+            afterMs = elapsed,
+            silentMs = now - lastByteAt,
+            asleepMs = elapsed - (uptime() - startedUptime),
+            chunks = chunks,
+        )
+    }
+
+    fun failure(error: IOException): StreamFailure =
+        StreamFailure(error, NetworkFailureKind.of(error, responseStarted), timings(), responseStarted)
+}

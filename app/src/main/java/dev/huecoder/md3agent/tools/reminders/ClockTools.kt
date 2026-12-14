@@ -1,1 +1,89 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMucmVtaW5kZXJzCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuVG9vbFNldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlRvb2xTcGVjCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnJlbWluZGVycy5DbG9ja0FwcAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5yZW1pbmRlcnMuQ2xvY2tSZXN1bHQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5Ub29sCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuVG9vbEFyZ3VtZW50RXhjZXB0aW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuVG9vbE91dGNvbWUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5pbnRlZ2VyUHJvcGVydHkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5vYmplY3RTY2hlbWEKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5vcHRpb25hbEFycmF5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMub3B0aW9uYWxJbnQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5vcHRpb25hbFN0cmluZwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLnN0cmluZ0FycmF5UHJvcGVydHkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5zdHJpbmdQcm9wZXJ0eQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25PYmplY3QKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25QcmltaXRpdmUKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLmNvbnRlbnRPck51bGwKaW1wb3J0IGphdmEudGltZS5EYXlPZldlZWsKCnByaXZhdGUgZnVuIENsb2NrUmVzdWx0LnRvT3V0Y29tZShkb25lOiBTdHJpbmcpOiBUb29sT3V0Y29tZSA9IHdoZW4gKHRoaXMpIHsKICAgIENsb2NrUmVzdWx0LkRPTkUgLT4gVG9vbE91dGNvbWUoZG9uZSkKICAgIENsb2NrUmVzdWx0LkFQUF9ISURERU4gLT4gVG9vbE91dGNvbWUuZXJyb3IoIlRoZSBhcHAgaXMgaW4gdGhlIGJhY2tncm91bmQsIEFuZHJvaWQgb25seSBsZXRzIHRoZSBjbG9jayBvcGVuIHdoaWxlIHRoZSB1c2VyIGhhcyB0aGUgYXBwIG9uIHNjcmVlbiIpCiAgICBDbG9ja1Jlc3VsdC5OT19DTE9DS19BUFAgLT4gVG9vbE91dGNvbWUuZXJyb3IoIk5vIGNsb2NrIGFwcCBvbiB0aGlzIGRldmljZSBhY2NlcHRzIGFsYXJtcyBhbmQgdGltZXJzIikKICAgIENsb2NrUmVzdWx0LkJMT0NLRUQgLT4gVG9vbE91dGNvbWUuZXJyb3IoIlRoZSBjbG9jayBhcHAgcmVmdXNlZCB0aGUgcmVxdWVzdCIpCn0KCnByaXZhdGUgZnVuIEpzb25PYmplY3QucmVxdWlyZUludChuYW1lOiBTdHJpbmcsIHJhbmdlOiBJbnRSYW5nZSk6IEludCB7CiAgICB2YWwgdmFsdWUgPSBvcHRpb25hbEludChuYW1lKSA/OiB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oIkFuIGludGVnZXIgcGFyYW1ldGVyICckbmFtZScgaXMgcmVxdWlyZWQiKQogICAgaWYgKHZhbHVlICFpbiByYW5nZSkgdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCIkbmFtZSBtdXN0IGJlIGJldHdlZW4gJHtyYW5nZS5maXJzdH0gYW5kICR7cmFuZ2UubGFzdH0iKQogICAgcmV0dXJuIHZhbHVlCn0KCmNsYXNzIFNldEFsYXJtVG9vbChwcml2YXRlIHZhbCBjbG9jazogQ2xvY2tBcHApIDogVG9vbCB7CiAgICBvdmVycmlkZSB2YWwgc3BlYyA9IFRvb2xTcGVjKAogICAgICAgIG5hbWUgPSBOQU1FLAogICAgICAgIGRlc2NyaXB0aW9uID0gIlNldHMgYW4gYWxhcm0gaW4gdGhlIHBob25lJ3MgY2xvY2sgYXBwLCB3aXRoIHNvdW5kIGFuZCBzbm9vemUuIFVzZSBpdCB3aGVuIHRoZSB1c2VyIHdhbnRzIHRvIGJlIHdva2VuIHVwICIgKwogICAgICAgICAgICAib3Igd2FudHMgYSBsb3VkIGFsYXJtOyBmb3IgYSBxdWlldCBub3RlIGF0IHNvbWUgbW9tZW50IHVzZSAke1NldFJlbWluZGVyVG9vbC5OQU1FfSBpbnN0ZWFkLiBMZWF2ZSBkYXlzIGVtcHR5IGZvciBhIG9uZS10aW1lIGFsYXJtLiIsCiAgICAgICAgcGFyYW1ldGVycyA9IG9iamVjdFNjaGVtYShyZXF1aXJlZCA9IGxpc3RPZigiaG91ciIsICJtaW51dGUiKSkgewogICAgICAgICAgICBpbnRlZ2VyUHJvcGVydHkoImhvdXIiLCAiSG91ciBpbiAyNC1ob3VyIGxvY2FsIHRpbWUiLCBtaW5pbXVtID0gMCwgbWF4aW11bSA9IDIzKQogICAgICAgICAgICBpbnRlZ2VyUHJvcGVydHkoIm1pbnV0ZSIsICJNaW51dGUiLCBtaW5pbXVtID0gMCwgbWF4aW11bSA9IDU5KQogICAgICAgICAgICBzdHJpbmdQcm9wZXJ0eSgibGFiZWwiLCAiU2hvcnQgYWxhcm0gbGFiZWwiKQogICAgICAgICAgICBzdHJpbmdBcnJheVByb3BlcnR5KCJkYXlzIiwgIkRheXMgdG8gcmVwZWF0IG9uLCBFbmdsaXNoIHdlZWtkYXkgbmFtZXMgbGlrZSBNT05EQVkiKQogICAgICAgIH0sCiAgICApCgogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gZXhlY3V0ZShhcmd1bWVudHM6IEpzb25PYmplY3QsIHNldHRpbmdzOiBUb29sU2V0dGluZ3MpOiBUb29sT3V0Y29tZSB7CiAgICAgICAgdmFsIGhvdXIgPSBhcmd1bWVudHMucmVxdWlyZUludCgiaG91ciIsIDAuLjIzKQogICAgICAgIHZhbCBtaW51dGUgPSBhcmd1bWVudHMucmVxdWlyZUludCgibWludXRlIiwgMC4uNTkpCiAgICAgICAgdmFsIGRheXMgPSBhcmd1bWVudHMub3B0aW9uYWxBcnJheSgiZGF5cyIpLm1hcCB7IHBhcnNlRGF5KChpdCBhcz8gSnNvblByaW1pdGl2ZSk/LmNvbnRlbnRPck51bGwpIH0udG9TZXQoKQogICAgICAgIHZhbCByZXN1bHQgPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5NYWluKSB7IGNsb2NrLnNldEFsYXJtKGhvdXIsIG1pbnV0ZSwgYXJndW1lbnRzLm9wdGlvbmFsU3RyaW5nKCJsYWJlbCIpLCBkYXlzKSB9CiAgICAgICAgdmFsIHJlcGVhdCA9IGlmIChkYXlzLmlzRW1wdHkoKSkgIm9uY2UiIGVsc2UgZGF5cy5zb3J0ZWQoKS5qb2luVG9TdHJpbmcgeyBpdC5uYW1lLmxvd2VyY2FzZSgpIH0KICAgICAgICByZXR1cm4gcmVzdWx0LnRvT3V0Y29tZSgiQWxhcm0gc2V0IGZvciAlMDJkOiUwMmQsICVzIi5mb3JtYXQoaG91ciwgbWludXRlLCByZXBlYXQpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhcnNlRGF5KHJhdzogU3RyaW5nPyk6IERheU9mV2VlayA9CiAgICAgICAgRGF5T2ZXZWVrLmVudHJpZXMuZmlyc3RPck51bGwgeyBkYXkgLT4gcmF3ICE9IG51bGwgJiYgZGF5Lm5hbWUuc3RhcnRzV2l0aChyYXcudHJpbSgpLnVwcGVyY2FzZSgpLnRha2UoREFZX1BSRUZJWCkpIH0KICAgICAgICAgICAgPzogdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJVbmtub3duIHdlZWtkYXkgXCIkcmF3XCIiKQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBOQU1FID0gInNldF9hbGFybSIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBEQVlfUFJFRklYID0gMwogICAgfQp9CgpjbGFzcyBTZXRUaW1lclRvb2wocHJpdmF0ZSB2YWwgY2xvY2s6IENsb2NrQXBwKSA6IFRvb2wgewogICAgb3ZlcnJpZGUgdmFsIHNwZWMgPSBUb29sU3BlYygKICAgICAgICBuYW1lID0gTkFNRSwKICAgICAgICBkZXNjcmlwdGlvbiA9ICJTdGFydHMgYSBjb3VudGRvd24gdGltZXIgaW4gdGhlIHBob25lJ3MgY2xvY2sgYXBwLiIsCiAgICAgICAgcGFyYW1ldGVycyA9IG9iamVjdFNjaGVtYShyZXF1aXJlZCA9IGxpc3RPZigic2Vjb25kcyIpKSB7CiAgICAgICAgICAgIGludGVnZXJQcm9wZXJ0eSgic2Vjb25kcyIsICJUaW1lciBsZW5ndGggaW4gc2Vjb25kcyIsIG1pbmltdW0gPSAxLCBtYXhpbXVtID0gTUFYX1NFQ09ORFMpCiAgICAgICAgICAgIHN0cmluZ1Byb3BlcnR5KCJsYWJlbCIsICJTaG9ydCB0aW1lciBsYWJlbCIpCiAgICAgICAgfSwKICAgICkKCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biBleGVjdXRlKGFyZ3VtZW50czogSnNvbk9iamVjdCwgc2V0dGluZ3M6IFRvb2xTZXR0aW5ncyk6IFRvb2xPdXRjb21lIHsKICAgICAgICB2YWwgc2Vjb25kcyA9IGFyZ3VtZW50cy5yZXF1aXJlSW50KCJzZWNvbmRzIiwgMS4uTUFYX1NFQ09ORFMpCiAgICAgICAgdmFsIHJlc3VsdCA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLk1haW4pIHsgY2xvY2suc2V0VGltZXIoc2Vjb25kcywgYXJndW1lbnRzLm9wdGlvbmFsU3RyaW5nKCJsYWJlbCIpKSB9CiAgICAgICAgcmV0dXJuIHJlc3VsdC50b091dGNvbWUoIlRpbWVyIHN0YXJ0ZWQgZm9yICRzZWNvbmRzIHMiKQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBOQU1FID0gInNldF90aW1lciIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfU0VDT05EUyA9IDg2XzQwMAogICAgfQp9Cg==
+package dev.huecoder.md3agent.tools.reminders
+
+import dev.huecoder.md3agent.data.settings.ToolSettings
+import dev.huecoder.md3agent.llm.ToolSpec
+import dev.huecoder.md3agent.system.reminders.ClockApp
+import dev.huecoder.md3agent.system.reminders.ClockResult
+import dev.huecoder.md3agent.tools.Tool
+import dev.huecoder.md3agent.tools.ToolArgumentException
+import dev.huecoder.md3agent.tools.ToolOutcome
+import dev.huecoder.md3agent.tools.integerProperty
+import dev.huecoder.md3agent.tools.objectSchema
+import dev.huecoder.md3agent.tools.optionalArray
+import dev.huecoder.md3agent.tools.optionalInt
+import dev.huecoder.md3agent.tools.optionalString
+import dev.huecoder.md3agent.tools.stringArrayProperty
+import dev.huecoder.md3agent.tools.stringProperty
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.contentOrNull
+import java.time.DayOfWeek
+
+private fun ClockResult.toOutcome(done: String): ToolOutcome = when (this) {
+    ClockResult.DONE -> ToolOutcome(done)
+    ClockResult.APP_HIDDEN -> ToolOutcome.error("The app is in the background, Android only lets the clock open while the user has the app on screen")
+    ClockResult.NO_CLOCK_APP -> ToolOutcome.error("No clock app on this device accepts alarms and timers")
+    ClockResult.BLOCKED -> ToolOutcome.error("The clock app refused the request")
+}
+
+private fun JsonObject.requireInt(name: String, range: IntRange): Int {
+    val value = optionalInt(name) ?: throw ToolArgumentException("An integer parameter '$name' is required")
+    if (value !in range) throw ToolArgumentException("$name must be between ${range.first} and ${range.last}")
+    return value
+}
+
+class SetAlarmTool(private val clock: ClockApp) : Tool {
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Sets an alarm in the phone's clock app, with sound and snooze. Use it when the user wants to be woken up " +
+            "or wants a loud alarm; for a quiet note at some moment use ${SetReminderTool.NAME} instead. Leave days empty for a one-time alarm.",
+        parameters = objectSchema(required = listOf("hour", "minute")) {
+            integerProperty("hour", "Hour in 24-hour local time", minimum = 0, maximum = 23)
+            integerProperty("minute", "Minute", minimum = 0, maximum = 59)
+            stringProperty("label", "Short alarm label")
+            stringArrayProperty("days", "Days to repeat on, English weekday names like MONDAY")
+        },
+    )
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings): ToolOutcome {
+        val hour = arguments.requireInt("hour", 0..23)
+        val minute = arguments.requireInt("minute", 0..59)
+        val days = arguments.optionalArray("days").map { parseDay((it as? JsonPrimitive)?.contentOrNull) }.toSet()
+        val result = withContext(Dispatchers.Main) { clock.setAlarm(hour, minute, arguments.optionalString("label"), days) }
+        val repeat = if (days.isEmpty()) "once" else days.sorted().joinToString { it.name.lowercase() }
+        return result.toOutcome("Alarm set for %02d:%02d, %s".format(hour, minute, repeat))
+    }
+
+    private fun parseDay(raw: String?): DayOfWeek =
+        DayOfWeek.entries.firstOrNull { day -> raw != null && day.name.startsWith(raw.trim().uppercase().take(DAY_PREFIX)) }
+            ?: throw ToolArgumentException("Unknown weekday \"$raw\"")
+
+    companion object {
+        const val NAME = "set_alarm"
+        private const val DAY_PREFIX = 3
+    }
+}
+
+class SetTimerTool(private val clock: ClockApp) : Tool {
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Starts a countdown timer in the phone's clock app.",
+        parameters = objectSchema(required = listOf("seconds")) {
+            integerProperty("seconds", "Timer length in seconds", minimum = 1, maximum = MAX_SECONDS)
+            stringProperty("label", "Short timer label")
+        },
+    )
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings): ToolOutcome {
+        val seconds = arguments.requireInt("seconds", 1..MAX_SECONDS)
+        val result = withContext(Dispatchers.Main) { clock.setTimer(seconds, arguments.optionalString("label")) }
+        return result.toOutcome("Timer started for $seconds s")
+    }
+
+    companion object {
+        const val NAME = "set_timer"
+        private const val MAX_SECONDS = 86_400
+    }
+}

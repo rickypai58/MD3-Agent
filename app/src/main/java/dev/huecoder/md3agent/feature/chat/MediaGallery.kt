@@ -1,1 +1,81 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhTaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHRJbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aEluCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZHJhdy5jbGlwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmxheW91dC5Db250ZW50U2NhbGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxDb250ZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5BcHAKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmF0dGFjaG1lbnRzLkF0dGFjaG1lbnQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLmNoYXQubGlnaHRib3gucmVtZW1iZXJGaWxlT3BlbmVyCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkubWVkaWEuTWVkaWFLaW5kCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkucGljdHVyZXMuR3JvdXBMYXlvdXQKCkBDb21wb3NhYmxlCmZ1biBNZWRpYUdhbGxlcnkoYXR0YWNobWVudHM6IExpc3Q8QXR0YWNobWVudD4sIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyKSB7CiAgICB2YWwgKGltYWdlcywgZmlsZXMpID0gYXR0YWNobWVudHMucGFydGl0aW9uIHsgaXQuaXNJbWFnZSB9CiAgICBDb2x1bW4obW9kaWZpZXIsIHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeShHQUxMRVJZX0dBUCkpIHsKICAgICAgICB3aGVuIHsKICAgICAgICAgICAgaW1hZ2VzLnNpemUgPT0gMSAtPiBTaW5nbGVJbWFnZShpbWFnZXMuc2luZ2xlKCkpCiAgICAgICAgICAgIGltYWdlcy5zaXplIGluIDIuLkdyb3VwTGF5b3V0Lk1BWF9BTEJVTV9TSVpFIC0+IEFsYnVtKGltYWdlcykKICAgICAgICAgICAgaW1hZ2VzLnNpemUgPiBHcm91cExheW91dC5NQVhfQUxCVU1fU0laRSAtPiBTbGlkZXIoaW1hZ2VzKQogICAgICAgIH0KICAgICAgICBpZiAoZmlsZXMuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgIHZhbCBzdG9yZSA9IChMb2NhbENvbnRleHQuY3VycmVudC5hcHBsaWNhdGlvbkNvbnRleHQgYXMgQXBwKS5jb250YWluZXIuYXR0YWNobWVudHMKICAgICAgICAgICAgdmFsIG9wZW5JbkFwcCA9IHJlbWVtYmVyRmlsZU9wZW5lcigpCiAgICAgICAgICAgIGZpbGVzLmZvckVhY2ggeyBmaWxlIC0+CiAgICAgICAgICAgICAgICB2YWwga2luZCA9IE1lZGlhS2luZC5vZk1pbWVUeXBlKGZpbGUubWltZVR5cGUsIGZpbGUubmFtZSkKICAgICAgICAgICAgICAgIGlmIChraW5kICE9IG51bGwpIEF0dGFjaG1lbnRNZWRpYShmaWxlLCBraW5kKSBlbHNlIEZpbGVQaWxsKGZpbGUsIG9uQ2xpY2sgPSB7IG9wZW5JbkFwcChzdG9yZS52aWV3YWJsZShmaWxlKSkgfSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gU2luZ2xlSW1hZ2UoaW1hZ2U6IEF0dGFjaG1lbnQpIHsKICAgIEJveCgKICAgICAgICBNb2RpZmllcgogICAgICAgICAgICAud2lkdGhJbihtYXggPSBNRURJQV9NQVhfV0lEVEgpCiAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAuaGVpZ2h0SW4obWF4ID0gU0lOR0xFX01BWF9IRUlHSFQpCiAgICAgICAgICAgIC5jbGlwKE1hdGVyaWFsVGhlbWUuc2hhcGVzLmV4dHJhTGFyZ2UpLAogICAgKSB7CiAgICAgICAgQXR0YWNobWVudEltYWdlKGltYWdlLCBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwgY29udGVudFNjYWxlID0gQ29udGVudFNjYWxlLkZpbGxXaWR0aCkKICAgICAgICBpbWFnZS5jYXB0aW9uPy5sZXQgeyBDYXB0aW9uT3ZlcmxheShpdCwgTW9kaWZpZXIuYWxpZ24oQWxpZ25tZW50LkJvdHRvbVN0YXJ0KSkgfQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBBbGJ1bShpbWFnZXM6IExpc3Q8QXR0YWNobWVudD4pIHsKICAgIEFsYnVtR3JpZChpbWFnZXMuc2l6ZSwgTW9kaWZpZXIud2lkdGhJbihtYXggPSBNRURJQV9NQVhfV0lEVEgpKSB7IGluZGV4LCB0aWxlIC0+CiAgICAgICAgQ2FwdGlvbmVkVGlsZShpbWFnZXNbaW5kZXhdLCBpbWFnZXMsIHRpbGUpCiAgICB9Cn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIFNsaWRlcihpbWFnZXM6IExpc3Q8QXR0YWNobWVudD4pIHsKICAgIFNsaWRlclJvdyhpbWFnZXMuc2l6ZSkgeyBpbmRleCwgaXRlbSwgdmlzaWJpbGl0eSAtPgogICAgICAgIENhcHRpb25lZFRpbGUoaW1hZ2VzW2luZGV4XSwgaW1hZ2VzLCBpdGVtLCB2aXNpYmlsaXR5KQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBDYXB0aW9uZWRUaWxlKGltYWdlOiBBdHRhY2htZW50LCBnYWxsZXJ5OiBMaXN0PEF0dGFjaG1lbnQ+LCBtb2RpZmllcjogTW9kaWZpZXIsIGNhcHRpb25WaXNpYmlsaXR5OiAoKSAtPiBGbG9hdCA9IHsgMWYgfSkgewogICAgQm94KG1vZGlmaWVyKSB7CiAgICAgICAgQXR0YWNobWVudEltYWdlKGltYWdlLCBNb2RpZmllci5maWxsTWF4U2l6ZSgpLCBnYWxsZXJ5ID0gZ2FsbGVyeSkKICAgICAgICBpbWFnZS5jYXB0aW9uPy5sZXQgeyBDYXB0aW9uT3ZlcmxheShpdCwgTW9kaWZpZXIuYWxpZ24oQWxpZ25tZW50LkJvdHRvbVN0YXJ0KSwgY2FwdGlvblZpc2liaWxpdHkpIH0KICAgIH0KfQoKcHJpdmF0ZSB2YWwgTUVESUFfTUFYX1dJRFRIID0gMzYwLmRwCnByaXZhdGUgdmFsIFNJTkdMRV9NQVhfSEVJR0hUID0gNDIwLmRwCg==
+package dev.huecoder.md3agent.feature.chat
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
+import dev.huecoder.md3agent.App
+import dev.huecoder.md3agent.data.attachments.Attachment
+import dev.huecoder.md3agent.feature.chat.lightbox.rememberFileOpener
+import dev.huecoder.md3agent.ui.media.MediaKind
+import dev.huecoder.md3agent.ui.pictures.GroupLayout
+
+@Composable
+fun MediaGallery(attachments: List<Attachment>, modifier: Modifier = Modifier) {
+    val (images, files) = attachments.partition { it.isImage }
+    Column(modifier, verticalArrangement = Arrangement.spacedBy(GALLERY_GAP)) {
+        when {
+            images.size == 1 -> SingleImage(images.single())
+            images.size in 2..GroupLayout.MAX_ALBUM_SIZE -> Album(images)
+            images.size > GroupLayout.MAX_ALBUM_SIZE -> Slider(images)
+        }
+        if (files.isNotEmpty()) {
+            val store = (LocalContext.current.applicationContext as App).container.attachments
+            val openInApp = rememberFileOpener()
+            files.forEach { file ->
+                val kind = MediaKind.ofMimeType(file.mimeType, file.name)
+                if (kind != null) AttachmentMedia(file, kind) else FilePill(file, onClick = { openInApp(store.viewable(file)) })
+            }
+        }
+    }
+}
+
+@Composable
+private fun SingleImage(image: Attachment) {
+    Box(
+        Modifier
+            .widthIn(max = MEDIA_MAX_WIDTH)
+            .fillMaxWidth()
+            .heightIn(max = SINGLE_MAX_HEIGHT)
+            .clip(MaterialTheme.shapes.extraLarge),
+    ) {
+        AttachmentImage(image, Modifier.fillMaxWidth(), contentScale = ContentScale.FillWidth)
+        image.caption?.let { CaptionOverlay(it, Modifier.align(Alignment.BottomStart)) }
+    }
+}
+
+@Composable
+private fun Album(images: List<Attachment>) {
+    AlbumGrid(images.size, Modifier.widthIn(max = MEDIA_MAX_WIDTH)) { index, tile ->
+        CaptionedTile(images[index], images, tile)
+    }
+}
+
+@Composable
+private fun Slider(images: List<Attachment>) {
+    SliderRow(images.size) { index, item, visibility ->
+        CaptionedTile(images[index], images, item, visibility)
+    }
+}
+
+@Composable
+private fun CaptionedTile(image: Attachment, gallery: List<Attachment>, modifier: Modifier, captionVisibility: () -> Float = { 1f }) {
+    Box(modifier) {
+        AttachmentImage(image, Modifier.fillMaxSize(), gallery = gallery)
+        image.caption?.let { CaptionOverlay(it, Modifier.align(Alignment.BottomStart), captionVisibility) }
+    }
+}
+
+private val MEDIA_MAX_WIDTH = 360.dp
+private val SINGLE_MAX_HEIGHT = 420.dp

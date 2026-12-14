@@ -1,1 +1,74 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLndpcmUKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5BcGlGb3JtYXQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0uQ2hhdFR1cm4KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0uQ29tcGxldGlvbkV2ZW50CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLkNvbXBsZXRpb25PcHRpb25zCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlByb3ZpZGVyRW5kcG9pbnQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0uUHJvdmlkZXJFeGNlcHRpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0uVG9vbFNwZWMKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb24KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25PYmplY3QKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25QcmltaXRpdmUKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLmNvbnRlbnRPck51bGwKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLmludE9yTnVsbAppbXBvcnQgb2todHRwMy5NZWRpYVR5cGUuQ29tcGFuaW9uLnRvTWVkaWFUeXBlCmltcG9ydCBva2h0dHAzLlJlcXVlc3QKCmRhdGEgY2xhc3MgQ2hhdFJlcXVlc3QoCiAgICB2YWwgbW9kZWw6IFN0cmluZywKICAgIHZhbCB0dXJuczogTGlzdDxDaGF0VHVybj4sCiAgICB2YWwgdG9vbHM6IExpc3Q8VG9vbFNwZWM+LAogICAgdmFsIG9wdGlvbnM6IENvbXBsZXRpb25PcHRpb25zLAopCgppbnRlcmZhY2UgQ2hhdFdpcmUgewogICAgZnVuIHJlcXVlc3QoZW5kcG9pbnQ6IFByb3ZpZGVyRW5kcG9pbnQsIGNoYXQ6IENoYXRSZXF1ZXN0KTogUmVxdWVzdAoKICAgIGZ1biBuZXdTdHJlYW0oKTogQ2hhdFN0cmVhbQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGZ1biBvZihmb3JtYXQ6IEFwaUZvcm1hdCk6IENoYXRXaXJlID0gd2hlbiAoZm9ybWF0KSB7CiAgICAgICAgICAgIEFwaUZvcm1hdC5PUEVOQUkgLT4gT3BlbkFpQ2hhdFdpcmUKICAgICAgICAgICAgQXBpRm9ybWF0Lk9QRU5BSV9SRVNQT05TRVMgLT4gT3BlbkFpUmVzcG9uc2VzV2lyZQogICAgICAgICAgICBBcGlGb3JtYXQuQU5USFJPUElDIC0+IEFudGhyb3BpY0NoYXRXaXJlCiAgICAgICAgICAgIEFwaUZvcm1hdC5HRU1JTkkgLT4gR2VtaW5pQ2hhdFdpcmUKICAgICAgICAgICAgQXBpRm9ybWF0LkVMRVZFTkxBQlMgLT4gdGhyb3cgUHJvdmlkZXJFeGNlcHRpb24uSW52YWxpZENvbmZpZ3VyYXRpb24oIkVsZXZlbkxhYnMgaGFzIG5vIGNoYXQgQVBJIikKICAgICAgICAgICAgQXBpRm9ybWF0LkRFRVBTRUVLIC0+IHRocm93IFByb3ZpZGVyRXhjZXB0aW9uLkludmFsaWRDb25maWd1cmF0aW9uKCJEZWVwU2VlayBvbmx5IHByb3ZpZGVzIHNwZWVjaCBoZXJlOyBhZGQgaXRzIGNoYXQgQVBJIGFzIGFuIE9wZW5BSSBjb21wYXRpYmxlIHByb3ZpZGVyIikKICAgICAgICB9CiAgICB9Cn0KCmZ1biBpbnRlcmZhY2UgQ2hhdFN0cmVhbSB7CiAgICBmdW4gZXZlbnRzKGNodW5rOiBKc29uT2JqZWN0KTogTGlzdDxDb21wbGV0aW9uRXZlbnQ+Cn0KCmRhdGEgY2xhc3MgSW5saW5lRGF0YSh2YWwgbWltZVR5cGU6IFN0cmluZywgdmFsIGJhc2U2NDogU3RyaW5nKSB7CiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBQUkVGSVggPSAiZGF0YToiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQkFTRTY0X01BUktFUiA9ICI7YmFzZTY0LCIKCiAgICAgICAgZnVuIHBhcnNlKHVybDogU3RyaW5nKTogSW5saW5lRGF0YT8gewogICAgICAgICAgICBpZiAoIXVybC5zdGFydHNXaXRoKFBSRUZJWCkpIHJldHVybiBudWxsCiAgICAgICAgICAgIHZhbCBtYXJrZXIgPSB1cmwuaW5kZXhPZihCQVNFNjRfTUFSS0VSKS50YWtlSWYgeyBpdCA+IDAgfSA/OiByZXR1cm4gbnVsbAogICAgICAgICAgICByZXR1cm4gSW5saW5lRGF0YSh1cmwuc3Vic3RyaW5nKFBSRUZJWC5sZW5ndGgsIG1hcmtlciksIHVybC5zdWJzdHJpbmcobWFya2VyICsgQkFTRTY0X01BUktFUi5sZW5ndGgpKQogICAgICAgIH0KCiAgICAgICAgZnVuIHVybChtaW1lVHlwZTogU3RyaW5nLCBiYXNlNjQ6IFN0cmluZykgPSAiJFBSRUZJWCRtaW1lVHlwZSRCQVNFNjRfTUFSS0VSJGJhc2U2NCIKICAgIH0KfQoKaW50ZXJuYWwgdmFsIHdpcmVKc29uID0gSnNvbiB7IGlnbm9yZVVua25vd25LZXlzID0gdHJ1ZSB9CgppbnRlcm5hbCB2YWwgSlNPTl9NRURJQV9UWVBFID0gImFwcGxpY2F0aW9uL2pzb24iLnRvTWVkaWFUeXBlKCkKCmludGVybmFsIGZ1biBhcmd1bWVudHNPYmplY3QoYXJndW1lbnRzOiBTdHJpbmcpOiBKc29uT2JqZWN0ID0KICAgIHJ1bkNhdGNoaW5nIHsgd2lyZUpzb24ucGFyc2VUb0pzb25FbGVtZW50KGFyZ3VtZW50cykgYXM/IEpzb25PYmplY3QgfS5nZXRPck51bGwoKSA/OiBKc29uT2JqZWN0KGVtcHR5TWFwKCkpCgppbnRlcm5hbCBmdW4gSnNvbk9iamVjdC5vYmoobmFtZTogU3RyaW5nKSA9IHRoaXNbbmFtZV0gYXM/IEpzb25PYmplY3QKCmludGVybmFsIGZ1biBKc29uT2JqZWN0LnRleHQobmFtZTogU3RyaW5nKSA9ICh0aGlzW25hbWVdIGFzPyBKc29uUHJpbWl0aXZlKT8udGFrZUlmIHsgaXQuaXNTdHJpbmcgfT8uY29udGVudE9yTnVsbAoKaW50ZXJuYWwgZnVuIEpzb25PYmplY3QuaW50KG5hbWU6IFN0cmluZykgPSAodGhpc1tuYW1lXSBhcz8gSnNvblByaW1pdGl2ZSk/LmludE9yTnVsbAoKaW50ZXJuYWwgZnVuIEpzb25PYmplY3QuZmxhZyhuYW1lOiBTdHJpbmcpID0gKHRoaXNbbmFtZV0gYXM/IEpzb25QcmltaXRpdmUpPy5jb250ZW50T3JOdWxsID09ICJ0cnVlIgo=
+package dev.huecoder.md3agent.llm.wire
+
+import dev.huecoder.md3agent.data.settings.ApiFormat
+import dev.huecoder.md3agent.llm.ChatTurn
+import dev.huecoder.md3agent.llm.CompletionEvent
+import dev.huecoder.md3agent.llm.CompletionOptions
+import dev.huecoder.md3agent.llm.ProviderEndpoint
+import dev.huecoder.md3agent.llm.ProviderException
+import dev.huecoder.md3agent.llm.ToolSpec
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.contentOrNull
+import kotlinx.serialization.json.intOrNull
+import okhttp3.MediaType.Companion.toMediaType
+import okhttp3.Request
+
+data class ChatRequest(
+    val model: String,
+    val turns: List<ChatTurn>,
+    val tools: List<ToolSpec>,
+    val options: CompletionOptions,
+)
+
+interface ChatWire {
+    fun request(endpoint: ProviderEndpoint, chat: ChatRequest): Request
+
+    fun newStream(): ChatStream
+
+    companion object {
+        fun of(format: ApiFormat): ChatWire = when (format) {
+            ApiFormat.OPENAI -> OpenAiChatWire
+            ApiFormat.OPENAI_RESPONSES -> OpenAiResponsesWire
+            ApiFormat.ANTHROPIC -> AnthropicChatWire
+            ApiFormat.GEMINI -> GeminiChatWire
+            ApiFormat.ELEVENLABS -> throw ProviderException.InvalidConfiguration("ElevenLabs has no chat API")
+            ApiFormat.DEEPSEEK -> throw ProviderException.InvalidConfiguration("DeepSeek only provides speech here; add its chat API as an OpenAI compatible provider")
+        }
+    }
+}
+
+fun interface ChatStream {
+    fun events(chunk: JsonObject): List<CompletionEvent>
+}
+
+data class InlineData(val mimeType: String, val base64: String) {
+    companion object {
+        private const val PREFIX = "data:"
+        private const val BASE64_MARKER = ";base64,"
+
+        fun parse(url: String): InlineData? {
+            if (!url.startsWith(PREFIX)) return null
+            val marker = url.indexOf(BASE64_MARKER).takeIf { it > 0 } ?: return null
+            return InlineData(url.substring(PREFIX.length, marker), url.substring(marker + BASE64_MARKER.length))
+        }
+
+        fun url(mimeType: String, base64: String) = "$PREFIX$mimeType$BASE64_MARKER$base64"
+    }
+}
+
+internal val wireJson = Json { ignoreUnknownKeys = true }
+
+internal val JSON_MEDIA_TYPE = "application/json".toMediaType()
+
+internal fun argumentsObject(arguments: String): JsonObject =
+    runCatching { wireJson.parseToJsonElement(arguments) as? JsonObject }.getOrNull() ?: JsonObject(emptyMap())
+
+internal fun JsonObject.obj(name: String) = this[name] as? JsonObject
+
+internal fun JsonObject.text(name: String) = (this[name] as? JsonPrimitive)?.takeIf { it.isString }?.contentOrNull
+
+internal fun JsonObject.int(name: String) = (this[name] as? JsonPrimitive)?.intOrNull
+
+internal fun JsonObject.flag(name: String) = (this[name] as? JsonPrimitive)?.contentOrNull == "true"

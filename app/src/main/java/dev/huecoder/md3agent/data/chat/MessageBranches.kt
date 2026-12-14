@@ -1,1 +1,37 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0CgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZUVudGl0eQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZU5vZGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmRiLk1lc3NhZ2VSb2xlCmltcG9ydCBqYXZhLnV0aWwuVVVJRAoKZGF0YSBjbGFzcyBNZXNzYWdlVmVyc2lvbnModmFsIHBvc2l0aW9uOiBJbnQsIHZhbCBjb3VudDogSW50LCB2YWwgcHJldmlvdXNJZDogU3RyaW5nPywgdmFsIG5leHRJZDogU3RyaW5nPykKCm9iamVjdCBNZXNzYWdlQnJhbmNoZXMgewogICAgZnVuIHZlcnNpb25zKHVzZXJOb2RlczogTGlzdDxNZXNzYWdlTm9kZT4pOiBNYXA8U3RyaW5nLCBNZXNzYWdlVmVyc2lvbnM+ID0KICAgICAgICB1c2VyTm9kZXMuZ3JvdXBCeSB7IGl0LnBhcmVudElkIH0udmFsdWVzLmZpbHRlciB7IGl0LnNpemUgPiAxIH0uZmxhdE1hcCB7IHNpYmxpbmdzIC0+CiAgICAgICAgICAgIHZhbCBvcmRlcmVkID0gc2libGluZ3Muc29ydGVkQnkgeyBpdC5jcmVhdGVkQXQgfQogICAgICAgICAgICBvcmRlcmVkLm1hcEluZGV4ZWQgeyBpbmRleCwgbm9kZSAtPgogICAgICAgICAgICAgICAgbm9kZS5pZCB0byBNZXNzYWdlVmVyc2lvbnMoaW5kZXggKyAxLCBvcmRlcmVkLnNpemUsIG9yZGVyZWQuZ2V0T3JOdWxsKGluZGV4IC0gMSk/LmlkLCBvcmRlcmVkLmdldE9yTnVsbChpbmRleCArIDEpPy5pZCkKICAgICAgICAgICAgfQogICAgICAgIH0udG9NYXAoKQoKICAgIGZ1biBuZXdlc3RMZWFmKG5vZGVzOiBMaXN0PE1lc3NhZ2VOb2RlPiwgZnJvbTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgY2hpbGRyZW4gPSBub2Rlcy5ncm91cEJ5IHsgaXQucGFyZW50SWQgfQogICAgICAgIHZhciBjdXJyZW50ID0gZnJvbQogICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgIGN1cnJlbnQgPSBjaGlsZHJlbltjdXJyZW50XT8ubWF4QnlPck51bGwgeyBpdC5jcmVhdGVkQXQgfT8uaWQgPzogcmV0dXJuIGN1cnJlbnQKICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwVG9SZXBseShwYXRoOiBMaXN0PE1lc3NhZ2VFbnRpdHk+LCByZXBseUlkOiBTdHJpbmcpOiBMaXN0PE1lc3NhZ2VFbnRpdHk+PyB7CiAgICAgICAgdmFsIHN0YXJ0ID0gcGF0aC5pbmRleE9mRmlyc3QgeyBpdC5pZCA9PSByZXBseUlkIH0udGFrZUlmIHsgaXQgPj0gMCB9ID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIG5leHRVc2VyID0gcGF0aC5kcm9wKHN0YXJ0ICsgMSkuaW5kZXhPZkZpcnN0IHsgaXQucm9sZSA9PSBNZXNzYWdlUm9sZS5VU0VSIH0KICAgICAgICByZXR1cm4gcGF0aC50YWtlKGlmIChuZXh0VXNlciA8IDApIHBhdGguc2l6ZSBlbHNlIHN0YXJ0ICsgMSArIG5leHRVc2VyKQogICAgfQoKICAgIGZ1biBjb3B5VG8oY2hhdElkOiBTdHJpbmcsIG1lc3NhZ2VzOiBMaXN0PE1lc3NhZ2VFbnRpdHk+LCBuZXdJZDogKCkgLT4gU3RyaW5nID0geyBVVUlELnJhbmRvbVVVSUQoKS50b1N0cmluZygpIH0pOiBMaXN0PE1lc3NhZ2VFbnRpdHk+IHsKICAgICAgICB2YWwgaWRzID0gbWVzc2FnZXMuYXNzb2NpYXRlIHsgaXQuaWQgdG8gbmV3SWQoKSB9CiAgICAgICAgcmV0dXJuIG1lc3NhZ2VzLm1hcCB7IGl0LmNvcHkoaWQgPSBpZHMuZ2V0VmFsdWUoaXQuaWQpLCBjaGF0SWQgPSBjaGF0SWQsIHBhcmVudElkID0gaXQucGFyZW50SWQ/LmxldChpZHM6OmdldCkpIH0KICAgIH0KfQo=
+package dev.huecoder.md3agent.data.chat
+
+import dev.huecoder.md3agent.data.db.MessageEntity
+import dev.huecoder.md3agent.data.db.MessageNode
+import dev.huecoder.md3agent.data.db.MessageRole
+import java.util.UUID
+
+data class MessageVersions(val position: Int, val count: Int, val previousId: String?, val nextId: String?)
+
+object MessageBranches {
+    fun versions(userNodes: List<MessageNode>): Map<String, MessageVersions> =
+        userNodes.groupBy { it.parentId }.values.filter { it.size > 1 }.flatMap { siblings ->
+            val ordered = siblings.sortedBy { it.createdAt }
+            ordered.mapIndexed { index, node ->
+                node.id to MessageVersions(index + 1, ordered.size, ordered.getOrNull(index - 1)?.id, ordered.getOrNull(index + 1)?.id)
+            }
+        }.toMap()
+
+    fun newestLeaf(nodes: List<MessageNode>, from: String): String {
+        val children = nodes.groupBy { it.parentId }
+        var current = from
+        while (true) {
+            current = children[current]?.maxByOrNull { it.createdAt }?.id ?: return current
+        }
+    }
+
+    fun upToReply(path: List<MessageEntity>, replyId: String): List<MessageEntity>? {
+        val start = path.indexOfFirst { it.id == replyId }.takeIf { it >= 0 } ?: return null
+        val nextUser = path.drop(start + 1).indexOfFirst { it.role == MessageRole.USER }
+        return path.take(if (nextUser < 0) path.size else start + 1 + nextUser)
+    }
+
+    fun copyTo(chatId: String, messages: List<MessageEntity>, newId: () -> String = { UUID.randomUUID().toString() }): List<MessageEntity> {
+        val ids = messages.associate { it.id to newId() }
+        return messages.map { it.copy(id = ids.getValue(it.id), chatId = chatId, parentId = it.parentId?.let(ids::get)) }
+    }
+}

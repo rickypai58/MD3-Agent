@@ -1,1 +1,38 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5BcnJheVJlcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zYXZlYWJsZS5yZW1lbWJlclNhdmVhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdBcnJheVJlc291cmNlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgamF2YS50aW1lLkxvY2FsVGltZQppbXBvcnQga290bGluLnJhbmRvbS5SYW5kb20KCmVudW0gY2xhc3MgRGF5UGFydChAQXJyYXlSZXMgdmFsIGdyZWV0aW5nczogSW50LCBwcml2YXRlIHZhbCBmaXJzdEhvdXI6IEludCkgewogICAgTU9STklORyhSLmFycmF5LmdyZWV0aW5nc19tb3JuaW5nLCBmaXJzdEhvdXIgPSA1KSwKICAgIERBWShSLmFycmF5LmdyZWV0aW5nc19kYXksIGZpcnN0SG91ciA9IDEyKSwKICAgIEVWRU5JTkcoUi5hcnJheS5ncmVldGluZ3NfZXZlbmluZywgZmlyc3RIb3VyID0gMTgpLAogICAgTklHSFQoUi5hcnJheS5ncmVldGluZ3NfbmlnaHQsIGZpcnN0SG91ciA9IDIzKTsKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBmdW4gYXQoaG91cjogSW50KTogRGF5UGFydCA9IGVudHJpZXMubGFzdE9yTnVsbCB7IGhvdXIgPj0gaXQuZmlyc3RIb3VyIH0gPzogTklHSFQKICAgIH0KfQoKb2JqZWN0IEdyZWV0aW5ncyB7CiAgICBmdW4gcGljayh0aW1lZDogTGlzdDxTdHJpbmc+LCBjb21tb246IExpc3Q8U3RyaW5nPiwgc2VlZDogSW50KTogU3RyaW5nIHsKICAgICAgICB2YWwgcG9vbCA9IHRpbWVkICsgY29tbW9uCiAgICAgICAgcmV0dXJuIHBvb2xbTWF0aC5mbG9vck1vZChzZWVkLCBwb29sLnNpemUpXQogICAgfQp9CgpAQ29tcG9zYWJsZQpmdW4gcmVtZW1iZXJHcmVldGluZygpOiBTdHJpbmcgewogICAgdmFsIGhvdXIgPSByZW1lbWJlclNhdmVhYmxlIHsgTG9jYWxUaW1lLm5vdygpLmhvdXIgfQogICAgdmFsIHNlZWQgPSByZW1lbWJlclNhdmVhYmxlIHsgUmFuZG9tLm5leHRJbnQoKSB9CiAgICByZXR1cm4gR3JlZXRpbmdzLnBpY2soCiAgICAgICAgdGltZWQgPSBzdHJpbmdBcnJheVJlc291cmNlKERheVBhcnQuYXQoaG91cikuZ3JlZXRpbmdzKS5hc0xpc3QoKSwKICAgICAgICBjb21tb24gPSBzdHJpbmdBcnJheVJlc291cmNlKFIuYXJyYXkuZ3JlZXRpbmdzX2FueSkuYXNMaXN0KCksCiAgICAgICAgc2VlZCA9IHNlZWQsCiAgICApCn0K
+package dev.huecoder.md3agent.feature.chat
+
+import androidx.annotation.ArrayRes
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.res.stringArrayResource
+import dev.huecoder.md3agent.R
+import java.time.LocalTime
+import kotlin.random.Random
+
+enum class DayPart(@ArrayRes val greetings: Int, private val firstHour: Int) {
+    MORNING(R.array.greetings_morning, firstHour = 5),
+    DAY(R.array.greetings_day, firstHour = 12),
+    EVENING(R.array.greetings_evening, firstHour = 18),
+    NIGHT(R.array.greetings_night, firstHour = 23);
+
+    companion object {
+        fun at(hour: Int): DayPart = entries.lastOrNull { hour >= it.firstHour } ?: NIGHT
+    }
+}
+
+object Greetings {
+    fun pick(timed: List<String>, common: List<String>, seed: Int): String {
+        val pool = timed + common
+        return pool[Math.floorMod(seed, pool.size)]
+    }
+}
+
+@Composable
+fun rememberGreeting(): String {
+    val hour = rememberSaveable { LocalTime.now().hour }
+    val seed = rememberSaveable { Random.nextInt() }
+    return Greetings.pick(
+        timed = stringArrayResource(DayPart.at(hour).greetings).asList(),
+        common = stringArrayResource(R.array.greetings_any).asList(),
+        seed = seed,
+    )
+}

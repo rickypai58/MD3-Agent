@@ -1,1 +1,73 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMud2ViCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuVG9vbFNldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlRvb2xTcGVjCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuVG9vbAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2xBcmd1bWVudEV4Y2VwdGlvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2xPdXRjb21lCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuaW50ZWdlclByb3BlcnR5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMub2JqZWN0U2NoZW1hCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMub3B0aW9uYWxJbnQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5yZXF1aXJlU3RyaW5nCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuc3RyaW5nUHJvcGVydHkKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb24KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25PYmplY3QKaW1wb3J0IG9raHR0cDMuSHR0cFVybC5Db21wYW5pb24udG9IdHRwVXJsT3JOdWxsCgpjbGFzcyBXZWJTZWFyY2hUb29sKHByaXZhdGUgdmFsIHNlYXJjaGVyOiBXZWJTZWFyY2hlcikgOiBUb29sIHsKICAgIHByaXZhdGUgdmFsIGpzb24gPSBKc29uCgogICAgb3ZlcnJpZGUgdmFsIHNwZWMgPSBUb29sU3BlYygKICAgICAgICBuYW1lID0gTkFNRSwKICAgICAgICBkZXNjcmlwdGlvbiA9ICJTZWFyY2hlcyB0aGUgd2ViLiBSZXR1cm5zIHRpdGxlcywgbGlua3MgYW5kIHNuaXBwZXRzLiAiICsKICAgICAgICAgICAgIkZvciBkZXRhaWxzLCBvcGVuIHRoZSByZWxldmFudCBsaW5rIHdpdGggJHtSZWFkV2VicGFnZVRvb2wuTkFNRX0uIENpdGUgc291cmNlcyBpbiB5b3VyIGFuc3dlci4iLAogICAgICAgIHBhcmFtZXRlcnMgPSBvYmplY3RTY2hlbWEocmVxdWlyZWQgPSBsaXN0T2YoInF1ZXJ5IikpIHsKICAgICAgICAgICAgc3RyaW5nUHJvcGVydHkoInF1ZXJ5IiwgIlNlYXJjaCBxdWVyeSBpbiB0aGUgdXNlcidzIGxhbmd1YWdlOiBqdXN0IHRoZSBjb3JlIHRlcm1zLCBubyBmaWxsZXIgd29yZHMiKQogICAgICAgICAgICBpbnRlZ2VyUHJvcGVydHkoImNvdW50IiwgIkhvdyBtYW55IHJlc3VsdHMgdG8gcmV0dXJuIiwgbWluaW11bSA9IDEsIG1heGltdW0gPSBNQVhfUkVTVUxUUykKICAgICAgICB9LAogICAgKQoKICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIGV4ZWN1dGUoYXJndW1lbnRzOiBKc29uT2JqZWN0LCBzZXR0aW5nczogVG9vbFNldHRpbmdzKTogVG9vbE91dGNvbWUgewogICAgICAgIHZhbCBxdWVyeSA9IGFyZ3VtZW50cy5yZXF1aXJlU3RyaW5nKCJxdWVyeSIpCiAgICAgICAgdmFsIGNvdW50ID0gKGFyZ3VtZW50cy5vcHRpb25hbEludCgiY291bnQiKSA/OiBERUZBVUxUX1JFU1VMVFMpLmNvZXJjZUluKDEsIE1BWF9SRVNVTFRTKQogICAgICAgIHZhbCBoaXRzID0gc2VhcmNoZXIuc2VhcmNoKHF1ZXJ5LCBjb3VudCwgc2V0dGluZ3Muc2VhcmNoKQogICAgICAgIGlmIChoaXRzLmlzRW1wdHkoKSkgcmV0dXJuIFRvb2xPdXRjb21lLmVycm9yKCJOb3RoaW5nIGZvdW5kIGZvciBcIiRxdWVyeVwiIikKICAgICAgICByZXR1cm4gVG9vbE91dGNvbWUoanNvbi5lbmNvZGVUb1N0cmluZyhTZWFyY2hSZXN1bHRzLnNlcmlhbGl6ZXIoKSwgU2VhcmNoUmVzdWx0cyhxdWVyeSwgaGl0cykpKQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBOQU1FID0gIndlYl9zZWFyY2giCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgREVGQVVMVF9SRVNVTFRTID0gNQogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9SRVNVTFRTID0gMTAKICAgIH0KfQoKY2xhc3MgUmVhZFdlYnBhZ2VUb29sKHByaXZhdGUgdmFsIGZldGNoZXI6IFBhZ2VGZXRjaGVyKSA6IFRvb2wgewogICAgb3ZlcnJpZGUgdmFsIHNwZWMgPSBUb29sU3BlYygKICAgICAgICBuYW1lID0gTkFNRSwKICAgICAgICBkZXNjcmlwdGlvbiA9ICJPcGVucyBhIHdlYiBwYWdlIGJ5IFVSTCBhbmQgcmV0dXJucyBpdHMgcmVhZGFibGUgdGV4dCwgdXN1YWxseSBhcyBtYXJrZG93bi4gIiArCiAgICAgICAgICAgICJMb25nIHBhZ2VzIGNvbWUgaW4gcGFydHM6IHdoZW4gdGhlIHJlc3VsdCBzYXlzIGl0IGlzIHRydW5jYXRlZCwgY2FsbCBhZ2FpbiB3aXRoIHRoZSBnaXZlbiBvZmZzZXQgdG8gcmVhZCBvbi4iLAogICAgICAgIHBhcmFtZXRlcnMgPSBvYmplY3RTY2hlbWEocmVxdWlyZWQgPSBsaXN0T2YoInVybCIpKSB7CiAgICAgICAgICAgIHN0cmluZ1Byb3BlcnR5KCJ1cmwiLCAiRnVsbCBodHRwKHMpIGFkZHJlc3Mgb2YgdGhlIHBhZ2UiKQogICAgICAgICAgICBpbnRlZ2VyUHJvcGVydHkoIm9mZnNldCIsICJDaGFyYWN0ZXIgb2Zmc2V0IHRvIGNvbnRpbnVlIHJlYWRpbmcgZnJvbSwgZGVmYXVsdCAwIiwgbWluaW11bSA9IDAsIG1heGltdW0gPSBJbnQuTUFYX1ZBTFVFKQogICAgICAgIH0sCiAgICApCgogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gZXhlY3V0ZShhcmd1bWVudHM6IEpzb25PYmplY3QsIHNldHRpbmdzOiBUb29sU2V0dGluZ3MpOiBUb29sT3V0Y29tZSB7CiAgICAgICAgdmFsIHJhdyA9IGFyZ3VtZW50cy5yZXF1aXJlU3RyaW5nKCJ1cmwiKQogICAgICAgIHZhbCB1cmwgPSByYXcudG9IdHRwVXJsT3JOdWxsKCkgPzogdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJOb3QgYW4gaHR0cChzKSBhZGRyZXNzOiBcIiRyYXdcIiIpCiAgICAgICAgdmFsIG9mZnNldCA9IChhcmd1bWVudHMub3B0aW9uYWxJbnQoIm9mZnNldCIpID86IDApLmNvZXJjZUF0TGVhc3QoMCkKICAgICAgICB2YWwgcGFnZSA9IGZldGNoZXIuZmV0Y2godXJsLCBzZXR0aW5ncy5mZXRjaCkKICAgICAgICBpZiAocGFnZS50ZXh0LmlzQmxhbmsoKSkgcmV0dXJuIFRvb2xPdXRjb21lLmVycm9yKCJUaGUgcGFnZSBoYXMgbm8gdGV4dCAoaXQgbWF5IGJlIHJlbmRlcmVkIGJ5IHNjcmlwdHMpIikKICAgICAgICBpZiAob2Zmc2V0ID49IHBhZ2UudGV4dC5sZW5ndGgpIHJldHVybiBUb29sT3V0Y29tZS5lcnJvcigiT2Zmc2V0ICRvZmZzZXQgaXMgcGFzdCB0aGUgZW5kIG9mIHRoZSBwYWdlICgke3BhZ2UudGV4dC5sZW5ndGh9IGNoYXJhY3RlcnMpIikKICAgICAgICB2YWwgZW5kID0gbWluT2Yob2Zmc2V0ICsgTUFYX1RFWFRfQ0hBUlMsIHBhZ2UudGV4dC5sZW5ndGgpCiAgICAgICAgdmFsIHRhaWwgPSBpZiAoZW5kIDwgcGFnZS50ZXh0Lmxlbmd0aCkgIlxuXG7igKZbdHJ1bmNhdGVkIGF0ICR7ZW5kfSBvZiAke3BhZ2UudGV4dC5sZW5ndGh9IGNoYXJhY3RlcnMsIGNvbnRpbnVlIHdpdGggb2Zmc2V0PSRlbmRdIiBlbHNlICIiCiAgICAgICAgdmFsIGhlYWRlciA9IGxpc3RPZk5vdE51bGwocGFnZS50aXRsZT8ubGV0IHsgIiMgJGl0IiB9LCB1cmwudG9TdHJpbmcoKSkKICAgICAgICByZXR1cm4gVG9vbE91dGNvbWUoKGhlYWRlciArIChwYWdlLnRleHQuc3Vic3RyaW5nKG9mZnNldCwgZW5kKSArIHRhaWwpKS5qb2luVG9TdHJpbmcoIlxuXG4iKSkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgTkFNRSA9ICJyZWFkX3dlYnBhZ2UiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX1RFWFRfQ0hBUlMgPSAxNl8wMDAKICAgIH0KfQo=
+package dev.huecoder.md3agent.tools.web
+
+import dev.huecoder.md3agent.data.settings.ToolSettings
+import dev.huecoder.md3agent.llm.ToolSpec
+import dev.huecoder.md3agent.tools.Tool
+import dev.huecoder.md3agent.tools.ToolArgumentException
+import dev.huecoder.md3agent.tools.ToolOutcome
+import dev.huecoder.md3agent.tools.integerProperty
+import dev.huecoder.md3agent.tools.objectSchema
+import dev.huecoder.md3agent.tools.optionalInt
+import dev.huecoder.md3agent.tools.requireString
+import dev.huecoder.md3agent.tools.stringProperty
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonObject
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+
+class WebSearchTool(private val searcher: WebSearcher) : Tool {
+    private val json = Json
+
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Searches the web. Returns titles, links and snippets. " +
+            "For details, open the relevant link with ${ReadWebpageTool.NAME}. Cite sources in your answer.",
+        parameters = objectSchema(required = listOf("query")) {
+            stringProperty("query", "Search query in the user's language: just the core terms, no filler words")
+            integerProperty("count", "How many results to return", minimum = 1, maximum = MAX_RESULTS)
+        },
+    )
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings): ToolOutcome {
+        val query = arguments.requireString("query")
+        val count = (arguments.optionalInt("count") ?: DEFAULT_RESULTS).coerceIn(1, MAX_RESULTS)
+        val hits = searcher.search(query, count, settings.search)
+        if (hits.isEmpty()) return ToolOutcome.error("Nothing found for \"$query\"")
+        return ToolOutcome(json.encodeToString(SearchResults.serializer(), SearchResults(query, hits)))
+    }
+
+    companion object {
+        const val NAME = "web_search"
+        private const val DEFAULT_RESULTS = 5
+        private const val MAX_RESULTS = 10
+    }
+}
+
+class ReadWebpageTool(private val fetcher: PageFetcher) : Tool {
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Opens a web page by URL and returns its readable text, usually as markdown. " +
+            "Long pages come in parts: when the result says it is truncated, call again with the given offset to read on.",
+        parameters = objectSchema(required = listOf("url")) {
+            stringProperty("url", "Full http(s) address of the page")
+            integerProperty("offset", "Character offset to continue reading from, default 0", minimum = 0, maximum = Int.MAX_VALUE)
+        },
+    )
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings): ToolOutcome {
+        val raw = arguments.requireString("url")
+        val url = raw.toHttpUrlOrNull() ?: throw ToolArgumentException("Not an http(s) address: \"$raw\"")
+        val offset = (arguments.optionalInt("offset") ?: 0).coerceAtLeast(0)
+        val page = fetcher.fetch(url, settings.fetch)
+        if (page.text.isBlank()) return ToolOutcome.error("The page has no text (it may be rendered by scripts)")
+        if (offset >= page.text.length) return ToolOutcome.error("Offset $offset is past the end of the page (${page.text.length} characters)")
+        val end = minOf(offset + MAX_TEXT_CHARS, page.text.length)
+        val tail = if (end < page.text.length) "\n\n…[truncated at ${end} of ${page.text.length} characters, continue with offset=$end]" else ""
+        val header = listOfNotNull(page.title?.let { "# $it" }, url.toString())
+        return ToolOutcome((header + (page.text.substring(offset, end) + tail)).joinToString("\n\n"))
+    }
+
+    companion object {
+        const val NAME = "read_webpage"
+        private const val MAX_TEXT_CHARS = 16_000
+    }
+}

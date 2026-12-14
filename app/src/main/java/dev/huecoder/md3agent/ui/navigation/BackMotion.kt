@@ -1,1 +1,192 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkubmF2aWdhdGlvbgoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuQ3ViaWNCZXppZXJFYXNpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuTGluZWFyRWFzaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLmFuaW1hdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUudHdlZW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5TdGFibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5JbnRTaXplCmltcG9ydCBhbmRyb2lkeC5uYXZpZ2F0aW9uLk5hdkJhY2tTdGFja0VudHJ5CmltcG9ydCBhbmRyb2lkeC5uYXZpZ2F0aW9uLmNvbXBvc2UuTmF2QmFja1N0YWNrRW50cnlJbmZvCmltcG9ydCBhbmRyb2lkeC5uYXZpZ2F0aW9uZXZlbnQuTmF2aWdhdGlvbkV2ZW50CmltcG9ydCBhbmRyb2lkeC5uYXZpZ2F0aW9uZXZlbnQuTmF2aWdhdGlvbkV2ZW50RGlzcGF0Y2hlcgppbXBvcnQgYW5kcm9pZHgubmF2aWdhdGlvbmV2ZW50Lk5hdmlnYXRpb25FdmVudEhpc3RvcnkKaW1wb3J0IGFuZHJvaWR4Lm5hdmlnYXRpb25ldmVudC5OYXZpZ2F0aW9uRXZlbnRUcmFuc2l0aW9uU3RhdGUKaW1wb3J0IGtvdGxpbi5tYXRoLm1heAppbXBvcnQga290bGluLm1hdGgucm91bmRUb0ludAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuSm9iCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuY29yb3V0aW5lU2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LlN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuY29tYmluZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAoKaW50ZXJuYWwgZW51bSBjbGFzcyBCYWNrUm9sZSB7IE5PTkUsIENMT1NJTkcsIEVOVEVSSU5HLCBHT05FIH0KCnByaXZhdGUgZW51bSBjbGFzcyBCYWNrUGhhc2UgeyBJRExFLCBEUkFHR0lORywgQ09NTUlUVElORywgQ0FOQ0VMTElORyB9Cgpwcml2YXRlIGNsYXNzIEJhY2tTaWduYWwodmFsIGdlc3R1cmU6IE5hdmlnYXRpb25FdmVudD8sIHZhbCBoYW5kbGVkQnlOYXZIb3N0OiBCb29sZWFuLCB2YWwgc3RhY2s6IExpc3Q8TmF2QmFja1N0YWNrRW50cnk+KQoKQFN0YWJsZQppbnRlcm5hbCBjbGFzcyBCYWNrTW90aW9uKAogICAgcHJpdmF0ZSB2YWwgcHhQZXJEcDogKCkgLT4gRmxvYXQsCiAgICBwcml2YXRlIHZhbCBkaXNwbGF5Q29ybmVyUmFkaXVzOiAoKSAtPiBGbG9hdCwKICAgIHByaXZhdGUgdmFsIGVhc2luZ3M6IEJhY2tFYXNpbmdzLAopIHsKICAgIHZhciBzaXplIGJ5IG11dGFibGVTdGF0ZU9mKEludFNpemUuWmVybykKICAgIHZhciBmcmFtZSBieSBtdXRhYmxlU3RhdGVPZihCYWNrRnJhbWUuUmVzdCkKICAgICAgICBwcml2YXRlIHNldAogICAgcHJpdmF0ZSB2YXIgY2xvc2luZ0lkIGJ5IG11dGFibGVTdGF0ZU9mPFN0cmluZz8+KG51bGwpCiAgICBwcml2YXRlIHZhciBlbnRlcmluZ0lkIGJ5IG11dGFibGVTdGF0ZU9mPFN0cmluZz8+KG51bGwpCiAgICBwcml2YXRlIHZhciByZXRpcmVkSWRzIGJ5IG11dGFibGVTdGF0ZU9mKGVtcHR5TGlzdDxTdHJpbmc+KCkpCiAgICBwcml2YXRlIHZhciBwaGFzZSA9IEJhY2tQaGFzZS5JRExFCiAgICBwcml2YXRlIHZhciBnZW9tZXRyeTogQmFja0dlb21ldHJ5PyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGFuaW1hdGlvbjogSm9iPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGVudHJpZXNBdFN0YXJ0ID0gMAogICAgcHJpdmF0ZSB2YXIgcHJvZ3Jlc3MgPSAwZgogICAgcHJpdmF0ZSB2YXIgdG91Y2hZID0gMGYKCiAgICBmdW4gcm9sZU9mKGlkOiBTdHJpbmcpOiBCYWNrUm9sZSA9IHdoZW4gewogICAgICAgIGlkID09IGNsb3NpbmdJZCAtPiBCYWNrUm9sZS5DTE9TSU5HCiAgICAgICAgaWQgaW4gcmV0aXJlZElkcyAtPiBCYWNrUm9sZS5HT05FCiAgICAgICAgaWQgPT0gZW50ZXJpbmdJZCAtPiBCYWNrUm9sZS5FTlRFUklORwogICAgICAgIGVsc2UgLT4gQmFja1JvbGUuTk9ORQogICAgfQoKICAgIHN1c3BlbmQgZnVuIHRyYWNrKGRpc3BhdGNoZXI6IE5hdmlnYXRpb25FdmVudERpc3BhdGNoZXIsIGJhY2tTdGFjazogU3RhdGVGbG93PExpc3Q8TmF2QmFja1N0YWNrRW50cnk+PikgPSBjb3JvdXRpbmVTY29wZSB7CiAgICAgICAgdmFsIHNjb3BlID0gdGhpcwogICAgICAgIHZhciBrbm93biA9IGJhY2tTdGFjay52YWx1ZQogICAgICAgIGNvbWJpbmUoZGlzcGF0Y2hlci50cmFuc2l0aW9uU3RhdGUsIGRpc3BhdGNoZXIuaGlzdG9yeSwgYmFja1N0YWNrKSB7IHRyYW5zaXRpb24sIGhpc3RvcnksIHN0YWNrIC0+CiAgICAgICAgICAgIEJhY2tTaWduYWwodHJhbnNpdGlvbi5iYWNrRXZlbnQoKSwgaGlzdG9yeS5pc0hhbmRsZWRCeU5hdkhvc3QoKSwgc3RhY2spCiAgICAgICAgfS5jb2xsZWN0IHsgc2lnbmFsIC0+CiAgICAgICAgICAgIHJlYWN0KHNjb3BlLCBzaWduYWwsIGtub3duKQogICAgICAgICAgICBrbm93biA9IHNpZ25hbC5zdGFjawogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWFjdChzY29wZTogQ29yb3V0aW5lU2NvcGUsIHNpZ25hbDogQmFja1NpZ25hbCwga25vd246IExpc3Q8TmF2QmFja1N0YWNrRW50cnk+KSB7CiAgICAgICAgdmFsIHN0YWNrID0gc2lnbmFsLnN0YWNrCiAgICAgICAgdmFsIGRyYWcgPSBzaWduYWwuZ2VzdHVyZT8udGFrZUlmIHsgc2lnbmFsLmhhbmRsZWRCeU5hdkhvc3QgJiYgc3RhY2suc2l6ZSA+PSBNSU5fRU5UUklFUyB9CiAgICAgICAgd2hlbiB7CiAgICAgICAgICAgIGRyYWcgIT0gbnVsbCAtPiBkcmFnKGRyYWcsIHN0YWNrKQogICAgICAgICAgICBwaGFzZSA9PSBCYWNrUGhhc2UuRFJBR0dJTkcgLT4gcmVsZWFzZShzY29wZSwgc3RhY2spCiAgICAgICAgICAgIGVsc2UgLT4gZm9sbG93U3RhY2soc2NvcGUsIGtub3duLCBzdGFjaykKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZHJhZyhldmVudDogTmF2aWdhdGlvbkV2ZW50LCBzdGFjazogTGlzdDxOYXZCYWNrU3RhY2tFbnRyeT4pIHsKICAgICAgICBpZiAocGhhc2UgIT0gQmFja1BoYXNlLkRSQUdHSU5HICYmICFiZWdpbihldmVudCwgc3RhY2spKSByZXR1cm4KICAgICAgICBwcm9ncmVzcyA9IGV2ZW50LnByb2dyZXNzCiAgICAgICAgdG91Y2hZID0gZXZlbnQudG91Y2hZCiAgICAgICAgZnJhbWUgPSBjaGVja05vdE51bGwoZ2VvbWV0cnkpLmdlc3R1cmUocHJvZ3Jlc3MsIHRvdWNoWSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBiZWdpbihldmVudDogTmF2aWdhdGlvbkV2ZW50LCBzdGFjazogTGlzdDxOYXZCYWNrU3RhY2tFbnRyeT4pOiBCb29sZWFuIHsKICAgICAgICBmaW5pc2hSdW5uaW5nKCkKICAgICAgICBpZiAoc2l6ZSA9PSBJbnRTaXplLlplcm8pIHJldHVybiBmYWxzZQogICAgICAgIGdlb21ldHJ5ID0gb3BlbihzdGFjay5sYXN0KCkuaWQsIHN0YWNrW3N0YWNrLmxhc3RJbmRleCAtIDFdLmlkLCBldmVudC50b3VjaFksIGV2ZW50LnN0YXJ0c09uTGVmdCgpKQogICAgICAgIGVudHJpZXNBdFN0YXJ0ID0gc3RhY2suc2l6ZQogICAgICAgIHBoYXNlID0gQmFja1BoYXNlLkRSQUdHSU5HCiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWxlYXNlKHNjb3BlOiBDb3JvdXRpbmVTY29wZSwgc3RhY2s6IExpc3Q8TmF2QmFja1N0YWNrRW50cnk+KSB7CiAgICAgICAgdmFsIGN1cnJlbnQgPSBnZW9tZXRyeSA/OiByZXR1cm4gcmVzZXQoKQogICAgICAgIGlmIChzdGFjay5zaXplIDwgZW50cmllc0F0U3RhcnQpIGNvbW1pdChzY29wZSwgY3VycmVudCwgZnJhbWUpIGVsc2UgY2FuY2VsKHNjb3BlLCBjdXJyZW50KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGZvbGxvd1N0YWNrKHNjb3BlOiBDb3JvdXRpbmVTY29wZSwga25vd246IExpc3Q8TmF2QmFja1N0YWNrRW50cnk+LCBzdGFjazogTGlzdDxOYXZCYWNrU3RhY2tFbnRyeT4pIHsKICAgICAgICB2YWwgbGVhdmluZyA9IGtub3duLmxhc3RPck51bGwoKSA/OiByZXR1cm4KICAgICAgICB2YWwgcmV2ZWFsZWQgPSBzdGFjay5sYXN0T3JOdWxsKCkgPzogcmV0dXJuCiAgICAgICAgd2hlbiB7CiAgICAgICAgICAgIGxlYXZpbmcgPT0gcmV2ZWFsZWQgLT4gVW5pdAogICAgICAgICAgICByZXZlYWxlZCAhaW4ga25vd24gLT4gZmluaXNoUnVubmluZygpCiAgICAgICAgICAgIGxlYXZpbmcgIWluIHN0YWNrIC0+IHBvcChzY29wZSwgbGVhdmluZywgcmV2ZWFsZWQpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBvcChzY29wZTogQ29yb3V0aW5lU2NvcGUsIGNsb3Npbmc6IE5hdkJhY2tTdGFja0VudHJ5LCBlbnRlcmluZzogTmF2QmFja1N0YWNrRW50cnkpIHsKICAgICAgICBmaW5pc2hSdW5uaW5nKCkKICAgICAgICBpZiAoc2l6ZSA9PSBJbnRTaXplLlplcm8pIHJldHVybgogICAgICAgIHZhbCBjZW50ZXJZID0gc2l6ZS5oZWlnaHQgLyAyZgogICAgICAgIHZhbCBvcGVuZWQgPSBvcGVuKGNsb3NpbmcuaWQsIGVudGVyaW5nLmlkLCBjZW50ZXJZLCBwcmVzc2VkVG9SaWdodCA9IHRydWUpCiAgICAgICAgY29tbWl0KHNjb3BlLCBvcGVuZWQsIG9wZW5lZC5nZXN0dXJlKDBmLCBjZW50ZXJZKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBvcGVuKGNsb3Npbmc6IFN0cmluZywgZW50ZXJpbmc6IFN0cmluZywgc3RhcnRUb3VjaFk6IEZsb2F0LCBwcmVzc2VkVG9SaWdodDogQm9vbGVhbik6IEJhY2tHZW9tZXRyeSB7CiAgICAgICAgY2xvc2luZ0lkID0gY2xvc2luZwogICAgICAgIGVudGVyaW5nSWQgPSBlbnRlcmluZwogICAgICAgIHJldHVybiBCYWNrR2VvbWV0cnkoc2l6ZS53aWR0aC50b0Zsb2F0KCksIHNpemUuaGVpZ2h0LnRvRmxvYXQoKSwgc3RhcnRUb3VjaFksIHByZXNzZWRUb1JpZ2h0LCBkaXNwbGF5Q29ybmVyUmFkaXVzKCksIHB4UGVyRHAoKSwgZWFzaW5ncykKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjb21taXQoc2NvcGU6IENvcm91dGluZVNjb3BlLCBnZW9tZXRyeTogQmFja0dlb21ldHJ5LCBmcm9tOiBCYWNrRnJhbWUpIHsKICAgICAgICBwaGFzZSA9IEJhY2tQaGFzZS5DT01NSVRUSU5HCiAgICAgICAgcmV0aXJlKGNsb3NpbmdJZCkKICAgICAgICBhbmltYXRpb24gPSBzY29wZS5sYXVuY2ggewogICAgICAgICAgICBhbmltYXRlKDBmLCAxZiwgYW5pbWF0aW9uU3BlYyA9IHR3ZWVuKEJBQ0tfQ09NTUlUX01TLCBlYXNpbmcgPSBMaW5lYXJFYXNpbmcpKSB7IHRpbWUsIF8gLT4gZnJhbWUgPSBnZW9tZXRyeS5jb21taXQoZnJvbSwgdGltZSkgfQogICAgICAgICAgICBmaW5pc2hDb21taXQoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjYW5jZWwoc2NvcGU6IENvcm91dGluZVNjb3BlLCBnZW9tZXRyeTogQmFja0dlb21ldHJ5KSB7CiAgICAgICAgdmFsIGZyb20gPSBwcm9ncmVzcwogICAgICAgIGlmIChmcm9tIDw9IDBmKSByZXR1cm4gcmVzZXQoKQogICAgICAgIHBoYXNlID0gQmFja1BoYXNlLkNBTkNFTExJTkcKICAgICAgICB2YWwgZHVyYXRpb24gPSBtYXgoQ0FOQ0VMX01JTl9NUywgKGZyb20gKiBDQU5DRUxfRlVMTF9NUykucm91bmRUb0ludCgpKQogICAgICAgIGFuaW1hdGlvbiA9IHNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIGFuaW1hdGUoZnJvbSwgMGYsIGFuaW1hdGlvblNwZWMgPSB0d2VlbihkdXJhdGlvbiwgZWFzaW5nID0gQ2FuY2VsRWFzaW5nKSkgeyB2YWx1ZSwgXyAtPgogICAgICAgICAgICAgICAgZnJhbWUgPSBnZW9tZXRyeS5nZXN0dXJlKHZhbHVlLCB0b3VjaFkpLmNvcHkoc2NyaW0gPSB2YWx1ZSAvIGZyb20pCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmVzZXQoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBmaW5pc2hSdW5uaW5nKCkgewogICAgICAgIGFuaW1hdGlvbj8uY2FuY2VsKCkKICAgICAgICBhbmltYXRpb24gPSBudWxsCiAgICAgICAgd2hlbiAocGhhc2UpIHsKICAgICAgICAgICAgQmFja1BoYXNlLkNPTU1JVFRJTkcgLT4gZmluaXNoQ29tbWl0KCkKICAgICAgICAgICAgQmFja1BoYXNlLkNBTkNFTExJTkcgLT4gcmVzZXQoKQogICAgICAgICAgICBCYWNrUGhhc2UuSURMRSwgQmFja1BoYXNlLkRSQUdHSU5HIC0+IFVuaXQKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZmluaXNoQ29tbWl0KCkgewogICAgICAgIHBoYXNlID0gQmFja1BoYXNlLklETEUKICAgICAgICBlbnRlcmluZ0lkID0gbnVsbAogICAgICAgIGdlb21ldHJ5ID0gbnVsbAogICAgICAgIGZyYW1lID0gZnJhbWUuY29weShzY3JpbSA9IDBmLCBjbG9zaW5nQWxwaGEgPSAwZikKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZXNldCgpIHsKICAgICAgICBwaGFzZSA9IEJhY2tQaGFzZS5JRExFCiAgICAgICAgY2xvc2luZ0lkID0gbnVsbAogICAgICAgIGVudGVyaW5nSWQgPSBudWxsCiAgICAgICAgZ2VvbWV0cnkgPSBudWxsCiAgICAgICAgZnJhbWUgPSBCYWNrRnJhbWUuUmVzdAogICAgfQoKICAgIHByaXZhdGUgZnVuIHJldGlyZShpZDogU3RyaW5nPykgewogICAgICAgIGlmIChpZCAhPSBudWxsKSByZXRpcmVkSWRzID0gKHJldGlyZWRJZHMgKyBpZCkudGFrZUxhc3QoTUFYX1JFVElSRUQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gTmF2aWdhdGlvbkV2ZW50LnN0YXJ0c09uTGVmdCgpID0KICAgICAgICBzd2lwZUVkZ2UgPT0gTmF2aWdhdGlvbkV2ZW50LkVER0VfTEVGVCB8fCAoc3dpcGVFZGdlID09IE5hdmlnYXRpb25FdmVudC5FREdFX05PTkUgJiYgdG91Y2hYIDwgc2l6ZS53aWR0aCAvIDJmKQp9Cgpwcml2YXRlIGZ1biBOYXZpZ2F0aW9uRXZlbnRUcmFuc2l0aW9uU3RhdGUuYmFja0V2ZW50KCk6IE5hdmlnYXRpb25FdmVudD8gPQogICAgKHRoaXMgYXM/IE5hdmlnYXRpb25FdmVudFRyYW5zaXRpb25TdGF0ZS5JblByb2dyZXNzKQogICAgICAgID8udGFrZUlmIHsgaXQuZGlyZWN0aW9uID09IE5hdmlnYXRpb25FdmVudFRyYW5zaXRpb25TdGF0ZS5UUkFOU0lUSU9OSU5HX0JBQ0sgfQogICAgICAgID8ubGF0ZXN0RXZlbnQKCnByaXZhdGUgZnVuIE5hdmlnYXRpb25FdmVudEhpc3RvcnkuaXNIYW5kbGVkQnlOYXZIb3N0KCkgPSBtZXJnZWRIaXN0b3J5LmdldE9yTnVsbChjdXJyZW50SW5kZXgpIGlzIE5hdkJhY2tTdGFja0VudHJ5SW5mbwoKaW50ZXJuYWwgY29uc3QgdmFsIEJBQ0tfQ09NTUlUX01TID0gMzc1CnByaXZhdGUgY29uc3QgdmFsIE1JTl9FTlRSSUVTID0gMgpwcml2YXRlIGNvbnN0IHZhbCBNQVhfUkVUSVJFRCA9IDgKcHJpdmF0ZSBjb25zdCB2YWwgQ0FOQ0VMX01JTl9NUyA9IDEyMApwcml2YXRlIGNvbnN0IHZhbCBDQU5DRUxfRlVMTF9NUyA9IDIyMApwcml2YXRlIHZhbCBDYW5jZWxFYXNpbmcgPSBDdWJpY0JlemllckVhc2luZygwLjIzZiwgMWYsIDAuMzJmLCAxZikK
+package dev.huecoder.md3agent.ui.navigation
+
+import androidx.compose.animation.core.CubicBezierEasing
+import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.animate
+import androidx.compose.animation.core.tween
+import androidx.compose.runtime.Stable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.unit.IntSize
+import androidx.navigation.NavBackStackEntry
+import androidx.navigation.compose.NavBackStackEntryInfo
+import androidx.navigationevent.NavigationEvent
+import androidx.navigationevent.NavigationEventDispatcher
+import androidx.navigationevent.NavigationEventHistory
+import androidx.navigationevent.NavigationEventTransitionState
+import kotlin.math.max
+import kotlin.math.roundToInt
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.launch
+
+internal enum class BackRole { NONE, CLOSING, ENTERING, GONE }
+
+private enum class BackPhase { IDLE, DRAGGING, COMMITTING, CANCELLING }
+
+private class BackSignal(val gesture: NavigationEvent?, val handledByNavHost: Boolean, val stack: List<NavBackStackEntry>)
+
+@Stable
+internal class BackMotion(
+    private val pxPerDp: () -> Float,
+    private val displayCornerRadius: () -> Float,
+    private val easings: BackEasings,
+) {
+    var size by mutableStateOf(IntSize.Zero)
+    var frame by mutableStateOf(BackFrame.Rest)
+        private set
+    private var closingId by mutableStateOf<String?>(null)
+    private var enteringId by mutableStateOf<String?>(null)
+    private var retiredIds by mutableStateOf(emptyList<String>())
+    private var phase = BackPhase.IDLE
+    private var geometry: BackGeometry? = null
+    private var animation: Job? = null
+    private var entriesAtStart = 0
+    private var progress = 0f
+    private var touchY = 0f
+
+    fun roleOf(id: String): BackRole = when {
+        id == closingId -> BackRole.CLOSING
+        id in retiredIds -> BackRole.GONE
+        id == enteringId -> BackRole.ENTERING
+        else -> BackRole.NONE
+    }
+
+    suspend fun track(dispatcher: NavigationEventDispatcher, backStack: StateFlow<List<NavBackStackEntry>>) = coroutineScope {
+        val scope = this
+        var known = backStack.value
+        combine(dispatcher.transitionState, dispatcher.history, backStack) { transition, history, stack ->
+            BackSignal(transition.backEvent(), history.isHandledByNavHost(), stack)
+        }.collect { signal ->
+            react(scope, signal, known)
+            known = signal.stack
+        }
+    }
+
+    private fun react(scope: CoroutineScope, signal: BackSignal, known: List<NavBackStackEntry>) {
+        val stack = signal.stack
+        val drag = signal.gesture?.takeIf { signal.handledByNavHost && stack.size >= MIN_ENTRIES }
+        when {
+            drag != null -> drag(drag, stack)
+            phase == BackPhase.DRAGGING -> release(scope, stack)
+            else -> followStack(scope, known, stack)
+        }
+    }
+
+    private fun drag(event: NavigationEvent, stack: List<NavBackStackEntry>) {
+        if (phase != BackPhase.DRAGGING && !begin(event, stack)) return
+        progress = event.progress
+        touchY = event.touchY
+        frame = checkNotNull(geometry).gesture(progress, touchY)
+    }
+
+    private fun begin(event: NavigationEvent, stack: List<NavBackStackEntry>): Boolean {
+        finishRunning()
+        if (size == IntSize.Zero) return false
+        geometry = open(stack.last().id, stack[stack.lastIndex - 1].id, event.touchY, event.startsOnLeft())
+        entriesAtStart = stack.size
+        phase = BackPhase.DRAGGING
+        return true
+    }
+
+    private fun release(scope: CoroutineScope, stack: List<NavBackStackEntry>) {
+        val current = geometry ?: return reset()
+        if (stack.size < entriesAtStart) commit(scope, current, frame) else cancel(scope, current)
+    }
+
+    private fun followStack(scope: CoroutineScope, known: List<NavBackStackEntry>, stack: List<NavBackStackEntry>) {
+        val leaving = known.lastOrNull() ?: return
+        val revealed = stack.lastOrNull() ?: return
+        when {
+            leaving == revealed -> Unit
+            revealed !in known -> finishRunning()
+            leaving !in stack -> pop(scope, leaving, revealed)
+        }
+    }
+
+    private fun pop(scope: CoroutineScope, closing: NavBackStackEntry, entering: NavBackStackEntry) {
+        finishRunning()
+        if (size == IntSize.Zero) return
+        val centerY = size.height / 2f
+        val opened = open(closing.id, entering.id, centerY, pressedToRight = true)
+        commit(scope, opened, opened.gesture(0f, centerY))
+    }
+
+    private fun open(closing: String, entering: String, startTouchY: Float, pressedToRight: Boolean): BackGeometry {
+        closingId = closing
+        enteringId = entering
+        return BackGeometry(size.width.toFloat(), size.height.toFloat(), startTouchY, pressedToRight, displayCornerRadius(), pxPerDp(), easings)
+    }
+
+    private fun commit(scope: CoroutineScope, geometry: BackGeometry, from: BackFrame) {
+        phase = BackPhase.COMMITTING
+        retire(closingId)
+        animation = scope.launch {
+            animate(0f, 1f, animationSpec = tween(BACK_COMMIT_MS, easing = LinearEasing)) { time, _ -> frame = geometry.commit(from, time) }
+            finishCommit()
+        }
+    }
+
+    private fun cancel(scope: CoroutineScope, geometry: BackGeometry) {
+        val from = progress
+        if (from <= 0f) return reset()
+        phase = BackPhase.CANCELLING
+        val duration = max(CANCEL_MIN_MS, (from * CANCEL_FULL_MS).roundToInt())
+        animation = scope.launch {
+            animate(from, 0f, animationSpec = tween(duration, easing = CancelEasing)) { value, _ ->
+                frame = geometry.gesture(value, touchY).copy(scrim = value / from)
+            }
+            reset()
+        }
+    }
+
+    private fun finishRunning() {
+        animation?.cancel()
+        animation = null
+        when (phase) {
+            BackPhase.COMMITTING -> finishCommit()
+            BackPhase.CANCELLING -> reset()
+            BackPhase.IDLE, BackPhase.DRAGGING -> Unit
+        }
+    }
+
+    private fun finishCommit() {
+        phase = BackPhase.IDLE
+        enteringId = null
+        geometry = null
+        frame = frame.copy(scrim = 0f, closingAlpha = 0f)
+    }
+
+    private fun reset() {
+        phase = BackPhase.IDLE
+        closingId = null
+        enteringId = null
+        geometry = null
+        frame = BackFrame.Rest
+    }
+
+    private fun retire(id: String?) {
+        if (id != null) retiredIds = (retiredIds + id).takeLast(MAX_RETIRED)
+    }
+
+    private fun NavigationEvent.startsOnLeft() =
+        swipeEdge == NavigationEvent.EDGE_LEFT || (swipeEdge == NavigationEvent.EDGE_NONE && touchX < size.width / 2f)
+}
+
+private fun NavigationEventTransitionState.backEvent(): NavigationEvent? =
+    (this as? NavigationEventTransitionState.InProgress)
+        ?.takeIf { it.direction == NavigationEventTransitionState.TRANSITIONING_BACK }
+        ?.latestEvent
+
+private fun NavigationEventHistory.isHandledByNavHost() = mergedHistory.getOrNull(currentIndex) is NavBackStackEntryInfo
+
+internal const val BACK_COMMIT_MS = 375
+private const val MIN_ENTRIES = 2
+private const val MAX_RETIRED = 8
+private const val CANCEL_MIN_MS = 120
+private const val CANCEL_FULL_MS = 220
+private val CancelEasing = CubicBezierEasing(0.23f, 1f, 0.32f, 1f)

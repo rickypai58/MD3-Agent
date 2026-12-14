@@ -1,1 +1,12 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nLnNjZW5lCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5nZW9tZXRyeS5PZmZzZXQKaW1wb3J0IGtvdGxpbi5tYXRoLm1pbgoKY2xhc3MgU2NlbmVTdGFnZSh2YWwgd2lkdGg6IEZsb2F0LCB2YWwgaGVpZ2h0OiBGbG9hdCkgewogICAgdmFsIGJhc2U6IEZsb2F0ID0gbWluKHdpZHRoLCBoZWlnaHQgKiBTY2VuZU1vdGlvbi5CQVNFX0hFSUdIVF9TSEFSRSkKICAgIHZhbCB0b3BTaXplOiBGbG9hdCA9IGJhc2UgKiBTY2VuZU1vdGlvbi5UT1BfU0laRQogICAgdmFsIGJvdHRvbVNpemU6IEZsb2F0ID0gYmFzZSAqIFNjZW5lTW90aW9uLkJPVFRPTV9TSVpFCiAgICB2YWwgaG9tZSA9IE9mZnNldCh3aWR0aCAqIFNjZW5lTW90aW9uLlRPUF9IT01FLngsIGhlaWdodCAqIFNjZW5lTW90aW9uLlRPUF9IT01FLnkpCiAgICB2YWwgYm90dG9tQ2VudGVyID0gT2Zmc2V0KHdpZHRoICogU2NlbmVNb3Rpb24uQk9UVE9NX0NFTlRFUi54LCBoZWlnaHQgKiBTY2VuZU1vdGlvbi5CT1RUT01fQ0VOVEVSLnkpCn0K
+package dev.huecoder.md3agent.feature.onboarding.scene
+
+import androidx.compose.ui.geometry.Offset
+import kotlin.math.min
+
+class SceneStage(val width: Float, val height: Float) {
+    val base: Float = min(width, height * SceneMotion.BASE_HEIGHT_SHARE)
+    val topSize: Float = base * SceneMotion.TOP_SIZE
+    val bottomSize: Float = base * SceneMotion.BOTTOM_SIZE
+    val home = Offset(width * SceneMotion.TOP_HOME.x, height * SceneMotion.TOP_HOME.y)
+    val bottomCenter = Offset(width * SceneMotion.BOTTOM_CENTER.x, height * SceneMotion.BOTTOM_CENTER.y)
+}

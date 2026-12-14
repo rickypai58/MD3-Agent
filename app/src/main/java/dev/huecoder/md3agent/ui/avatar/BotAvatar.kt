@@ -1,1 +1,189 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuYXZhdGFyCgppbXBvcnQgYW5kcm9pZC5vcy5TeXN0ZW1DbG9jawppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLkNhbnZhcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmdlc3R1cmVzLmF3YWl0RWFjaEdlc3R1cmUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5nZXN0dXJlcy5hd2FpdEZpcnN0RG93bgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5zaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy50b1BhdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuTGF1bmNoZWRFZmZlY3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlckNvcm91dGluZVNjb3BlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXJVcGRhdGVkU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5nZW9tZXRyeS5PZmZzZXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuaXNTcGVjaWZpZWQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuTWF0cml4CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmRyYXdzY29wZS5EcmF3U2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuZHJhd3Njb3BlLnJvdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5kcmF3c2NvcGUudHJhbnNsYXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmRyYXdzY29wZS53aXRoVHJhbnNmb3JtCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmdyYXBoaWNzTGF5ZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuaW5wdXQucG9pbnRlci5wb2ludGVySW5wdXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkubGF5b3V0Lm9uR2xvYmFsbHlQb3NpdGlvbmVkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmxheW91dC5wb3NpdGlvbkluUm9vdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbERlbnNpdHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5EcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5BZ2VudFByb2ZpbGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkFnZW50U2hhcGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5oYXB0aWNzLnJlbWVtYmVySGFwdGljcwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGluLm1hdGguYXRhbjIKCkBDb21wb3NhYmxlCmZ1biBCb3RBdmF0YXIoCiAgICBpc1dvcmtpbmc6IEJvb2xlYW4sCiAgICByZXN0U2hhcGU6IEFnZW50U2hhcGUsCiAgICBzaXplOiBEcCwKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAogICAgd29ya2luZ1NoYXBlczogTGlzdDxBZ2VudFNoYXBlPiA9IEFnZW50UHJvZmlsZS5ERUZBVUxUX1dPUktJTkdfU0hBUEVTLAogICAgYm9keUNvbG9yOiBDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSwKICAgIGV5ZUNvbG9yOiBDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25QcmltYXJ5LAogICAgcHVuY2hhYmxlOiBCb29sZWFuID0gZmFsc2UsCiAgICB0eXBpbmc6IFR5cGluZ0F0dGVudGlvbj8gPSBudWxsLAogICAgbGlzdGVuaW5nTGV2ZWw6IEZsb2F0PyA9IG51bGwsCiAgICBrbm9ja291dDogS25vY2tvdXRTdGFnZT8gPSBudWxsLAogICAgd2F0Y2hpbmdCZWxvdzogQm9vbGVhbiA9IGZhbHNlLAogICAgbG9va0F0OiBPZmZzZXQgPSBPZmZzZXQuWmVybywKKSB7CiAgICB2YWwgc2hhcGVzID0gcmVtZW1iZXIocmVzdFNoYXBlLCB3b3JraW5nU2hhcGVzKSB7IEJvdFNoYXBlcy5vZihyZXN0U2hhcGUsIHdvcmtpbmdTaGFwZXMpIH0KICAgIHZhbCBtb3Rpb24gPSByZW1lbWJlcihzaGFwZXMpIHsgQm90TW90aW9uKHNoYXBlcywgc3RhcnRXb3JraW5nID0gaXNXb3JraW5nKSB9CiAgICB2YWwgcHVuY2ggPSByZW1lbWJlciB7IEJvdFB1bmNoKCkgfQogICAgdmFsIGZhY2UgPSByZW1lbWJlciB7IEJvdEZhY2UoKSB9CiAgICB2YWwgbGlzdGVuaW5nID0gcmVtZW1iZXIgeyBCb3RMaXN0ZW5pbmcoKSB9CiAgICB2YWwgaGFwdGljcyA9IHJlbWVtYmVySGFwdGljcygpCiAgICB2YWwgc2NvcGUgPSByZW1lbWJlckNvcm91dGluZVNjb3BlKCkKICAgIHZhciBjZW50ZXJJblJvb3QgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihPZmZzZXQuVW5zcGVjaWZpZWQpIH0KICAgIHZhbCBkZW5zaXR5ID0gTG9jYWxEZW5zaXR5LmN1cnJlbnQKICAgIHZhbCByZWFjaCA9IHdpdGgoZGVuc2l0eSkgeyBPZmZzZXQoR0FaRV9SRUFDSF9YLnRvUHgoKSwgR0FaRV9SRUFDSF9ZLnRvUHgoKSkgfQogICAgdmFsIHBpeGVsc1Blck1ldGVyID0gd2l0aChkZW5zaXR5KSB7IFBIWVNJQ1NfTUVURVIudG9QeCgpIH0KICAgIHZhbCBsZXZlbCBieSByZW1lbWJlclVwZGF0ZWRTdGF0ZShsaXN0ZW5pbmdMZXZlbCA/OiAwZikKCiAgICBMYXVuY2hlZEVmZmVjdChtb3Rpb24sIGlzV29ya2luZykgeyBpZiAoaXNXb3JraW5nKSBtb3Rpb24ud29yaygpIGVsc2UgbW90aW9uLnJlc3QoKSB9CiAgICBMYXVuY2hlZEVmZmVjdChtb3Rpb24pIHsgbW90aW9uLmJsaW5rRm9yZXZlcigpIH0KICAgIExhdW5jaGVkRWZmZWN0KGZhY2UsIHB1bmNoLCBrbm9ja291dCwgcHVuY2hhYmxlKSB7CiAgICAgICAgaWYgKCFwdW5jaGFibGUgJiYga25vY2tvdXQgPT0gbnVsbCkgcmV0dXJuQExhdW5jaGVkRWZmZWN0CiAgICAgICAgZmFjZS5mb2xsb3cgewogICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgIGtub2Nrb3V0Py5pc0RhemVkID09IHRydWUgLT4gRXllR2x5cGguQ3Jvc3MKICAgICAgICAgICAgICAgIHB1bmNoLmlzU3F1ZWV6aW5nIC0+IEV5ZUdseXBoLlNxdWludAogICAgICAgICAgICAgICAgZWxzZSAtPiBFeWVHbHlwaC5QbGFpbgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgTGF1bmNoZWRFZmZlY3QobW90aW9uLCB0eXBpbmcpIHsKICAgICAgICB0eXBpbmcgPzogcmV0dXJuQExhdW5jaGVkRWZmZWN0CiAgICAgICAgbW90aW9uLndhdGNoVHlwaW5nKHR5cGluZykgeyBsZXR0ZXIgLT4KICAgICAgICAgICAgdmFsIGNlbnRlciA9IGNlbnRlckluUm9vdC50YWtlSWYgeyBpdC5pc1NwZWNpZmllZCB9ID86IHJldHVybkB3YXRjaFR5cGluZyBudWxsCiAgICAgICAgICAgIE9mZnNldCgoKGxldHRlci54IC0gY2VudGVyLngpIC8gcmVhY2gueCkuY29lcmNlSW4oLTFmLCAxZiksICgobGV0dGVyLnkgLSBjZW50ZXIueSkgLyByZWFjaC55KS5jb2VyY2VJbigtMWYsIDFmKSkKICAgICAgICB9CiAgICB9CiAgICB2YWwgaXNMaXN0ZW5pbmcgPSBsaXN0ZW5pbmdMZXZlbCAhPSBudWxsCiAgICBMYXVuY2hlZEVmZmVjdChtb3Rpb24sIGlzTGlzdGVuaW5nLCB3YXRjaGluZ0JlbG93LCBsb29rQXQpIHsKICAgICAgICBpZiAoaXNMaXN0ZW5pbmcpIHsKICAgICAgICAgICAgbW90aW9uLmxvb2tUbyhMSVNURU5JTkdfR0FaRSwgR2F6ZVNwcmluZ3MuR2xhbmNlKQogICAgICAgICAgICBsaXN0ZW5pbmcubGlzdGVuIHsgbGV2ZWwgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGxpc3RlbmluZy5zdG9wKCkKICAgICAgICAgICAgaWYgKHdhdGNoaW5nQmVsb3cpIG1vdGlvbi53YXRjaEJlbG93KCkgZWxzZSBtb3Rpb24ubG9va1RvKGxvb2tBdCwgR2F6ZVNwcmluZ3MuSG9tZSkKICAgICAgICB9CiAgICB9CgogICAgdmFsIHRvdWNoID0gaWYgKHB1bmNoYWJsZSkgewogICAgICAgIE1vZGlmaWVyLnBvaW50ZXJJbnB1dChwdW5jaCkgewogICAgICAgICAgICBhd2FpdEVhY2hHZXN0dXJlIHsKICAgICAgICAgICAgICAgIHZhbCBkb3duID0gYXdhaXRGaXJzdERvd24oKQogICAgICAgICAgICAgICAgZG93bi5jb25zdW1lKCkKICAgICAgICAgICAgICAgIHZhbCBoYWxmID0gdGhpcy5zaXplLndpZHRoIC8gMmYKICAgICAgICAgICAgICAgIHZhbCBkaXJlY3Rpb24gPSAoZG93bi5wb3NpdGlvbiAtIE9mZnNldChoYWxmLCBoYWxmKSkgLyBoYWxmCiAgICAgICAgICAgICAgICB2YWwgc3RhZ2UgPSBrbm9ja291dAogICAgICAgICAgICAgICAgaWYgKHN0YWdlPy5pc1BsYXlpbmcgPT0gdHJ1ZSkgewogICAgICAgICAgICAgICAgICAgIGlmIChzdGFnZS5pc0RhemVkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHN0YWdlLmhpdChkaXJlY3Rpb24sIHBvd2VyID0gMWYpCiAgICAgICAgICAgICAgICAgICAgICAgIGhhcHRpY3MuaW1wYWN0KDFmKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICByZXR1cm5AYXdhaXRFYWNoR2VzdHVyZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFsIGxhbmRlZCA9IHB1bmNoLmhpdChkaXJlY3Rpb24sIFN5c3RlbUNsb2NrLnVwdGltZU1pbGxpcygpLCBzY29wZSkKICAgICAgICAgICAgICAgIHNjb3BlLmxhdW5jaCB7IG1vdGlvbi5icmFjZSgpIH0KICAgICAgICAgICAgICAgIGlmIChsYW5kZWQuaXNLbm9ja291dCAmJiBzdGFnZSAhPSBudWxsICYmIGNlbnRlckluUm9vdC5pc1NwZWNpZmllZCkgewogICAgICAgICAgICAgICAgICAgIHB1bmNoLnJlc2V0Q29tYm8oKQogICAgICAgICAgICAgICAgICAgIGhhcHRpY3MudGh1ZCgpCiAgICAgICAgICAgICAgICAgICAgc2NvcGUubGF1bmNoIHsgc3RhZ2UucGxheShjZW50ZXJJblJvb3QsIGhhbGYsIGRpcmVjdGlvbiwgbGFuZGVkLnBvd2VyLCBwaXhlbHNQZXJNZXRlciwgb25JbXBhY3QgPSBoYXB0aWNzOjppbXBhY3QpIH0KICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgaGFwdGljcy5pbXBhY3QobGFuZGVkLnBvd2VyKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfSBlbHNlIHsKICAgICAgICBNb2RpZmllcgogICAgfQoKICAgIENhbnZhcygKICAgICAgICBtb2RpZmllcgogICAgICAgICAgICAuc2l6ZShzaXplKQogICAgICAgICAgICAub25HbG9iYWxseVBvc2l0aW9uZWQgeyBjb29yZGluYXRlcyAtPgogICAgICAgICAgICAgICAgdmFsIGJvdW5kcyA9IGNvb3JkaW5hdGVzLnNpemUKICAgICAgICAgICAgICAgIGNlbnRlckluUm9vdCA9IGNvb3JkaW5hdGVzLnBvc2l0aW9uSW5Sb290KCkgKyBPZmZzZXQoYm91bmRzLndpZHRoIC8gMmYsIGJvdW5kcy5oZWlnaHQgLyAyZikKICAgICAgICAgICAgfQogICAgICAgICAgICAuZ3JhcGhpY3NMYXllciB7CiAgICAgICAgICAgICAgICBrbm9ja291dD8ubGV0IHsgc3RhZ2UgLT4KICAgICAgICAgICAgICAgICAgICB0cmFuc2xhdGlvblggPSBzdGFnZS5vZmZzZXQueAogICAgICAgICAgICAgICAgICAgIHRyYW5zbGF0aW9uWSA9IHN0YWdlLm9mZnNldC55CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByb3RhdGlvblogPSBsaXN0ZW5pbmcuaGVhZFRpbHQudmFsdWUgKyAoa25vY2tvdXQ/LnNwaW4gPzogMGYpCiAgICAgICAgICAgICAgICB2YWwgc3dlbGwgPSAxZiArIGxpc3RlbmluZy5zd2VsbC52YWx1ZQogICAgICAgICAgICAgICAgc2NhbGVYID0gc3dlbGwKICAgICAgICAgICAgICAgIHNjYWxlWSA9IHN3ZWxsCiAgICAgICAgICAgIH0KICAgICAgICAgICAgLnRoZW4odG91Y2gpLAogICAgKSB7CiAgICAgICAgdmFsIHNpZGUgPSB0aGlzLnNpemUubWluRGltZW5zaW9uCiAgICAgICAgdmFsIHJlY29pbCA9IHB1bmNoLnJlY29pbC52YWx1ZSAqIHNpZGUKICAgICAgICB0cmFuc2xhdGUocmVjb2lsLngsIHJlY29pbC55KSB7CiAgICAgICAgICAgIHNxdWFzaGVkKHB1bmNoLmF4aXMsIHB1bmNoLnNxdWFzaC52YWx1ZSkgewogICAgICAgICAgICAgICAgcm90YXRlKG1vdGlvbi5yb3RhdGlvbi52YWx1ZSkgeyBkcmF3Qm9keShtb3Rpb24sIHNpZGUsIGJvZHlDb2xvcikgfQogICAgICAgICAgICAgICAgdmFsIGxvb2sgPSBpZiAoa25vY2tvdXQ/LmlzRGF6ZWQgPT0gdHJ1ZSkgT2Zmc2V0Llplcm8gZWxzZSBtb3Rpb24uZ2F6ZS52YWx1ZSArIHB1bmNoLmdhemVLaWNrLnZhbHVlCiAgICAgICAgICAgICAgICB2YWwgKGxlZnQsIHJpZ2h0KSA9IEJvdEdlb21ldHJ5LmV5ZXMoCiAgICAgICAgICAgICAgICAgICAgb3JpZW50YXRpb24gPSBrbm9ja291dD8ub3JpZW50YXRpb24gPzogT3JpZW50YXRpb24uSWRlbnRpdHksCiAgICAgICAgICAgICAgICAgICAgYmxpbmsgPSBtb3Rpb24uYmxpbmsudmFsdWUsCiAgICAgICAgICAgICAgICAgICAgc2FmZVJhZGl1cyA9IHNoYXBlcy5zYWZlUmFkaXVzLAogICAgICAgICAgICAgICAgICAgIGdhemUgPSBCb3RHZW9tZXRyeS5nYXplVG93YXJkcyhsb29rLngsIGxvb2sueSksCiAgICAgICAgICAgICAgICAgICAgd29iYmxlID0gbW90aW9uLndvYmJsZSwKICAgICAgICAgICAgICAgICAgICBnbHlwaCA9IGZhY2UuZ2x5cGgsCiAgICAgICAgICAgICAgICAgICAgc2NhbGUgPSBmYWNlLnNjYWxlLnZhbHVlLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgbGlzdE9mTm90TnVsbChsZWZ0LCByaWdodCkuZm9yRWFjaCB7IGRyYXdQYXRoKGl0LnRvUGF0aChzaWRlLCBjZW50ZXIueCwgY2VudGVyLnkpLCBleWVDb2xvcikgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cgpwcml2YXRlIGZ1biBEcmF3U2NvcGUuc3F1YXNoZWQoYXhpczogT2Zmc2V0LCBhbW91bnQ6IEZsb2F0LCBkcmF3OiBEcmF3U2NvcGUuKCkgLT4gVW5pdCkgewogICAgaWYgKGFtb3VudCA9PSAwZikgcmV0dXJuIGRyYXcoKQogICAgdmFsIGRlZ3JlZXMgPSBNYXRoLnRvRGVncmVlcyhhdGFuMihheGlzLnksIGF4aXMueCkudG9Eb3VibGUoKSkudG9GbG9hdCgpCiAgICB3aXRoVHJhbnNmb3JtKHsKICAgICAgICByb3RhdGUoZGVncmVlcykKICAgICAgICBzY2FsZSgxZiAtIGFtb3VudCwgMWYgKyBhbW91bnQgKiBCVUxHRSkKICAgICAgICByb3RhdGUoLWRlZ3JlZXMpCiAgICB9LCBkcmF3KQp9Cgpwcml2YXRlIGZ1biBEcmF3U2NvcGUuZHJhd0JvZHkobW90aW9uOiBCb3RNb3Rpb24sIHNpZGU6IEZsb2F0LCBjb2xvcjogQ29sb3IpIHsKICAgIHZhbCBwYXRoID0gbW90aW9uLm1vcnBoLnRvUGF0aChtb3Rpb24ucHJvZ3Jlc3MudmFsdWUpCiAgICBwYXRoLnRyYW5zZm9ybShNYXRyaXgoKS5hcHBseSB7IHNjYWxlKHNpZGUsIHNpZGUpIH0pCiAgICBkcmF3UGF0aChwYXRoLCBjb2xvcikKfQoKcHJpdmF0ZSBjb25zdCB2YWwgQlVMR0UgPSAwLjQ1Zgpwcml2YXRlIHZhbCBQSFlTSUNTX01FVEVSID0gNjQuZHAKcHJpdmF0ZSB2YWwgTElTVEVOSU5HX0dBWkUgPSBPZmZzZXQoMGYsIC0wLjM1ZikKcHJpdmF0ZSB2YWwgR0FaRV9SRUFDSF9YID0gMTUwLmRwCnByaXZhdGUgdmFsIEdBWkVfUkVBQ0hfWSA9IDIyMC5kcAo=
+package dev.huecoder.md3agent.ui.avatar
+
+import android.os.SystemClock
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.foundation.layout.size
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.toPath
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.isSpecified
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Matrix
+import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.graphics.drawscope.rotate
+import androidx.compose.ui.graphics.drawscope.translate
+import androidx.compose.ui.graphics.drawscope.withTransform
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.layout.positionInRoot
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import dev.huecoder.md3agent.data.settings.AgentProfile
+import dev.huecoder.md3agent.data.settings.AgentShape
+import dev.huecoder.md3agent.ui.haptics.rememberHaptics
+import kotlinx.coroutines.launch
+import kotlin.math.atan2
+
+@Composable
+fun BotAvatar(
+    isWorking: Boolean,
+    restShape: AgentShape,
+    size: Dp,
+    modifier: Modifier = Modifier,
+    workingShapes: List<AgentShape> = AgentProfile.DEFAULT_WORKING_SHAPES,
+    bodyColor: Color = MaterialTheme.colorScheme.primary,
+    eyeColor: Color = MaterialTheme.colorScheme.onPrimary,
+    punchable: Boolean = false,
+    typing: TypingAttention? = null,
+    listeningLevel: Float? = null,
+    knockout: KnockoutStage? = null,
+    watchingBelow: Boolean = false,
+    lookAt: Offset = Offset.Zero,
+) {
+    val shapes = remember(restShape, workingShapes) { BotShapes.of(restShape, workingShapes) }
+    val motion = remember(shapes) { BotMotion(shapes, startWorking = isWorking) }
+    val punch = remember { BotPunch() }
+    val face = remember { BotFace() }
+    val listening = remember { BotListening() }
+    val haptics = rememberHaptics()
+    val scope = rememberCoroutineScope()
+    var centerInRoot by remember { mutableStateOf(Offset.Unspecified) }
+    val density = LocalDensity.current
+    val reach = with(density) { Offset(GAZE_REACH_X.toPx(), GAZE_REACH_Y.toPx()) }
+    val pixelsPerMeter = with(density) { PHYSICS_METER.toPx() }
+    val level by rememberUpdatedState(listeningLevel ?: 0f)
+
+    LaunchedEffect(motion, isWorking) { if (isWorking) motion.work() else motion.rest() }
+    LaunchedEffect(motion) { motion.blinkForever() }
+    LaunchedEffect(face, punch, knockout, punchable) {
+        if (!punchable && knockout == null) return@LaunchedEffect
+        face.follow {
+            when {
+                knockout?.isDazed == true -> EyeGlyph.Cross
+                punch.isSqueezing -> EyeGlyph.Squint
+                else -> EyeGlyph.Plain
+            }
+        }
+    }
+    LaunchedEffect(motion, typing) {
+        typing ?: return@LaunchedEffect
+        motion.watchTyping(typing) { letter ->
+            val center = centerInRoot.takeIf { it.isSpecified } ?: return@watchTyping null
+            Offset(((letter.x - center.x) / reach.x).coerceIn(-1f, 1f), ((letter.y - center.y) / reach.y).coerceIn(-1f, 1f))
+        }
+    }
+    val isListening = listeningLevel != null
+    LaunchedEffect(motion, isListening, watchingBelow, lookAt) {
+        if (isListening) {
+            motion.lookTo(LISTENING_GAZE, GazeSprings.Glance)
+            listening.listen { level }
+        } else {
+            listening.stop()
+            if (watchingBelow) motion.watchBelow() else motion.lookTo(lookAt, GazeSprings.Home)
+        }
+    }
+
+    val touch = if (punchable) {
+        Modifier.pointerInput(punch) {
+            awaitEachGesture {
+                val down = awaitFirstDown()
+                down.consume()
+                val half = this.size.width / 2f
+                val direction = (down.position - Offset(half, half)) / half
+                val stage = knockout
+                if (stage?.isPlaying == true) {
+                    if (stage.isDazed) {
+                        stage.hit(direction, power = 1f)
+                        haptics.impact(1f)
+                    }
+                    return@awaitEachGesture
+                }
+                val landed = punch.hit(direction, SystemClock.uptimeMillis(), scope)
+                scope.launch { motion.brace() }
+                if (landed.isKnockout && stage != null && centerInRoot.isSpecified) {
+                    punch.resetCombo()
+                    haptics.thud()
+                    scope.launch { stage.play(centerInRoot, half, direction, landed.power, pixelsPerMeter, onImpact = haptics::impact) }
+                } else {
+                    haptics.impact(landed.power)
+                }
+            }
+        }
+    } else {
+        Modifier
+    }
+
+    Canvas(
+        modifier
+            .size(size)
+            .onGloballyPositioned { coordinates ->
+                val bounds = coordinates.size
+                centerInRoot = coordinates.positionInRoot() + Offset(bounds.width / 2f, bounds.height / 2f)
+            }
+            .graphicsLayer {
+                knockout?.let { stage ->
+                    translationX = stage.offset.x
+                    translationY = stage.offset.y
+                }
+                rotationZ = listening.headTilt.value + (knockout?.spin ?: 0f)
+                val swell = 1f + listening.swell.value
+                scaleX = swell
+                scaleY = swell
+            }
+            .then(touch),
+    ) {
+        val side = this.size.minDimension
+        val recoil = punch.recoil.value * side
+        translate(recoil.x, recoil.y) {
+            squashed(punch.axis, punch.squash.value) {
+                rotate(motion.rotation.value) { drawBody(motion, side, bodyColor) }
+                val look = if (knockout?.isDazed == true) Offset.Zero else motion.gaze.value + punch.gazeKick.value
+                val (left, right) = BotGeometry.eyes(
+                    orientation = knockout?.orientation ?: Orientation.Identity,
+                    blink = motion.blink.value,
+                    safeRadius = shapes.safeRadius,
+                    gaze = BotGeometry.gazeTowards(look.x, look.y),
+                    wobble = motion.wobble,
+                    glyph = face.glyph,
+                    scale = face.scale.value,
+                )
+                listOfNotNull(left, right).forEach { drawPath(it.toPath(side, center.x, center.y), eyeColor) }
+            }
+        }
+    }
+}
+
+private fun DrawScope.squashed(axis: Offset, amount: Float, draw: DrawScope.() -> Unit) {
+    if (amount == 0f) return draw()
+    val degrees = Math.toDegrees(atan2(axis.y, axis.x).toDouble()).toFloat()
+    withTransform({
+        rotate(degrees)
+        scale(1f - amount, 1f + amount * BULGE)
+        rotate(-degrees)
+    }, draw)
+}
+
+private fun DrawScope.drawBody(motion: BotMotion, side: Float, color: Color) {
+    val path = motion.morph.toPath(motion.progress.value)
+    path.transform(Matrix().apply { scale(side, side) })
+    drawPath(path, color)
+}
+
+private const val BULGE = 0.45f
+private val PHYSICS_METER = 64.dp
+private val LISTENING_GAZE = Offset(0f, -0.35f)
+private val GAZE_REACH_X = 150.dp
+private val GAZE_REACH_Y = 220.dp

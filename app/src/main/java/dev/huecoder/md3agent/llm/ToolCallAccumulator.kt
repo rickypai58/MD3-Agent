@@ -1,1 +1,31 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtCgpjbGFzcyBUb29sQ2FsbEFjY3VtdWxhdG9yIHsKICAgIHByaXZhdGUgY2xhc3MgUGFydGlhbCh2YXIgaWQ6IFN0cmluZz8gPSBudWxsLCB2YXIgbmFtZTogU3RyaW5nID0gIiIsIHZhbCBhcmd1bWVudHM6IFN0cmluZ0J1aWxkZXIgPSBTdHJpbmdCdWlsZGVyKCksIHZhciBzaWduYXR1cmU6IFN0cmluZz8gPSBudWxsKQoKICAgIHByaXZhdGUgdmFsIHBhcnRpYWxzID0gc29ydGVkTWFwT2Y8SW50LCBQYXJ0aWFsPigpCgogICAgZnVuIGFkZChkZWx0YTogQ29tcGxldGlvbkV2ZW50LlRvb2xDYWxsRGVsdGEpIHsKICAgICAgICB2YWwgcGFydGlhbCA9IHBhcnRpYWxzLmdldE9yUHV0KGRlbHRhLmluZGV4KSB7IFBhcnRpYWwoKSB9CiAgICAgICAgZGVsdGEuaWQ/LnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9Py5sZXQgeyBwYXJ0aWFsLmlkID0gaXQgfQogICAgICAgIGRlbHRhLm5hbWU/LnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSAmJiBpdCAhPSBwYXJ0aWFsLm5hbWUgfT8ubGV0IHsgcGFydGlhbC5uYW1lICs9IGl0IH0KICAgICAgICBkZWx0YS5hcmd1bWVudHM/LmxldCB7IHBhcnRpYWwuYXJndW1lbnRzLmFwcGVuZChpdCkgfQogICAgICAgIGRlbHRhLnNpZ25hdHVyZT8udGFrZUlmIHsgaXQuaXNOb3RFbXB0eSgpIH0/LmxldCB7IHBhcnRpYWwuc2lnbmF0dXJlID0gaXQgfQogICAgfQoKICAgIGZ1biBjYWxscygpOiBMaXN0PFRvb2xDYWxsPiA9IHBhcnRpYWxzLm1hcE5vdE51bGwgeyAoaW5kZXgsIHBhcnRpYWwpIC0+CiAgICAgICAgcGFydGlhbC5uYW1lLnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9Py5sZXQgeyBuYW1lIC0+CiAgICAgICAgICAgIFRvb2xDYWxsKAogICAgICAgICAgICAgICAgaWQgPSBwYXJ0aWFsLmlkID86ICIkU1lOVEhFVElDX0lEX1BSRUZJWCRpbmRleCIsCiAgICAgICAgICAgICAgICBuYW1lID0gbmFtZSwKICAgICAgICAgICAgICAgIGFyZ3VtZW50cyA9IHBhcnRpYWwuYXJndW1lbnRzLnRvU3RyaW5nKCkuaWZCbGFuayB7IEVNUFRZX0FSR1VNRU5UUyB9LAogICAgICAgICAgICAgICAgc2lnbmF0dXJlID0gcGFydGlhbC5zaWduYXR1cmUsCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgU1lOVEhFVElDX0lEX1BSRUZJWCA9ICJjYWxsXyIKICAgICAgICBjb25zdCB2YWwgRU1QVFlfQVJHVU1FTlRTID0gInt9IgogICAgfQp9Cg==
+package dev.huecoder.md3agent.llm
+
+class ToolCallAccumulator {
+    private class Partial(var id: String? = null, var name: String = "", val arguments: StringBuilder = StringBuilder(), var signature: String? = null)
+
+    private val partials = sortedMapOf<Int, Partial>()
+
+    fun add(delta: CompletionEvent.ToolCallDelta) {
+        val partial = partials.getOrPut(delta.index) { Partial() }
+        delta.id?.takeIf { it.isNotEmpty() }?.let { partial.id = it }
+        delta.name?.takeIf { it.isNotEmpty() && it != partial.name }?.let { partial.name += it }
+        delta.arguments?.let { partial.arguments.append(it) }
+        delta.signature?.takeIf { it.isNotEmpty() }?.let { partial.signature = it }
+    }
+
+    fun calls(): List<ToolCall> = partials.mapNotNull { (index, partial) ->
+        partial.name.takeIf { it.isNotEmpty() }?.let { name ->
+            ToolCall(
+                id = partial.id ?: "$SYNTHETIC_ID_PREFIX$index",
+                name = name,
+                arguments = partial.arguments.toString().ifBlank { EMPTY_ARGUMENTS },
+                signature = partial.signature,
+            )
+        }
+    }
+
+    private companion object {
+        const val SYNTHETIC_ID_PREFIX = "call_"
+        const val EMPTY_ARGUMENTS = "{}"
+    }
+}

@@ -1,1 +1,35 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5kYgoKaW1wb3J0IGFuZHJvaWR4LnJvb20ubWlncmF0aW9uLkF1dG9NaWdyYXRpb25TcGVjCmltcG9ydCBhbmRyb2lkeC5zcWxpdGUuU1FMaXRlQ29ubmVjdGlvbgppbXBvcnQgYW5kcm9pZHguc3FsaXRlLmV4ZWNTUUwKCmNsYXNzIE1lc3NhZ2VUaHJlYWRNaWdyYXRpb24gOiBBdXRvTWlncmF0aW9uU3BlYyB7CiAgICBvdmVycmlkZSBmdW4gb25Qb3N0TWlncmF0ZShjb25uZWN0aW9uOiBTUUxpdGVDb25uZWN0aW9uKSB7CiAgICAgICAgY29ubmVjdGlvbi5leGVjU1FMKExJTktfVE9fUFJFVklPVVNfTUVTU0FHRSkKICAgICAgICBjb25uZWN0aW9uLmV4ZWNTUUwoUE9JTlRfQVRfTkVXRVNUX01FU1NBR0UpCiAgICB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgTElOS19UT19QUkVWSU9VU19NRVNTQUdFID0gIiIiCiAgICAgICAgICAgIFVQREFURSBtZXNzYWdlcyBTRVQgcGFyZW50SWQgPSAoCiAgICAgICAgICAgICAgICBTRUxFQ1QgcHJldmlvdXMuaWQgRlJPTSBtZXNzYWdlcyBwcmV2aW91cwogICAgICAgICAgICAgICAgV0hFUkUgcHJldmlvdXMuY2hhdElkID0gbWVzc2FnZXMuY2hhdElkCiAgICAgICAgICAgICAgICAgICAgQU5EIHByZXZpb3VzLmNyZWF0ZWRBdCA8PSBtZXNzYWdlcy5jcmVhdGVkQXQKICAgICAgICAgICAgICAgICAgICBBTkQgcHJldmlvdXMuaWQgIT0gbWVzc2FnZXMuaWQKICAgICAgICAgICAgICAgICAgICBBTkQgKHByZXZpb3VzLmNyZWF0ZWRBdCA8IG1lc3NhZ2VzLmNyZWF0ZWRBdCBPUiBwcmV2aW91cy5yb3dpZCA8IG1lc3NhZ2VzLnJvd2lkKQogICAgICAgICAgICAgICAgT1JERVIgQlkgcHJldmlvdXMuY3JlYXRlZEF0IERFU0MsIHByZXZpb3VzLnJvd2lkIERFU0MKICAgICAgICAgICAgICAgIExJTUlUIDEKICAgICAgICAgICAgKQogICAgICAgICIiIgoKICAgICAgICBjb25zdCB2YWwgUE9JTlRfQVRfTkVXRVNUX01FU1NBR0UgPSAiIiIKICAgICAgICAgICAgVVBEQVRFIGNoYXRzIFNFVCBsZWFmSWQgPSAoCiAgICAgICAgICAgICAgICBTRUxFQ1QgbmV3ZXN0LmlkIEZST00gbWVzc2FnZXMgbmV3ZXN0CiAgICAgICAgICAgICAgICBXSEVSRSBuZXdlc3QuY2hhdElkID0gY2hhdHMuaWQKICAgICAgICAgICAgICAgIE9SREVSIEJZIG5ld2VzdC5jcmVhdGVkQXQgREVTQywgbmV3ZXN0LnJvd2lkIERFU0MKICAgICAgICAgICAgICAgIExJTUlUIDEKICAgICAgICAgICAgKQogICAgICAgICIiIgogICAgfQp9Cg==
+package dev.huecoder.md3agent.data.db
+
+import androidx.room.migration.AutoMigrationSpec
+import androidx.sqlite.SQLiteConnection
+import androidx.sqlite.execSQL
+
+class MessageThreadMigration : AutoMigrationSpec {
+    override fun onPostMigrate(connection: SQLiteConnection) {
+        connection.execSQL(LINK_TO_PREVIOUS_MESSAGE)
+        connection.execSQL(POINT_AT_NEWEST_MESSAGE)
+    }
+
+    private companion object {
+        const val LINK_TO_PREVIOUS_MESSAGE = """
+            UPDATE messages SET parentId = (
+                SELECT previous.id FROM messages previous
+                WHERE previous.chatId = messages.chatId
+                    AND previous.createdAt <= messages.createdAt
+                    AND previous.id != messages.id
+                    AND (previous.createdAt < messages.createdAt OR previous.rowid < messages.rowid)
+                ORDER BY previous.createdAt DESC, previous.rowid DESC
+                LIMIT 1
+            )
+        """
+
+        const val POINT_AT_NEWEST_MESSAGE = """
+            UPDATE chats SET leafId = (
+                SELECT newest.id FROM messages newest
+                WHERE newest.chatId = chats.id
+                ORDER BY newest.createdAt DESC, newest.rowid DESC
+                LIMIT 1
+            )
+        """
+    }
+}

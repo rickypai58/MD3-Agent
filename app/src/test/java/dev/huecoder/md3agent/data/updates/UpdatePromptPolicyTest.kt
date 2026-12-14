@@ -1,1 +1,31 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS51cGRhdGVzCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQga290bGluLnRpbWUuRHVyYXRpb24uQ29tcGFuaW9uLmhvdXJzCgpjbGFzcyBVcGRhdGVQcm9tcHRQb2xpY3lUZXN0IHsKICAgIHByaXZhdGUgdmFsIGF2YWlsYWJsZSA9IFVwZGF0ZVN0YXR1cy5BdmFpbGFibGUoIjAuOS42IiwgInBhZ2UiLCAiYXBrIikKCiAgICBAVGVzdAogICAgZnVuIGNoZWNrc09ubHlBZnRlclRoZUludGVydmFsKCkgewogICAgICAgIHZhbCBsYXN0ID0gMV8wMDBfMDAwTAogICAgICAgIGFzc2VydEZhbHNlKFVwZGF0ZVByb21wdFBvbGljeS5zaG91bGRDaGVjayhsYXN0ICsgMTEuaG91cnMuaW5XaG9sZU1pbGxpc2Vjb25kcywgbGFzdCkpCiAgICAgICAgYXNzZXJ0VHJ1ZShVcGRhdGVQcm9tcHRQb2xpY3kuc2hvdWxkQ2hlY2sobGFzdCArIDEyLmhvdXJzLmluV2hvbGVNaWxsaXNlY29uZHMsIGxhc3QpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gb2ZmZXJzQW5BdmFpbGFibGVWZXJzaW9uT25jZSgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoYXZhaWxhYmxlLCBVcGRhdGVQcm9tcHRQb2xpY3kub2ZmZXJGb3IoYXZhaWxhYmxlLCAiIikpCiAgICAgICAgYXNzZXJ0TnVsbChVcGRhdGVQcm9tcHRQb2xpY3kub2ZmZXJGb3IoYXZhaWxhYmxlLCAiMC45LjYiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIG90aGVyU3RhdHVzZXNPZmZlck5vdGhpbmcoKSB7CiAgICAgICAgYXNzZXJ0TnVsbChVcGRhdGVQcm9tcHRQb2xpY3kub2ZmZXJGb3IoVXBkYXRlU3RhdHVzLlVwVG9EYXRlKCIwLjkuNSIpLCAiIikpCiAgICAgICAgYXNzZXJ0TnVsbChVcGRhdGVQcm9tcHRQb2xpY3kub2ZmZXJGb3IoVXBkYXRlU3RhdHVzLlVucmVhY2hhYmxlLCAiIikpCiAgICB9Cn0K
+package dev.huecoder.md3agent.data.updates
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import kotlin.time.Duration.Companion.hours
+
+class UpdatePromptPolicyTest {
+    private val available = UpdateStatus.Available("0.9.6", "page", "apk")
+
+    @Test
+    fun checksOnlyAfterTheInterval() {
+        val last = 1_000_000L
+        assertFalse(UpdatePromptPolicy.shouldCheck(last + 11.hours.inWholeMilliseconds, last))
+        assertTrue(UpdatePromptPolicy.shouldCheck(last + 12.hours.inWholeMilliseconds, last))
+    }
+
+    @Test
+    fun offersAnAvailableVersionOnce() {
+        assertEquals(available, UpdatePromptPolicy.offerFor(available, ""))
+        assertNull(UpdatePromptPolicy.offerFor(available, "0.9.6"))
+    }
+
+    @Test
+    fun otherStatusesOfferNothing() {
+        assertNull(UpdatePromptPolicy.offerFor(UpdateStatus.UpToDate("0.9.5"), ""))
+        assertNull(UpdatePromptPolicy.offerFor(UpdateStatus.Unreachable, ""))
+    }
+}

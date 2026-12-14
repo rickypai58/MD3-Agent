@@ -1,1 +1,18 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5maWxlcwoKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmF0dGFjaG1lbnRzLkF0dGFjaG1lbnQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmF0dGFjaG1lbnRzLkF0dGFjaG1lbnRTdG9yZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZURhbwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZVJvbGUKCmRhdGEgY2xhc3MgU2VudEZpbGUodmFsIGlkOiBTdHJpbmcsIHZhbCBmaWxlOiBWaWV3YWJsZUZpbGUsIHZhbCBzZW50QnlVc2VyOiBCb29sZWFuLCB2YWwgc2VudEF0OiBMb25nKQoKZnVuIGludGVyZmFjZSBTZW50RmlsZXMgewogICAgc3VzcGVuZCBmdW4gYWxsKCk6IExpc3Q8U2VudEZpbGU+Cn0KCmNsYXNzIENoYXRTZW50RmlsZXMocHJpdmF0ZSB2YWwgbWVzc2FnZXM6IE1lc3NhZ2VEYW8sIHByaXZhdGUgdmFsIGF0dGFjaG1lbnRzOiBBdHRhY2htZW50U3RvcmUpIDogU2VudEZpbGVzIHsKICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIGFsbCgpOiBMaXN0PFNlbnRGaWxlPiA9IG1lc3NhZ2VzLmF0dGFjaGVkRmlsZXMoKS5mbGF0TWFwIHsgcm93IC0+CiAgICAgICAgQXR0YWNobWVudC5kZWNvZGUocm93LmF0dGFjaG1lbnRzSnNvbikubWFwIHsgU2VudEZpbGUoaXQuaWQsIGF0dGFjaG1lbnRzLnZpZXdhYmxlKGl0KS5jb3B5KG9yaWdpbiA9IEZpbGVPcmlnaW4ocm93LmNoYXRJZCwgcm93Lm1lc3NhZ2VJZCkpLCByb3cucm9sZSA9PSBNZXNzYWdlUm9sZS5VU0VSLCByb3cuY3JlYXRlZEF0KSB9CiAgICB9Cn0K
+package dev.huecoder.md3agent.data.files
+
+import dev.huecoder.md3agent.data.attachments.Attachment
+import dev.huecoder.md3agent.data.attachments.AttachmentStore
+import dev.huecoder.md3agent.data.db.MessageDao
+import dev.huecoder.md3agent.data.db.MessageRole
+
+data class SentFile(val id: String, val file: ViewableFile, val sentByUser: Boolean, val sentAt: Long)
+
+fun interface SentFiles {
+    suspend fun all(): List<SentFile>
+}
+
+class ChatSentFiles(private val messages: MessageDao, private val attachments: AttachmentStore) : SentFiles {
+    override suspend fun all(): List<SentFile> = messages.attachedFiles().flatMap { row ->
+        Attachment.decode(row.attachmentsJson).map { SentFile(it.id, attachments.viewable(it).copy(origin = FileOrigin(row.chatId, row.messageId)), row.role == MessageRole.USER, row.createdAt) }
+    }
+}

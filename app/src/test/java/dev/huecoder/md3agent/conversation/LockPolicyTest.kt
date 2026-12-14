@@ -1,1 +1,40 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuTG9ja0d1YXJkCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMucGhvbmUuUGhvbmVBY3Rpb25Ub29sCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMud2ViLldlYlNlYXJjaFRvb2wKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgTG9ja1BvbGljeVRlc3QgewogICAgcHJpdmF0ZSBmdW4gbmVlZChtb2RlOiBMb2NrR3VhcmQsIHRvb2w6IFN0cmluZywgbG9ja2VkOiBCb29sZWFuID0gdHJ1ZSwgY29uZmlybWVkOiBCb29sZWFuID0gZmFsc2UpID0KICAgICAgICBMb2NrUG9saWN5LnJlcXVpcmVtZW50KG1vZGUsIGxvY2tlZCwgY29uZmlybWVkLCB0b29sKQoKICAgIEBUZXN0CiAgICBmdW4gYGFuIHVubG9ja2VkIHBob25lIGFza3MgZm9yIG5vdGhpbmdgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhMb2NrUmVxdWlyZW1lbnQuTk9ORSwgbmVlZChMb2NrR3VhcmQuQklPTUVUUklDLCBQaG9uZUFjdGlvblRvb2wuTkFNRSwgbG9ja2VkID0gZmFsc2UpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGJhc2ljIHRvb2xzIHJ1biBvbiBhIGxvY2tlZCBwaG9uZWAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKExvY2tSZXF1aXJlbWVudC5OT05FLCBuZWVkKExvY2tHdWFyZC5CSU9NRVRSSUMsIFdlYlNlYXJjaFRvb2wuTkFNRSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc2Vuc2l0aXZlIHRvb2xzIGFzayBmb3IgYmlvbWV0cmljcyBvciBhbiB1bmxvY2sgYnkgbW9kZWAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKExvY2tSZXF1aXJlbWVudC5DT05GSVJNLCBuZWVkKExvY2tHdWFyZC5CSU9NRVRSSUMsIFBob25lQWN0aW9uVG9vbC5OQU1FKSkKICAgICAgICBhc3NlcnRFcXVhbHMoTG9ja1JlcXVpcmVtZW50LlVOTE9DSywgbmVlZChMb2NrR3VhcmQuVU5MT0NLLCBQaG9uZUFjdGlvblRvb2wuTkFNRSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKExvY2tSZXF1aXJlbWVudC5OT05FLCBuZWVkKExvY2tHdWFyZC5PRkYsIFBob25lQWN0aW9uVG9vbC5OQU1FKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIGZyZXNoIGNvbmZpcm1hdGlvbiBsZXRzIHNlbnNpdGl2ZSB0b29scyB0aHJvdWdoYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoTG9ja1JlcXVpcmVtZW50Lk5PTkUsIG5lZWQoTG9ja0d1YXJkLkJJT01FVFJJQywgUGhvbmVBY3Rpb25Ub29sLk5BTUUsIGNvbmZpcm1lZCA9IHRydWUpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYG1lbW9yeSBhbmQgY2hhdHMgY291bnQgYXMgcHJpdmF0ZWAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKExvY2tSZXF1aXJlbWVudC5DT05GSVJNLCBuZWVkKExvY2tHdWFyZC5CSU9NRVRSSUMsICJtZW1vcnlfc2VhcmNoIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKExvY2tSZXF1aXJlbWVudC5DT05GSVJNLCBuZWVkKExvY2tHdWFyZC5CSU9NRVRSSUMsICJyZWFkX2NoYXQiKSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.conversation
+
+import dev.huecoder.md3agent.data.settings.LockGuard
+import dev.huecoder.md3agent.tools.phone.PhoneActionTool
+import dev.huecoder.md3agent.tools.web.WebSearchTool
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class LockPolicyTest {
+    private fun need(mode: LockGuard, tool: String, locked: Boolean = true, confirmed: Boolean = false) =
+        LockPolicy.requirement(mode, locked, confirmed, tool)
+
+    @Test
+    fun `an unlocked phone asks for nothing`() {
+        assertEquals(LockRequirement.NONE, need(LockGuard.BIOMETRIC, PhoneActionTool.NAME, locked = false))
+    }
+
+    @Test
+    fun `basic tools run on a locked phone`() {
+        assertEquals(LockRequirement.NONE, need(LockGuard.BIOMETRIC, WebSearchTool.NAME))
+    }
+
+    @Test
+    fun `sensitive tools ask for biometrics or an unlock by mode`() {
+        assertEquals(LockRequirement.CONFIRM, need(LockGuard.BIOMETRIC, PhoneActionTool.NAME))
+        assertEquals(LockRequirement.UNLOCK, need(LockGuard.UNLOCK, PhoneActionTool.NAME))
+        assertEquals(LockRequirement.NONE, need(LockGuard.OFF, PhoneActionTool.NAME))
+    }
+
+    @Test
+    fun `a fresh confirmation lets sensitive tools through`() {
+        assertEquals(LockRequirement.NONE, need(LockGuard.BIOMETRIC, PhoneActionTool.NAME, confirmed = true))
+    }
+
+    @Test
+    fun `memory and chats count as private`() {
+        assertEquals(LockRequirement.CONFIRM, need(LockGuard.BIOMETRIC, "memory_search"))
+        assertEquals(LockRequirement.CONFIRM, need(LockGuard.BIOMETRIC, "read_chat"))
+    }
+}

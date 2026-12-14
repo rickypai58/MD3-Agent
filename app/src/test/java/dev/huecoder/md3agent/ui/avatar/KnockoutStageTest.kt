@@ -1,1 +1,141 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuYXZhdGFyCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLk1vbm90b25pY0ZyYW1lQ2xvY2sKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuT2Zmc2V0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdlb21ldHJ5LlJlY3QKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5kZWxheQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnRlc3QuVGVzdFNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMudGVzdC5jdXJyZW50VGltZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnRlc3QucnVuVGVzdAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgS25vY2tvdXRTdGFnZVRlc3QgewogICAgcHJpdmF0ZSB2YWwgcmFkaXVzID0gMTMyZgogICAgcHJpdmF0ZSB2YWwgaG9tZSA9IE9mZnNldCg1NDBmLCA4MDBmKQogICAgcHJpdmF0ZSB2YWwgcGl4ZWxzUGVyTWV0ZXIgPSAxNzZmCiAgICBwcml2YXRlIHZhbCBhcmVhID0gUmVjdCgwZiwgMGYsIDEwODBmLCAyMDAwZikKCiAgICBAVGVzdAogICAgZnVuIGBib3Qgcm9sbHMgb3ZlciB0aGUgdWkgb2ZmIHRoZSBzY3JlZW4sIGRyb3BzIGJhY2sgaW4gYW5kIGVuZHMgdXByaWdodCBhdCBob21lYCgpID0gcnVuVGVzdCB7CiAgICAgICAgdmFsIHN0YWdlID0ga25vY2tvdXRTdGFnZSgpCiAgICAgICAgdmFyIGltcGFjdHMgPSAwCiAgICAgICAgdmFsIHZpc2libGUgPSBhcmVhLmluZmxhdGUocmFkaXVzKQogICAgICAgIHZhciBsZWZ0U2NyZWVuID0gZmFsc2UKICAgICAgICB2YXIgZXllc1JvbGxlZCA9IGZhbHNlCiAgICAgICAgdmFsIGNsb2NrID0gZnJhbWVDbG9jayB7CiAgICAgICAgICAgIGlmICghdmlzaWJsZS5jb250YWlucyhob21lICsgc3RhZ2Uub2Zmc2V0KSkgbGVmdFNjcmVlbiA9IHRydWUKICAgICAgICAgICAgaWYgKHN0YWdlLm9yaWVudGF0aW9uICE9IE9yaWVudGF0aW9uLklkZW50aXR5KSBleWVzUm9sbGVkID0gdHJ1ZQogICAgICAgIH0KICAgICAgICB3aXRoQ29udGV4dChjbG9jaykgewogICAgICAgICAgICBzdGFnZS5wbGF5KGhvbWUsIHJhZGl1cywgaGl0ID0gT2Zmc2V0KC0xZiwgMGYpLCBwb3dlciA9IDFmLCBwaXhlbHNQZXJNZXRlcikgeyBpbXBhY3RzKysgfQogICAgICAgIH0KICAgICAgICBhc3NlcnRUcnVlKCJyb2xsZWQgb2ZmIHRoZSBzY3JlZW4iLCBsZWZ0U2NyZWVuKQogICAgICAgIGFzc2VydFRydWUoImV5ZXMgcm9sbGVkIGluIDNkIiwgZXllc1JvbGxlZCkKICAgICAgICBhc3NlcnRUcnVlKCJib3VuY2VkIG9mZiB0aGUgVUkgb24gdGhlIHdheSwgZ290ICRpbXBhY3RzIiwgaW1wYWN0cyA+PSAyKQogICAgICAgIGFzc2VydFRydWUoImZpbmlzaGVkIGluIHJlYXNvbmFibGUgdGltZSwgdG9vayAke2N1cnJlbnRUaW1lfW1zIiwgY3VycmVudFRpbWUgPCAxNV8wMDApCiAgICAgICAgYXNzZXJ0RXF1YWxzKE9mZnNldC5aZXJvLCBzdGFnZS5vZmZzZXQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDBmLCBzdGFnZS5zcGluKQogICAgICAgIGFzc2VydEVxdWFscyhPcmllbnRhdGlvbi5JZGVudGl0eSwgc3RhZ2Uub3JpZW50YXRpb24pCiAgICAgICAgYXNzZXJ0RmFsc2Uoc3RhZ2UuaXNQbGF5aW5nKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGhpdHRpbmcgaXQgbWlkYWlyIHNlbmRzIGl0IG9mZiBzb29uZXJgKCkgPSBydW5UZXN0IHsKICAgICAgICB2YWwgY2FsbSA9IHRpbWVPblNjcmVlbihtaWRhaXJIaXRzID0gMCkKICAgICAgICB2YWwgYmVhdGVuID0gdGltZU9uU2NyZWVuKG1pZGFpckhpdHMgPSAzKQogICAgICAgIGFzc2VydFRydWUoImJlYXRlbiAkYmVhdGVuIGNhbG0gJGNhbG0iLCBiZWF0ZW4gPCBjYWxtKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgbGF5b3V0IGNoYW5nZSBpbiBmbGlnaHQgc2VuZHMgdGhlIGJvdCBob21lIGF0IG9uY2VgKCkgPSBydW5UZXN0IHsKICAgICAgICB2YWwgc3RhZ2UgPSBrbm9ja291dFN0YWdlKCkKICAgICAgICB2YXIgaW50ZXJydXB0ZWRBdCA9IDBMCiAgICAgICAgd2l0aENvbnRleHQoZnJhbWVDbG9jayB7fSkgewogICAgICAgICAgICB2YWwgZmxpZ2h0ID0gbGF1bmNoIHsgc3RhZ2UucGxheShob21lLCByYWRpdXMsIGhpdCA9IE9mZnNldCgtMWYsIDBmKSwgcG93ZXIgPSAxZiwgcGl4ZWxzUGVyTWV0ZXIpIHt9IH0KICAgICAgICAgICAgZGVsYXkoSU5URVJSVVBUX0FGVEVSX01TKQogICAgICAgICAgICBpbnRlcnJ1cHRlZEF0ID0gY3VycmVudFRpbWUKICAgICAgICAgICAgc3RhZ2Uuc2V0QXJlYShSZWN0KDBmLCAwZiwgMTA4MGYsIDEzMDBmKSkKICAgICAgICAgICAgZmxpZ2h0LmpvaW4oKQogICAgICAgIH0KICAgICAgICBhc3NlcnRUcnVlKCJ0b29rICR7Y3VycmVudFRpbWUgLSBpbnRlcnJ1cHRlZEF0fW1zIHRvIGdpdmUgdXAiLCBjdXJyZW50VGltZSAtIGludGVycnVwdGVkQXQgPD0gMiAqIEZSQU1FX01TKQogICAgICAgIGFzc2VydEJhY2tIb21lKHN0YWdlKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGxlYXZpbmcgdGhlIGFwcCBpbiBmbGlnaHQgc2VuZHMgdGhlIGJvdCBob21lIGF0IG9uY2VgKCkgPSBydW5UZXN0IHsKICAgICAgICB2YWwgc3RhZ2UgPSBrbm9ja291dFN0YWdlKCkKICAgICAgICB2YXIgaW50ZXJydXB0ZWRBdCA9IDBMCiAgICAgICAgd2l0aENvbnRleHQoZnJhbWVDbG9jayB7fSkgewogICAgICAgICAgICB2YWwgZmxpZ2h0ID0gbGF1bmNoIHsgc3RhZ2UucGxheShob21lLCByYWRpdXMsIGhpdCA9IE9mZnNldCgtMWYsIDBmKSwgcG93ZXIgPSAxZiwgcGl4ZWxzUGVyTWV0ZXIpIHt9IH0KICAgICAgICAgICAgZGVsYXkoSU5URVJSVVBUX0FGVEVSX01TKQogICAgICAgICAgICBpbnRlcnJ1cHRlZEF0ID0gY3VycmVudFRpbWUKICAgICAgICAgICAgc3RhZ2UuYWJvcnQoKQogICAgICAgICAgICBmbGlnaHQuam9pbigpCiAgICAgICAgfQogICAgICAgIGFzc2VydFRydWUoInRvb2sgJHtjdXJyZW50VGltZSAtIGludGVycnVwdGVkQXR9bXMgdG8gZ2l2ZSB1cCIsIGN1cnJlbnRUaW1lIC0gaW50ZXJydXB0ZWRBdCA8PSAyICogRlJBTUVfTVMpCiAgICAgICAgYXNzZXJ0QmFja0hvbWUoc3RhZ2UpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdGhlIHNhbWUgbGF5b3V0IHJlcG9ydGVkIGFnYWluIGRvZXMgbm90IGludGVycnVwdCB0aGUgZmxpZ2h0YCgpID0gcnVuVGVzdCB7CiAgICAgICAgdmFsIHN0YWdlID0ga25vY2tvdXRTdGFnZSgpCiAgICAgICAgd2l0aENvbnRleHQoZnJhbWVDbG9jayB7fSkgewogICAgICAgICAgICB2YWwgZmxpZ2h0ID0gbGF1bmNoIHsgc3RhZ2UucGxheShob21lLCByYWRpdXMsIGhpdCA9IE9mZnNldCgtMWYsIDBmKSwgcG93ZXIgPSAxZiwgcGl4ZWxzUGVyTWV0ZXIpIHt9IH0KICAgICAgICAgICAgZGVsYXkoSU5URVJSVVBUX0FGVEVSX01TKQogICAgICAgICAgICBzdGFnZS5zZXRBcmVhKGFyZWEpCiAgICAgICAgICAgIGZsaWdodC5qb2luKCkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0VHJ1ZSgiZmxldyB0aGUgd2hvbGUgd2F5LCAke2N1cnJlbnRUaW1lfW1zIiwgY3VycmVudFRpbWUgPiBNSU5fRlVMTF9GTElHSFRfTVMpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYXNzZXJ0QmFja0hvbWUoc3RhZ2U6IEtub2Nrb3V0U3RhZ2UpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoT2Zmc2V0Llplcm8sIHN0YWdlLm9mZnNldCkKICAgICAgICBhc3NlcnRFcXVhbHMoMGYsIHN0YWdlLnNwaW4pCiAgICAgICAgYXNzZXJ0RXF1YWxzKE9yaWVudGF0aW9uLklkZW50aXR5LCBzdGFnZS5vcmllbnRhdGlvbikKICAgICAgICBhc3NlcnRGYWxzZShzdGFnZS5pc1BsYXlpbmcpCiAgICAgICAgYXNzZXJ0RmFsc2Uoc3RhZ2UuaXNEYXplZCkKICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIFRlc3RTY29wZS50aW1lT25TY3JlZW4obWlkYWlySGl0czogSW50KTogTG9uZyB7CiAgICAgICAgdmFsIHN0YWdlID0ga25vY2tvdXRTdGFnZSgpCiAgICAgICAgdmFsIHN0YXJ0ZWRBdCA9IGN1cnJlbnRUaW1lCiAgICAgICAgdmFyIGxlZnRBdCA9IDBMCiAgICAgICAgdmFsIGNsb2NrID0gZnJhbWVDbG9jayB7IGlmICghc3RhZ2UuaXNEYXplZCAmJiBsZWZ0QXQgPT0gMEwgJiYgY3VycmVudFRpbWUgPiBzdGFydGVkQXQpIGxlZnRBdCA9IGN1cnJlbnRUaW1lIH0KICAgICAgICB3aXRoQ29udGV4dChjbG9jaykgewogICAgICAgICAgICB2YWwgZmxpZ2h0ID0gbGF1bmNoIHsgc3RhZ2UucGxheShob21lLCByYWRpdXMsIGhpdCA9IE9mZnNldCgtMWYsIDBmKSwgcG93ZXIgPSAxZiwgcGl4ZWxzUGVyTWV0ZXIpIHt9IH0KICAgICAgICAgICAgcmVwZWF0KG1pZGFpckhpdHMpIHsKICAgICAgICAgICAgICAgIGRlbGF5KEhJVF9HQVBfTVMpCiAgICAgICAgICAgICAgICBzdGFnZS5oaXQoT2Zmc2V0KC0xZiwgMGYpLCBwb3dlciA9IDFmKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGZsaWdodC5qb2luKCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGxlZnRBdCAtIHN0YXJ0ZWRBdAogICAgfQoKICAgIHByaXZhdGUgZnVuIGtub2Nrb3V0U3RhZ2UoKSA9IEtub2Nrb3V0U3RhZ2UoKS5hcHBseSB7CiAgICAgICAgc2V0QXJlYShhcmVhKQogICAgICAgIHNldE9ic3RhY2xlKCJncmVldGluZyIsIFJlY3QoMTkwZiwgOTkwZiwgODkwZiwgMTEwMGYpKQogICAgICAgIHNldE9ic3RhY2xlKCJjb21wb3NlciIsIFJlY3QoMzNmLCAxODAwZiwgMTA0N2YsIDE5NTVmKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBUZXN0U2NvcGUuZnJhbWVDbG9jayh0aWNrOiAoKSAtPiBVbml0KSA9IG9iamVjdCA6IE1vbm90b25pY0ZyYW1lQ2xvY2sgewogICAgICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIDxSPiB3aXRoRnJhbWVOYW5vcyhvbkZyYW1lOiAoTG9uZykgLT4gUik6IFIgewogICAgICAgICAgICBkZWxheShGUkFNRV9NUykKICAgICAgICAgICAgdGljaygpCiAgICAgICAgICAgIHJldHVybiBvbkZyYW1lKGN1cnJlbnRUaW1lICogTkFOT1NfUEVSX01JTExJKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBGUkFNRV9NUyA9IDE2TAogICAgICAgIGNvbnN0IHZhbCBISVRfR0FQX01TID0gMTIwTAogICAgICAgIGNvbnN0IHZhbCBJTlRFUlJVUFRfQUZURVJfTVMgPSA0MDBMCiAgICAgICAgY29uc3QgdmFsIE1JTl9GVUxMX0ZMSUdIVF9NUyA9IDJfMDAwTAogICAgICAgIGNvbnN0IHZhbCBOQU5PU19QRVJfTUlMTEkgPSAxXzAwMF8wMDBMCiAgICB9Cn0K
+package dev.huecoder.md3agent.ui.avatar
+
+import androidx.compose.runtime.MonotonicFrameClock
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Rect
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.test.TestScope
+import kotlinx.coroutines.test.currentTime
+import kotlinx.coroutines.test.runTest
+import kotlinx.coroutines.withContext
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class KnockoutStageTest {
+    private val radius = 132f
+    private val home = Offset(540f, 800f)
+    private val pixelsPerMeter = 176f
+    private val area = Rect(0f, 0f, 1080f, 2000f)
+
+    @Test
+    fun `bot rolls over the ui off the screen, drops back in and ends upright at home`() = runTest {
+        val stage = knockoutStage()
+        var impacts = 0
+        val visible = area.inflate(radius)
+        var leftScreen = false
+        var eyesRolled = false
+        val clock = frameClock {
+            if (!visible.contains(home + stage.offset)) leftScreen = true
+            if (stage.orientation != Orientation.Identity) eyesRolled = true
+        }
+        withContext(clock) {
+            stage.play(home, radius, hit = Offset(-1f, 0f), power = 1f, pixelsPerMeter) { impacts++ }
+        }
+        assertTrue("rolled off the screen", leftScreen)
+        assertTrue("eyes rolled in 3d", eyesRolled)
+        assertTrue("bounced off the UI on the way, got $impacts", impacts >= 2)
+        assertTrue("finished in reasonable time, took ${currentTime}ms", currentTime < 15_000)
+        assertEquals(Offset.Zero, stage.offset)
+        assertEquals(0f, stage.spin)
+        assertEquals(Orientation.Identity, stage.orientation)
+        assertFalse(stage.isPlaying)
+    }
+
+    @Test
+    fun `hitting it midair sends it off sooner`() = runTest {
+        val calm = timeOnScreen(midairHits = 0)
+        val beaten = timeOnScreen(midairHits = 3)
+        assertTrue("beaten $beaten calm $calm", beaten < calm)
+    }
+
+    @Test
+    fun `a layout change in flight sends the bot home at once`() = runTest {
+        val stage = knockoutStage()
+        var interruptedAt = 0L
+        withContext(frameClock {}) {
+            val flight = launch { stage.play(home, radius, hit = Offset(-1f, 0f), power = 1f, pixelsPerMeter) {} }
+            delay(INTERRUPT_AFTER_MS)
+            interruptedAt = currentTime
+            stage.setArea(Rect(0f, 0f, 1080f, 1300f))
+            flight.join()
+        }
+        assertTrue("took ${currentTime - interruptedAt}ms to give up", currentTime - interruptedAt <= 2 * FRAME_MS)
+        assertBackHome(stage)
+    }
+
+    @Test
+    fun `leaving the app in flight sends the bot home at once`() = runTest {
+        val stage = knockoutStage()
+        var interruptedAt = 0L
+        withContext(frameClock {}) {
+            val flight = launch { stage.play(home, radius, hit = Offset(-1f, 0f), power = 1f, pixelsPerMeter) {} }
+            delay(INTERRUPT_AFTER_MS)
+            interruptedAt = currentTime
+            stage.abort()
+            flight.join()
+        }
+        assertTrue("took ${currentTime - interruptedAt}ms to give up", currentTime - interruptedAt <= 2 * FRAME_MS)
+        assertBackHome(stage)
+    }
+
+    @Test
+    fun `the same layout reported again does not interrupt the flight`() = runTest {
+        val stage = knockoutStage()
+        withContext(frameClock {}) {
+            val flight = launch { stage.play(home, radius, hit = Offset(-1f, 0f), power = 1f, pixelsPerMeter) {} }
+            delay(INTERRUPT_AFTER_MS)
+            stage.setArea(area)
+            flight.join()
+        }
+        assertTrue("flew the whole way, ${currentTime}ms", currentTime > MIN_FULL_FLIGHT_MS)
+    }
+
+    private fun assertBackHome(stage: KnockoutStage) {
+        assertEquals(Offset.Zero, stage.offset)
+        assertEquals(0f, stage.spin)
+        assertEquals(Orientation.Identity, stage.orientation)
+        assertFalse(stage.isPlaying)
+        assertFalse(stage.isDazed)
+    }
+
+    private suspend fun TestScope.timeOnScreen(midairHits: Int): Long {
+        val stage = knockoutStage()
+        val startedAt = currentTime
+        var leftAt = 0L
+        val clock = frameClock { if (!stage.isDazed && leftAt == 0L && currentTime > startedAt) leftAt = currentTime }
+        withContext(clock) {
+            val flight = launch { stage.play(home, radius, hit = Offset(-1f, 0f), power = 1f, pixelsPerMeter) {} }
+            repeat(midairHits) {
+                delay(HIT_GAP_MS)
+                stage.hit(Offset(-1f, 0f), power = 1f)
+            }
+            flight.join()
+        }
+        return leftAt - startedAt
+    }
+
+    private fun knockoutStage() = KnockoutStage().apply {
+        setArea(area)
+        setObstacle("greeting", Rect(190f, 990f, 890f, 1100f))
+        setObstacle("composer", Rect(33f, 1800f, 1047f, 1955f))
+    }
+
+    private fun TestScope.frameClock(tick: () -> Unit) = object : MonotonicFrameClock {
+        override suspend fun <R> withFrameNanos(onFrame: (Long) -> R): R {
+            delay(FRAME_MS)
+            tick()
+            return onFrame(currentTime * NANOS_PER_MILLI)
+        }
+    }
+
+    private companion object {
+        const val FRAME_MS = 16L
+        const val HIT_GAP_MS = 120L
+        const val INTERRUPT_AFTER_MS = 400L
+        const val MIN_FULL_FLIGHT_MS = 2_000L
+        const val NANOS_PER_MILLI = 1_000_000L
+    }
+}

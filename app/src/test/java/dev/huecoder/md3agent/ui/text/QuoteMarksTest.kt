@@ -1,1 +1,41 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkudGV4dAoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE51bGwKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFF1b3RlTWFya3NUZXN0IHsKICAgIHByaXZhdGUgdmFsIHF1b3RlID0gUXVvdGVNYXJrcy50b2tlbigidGhlIGNhY2hlIGlzIGNsZWFyZWQgb24gZXZlcnkgbGF1bmNoIikKICAgIHByaXZhdGUgdmFsIHRleHQgPSAiV2h5ICRxdW90ZSBhbmQgbm90IHdlZWtseT8iCgogICAgQFRlc3QKICAgIGZ1biBkZWxldGluZ1RoZVBpbGxFZGdlUmVtb3Zlc1RoZVdob2xlUGlsbCgpIHsKICAgICAgICB2YWwgY2xvc2VBdCA9IHRleHQuaW5kZXhPZihRdW90ZU1hcmtzLkNMT1NFKQogICAgICAgIHZhbCBhZnRlciA9IHRleHQucmVtb3ZlUmFuZ2UoY2xvc2VBdCwgY2xvc2VBdCArIDEpCiAgICAgICAgdmFsIHJhbmdlcyA9IFF1b3RlTWFya3MuYnJva2VuUmFuZ2VzKHRleHQsIGFmdGVyKSEhCiAgICAgICAgdmFsIGhlYWxlZCA9IHJhbmdlcy5hc1JldmVyc2VkKCkuZm9sZChhZnRlcikgeyBjdXJyZW50LCByYW5nZSAtPiBjdXJyZW50LnJlbW92ZVJhbmdlKHJhbmdlKSB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJXaHkgIGFuZCBub3Qgd2Vla2x5PyIsIGhlYWxlZCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHR5cGluZ0Fyb3VuZFRoZVBpbGxJc1VudG91Y2hlZCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoZW1wdHlMaXN0PEludFJhbmdlPigpLCBRdW90ZU1hcmtzLmJyb2tlblJhbmdlcyh0ZXh0LCB0ZXh0LnJlcGxhY2UoIldoeSIsICJTbyB3aHkiKSkpCiAgICAgICAgYXNzZXJ0TnVsbChRdW90ZU1hcmtzLmJyb2tlblJhbmdlcyh0ZXh0LCB0ZXh0LnJlcGxhY2UoImNhY2hlIGlzIiwgImNhY2hlIHJlYWxseSBpcyIpKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHNlbmRpbmdFeHBhbmRzUGlsbHNJbnRvUXVvdGVCbG9ja3NJblBsYWNlKCkgewogICAgICAgIGFzc2VydEVxdWFscygiV2h5XG5cbj4gdGhlIGNhY2hlIGlzIGNsZWFyZWQgb24gZXZlcnkgbGF1bmNoXG5cbmFuZCBub3Qgd2Vla2x5PyIsIFF1b3RlTWFya3MuZXhwYW5kKHRleHQpKQogICAgICAgIGFzc2VydEVxdWFscygiV2h5IOKAnHRoZSBjYWNoZSBpcyBjbGVhcmVkIG9uIGV2ZXJ5IGxhdW5jaOKAnSBhbmQgbm90IHdlZWtseT8iLCBRdW90ZU1hcmtzLnBsYWluKHRleHQpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gbGFiZWxzS2VlcEZpZnRlZW5DaGFyYWN0ZXJzT25PbmVMaW5lKCkgewogICAgICAgIHZhbCBsYWJlbCA9IFF1b3RlTWFya3MubGFiZWwoInRoZSBjYWNoZSBpcyBjbGVhcmVkIG9uIGV2ZXJ5IGxhdW5jaCIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJ0aGUgY2FjaGUgaXMgY2zigKYiLCBsYWJlbC5yZXBsYWNlKCdcdTAwQTAnLCAnICcpKQogICAgICAgIGFzc2VydFRydWUoJyAnICFpbiBsYWJlbCkKICAgICAgICB2YWwgcGlsbCA9IFF1b3RlTWFya3MuZGlzcGxheSh0ZXh0KS5waWxscy5zaW5nbGUoKQogICAgICAgIGFzc2VydEVxdWFscyg0LCBwaWxsLnZpc3VhbFN0YXJ0KQogICAgfQp9Cg==
+package dev.huecoder.md3agent.ui.text
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class QuoteMarksTest {
+    private val quote = QuoteMarks.token("the cache is cleared on every launch")
+    private val text = "Why $quote and not weekly?"
+
+    @Test
+    fun deletingThePillEdgeRemovesTheWholePill() {
+        val closeAt = text.indexOf(QuoteMarks.CLOSE)
+        val after = text.removeRange(closeAt, closeAt + 1)
+        val ranges = QuoteMarks.brokenRanges(text, after)!!
+        val healed = ranges.asReversed().fold(after) { current, range -> current.removeRange(range) }
+        assertEquals("Why  and not weekly?", healed)
+    }
+
+    @Test
+    fun typingAroundThePillIsUntouched() {
+        assertEquals(emptyList<IntRange>(), QuoteMarks.brokenRanges(text, text.replace("Why", "So why")))
+        assertNull(QuoteMarks.brokenRanges(text, text.replace("cache is", "cache really is")))
+    }
+
+    @Test
+    fun sendingExpandsPillsIntoQuoteBlocksInPlace() {
+        assertEquals("Why\n\n> the cache is cleared on every launch\n\nand not weekly?", QuoteMarks.expand(text))
+        assertEquals("Why “the cache is cleared on every launch” and not weekly?", QuoteMarks.plain(text))
+    }
+
+    @Test
+    fun labelsKeepFifteenCharactersOnOneLine() {
+        val label = QuoteMarks.label("the cache is cleared on every launch")
+        assertEquals("the cache is cl…", label.replace('\u00A0', ' '))
+        assertTrue(' ' !in label)
+        val pill = QuoteMarks.display(text).pills.single()
+        assertEquals(4, pill.visualStart)
+    }
+}

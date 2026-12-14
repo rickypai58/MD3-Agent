@@ -1,1 +1,26 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbnRlcm5hbCBmdW4gcGllU3dlZXBzKHZhbHVlczogTGlzdDxEb3VibGU+LCBtaW5Td2VlcDogRmxvYXQsIGZ1bGxDaXJjbGU6IEZsb2F0ID0gRlVMTF9UVVJOKTogTGlzdDxGbG9hdD4gewogICAgdmFsIHNob3duID0gdmFsdWVzLmluZGljZXMuZmlsdGVyIHsgdmFsdWVzW2l0XSA+IDAgfQogICAgaWYgKHNob3duLmlzRW1wdHkoKSkgcmV0dXJuIHZhbHVlcy5tYXAgeyAwZiB9CiAgICBpZiAoc2hvd24uc2l6ZSAqIG1pblN3ZWVwID49IGZ1bGxDaXJjbGUpIHJldHVybiB2YWx1ZXMubWFwIHsgaWYgKGl0ID4gMCkgZnVsbENpcmNsZSAvIHNob3duLnNpemUgZWxzZSAwZiB9CiAgICB2YWwgcGlubmVkID0gbXV0YWJsZVNldE9mPEludD4oKQogICAgd2hpbGUgKHRydWUpIHsKICAgICAgICB2YWwgZnJlZSA9IHNob3duLmZpbHRlck5vdChwaW5uZWQ6OmNvbnRhaW5zKQogICAgICAgIHZhbCBidWRnZXQgPSBmdWxsQ2lyY2xlIC0gcGlubmVkLnNpemUgKiBtaW5Td2VlcAogICAgICAgIHZhbCBmcmVlVG90YWwgPSBmcmVlLnN1bU9mIHsgdmFsdWVzW2l0XSB9CiAgICAgICAgdmFsIHRvb1NtYWxsID0gZnJlZS5maWx0ZXIgeyB2YWx1ZXNbaXRdIC8gZnJlZVRvdGFsICogYnVkZ2V0IDwgbWluU3dlZXAgfQogICAgICAgIGlmICh0b29TbWFsbC5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgcmV0dXJuIHZhbHVlcy5pbmRpY2VzLm1hcCB7IGluZGV4IC0+CiAgICAgICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgICAgICBpbmRleCBpbiBwaW5uZWQgLT4gbWluU3dlZXAKICAgICAgICAgICAgICAgICAgICBpbmRleCBpbiBmcmVlIC0+ICh2YWx1ZXNbaW5kZXhdIC8gZnJlZVRvdGFsICogYnVkZ2V0KS50b0Zsb2F0KCkKICAgICAgICAgICAgICAgICAgICBlbHNlIC0+IDBmCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcGlubmVkICs9IHRvb1NtYWxsCiAgICB9Cn0KCnByaXZhdGUgY29uc3QgdmFsIEZVTExfVFVSTiA9IDM2MGYK
+package dev.huecoder.md3agent.feature.chat
+
+internal fun pieSweeps(values: List<Double>, minSweep: Float, fullCircle: Float = FULL_TURN): List<Float> {
+    val shown = values.indices.filter { values[it] > 0 }
+    if (shown.isEmpty()) return values.map { 0f }
+    if (shown.size * minSweep >= fullCircle) return values.map { if (it > 0) fullCircle / shown.size else 0f }
+    val pinned = mutableSetOf<Int>()
+    while (true) {
+        val free = shown.filterNot(pinned::contains)
+        val budget = fullCircle - pinned.size * minSweep
+        val freeTotal = free.sumOf { values[it] }
+        val tooSmall = free.filter { values[it] / freeTotal * budget < minSweep }
+        if (tooSmall.isEmpty()) {
+            return values.indices.map { index ->
+                when {
+                    index in pinned -> minSweep
+                    index in free -> (values[index] / freeTotal * budget).toFloat()
+                    else -> 0f
+                }
+            }
+        }
+        pinned += tooSmall
+    }
+}
+
+private const val FULL_TURN = 360f

@@ -1,1 +1,99 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMucGhvbmUKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wuR2xvYmFsS2V5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wuT2JzZXJ2ZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5jb250cm9sLlN3aXBlRGlyZWN0aW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuVG9vbEFyZ3VtZW50RXhjZXB0aW9uCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uQXJyYXkKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25PYmplY3QKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25QcmltaXRpdmUKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLmJ1aWxkSnNvbk9iamVjdAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uaW50CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5qc29uT2JqZWN0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5wdXQKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE5vdE51bGwKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFBob25lQWN0aW9uU2NoZW1hVGVzdCB7CiAgICBwcml2YXRlIHZhbCBzY2hlbWEgPSBQaG9uZUFjdGlvblNjaGVtYS5wYXJhbWV0ZXJzKCkKICAgIHByaXZhdGUgdmFsIHByb3BlcnRpZXMgPSBzY2hlbWEuZ2V0VmFsdWUoInByb3BlcnRpZXMiKS5qc29uT2JqZWN0CiAgICBwcml2YXRlIHZhbCBzdGVwcyA9IHByb3BlcnRpZXMuZ2V0VmFsdWUoInN0ZXBzIikuanNvbk9iamVjdAogICAgcHJpdmF0ZSB2YWwgc3RlcFByb3BlcnRpZXMgPSBzdGVwcy5nZXRWYWx1ZSgiaXRlbXMiKS5qc29uT2JqZWN0LmdldFZhbHVlKCJwcm9wZXJ0aWVzIikuanNvbk9iamVjdAoKICAgIHByaXZhdGUgZnVuIEpzb25PYmplY3QubmFtZXMoa2V5OiBTdHJpbmcpOiBMaXN0PFN0cmluZz4gPSBnZXRWYWx1ZShrZXkpLmxldCB7IChpdCBhcyBKc29uQXJyYXkpLm1hcCB7IGl0ZW0gLT4gKGl0ZW0gYXMgSnNvblByaW1pdGl2ZSkuY29udGVudCB9IH0KCiAgICBwcml2YXRlIGZ1biBKc29uT2JqZWN0LmVudW1PZihwcm9wZXJ0eTogU3RyaW5nKTogTGlzdDxTdHJpbmc+ID0gZ2V0VmFsdWUocHJvcGVydHkpLmpzb25PYmplY3QubmFtZXMoImVudW0iKQoKICAgIEBUZXN0CiAgICBmdW4gYHRoZSBhY3Rpb24gbGlzdCBpcyBleGFjdGx5IHdoYXQgdGhlIHBhcnNlciB1bmRlcnN0YW5kc2AoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKFBob25lUmVxdWVzdFBhcnNlci5BQ1RJT05fTkFNRVMsIHByb3BlcnRpZXMuZW51bU9mKCJhY3Rpb24iKSkKICAgICAgICBhc3NlcnRFcXVhbHMoUGhvbmVSZXF1ZXN0UGFyc2VyLkFDVElPTl9OQU1FUywgc3RlcFByb3BlcnRpZXMuZW51bU9mKCJhY3Rpb24iKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBldmVyeSBhZHZlcnRpc2VkIGFjdGlvbiByZWFjaGVzIGEgcGFyc2VyIGJyYW5jaGAoKSB7CiAgICAgICAgUGhvbmVSZXF1ZXN0UGFyc2VyLkFDVElPTl9OQU1FUy5mb3JFYWNoIHsgbmFtZSAtPgogICAgICAgICAgICB2YWwgZmFpbHVyZSA9IHJ1bkNhdGNoaW5nIHsgUGhvbmVSZXF1ZXN0UGFyc2VyLnBhcnNlKGJ1aWxkSnNvbk9iamVjdCB7IHB1dCgiYWN0aW9uIiwgbmFtZSkgfSkgfS5leGNlcHRpb25Pck51bGwoKQoKICAgICAgICAgICAgYXNzZXJ0VHJ1ZSgiJG5hbWUgaXMgdW5rbm93biB0byB0aGUgcGFyc2VyIiwgZmFpbHVyZSA9PSBudWxsIHx8IChmYWlsdXJlIGlzIFRvb2xBcmd1bWVudEV4Y2VwdGlvbiAmJiBmYWlsdXJlLm1lc3NhZ2U/LnN0YXJ0c1dpdGgoIlVua25vd24gYWN0aW9uIikgPT0gZmFsc2UpKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIHN0ZXAgdGFrZXMgZXZlcnkgYWN0aW9uIGZpZWxkIGFuZCBub25lIG9mIHRoZSBiYXRjaCBjb250cm9sc2AoKSB7CiAgICAgICAgdmFsIGJhdGNoQ29udHJvbHMgPSBzZXRPZigic3RlcHMiLCAib2JzZXJ2ZSIsICJvbl9lcnJvciIsICJyZXR1cm5fdG9fY2hhdCIpCgogICAgICAgIGFzc2VydEVxdWFscyhwcm9wZXJ0aWVzLmtleXMgLSBiYXRjaENvbnRyb2xzLCBzdGVwUHJvcGVydGllcy5rZXlzKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgc3RlcCBoYXMgdG8gbmFtZSBpdHMgYWN0aW9uIGFuZCB0aGUgYmF0Y2ggaXMgYm91bmRlZCBsaWtlIHRoZSBwYXJzZXJgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoImFjdGlvbiIpLCBzdGVwcy5nZXRWYWx1ZSgiaXRlbXMiKS5qc29uT2JqZWN0Lm5hbWVzKCJyZXF1aXJlZCIpKQogICAgICAgIGFzc2VydEVxdWFscyhQaG9uZVJlcXVlc3RQYXJzZXIuTUFYX1NURVBTLCBzdGVwcy5nZXRWYWx1ZSgibWF4SXRlbXMiKS5sZXQgeyAoaXQgYXMgSnNvblByaW1pdGl2ZSkuaW50IH0pCiAgICAgICAgYXNzZXJ0VHJ1ZShzY2hlbWEubmFtZXMoInJlcXVpcmVkIikuaXNFbXB0eSgpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGVudW1zIG1hdGNoIHRoZSB2YWx1ZXMgdGhlIHBhcnNlciBhY2NlcHRzYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoT2JzZXJ2ZS5lbnRyaWVzLm1hcCB7IGl0LmtleSB9LCBwcm9wZXJ0aWVzLmVudW1PZigib2JzZXJ2ZSIpKQogICAgICAgIGFzc2VydEVxdWFscyhHbG9iYWxLZXkuZW50cmllcy5tYXAgeyBpdC5rZXkgfSwgcHJvcGVydGllcy5lbnVtT2YoImtleSIpKQogICAgICAgIGFzc2VydEVxdWFscyhTd2lwZURpcmVjdGlvbi5lbnRyaWVzLm1hcCB7IGl0LmtleSB9LCBwcm9wZXJ0aWVzLmVudW1PZigiZGlyZWN0aW9uIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFBob25lQWN0aW9uU2NoZW1hLkVSUk9SX1BPTElDSUVTLCBwcm9wZXJ0aWVzLmVudW1PZigib25fZXJyb3IiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoUGhvbmVBY3Rpb25TY2hlbWEuV0FJVF9DT05ESVRJT05TLCBwcm9wZXJ0aWVzLmVudW1PZigiY29uZGl0aW9uIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZXZlcnkgYWR2ZXJ0aXNlZCB3YWl0IGNvbmRpdGlvbiBhbmQga2V5IHBhcnNlc2AoKSB7CiAgICAgICAgUGhvbmVBY3Rpb25TY2hlbWEuV0FJVF9DT05ESVRJT05TLmZvckVhY2ggeyBjb25kaXRpb24gLT4KICAgICAgICAgICAgdmFsIHJlcXVlc3QgPSBidWlsZEpzb25PYmplY3QgewogICAgICAgICAgICAgICAgcHV0KCJhY3Rpb24iLCAid2FpdF9mb3IiKQogICAgICAgICAgICAgICAgcHV0KCJjb25kaXRpb24iLCBjb25kaXRpb24pCiAgICAgICAgICAgICAgICBwdXQoInRleHQiLCAieCIpCiAgICAgICAgICAgICAgICBwdXQoImFwcCIsICJ4IikKICAgICAgICAgICAgICAgIHB1dCgidGltZW91dF9tcyIsIDFfMDAwKQogICAgICAgICAgICB9CgogICAgICAgICAgICBhc3NlcnRFcXVhbHMoMSwgUGhvbmVSZXF1ZXN0UGFyc2VyLnBhcnNlKHJlcXVlc3QpLnN0ZXBzLnNpemUpCiAgICAgICAgfQogICAgICAgIEdsb2JhbEtleS5lbnRyaWVzLmZvckVhY2ggeyBrZXkgLT4KICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIFBob25lUmVxdWVzdFBhcnNlci5wYXJzZShidWlsZEpzb25PYmplY3QgeyBwdXQoImFjdGlvbiIsICJwcmVzcyIpOyBwdXQoImtleSIsIGtleS5rZXkpIH0pLnN0ZXBzLnNpemUpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgdGFyZ2V0IGRlc2NyaWJlcyBpdHMgb3duIGZpZWxkc2AoKSB7CiAgICAgICAgdmFsIHRhcmdldCA9IHByb3BlcnRpZXMuZ2V0VmFsdWUoInRhcmdldCIpLmpzb25PYmplY3QuZ2V0VmFsdWUoInByb3BlcnRpZXMiKS5qc29uT2JqZWN0CgogICAgICAgIGFzc2VydEVxdWFscyhzZXRPZigidGV4dCIsICJpZCIsICJyb2xlIiwgImV4YWN0IiwgImluZGV4IiksIHRhcmdldC5rZXlzKQogICAgICAgIGFzc2VydE5vdE51bGwoc3RlcFByb3BlcnRpZXMuZ2V0VmFsdWUoInRhcmdldCIpLmpzb25PYmplY3RbInByb3BlcnRpZXMiXSkKICAgICAgICBhc3NlcnRGYWxzZShzdGVwUHJvcGVydGllcy5nZXRWYWx1ZSgidGFyZ2V0IikuanNvbk9iamVjdC5jb250YWluc0tleSgiZGVzY3JpcHRpb24iKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzYXkgaXMgY2FwcGVkIGluIHRoZSBzY2hlbWFgKCkgewogICAgICAgIGFzc2VydEVxdWFscyg2MCwgKHByb3BlcnRpZXMuZ2V0VmFsdWUoInNheSIpLmpzb25PYmplY3QuZ2V0VmFsdWUoIm1heExlbmd0aCIpIGFzIEpzb25QcmltaXRpdmUpLmludCkKICAgIH0KfQo=
+package dev.huecoder.md3agent.tools.phone
+
+import dev.huecoder.md3agent.system.control.GlobalKey
+import dev.huecoder.md3agent.system.control.Observe
+import dev.huecoder.md3agent.system.control.SwipeDirection
+import dev.huecoder.md3agent.tools.ToolArgumentException
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.int
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.put
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class PhoneActionSchemaTest {
+    private val schema = PhoneActionSchema.parameters()
+    private val properties = schema.getValue("properties").jsonObject
+    private val steps = properties.getValue("steps").jsonObject
+    private val stepProperties = steps.getValue("items").jsonObject.getValue("properties").jsonObject
+
+    private fun JsonObject.names(key: String): List<String> = getValue(key).let { (it as JsonArray).map { item -> (item as JsonPrimitive).content } }
+
+    private fun JsonObject.enumOf(property: String): List<String> = getValue(property).jsonObject.names("enum")
+
+    @Test
+    fun `the action list is exactly what the parser understands`() {
+        assertEquals(PhoneRequestParser.ACTION_NAMES, properties.enumOf("action"))
+        assertEquals(PhoneRequestParser.ACTION_NAMES, stepProperties.enumOf("action"))
+    }
+
+    @Test
+    fun `every advertised action reaches a parser branch`() {
+        PhoneRequestParser.ACTION_NAMES.forEach { name ->
+            val failure = runCatching { PhoneRequestParser.parse(buildJsonObject { put("action", name) }) }.exceptionOrNull()
+
+            assertTrue("$name is unknown to the parser", failure == null || (failure is ToolArgumentException && failure.message?.startsWith("Unknown action") == false))
+        }
+    }
+
+    @Test
+    fun `a step takes every action field and none of the batch controls`() {
+        val batchControls = setOf("steps", "observe", "on_error", "return_to_chat")
+
+        assertEquals(properties.keys - batchControls, stepProperties.keys)
+    }
+
+    @Test
+    fun `a step has to name its action and the batch is bounded like the parser`() {
+        assertEquals(listOf("action"), steps.getValue("items").jsonObject.names("required"))
+        assertEquals(PhoneRequestParser.MAX_STEPS, steps.getValue("maxItems").let { (it as JsonPrimitive).int })
+        assertTrue(schema.names("required").isEmpty())
+    }
+
+    @Test
+    fun `enums match the values the parser accepts`() {
+        assertEquals(Observe.entries.map { it.key }, properties.enumOf("observe"))
+        assertEquals(GlobalKey.entries.map { it.key }, properties.enumOf("key"))
+        assertEquals(SwipeDirection.entries.map { it.key }, properties.enumOf("direction"))
+        assertEquals(PhoneActionSchema.ERROR_POLICIES, properties.enumOf("on_error"))
+        assertEquals(PhoneActionSchema.WAIT_CONDITIONS, properties.enumOf("condition"))
+    }
+
+    @Test
+    fun `every advertised wait condition and key parses`() {
+        PhoneActionSchema.WAIT_CONDITIONS.forEach { condition ->
+            val request = buildJsonObject {
+                put("action", "wait_for")
+                put("condition", condition)
+                put("text", "x")
+                put("app", "x")
+                put("timeout_ms", 1_000)
+            }
+
+            assertEquals(1, PhoneRequestParser.parse(request).steps.size)
+        }
+        GlobalKey.entries.forEach { key ->
+            assertEquals(1, PhoneRequestParser.parse(buildJsonObject { put("action", "press"); put("key", key.key) }).steps.size)
+        }
+    }
+
+    @Test
+    fun `a target describes its own fields`() {
+        val target = properties.getValue("target").jsonObject.getValue("properties").jsonObject
+
+        assertEquals(setOf("text", "id", "role", "exact", "index"), target.keys)
+        assertNotNull(stepProperties.getValue("target").jsonObject["properties"])
+        assertFalse(stepProperties.getValue("target").jsonObject.containsKey("description"))
+    }
+
+    @Test
+    fun `say is capped in the schema`() {
+        assertEquals(60, (properties.getValue("say").jsonObject.getValue("maxLength") as JsonPrimitive).int)
+    }
+}

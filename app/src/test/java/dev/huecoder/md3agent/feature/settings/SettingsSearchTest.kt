@@ -1,1 +1,33 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBTZXR0aW5nc1NlYXJjaFRlc3QgewogICAgcHJpdmF0ZSB2YWwgcm93cyA9IGxpc3RPZigKICAgICAgICBTZXR0aW5nc1NlYXJjaFJvdyhTZXR0aW5nc1BhZ2UuUEhPTkVfVVNFLCAiUGhvbmUgdXNlIiwgIkNhcGFiaWxpdGllcyIpLAogICAgICAgIFNldHRpbmdzU2VhcmNoUm93KFNldHRpbmdzUGFnZS5QSE9ORV9VU0UsICJDdXJzb3Igc2l6ZSIsICJQaG9uZSB1c2Ug4oC6IEN1cnNvciIpLAogICAgICAgIFNldHRpbmdzU2VhcmNoUm93KFNldHRpbmdzUGFnZS5BUFBFQVJBTkNFLCAiVmlicmF0aW9uIHN0cmVuZ3RoIiwgIkFwcGVhcmFuY2Ug4oC6IEZlZWRiYWNrIiksCiAgICApCgogICAgQFRlc3QKICAgIGZ1biBibGFua1F1ZXJ5RmluZHNOb3RoaW5nKCkgewogICAgICAgIGFzc2VydFRydWUoU2V0dGluZ3NTZWFyY2guZmlsdGVyKHJvd3MsICIgICIpLmlzRW1wdHkoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIG1hdGNoZXNUaXRsZUNhc2VJbnNlbnNpdGl2ZSgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJWaWJyYXRpb24gc3RyZW5ndGgiKSwgU2V0dGluZ3NTZWFyY2guZmlsdGVyKHJvd3MsICJWSUJSQSIpLm1hcCB7IGl0LnRpdGxlIH0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBldmVyeVdvcmRNdXN0TWF0Y2hUaXRsZU9yUGF0aCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJDdXJzb3Igc2l6ZSIpLCBTZXR0aW5nc1NlYXJjaC5maWx0ZXIocm93cywgInBob25lIGN1cnNvciIpLm1hcCB7IGl0LnRpdGxlIH0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biB0aXRsZU1hdGNoZXNDb21lQmVmb3JlUGF0aE1hdGNoZXMoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiUGhvbmUgdXNlIiwgIkN1cnNvciBzaXplIiksIFNldHRpbmdzU2VhcmNoLmZpbHRlcihyb3dzLCAicGhvbmUiKS5tYXAgeyBpdC50aXRsZSB9KQogICAgfQp9Cg==
+package dev.huecoder.md3agent.feature.settings
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class SettingsSearchTest {
+    private val rows = listOf(
+        SettingsSearchRow(SettingsPage.PHONE_USE, "Phone use", "Capabilities"),
+        SettingsSearchRow(SettingsPage.PHONE_USE, "Cursor size", "Phone use › Cursor"),
+        SettingsSearchRow(SettingsPage.APPEARANCE, "Vibration strength", "Appearance › Feedback"),
+    )
+
+    @Test
+    fun blankQueryFindsNothing() {
+        assertTrue(SettingsSearch.filter(rows, "  ").isEmpty())
+    }
+
+    @Test
+    fun matchesTitleCaseInsensitive() {
+        assertEquals(listOf("Vibration strength"), SettingsSearch.filter(rows, "VIBRA").map { it.title })
+    }
+
+    @Test
+    fun everyWordMustMatchTitleOrPath() {
+        assertEquals(listOf("Cursor size"), SettingsSearch.filter(rows, "phone cursor").map { it.title })
+    }
+
+    @Test
+    fun titleMatchesComeBeforePathMatches() {
+        assertEquals(listOf("Phone use", "Cursor size"), SettingsSearch.filter(rows, "phone").map { it.title })
+    }
+}

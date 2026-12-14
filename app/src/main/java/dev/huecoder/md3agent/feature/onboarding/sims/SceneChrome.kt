@@ -1,1 +1,37 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nLnNpbXMKCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uYmFja2dyb3VuZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQm94U2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZHJhdy5jbGlwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuRHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmRlbGF5CgpAQ29tcG9zYWJsZQpmdW4gU2NlbmVGcmFtZShtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwgaGVpZ2h0OiBEcCA9IFNDRU5FX0hFSUdIVCwgY29udGVudDogQENvbXBvc2FibGUgQm94U2NvcGUuKCkgLT4gVW5pdCkgewogICAgQm94KAogICAgICAgIG1vZGlmaWVyCiAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAuaGVpZ2h0KGhlaWdodCkKICAgICAgICAgICAgLmNsaXAoUm91bmRlZENvcm5lclNoYXBlKFNDRU5FX0NPUk5FUikpCiAgICAgICAgICAgIC5iYWNrZ3JvdW5kKE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZUNvbnRhaW5lckxvdyksCiAgICAgICAgY29udGVudCA9IGNvbnRlbnQsCiAgICApCn0KCnN1c3BlbmQgZnVuIHR5cGVJbnRvKHRleHQ6IFN0cmluZywgY2hhck1pbGxpczogTG9uZywgcHVibGlzaDogKEludCkgLT4gVW5pdCkgewogICAgZm9yIChjb3VudCBpbiAxLi50ZXh0Lmxlbmd0aCkgewogICAgICAgIHB1Ymxpc2goY291bnQpCiAgICAgICAgZGVsYXkoY2hhck1pbGxpcykKICAgIH0KfQoKdmFsIFNDRU5FX0hFSUdIVCA9IDI0MC5kcApwcml2YXRlIHZhbCBTQ0VORV9DT1JORVIgPSAyNC5kcAo=
+package dev.huecoder.md3agent.feature.onboarding.sims
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxScope
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.delay
+
+@Composable
+fun SceneFrame(modifier: Modifier = Modifier, height: Dp = SCENE_HEIGHT, content: @Composable BoxScope.() -> Unit) {
+    Box(
+        modifier
+            .fillMaxWidth()
+            .height(height)
+            .clip(RoundedCornerShape(SCENE_CORNER))
+            .background(MaterialTheme.colorScheme.surfaceContainerLow),
+        content = content,
+    )
+}
+
+suspend fun typeInto(text: String, charMillis: Long, publish: (Int) -> Unit) {
+    for (count in 1..text.length) {
+        publish(count)
+        delay(charMillis)
+    }
+}
+
+val SCENE_HEIGHT = 240.dp
+private val SCENE_CORNER = 24.dp

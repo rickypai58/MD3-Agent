@@ -1,1 +1,13 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0CgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuRm9sZGVyRW50aXR5CgpkYXRhIGNsYXNzIEZvbGRlckxvb2sodmFsIGdseXBoOiBDaGF0R2x5cGg/LCB2YWwgdGludDogQ2hhdFRpbnQpIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHZhbCBEZWZhdWx0ID0gRm9sZGVyTG9vayhnbHlwaCA9IG51bGwsIHRpbnQgPSBDaGF0VGludC5EZWZhdWx0KQoKICAgICAgICBmdW4gb2YoaWNvbktleTogU3RyaW5nPywgY29sb3JLZXk6IFN0cmluZz8pID0gRm9sZGVyTG9vayhDaGF0R2x5cGgub2YoaWNvbktleSksIENoYXRUaW50Lm9mKGNvbG9yS2V5KSA/OiBDaGF0VGludC5EZWZhdWx0KQogICAgfQp9Cgp2YWwgRm9sZGVyRW50aXR5Lmxvb2s6IEZvbGRlckxvb2sgZ2V0KCkgPSBGb2xkZXJMb29rLm9mKGljb25LZXksIGNvbG9yS2V5KQo=
+package dev.huecoder.md3agent.data.chat
+
+import dev.huecoder.md3agent.data.db.FolderEntity
+
+data class FolderLook(val glyph: ChatGlyph?, val tint: ChatTint) {
+    companion object {
+        val Default = FolderLook(glyph = null, tint = ChatTint.Default)
+
+        fun of(iconKey: String?, colorKey: String?) = FolderLook(ChatGlyph.of(iconKey), ChatTint.of(colorKey) ?: ChatTint.Default)
+    }
+}
+
+val FolderEntity.look: FolderLook get() = FolderLook.of(iconKey, colorKey)

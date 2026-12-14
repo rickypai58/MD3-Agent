@@ -1,1 +1,28 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuZmlsZXMKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQWN0aXZpdHlOb3RGb3VuZEV4Y2VwdGlvbgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlRvYXN0CmltcG9ydCBhbmRyb2lkeC5jb3JlLmNvbnRlbnQuRmlsZVByb3ZpZGVyCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZmlsZXMuVmlld2FibGVGaWxlCgpmdW4gQ29udGV4dC5vcGVuRmlsZSh0YXJnZXQ6IFZpZXdhYmxlRmlsZSkgewogICAgdmFsIHVyaSA9IHRyeSB7CiAgICAgICAgRmlsZVByb3ZpZGVyLmdldFVyaUZvckZpbGUodGhpcywgIiRwYWNrYWdlTmFtZSRGSUxFX1BST1ZJREVSX1NVRkZJWCIsIHRhcmdldC5maWxlLCB0YXJnZXQubmFtZSkKICAgIH0gY2F0Y2ggKGU6IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbikgewogICAgICAgIFRvYXN0Lm1ha2VUZXh0KHRoaXMsIGdldFN0cmluZyhSLnN0cmluZy5jaGF0X2F0dGFjaG1lbnRfbm9fdmlld2VyLCB0YXJnZXQubmFtZSksIFRvYXN0LkxFTkdUSF9TSE9SVCkuc2hvdygpCiAgICAgICAgcmV0dXJuCiAgICB9CiAgICB2YWwgaW50ZW50ID0gSW50ZW50KEludGVudC5BQ1RJT05fVklFVykKICAgICAgICAuc2V0RGF0YUFuZFR5cGUodXJpLCB0YXJnZXQubWltZVR5cGUpCiAgICAgICAgLmFkZEZsYWdzKEludGVudC5GTEFHX0dSQU5UX1JFQURfVVJJX1BFUk1JU1NJT04gb3IgSW50ZW50LkZMQUdfQUNUSVZJVFlfTkVXX1RBU0spCiAgICB0cnkgewogICAgICAgIHN0YXJ0QWN0aXZpdHkoaW50ZW50KQogICAgfSBjYXRjaCAoZTogQWN0aXZpdHlOb3RGb3VuZEV4Y2VwdGlvbikgewogICAgICAgIFRvYXN0Lm1ha2VUZXh0KHRoaXMsIGdldFN0cmluZyhSLnN0cmluZy5jaGF0X2F0dGFjaG1lbnRfbm9fdmlld2VyLCB0YXJnZXQubmFtZSksIFRvYXN0LkxFTkdUSF9TSE9SVCkuc2hvdygpCiAgICB9Cn0KCnByaXZhdGUgY29uc3QgdmFsIEZJTEVfUFJPVklERVJfU1VGRklYID0gIi5maWxlcyIK
+package dev.huecoder.md3agent.ui.files
+
+import android.content.ActivityNotFoundException
+import android.content.Context
+import android.content.Intent
+import android.widget.Toast
+import androidx.core.content.FileProvider
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.files.ViewableFile
+
+fun Context.openFile(target: ViewableFile) {
+    val uri = try {
+        FileProvider.getUriForFile(this, "$packageName$FILE_PROVIDER_SUFFIX", target.file, target.name)
+    } catch (e: IllegalArgumentException) {
+        Toast.makeText(this, getString(R.string.chat_attachment_no_viewer, target.name), Toast.LENGTH_SHORT).show()
+        return
+    }
+    val intent = Intent(Intent.ACTION_VIEW)
+        .setDataAndType(uri, target.mimeType)
+        .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_NEW_TASK)
+    try {
+        startActivity(intent)
+    } catch (e: ActivityNotFoundException) {
+        Toast.makeText(this, getString(R.string.chat_attachment_no_viewer, target.name), Toast.LENGTH_SHORT).show()
+    }
+}
+
+private const val FILE_PROVIDER_SUFFIX = ".files"

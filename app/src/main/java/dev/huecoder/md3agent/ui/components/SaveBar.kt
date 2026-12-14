@@ -1,1 +1,101 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmFuaW1hdGVDb2xvckFzU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5iYWNrZ3JvdW5kCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuV2luZG93SW5zZXRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5pbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQubmF2aWdhdGlvbkJhcnMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5zaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnVuaW9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LndpbmRvd0luc2V0c1BhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkFsZXJ0RGlhbG9nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5CdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkJ1dHRvbkRlZmF1bHRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0QnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkltbXV0YWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkJydXNoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdSZXNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLk1hdGVyaWFsU3ltYm9scwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkNoZWNrCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmhhcHRpY3MuY2xpY2tIYXB0aWNzCgpASW1tdXRhYmxlCmRhdGEgY2xhc3MgU2F2ZUFjdGlvbigKICAgIHZhbCBpc0RpcnR5OiBCb29sZWFuLAogICAgdmFsIGNhblNhdmU6IEJvb2xlYW4sCiAgICB2YWwgb25TYXZlOiAoKSAtPiBVbml0LAopIHsKICAgIHZhbCBpc0VuYWJsZWQ6IEJvb2xlYW4gZ2V0KCkgPSBpc0RpcnR5ICYmIGNhblNhdmUKfQoKQENvbXBvc2FibGUKZnVuIFN0aWNreVNhdmVCYXIoYWN0aW9uOiBTYXZlQWN0aW9uLCBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllcikgewogICAgdmFsIHN1cmZhY2UgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnN1cmZhY2UKICAgIHZhbCBnbG93IGJ5IGFuaW1hdGVDb2xvckFzU3RhdGUoCiAgICAgICAgdGFyZ2V0VmFsdWUgPSBpZiAoYWN0aW9uLmlzRW5hYmxlZCkgTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5wcmltYXJ5LmNvcHkoYWxwaGEgPSBHTE9XX0FMUEhBKSBlbHNlIENvbG9yLlRyYW5zcGFyZW50LAogICAgICAgIGxhYmVsID0gInNhdmVHbG93IiwKICAgICkKICAgIEJveCgKICAgICAgICBtb2RpZmllcgogICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgLmJhY2tncm91bmQoQnJ1c2gudmVydGljYWxHcmFkaWVudCgwZiB0byBzdXJmYWNlLmNvcHkoYWxwaGEgPSAwZiksIEZBREVfRU5EIHRvIHN1cmZhY2UsIDFmIHRvIHN1cmZhY2UpKQogICAgICAgICAgICAuYmFja2dyb3VuZChCcnVzaC52ZXJ0aWNhbEdyYWRpZW50KGxpc3RPZihDb2xvci5UcmFuc3BhcmVudCwgZ2xvdykpKQogICAgICAgICAgICAud2luZG93SW5zZXRzUGFkZGluZyhXaW5kb3dJbnNldHMubmF2aWdhdGlvbkJhcnMudW5pb24oV2luZG93SW5zZXRzLmltZSkpCiAgICAgICAgICAgIC5wYWRkaW5nKHN0YXJ0ID0gMTYuZHAsIGVuZCA9IDE2LmRwLCB0b3AgPSAyMC5kcCwgYm90dG9tID0gMTIuZHApLAogICAgKSB7CiAgICAgICAgQnV0dG9uKAogICAgICAgICAgICBvbkNsaWNrID0gYWN0aW9uLm9uU2F2ZSwKICAgICAgICAgICAgZW5hYmxlZCA9IGFjdGlvbi5pc0VuYWJsZWQsCiAgICAgICAgICAgIHNoYXBlcyA9IEJ1dHRvbkRlZmF1bHRzLnNoYXBlcygpLAogICAgICAgICAgICBjb250ZW50UGFkZGluZyA9IEJ1dHRvbkRlZmF1bHRzLk1lZGl1bUNvbnRlbnRQYWRkaW5nLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICkgewogICAgICAgICAgICBJY29uKE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLkNoZWNrLCBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsLCBtb2RpZmllciA9IE1vZGlmaWVyLnNpemUoQnV0dG9uRGVmYXVsdHMuSWNvblNpemUpKQogICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgc3RyaW5nUmVzb3VyY2UoaWYgKGFjdGlvbi5pc0RpcnR5KSBSLnN0cmluZy5zZXR0aW5nc19zYXZlIGVsc2UgUi5zdHJpbmcuc2V0dGluZ3Nfc2F2ZWQpLAogICAgICAgICAgICAgICAgTW9kaWZpZXIucGFkZGluZyhzdGFydCA9IEJ1dHRvbkRlZmF1bHRzLkljb25TcGFjaW5nKSwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKZnVuIFVuc2F2ZWRDaGFuZ2VzRGlhbG9nKAogICAgY2FuU2F2ZTogQm9vbGVhbiwKICAgIG9uU2F2ZTogKCkgLT4gVW5pdCwKICAgIG9uRGlzY2FyZDogKCkgLT4gVW5pdCwKICAgIG9uRGlzbWlzczogKCkgLT4gVW5pdCwKKSB7CiAgICBBbGVydERpYWxvZygKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmNsaWNrSGFwdGljcygpLAogICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSBvbkRpc21pc3MsCiAgICAgICAgdGl0bGUgPSB7IFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcudW5zYXZlZF90aXRsZSkpIH0sCiAgICAgICAgdGV4dCA9IHsKICAgICAgICAgICAgVGV4dChzdHJpbmdSZXNvdXJjZShpZiAoY2FuU2F2ZSkgUi5zdHJpbmcudW5zYXZlZF9ib2R5IGVsc2UgUi5zdHJpbmcudW5zYXZlZF9ib2R5X2ludmFsaWQpKQogICAgICAgIH0sCiAgICAgICAgY29uZmlybUJ1dHRvbiA9IHsKICAgICAgICAgICAgUm93IHsKICAgICAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IG9uRGlzY2FyZCkgeyBUZXh0KHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnVuc2F2ZWRfZGlzY2FyZCkpIH0KICAgICAgICAgICAgICAgIGlmIChjYW5TYXZlKSBUZXh0QnV0dG9uKG9uQ2xpY2sgPSBvblNhdmUpIHsgVGV4dChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc19zYXZlKSkgfQogICAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICBkaXNtaXNzQnV0dG9uID0geyBUZXh0QnV0dG9uKG9uQ2xpY2sgPSBvbkRpc21pc3MpIHsgVGV4dChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy51bnNhdmVkX2tlZXBfZWRpdGluZykpIH0gfSwKICAgICkKfQoKcHJpdmF0ZSBjb25zdCB2YWwgR0xPV19BTFBIQSA9IDAuMDhmCgpwcml2YXRlIGNvbnN0IHZhbCBGQURFX0VORCA9IDAuMjJmCg==
+package dev.huecoder.md3agent.ui.components
+
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.ime
+import androidx.compose.foundation.layout.navigationBars
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.union
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Immutable
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Check
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.ui.haptics.clickHaptics
+
+@Immutable
+data class SaveAction(
+    val isDirty: Boolean,
+    val canSave: Boolean,
+    val onSave: () -> Unit,
+) {
+    val isEnabled: Boolean get() = isDirty && canSave
+}
+
+@Composable
+fun StickySaveBar(action: SaveAction, modifier: Modifier = Modifier) {
+    val surface = MaterialTheme.colorScheme.surface
+    val glow by animateColorAsState(
+        targetValue = if (action.isEnabled) MaterialTheme.colorScheme.primary.copy(alpha = GLOW_ALPHA) else Color.Transparent,
+        label = "saveGlow",
+    )
+    Box(
+        modifier
+            .fillMaxWidth()
+            .background(Brush.verticalGradient(0f to surface.copy(alpha = 0f), FADE_END to surface, 1f to surface))
+            .background(Brush.verticalGradient(listOf(Color.Transparent, glow)))
+            .windowInsetsPadding(WindowInsets.navigationBars.union(WindowInsets.ime))
+            .padding(start = 16.dp, end = 16.dp, top = 20.dp, bottom = 12.dp),
+    ) {
+        Button(
+            onClick = action.onSave,
+            enabled = action.isEnabled,
+            shapes = ButtonDefaults.shapes(),
+            contentPadding = ButtonDefaults.MediumContentPadding,
+            modifier = Modifier.fillMaxWidth(),
+        ) {
+            Icon(MaterialSymbols.Rounded.Check, contentDescription = null, modifier = Modifier.size(ButtonDefaults.IconSize))
+            Text(
+                stringResource(if (action.isDirty) R.string.settings_save else R.string.settings_saved),
+                Modifier.padding(start = ButtonDefaults.IconSpacing),
+            )
+        }
+    }
+}
+
+@Composable
+fun UnsavedChangesDialog(
+    canSave: Boolean,
+    onSave: () -> Unit,
+    onDiscard: () -> Unit,
+    onDismiss: () -> Unit,
+) {
+    AlertDialog(
+        modifier = Modifier.clickHaptics(),
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.unsaved_title)) },
+        text = {
+            Text(stringResource(if (canSave) R.string.unsaved_body else R.string.unsaved_body_invalid))
+        },
+        confirmButton = {
+            Row {
+                TextButton(onClick = onDiscard) { Text(stringResource(R.string.unsaved_discard)) }
+                if (canSave) TextButton(onClick = onSave) { Text(stringResource(R.string.settings_save)) }
+            }
+        },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.unsaved_keep_editing)) } },
+    )
+}
+
+private const val GLOW_ALPHA = 0.08f
+
+private const val FADE_END = 0.22f

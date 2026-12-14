@@ -1,1 +1,20 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uU3RyaW5nUmVzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5SCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Td2lwZUFjdGlvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuRHJvcGRvd25PcHRpb24KCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBzd2lwZU9wdGlvbnMoKTogTGlzdDxEcm9wZG93bk9wdGlvbjxTd2lwZUFjdGlvbj4+ID0gU3dpcGVBY3Rpb24uZW50cmllcy5tYXAgeyBEcm9wZG93bk9wdGlvbihpdCwgc3RyaW5nUmVzb3VyY2UoaXQubGFiZWwpKSB9CgpAZ2V0OlN0cmluZ1Jlcwpwcml2YXRlIHZhbCBTd2lwZUFjdGlvbi5sYWJlbDogSW50CiAgICBnZXQoKSA9IHdoZW4gKHRoaXMpIHsKICAgICAgICBTd2lwZUFjdGlvbi5OT05FIC0+IFIuc3RyaW5nLnN3aXBlX2FjdGlvbl9ub25lCiAgICAgICAgU3dpcGVBY3Rpb24uVFJBU0ggLT4gUi5zdHJpbmcuc3dpcGVfYWN0aW9uX3RyYXNoCiAgICAgICAgU3dpcGVBY3Rpb24uQVJDSElWRSAtPiBSLnN0cmluZy5zd2lwZV9hY3Rpb25fYXJjaGl2ZQogICAgICAgIFN3aXBlQWN0aW9uLk1PVkUgLT4gUi5zdHJpbmcuc3dpcGVfYWN0aW9uX21vdmUKICAgIH0K
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.annotation.StringRes
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.res.stringResource
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.settings.SwipeAction
+import dev.huecoder.md3agent.ui.components.DropdownOption
+
+@Composable
+internal fun swipeOptions(): List<DropdownOption<SwipeAction>> = SwipeAction.entries.map { DropdownOption(it, stringResource(it.label)) }
+
+@get:StringRes
+private val SwipeAction.label: Int
+    get() = when (this) {
+        SwipeAction.NONE -> R.string.swipe_action_none
+        SwipeAction.TRASH -> R.string.swipe_action_trash
+        SwipeAction.ARCHIVE -> R.string.swipe_action_archive
+        SwipeAction.MOVE -> R.string.swipe_action_move
+    }

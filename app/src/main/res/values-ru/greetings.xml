@@ -1,1 +1,63 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDxzdHJpbmctYXJyYXkgbmFtZT0iZ3JlZXRpbmdzX2FueSI+CiAgICAgICAgPGl0ZW0+0KfQtdC8INC/0L7QvNC+0YfRjD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+0J4g0YfRkdC8INC00YPQvNCw0LXRiNGMPzwvaXRlbT4KICAgICAgICA8aXRlbT7QndCw0LQg0YfQtdC8INC/0L7RgNCw0LHQvtGC0LDQtdC8PzwvaXRlbT4KICAgICAgICA8aXRlbT7QodC/0YDQsNGI0LjQstCw0Lkg0YfRgtC+INGD0LPQvtC00L3QvjwvaXRlbT4KICAgICAgICA8aXRlbT7QoSDRh9C10LPQviDQvdCw0YfQvdGR0Lw/PC9pdGVtPgogICAgICAgIDxpdGVtPtCn0YLQviDQvdGD0LbQvdC+INGB0LTQtdC70LDRgtGMPzwvaXRlbT4KICAgICAgICA8aXRlbT7QryDQvdCwINGB0LLRj9C30Lg8L2l0ZW0+CiAgICAgICAgPGl0ZW0+0JrQsNC60LjQtSDQv9C70LDQvdGLPzwvaXRlbT4KICAgICAgICA8aXRlbT7QldGB0YLRjCDQstC+0L/RgNC+0YE/PC9pdGVtPgogICAgICAgIDxpdGVtPtCU0LDQstCw0Lkg0YfRgtC+LdC90LjQsdGD0LTRjCDRgdC00LXQu9Cw0LXQvDwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJncmVldGluZ3NfbW9ybmluZyI+CiAgICAgICAgPGl0ZW0+0JTQvtCx0YDQvtC1INGD0YLRgNC+ISDQp9C10Lwg0L/QvtC80L7Rh9GMPzwvaXRlbT4KICAgICAgICA8aXRlbT7Qo9GC0YDQviEg0JrQsNC60LjQtSDQv9C70LDQvdGLINC90LAg0LTQtdC90Yw/PC9pdGVtPgogICAgICAgIDxpdGVtPtCd0L7QstGL0Lkg0LTQtdC90Ywg4oCUINC90L7QstGL0LUg0LjQtNC10Lg/PC9pdGVtPgogICAgICAgIDxpdGVtPtCh0L3QsNGH0LDQu9CwINC60L7RhNC1LCDQv9C+0YLQvtC8INCy0L7Qv9GA0L7RgdGLPzwvaXRlbT4KICAgICAgICA8aXRlbT7QlNC+0LHRgNC+0LUg0YPRgtGA0L4hINChINGH0LXQs9C+INC90LDRh9C90ZHQvD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+0JTQvtCx0YDQvtC1INGD0YLRgNC+ISDQp9GC0L4g0YMg0L3QsNGBINGB0LXQs9C+0LTQvdGPPzwvaXRlbT4KICAgICAgICA8aXRlbT7QoSDQtNC+0LHRgNGL0Lwg0YPRgtGA0L7QvCEg0KfRgtC+INC90YPQttC90L4/PC9pdGVtPgogICAgICAgIDxpdGVtPtCj0YLRgNC+INC00L7QsdGA0L7QtSEg0J4g0YfRkdC8INC/0L7Qs9C+0LLQvtGA0LjQvD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+0JTQvtCx0YDQvtC1INGD0YLRgNC+ISDQp9GC0L4g0LIg0YHQv9C40YHQutC1INC00LXQuz88L2l0ZW0+CiAgICAgICAgPGl0ZW0+0KDQsNC90L3QuNC5INGB0YLQsNGA0YIhINCn0YLQviDQtNC10LvQsNC10Lw/PC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CiAgICA8c3RyaW5nLWFycmF5IG5hbWU9ImdyZWV0aW5nc19kYXkiPgogICAgICAgIDxpdGVtPtCU0L7QsdGA0YvQuSDQtNC10L3RjCEg0KfQtdC8INC/0L7QvNC+0YfRjD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+0J/RgNC40LLQtdGCISDQmtCw0Log0L/RgNC+0YXQvtC00LjRgiDQtNC10L3RjD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+0KfQtdC8INC30LDQudC80ZHQvNGB0Y8g0L/QvtGB0LvQtSDQvtCx0LXQtNCwPzwvaXRlbT4KICAgICAgICA8aXRlbT7QldGB0YLRjCDQstC+0L/RgNC+0YEg0L3QsCDQvtCx0LXQtNC1PzwvaXRlbT4KICAgICAgICA8aXRlbT7QlNC+0LHRgNGL0Lkg0LTQtdC90YwhINCd0LDQtCDRh9C10Lwg0YDQsNCx0L7RgtCw0LXQvD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+0JfQsNCz0YDRg9C20LXQvdC90YvQuSDQtNC10L3RjD8g0J/QvtC80L7Qs9GDPC9pdGVtPgogICAgICAgIDxpdGVtPtCn0LXQvCDQt9Cw0LnQvNGR0LzRgdGPINC00L3RkdC8PzwvaXRlbT4KICAgICAgICA8aXRlbT7Qp9GC0L4g0YHQvdGP0YLRjCDRgSDRgtCy0L7QuNGFINC/0LvQtdGHPzwvaXRlbT4KICAgICAgICA8aXRlbT7QodC00LXQu9Cw0LXQvCDQtNC10L3RjCDQv9GA0L7QtNGD0LrRgtC40LLQvdGL0Lw8L2l0ZW0+CiAgICAgICAgPGl0ZW0+0JTQvtCx0YDRi9C5INC00LXQvdGMISDQp9GC0L4g0L3Rg9C20L3Qvj88L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KICAgIDxzdHJpbmctYXJyYXkgbmFtZT0iZ3JlZXRpbmdzX2V2ZW5pbmciPgogICAgICAgIDxpdGVtPtCU0L7QsdGA0YvQuSDQstC10YfQtdGAISDQp9C10Lwg0L/QvtC80L7Rh9GMPzwvaXRlbT4KICAgICAgICA8aXRlbT7QktC10YfQtdGAISDQniDRh9GR0Lwg0LTRg9C80LDQtdGI0Yw/PC9pdGVtPgogICAgICAgIDxpdGVtPtCa0LDQuiDQv9GA0L7RiNGR0Lsg0LTQtdC90Yw/PC9pdGVtPgogICAgICAgIDxpdGVtPtCX0LDQstC10YDRiNCw0LXQvCDQtNC10L3RjCDQuNC70Lgg0L3QsNGH0LjQvdCw0LXQvD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+0JTQvtCx0YDRi9C5INCy0LXRh9C10YAhINCn0LXQvCDQt9Cw0LnQvNGR0LzRgdGPPzwvaXRlbT4KICAgICAgICA8aXRlbT7Qn9C70LDQvdGLINC90LAg0LLQtdGH0LXRgD8g0JTQsNCy0LDQuSDQvtCx0YHRg9C00LjQvDwvaXRlbT4KICAgICAgICA8aXRlbT7QldGJ0ZEg0LIg0YHRgtGA0L7Rjj8g0KfRgtC+INC90YPQttC90L4/PC9pdGVtPgogICAgICAgIDxpdGVtPtCe0YLQtNC+0YXQvdGD0YLRjCDQuNC70Lgg0YfRgtC+LdGC0L4g0L/QvtGB0YLRgNC+0LjRgtGMPzwvaXRlbT4KICAgICAgICA8aXRlbT7QlNC+0LHRgNGL0Lkg0LLQtdGH0LXRgCEg0KfRgtC+INC90L7QstC+0LPQvj88L2l0ZW0+CiAgICAgICAgPGl0ZW0+0KfRgtC+INGA0LXRiNCw0LXQvCDRjdGC0LjQvCDQstC10YfQtdGA0L7QvD88L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KICAgIDxzdHJpbmctYXJyYXkgbmFtZT0iZ3JlZXRpbmdzX25pZ2h0Ij4KICAgICAgICA8aXRlbT7QndC1INGB0L/QuNGI0Yw/INCeINGH0ZHQvCDQtNGD0LzQsNC10YjRjD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+0J3QvtGH0L3Ri9C1INC80YvRgdC70Lg/PC9pdGVtPgogICAgICAgIDxpdGVtPtCd0LUg0YHQv9C40YLRgdGPPyDQlNCw0LLQsNC5INC/0L7Qs9C+0LLQvtGA0LjQvDwvaXRlbT4KICAgICAgICA8aXRlbT7QndC+0YfQvdCw0Y8g0YHQvNC10L3QsDog0YfQtdC8INC/0L7QvNC+0YfRjD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+0J3QvtGH0Ywg0LTQu9C40L3QvdCw0Y8uINCn0YLQviDQtNC10LvQsNC10Lw/PC9pdGVtPgogICAgICAgIDxpdGVtPtCg0LDQsdC+0YLQsNC10YjRjCDQtNC+0L/QvtC30LTQvdCwPzwvaXRlbT4KICAgICAgICA8aXRlbT7QotC40YjQuNC90LAg0LLQvtC60YDRg9CzLiDQniDRh9GR0Lwg0LTRg9C80LDQtdGI0Yw/PC9pdGVtPgogICAgICAgIDxpdGVtPtCj0LbQtSDQv9C+0LfQtNC90L4uINCn0YLQviDRgNC10YjQsNC10Lw/PC9pdGVtPgogICAgICAgIDxpdGVtPtCf0L7Qu9GD0L3QvtGH0L3Ri9C1INC40LTQtdC4INC/0YDQuNCy0LXRgtGB0YLQstGD0Y7RgtGB0Y88L2l0ZW0+CiAgICAgICAgPGl0ZW0+0JHQvtC00YDRgdGC0LLRg9C10Lw/INCn0LXQvCDQv9C+0LzQvtGH0Yw/PC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CjwvcmVzb3VyY2VzPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="greetings_any">
+        <item>Чем помочь?</item>
+        <item>О чём думаешь?</item>
+        <item>Над чем поработаем?</item>
+        <item>Спрашивай что угодно</item>
+        <item>С чего начнём?</item>
+        <item>Что нужно сделать?</item>
+        <item>Я на связи</item>
+        <item>Какие планы?</item>
+        <item>Есть вопрос?</item>
+        <item>Давай что-нибудь сделаем</item>
+    </string-array>
+    <string-array name="greetings_morning">
+        <item>Доброе утро! Чем помочь?</item>
+        <item>Утро! Какие планы на день?</item>
+        <item>Новый день — новые идеи?</item>
+        <item>Сначала кофе, потом вопросы?</item>
+        <item>Доброе утро! С чего начнём?</item>
+        <item>Доброе утро! Что у нас сегодня?</item>
+        <item>С добрым утром! Что нужно?</item>
+        <item>Утро доброе! О чём поговорим?</item>
+        <item>Доброе утро! Что в списке дел?</item>
+        <item>Ранний старт! Что делаем?</item>
+    </string-array>
+    <string-array name="greetings_day">
+        <item>Добрый день! Чем помочь?</item>
+        <item>Привет! Как проходит день?</item>
+        <item>Чем займёмся после обеда?</item>
+        <item>Есть вопрос на обеде?</item>
+        <item>Добрый день! Над чем работаем?</item>
+        <item>Загруженный день? Помогу</item>
+        <item>Чем займёмся днём?</item>
+        <item>Что снять с твоих плеч?</item>
+        <item>Сделаем день продуктивным</item>
+        <item>Добрый день! Что нужно?</item>
+    </string-array>
+    <string-array name="greetings_evening">
+        <item>Добрый вечер! Чем помочь?</item>
+        <item>Вечер! О чём думаешь?</item>
+        <item>Как прошёл день?</item>
+        <item>Завершаем день или начинаем?</item>
+        <item>Добрый вечер! Чем займёмся?</item>
+        <item>Планы на вечер? Давай обсудим</item>
+        <item>Ещё в строю? Что нужно?</item>
+        <item>Отдохнуть или что-то построить?</item>
+        <item>Добрый вечер! Что нового?</item>
+        <item>Что решаем этим вечером?</item>
+    </string-array>
+    <string-array name="greetings_night">
+        <item>Не спишь? О чём думаешь?</item>
+        <item>Ночные мысли?</item>
+        <item>Не спится? Давай поговорим</item>
+        <item>Ночная смена: чем помочь?</item>
+        <item>Ночь длинная. Что делаем?</item>
+        <item>Работаешь допоздна?</item>
+        <item>Тишина вокруг. О чём думаешь?</item>
+        <item>Уже поздно. Что решаем?</item>
+        <item>Полуночные идеи приветствуются</item>
+        <item>Бодрствуем? Чем помочь?</item>
+    </string-array>
+</resources>

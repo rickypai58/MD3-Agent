@@ -1,1 +1,118 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5waG9uZXVzZQoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5iYWNrZ3JvdW5kCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uZ2VzdHVyZXMuZGV0ZWN0VGFwR2VzdHVyZXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQm94CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud2lkdGhJbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5CdXR0b25EZWZhdWx0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuRmlsbGVkVG9uYWxCdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHRCdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5pbnB1dC5wb2ludGVyLnBvaW50ZXJJbnB1dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5NYXRlcmlhbFN5bWJvbHMKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5Ub3VjaF9hcHAKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5SCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uLkFwcHJvdmFsRGVjaXNpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5jb252ZXJzYXRpb24uUGVuZGluZ1Byb21wdAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmNvbnZlcnNhdGlvbi5Qcm9tcHRBbnN3ZXIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLmNoYXQuQXBwcm92YWxDYXJkCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0LlByb21wdENhcmQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLmNoYXQuUHJvbXB0UGFuZWwKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLmNoYXQuVG9vbENhbGxVaQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmhhcHRpY3MuY2xpY2tIYXB0aWNzCgpzZWFsZWQgaW50ZXJmYWNlIE1vZGFsUmVxdWVzdCB7CiAgICBkYXRhIGNsYXNzIFByb21wdCh2YWwgcGVuZGluZzogUGVuZGluZ1Byb21wdCkgOiBNb2RhbFJlcXVlc3QKICAgIGRhdGEgY2xhc3MgQXBwcm92YWwodmFsIGNhbGw6IFRvb2xDYWxsVWkpIDogTW9kYWxSZXF1ZXN0CiAgICBkYXRhIG9iamVjdCBJbnRlcnJ1cHQgOiBNb2RhbFJlcXVlc3QKfQoKY2xhc3MgTW9kYWxBY3Rpb25zKAogICAgdmFsIG9uQW5zd2VyOiAoUGVuZGluZ1Byb21wdCwgUHJvbXB0QW5zd2VyKSAtPiBVbml0LAogICAgdmFsIG9uQXBwcm92YWw6IChUb29sQ2FsbFVpLCBBcHByb3ZhbERlY2lzaW9uKSAtPiBVbml0LAogICAgdmFsIG9uU3RvcEFnZW50OiAoKSAtPiBVbml0LAogICAgdmFsIG9uS2VlcFdvcmtpbmc6ICgpIC0+IFVuaXQsCikKCkBDb21wb3NhYmxlCmZ1biBQaG9uZU1vZGFsKHJlcXVlc3Q6IE1vZGFsUmVxdWVzdCwgYWN0aW9uczogTW9kYWxBY3Rpb25zKSB7CiAgICBCb3goCiAgICAgICAgY29udGVudEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXIsCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAuZmlsbE1heFNpemUoKQogICAgICAgICAgICAuYmFja2dyb3VuZChDb2xvci5CbGFjay5jb3B5KGFscGhhID0gU0NSSU1fQUxQSEEpKQogICAgICAgICAgICAucG9pbnRlcklucHV0KFVuaXQpIHsgZGV0ZWN0VGFwR2VzdHVyZXMgeyB9IH0KICAgICAgICAgICAgLnBhZGRpbmcoTU9EQUxfTUFSR0lOKSwKICAgICkgewogICAgICAgIHZhbCBjYXJkID0gTW9kaWZpZXIud2lkdGhJbihtYXggPSBNT0RBTF9NQVhfV0lEVEgpLmNsaWNrSGFwdGljcygpCiAgICAgICAgd2hlbiAocmVxdWVzdCkgewogICAgICAgICAgICBpcyBNb2RhbFJlcXVlc3QuUHJvbXB0IC0+IFdpdGhTdG9wQWdlbnQoYWN0aW9ucywgY2FyZCkgewogICAgICAgICAgICAgICAgUHJvbXB0UGFuZWwocmVxdWVzdC5wZW5kaW5nLCBvbkFuc3dlciA9IHsgYWN0aW9ucy5vbkFuc3dlcihyZXF1ZXN0LnBlbmRpbmcsIGl0KSB9LCBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlzIE1vZGFsUmVxdWVzdC5BcHByb3ZhbCAtPiBXaXRoU3RvcEFnZW50KGFjdGlvbnMsIGNhcmQpIHsKICAgICAgICAgICAgICAgIEFwcHJvdmFsQ2FyZChyZXF1ZXN0LmNhbGwsIG9uRGVjaXNpb24gPSB7IGFjdGlvbnMub25BcHByb3ZhbChyZXF1ZXN0LmNhbGwsIGl0KSB9LCBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKQogICAgICAgICAgICB9CiAgICAgICAgICAgIE1vZGFsUmVxdWVzdC5JbnRlcnJ1cHQgLT4gSW50ZXJydXB0Q2FyZChhY3Rpb25zLCBjYXJkKQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gV2l0aFN0b3BBZ2VudChhY3Rpb25zOiBNb2RhbEFjdGlvbnMsIG1vZGlmaWVyOiBNb2RpZmllciwgY2FyZDogQENvbXBvc2FibGUgKCkgLT4gVW5pdCkgewogICAgQ29sdW1uKG1vZGlmaWVyLCB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCksIGhvcml6b250YWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuRW5kKSB7CiAgICAgICAgY2FyZCgpCiAgICAgICAgRmlsbGVkVG9uYWxCdXR0b24oCiAgICAgICAgICAgIG9uQ2xpY2sgPSBhY3Rpb25zLm9uU3RvcEFnZW50LAogICAgICAgICAgICBzaGFwZXMgPSBCdXR0b25EZWZhdWx0cy5zaGFwZXMoKSwKICAgICAgICAgICAgY29sb3JzID0gQnV0dG9uRGVmYXVsdHMuZmlsbGVkVG9uYWxCdXR0b25Db2xvcnMoCiAgICAgICAgICAgICAgICBjb250YWluZXJDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuZXJyb3JDb250YWluZXIsCiAgICAgICAgICAgICAgICBjb250ZW50Q29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uRXJyb3JDb250YWluZXIsCiAgICAgICAgICAgICksCiAgICAgICAgKSB7IFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcucGhvbmVfdXNlX2ludGVycnVwdF9jb25maXJtKSkgfQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBJbnRlcnJ1cHRDYXJkKGFjdGlvbnM6IE1vZGFsQWN0aW9ucywgbW9kaWZpZXI6IE1vZGlmaWVyKSB7CiAgICBQcm9tcHRDYXJkKAogICAgICAgIGljb24gPSBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5Ub3VjaF9hcHAsCiAgICAgICAgaGVhZGVyID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcucGhvbmVfdXNlX3dvcmtpbmcpLAogICAgICAgIHRpdGxlID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcucGhvbmVfdXNlX2ludGVycnVwdF90aXRsZSksCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllciwKICAgICkgewogICAgICAgIFRleHQoCiAgICAgICAgICAgIHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnBob25lX3VzZV9pbnRlcnJ1cHRfYm9keSksCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0sCiAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICkKICAgICAgICBSb3coaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCwgQWxpZ25tZW50LkVuZCksIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkpIHsKICAgICAgICAgICAgVGV4dEJ1dHRvbihvbkNsaWNrID0gYWN0aW9ucy5vbktlZXBXb3JraW5nLCBzaGFwZXMgPSBCdXR0b25EZWZhdWx0cy5zaGFwZXMoKSkgeyBUZXh0KHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnBob25lX3VzZV9pbnRlcnJ1cHRfa2VlcCkpIH0KICAgICAgICAgICAgQnV0dG9uKAogICAgICAgICAgICAgICAgb25DbGljayA9IGFjdGlvbnMub25TdG9wQWdlbnQsCiAgICAgICAgICAgICAgICBzaGFwZXMgPSBCdXR0b25EZWZhdWx0cy5zaGFwZXMoKSwKICAgICAgICAgICAgICAgIGNvbG9ycyA9IEJ1dHRvbkRlZmF1bHRzLmJ1dHRvbkNvbG9ycygKICAgICAgICAgICAgICAgICAgICBjb250YWluZXJDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuZXJyb3IsCiAgICAgICAgICAgICAgICAgICAgY29udGVudENvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vbkVycm9yLAogICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgKSB7IFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcucGhvbmVfdXNlX2ludGVycnVwdF9jb25maXJtKSkgfQogICAgICAgIH0KICAgIH0KfQoKcHJpdmF0ZSBjb25zdCB2YWwgU0NSSU1fQUxQSEEgPSAwLjU1Zgpwcml2YXRlIHZhbCBNT0RBTF9NQVJHSU4gPSAxNi5kcApwcml2YXRlIHZhbCBNT0RBTF9NQVhfV0lEVEggPSA0NDAuZHAK
+package dev.huecoder.md3agent.feature.phoneuse
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.FilledTonalButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Touch_app
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.conversation.ApprovalDecision
+import dev.huecoder.md3agent.conversation.PendingPrompt
+import dev.huecoder.md3agent.conversation.PromptAnswer
+import dev.huecoder.md3agent.feature.chat.ApprovalCard
+import dev.huecoder.md3agent.feature.chat.PromptCard
+import dev.huecoder.md3agent.feature.chat.PromptPanel
+import dev.huecoder.md3agent.feature.chat.ToolCallUi
+import dev.huecoder.md3agent.ui.haptics.clickHaptics
+
+sealed interface ModalRequest {
+    data class Prompt(val pending: PendingPrompt) : ModalRequest
+    data class Approval(val call: ToolCallUi) : ModalRequest
+    data object Interrupt : ModalRequest
+}
+
+class ModalActions(
+    val onAnswer: (PendingPrompt, PromptAnswer) -> Unit,
+    val onApproval: (ToolCallUi, ApprovalDecision) -> Unit,
+    val onStopAgent: () -> Unit,
+    val onKeepWorking: () -> Unit,
+)
+
+@Composable
+fun PhoneModal(request: ModalRequest, actions: ModalActions) {
+    Box(
+        contentAlignment = Alignment.Center,
+        modifier = Modifier
+            .fillMaxSize()
+            .background(Color.Black.copy(alpha = SCRIM_ALPHA))
+            .pointerInput(Unit) { detectTapGestures { } }
+            .padding(MODAL_MARGIN),
+    ) {
+        val card = Modifier.widthIn(max = MODAL_MAX_WIDTH).clickHaptics()
+        when (request) {
+            is ModalRequest.Prompt -> WithStopAgent(actions, card) {
+                PromptPanel(request.pending, onAnswer = { actions.onAnswer(request.pending, it) }, modifier = Modifier.fillMaxWidth())
+            }
+            is ModalRequest.Approval -> WithStopAgent(actions, card) {
+                ApprovalCard(request.call, onDecision = { actions.onApproval(request.call, it) }, modifier = Modifier.fillMaxWidth())
+            }
+            ModalRequest.Interrupt -> InterruptCard(actions, card)
+        }
+    }
+}
+
+@Composable
+private fun WithStopAgent(actions: ModalActions, modifier: Modifier, card: @Composable () -> Unit) {
+    Column(modifier, verticalArrangement = Arrangement.spacedBy(8.dp), horizontalAlignment = Alignment.End) {
+        card()
+        FilledTonalButton(
+            onClick = actions.onStopAgent,
+            shapes = ButtonDefaults.shapes(),
+            colors = ButtonDefaults.filledTonalButtonColors(
+                containerColor = MaterialTheme.colorScheme.errorContainer,
+                contentColor = MaterialTheme.colorScheme.onErrorContainer,
+            ),
+        ) { Text(stringResource(R.string.phone_use_interrupt_confirm)) }
+    }
+}
+
+@Composable
+private fun InterruptCard(actions: ModalActions, modifier: Modifier) {
+    PromptCard(
+        icon = MaterialSymbols.Rounded.Touch_app,
+        header = stringResource(R.string.phone_use_working),
+        title = stringResource(R.string.phone_use_interrupt_title),
+        modifier = modifier,
+    ) {
+        Text(
+            stringResource(R.string.phone_use_interrupt_body),
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.End), modifier = Modifier.fillMaxWidth()) {
+            TextButton(onClick = actions.onKeepWorking, shapes = ButtonDefaults.shapes()) { Text(stringResource(R.string.phone_use_interrupt_keep)) }
+            Button(
+                onClick = actions.onStopAgent,
+                shapes = ButtonDefaults.shapes(),
+                colors = ButtonDefaults.buttonColors(
+                    containerColor = MaterialTheme.colorScheme.error,
+                    contentColor = MaterialTheme.colorScheme.onError,
+                ),
+            ) { Text(stringResource(R.string.phone_use_interrupt_confirm)) }
+        }
+    }
+}
+
+private const val SCRIM_ALPHA = 0.55f
+private val MODAL_MARGIN = 16.dp
+private val MODAL_MAX_WIDTH = 440.dp

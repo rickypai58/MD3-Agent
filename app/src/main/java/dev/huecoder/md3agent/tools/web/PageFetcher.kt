@@ -1,1 +1,56 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMud2ViCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuRmV0Y2hCYWNrZW5kCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5GZXRjaFNldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubmV0Lkh0dHBDbGllbnRQcm92aWRlcgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50Lm5ldC5mZXRjaFRleHQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5Ub29sQXJndW1lbnRFeGNlcHRpb24KaW1wb3J0IG9raHR0cDMuSHR0cFVybAppbXBvcnQgb2todHRwMy5IdHRwVXJsLkNvbXBhbmlvbi50b0h0dHBVcmxPck51bGwKaW1wb3J0IG9raHR0cDMuUmVxdWVzdAoKZGF0YSBjbGFzcyBGZXRjaGVkUGFnZSh2YWwgdGl0bGU6IFN0cmluZz8sIHZhbCB0ZXh0OiBTdHJpbmcpCgpjbGFzcyBQYWdlRmV0Y2hlcihwcml2YXRlIHZhbCBodHRwQ2xpZW50czogSHR0cENsaWVudFByb3ZpZGVyKSB7CiAgICBzdXNwZW5kIGZ1biBmZXRjaCh1cmw6IEh0dHBVcmwsIHNldHRpbmdzOiBGZXRjaFNldHRpbmdzKTogRmV0Y2hlZFBhZ2UgPSB3aGVuIChzZXR0aW5ncy5iYWNrZW5kKSB7CiAgICAgICAgRmV0Y2hCYWNrZW5kLkRJUkVDVCAtPiBkaXJlY3QodXJsKQogICAgICAgIEZldGNoQmFja2VuZC5KSU5BX1JFQURFUiAtPiB0aHJvdWdoUmVhZGVyKEZldGNoU2V0dGluZ3MuSklOQV9SRUFERVJfVVJMLCBzZXR0aW5ncy5qaW5hQXBpS2V5LCB1cmwpCiAgICAgICAgRmV0Y2hCYWNrZW5kLkNVU1RPTSAtPiB0aHJvdWdoUmVhZGVyKHNldHRpbmdzLmN1c3RvbVVybCwgc2V0dGluZ3MuY3VzdG9tQXBpS2V5LCB1cmwpCiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBkaXJlY3QodXJsOiBIdHRwVXJsKTogRmV0Y2hlZFBhZ2UgewogICAgICAgIHZhbCByZXF1ZXN0ID0gUmVxdWVzdC5CdWlsZGVyKCkudXJsKHVybCkuaGVhZGVyKCJBY2NlcHQiLCAidGV4dC9odG1sLHRleHQvcGxhaW47cT0wLjksKi8qO3E9MC41IikuYnVpbGQoKQogICAgICAgIHJldHVybiBwYWdlT2YoaHR0cENsaWVudHMuY3VycmVudCgpLmZldGNoVGV4dChyZXF1ZXN0KSkKICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIHRocm91Z2hSZWFkZXIodGVtcGxhdGU6IFN0cmluZywgYXBpS2V5OiBTdHJpbmcsIHVybDogSHR0cFVybCk6IEZldGNoZWRQYWdlIHsKICAgICAgICB2YWwgcmVhZGVyVXJsID0gcmVhZGVyQWRkcmVzcyh0ZW1wbGF0ZSwgdXJsKQogICAgICAgIHZhbCByZXF1ZXN0ID0gUmVxdWVzdC5CdWlsZGVyKCkudXJsKHJlYWRlclVybCkKICAgICAgICAgICAgLmFwcGx5IHsgYXBpS2V5LnRyaW0oKS50YWtlSWYgeyBpdC5pc05vdEVtcHR5KCkgfT8ubGV0IHsgaGVhZGVyKCJBdXRob3JpemF0aW9uIiwgIkJlYXJlciAkaXQiKSB9IH0KICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICByZXR1cm4gcGFnZU9mKGh0dHBDbGllbnRzLmN1cnJlbnQoKS5mZXRjaFRleHQocmVxdWVzdCkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhZGVyQWRkcmVzcyh0ZW1wbGF0ZTogU3RyaW5nLCB1cmw6IEh0dHBVcmwpOiBIdHRwVXJsIHsKICAgICAgICB2YWwgdHJpbW1lZCA9IHRlbXBsYXRlLnRyaW0oKQogICAgICAgIGlmICh0cmltbWVkLmlzRW1wdHkoKSkgdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJQYWdlIHJlYWRlciBhZGRyZXNzIGlzIG5vdCBzZXQgaW4gdG9vbCBzZXR0aW5ncyIpCiAgICAgICAgdmFsIGZpbGxlZCA9IGlmIChGZXRjaFNldHRpbmdzLlVSTF9QTEFDRUhPTERFUiBpbiB0cmltbWVkKSB7CiAgICAgICAgICAgIHRyaW1tZWQucmVwbGFjZShGZXRjaFNldHRpbmdzLlVSTF9QTEFDRUhPTERFUiwgdXJsLnRvU3RyaW5nKCkpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdHJpbW1lZCArIHVybC50b1N0cmluZygpCiAgICAgICAgfQogICAgICAgIHJldHVybiBmaWxsZWQudG9IdHRwVXJsT3JOdWxsKCkgPzogdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJQYWdlIHJlYWRlciBhZGRyZXNzIGlzIG5vdCBhIHZhbGlkIFVSTDogXCIkdHJpbW1lZFwiIikKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwYWdlT2YoYm9keTogU3RyaW5nKTogRmV0Y2hlZFBhZ2UgPQogICAgICAgIGlmIChsb29rc0xpa2VIdG1sKGJvZHkpKSBGZXRjaGVkUGFnZShIdG1sVGV4dC50aXRsZShib2R5KSwgSHRtbFRleHQuZG9jdW1lbnQoYm9keSkpIGVsc2UgRmV0Y2hlZFBhZ2UobnVsbCwgYm9keS50cmltKCkpCgogICAgcHJpdmF0ZSBmdW4gbG9va3NMaWtlSHRtbChib2R5OiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICB2YWwgaGVhZCA9IGJvZHkudHJpbVN0YXJ0KCkudGFrZShIVE1MX1NOSUZGX0NIQVJTKS5sb3dlcmNhc2UoKQogICAgICAgIHJldHVybiBoZWFkLnN0YXJ0c1dpdGgoIjwhZG9jdHlwZSBodG1sIikgfHwgaGVhZC5zdGFydHNXaXRoKCI8aHRtbCIpIHx8ICI8Ym9keSIgaW4gaGVhZAogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIEhUTUxfU05JRkZfQ0hBUlMgPSAxXzAyNAogICAgfQp9Cg==
+package dev.huecoder.md3agent.tools.web
+
+import dev.huecoder.md3agent.data.settings.FetchBackend
+import dev.huecoder.md3agent.data.settings.FetchSettings
+import dev.huecoder.md3agent.net.HttpClientProvider
+import dev.huecoder.md3agent.net.fetchText
+import dev.huecoder.md3agent.tools.ToolArgumentException
+import okhttp3.HttpUrl
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+import okhttp3.Request
+
+data class FetchedPage(val title: String?, val text: String)
+
+class PageFetcher(private val httpClients: HttpClientProvider) {
+    suspend fun fetch(url: HttpUrl, settings: FetchSettings): FetchedPage = when (settings.backend) {
+        FetchBackend.DIRECT -> direct(url)
+        FetchBackend.JINA_READER -> throughReader(FetchSettings.JINA_READER_URL, settings.jinaApiKey, url)
+        FetchBackend.CUSTOM -> throughReader(settings.customUrl, settings.customApiKey, url)
+    }
+
+    private suspend fun direct(url: HttpUrl): FetchedPage {
+        val request = Request.Builder().url(url).header("Accept", "text/html,text/plain;q=0.9,*/*;q=0.5").build()
+        return pageOf(httpClients.current().fetchText(request))
+    }
+
+    private suspend fun throughReader(template: String, apiKey: String, url: HttpUrl): FetchedPage {
+        val readerUrl = readerAddress(template, url)
+        val request = Request.Builder().url(readerUrl)
+            .apply { apiKey.trim().takeIf { it.isNotEmpty() }?.let { header("Authorization", "Bearer $it") } }
+            .build()
+        return pageOf(httpClients.current().fetchText(request))
+    }
+
+    private fun readerAddress(template: String, url: HttpUrl): HttpUrl {
+        val trimmed = template.trim()
+        if (trimmed.isEmpty()) throw ToolArgumentException("Page reader address is not set in tool settings")
+        val filled = if (FetchSettings.URL_PLACEHOLDER in trimmed) {
+            trimmed.replace(FetchSettings.URL_PLACEHOLDER, url.toString())
+        } else {
+            trimmed + url.toString()
+        }
+        return filled.toHttpUrlOrNull() ?: throw ToolArgumentException("Page reader address is not a valid URL: \"$trimmed\"")
+    }
+
+    private fun pageOf(body: String): FetchedPage =
+        if (looksLikeHtml(body)) FetchedPage(HtmlText.title(body), HtmlText.document(body)) else FetchedPage(null, body.trim())
+
+    private fun looksLikeHtml(body: String): Boolean {
+        val head = body.trimStart().take(HTML_SNIFF_CHARS).lowercase()
+        return head.startsWith("<!doctype html") || head.startsWith("<html") || "<body" in head
+    }
+
+    private companion object {
+        const val HTML_SNIFF_CHARS = 1_024
+    }
+}

@@ -1,1 +1,30 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wKCm9iamVjdCBQaG9uZVNheSB7CiAgICBjb25zdCB2YWwgTUFYX0NIQVJTID0gNjAKCiAgICBwcml2YXRlIHZhbCBsaW5rcyA9IFJlZ2V4KCIiIiE/XFsoW15cXV0qKV1cKFteKV0qXCkiIiIpCiAgICBwcml2YXRlIHZhbCBsaW5lTWFya2VycyA9IFJlZ2V4KCIiIig/bSleXHMqKCN7MSw2fXw+fFstKypdKVxzKyIiIikKICAgIHByaXZhdGUgdmFsIGVtcGhhc2lzID0gUmVnZXgoIiIiWypgfl0rfCg/PCFbXHB7TH1ccHtOfV0pXyt8XysoPyFbXHB7TH1ccHtOfV0pIiIiKQogICAgcHJpdmF0ZSB2YWwgd2hpdGVzcGFjZSA9IFJlZ2V4KCIiIlxzKyIiIikKICAgIHByaXZhdGUgY29uc3QgdmFsIFFVT1RFUyA9ICJcIifigJzigJ3igJjigJnCq8K7IgoKICAgIGZ1biBjbGVhbihyYXc6IFN0cmluZz8pOiBTdHJpbmc/IHsKICAgICAgICB2YWwgcGxhaW4gPSByYXcub3JFbXB0eSgpCiAgICAgICAgICAgIC5yZXBsYWNlKGxpbmtzLCAiJDEiKQogICAgICAgICAgICAucmVwbGFjZShsaW5lTWFya2VycywgIiIpCiAgICAgICAgICAgIC5yZXBsYWNlKGVtcGhhc2lzLCAiIikKICAgICAgICAgICAgLnJlcGxhY2Uod2hpdGVzcGFjZSwgIiAiKQogICAgICAgICAgICAudHJpbSgpCiAgICAgICAgICAgIC50cmltIHsgaXQgaW4gUVVPVEVTIH0KICAgICAgICAgICAgLnRyaW0oKQogICAgICAgIGlmIChwbGFpbi5pc0VtcHR5KCkpIHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIGlmIChwbGFpbi5sZW5ndGggPD0gTUFYX0NIQVJTKSBwbGFpbiBlbHNlIHNob3J0ZW5lZChwbGFpbikKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzaG9ydGVuZWQodGV4dDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgcm9vbSA9IHRleHQudGFrZShNQVhfQ0hBUlMgLSAxKQogICAgICAgIHZhbCBjdXQgPSByb29tLmxhc3RJbmRleE9mKCcgJykudGFrZUlmIHsgaXQgPj0gTUFYX0NIQVJTIC8gMiB9ID86IHJvb20ubGVuZ3RoCiAgICAgICAgcmV0dXJuIHJvb20udGFrZShjdXQpLnRyaW1FbmQoJywnLCAnLicsICc7JywgJzonLCAnLScsICcgJykgKyAi4oCmIgogICAgfQp9Cg==
+package dev.huecoder.md3agent.system.control
+
+object PhoneSay {
+    const val MAX_CHARS = 60
+
+    private val links = Regex("""!?\[([^\]]*)]\([^)]*\)""")
+    private val lineMarkers = Regex("""(?m)^\s*(#{1,6}|>|[-+*])\s+""")
+    private val emphasis = Regex("""[*`~]+|(?<![\p{L}\p{N}])_+|_+(?![\p{L}\p{N}])""")
+    private val whitespace = Regex("""\s+""")
+    private const val QUOTES = "\"'“”‘’«»"
+
+    fun clean(raw: String?): String? {
+        val plain = raw.orEmpty()
+            .replace(links, "$1")
+            .replace(lineMarkers, "")
+            .replace(emphasis, "")
+            .replace(whitespace, " ")
+            .trim()
+            .trim { it in QUOTES }
+            .trim()
+        if (plain.isEmpty()) return null
+        return if (plain.length <= MAX_CHARS) plain else shortened(plain)
+    }
+
+    private fun shortened(text: String): String {
+        val room = text.take(MAX_CHARS - 1)
+        val cut = room.lastIndexOf(' ').takeIf { it >= MAX_CHARS / 2 } ?: room.length
+        return room.take(cut).trimEnd(',', '.', ';', ':', '-', ' ') + "…"
+    }
+}

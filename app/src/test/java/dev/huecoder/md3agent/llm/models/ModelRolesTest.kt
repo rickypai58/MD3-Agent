@@ -1,1 +1,65 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLm1vZGVscwoKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkFwaUZvcm1hdAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBNb2RlbFJvbGVzVGVzdCB7CiAgICBwcml2YXRlIGZ1biBtb2RlbHModmFyYXJnIGlkczogU3RyaW5nKSA9IGlkcy5tYXAoOjpNb2RlbEluZm8pCgogICAgQFRlc3QKICAgIGZ1biBgb3BlbmFpIHJlY29nbml0aW9uIHN1Z2dlc3RzIHdoaXNwZXIgYW5kIHRyYW5zY3JpYmUgbW9kZWxzYCgpIHsKICAgICAgICB2YWwgc3BsaXQgPSBNb2RlbFJvbGVzLnJlY29nbml0aW9uKEFwaUZvcm1hdC5PUEVOQUksIG1vZGVscygiZ3B0LTRvIiwgIndoaXNwZXItMSIsICJncHQtNG8tbWluaS10cmFuc2NyaWJlIiwgImdwdC00by1taW5pLXR0cyIpKQoKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJ3aGlzcGVyLTEiLCAiZ3B0LTRvLW1pbmktdHJhbnNjcmliZSIpLCBzcGxpdC5zdWdnZXN0ZWQubWFwIHsgaXQuaWQgfSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJncHQtNG8iLCAiZ3B0LTRvLW1pbmktdHRzIiksIHNwbGl0Lm90aGVycy5tYXAgeyBpdC5pZCB9KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgc2VydmVyIHdpdGggdW5mYW1pbGlhciBuYW1lcyBzaG93cyBldmVyeXRoaW5nIGFzIHN1Z2dlc3RlZGAoKSB7CiAgICAgICAgdmFsIHNwbGl0ID0gTW9kZWxSb2xlcy5yZWNvZ25pdGlvbihBcGlGb3JtYXQuT1BFTkFJLCBtb2RlbHMoImxvY2FsLWFzci1zbWFsbCIsICJsb2NhbC1hc3ItbGFyZ2UiKSkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigibG9jYWwtYXNyLXNtYWxsIiwgImxvY2FsLWFzci1sYXJnZSIpLCBzcGxpdC5zdWdnZXN0ZWQubWFwIHsgaXQuaWQgfSkKICAgICAgICBhc3NlcnRFcXVhbHMoZW1wdHlMaXN0PE1vZGVsSW5mbz4oKSwgc3BsaXQub3RoZXJzKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGVsZXZlbmxhYnMgcmVjb2duaXRpb24gaXMgdGhlIGZpeGVkIHNjcmliZSBsaXN0YCgpIHsKICAgICAgICB2YWwgc3BsaXQgPSBNb2RlbFJvbGVzLnJlY29nbml0aW9uKEFwaUZvcm1hdC5FTEVWRU5MQUJTLCBtb2RlbHMoImVsZXZlbl9tdWx0aWxpbmd1YWxfdjIiKSkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigic2NyaWJlX3YyIiwgInNjcmliZV92Ml90dXJibyIsICJzY3JpYmVfdjJfbWVkaWNhbCIpLCBzcGxpdC5zdWdnZXN0ZWQubWFwIHsgaXQuaWQgfSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBnZW1pbmkgcmVjb2duaXRpb24gbmVlZHMgZ2VuZXJhdGUgY29udGVudCBhbmQgc2tpcHMgc3BlZWNoIGFuZCBpbWFnZSBtb2RlbHNgKCkgewogICAgICAgIGZ1biBtb2RlbChpZDogU3RyaW5nLCB2YXJhcmcgbWV0aG9kczogU3RyaW5nKSA9IE1vZGVsSW5mbyhpZCwgZGV0YWlscyA9IE1vZGVsRGV0YWlscyhtZXRob2RzID0gbWV0aG9kcy50b0xpc3QoKSkpCiAgICAgICAgdmFsIHNwbGl0ID0gTW9kZWxSb2xlcy5yZWNvZ25pdGlvbigKICAgICAgICAgICAgQXBpRm9ybWF0LkdFTUlOSSwKICAgICAgICAgICAgbGlzdE9mKAogICAgICAgICAgICAgICAgbW9kZWwoImdlbWluaS0yLjUtZmxhc2giLCAiZ2VuZXJhdGVDb250ZW50IiksCiAgICAgICAgICAgICAgICBtb2RlbCgiZ2VtaW5pLTIuNS1mbGFzaC1wcmV2aWV3LXR0cyIsICJnZW5lcmF0ZUNvbnRlbnQiKSwKICAgICAgICAgICAgICAgIG1vZGVsKCJnZW1pbmktZW1iZWRkaW5nLTAwMSIsICJlbWJlZENvbnRlbnQiKSwKICAgICAgICAgICAgKSwKICAgICAgICApCgogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoImdlbWluaS0yLjUtZmxhc2giKSwgc3BsaXQuc3VnZ2VzdGVkLm1hcCB7IGl0LmlkIH0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZWxldmVubGFicyBzcGVlY2ggaGlkZXMgdm9pY2UgY29udmVyc2lvbiBtb2RlbHNgKCkgewogICAgICAgIGZ1biBtb2RlbChpZDogU3RyaW5nLCBzcGVha3M6IEJvb2xlYW4pID0gTW9kZWxJbmZvKGlkLCBkZXRhaWxzID0gTW9kZWxEZXRhaWxzKGNhblNwZWFrID0gc3BlYWtzKSkKICAgICAgICB2YWwgc3BsaXQgPSBNb2RlbFJvbGVzLnNwZWVjaChBcGlGb3JtYXQuRUxFVkVOTEFCUywgbGlzdE9mKG1vZGVsKCJlbGV2ZW5fdjMiLCB0cnVlKSwgbW9kZWwoImVsZXZlbl9tdWx0aWxpbmd1YWxfc3RzX3YyIiwgZmFsc2UpKSkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiZWxldmVuX3YzIiksIHNwbGl0LnN1Z2dlc3RlZC5tYXAgeyBpdC5pZCB9KQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoImVsZXZlbl9tdWx0aWxpbmd1YWxfc3RzX3YyIiksIHNwbGl0Lm90aGVycy5tYXAgeyBpdC5pZCB9KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGVtYmVkZGluZyBtb2RlbHMgYXJlIGZvdW5kIGJ5IG1ldGhvZCBvciBieSBuYW1lYCgpIHsKICAgICAgICB2YWwgd2l0aE1ldGhvZCA9IE1vZGVsSW5mbygiZ2VtaW5pLWVtYmVkZGluZy0yIiwgZGV0YWlscyA9IE1vZGVsRGV0YWlscyhtZXRob2RzID0gbGlzdE9mKCJlbWJlZENvbnRlbnQiKSkpCiAgICAgICAgdmFsIHNwbGl0ID0gTW9kZWxSb2xlcy5lbWJlZGRpbmcobGlzdE9mKHdpdGhNZXRob2QsIE1vZGVsSW5mbygidGV4dC1lbWJlZGRpbmctMy1zbWFsbCIpLCBNb2RlbEluZm8oImdwdC01IikpKQoKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJnZW1pbmktZW1iZWRkaW5nLTIiLCAidGV4dC1lbWJlZGRpbmctMy1zbWFsbCIpLCBzcGxpdC5zdWdnZXN0ZWQubWFwIHsgaXQuaWQgfSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJncHQtNSIpLCBzcGxpdC5vdGhlcnMubWFwIHsgaXQuaWQgfSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.llm.models
+
+import dev.huecoder.md3agent.data.settings.ApiFormat
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class ModelRolesTest {
+    private fun models(vararg ids: String) = ids.map(::ModelInfo)
+
+    @Test
+    fun `openai recognition suggests whisper and transcribe models`() {
+        val split = ModelRoles.recognition(ApiFormat.OPENAI, models("gpt-4o", "whisper-1", "gpt-4o-mini-transcribe", "gpt-4o-mini-tts"))
+
+        assertEquals(listOf("whisper-1", "gpt-4o-mini-transcribe"), split.suggested.map { it.id })
+        assertEquals(listOf("gpt-4o", "gpt-4o-mini-tts"), split.others.map { it.id })
+    }
+
+    @Test
+    fun `a server with unfamiliar names shows everything as suggested`() {
+        val split = ModelRoles.recognition(ApiFormat.OPENAI, models("local-asr-small", "local-asr-large"))
+
+        assertEquals(listOf("local-asr-small", "local-asr-large"), split.suggested.map { it.id })
+        assertEquals(emptyList<ModelInfo>(), split.others)
+    }
+
+    @Test
+    fun `elevenlabs recognition is the fixed scribe list`() {
+        val split = ModelRoles.recognition(ApiFormat.ELEVENLABS, models("eleven_multilingual_v2"))
+
+        assertEquals(listOf("scribe_v2", "scribe_v2_turbo", "scribe_v2_medical"), split.suggested.map { it.id })
+    }
+
+    @Test
+    fun `gemini recognition needs generate content and skips speech and image models`() {
+        fun model(id: String, vararg methods: String) = ModelInfo(id, details = ModelDetails(methods = methods.toList()))
+        val split = ModelRoles.recognition(
+            ApiFormat.GEMINI,
+            listOf(
+                model("gemini-2.5-flash", "generateContent"),
+                model("gemini-2.5-flash-preview-tts", "generateContent"),
+                model("gemini-embedding-001", "embedContent"),
+            ),
+        )
+
+        assertEquals(listOf("gemini-2.5-flash"), split.suggested.map { it.id })
+    }
+
+    @Test
+    fun `elevenlabs speech hides voice conversion models`() {
+        fun model(id: String, speaks: Boolean) = ModelInfo(id, details = ModelDetails(canSpeak = speaks))
+        val split = ModelRoles.speech(ApiFormat.ELEVENLABS, listOf(model("eleven_v3", true), model("eleven_multilingual_sts_v2", false)))
+
+        assertEquals(listOf("eleven_v3"), split.suggested.map { it.id })
+        assertEquals(listOf("eleven_multilingual_sts_v2"), split.others.map { it.id })
+    }
+
+    @Test
+    fun `embedding models are found by method or by name`() {
+        val withMethod = ModelInfo("gemini-embedding-2", details = ModelDetails(methods = listOf("embedContent")))
+        val split = ModelRoles.embedding(listOf(withMethod, ModelInfo("text-embedding-3-small"), ModelInfo("gpt-5")))
+
+        assertEquals(listOf("gemini-embedding-2", "text-embedding-3-small"), split.suggested.map { it.id })
+        assertEquals(listOf("gpt-5"), split.others.map { it.id })
+    }
+}

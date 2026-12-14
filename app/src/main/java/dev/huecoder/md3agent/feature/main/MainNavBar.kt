@@ -1,1 +1,96 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5tYWluCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5TdHJpbmdSZXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLkFuaW1hdGVkVmlzaWJpbGl0eQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uZXhwYW5kSG9yaXpvbnRhbGx5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5mYWRlSW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmZhZGVPdXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLnNocmlua0hvcml6b250YWxseQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5QYWRkaW5nVmFsdWVzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQnV0dG9uRGVmYXVsdHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkZsb2F0aW5nVG9vbGJhckRlZmF1bHRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Ib3Jpem9udGFsRmxvYXRpbmdUb29sYmFyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Ub2dnbGVCdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRvZ2dsZUJ1dHRvbkRlZmF1bHRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy52ZWN0b3IuSW1hZ2VWZWN0b3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMuTWF0ZXJpYWxTeW1ib2xzCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuRWRpdF9zcXVhcmUKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5Gb2xkZXJfb3BlbgppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkZvcnVtCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuU2V0dGluZ3MKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5SCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkudGhlbWUuTGF5b3V0TW90aW9uCgplbnVtIGNsYXNzIE1haW5UYWIoQFN0cmluZ1JlcyB2YWwgbGFiZWw6IEludCwgdmFsIGljb246IEltYWdlVmVjdG9yKSB7CiAgICBDSEFUUyhSLnN0cmluZy5ob21lX3RpdGxlLCBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5Gb3J1bSksCiAgICBGSUxFUyhSLnN0cmluZy5maWxlc190aXRsZSwgTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuRm9sZGVyX29wZW4pLAogICAgU0VUVElOR1MoUi5zdHJpbmcuc2V0dGluZ3NfdGl0bGUsIE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLlNldHRpbmdzKSwKfQoKdmFsIE1haW5OYXZCYXJDbGVhcmFuY2UgPSAxMTIuZHAKCnByaXZhdGUgdmFsIE1haW5OYXZCYXJDb250ZW50UGFkZGluZzogUGFkZGluZ1ZhbHVlcwogICAgZ2V0KCkgewogICAgICAgIHZhbCB2ZXJ0aWNhbFBhZGRpbmcgPSBGbG9hdGluZ1Rvb2xiYXJEZWZhdWx0cy5Db250ZW50UGFkZGluZy5jYWxjdWxhdGVUb3BQYWRkaW5nKCkKICAgICAgICByZXR1cm4gUGFkZGluZ1ZhbHVlcygKICAgICAgICAgICAgaG9yaXpvbnRhbCA9IChGbG9hdGluZ1Rvb2xiYXJEZWZhdWx0cy5Db250YWluZXJTaXplIC0gVG9nZ2xlQnV0dG9uRGVmYXVsdHMuTWluSGVpZ2h0KSAvIDIsCiAgICAgICAgICAgIHZlcnRpY2FsID0gdmVydGljYWxQYWRkaW5nLAogICAgICAgICkKICAgIH0KCkBDb21wb3NhYmxlCmZ1biBNYWluTmF2QmFyKAogICAgc2VsZWN0ZWQ6IE1haW5UYWIsCiAgICBleHBhbmRlZDogQm9vbGVhbiwKICAgIG9uU2VsZWN0OiAoTWFpblRhYikgLT4gVW5pdCwKICAgIG9uTmV3Q2hhdDogKCkgLT4gVW5pdCwKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAopIHsKICAgIEhvcml6b250YWxGbG9hdGluZ1Rvb2xiYXIoCiAgICAgICAgZXhwYW5kZWQgPSBleHBhbmRlZCwKICAgICAgICBmbG9hdGluZ0FjdGlvbkJ1dHRvbiA9IHsKICAgICAgICAgICAgRmxvYXRpbmdUb29sYmFyRGVmYXVsdHMuVmlicmFudEZsb2F0aW5nQWN0aW9uQnV0dG9uKG9uQ2xpY2sgPSBvbk5ld0NoYXQpIHsKICAgICAgICAgICAgICAgIEljb24oTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuRWRpdF9zcXVhcmUsIGNvbnRlbnREZXNjcmlwdGlvbiA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmhvbWVfbmV3X2NoYXQpKQogICAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICBjb2xvcnMgPSBGbG9hdGluZ1Rvb2xiYXJEZWZhdWx0cy52aWJyYW50RmxvYXRpbmdUb29sYmFyQ29sb3JzKCksCiAgICAgICAgY29udGVudFBhZGRpbmcgPSBNYWluTmF2QmFyQ29udGVudFBhZGRpbmcsCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllciwKICAgICkgewogICAgICAgIE1haW5UYWIuZW50cmllcy5mb3JFYWNoIHsgdGFiIC0+IFRhYkJ1dHRvbih0YWIsIGNoZWNrZWQgPSB0YWIgPT0gc2VsZWN0ZWQsIG9uQ2xpY2sgPSB7IG9uU2VsZWN0KHRhYikgfSkgfQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBUYWJCdXR0b24odGFiOiBNYWluVGFiLCBjaGVja2VkOiBCb29sZWFuLCBvbkNsaWNrOiAoKSAtPiBVbml0KSB7CiAgICB2YWwgY29sb3JzID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZQogICAgVG9nZ2xlQnV0dG9uKAogICAgICAgIGNoZWNrZWQgPSBjaGVja2VkLAogICAgICAgIG9uQ2hlY2tlZENoYW5nZSA9IHsgb25DbGljaygpIH0sCiAgICAgICAgY29sb3JzID0gVG9nZ2xlQnV0dG9uRGVmYXVsdHMuY29sb3JzKAogICAgICAgICAgICBjb250YWluZXJDb2xvciA9IENvbG9yLlRyYW5zcGFyZW50LAogICAgICAgICAgICBjb250ZW50Q29sb3IgPSBjb2xvcnMub25QcmltYXJ5Q29udGFpbmVyLAogICAgICAgICAgICBjaGVja2VkQ29udGFpbmVyQ29sb3IgPSBjb2xvcnMucHJpbWFyeSwKICAgICAgICAgICAgY2hlY2tlZENvbnRlbnRDb2xvciA9IGNvbG9ycy5vblByaW1hcnksCiAgICAgICAgKSwKICAgICkgewogICAgICAgIEljb24odGFiLmljb24sIGNvbnRlbnREZXNjcmlwdGlvbiA9IHN0cmluZ1Jlc291cmNlKHRhYi5sYWJlbCksIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZShCdXR0b25EZWZhdWx0cy5JY29uU2l6ZSkpCiAgICAgICAgQW5pbWF0ZWRWaXNpYmlsaXR5KAogICAgICAgICAgICB2aXNpYmxlID0gY2hlY2tlZCwKICAgICAgICAgICAgZW50ZXIgPSBmYWRlSW4oKSArIGV4cGFuZEhvcml6b250YWxseShMYXlvdXRNb3Rpb24uc2V0dGxlKCkpLAogICAgICAgICAgICBleGl0ID0gZmFkZU91dCgpICsgc2hyaW5rSG9yaXpvbnRhbGx5KExheW91dE1vdGlvbi5zZXR0bGUoKSksCiAgICAgICAgKSB7CiAgICAgICAgICAgIFRleHQoc3RyaW5nUmVzb3VyY2UodGFiLmxhYmVsKSwgbWF4TGluZXMgPSAxLCBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoc3RhcnQgPSBCdXR0b25EZWZhdWx0cy5JY29uU3BhY2luZykpCiAgICAgICAgfQogICAgfQp9Cg==
+package dev.huecoder.md3agent.feature.main
+
+import androidx.annotation.StringRes
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.expandHorizontally
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.shrinkHorizontally
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.FloatingToolbarDefaults
+import androidx.compose.material3.HorizontalFloatingToolbar
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.ToggleButton
+import androidx.compose.material3.ToggleButtonDefaults
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Edit_square
+import com.composables.icons.materialsymbols.rounded.Folder_open
+import com.composables.icons.materialsymbols.rounded.Forum
+import com.composables.icons.materialsymbols.rounded.Settings
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.ui.theme.LayoutMotion
+
+enum class MainTab(@StringRes val label: Int, val icon: ImageVector) {
+    CHATS(R.string.home_title, MaterialSymbols.Rounded.Forum),
+    FILES(R.string.files_title, MaterialSymbols.Rounded.Folder_open),
+    SETTINGS(R.string.settings_title, MaterialSymbols.Rounded.Settings),
+}
+
+val MainNavBarClearance = 112.dp
+
+private val MainNavBarContentPadding: PaddingValues
+    get() {
+        val verticalPadding = FloatingToolbarDefaults.ContentPadding.calculateTopPadding()
+        return PaddingValues(
+            horizontal = (FloatingToolbarDefaults.ContainerSize - ToggleButtonDefaults.MinHeight) / 2,
+            vertical = verticalPadding,
+        )
+    }
+
+@Composable
+fun MainNavBar(
+    selected: MainTab,
+    expanded: Boolean,
+    onSelect: (MainTab) -> Unit,
+    onNewChat: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    HorizontalFloatingToolbar(
+        expanded = expanded,
+        floatingActionButton = {
+            FloatingToolbarDefaults.VibrantFloatingActionButton(onClick = onNewChat) {
+                Icon(MaterialSymbols.Rounded.Edit_square, contentDescription = stringResource(R.string.home_new_chat))
+            }
+        },
+        colors = FloatingToolbarDefaults.vibrantFloatingToolbarColors(),
+        contentPadding = MainNavBarContentPadding,
+        modifier = modifier,
+    ) {
+        MainTab.entries.forEach { tab -> TabButton(tab, checked = tab == selected, onClick = { onSelect(tab) }) }
+    }
+}
+
+@Composable
+private fun TabButton(tab: MainTab, checked: Boolean, onClick: () -> Unit) {
+    val colors = MaterialTheme.colorScheme
+    ToggleButton(
+        checked = checked,
+        onCheckedChange = { onClick() },
+        colors = ToggleButtonDefaults.colors(
+            containerColor = Color.Transparent,
+            contentColor = colors.onPrimaryContainer,
+            checkedContainerColor = colors.primary,
+            checkedContentColor = colors.onPrimary,
+        ),
+    ) {
+        Icon(tab.icon, contentDescription = stringResource(tab.label), modifier = Modifier.size(ButtonDefaults.IconSize))
+        AnimatedVisibility(
+            visible = checked,
+            enter = fadeIn() + expandHorizontally(LayoutMotion.settle()),
+            exit = fadeOut() + shrinkHorizontally(LayoutMotion.settle()),
+        ) {
+            Text(stringResource(tab.label), maxLines = 1, modifier = Modifier.padding(start = ButtonDefaults.IconSpacing))
+        }
+    }
+}

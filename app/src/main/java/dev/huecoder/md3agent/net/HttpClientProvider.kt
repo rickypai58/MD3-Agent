@@ -1,1 +1,49 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubmV0CgppbXBvcnQgYW5kcm9pZC51dGlsLkxvZwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuTmV0d29ya1NldHRpbmdzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LkZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LlNoYXJpbmdTdGFydGVkCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lm1hcAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuc3RhdGVJbgppbXBvcnQgb2todHRwMy5Pa0h0dHBDbGllbnQKaW1wb3J0IG9raHR0cDMuZG5zb3Zlcmh0dHBzLkRuc092ZXJIdHRwcwppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuVGltZVVuaXQKCmNsYXNzIEh0dHBDbGllbnRQcm92aWRlcihuZXR3b3JrU2V0dGluZ3M6IEZsb3c8TmV0d29ya1NldHRpbmdzPiwgc2NvcGU6IENvcm91dGluZVNjb3BlKSB7CiAgICBwcml2YXRlIHZhbCBiYXNlQ2xpZW50OiBPa0h0dHBDbGllbnQgPSBPa0h0dHBDbGllbnQuQnVpbGRlcigpCiAgICAgICAgLmNvbm5lY3RUaW1lb3V0KENPTk5FQ1RfVElNRU9VVF9TRUNPTkRTLCBUaW1lVW5pdC5TRUNPTkRTKQogICAgICAgIC5yZWFkVGltZW91dChSRUFEX1RJTUVPVVRfU0VDT05EUywgVGltZVVuaXQuU0VDT05EUykKICAgICAgICAud3JpdGVUaW1lb3V0KFdSSVRFX1RJTUVPVVRfU0VDT05EUywgVGltZVVuaXQuU0VDT05EUykKICAgICAgICAuYnVpbGQoKQoKICAgIHZhbCBjbGllbnQ6IFN0YXRlRmxvdzxPa0h0dHBDbGllbnQ+ID0gbmV0d29ya1NldHRpbmdzCiAgICAgICAgLm1hcCg6OmJ1aWxkQ2xpZW50KQogICAgICAgIC5zdGF0ZUluKHNjb3BlLCBTaGFyaW5nU3RhcnRlZC5FYWdlcmx5LCBiYXNlQ2xpZW50KQoKICAgIGZ1biBjdXJyZW50KCk6IE9rSHR0cENsaWVudCA9IGNsaWVudC52YWx1ZQoKICAgIHByaXZhdGUgZnVuIGJ1aWxkQ2xpZW50KHNldHRpbmdzOiBOZXR3b3JrU2V0dGluZ3MpOiBPa0h0dHBDbGllbnQgewogICAgICAgIGlmICghc2V0dGluZ3MuZG9oRW5hYmxlZCkgcmV0dXJuIGJhc2VDbGllbnQKICAgICAgICB2YWwgZG9oVXJsID0gRG9oVXJsLnBhcnNlKHNldHRpbmdzLmRvaFVybCkKICAgICAgICBpZiAoZG9oVXJsID09IG51bGwpIHsKICAgICAgICAgICAgTG9nLncoVEFHLCAiRG9IIGlzIGVuYWJsZWQgYnV0ICcke3NldHRpbmdzLmRvaFVybH0nIGlzIG5vdCBhIHZhbGlkIFVSTCwgdXNpbmcgc3lzdGVtIEROUyIpCiAgICAgICAgICAgIHJldHVybiBiYXNlQ2xpZW50CiAgICAgICAgfQogICAgICAgIHZhbCBkbnMgPSBEbnNPdmVySHR0cHMuQnVpbGRlcigpCiAgICAgICAgICAgIC5jbGllbnQoYmFzZUNsaWVudCkKICAgICAgICAgICAgLnVybChkb2hVcmwpCiAgICAgICAgICAgIC5pbmNsdWRlSVB2Nih0cnVlKQogICAgICAgICAgICAuYnVpbGQoKQogICAgICAgIHJldHVybiBiYXNlQ2xpZW50Lm5ld0J1aWxkZXIoKS5kbnMoZG5zKS5idWlsZCgpCiAgICB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgVEFHID0gIkh0dHBDbGllbnRQcm92aWRlciIKICAgICAgICBjb25zdCB2YWwgQ09OTkVDVF9USU1FT1VUX1NFQ09ORFMgPSAyMEwKICAgICAgICBjb25zdCB2YWwgUkVBRF9USU1FT1VUX1NFQ09ORFMgPSAxODBMCiAgICAgICAgY29uc3QgdmFsIFdSSVRFX1RJTUVPVVRfU0VDT05EUyA9IDYwTAogICAgfQp9Cg==
+package dev.huecoder.md3agent.net
+
+import android.util.Log
+import dev.huecoder.md3agent.data.settings.NetworkSettings
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.stateIn
+import okhttp3.OkHttpClient
+import okhttp3.dnsoverhttps.DnsOverHttps
+import java.util.concurrent.TimeUnit
+
+class HttpClientProvider(networkSettings: Flow<NetworkSettings>, scope: CoroutineScope) {
+    private val baseClient: OkHttpClient = OkHttpClient.Builder()
+        .connectTimeout(CONNECT_TIMEOUT_SECONDS, TimeUnit.SECONDS)
+        .readTimeout(READ_TIMEOUT_SECONDS, TimeUnit.SECONDS)
+        .writeTimeout(WRITE_TIMEOUT_SECONDS, TimeUnit.SECONDS)
+        .build()
+
+    val client: StateFlow<OkHttpClient> = networkSettings
+        .map(::buildClient)
+        .stateIn(scope, SharingStarted.Eagerly, baseClient)
+
+    fun current(): OkHttpClient = client.value
+
+    private fun buildClient(settings: NetworkSettings): OkHttpClient {
+        if (!settings.dohEnabled) return baseClient
+        val dohUrl = DohUrl.parse(settings.dohUrl)
+        if (dohUrl == null) {
+            Log.w(TAG, "DoH is enabled but '${settings.dohUrl}' is not a valid URL, using system DNS")
+            return baseClient
+        }
+        val dns = DnsOverHttps.Builder()
+            .client(baseClient)
+            .url(dohUrl)
+            .includeIPv6(true)
+            .build()
+        return baseClient.newBuilder().dns(dns).build()
+    }
+
+    private companion object {
+        const val TAG = "HttpClientProvider"
+        const val CONNECT_TIMEOUT_SECONDS = 20L
+        const val READ_TIMEOUT_SECONDS = 180L
+        const val WRITE_TIMEOUT_SECONDS = 60L
+    }
+}

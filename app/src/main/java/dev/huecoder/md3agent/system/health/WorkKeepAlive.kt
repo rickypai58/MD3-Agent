@@ -1,1 +1,41 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmhlYWx0aAoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLm9zLlBvd2VyTWFuYWdlcgppbXBvcnQgYW5kcm9pZC51dGlsLkxvZwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5TVFJFQU1fTE9HX1RBRwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuSm9iCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKCmNsYXNzIFdvcmtLZWVwQWxpdmUoY29udGV4dDogQ29udGV4dCwgcHJpdmF0ZSB2YWwgbmV0d29yazogTmV0d29ya1dhdGNoLCBwcml2YXRlIHZhbCBoZWFsdGg6IERldmljZUhlYWx0aCkgewogICAgcHJpdmF0ZSB2YWwgd2FrZUxvY2sgPSBjb250ZXh0LmdldFN5c3RlbVNlcnZpY2UoUG93ZXJNYW5hZ2VyOjpjbGFzcy5qYXZhKQogICAgICAgIC5uZXdXYWtlTG9jayhQb3dlck1hbmFnZXIuUEFSVElBTF9XQUtFX0xPQ0ssIFdBS0VfTE9DS19UQUcpCiAgICAgICAgLmFwcGx5IHsgc2V0UmVmZXJlbmNlQ291bnRlZChmYWxzZSkgfQogICAgcHJpdmF0ZSB2YXIgaGVhcnRiZWF0OiBKb2I/ID0gbnVsbAoKICAgIGZ1biBlbmdhZ2Uoc2NvcGU6IENvcm91dGluZVNjb3BlKSB7CiAgICAgICAgbmV0d29yay5zdGFydCgpCiAgICAgICAgd2FrZUxvY2suYWNxdWlyZShXQUtFX0xPQ0tfSE9MRF9NUykKICAgICAgICBoZWFydGJlYXQgPSBzY29wZS5sYXVuY2ggewogICAgICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICAgICAgZGVsYXkoSEVBUlRCRUFUX01TKQogICAgICAgICAgICAgICAgd2FrZUxvY2suYWNxdWlyZShXQUtFX0xPQ0tfSE9MRF9NUykKICAgICAgICAgICAgICAgIExvZy5pKFNUUkVBTV9MT0dfVEFHLCAid29ya2luZyB3YWtlTG9jaz0ke3dha2VMb2NrLmlzSGVsZH0gJHtoZWFsdGguZGVzY3JpYmUoKX0iKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBkaXNlbmdhZ2UoKSB7CiAgICAgICAgaGVhcnRiZWF0Py5jYW5jZWwoKQogICAgICAgIGlmICh3YWtlTG9jay5pc0hlbGQpIHdha2VMb2NrLnJlbGVhc2UoKQogICAgICAgIG5ldHdvcmsuc3RvcCgpCiAgICB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgV0FLRV9MT0NLX1RBRyA9ICJtZDNhZ2VudDpiYWNrZ3JvdW5kLXdvcmsiCiAgICAgICAgY29uc3QgdmFsIFdBS0VfTE9DS19IT0xEX01TID0gMTAgKiA2MF8wMDBMCiAgICAgICAgY29uc3QgdmFsIEhFQVJUQkVBVF9NUyA9IDYwXzAwMEwKICAgIH0KfQo=
+package dev.huecoder.md3agent.system.health
+
+import android.content.Context
+import android.os.PowerManager
+import android.util.Log
+import dev.huecoder.md3agent.llm.STREAM_LOG_TAG
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+
+class WorkKeepAlive(context: Context, private val network: NetworkWatch, private val health: DeviceHealth) {
+    private val wakeLock = context.getSystemService(PowerManager::class.java)
+        .newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, WAKE_LOCK_TAG)
+        .apply { setReferenceCounted(false) }
+    private var heartbeat: Job? = null
+
+    fun engage(scope: CoroutineScope) {
+        network.start()
+        wakeLock.acquire(WAKE_LOCK_HOLD_MS)
+        heartbeat = scope.launch {
+            while (true) {
+                delay(HEARTBEAT_MS)
+                wakeLock.acquire(WAKE_LOCK_HOLD_MS)
+                Log.i(STREAM_LOG_TAG, "working wakeLock=${wakeLock.isHeld} ${health.describe()}")
+            }
+        }
+    }
+
+    fun disengage() {
+        heartbeat?.cancel()
+        if (wakeLock.isHeld) wakeLock.release()
+        network.stop()
+    }
+
+    private companion object {
+        const val WAKE_LOCK_TAG = "md3agent:background-work"
+        const val WAKE_LOCK_HOLD_MS = 10 * 60_000L
+        const val HEARTBEAT_MS = 60_000L
+    }
+}

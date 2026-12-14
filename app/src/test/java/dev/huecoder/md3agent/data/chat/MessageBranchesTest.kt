@@ -1,1 +1,82 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0CgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZUVudGl0eQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZU5vZGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmRiLk1lc3NhZ2VSb2xlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5kYi5NZXNzYWdlU3RhdHVzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBNZXNzYWdlQnJhbmNoZXNUZXN0IHsKICAgIHByaXZhdGUgZnVuIG5vZGUoaWQ6IFN0cmluZywgcGFyZW50OiBTdHJpbmc/LCBhdDogTG9uZykgPSBNZXNzYWdlTm9kZShpZCwgcGFyZW50LCBhdCkKCiAgICBwcml2YXRlIGZ1biByb3coaWQ6IFN0cmluZywgcm9sZTogTWVzc2FnZVJvbGUsIHBhcmVudDogU3RyaW5nPywgYXQ6IExvbmcgPSAwKSA9IE1lc3NhZ2VFbnRpdHkoCiAgICAgICAgaWQgPSBpZCwgY2hhdElkID0gImNoYXQiLCByb2xlID0gcm9sZSwgY29udGVudCA9IGlkLCByZWFzb25pbmcgPSBudWxsLCBzdGF0dXMgPSBNZXNzYWdlU3RhdHVzLkNPTVBMRVRFLAogICAgICAgIGVycm9yVGV4dCA9IG51bGwsIGNyZWF0ZWRBdCA9IGF0LCBtb2RlbElkID0gbnVsbCwgdG9vbENhbGxzSnNvbiA9IG51bGwsIHRvb2xDYWxsSWQgPSBudWxsLCBwYXJlbnRJZCA9IHBhcmVudCwKICAgICkKCiAgICBAVGVzdAogICAgZnVuIGBhIG1lc3NhZ2Ugbm9ib2R5IHJld3JvdGUgaGFzIG5vIHZlcnNpb25zYCgpIHsKICAgICAgICB2YWwgdXNlcnMgPSBsaXN0T2Yobm9kZSgidTEiLCBudWxsLCAxKSwgbm9kZSgidTIiLCAiYTEiLCAzKSkKCiAgICAgICAgYXNzZXJ0VHJ1ZShNZXNzYWdlQnJhbmNoZXMudmVyc2lvbnModXNlcnMpLmlzRW1wdHkoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBlZGl0ZWQgbWVzc2FnZXMgY291bnQgYXMgdmVyc2lvbnMgb2YgZWFjaCBvdGhlciBpbiBjcmVhdGlvbiBvcmRlcmAoKSB7CiAgICAgICAgdmFsIHVzZXJzID0gbGlzdE9mKG5vZGUoInUxIiwgImEwIiwgNSksIG5vZGUoInUxLWVkaXQiLCAiYTAiLCA5KSwgbm9kZSgidTEtYWdhaW4iLCAiYTAiLCAxMiksIG5vZGUoIm90aGVyIiwgImE3IiwgNikpCgogICAgICAgIHZhbCB2ZXJzaW9ucyA9IE1lc3NhZ2VCcmFuY2hlcy52ZXJzaW9ucyh1c2VycykKCiAgICAgICAgYXNzZXJ0RXF1YWxzKE1lc3NhZ2VWZXJzaW9ucygxLCAzLCBudWxsLCAidTEtZWRpdCIpLCB2ZXJzaW9uc1sidTEiXSkKICAgICAgICBhc3NlcnRFcXVhbHMoTWVzc2FnZVZlcnNpb25zKDIsIDMsICJ1MSIsICJ1MS1hZ2FpbiIpLCB2ZXJzaW9uc1sidTEtZWRpdCJdKQogICAgICAgIGFzc2VydEVxdWFscyhNZXNzYWdlVmVyc2lvbnMoMywgMywgInUxLWVkaXQiLCBudWxsKSwgdmVyc2lvbnNbInUxLWFnYWluIl0pCiAgICAgICAgYXNzZXJ0TnVsbCh2ZXJzaW9uc1sib3RoZXIiXSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB0aGUgZmlyc3QgbWVzc2FnZSBvZiBhIGNoYXQgY2FuIGhhdmUgdmVyc2lvbnMgdG9vYCgpIHsKICAgICAgICB2YWwgdmVyc2lvbnMgPSBNZXNzYWdlQnJhbmNoZXMudmVyc2lvbnMobGlzdE9mKG5vZGUoImZpcnN0IiwgbnVsbCwgMSksIG5vZGUoImZpcnN0LWVkaXQiLCBudWxsLCA0KSkpCgogICAgICAgIGFzc2VydEVxdWFscyhNZXNzYWdlVmVyc2lvbnMoMiwgMiwgImZpcnN0IiwgbnVsbCksIHZlcnNpb25zWyJmaXJzdC1lZGl0Il0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc3dpdGNoaW5nIHRvIGEgdmVyc2lvbiBsYW5kcyBvbiB0aGUgbmV3ZXN0IGVuZCBvZiBpdHMgYnJhbmNoYCgpIHsKICAgICAgICB2YWwgbm9kZXMgPSBsaXN0T2YoCiAgICAgICAgICAgIG5vZGUoInUxIiwgbnVsbCwgMSksIG5vZGUoImExIiwgInUxIiwgMiksIG5vZGUoInUyIiwgImExIiwgMyksIG5vZGUoImEyIiwgInUyIiwgNCksCiAgICAgICAgICAgIG5vZGUoInUyLWVkaXQiLCAiYTEiLCA1KSwgbm9kZSgiYTItZWRpdCIsICJ1Mi1lZGl0IiwgNiksIG5vZGUoInUzLWVkaXQiLCAiYTItZWRpdCIsIDcpLCBub2RlKCJhMy1lZGl0IiwgInUzLWVkaXQiLCA4KSwKICAgICAgICApCgogICAgICAgIGFzc2VydEVxdWFscygiYTIiLCBNZXNzYWdlQnJhbmNoZXMubmV3ZXN0TGVhZihub2RlcywgInUyIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJhMy1lZGl0IiwgTWVzc2FnZUJyYW5jaGVzLm5ld2VzdExlYWYobm9kZXMsICJ1Mi1lZGl0IikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJhMy1lZGl0IiwgTWVzc2FnZUJyYW5jaGVzLm5ld2VzdExlYWYobm9kZXMsICJhMy1lZGl0IikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBmb3JrIGtlZXBzIGV2ZXJ5dGhpbmcgdXAgdG8gdGhlIGVuZCBvZiB0aGUgY2hvc2VuIHJlcGx5YCgpIHsKICAgICAgICB2YWwgcGF0aCA9IGxpc3RPZigKICAgICAgICAgICAgcm93KCJ1MSIsIE1lc3NhZ2VSb2xlLlVTRVIsIG51bGwpLCByb3coImExIiwgTWVzc2FnZVJvbGUuQVNTSVNUQU5ULCAidTEiKSwgcm93KCJ0MSIsIE1lc3NhZ2VSb2xlLlRPT0wsICJhMSIpLAogICAgICAgICAgICByb3coImExYiIsIE1lc3NhZ2VSb2xlLkFTU0lTVEFOVCwgInQxIiksIHJvdygidTIiLCBNZXNzYWdlUm9sZS5VU0VSLCAiYTFiIiksIHJvdygiYTIiLCBNZXNzYWdlUm9sZS5BU1NJU1RBTlQsICJ1MiIpLAogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigidTEiLCAiYTEiLCAidDEiLCAiYTFiIiksIE1lc3NhZ2VCcmFuY2hlcy51cFRvUmVwbHkocGF0aCwgImExIik/Lm1hcCB7IGl0LmlkIH0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKHBhdGgubWFwIHsgaXQuaWQgfSwgTWVzc2FnZUJyYW5jaGVzLnVwVG9SZXBseShwYXRoLCAiYTIiKT8ubWFwIHsgaXQuaWQgfSkKICAgICAgICBhc3NlcnROdWxsKE1lc3NhZ2VCcmFuY2hlcy51cFRvUmVwbHkocGF0aCwgImdvbmUiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBjb3BpZXMgZ2V0IG5ldyBpZHMgYW5kIGtlZXAgdGhlaXIgbGlua3MgYW1vbmcgdGhlbXNlbHZlc2AoKSB7CiAgICAgICAgdmFsIGtlcHQgPSBsaXN0T2Yocm93KCJ1MSIsIE1lc3NhZ2VSb2xlLlVTRVIsIG51bGwpLCByb3coImExIiwgTWVzc2FnZVJvbGUuQVNTSVNUQU5ULCAidTEiKSwgcm93KCJ1MiIsIE1lc3NhZ2VSb2xlLlVTRVIsICJhMSIpKQogICAgICAgIHZhciBjb3VudGVyID0gMAoKICAgICAgICB2YWwgY29waWVzID0gTWVzc2FnZUJyYW5jaGVzLmNvcHlUbygiZm9yayIsIGtlcHQpIHsgIm5ldy0keysrY291bnRlcn0iIH0KCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigibmV3LTEiLCAibmV3LTIiLCAibmV3LTMiKSwgY29waWVzLm1hcCB7IGl0LmlkIH0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihudWxsLCAibmV3LTEiLCAibmV3LTIiKSwgY29waWVzLm1hcCB7IGl0LnBhcmVudElkIH0pCiAgICAgICAgYXNzZXJ0VHJ1ZShjb3BpZXMuYWxsIHsgaXQuY2hhdElkID09ICJmb3JrIiB9KQogICAgICAgIGFzc2VydEVxdWFscyhrZXB0Lm1hcCB7IGl0LmNvbnRlbnQgfSwgY29waWVzLm1hcCB7IGl0LmNvbnRlbnQgfSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.data.chat
+
+import dev.huecoder.md3agent.data.db.MessageEntity
+import dev.huecoder.md3agent.data.db.MessageNode
+import dev.huecoder.md3agent.data.db.MessageRole
+import dev.huecoder.md3agent.data.db.MessageStatus
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class MessageBranchesTest {
+    private fun node(id: String, parent: String?, at: Long) = MessageNode(id, parent, at)
+
+    private fun row(id: String, role: MessageRole, parent: String?, at: Long = 0) = MessageEntity(
+        id = id, chatId = "chat", role = role, content = id, reasoning = null, status = MessageStatus.COMPLETE,
+        errorText = null, createdAt = at, modelId = null, toolCallsJson = null, toolCallId = null, parentId = parent,
+    )
+
+    @Test
+    fun `a message nobody rewrote has no versions`() {
+        val users = listOf(node("u1", null, 1), node("u2", "a1", 3))
+
+        assertTrue(MessageBranches.versions(users).isEmpty())
+    }
+
+    @Test
+    fun `edited messages count as versions of each other in creation order`() {
+        val users = listOf(node("u1", "a0", 5), node("u1-edit", "a0", 9), node("u1-again", "a0", 12), node("other", "a7", 6))
+
+        val versions = MessageBranches.versions(users)
+
+        assertEquals(MessageVersions(1, 3, null, "u1-edit"), versions["u1"])
+        assertEquals(MessageVersions(2, 3, "u1", "u1-again"), versions["u1-edit"])
+        assertEquals(MessageVersions(3, 3, "u1-edit", null), versions["u1-again"])
+        assertNull(versions["other"])
+    }
+
+    @Test
+    fun `the first message of a chat can have versions too`() {
+        val versions = MessageBranches.versions(listOf(node("first", null, 1), node("first-edit", null, 4)))
+
+        assertEquals(MessageVersions(2, 2, "first", null), versions["first-edit"])
+    }
+
+    @Test
+    fun `switching to a version lands on the newest end of its branch`() {
+        val nodes = listOf(
+            node("u1", null, 1), node("a1", "u1", 2), node("u2", "a1", 3), node("a2", "u2", 4),
+            node("u2-edit", "a1", 5), node("a2-edit", "u2-edit", 6), node("u3-edit", "a2-edit", 7), node("a3-edit", "u3-edit", 8),
+        )
+
+        assertEquals("a2", MessageBranches.newestLeaf(nodes, "u2"))
+        assertEquals("a3-edit", MessageBranches.newestLeaf(nodes, "u2-edit"))
+        assertEquals("a3-edit", MessageBranches.newestLeaf(nodes, "a3-edit"))
+    }
+
+    @Test
+    fun `a fork keeps everything up to the end of the chosen reply`() {
+        val path = listOf(
+            row("u1", MessageRole.USER, null), row("a1", MessageRole.ASSISTANT, "u1"), row("t1", MessageRole.TOOL, "a1"),
+            row("a1b", MessageRole.ASSISTANT, "t1"), row("u2", MessageRole.USER, "a1b"), row("a2", MessageRole.ASSISTANT, "u2"),
+        )
+
+        assertEquals(listOf("u1", "a1", "t1", "a1b"), MessageBranches.upToReply(path, "a1")?.map { it.id })
+        assertEquals(path.map { it.id }, MessageBranches.upToReply(path, "a2")?.map { it.id })
+        assertNull(MessageBranches.upToReply(path, "gone"))
+    }
+
+    @Test
+    fun `copies get new ids and keep their links among themselves`() {
+        val kept = listOf(row("u1", MessageRole.USER, null), row("a1", MessageRole.ASSISTANT, "u1"), row("u2", MessageRole.USER, "a1"))
+        var counter = 0
+
+        val copies = MessageBranches.copyTo("fork", kept) { "new-${++counter}" }
+
+        assertEquals(listOf("new-1", "new-2", "new-3"), copies.map { it.id })
+        assertEquals(listOf(null, "new-1", "new-2"), copies.map { it.parentId })
+        assertTrue(copies.all { it.chatId == "fork" })
+        assertEquals(kept.map { it.content }, copies.map { it.content })
+    }
+}

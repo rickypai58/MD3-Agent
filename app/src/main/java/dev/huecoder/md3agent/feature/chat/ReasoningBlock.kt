@@ -1,1 +1,39 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5zaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMuTWF0ZXJpYWxTeW1ib2xzCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuTmV1cm9sb2d5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuRXhwYW5kYWJsZUJsb2NrCgpAQ29tcG9zYWJsZQpmdW4gUmVhc29uaW5nQmxvY2socmVhc29uaW5nOiBTdHJpbmcsIGlzU3RyZWFtaW5nOiBCb29sZWFuKSB7CiAgICBFeHBhbmRhYmxlQmxvY2soCiAgICAgICAgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZShpZiAoaXNTdHJlYW1pbmcpIFIuc3RyaW5nLmNoYXRfcmVhc29uaW5nX3N0cmVhbWluZyBlbHNlIFIuc3RyaW5nLmNoYXRfcmVhc29uaW5nKSwKICAgICAgICBsZWFkaW5nID0gewogICAgICAgICAgICBJY29uKAogICAgICAgICAgICAgICAgTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuTmV1cm9sb2d5LAogICAgICAgICAgICAgICAgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCwKICAgICAgICAgICAgICAgIHRpbnQgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnNpemUoU3RlcEljb25TaXplKSwKICAgICAgICAgICAgKQogICAgICAgIH0sCiAgICApIHsKICAgICAgICBSZWFzb25pbmdUZXh0KHJlYXNvbmluZykKICAgIH0KfQoKQENvbXBvc2FibGUKZnVuIFJlYXNvbmluZ1RleHQocmVhc29uaW5nOiBTdHJpbmcpIHsKICAgIFRleHQoCiAgICAgICAgcmVhc29uaW5nLAogICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCwKICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICkKfQo=
+package dev.huecoder.md3agent.feature.chat
+
+import androidx.compose.foundation.layout.size
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Neurology
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.ui.components.ExpandableBlock
+
+@Composable
+fun ReasoningBlock(reasoning: String, isStreaming: Boolean) {
+    ExpandableBlock(
+        title = stringResource(if (isStreaming) R.string.chat_reasoning_streaming else R.string.chat_reasoning),
+        leading = {
+            Icon(
+                MaterialSymbols.Rounded.Neurology,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.size(StepIconSize),
+            )
+        },
+    ) {
+        ReasoningText(reasoning)
+    }
+}
+
+@Composable
+fun ReasoningText(reasoning: String) {
+    Text(
+        reasoning,
+        style = MaterialTheme.typography.bodySmall,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+    )
+}

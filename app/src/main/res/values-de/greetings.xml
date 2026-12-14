@@ -1,1 +1,63 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDxzdHJpbmctYXJyYXkgbmFtZT0iZ3JlZXRpbmdzX2FueSI+CiAgICAgICAgPGl0ZW0+V2llIGthbm4gaWNoIGhlbGZlbj88L2l0ZW0+CiAgICAgICAgPGl0ZW0+V2FzIGJlc2Now6RmdGlndCBkaWNoPzwvaXRlbT4KICAgICAgICA8aXRlbT5Xb3JhbiBhcmJlaXRlbiB3aXI/PC9pdGVtPgogICAgICAgIDxpdGVtPkZyYWcgbWljaCwgd2FzIGR1IHdpbGxzdDwvaXRlbT4KICAgICAgICA8aXRlbT5XbyBmYW5nZW4gd2lyIGFuPzwvaXRlbT4KICAgICAgICA8aXRlbT5XYXMgYnJhdWNoc3QgZHU/PC9pdGVtPgogICAgICAgIDxpdGVtPkJlcmVpdCwgd2VubiBkdSBlcyBiaXN0PC9pdGVtPgogICAgICAgIDxpdGVtPldhcyBzdGVodCBhbj88L2l0ZW0+CiAgICAgICAgPGl0ZW0+SGFzdCBkdSBlaW5lIEZyYWdlPzwvaXRlbT4KICAgICAgICA8aXRlbT5MYXNzIHVucyBldHdhcyBlcmxlZGlnZW48L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KICAgIDxzdHJpbmctYXJyYXkgbmFtZT0iZ3JlZXRpbmdzX21vcm5pbmciPgogICAgICAgIDxpdGVtPkd1dGVuIE1vcmdlbiEgV2llIGthbm4gaWNoIGhlbGZlbj88L2l0ZW0+CiAgICAgICAgPGl0ZW0+TW9yZ2VuISBXYXMgaXN0IGhldXRlIGRlciBQbGFuPzwvaXRlbT4KICAgICAgICA8aXRlbT5OZXVlciBUYWcsIG5ldWUgSWRlZW4/PC9pdGVtPgogICAgICAgIDxpdGVtPkVyc3QgS2FmZmVlLCBkYW5uIEZyYWdlbj88L2l0ZW0+CiAgICAgICAgPGl0ZW0+R3V0ZW4gTW9yZ2VuISBXbyBmYW5nZW4gd2lyIGFuPzwvaXRlbT4KICAgICAgICA8aXRlbT5BdWZzdGVoZW4hIFdhcyBnaWJ04oCZcz88L2l0ZW0+CiAgICAgICAgPGl0ZW0+RWluIG5ldWVyIFRhZy4gV2FzIG1hY2hlbiB3aXI/PC9pdGVtPgogICAgICAgIDxpdGVtPk1vcmdlbiEgQmVyZWl0LCB3ZW5uIGR1IGVzIGJpc3Q8L2l0ZW0+CiAgICAgICAgPGl0ZW0+R3V0ZW4gTW9yZ2VuISBTY2hvbiBQbMOkbmUgZsO8ciBoZXV0ZT88L2l0ZW0+CiAgICAgICAgPGl0ZW0+RnLDvGggZHJhbiEgV2FzIGJyYXVjaHN0IGR1PzwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJncmVldGluZ3NfZGF5Ij4KICAgICAgICA8aXRlbT5HdXRlbiBUYWchIFdpZSBrYW5uIGljaCBoZWxmZW4/PC9pdGVtPgogICAgICAgIDxpdGVtPkhleSEgV2llIGzDpHVmdCBkZXIgVGFnPzwvaXRlbT4KICAgICAgICA8aXRlbT5XYXMgc3RlaHQgaGV1dGUgTmFjaG1pdHRhZyBhbj88L2l0ZW0+CiAgICAgICAgPGl0ZW0+TWl0dGFnc3BhdXNlLiBXYXMgZ2lidOKAmXM/PC9pdGVtPgogICAgICAgIDxpdGVtPkd1dGVuIFRhZyEgV2FzIHBhY2tlbiB3aXIgYW4/PC9pdGVtPgogICAgICAgIDxpdGVtPlN0cmVzc2lnZXIgVGFnPyBMYXNzIG1pY2ggaGVsZmVuPC9pdGVtPgogICAgICAgIDxpdGVtPkVpbmUgRnJhZ2UgZsO8ciBkaWUgTWl0dGFnc3BhdXNlPzwvaXRlbT4KICAgICAgICA8aXRlbT5IYWxsbyEgV2FzIGdpYnTigJlzPzwvaXRlbT4KICAgICAgICA8aXRlbT5NYWNoZW4gd2lyIGRlbiBOYWNobWl0dGFnIHByb2R1a3RpdjwvaXRlbT4KICAgICAgICA8aXRlbT5XYXMga2FubiBpY2ggZGlyIGFibmVobWVuPzwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJncmVldGluZ3NfZXZlbmluZyI+CiAgICAgICAgPGl0ZW0+R3V0ZW4gQWJlbmQhIFdpZSBrYW5uIGljaCBoZWxmZW4/PC9pdGVtPgogICAgICAgIDxpdGVtPkFiZW5kISBXYXMgYmVzY2jDpGZ0aWd0IGRpY2g/PC9pdGVtPgogICAgICAgIDxpdGVtPldpZSB3YXIgZGVpbiBUYWc/PC9pdGVtPgogICAgICAgIDxpdGVtPlJ1bnRlcmtvbW1lbiBvZGVyIGR1cmNoc3RhcnRlbj88L2l0ZW0+CiAgICAgICAgPGl0ZW0+R3V0ZW4gQWJlbmQhIFdhcyBtYWNoZW4gd2lyPzwvaXRlbT4KICAgICAgICA8aXRlbT5QbMOkbmUgZsO8ciBkZW4gQWJlbmQ/IExhc3MgdW5zIHJlZGVuPC9pdGVtPgogICAgICAgIDxpdGVtPk5vY2ggd2FjaD8gV2FzIGJyYXVjaHN0IGR1PzwvaXRlbT4KICAgICAgICA8aXRlbT5aZWl0IHp1bSBFbnRzcGFubmVuIG9kZXIgenVtIEJhdWVuPzwvaXRlbT4KICAgICAgICA8aXRlbT5IZXksIGd1dGVuIEFiZW5kISBXYXMgZ2lidOKAmXM/PC9pdGVtPgogICAgICAgIDxpdGVtPldhcyBrbm9iZWxuIHdpciBoZXV0ZSBBYmVuZCBhdXM/PC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CiAgICA8c3RyaW5nLWFycmF5IG5hbWU9ImdyZWV0aW5nc19uaWdodCI+CiAgICAgICAgPGl0ZW0+Tm9jaCB3YWNoPyBXYXMgYmVzY2jDpGZ0aWd0IGRpY2g/PC9pdGVtPgogICAgICAgIDxpdGVtPkdlZGFua2VuIG1pdHRlbiBpbiBkZXIgTmFjaHQ/PC9pdGVtPgogICAgICAgIDxpdGVtPkthbm5zdCBkdSBuaWNodCBzY2hsYWZlbj8gTGFzcyB1bnMgcmVkZW48L2l0ZW0+CiAgICAgICAgPGl0ZW0+TmFjaHRldWxlbi1Nb2R1czogV2llIGthbm4gaWNoIGhlbGZlbj88L2l0ZW0+CiAgICAgICAgPGl0ZW0+RGllIE5hY2h0IGlzdCBqdW5nLiBXYXMgZ2lidOKAmXM/PC9pdGVtPgogICAgICAgIDxpdGVtPk5hY2h0c2NoaWNodD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+UnVoaWdlIFN0dW5kZW4uIFdhcyBiZXNjaMOkZnRpZ3QgZGljaD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+RXMgaXN0IHNww6R0LiBXYXMgaXN0IGRlciBQbGFuPzwvaXRlbT4KICAgICAgICA8aXRlbT5JZGVlbiB1bSBNaXR0ZXJuYWNodCBzaW5kIHdpbGxrb21tZW48L2l0ZW0+CiAgICAgICAgPGl0ZW0+SGVsbHdhY2g/IFdhcyBtYWNoZW4gd2lyPzwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5Pgo8L3Jlc291cmNlcz4K
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="greetings_any">
+        <item>Wie kann ich helfen?</item>
+        <item>Was beschäftigt dich?</item>
+        <item>Woran arbeiten wir?</item>
+        <item>Frag mich, was du willst</item>
+        <item>Wo fangen wir an?</item>
+        <item>Was brauchst du?</item>
+        <item>Bereit, wenn du es bist</item>
+        <item>Was steht an?</item>
+        <item>Hast du eine Frage?</item>
+        <item>Lass uns etwas erledigen</item>
+    </string-array>
+    <string-array name="greetings_morning">
+        <item>Guten Morgen! Wie kann ich helfen?</item>
+        <item>Morgen! Was ist heute der Plan?</item>
+        <item>Neuer Tag, neue Ideen?</item>
+        <item>Erst Kaffee, dann Fragen?</item>
+        <item>Guten Morgen! Wo fangen wir an?</item>
+        <item>Aufstehen! Was gibt’s?</item>
+        <item>Ein neuer Tag. Was machen wir?</item>
+        <item>Morgen! Bereit, wenn du es bist</item>
+        <item>Guten Morgen! Schon Pläne für heute?</item>
+        <item>Früh dran! Was brauchst du?</item>
+    </string-array>
+    <string-array name="greetings_day">
+        <item>Guten Tag! Wie kann ich helfen?</item>
+        <item>Hey! Wie läuft der Tag?</item>
+        <item>Was steht heute Nachmittag an?</item>
+        <item>Mittagspause. Was gibt’s?</item>
+        <item>Guten Tag! Was packen wir an?</item>
+        <item>Stressiger Tag? Lass mich helfen</item>
+        <item>Eine Frage für die Mittagspause?</item>
+        <item>Hallo! Was gibt’s?</item>
+        <item>Machen wir den Nachmittag produktiv</item>
+        <item>Was kann ich dir abnehmen?</item>
+    </string-array>
+    <string-array name="greetings_evening">
+        <item>Guten Abend! Wie kann ich helfen?</item>
+        <item>Abend! Was beschäftigt dich?</item>
+        <item>Wie war dein Tag?</item>
+        <item>Runterkommen oder durchstarten?</item>
+        <item>Guten Abend! Was machen wir?</item>
+        <item>Pläne für den Abend? Lass uns reden</item>
+        <item>Noch wach? Was brauchst du?</item>
+        <item>Zeit zum Entspannen oder zum Bauen?</item>
+        <item>Hey, guten Abend! Was gibt’s?</item>
+        <item>Was knobeln wir heute Abend aus?</item>
+    </string-array>
+    <string-array name="greetings_night">
+        <item>Noch wach? Was beschäftigt dich?</item>
+        <item>Gedanken mitten in der Nacht?</item>
+        <item>Kannst du nicht schlafen? Lass uns reden</item>
+        <item>Nachteulen-Modus: Wie kann ich helfen?</item>
+        <item>Die Nacht ist jung. Was gibt’s?</item>
+        <item>Nachtschicht?</item>
+        <item>Ruhige Stunden. Was beschäftigt dich?</item>
+        <item>Es ist spät. Was ist der Plan?</item>
+        <item>Ideen um Mitternacht sind willkommen</item>
+        <item>Hellwach? Was machen wir?</item>
+    </string-array>
+</resources>

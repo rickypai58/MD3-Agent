@@ -1,1 +1,171 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5WaWV3TW9kZWwKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS52aWV3TW9kZWxTY29wZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmFzc2lzdGFudC5Bc3Npc3RhbnRSb2xlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0LkNoYXRUaW50CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5tb2RlbHMuTW9kZWxDYXRhbG9nCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5BcGlGb3JtYXQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLk1vZGVsU2VsZWN0aW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Qcm92aWRlclByb2ZpbGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0uUHJvdmlkZXJFeGNlcHRpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkFnZW50UHJvZmlsZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuQWdlbnRTaGFwZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuTW9kZVByZXNldAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuTW9kZVNldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5TZXR0aW5nc1JlcG9zaXRvcnkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLm1vZGUuTW9kZUNvbnRyb2xsZXIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLnNldHRpbmdzLkRldmljZVBlcm1pc3Npb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5hdmF0YXIuQWdlbnRMb29rCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkubG9jYWxlLkFwcExhbmd1YWdlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkubG9jYWxlLkFwcExvY2FsZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuTXV0YWJsZVN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuU2hhcmluZ1N0YXJ0ZWQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LlN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuY29tYmluZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuc3RhdGVJbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cudXBkYXRlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCgpkYXRhIGNsYXNzIE9uYm9hcmRpbmdTdGF0ZSgKICAgIHZhbCBzdGVwczogTGlzdDxPbmJvYXJkaW5nU3RlcD4sCiAgICB2YWwgYW5zd2VyczogU3VydmV5QW5zd2VycywKICAgIHZhbCByZWNvbW1lbmRlZDogTW9kZVByZXNldD8sCiAgICB2YWwgcHJlc2V0OiBNb2RlUHJlc2V0PywKICAgIHZhbCBuZWVkczogU3VydmV5TmVlZHMsCiAgICB2YWwgbGFuZ3VhZ2U6IEFwcExhbmd1YWdlLAogICAgdmFsIGNsdXN0ZXI6IExpc3Q8QWdlbnRMb29rPiwKICAgIHZhbCBhZ2VudE5hbWU6IFN0cmluZywKICAgIHZhbCBsb29rOiBBZ2VudExvb2ssCiAgICB2YWwgbWlzc2luZ1Blcm1pc3Npb25zOiBMaXN0PERldmljZVBlcm1pc3Npb24+LAogICAgdmFsIHByb3ZpZGVyTmFtZTogU3RyaW5nPywKICAgIHZhbCBtb2RlbDogTW9kZWxTZWxlY3Rpb24/LAopCgpzZWFsZWQgaW50ZXJmYWNlIENvbm5lY3RSZXN1bHQgewogICAgZGF0YSBjbGFzcyBWZXJpZmllZCh2YWwgbW9kZWxzOiBJbnQpIDogQ29ubmVjdFJlc3VsdAoKICAgIGRhdGEgY2xhc3MgVW52ZXJpZmllZCh2YWwgcmVhc29uOiBTdHJpbmcpIDogQ29ubmVjdFJlc3VsdAp9CgpjbGFzcyBPbmJvYXJkaW5nVmlld01vZGVsKAogICAgcHJpdmF0ZSB2YWwgY29udGV4dDogQ29udGV4dCwKICAgIHByaXZhdGUgdmFsIHNldHRpbmdzOiBTZXR0aW5nc1JlcG9zaXRvcnksCiAgICBwcml2YXRlIHZhbCBtb2RlQ29udHJvbGxlcjogTW9kZUNvbnRyb2xsZXIsCiAgICBwcml2YXRlIHZhbCBwcm9iZTogUGVybWlzc2lvblByb2JlLAogICAgcHJpdmF0ZSB2YWwgY2F0YWxvZzogTW9kZWxDYXRhbG9nLAogICAgcHJpdmF0ZSB2YWwgcmV0YWtlOiBCb29sZWFuLAopIDogVmlld01vZGVsKCkgewogICAgcHJpdmF0ZSBjbGFzcyBTdGFydCh2YWwgaGFkUHJvdmlkZXI6IEJvb2xlYW4sIHZhbCBhc3Npc3RhbnRIZWxkOiBCb29sZWFuLCB2YWwgbW9kZTogTW9kZVNldHRpbmdzLCB2YWwgYWdlbnQ6IEFnZW50UHJvZmlsZSkKCiAgICBwcml2YXRlIGRhdGEgY2xhc3MgRHJhZnQoCiAgICAgICAgdmFsIGFuc3dlcnM6IFN1cnZleUFuc3dlcnMgPSBTdXJ2ZXlBbnN3ZXJzKCksCiAgICAgICAgdmFsIGNob3NlblByZXNldDogTW9kZVByZXNldD8gPSBudWxsLAogICAgICAgIHZhbCBsYW5ndWFnZTogQXBwTGFuZ3VhZ2UsCiAgICAgICAgdmFsIHZpc2l0ZWQ6IFNldDxPbmJvYXJkaW5nU3RlcD4gPSBlbXB0eVNldCgpLAogICAgICAgIHZhbCBhZ2VudE5hbWU6IFN0cmluZz8gPSBudWxsLAogICAgICAgIHZhbCBhZ2VudFNoYXBlOiBBZ2VudFNoYXBlPyA9IG51bGwsCiAgICAgICAgdmFsIGFnZW50VGludDogQ2hhdFRpbnQ/ID0gbnVsbCwKICAgICkKCiAgICBwcml2YXRlIHZhbCBkcmFmdCA9IE11dGFibGVTdGF0ZUZsb3coRHJhZnQobGFuZ3VhZ2UgPSBBcHBMb2NhbGUuY3VycmVudChjb250ZXh0KSkpCiAgICBwcml2YXRlIHZhbCBzdGFydCA9IE11dGFibGVTdGF0ZUZsb3c8U3RhcnQ/PihudWxsKQogICAgcHJpdmF0ZSB2YWwgbWlzc2luZyA9IE11dGFibGVTdGF0ZUZsb3coZW1wdHlMaXN0PERldmljZVBlcm1pc3Npb24+KCkpCiAgICBwcml2YXRlIHZhbCBzaG93blBlcm1pc3Npb25zID0gTXV0YWJsZVN0YXRlRmxvdzxMaXN0PERldmljZVBlcm1pc3Npb24+Pz4obnVsbCkKICAgIHByaXZhdGUgdmFsIGNsdXN0ZXIgPSBBZ2VudENsdXN0ZXIucmFuZG9tKCkKICAgIHByaXZhdGUgdmFyIGNvbm5lY3RlZFByb3ZpZGVySWQ6IFN0cmluZz8gPSBudWxsCgogICAgdmFsIHN0YXRlOiBTdGF0ZUZsb3c8T25ib2FyZGluZ1N0YXRlPz4gPSBjb21iaW5lKGRyYWZ0LCBzdGFydCwgbWlzc2luZywgc2V0dGluZ3Muc2V0dGluZ3MsIHNob3duUGVybWlzc2lvbnMpIHsgY3VycmVudCwgYmVndW4sIGFic2VudCwgYWxsLCBzaG93biAtPgogICAgICAgIGJlZ3VuID86IHJldHVybkBjb21iaW5lIG51bGwKICAgICAgICB2YWwgbmVlZHMgPSBTdXJ2ZXkubmVlZHMoY3VycmVudC5hbnN3ZXJzKQogICAgICAgIHZhbCByZWNvbW1lbmRlZCA9IFN1cnZleS5yZWNvbW1lbmQoY3VycmVudC5hbnN3ZXJzKQogICAgICAgIHZhbCBwcmVzZXQgPSBjdXJyZW50LmNob3NlblByZXNldCA/OiByZWNvbW1lbmRlZCA/OiBiZWd1bi5tb2RlLnByZXNldAogICAgICAgIHZhbCBmYWN0cyA9IEZsb3dGYWN0cygKICAgICAgICAgICAgcHJlc2V0ID0gcHJlc2V0ID86IE1vZGVQcmVzZXQuREVWRUxPUEVSLAogICAgICAgICAgICBuZWVkc1Byb3ZpZGVyID0gIWJlZ3VuLmhhZFByb3ZpZGVyLAogICAgICAgICAgICBuZWVkc0Fzc2lzdGFudCA9IG5lZWRzLmFzc2lzdGFudCAmJiAhYmVndW4uYXNzaXN0YW50SGVsZCwKICAgICAgICAgICAgbmVlZHNQZXJtaXNzaW9ucyA9IGFic2VudC5pc05vdEVtcHR5KCksCiAgICAgICAgKQogICAgICAgIE9uYm9hcmRpbmdTdGF0ZSgKICAgICAgICAgICAgc3RlcHMgPSBpZiAocmV0YWtlKSBPbmJvYXJkaW5nRmxvdy5yZXRha2UoKSBlbHNlIChPbmJvYXJkaW5nRmxvdy5mdWxsKGZhY3RzKSArIGN1cnJlbnQudmlzaXRlZCkuZGlzdGluY3QoKS5zb3J0ZWRCeSB7IGl0Lm9yZGluYWwgfSwKICAgICAgICAgICAgYW5zd2VycyA9IGN1cnJlbnQuYW5zd2VycywKICAgICAgICAgICAgcmVjb21tZW5kZWQgPSByZWNvbW1lbmRlZCwKICAgICAgICAgICAgcHJlc2V0ID0gcHJlc2V0LAogICAgICAgICAgICBuZWVkcyA9IG5lZWRzLAogICAgICAgICAgICBsYW5ndWFnZSA9IGN1cnJlbnQubGFuZ3VhZ2UsCiAgICAgICAgICAgIGNsdXN0ZXIgPSBjbHVzdGVyLAogICAgICAgICAgICBhZ2VudE5hbWUgPSBjdXJyZW50LmFnZW50TmFtZSA/OiBiZWd1bi5hZ2VudC5uYW1lLAogICAgICAgICAgICBsb29rID0gQWdlbnRMb29rKGN1cnJlbnQuYWdlbnRTaGFwZSA/OiBiZWd1bi5hZ2VudC5zaGFwZSwgY3VycmVudC5hZ2VudFRpbnQgPzogYmVndW4uYWdlbnQudGludCksCiAgICAgICAgICAgIG1pc3NpbmdQZXJtaXNzaW9ucyA9IHNob3duID86IGFic2VudCwKICAgICAgICAgICAgcHJvdmlkZXJOYW1lID0gYWxsLnByb3ZpZGVycy5maXJzdE9yTnVsbCgpPy5uYW1lLAogICAgICAgICAgICBtb2RlbCA9IGFsbC5hY3RpdmVTZWxlY3Rpb24sCiAgICAgICAgKQogICAgfS5zdGF0ZUluKHZpZXdNb2RlbFNjb3BlLCBTaGFyaW5nU3RhcnRlZC5XaGlsZVN1YnNjcmliZWQoU1RPUF9USU1FT1VUX01TKSwgbnVsbCkKCiAgICBpbml0IHsKICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggewogICAgICAgICAgICB2YWwgYWxsID0gc2V0dGluZ3MuY3VycmVudCgpCiAgICAgICAgICAgIHN0YXJ0LnZhbHVlID0gU3RhcnQoYWxsLnByb3ZpZGVycy5pc05vdEVtcHR5KCksIEFzc2lzdGFudFJvbGUuaXNIZWxkKGNvbnRleHQpLCBhbGwubW9kZSwgYWxsLmFnZW50cy5hY3RpdmUpCiAgICAgICAgICAgIHJlZnJlc2hQZXJtaXNzaW9ucygpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBhbnN3ZXIoY2hhbmdlOiAoU3VydmV5QW5zd2VycykgLT4gU3VydmV5QW5zd2VycykgewogICAgICAgIGRyYWZ0LnVwZGF0ZSB7IGl0LmNvcHkoYW5zd2VycyA9IGNoYW5nZShpdC5hbnN3ZXJzKSkgfQogICAgICAgIHJlZnJlc2hQZXJtaXNzaW9ucygpCiAgICB9CgogICAgZnVuIGNob29zZVByZXNldChwcmVzZXQ6IE1vZGVQcmVzZXQpID0gZHJhZnQudXBkYXRlIHsgaXQuY29weShjaG9zZW5QcmVzZXQgPSBwcmVzZXQpIH0KCiAgICBmdW4gY2hvb3NlTGFuZ3VhZ2UobGFuZ3VhZ2U6IEFwcExhbmd1YWdlKSA9IGRyYWZ0LnVwZGF0ZSB7IGl0LmNvcHkobGFuZ3VhZ2UgPSBsYW5ndWFnZSkgfQoKICAgIGZ1biByZW5hbWVBZ2VudChuYW1lOiBTdHJpbmcpID0gZHJhZnQudXBkYXRlIHsgaXQuY29weShhZ2VudE5hbWUgPSBuYW1lKSB9CgogICAgZnVuIHBpY2tTaGFwZShzaGFwZTogQWdlbnRTaGFwZSkgPSBkcmFmdC51cGRhdGUgeyBpdC5jb3B5KGFnZW50U2hhcGUgPSBzaGFwZSkgfQoKICAgIGZ1biBwaWNrVGludCh0aW50OiBDaGF0VGludCkgPSBkcmFmdC51cGRhdGUgeyBpdC5jb3B5KGFnZW50VGludCA9IHRpbnQpIH0KCiAgICBmdW4gbWFya1Nob3duKHN0ZXA6IE9uYm9hcmRpbmdTdGVwKSB7CiAgICAgICAgZHJhZnQudXBkYXRlIHsgaXQuY29weSh2aXNpdGVkID0gaXQudmlzaXRlZCArIHN0ZXApIH0KICAgICAgICBpZiAoc3RlcCA9PSBPbmJvYXJkaW5nU3RlcC5QRVJNSVNTSU9OUyAmJiBzaG93blBlcm1pc3Npb25zLnZhbHVlID09IG51bGwpIHNob3duUGVybWlzc2lvbnMudmFsdWUgPSBtaXNzaW5nLnZhbHVlCiAgICB9CgogICAgZnVuIHNlbGVjdE1vZGVsKHNlbGVjdGlvbjogTW9kZWxTZWxlY3Rpb24pIHsKICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggeyBzZXR0aW5ncy5zZXRBY3RpdmVTZWxlY3Rpb24oc2VsZWN0aW9uKSB9CiAgICB9CgogICAgc3VzcGVuZCBmdW4gY29ubmVjdFByb3ZpZGVyKGZvcm1hdDogQXBpRm9ybWF0LCBuYW1lOiBTdHJpbmcsIGtleTogU3RyaW5nKTogQ29ubmVjdFJlc3VsdCB7CiAgICAgICAgdmFsIGlkID0gY29ubmVjdGVkUHJvdmlkZXJJZCA/OiBzZXR0aW5ncy5uZXdQcm92aWRlcklkKCkuYWxzbyB7IGNvbm5lY3RlZFByb3ZpZGVySWQgPSBpdCB9CiAgICAgICAgdmFsIHByb2ZpbGUgPSBQcm92aWRlclByb2ZpbGUoaWQgPSBpZCwgbmFtZSA9IG5hbWUsIGJhc2VVcmwgPSBmb3JtYXQuZGVmYXVsdEJhc2VVcmwsIGFwaUtleSA9IGtleS50cmltKCksIGZvcm1hdCA9IGZvcm1hdCkKICAgICAgICBzZXR0aW5ncy51cHNlcnRQcm92aWRlcihwcm9maWxlKQogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICBDb25uZWN0UmVzdWx0LlZlcmlmaWVkKGNhdGFsb2cucmVmcmVzaChwcm9maWxlKS5zaXplKQogICAgICAgIH0gY2F0Y2ggKGU6IFByb3ZpZGVyRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIENvbm5lY3RSZXN1bHQuVW52ZXJpZmllZChlLm1lc3NhZ2Uub3JFbXB0eSgpKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcmVmcmVzaFBlcm1pc3Npb25zKCkgewogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7IG1pc3NpbmcudmFsdWUgPSBwcm9iZS5taXNzaW5nKFN1cnZleS5uZWVkcyhkcmFmdC52YWx1ZS5hbnN3ZXJzKSkgfQogICAgfQoKICAgIHN1c3BlbmQgZnVuIGNvbXBsZXRlKHNraXBwZWQ6IEJvb2xlYW4pIHsKICAgICAgICB2YWwgY3VycmVudCA9IHN0YXRlLnZhbHVlCiAgICAgICAgdmFsIGNob3NlbiA9IGN1cnJlbnQ/LnByZXNldAogICAgICAgIGlmIChza2lwcGVkIHx8IGN1cnJlbnQgPT0gbnVsbCB8fCBjaG9zZW4gPT0gbnVsbCkgewogICAgICAgICAgICBtb2RlQ29udHJvbGxlci51cGRhdGUgeyBpdC5jb3B5KG9uYm9hcmRlZCA9IHRydWUpIH0KICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIG1vZGVDb250cm9sbGVyLnVwZGF0ZSB7IGl0LndpdGgoY2hvc2VuLCBwaG9uZUNvbnRyb2wgPSBjdXJyZW50Lm5lZWRzLnBob25lQ29udHJvbCkuY29weShvbmJvYXJkZWQgPSB0cnVlKSB9CiAgICAgICAgaWYgKHJldGFrZSB8fCBPbmJvYXJkaW5nU3RlcC5GSVJTVF9BR0VOVCAhaW4gZHJhZnQudmFsdWUudmlzaXRlZCkgcmV0dXJuCiAgICAgICAgc2V0dGluZ3MudXBkYXRlQWdlbnRzIHsgYWdlbnRzIC0+CiAgICAgICAgICAgIHZhbCBhY3RpdmUgPSBhZ2VudHMuYWN0aXZlCiAgICAgICAgICAgIGFnZW50cy51cHNlcnQoYWN0aXZlLmNvcHkobmFtZSA9IGN1cnJlbnQuYWdlbnROYW1lLnRyaW0oKS5pZkVtcHR5IHsgYWN0aXZlLm5hbWUgfSwgc2hhcGUgPSBjdXJyZW50Lmxvb2suc2hhcGUsIHRpbnQgPSBjdXJyZW50Lmxvb2sudGludCkpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIFNUT1BfVElNRU9VVF9NUyA9IDVfMDAwTAogICAgfQp9Cg==
+package dev.huecoder.md3agent.feature.onboarding
+
+import android.content.Context
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import dev.huecoder.md3agent.assistant.AssistantRole
+import dev.huecoder.md3agent.data.chat.ChatTint
+import dev.huecoder.md3agent.data.models.ModelCatalog
+import dev.huecoder.md3agent.data.settings.ApiFormat
+import dev.huecoder.md3agent.data.settings.ModelSelection
+import dev.huecoder.md3agent.data.settings.ProviderProfile
+import dev.huecoder.md3agent.llm.ProviderException
+import dev.huecoder.md3agent.data.settings.AgentProfile
+import dev.huecoder.md3agent.data.settings.AgentShape
+import dev.huecoder.md3agent.data.settings.ModePreset
+import dev.huecoder.md3agent.data.settings.ModeSettings
+import dev.huecoder.md3agent.data.settings.SettingsRepository
+import dev.huecoder.md3agent.feature.mode.ModeController
+import dev.huecoder.md3agent.feature.settings.DevicePermission
+import dev.huecoder.md3agent.ui.avatar.AgentLook
+import dev.huecoder.md3agent.ui.locale.AppLanguage
+import dev.huecoder.md3agent.ui.locale.AppLocale
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
+
+data class OnboardingState(
+    val steps: List<OnboardingStep>,
+    val answers: SurveyAnswers,
+    val recommended: ModePreset?,
+    val preset: ModePreset?,
+    val needs: SurveyNeeds,
+    val language: AppLanguage,
+    val cluster: List<AgentLook>,
+    val agentName: String,
+    val look: AgentLook,
+    val missingPermissions: List<DevicePermission>,
+    val providerName: String?,
+    val model: ModelSelection?,
+)
+
+sealed interface ConnectResult {
+    data class Verified(val models: Int) : ConnectResult
+
+    data class Unverified(val reason: String) : ConnectResult
+}
+
+class OnboardingViewModel(
+    private val context: Context,
+    private val settings: SettingsRepository,
+    private val modeController: ModeController,
+    private val probe: PermissionProbe,
+    private val catalog: ModelCatalog,
+    private val retake: Boolean,
+) : ViewModel() {
+    private class Start(val hadProvider: Boolean, val assistantHeld: Boolean, val mode: ModeSettings, val agent: AgentProfile)
+
+    private data class Draft(
+        val answers: SurveyAnswers = SurveyAnswers(),
+        val chosenPreset: ModePreset? = null,
+        val language: AppLanguage,
+        val visited: Set<OnboardingStep> = emptySet(),
+        val agentName: String? = null,
+        val agentShape: AgentShape? = null,
+        val agentTint: ChatTint? = null,
+    )
+
+    private val draft = MutableStateFlow(Draft(language = AppLocale.current(context)))
+    private val start = MutableStateFlow<Start?>(null)
+    private val missing = MutableStateFlow(emptyList<DevicePermission>())
+    private val shownPermissions = MutableStateFlow<List<DevicePermission>?>(null)
+    private val cluster = AgentCluster.random()
+    private var connectedProviderId: String? = null
+
+    val state: StateFlow<OnboardingState?> = combine(draft, start, missing, settings.settings, shownPermissions) { current, begun, absent, all, shown ->
+        begun ?: return@combine null
+        val needs = Survey.needs(current.answers)
+        val recommended = Survey.recommend(current.answers)
+        val preset = current.chosenPreset ?: recommended ?: begun.mode.preset
+        val facts = FlowFacts(
+            preset = preset ?: ModePreset.DEVELOPER,
+            needsProvider = !begun.hadProvider,
+            needsAssistant = needs.assistant && !begun.assistantHeld,
+            needsPermissions = absent.isNotEmpty(),
+        )
+        OnboardingState(
+            steps = if (retake) OnboardingFlow.retake() else (OnboardingFlow.full(facts) + current.visited).distinct().sortedBy { it.ordinal },
+            answers = current.answers,
+            recommended = recommended,
+            preset = preset,
+            needs = needs,
+            language = current.language,
+            cluster = cluster,
+            agentName = current.agentName ?: begun.agent.name,
+            look = AgentLook(current.agentShape ?: begun.agent.shape, current.agentTint ?: begun.agent.tint),
+            missingPermissions = shown ?: absent,
+            providerName = all.providers.firstOrNull()?.name,
+            model = all.activeSelection,
+        )
+    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MS), null)
+
+    init {
+        viewModelScope.launch {
+            val all = settings.current()
+            start.value = Start(all.providers.isNotEmpty(), AssistantRole.isHeld(context), all.mode, all.agents.active)
+            refreshPermissions()
+        }
+    }
+
+    fun answer(change: (SurveyAnswers) -> SurveyAnswers) {
+        draft.update { it.copy(answers = change(it.answers)) }
+        refreshPermissions()
+    }
+
+    fun choosePreset(preset: ModePreset) = draft.update { it.copy(chosenPreset = preset) }
+
+    fun chooseLanguage(language: AppLanguage) = draft.update { it.copy(language = language) }
+
+    fun renameAgent(name: String) = draft.update { it.copy(agentName = name) }
+
+    fun pickShape(shape: AgentShape) = draft.update { it.copy(agentShape = shape) }
+
+    fun pickTint(tint: ChatTint) = draft.update { it.copy(agentTint = tint) }
+
+    fun markShown(step: OnboardingStep) {
+        draft.update { it.copy(visited = it.visited + step) }
+        if (step == OnboardingStep.PERMISSIONS && shownPermissions.value == null) shownPermissions.value = missing.value
+    }
+
+    fun selectModel(selection: ModelSelection) {
+        viewModelScope.launch { settings.setActiveSelection(selection) }
+    }
+
+    suspend fun connectProvider(format: ApiFormat, name: String, key: String): ConnectResult {
+        val id = connectedProviderId ?: settings.newProviderId().also { connectedProviderId = it }
+        val profile = ProviderProfile(id = id, name = name, baseUrl = format.defaultBaseUrl, apiKey = key.trim(), format = format)
+        settings.upsertProvider(profile)
+        return try {
+            ConnectResult.Verified(catalog.refresh(profile).size)
+        } catch (e: ProviderException) {
+            ConnectResult.Unverified(e.message.orEmpty())
+        }
+    }
+
+    fun refreshPermissions() {
+        viewModelScope.launch { missing.value = probe.missing(Survey.needs(draft.value.answers)) }
+    }
+
+    suspend fun complete(skipped: Boolean) {
+        val current = state.value
+        val chosen = current?.preset
+        if (skipped || current == null || chosen == null) {
+            modeController.update { it.copy(onboarded = true) }
+            return
+        }
+        modeController.update { it.with(chosen, phoneControl = current.needs.phoneControl).copy(onboarded = true) }
+        if (retake || OnboardingStep.FIRST_AGENT !in draft.value.visited) return
+        settings.updateAgents { agents ->
+            val active = agents.active
+            agents.upsert(active.copy(name = current.agentName.trim().ifEmpty { active.name }, shape = current.look.shape, tint = current.look.tint))
+        }
+    }
+
+    private companion object {
+        const val STOP_TIMEOUT_MS = 5_000L
+    }
+}

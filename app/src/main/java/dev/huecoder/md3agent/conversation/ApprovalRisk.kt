@@ -1,1 +1,51 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50Lm1jcC5NY3BUb29sCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuZmlsZXMuRWRpdEZpbGVUb29sCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuY2hhdHMuRXhwb3J0Q2hhdFRvb2wKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5jaGF0cy5MaXN0Q2hhdHNUb29sCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuY2hhdHMuUmVhZENoYXRUb29sCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuY2hhdHMuU2VhcmNoTWVzc2FnZXNUb29sCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuZmlsZXMuTGlzdEZpbGVzVG9vbAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLmZpbGVzLlJlYWRGaWxlVG9vbAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLmZpbGVzLlNlbmRGaWxlc1Rvb2wKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5maWxlcy5Xcml0ZUZpbGVUb29sCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMubWVtb3J5Lk1lbW9yeURlbGV0ZVRvb2wKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5tZW1vcnkuTWVtb3J5U2F2ZVRvb2wKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5tZW1vcnkuTWVtb3J5U2VhcmNoVG9vbAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLm1lbW9yeS5NZW1vcnlVcGRhdGVUb29sCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMucGhvbmUuUGhvbmVBY3Rpb25Ub29sCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMucGhvbmUuUGhvbmVTY3JlZW5Ub29sCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMucGhvbmUuUGhvbmVTY3JlZW5zaG90VG9vbAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLnN5c3RlbS5SdW5Db21tYW5kVG9vbAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLnN5c3RlbS5SdW5QeXRob25Ub29sCgpvYmplY3QgQXBwcm92YWxSaXNrIHsKICAgIHByaXZhdGUgdmFsIFNFTlNJVElWRV9UT09MUyA9IHNldE9mKAogICAgICAgIFJ1bkNvbW1hbmRUb29sLk5BTUUsCiAgICAgICAgUnVuUHl0aG9uVG9vbC5OQU1FLAogICAgICAgIFdyaXRlRmlsZVRvb2wuTkFNRSwKICAgICAgICBFZGl0RmlsZVRvb2wuTkFNRSwKICAgICAgICBQaG9uZVNjcmVlblRvb2wuTkFNRSwKICAgICAgICBQaG9uZVNjcmVlbnNob3RUb29sLk5BTUUsCiAgICAgICAgUGhvbmVBY3Rpb25Ub29sLk5BTUUsCiAgICApCgogICAgcHJpdmF0ZSB2YWwgUFJJVkFURV9UT09MUyA9IHNldE9mKAogICAgICAgIExpc3RGaWxlc1Rvb2wuTkFNRSwKICAgICAgICBSZWFkRmlsZVRvb2wuTkFNRSwKICAgICAgICBTZW5kRmlsZXNUb29sLk5BTUUsCiAgICAgICAgTWVtb3J5U2F2ZVRvb2wuTkFNRSwKICAgICAgICBNZW1vcnlVcGRhdGVUb29sLk5BTUUsCiAgICAgICAgTWVtb3J5RGVsZXRlVG9vbC5OQU1FLAogICAgICAgIE1lbW9yeVNlYXJjaFRvb2wuTkFNRSwKICAgICAgICBMaXN0Q2hhdHNUb29sLk5BTUUsCiAgICAgICAgUmVhZENoYXRUb29sLk5BTUUsCiAgICAgICAgU2VhcmNoTWVzc2FnZXNUb29sLk5BTUUsCiAgICAgICAgRXhwb3J0Q2hhdFRvb2wuTkFNRSwKICAgICkKCiAgICBmdW4gcmVxdWlyZXNVbmxvY2sodG9vbE5hbWU6IFN0cmluZyk6IEJvb2xlYW4gPSB0b29sTmFtZSBpbiBTRU5TSVRJVkVfVE9PTFMgfHwgTWNwVG9vbC5pc01jcE5hbWUodG9vbE5hbWUpCgogICAgZnVuIHJlcXVpcmVzQ29uZmlybWF0aW9uV2hlbkxvY2tlZCh0b29sTmFtZTogU3RyaW5nKTogQm9vbGVhbiA9IHJlcXVpcmVzVW5sb2NrKHRvb2xOYW1lKSB8fCB0b29sTmFtZSBpbiBQUklWQVRFX1RPT0xTCn0K
+package dev.huecoder.md3agent.conversation
+
+import dev.huecoder.md3agent.mcp.McpTool
+import dev.huecoder.md3agent.tools.files.EditFileTool
+import dev.huecoder.md3agent.tools.chats.ExportChatTool
+import dev.huecoder.md3agent.tools.chats.ListChatsTool
+import dev.huecoder.md3agent.tools.chats.ReadChatTool
+import dev.huecoder.md3agent.tools.chats.SearchMessagesTool
+import dev.huecoder.md3agent.tools.files.ListFilesTool
+import dev.huecoder.md3agent.tools.files.ReadFileTool
+import dev.huecoder.md3agent.tools.files.SendFilesTool
+import dev.huecoder.md3agent.tools.files.WriteFileTool
+import dev.huecoder.md3agent.tools.memory.MemoryDeleteTool
+import dev.huecoder.md3agent.tools.memory.MemorySaveTool
+import dev.huecoder.md3agent.tools.memory.MemorySearchTool
+import dev.huecoder.md3agent.tools.memory.MemoryUpdateTool
+import dev.huecoder.md3agent.tools.phone.PhoneActionTool
+import dev.huecoder.md3agent.tools.phone.PhoneScreenTool
+import dev.huecoder.md3agent.tools.phone.PhoneScreenshotTool
+import dev.huecoder.md3agent.tools.system.RunCommandTool
+import dev.huecoder.md3agent.tools.system.RunPythonTool
+
+object ApprovalRisk {
+    private val SENSITIVE_TOOLS = setOf(
+        RunCommandTool.NAME,
+        RunPythonTool.NAME,
+        WriteFileTool.NAME,
+        EditFileTool.NAME,
+        PhoneScreenTool.NAME,
+        PhoneScreenshotTool.NAME,
+        PhoneActionTool.NAME,
+    )
+
+    private val PRIVATE_TOOLS = setOf(
+        ListFilesTool.NAME,
+        ReadFileTool.NAME,
+        SendFilesTool.NAME,
+        MemorySaveTool.NAME,
+        MemoryUpdateTool.NAME,
+        MemoryDeleteTool.NAME,
+        MemorySearchTool.NAME,
+        ListChatsTool.NAME,
+        ReadChatTool.NAME,
+        SearchMessagesTool.NAME,
+        ExportChatTool.NAME,
+    )
+
+    fun requiresUnlock(toolName: String): Boolean = toolName in SENSITIVE_TOOLS || McpTool.isMcpName(toolName)
+
+    fun requiresConfirmationWhenLocked(toolName: String): Boolean = requiresUnlock(toolName) || toolName in PRIVATE_TOOLS
+}

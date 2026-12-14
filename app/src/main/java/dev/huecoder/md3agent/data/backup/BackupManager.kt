@@ -1,1 +1,244 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5iYWNrdXAKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5uZXQuVXJpCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5hdHRhY2htZW50cy5BdHRhY2htZW50CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5hdHRhY2htZW50cy5BdHRhY2htZW50U3RvcmUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmRiLkNoYXREYW8KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmRiLkNoYXRFbnRpdHkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmRiLkZvbGRlckRhbwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuRm9sZGVyRW50aXR5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5kYi5NZW1vcnlEYW8KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmRiLk1lbW9yeUVudGl0eQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZURhbwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZUVudGl0eQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuU2V0dGluZ3NSZXBvc2l0b3J5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc2tpbGxzLlNraWxsQnVuZGxlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc2tpbGxzLlNraWxsRnJvbnRtYXR0ZXIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5za2lsbHMuU2tpbGxTdG9yZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb24KaW1wb3J0IGphdmEuaW8uQnVmZmVyZWRJbnB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBqYXZhLmlvLklucHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLk91dHB1dFN0cmVhbQppbXBvcnQgamF2YS51dGlsLnppcC5aaXBFbnRyeQppbXBvcnQgamF2YS51dGlsLnppcC5aaXBJbnB1dFN0cmVhbQppbXBvcnQgamF2YS51dGlsLnppcC5aaXBPdXRwdXRTdHJlYW0KCkBTZXJpYWxpemFibGUKZGF0YSBjbGFzcyBDaGF0QnVuZGxlKHZhbCBjaGF0OiBDaGF0RW50aXR5LCB2YWwgbWVzc2FnZXM6IExpc3Q8TWVzc2FnZUVudGl0eT4pCgpAU2VyaWFsaXphYmxlCmRhdGEgY2xhc3MgQmFja3VwRmlsZSgKICAgIHZhbCBhcHA6IFN0cmluZyA9IEFQUCwKICAgIHZhbCBmb3JtYXQ6IEludCA9IEZPUk1BVCwKICAgIHZhbCBzZWNyZXRzOiBCb29sZWFuID0gdHJ1ZSwKICAgIHZhbCBmb2xkZXJzOiBMaXN0PEZvbGRlckVudGl0eT4gPSBlbXB0eUxpc3QoKSwKICAgIHZhbCBjaGF0czogTGlzdDxDaGF0QnVuZGxlPiA9IGVtcHR5TGlzdCgpLAogICAgdmFsIG1lbW9yaWVzOiBMaXN0PE1lbW9yeUVudGl0eT4gPSBlbXB0eUxpc3QoKSwKICAgIHZhbCBzZXR0aW5nczogTWFwPFN0cmluZywgU3RyaW5nPj8gPSBudWxsLAopIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBBUFAgPSAibWQzLWFzc2lzdGFudCIKICAgICAgICBjb25zdCB2YWwgRk9STUFUID0gMQogICAgfQp9CgpkYXRhIGNsYXNzIEV4cG9ydE9wdGlvbnMoCiAgICB2YWwgY2hhdHM6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBtZW1vcnk6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBzZXR0aW5nczogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIHNraWxsczogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIGF0dGFjaG1lbnRzOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgc2VjcmV0czogQm9vbGVhbiA9IGZhbHNlLAopIHsKICAgIHZhbCBhcmNoaXZlOiBCb29sZWFuIGdldCgpID0gKGNoYXRzICYmIGF0dGFjaG1lbnRzKSB8fCBza2lsbHMKfQoKZGF0YSBjbGFzcyBDaGFuZ2UodmFsIGFkZGVkOiBJbnQgPSAwLCB2YWwgcmVwbGFjZWQ6IEludCA9IDAsIHZhbCBzYW1lOiBJbnQgPSAwKSB7CiAgICB2YWwgdG90YWw6IEludCBnZXQoKSA9IGFkZGVkICsgcmVwbGFjZWQKfQoKY2xhc3MgQmFja3VwUGxhbiBpbnRlcm5hbCBjb25zdHJ1Y3RvcigKICAgIHZhbCBjaGF0czogQ2hhbmdlLAogICAgdmFsIG1lbW9yaWVzOiBDaGFuZ2UsCiAgICB2YWwgc2V0dGluZ3M6IEJvb2xlYW4sCiAgICB2YWwgYXR0YWNobWVudHM6IEludCwKICAgIHZhbCBza2lsbHM6IEludCwKICAgIHZhbCB1bnJlYWRhYmxlOiBJbnQsCiAgICBpbnRlcm5hbCB2YWwgY29udGVudDogQmFja3VwRmlsZSwKICAgIGludGVybmFsIHZhbCBhcmNoaXZlczogTGlzdDxVcmk+LAopIHsKICAgIHZhbCBpc0VtcHR5OiBCb29sZWFuIGdldCgpID0gY2hhdHMudG90YWwgPT0gMCAmJiBtZW1vcmllcy50b3RhbCA9PSAwICYmICFzZXR0aW5ncyAmJiBhdHRhY2htZW50cyA9PSAwICYmIHNraWxscyA9PSAwCn0KCmNsYXNzIEJhY2t1cEV4Y2VwdGlvbihtZXNzYWdlOiBTdHJpbmcpIDogSU9FeGNlcHRpb24obWVzc2FnZSkKCmNsYXNzIEJhY2t1cE1hbmFnZXIoCiAgICBwcml2YXRlIHZhbCBjb250ZXh0OiBDb250ZXh0LAogICAgcHJpdmF0ZSB2YWwgY2hhdERhbzogQ2hhdERhbywKICAgIHByaXZhdGUgdmFsIG1lc3NhZ2VEYW86IE1lc3NhZ2VEYW8sCiAgICBwcml2YXRlIHZhbCBmb2xkZXJEYW86IEZvbGRlckRhbywKICAgIHByaXZhdGUgdmFsIG1lbW9yeURhbzogTWVtb3J5RGFvLAogICAgcHJpdmF0ZSB2YWwgc2V0dGluZ3M6IFNldHRpbmdzUmVwb3NpdG9yeSwKICAgIHByaXZhdGUgdmFsIGF0dGFjaG1lbnRzOiBBdHRhY2htZW50U3RvcmUsCiAgICBwcml2YXRlIHZhbCBza2lsbHM6IFNraWxsU3RvcmUsCikgewogICAgcHJpdmF0ZSB2YWwganNvbiA9IEpzb24geyBpZ25vcmVVbmtub3duS2V5cyA9IHRydWU7IGVuY29kZURlZmF1bHRzID0gdHJ1ZSB9CgogICAgc3VzcGVuZCBmdW4gZXhwb3J0KG9wdGlvbnM6IEV4cG9ydE9wdGlvbnMsIG91dHB1dDogT3V0cHV0U3RyZWFtKSA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgdmFsIGJ1bmRsZXMgPSBpZiAob3B0aW9ucy5jaGF0cykgY2hhdERhby5hbGwoKS5tYXAgeyBDaGF0QnVuZGxlKGl0LCBtZXNzYWdlRGFvLmFsbChpdC5pZCkpIH0gZWxzZSBlbXB0eUxpc3QoKQogICAgICAgIHZhbCBmaWxlID0gQmFja3VwRmlsZSgKICAgICAgICAgICAgc2VjcmV0cyA9IG9wdGlvbnMuc2VjcmV0cywKICAgICAgICAgICAgZm9sZGVycyA9IGlmIChvcHRpb25zLmNoYXRzKSBmb2xkZXJEYW8uYWxsKCkgZWxzZSBlbXB0eUxpc3QoKSwKICAgICAgICAgICAgY2hhdHMgPSBidW5kbGVzLAogICAgICAgICAgICBtZW1vcmllcyA9IGlmIChvcHRpb25zLm1lbW9yeSkgbWVtb3J5RGFvLmFsbCgpLm1hcCB7IGl0LmNvcHkoZW1iZWRkaW5nID0gbnVsbCwgZW1iZWRkaW5nTW9kZWwgPSBudWxsKSB9IGVsc2UgZW1wdHlMaXN0KCksCiAgICAgICAgICAgIHNldHRpbmdzID0gaWYgKG9wdGlvbnMuc2V0dGluZ3MpIHNldHRpbmdzLnNuYXBzaG90KCkubWFwVmFsdWVzIHsgKF8sIHZhbHVlKSAtPiBpZiAob3B0aW9ucy5zZWNyZXRzKSB2YWx1ZSBlbHNlIFNlY3JldEZpZWxkcy5zdHJpcCh2YWx1ZSkgfSBlbHNlIG51bGwsCiAgICAgICAgKQogICAgICAgIHZhbCB0ZXh0ID0ganNvbi5lbmNvZGVUb1N0cmluZyhCYWNrdXBGaWxlLnNlcmlhbGl6ZXIoKSwgZmlsZSkudG9CeXRlQXJyYXkoKQogICAgICAgIGlmICghb3B0aW9ucy5hcmNoaXZlKSB7CiAgICAgICAgICAgIG91dHB1dC53cml0ZSh0ZXh0KQogICAgICAgICAgICByZXR1cm5Ad2l0aENvbnRleHQKICAgICAgICB9CiAgICAgICAgdmFsIGZpbGVzID0gaWYgKG9wdGlvbnMuY2hhdHMgJiYgb3B0aW9ucy5hdHRhY2htZW50cykgYXR0YWNobWVudEZpbGVzKGJ1bmRsZXMpIGVsc2UgZW1wdHlMaXN0KCkKICAgICAgICB2YWwgc2tpbGxGaWxlcyA9IGlmIChvcHRpb25zLnNraWxscykgc2tpbGxGaWxlcygpIGVsc2UgZW1wdHlMaXN0KCkKICAgICAgICBaaXBPdXRwdXRTdHJlYW0ob3V0cHV0KS51c2UgeyB6aXAgLT4KICAgICAgICAgICAgemlwLnB1dE5leHRFbnRyeShaaXBFbnRyeShCQUNLVVBfSlNPTikpCiAgICAgICAgICAgIHppcC53cml0ZSh0ZXh0KQogICAgICAgICAgICAoZmlsZXMgKyBza2lsbEZpbGVzKS5mb3JFYWNoIHsgKG5hbWUsIHNvdXJjZSkgLT4KICAgICAgICAgICAgICAgIHppcC5wdXROZXh0RW50cnkoWmlwRW50cnkobmFtZSkpCiAgICAgICAgICAgICAgICBzb3VyY2UuaW5wdXRTdHJlYW0oKS51c2UgeyBpdC5jb3B5VG8oemlwKSB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgc3VzcGVuZCBmdW4gaW5zcGVjdCh1cmlzOiBMaXN0PFVyaT4pOiBCYWNrdXBQbGFuID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICB2YWwgcGFyc2VkID0gdXJpcy5tYXAgeyBydW5DYXRjaGluZyB7IHJlYWQoaXQpIH0gfQogICAgICAgIHZhbCByZWFkYWJsZSA9IHBhcnNlZC5tYXBOb3ROdWxsIHsgaXQuZ2V0T3JOdWxsKCkgfQogICAgICAgIHZhbCBjaGF0cyA9IHJlYWRhYmxlLmZsYXRNYXAgeyBpdC5maWxlLmNoYXRzIH0uZ3JvdXBCeSB7IGl0LmNoYXQuaWQgfS5tYXAgeyAoXywgdmVyc2lvbnMpIC0+IHZlcnNpb25zLm1heEJ5IHsgaXQuY2hhdC51cGRhdGVkQXQgfSB9CiAgICAgICAgdmFsIG1lbW9yaWVzID0gcmVhZGFibGUuZmxhdE1hcCB7IGl0LmZpbGUubWVtb3JpZXMgfS5ncm91cEJ5IHsgaXQuaWQgfS5tYXAgeyAoXywgdmVyc2lvbnMpIC0+IHZlcnNpb25zLm1heEJ5IHsgaXQudXBkYXRlZEF0IH0gfQogICAgICAgIHZhbCBmb2xkZXJzID0gcmVhZGFibGUuZmxhdE1hcCB7IGl0LmZpbGUuZm9sZGVycyB9LmFzc29jaWF0ZUJ5IHsgaXQuaWQgfS52YWx1ZXMudG9MaXN0KCkKICAgICAgICB2YWwgc2V0dGluZ3NGaWxlID0gcmVhZGFibGUubGFzdE9yTnVsbCB7IGl0LmZpbGUuc2V0dGluZ3MgIT0gbnVsbCB9Py5maWxlCiAgICAgICAgdmFsIGZyZXNoQ2hhdHMgPSBjaGF0cy5maWx0ZXIgeyBidW5kbGUgLT4gY2hhdERhby5nZXQoYnVuZGxlLmNoYXQuaWQpLmxldCB7IGl0ID09IG51bGwgfHwgaXQudXBkYXRlZEF0IDwgYnVuZGxlLmNoYXQudXBkYXRlZEF0IH0gfQogICAgICAgIHZhbCBmcmVzaE1lbW9yaWVzID0gbWVtb3JpZXMuZmlsdGVyIHsgbWVtb3J5IC0+IG1lbW9yeURhby5nZXQobWVtb3J5LmlkKS5sZXQgeyBpdCA9PSBudWxsIHx8IGl0LnVwZGF0ZWRBdCA8IG1lbW9yeS51cGRhdGVkQXQgfSB9CiAgICAgICAgQmFja3VwUGxhbigKICAgICAgICAgICAgY2hhdHMgPSBjaGFuZ2UoY2hhdHMuc2l6ZSwgZnJlc2hDaGF0cykgeyBjaGF0RGFvLmdldChpdC5jaGF0LmlkKSAhPSBudWxsIH0sCiAgICAgICAgICAgIG1lbW9yaWVzID0gY2hhbmdlKG1lbW9yaWVzLnNpemUsIGZyZXNoTWVtb3JpZXMpIHsgbWVtb3J5RGFvLmdldChpdC5pZCkgIT0gbnVsbCB9LAogICAgICAgICAgICBzZXR0aW5ncyA9IHNldHRpbmdzRmlsZSAhPSBudWxsLAogICAgICAgICAgICBhdHRhY2htZW50cyA9IHJlYWRhYmxlLnN1bU9mIHsgaXQuYXR0YWNobWVudHMgfSwKICAgICAgICAgICAgc2tpbGxzID0gcmVhZGFibGUuZmxhdE1hcCB7IGl0LnNraWxscyB9LnRvU2V0KCkuc2l6ZSwKICAgICAgICAgICAgdW5yZWFkYWJsZSA9IHBhcnNlZC5jb3VudCB7IGl0LmlzRmFpbHVyZSB9LAogICAgICAgICAgICBjb250ZW50ID0gQmFja3VwRmlsZSgKICAgICAgICAgICAgICAgIHNlY3JldHMgPSBzZXR0aW5nc0ZpbGU/LnNlY3JldHMgPzogdHJ1ZSwKICAgICAgICAgICAgICAgIGZvbGRlcnMgPSBmb2xkZXJzLAogICAgICAgICAgICAgICAgY2hhdHMgPSBmcmVzaENoYXRzLAogICAgICAgICAgICAgICAgbWVtb3JpZXMgPSBmcmVzaE1lbW9yaWVzLAogICAgICAgICAgICAgICAgc2V0dGluZ3MgPSBzZXR0aW5nc0ZpbGU/LnNldHRpbmdzLAogICAgICAgICAgICApLAogICAgICAgICAgICBhcmNoaXZlcyA9IHVyaXMuemlwKHBhcnNlZCkuZmlsdGVyIHsgKF8sIHJlc3VsdCkgLT4gcmVzdWx0LmdldE9yTnVsbCgpPy5hcmNoaXZlID09IHRydWUgfS5tYXAgeyBpdC5maXJzdCB9LAogICAgICAgICkKICAgIH0KCiAgICBzdXNwZW5kIGZ1biBhcHBseShwbGFuOiBCYWNrdXBQbGFuKSA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgcGxhbi5jb250ZW50LmZvbGRlcnMuZm9yRWFjaCB7IGZvbGRlckRhby51cHNlcnQoaXQpIH0KICAgICAgICBwbGFuLmNvbnRlbnQuY2hhdHMuZm9yRWFjaCB7IG1lc3NhZ2VEYW8ucmVwbGFjZShpdC5jaGF0LCBpdC5tZXNzYWdlcykgfQogICAgICAgIHBsYW4uY29udGVudC5tZW1vcmllcy5mb3JFYWNoIHsgbWVtb3J5RGFvLnVwc2VydChpdCkgfQogICAgICAgIHBsYW4uY29udGVudC5zZXR0aW5ncz8ubGV0IHsgc2V0dGluZ3MucmVzdG9yZShpdCwgZmlsbFNlY3JldHMgPSAhcGxhbi5jb250ZW50LnNlY3JldHMpIH0KICAgICAgICBwbGFuLmFyY2hpdmVzLmZvckVhY2goOjpjb3B5RmlsZXMpCiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biA8VD4gY2hhbmdlKHRvdGFsOiBJbnQsIGZyZXNoOiBMaXN0PFQ+LCBleGlzdGVkOiBzdXNwZW5kIChUKSAtPiBCb29sZWFuKTogQ2hhbmdlIHsKICAgICAgICB2YWwgcmVwbGFjZWQgPSBmcmVzaC5jb3VudCB7IGV4aXN0ZWQoaXQpIH0KICAgICAgICByZXR1cm4gQ2hhbmdlKGFkZGVkID0gZnJlc2guc2l6ZSAtIHJlcGxhY2VkLCByZXBsYWNlZCA9IHJlcGxhY2VkLCBzYW1lID0gdG90YWwgLSBmcmVzaC5zaXplKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGF0dGFjaG1lbnRGaWxlcyhidW5kbGVzOiBMaXN0PENoYXRCdW5kbGU+KTogTGlzdDxQYWlyPFN0cmluZywgRmlsZT4+ID0KICAgICAgICBidW5kbGVzLmZsYXRNYXAgeyBpdC5tZXNzYWdlcyB9LmZsYXRNYXAgeyBBdHRhY2htZW50LmRlY29kZShpdC5hdHRhY2htZW50c0pzb24pIH0KICAgICAgICAgICAgLmRpc3RpbmN0QnkgeyBpdC5pZCB9CiAgICAgICAgICAgIC5tYXAgeyBhdHRhY2htZW50cy5maWxlKGl0KSB9CiAgICAgICAgICAgIC5maWx0ZXIgeyBpdC5pc0ZpbGUgfQogICAgICAgICAgICAubWFwIHsgIiRBVFRBQ0hNRU5UU19ESVIke2l0Lm5hbWV9IiB0byBpdCB9CgogICAgcHJpdmF0ZSBmdW4gc2tpbGxGaWxlcygpOiBMaXN0PFBhaXI8U3RyaW5nLCBGaWxlPj4gPQogICAgICAgIHNraWxscy5za2lsbHMudmFsdWUuZmxhdE1hcCB7IHNraWxsIC0+IHNraWxscy5maWxlc09mKHNraWxsLm5hbWUpLm1hcCB7IChwYXRoLCBmaWxlKSAtPiAiJFNLSUxMU19ESVIke3NraWxsLm5hbWV9LyRwYXRoIiB0byBmaWxlIH0gfQoKICAgIHByaXZhdGUgZnVuIHJlYWQodXJpOiBVcmkpOiBQYXJzZWQgewogICAgICAgIHZhbCBzdHJlYW0gPSBjb250ZXh0LmNvbnRlbnRSZXNvbHZlci5vcGVuSW5wdXRTdHJlYW0odXJpKSA/OiB0aHJvdyBCYWNrdXBFeGNlcHRpb24oIkNvdWxkIG5vdCBvcGVuIHRoZSBmaWxlIikKICAgICAgICByZXR1cm4gc3RyZWFtLnVzZSB7IHJhdyAtPgogICAgICAgICAgICB2YWwgaW5wdXQgPSBCdWZmZXJlZElucHV0U3RyZWFtKHJhdykKICAgICAgICAgICAgaW5wdXQubWFyayhaSVBfTUFHSUMuc2l6ZSkKICAgICAgICAgICAgdmFsIGhlYWQgPSBCeXRlQXJyYXkoWklQX01BR0lDLnNpemUpLmFsc28geyBpbnB1dC5yZWFkKGl0KSB9CiAgICAgICAgICAgIGlucHV0LnJlc2V0KCkKICAgICAgICAgICAgaWYgKGhlYWQuY29udGVudEVxdWFscyhaSVBfTUFHSUMpKSByZWFkWmlwKGlucHV0KSBlbHNlIFBhcnNlZChkZWNvZGUoaW5wdXQucmVhZEJ5dGVzKCkpLCBhcmNoaXZlID0gZmFsc2UpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlYWRaaXAoaW5wdXQ6IElucHV0U3RyZWFtKTogUGFyc2VkIHsKICAgICAgICB2YXIgZmlsZTogQmFja3VwRmlsZT8gPSBudWxsCiAgICAgICAgdmFyIGF0dGFjaG1lbnRDb3VudCA9IDAKICAgICAgICB2YWwgc2tpbGxOYW1lcyA9IG11dGFibGVTZXRPZjxTdHJpbmc+KCkKICAgICAgICB2YWwgemlwID0gWmlwSW5wdXRTdHJlYW0oaW5wdXQpCiAgICAgICAgZ2VuZXJhdGVTZXF1ZW5jZSB7IHppcC5uZXh0RW50cnkgfS5maWx0ZXJOb3QgeyBpdC5pc0RpcmVjdG9yeSB9LmZvckVhY2ggeyBlbnRyeSAtPgogICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgIGVudHJ5Lm5hbWUgPT0gQkFDS1VQX0pTT04gLT4gZmlsZSA9IGRlY29kZSh6aXAucmVhZEJ5dGVzKCkpCiAgICAgICAgICAgICAgICBlbnRyeS5uYW1lLnN0YXJ0c1dpdGgoQVRUQUNITUVOVFNfRElSKSAtPiBhdHRhY2htZW50Q291bnQrKwogICAgICAgICAgICAgICAgZW50cnkubmFtZS5zdGFydHNXaXRoKFNLSUxMU19ESVIpIC0+IHNraWxsTmFtZXMgKz0gZW50cnkubmFtZS5yZW1vdmVQcmVmaXgoU0tJTExTX0RJUikuc3Vic3RyaW5nQmVmb3JlKCcvJykKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gUGFyc2VkKGZpbGUgPzogdGhyb3cgQmFja3VwRXhjZXB0aW9uKCJObyBiYWNrdXAgZGF0YSBpbiB0aGUgYXJjaGl2ZSIpLCBhcmNoaXZlID0gdHJ1ZSwgYXR0YWNobWVudHMgPSBhdHRhY2htZW50Q291bnQsIHNraWxscyA9IHNraWxsTmFtZXMpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGVjb2RlKGJ5dGVzOiBCeXRlQXJyYXkpOiBCYWNrdXBGaWxlIHsKICAgICAgICB2YWwgZmlsZSA9IHRyeSB7CiAgICAgICAgICAgIGpzb24uZGVjb2RlRnJvbVN0cmluZyhCYWNrdXBGaWxlLnNlcmlhbGl6ZXIoKSwgYnl0ZXMuZGVjb2RlVG9TdHJpbmcoKSkKICAgICAgICB9IGNhdGNoIChlOiBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24pIHsKICAgICAgICAgICAgdGhyb3cgQmFja3VwRXhjZXB0aW9uKCJOb3QgYSBiYWNrdXAgZmlsZSIpCiAgICAgICAgfQogICAgICAgIGlmIChmaWxlLmFwcCAhPSBCYWNrdXBGaWxlLkFQUCB8fCBmaWxlLmZvcm1hdCA+IEJhY2t1cEZpbGUuRk9STUFUKSB0aHJvdyBCYWNrdXBFeGNlcHRpb24oIk5vdCBhIGJhY2t1cCBmaWxlIG9mIHRoaXMgdmVyc2lvbiIpCiAgICAgICAgcmV0dXJuIGZpbGUKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjb3B5RmlsZXModXJpOiBVcmkpIHsKICAgICAgICB2YWwgc3RyZWFtID0gY29udGV4dC5jb250ZW50UmVzb2x2ZXIub3BlbklucHV0U3RyZWFtKHVyaSkgPzogcmV0dXJuCiAgICAgICAgdmFsIGJ1bmRsZXMgPSBtdXRhYmxlTWFwT2Y8U3RyaW5nLCBNdXRhYmxlTWFwPFN0cmluZywgQnl0ZUFycmF5Pj4oKQogICAgICAgIFppcElucHV0U3RyZWFtKHN0cmVhbS5idWZmZXJlZCgpKS51c2UgeyB6aXAgLT4KICAgICAgICAgICAgZ2VuZXJhdGVTZXF1ZW5jZSB7IHppcC5uZXh0RW50cnkgfS5maWx0ZXJOb3QgeyBpdC5pc0RpcmVjdG9yeSB9LmZvckVhY2ggeyBlbnRyeSAtPgogICAgICAgICAgICAgICAgd2hlbiB7CiAgICAgICAgICAgICAgICAgICAgZW50cnkubmFtZS5zdGFydHNXaXRoKEFUVEFDSE1FTlRTX0RJUikgLT4gY29weUF0dGFjaG1lbnQoZW50cnkubmFtZS5yZW1vdmVQcmVmaXgoQVRUQUNITUVOVFNfRElSKSwgemlwKQogICAgICAgICAgICAgICAgICAgIGVudHJ5Lm5hbWUuc3RhcnRzV2l0aChTS0lMTFNfRElSKSAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCByZWxhdGl2ZSA9IGVudHJ5Lm5hbWUucmVtb3ZlUHJlZml4KFNLSUxMU19ESVIpCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBuYW1lID0gcmVsYXRpdmUuc3Vic3RyaW5nQmVmb3JlKCcvJykKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKFNraWxsRnJvbnRtYXR0ZXIuaXNWYWxpZE5hbWUobmFtZSkgJiYgcmVsYXRpdmUuY29udGFpbnMoJy8nKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgYnVuZGxlcy5nZXRPclB1dChuYW1lKSB7IG11dGFibGVNYXBPZigpIH1bcmVsYXRpdmUuc3Vic3RyaW5nQWZ0ZXIoJy8nKV0gPSB6aXAucmVhZEJ5dGVzKCkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBidW5kbGVzLmZvckVhY2ggeyAobmFtZSwgZmlsZXMpIC0+IHNraWxscy5pbnN0YWxsKFNraWxsQnVuZGxlKG5hbWUsIG5hbWUsICIiLCBmaWxlcykpIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjb3B5QXR0YWNobWVudChuYW1lOiBTdHJpbmcsIHNvdXJjZTogSW5wdXRTdHJlYW0pIHsKICAgICAgICBpZiAobmFtZS5pc0VtcHR5KCkgfHwgJy8nIGluIG5hbWUgfHwgbmFtZSA9PSAiLi4iKSByZXR1cm4KICAgICAgICB2YWwgdGFyZ2V0ID0gRmlsZShhdHRhY2htZW50cy5kaXJlY3RvcnksIG5hbWUpCiAgICAgICAgaWYgKCF0YXJnZXQuZXhpc3RzKCkpIHRhcmdldC5vdXRwdXRTdHJlYW0oKS51c2UgeyBzb3VyY2UuY29weVRvKGl0KSB9CiAgICB9CgogICAgcHJpdmF0ZSBjbGFzcyBQYXJzZWQoCiAgICAgICAgdmFsIGZpbGU6IEJhY2t1cEZpbGUsCiAgICAgICAgdmFsIGFyY2hpdmU6IEJvb2xlYW4sCiAgICAgICAgdmFsIGF0dGFjaG1lbnRzOiBJbnQgPSAwLAogICAgICAgIHZhbCBza2lsbHM6IFNldDxTdHJpbmc+ID0gZW1wdHlTZXQoKSwKICAgICkKCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBCQUNLVVBfSlNPTiA9ICJiYWNrdXAuanNvbiIKICAgICAgICBjb25zdCB2YWwgQVRUQUNITUVOVFNfRElSID0gImF0dGFjaG1lbnRzLyIKICAgICAgICBjb25zdCB2YWwgU0tJTExTX0RJUiA9ICJza2lsbHMvIgogICAgICAgIHZhbCBaSVBfTUFHSUMgPSBieXRlQXJyYXlPZignUCcuY29kZS50b0J5dGUoKSwgJ0snLmNvZGUudG9CeXRlKCkpCiAgICB9Cn0K
+package dev.huecoder.md3agent.data.backup
+
+import android.content.Context
+import android.net.Uri
+import dev.huecoder.md3agent.data.attachments.Attachment
+import dev.huecoder.md3agent.data.attachments.AttachmentStore
+import dev.huecoder.md3agent.data.db.ChatDao
+import dev.huecoder.md3agent.data.db.ChatEntity
+import dev.huecoder.md3agent.data.db.FolderDao
+import dev.huecoder.md3agent.data.db.FolderEntity
+import dev.huecoder.md3agent.data.db.MemoryDao
+import dev.huecoder.md3agent.data.db.MemoryEntity
+import dev.huecoder.md3agent.data.db.MessageDao
+import dev.huecoder.md3agent.data.db.MessageEntity
+import dev.huecoder.md3agent.data.settings.SettingsRepository
+import dev.huecoder.md3agent.skills.SkillBundle
+import dev.huecoder.md3agent.skills.SkillFrontmatter
+import dev.huecoder.md3agent.skills.SkillStore
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.Json
+import java.io.BufferedInputStream
+import java.io.File
+import java.io.IOException
+import java.io.InputStream
+import java.io.OutputStream
+import java.util.zip.ZipEntry
+import java.util.zip.ZipInputStream
+import java.util.zip.ZipOutputStream
+
+@Serializable
+data class ChatBundle(val chat: ChatEntity, val messages: List<MessageEntity>)
+
+@Serializable
+data class BackupFile(
+    val app: String = APP,
+    val format: Int = FORMAT,
+    val secrets: Boolean = true,
+    val folders: List<FolderEntity> = emptyList(),
+    val chats: List<ChatBundle> = emptyList(),
+    val memories: List<MemoryEntity> = emptyList(),
+    val settings: Map<String, String>? = null,
+) {
+    companion object {
+        const val APP = "md3-assistant"
+        const val FORMAT = 1
+    }
+}
+
+data class ExportOptions(
+    val chats: Boolean = false,
+    val memory: Boolean = false,
+    val settings: Boolean = false,
+    val skills: Boolean = false,
+    val attachments: Boolean = false,
+    val secrets: Boolean = false,
+) {
+    val archive: Boolean get() = (chats && attachments) || skills
+}
+
+data class Change(val added: Int = 0, val replaced: Int = 0, val same: Int = 0) {
+    val total: Int get() = added + replaced
+}
+
+class BackupPlan internal constructor(
+    val chats: Change,
+    val memories: Change,
+    val settings: Boolean,
+    val attachments: Int,
+    val skills: Int,
+    val unreadable: Int,
+    internal val content: BackupFile,
+    internal val archives: List<Uri>,
+) {
+    val isEmpty: Boolean get() = chats.total == 0 && memories.total == 0 && !settings && attachments == 0 && skills == 0
+}
+
+class BackupException(message: String) : IOException(message)
+
+class BackupManager(
+    private val context: Context,
+    private val chatDao: ChatDao,
+    private val messageDao: MessageDao,
+    private val folderDao: FolderDao,
+    private val memoryDao: MemoryDao,
+    private val settings: SettingsRepository,
+    private val attachments: AttachmentStore,
+    private val skills: SkillStore,
+) {
+    private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true }
+
+    suspend fun export(options: ExportOptions, output: OutputStream) = withContext(Dispatchers.IO) {
+        val bundles = if (options.chats) chatDao.all().map { ChatBundle(it, messageDao.all(it.id)) } else emptyList()
+        val file = BackupFile(
+            secrets = options.secrets,
+            folders = if (options.chats) folderDao.all() else emptyList(),
+            chats = bundles,
+            memories = if (options.memory) memoryDao.all().map { it.copy(embedding = null, embeddingModel = null) } else emptyList(),
+            settings = if (options.settings) settings.snapshot().mapValues { (_, value) -> if (options.secrets) value else SecretFields.strip(value) } else null,
+        )
+        val text = json.encodeToString(BackupFile.serializer(), file).toByteArray()
+        if (!options.archive) {
+            output.write(text)
+            return@withContext
+        }
+        val files = if (options.chats && options.attachments) attachmentFiles(bundles) else emptyList()
+        val skillFiles = if (options.skills) skillFiles() else emptyList()
+        ZipOutputStream(output).use { zip ->
+            zip.putNextEntry(ZipEntry(BACKUP_JSON))
+            zip.write(text)
+            (files + skillFiles).forEach { (name, source) ->
+                zip.putNextEntry(ZipEntry(name))
+                source.inputStream().use { it.copyTo(zip) }
+            }
+        }
+    }
+
+    suspend fun inspect(uris: List<Uri>): BackupPlan = withContext(Dispatchers.IO) {
+        val parsed = uris.map { runCatching { read(it) } }
+        val readable = parsed.mapNotNull { it.getOrNull() }
+        val chats = readable.flatMap { it.file.chats }.groupBy { it.chat.id }.map { (_, versions) -> versions.maxBy { it.chat.updatedAt } }
+        val memories = readable.flatMap { it.file.memories }.groupBy { it.id }.map { (_, versions) -> versions.maxBy { it.updatedAt } }
+        val folders = readable.flatMap { it.file.folders }.associateBy { it.id }.values.toList()
+        val settingsFile = readable.lastOrNull { it.file.settings != null }?.file
+        val freshChats = chats.filter { bundle -> chatDao.get(bundle.chat.id).let { it == null || it.updatedAt < bundle.chat.updatedAt } }
+        val freshMemories = memories.filter { memory -> memoryDao.get(memory.id).let { it == null || it.updatedAt < memory.updatedAt } }
+        BackupPlan(
+            chats = change(chats.size, freshChats) { chatDao.get(it.chat.id) != null },
+            memories = change(memories.size, freshMemories) { memoryDao.get(it.id) != null },
+            settings = settingsFile != null,
+            attachments = readable.sumOf { it.attachments },
+            skills = readable.flatMap { it.skills }.toSet().size,
+            unreadable = parsed.count { it.isFailure },
+            content = BackupFile(
+                secrets = settingsFile?.secrets ?: true,
+                folders = folders,
+                chats = freshChats,
+                memories = freshMemories,
+                settings = settingsFile?.settings,
+            ),
+            archives = uris.zip(parsed).filter { (_, result) -> result.getOrNull()?.archive == true }.map { it.first },
+        )
+    }
+
+    suspend fun apply(plan: BackupPlan) = withContext(Dispatchers.IO) {
+        plan.content.folders.forEach { folderDao.upsert(it) }
+        plan.content.chats.forEach { messageDao.replace(it.chat, it.messages) }
+        plan.content.memories.forEach { memoryDao.upsert(it) }
+        plan.content.settings?.let { settings.restore(it, fillSecrets = !plan.content.secrets) }
+        plan.archives.forEach(::copyFiles)
+    }
+
+    private suspend fun <T> change(total: Int, fresh: List<T>, existed: suspend (T) -> Boolean): Change {
+        val replaced = fresh.count { existed(it) }
+        return Change(added = fresh.size - replaced, replaced = replaced, same = total - fresh.size)
+    }
+
+    private fun attachmentFiles(bundles: List<ChatBundle>): List<Pair<String, File>> =
+        bundles.flatMap { it.messages }.flatMap { Attachment.decode(it.attachmentsJson) }
+            .distinctBy { it.id }
+            .map { attachments.file(it) }
+            .filter { it.isFile }
+            .map { "$ATTACHMENTS_DIR${it.name}" to it }
+
+    private fun skillFiles(): List<Pair<String, File>> =
+        skills.skills.value.flatMap { skill -> skills.filesOf(skill.name).map { (path, file) -> "$SKILLS_DIR${skill.name}/$path" to file } }
+
+    private fun read(uri: Uri): Parsed {
+        val stream = context.contentResolver.openInputStream(uri) ?: throw BackupException("Could not open the file")
+        return stream.use { raw ->
+            val input = BufferedInputStream(raw)
+            input.mark(ZIP_MAGIC.size)
+            val head = ByteArray(ZIP_MAGIC.size).also { input.read(it) }
+            input.reset()
+            if (head.contentEquals(ZIP_MAGIC)) readZip(input) else Parsed(decode(input.readBytes()), archive = false)
+        }
+    }
+
+    private fun readZip(input: InputStream): Parsed {
+        var file: BackupFile? = null
+        var attachmentCount = 0
+        val skillNames = mutableSetOf<String>()
+        val zip = ZipInputStream(input)
+        generateSequence { zip.nextEntry }.filterNot { it.isDirectory }.forEach { entry ->
+            when {
+                entry.name == BACKUP_JSON -> file = decode(zip.readBytes())
+                entry.name.startsWith(ATTACHMENTS_DIR) -> attachmentCount++
+                entry.name.startsWith(SKILLS_DIR) -> skillNames += entry.name.removePrefix(SKILLS_DIR).substringBefore('/')
+            }
+        }
+        return Parsed(file ?: throw BackupException("No backup data in the archive"), archive = true, attachments = attachmentCount, skills = skillNames)
+    }
+
+    private fun decode(bytes: ByteArray): BackupFile {
+        val file = try {
+            json.decodeFromString(BackupFile.serializer(), bytes.decodeToString())
+        } catch (e: IllegalArgumentException) {
+            throw BackupException("Not a backup file")
+        }
+        if (file.app != BackupFile.APP || file.format > BackupFile.FORMAT) throw BackupException("Not a backup file of this version")
+        return file
+    }
+
+    private fun copyFiles(uri: Uri) {
+        val stream = context.contentResolver.openInputStream(uri) ?: return
+        val bundles = mutableMapOf<String, MutableMap<String, ByteArray>>()
+        ZipInputStream(stream.buffered()).use { zip ->
+            generateSequence { zip.nextEntry }.filterNot { it.isDirectory }.forEach { entry ->
+                when {
+                    entry.name.startsWith(ATTACHMENTS_DIR) -> copyAttachment(entry.name.removePrefix(ATTACHMENTS_DIR), zip)
+                    entry.name.startsWith(SKILLS_DIR) -> {
+                        val relative = entry.name.removePrefix(SKILLS_DIR)
+                        val name = relative.substringBefore('/')
+                        if (SkillFrontmatter.isValidName(name) && relative.contains('/')) {
+                            bundles.getOrPut(name) { mutableMapOf() }[relative.substringAfter('/')] = zip.readBytes()
+                        }
+                    }
+                }
+            }
+        }
+        bundles.forEach { (name, files) -> skills.install(SkillBundle(name, name, "", files)) }
+    }
+
+    private fun copyAttachment(name: String, source: InputStream) {
+        if (name.isEmpty() || '/' in name || name == "..") return
+        val target = File(attachments.directory, name)
+        if (!target.exists()) target.outputStream().use { source.copyTo(it) }
+    }
+
+    private class Parsed(
+        val file: BackupFile,
+        val archive: Boolean,
+        val attachments: Int = 0,
+        val skills: Set<String> = emptySet(),
+    )
+
+    private companion object {
+        const val BACKUP_JSON = "backup.json"
+        const val ATTACHMENTS_DIR = "attachments/"
+        const val SKILLS_DIR = "skills/"
+        val ZIP_MAGIC = byteArrayOf('P'.code.toByte(), 'K'.code.toByte())
+    }
+}

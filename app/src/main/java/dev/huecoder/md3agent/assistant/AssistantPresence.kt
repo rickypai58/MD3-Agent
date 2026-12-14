@@ -1,1 +1,59 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuYXNzaXN0YW50CgppbXBvcnQgYW5kcm9pZC5uZXQuVXJpCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29tcGxldGFibGVEZWZlcnJlZAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuTXV0YWJsZVNoYXJlZEZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lk11dGFibGVTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LlN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuYXNTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZpcnN0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aFRpbWVvdXRPck51bGwKCmNsYXNzIFBpY2tlZEZpbGVzKHZhbCB1cmlzOiBMaXN0PFVyaT4pIHsKICAgIHByaXZhdGUgdmFsIGltcG9ydGVkID0gQ29tcGxldGFibGVEZWZlcnJlZDxVbml0PigpCgogICAgZnVuIG1hcmtJbXBvcnRlZCgpIHsKICAgICAgICBpbXBvcnRlZC5jb21wbGV0ZShVbml0KQogICAgfQoKICAgIHN1c3BlbmQgZnVuIGF3YWl0SW1wb3J0ZWQoKSA9IGltcG9ydGVkLmF3YWl0KCkKfQoKY2xhc3MgQXNzaXN0YW50UHJlc2VuY2UgewogICAgcHJpdmF0ZSB2YWwgc2hvd2luZyA9IE11dGFibGVTdGF0ZUZsb3coZmFsc2UpCiAgICBwcml2YXRlIHZhciBjbG9zZTogKCgpIC0+IFVuaXQpPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIHJlc3VtZTogKCgpIC0+IFVuaXQpPyA9IG51bGwKCiAgICB2YWwgaXNTaG93aW5nOiBTdGF0ZUZsb3c8Qm9vbGVhbj4gPSBzaG93aW5nLmFzU3RhdGVGbG93KCkKICAgIHZhbCBwaWNrZWQgPSBNdXRhYmxlU2hhcmVkRmxvdzxQaWNrZWRGaWxlcz4oZXh0cmFCdWZmZXJDYXBhY2l0eSA9IFBJQ0tFRF9CVUZGRVIpCgogICAgZnVuIG9uU2hvd24oY2xvc2U6ICgpIC0+IFVuaXQsIHJlc3VtZTogKCkgLT4gVW5pdCkgewogICAgICAgIHRoaXMuY2xvc2UgPSBjbG9zZQogICAgICAgIHRoaXMucmVzdW1lID0gcmVzdW1lCiAgICAgICAgc2hvd2luZy52YWx1ZSA9IHRydWUKICAgIH0KCiAgICBmdW4gb25IaWRkZW4oKSB7CiAgICAgICAgY2xvc2UgPSBudWxsCiAgICAgICAgcmVzdW1lID0gbnVsbAogICAgICAgIHNob3dpbmcudmFsdWUgPSBmYWxzZQogICAgfQoKICAgIHN1c3BlbmQgZnVuIGRpc21pc3MoKSB7CiAgICAgICAgdmFsIGNsb3NpbmcgPSBjbG9zZSA/OiByZXR1cm4KICAgICAgICBjbG9zaW5nKCkKICAgICAgICB3aXRoVGltZW91dE9yTnVsbChESVNNSVNTX1RJTUVPVVRfTVMpIHsgc2hvd2luZy5maXJzdCB7ICFpdCB9IH0KICAgIH0KCiAgICBmdW4gZGVsaXZlcihmaWxlczogUGlja2VkRmlsZXMpOiBCb29sZWFuID0KICAgICAgICBmaWxlcy51cmlzLmlzTm90RW1wdHkoKSAmJiBwaWNrZWQuc3Vic2NyaXB0aW9uQ291bnQudmFsdWUgPiAwICYmIHBpY2tlZC50cnlFbWl0KGZpbGVzKQoKICAgIGZ1biBwaWNrZXJDbG9zZWQoKSB7CiAgICAgICAgcmVzdW1lPy5pbnZva2UoKQogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIFBJQ0tFRF9CVUZGRVIgPSA4CiAgICAgICAgY29uc3QgdmFsIERJU01JU1NfVElNRU9VVF9NUyA9IDFfNTAwTAogICAgfQp9Cg==
+package dev.huecoder.md3agent.assistant
+
+import android.net.Uri
+import kotlinx.coroutines.CompletableDeferred
+import kotlinx.coroutines.flow.MutableSharedFlow
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.withTimeoutOrNull
+
+class PickedFiles(val uris: List<Uri>) {
+    private val imported = CompletableDeferred<Unit>()
+
+    fun markImported() {
+        imported.complete(Unit)
+    }
+
+    suspend fun awaitImported() = imported.await()
+}
+
+class AssistantPresence {
+    private val showing = MutableStateFlow(false)
+    private var close: (() -> Unit)? = null
+    private var resume: (() -> Unit)? = null
+
+    val isShowing: StateFlow<Boolean> = showing.asStateFlow()
+    val picked = MutableSharedFlow<PickedFiles>(extraBufferCapacity = PICKED_BUFFER)
+
+    fun onShown(close: () -> Unit, resume: () -> Unit) {
+        this.close = close
+        this.resume = resume
+        showing.value = true
+    }
+
+    fun onHidden() {
+        close = null
+        resume = null
+        showing.value = false
+    }
+
+    suspend fun dismiss() {
+        val closing = close ?: return
+        closing()
+        withTimeoutOrNull(DISMISS_TIMEOUT_MS) { showing.first { !it } }
+    }
+
+    fun deliver(files: PickedFiles): Boolean =
+        files.uris.isNotEmpty() && picked.subscriptionCount.value > 0 && picked.tryEmit(files)
+
+    fun pickerClosed() {
+        resume?.invoke()
+    }
+
+    private companion object {
+        const val PICKED_BUFFER = 8
+        const val DISMISS_TIMEOUT_MS = 1_500L
+    }
+}

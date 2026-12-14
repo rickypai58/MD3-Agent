@@ -1,1 +1,70 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuTW9kZVByZXNldAoKZW51bSBjbGFzcyBHb2FsKHZhbCBzaWduYWw6IFNpZ25hbCkgewogICAgQVNLKFNpZ25hbC5FVkVSWURBWSksCiAgICBTQ1JFRU4oU2lnbmFsLkVWRVJZREFZKSwKICAgIFJFTUlOREVSUyhTaWduYWwuRVZFUllEQVkpLAogICAgVk9JQ0VfQ09OVFJPTChTaWduYWwuRVZFUllEQVkpLAogICAgRklMRVNfQ09ERShTaWduYWwuUE9XRVIpLAogICAgQVVUT01BVEUoU2lnbmFsLlBPV0VSKSwKfQoKZW51bSBjbGFzcyBFeHBlcmllbmNlIHsgQVBJX0tFWSwgVEVSTUlOQUwsIFNJREVMT0FELCBOT05FIH0KCmVudW0gY2xhc3MgUGxhY2UgeyBDSEFULCBPVkVSTEFZLCBWT0lDRSB9CgplbnVtIGNsYXNzIFNpZ25hbCB7IEVWRVJZREFZLCBQT1dFUiB9CgpkYXRhIGNsYXNzIFN1cnZleUFuc3dlcnMoCiAgICB2YWwgZ29hbHM6IFNldDxHb2FsPiA9IGVtcHR5U2V0KCksCiAgICB2YWwgZXhwZXJpZW5jZTogU2V0PEV4cGVyaWVuY2U+ID0gZW1wdHlTZXQoKSwKICAgIHZhbCBwbGFjZXM6IFNldDxQbGFjZT4gPSBlbXB0eVNldCgpLAopIHsKICAgIGZ1biB0b2dnbGUoZ29hbDogR29hbCkgPSBjb3B5KGdvYWxzID0gZ29hbHMudG9nZ2xlZChnb2FsKSkKCiAgICBmdW4gdG9nZ2xlKGl0ZW06IEV4cGVyaWVuY2UpOiBTdXJ2ZXlBbnN3ZXJzIHsKICAgICAgICB2YWwgbmV4dCA9IGlmIChpdGVtID09IEV4cGVyaWVuY2UuTk9ORSkgewogICAgICAgICAgICBpZiAoRXhwZXJpZW5jZS5OT05FIGluIGV4cGVyaWVuY2UpIGVtcHR5U2V0KCkgZWxzZSBzZXRPZihFeHBlcmllbmNlLk5PTkUpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgZXhwZXJpZW5jZS50b2dnbGVkKGl0ZW0pIC0gRXhwZXJpZW5jZS5OT05FCiAgICAgICAgfQogICAgICAgIHJldHVybiBjb3B5KGV4cGVyaWVuY2UgPSBuZXh0KQogICAgfQoKICAgIGZ1biB0b2dnbGUocGxhY2U6IFBsYWNlKSA9IGNvcHkocGxhY2VzID0gcGxhY2VzLnRvZ2dsZWQocGxhY2UpKQoKICAgIHByaXZhdGUgZnVuIDxUPiBTZXQ8VD4udG9nZ2xlZChpdGVtOiBUKTogU2V0PFQ+ID0gaWYgKGl0ZW0gaW4gdGhpcykgdGhpcyAtIGl0ZW0gZWxzZSB0aGlzICsgaXRlbQp9CgpkYXRhIGNsYXNzIFN1cnZleU5lZWRzKAogICAgdmFsIHBob25lQ29udHJvbDogQm9vbGVhbiwKICAgIHZhbCBhc3Npc3RhbnQ6IEJvb2xlYW4sCiAgICB2YWwgYWxsRmlsZXM6IEJvb2xlYW4sCiAgICB2YWwgdGVybXV4OiBCb29sZWFuLAogICAgdmFsIG1pY3JvcGhvbmU6IEJvb2xlYW4sCiAgICB2YWwga2V5SGVscEluRGV0YWlsOiBCb29sZWFuLAopCgpvYmplY3QgU3VydmV5IHsKICAgIGZ1biByZWNvbW1lbmQoYW5zd2VyczogU3VydmV5QW5zd2Vycyk6IE1vZGVQcmVzZXQ/IHsKICAgICAgICBpZiAoYW5zd2Vycy5nb2Fscy5pc0VtcHR5KCkgJiYgYW5zd2Vycy5leHBlcmllbmNlLmlzRW1wdHkoKSkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgcG93ZXIgPSBhbnN3ZXJzLmdvYWxzLmNvdW50IHsgaXQuc2lnbmFsID09IFNpZ25hbC5QT1dFUiB9ICsgYW5zd2Vycy5leHBlcmllbmNlLmNvdW50IHsgaXQgIT0gRXhwZXJpZW5jZS5OT05FIH0KICAgICAgICB2YWwgZXZlcnlkYXkgPSBhbnN3ZXJzLmdvYWxzLmNvdW50IHsgaXQuc2lnbmFsID09IFNpZ25hbC5FVkVSWURBWSB9CiAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICBwb3dlciA9PSAwIC0+IE1vZGVQcmVzZXQuRVZFUllEQVkKICAgICAgICAgICAgZXZlcnlkYXkgPT0gMCAmJiBhbnN3ZXJzLmdvYWxzLmlzTm90RW1wdHkoKSAtPiBNb2RlUHJlc2V0LkRFVkVMT1BFUgogICAgICAgICAgICBlbHNlIC0+IE1vZGVQcmVzZXQuQk9USAogICAgICAgIH0KICAgIH0KCiAgICBmdW4gbmVlZHMoYW5zd2VyczogU3VydmV5QW5zd2VycykgPSBTdXJ2ZXlOZWVkcygKICAgICAgICBwaG9uZUNvbnRyb2wgPSBHb2FsLlZPSUNFX0NPTlRST0wgaW4gYW5zd2Vycy5nb2FscywKICAgICAgICBhc3Npc3RhbnQgPSBHb2FsLlNDUkVFTiBpbiBhbnN3ZXJzLmdvYWxzIHx8IFBsYWNlLk9WRVJMQVkgaW4gYW5zd2Vycy5wbGFjZXMsCiAgICAgICAgYWxsRmlsZXMgPSBHb2FsLkZJTEVTX0NPREUgaW4gYW5zd2Vycy5nb2FscyB8fCBHb2FsLkFVVE9NQVRFIGluIGFuc3dlcnMuZ29hbHMsCiAgICAgICAgdGVybXV4ID0gRXhwZXJpZW5jZS5URVJNSU5BTCBpbiBhbnN3ZXJzLmV4cGVyaWVuY2UsCiAgICAgICAgbWljcm9waG9uZSA9IFBsYWNlLlZPSUNFIGluIGFuc3dlcnMucGxhY2VzIHx8IEdvYWwuVk9JQ0VfQ09OVFJPTCBpbiBhbnN3ZXJzLmdvYWxzLAogICAgICAgIGtleUhlbHBJbkRldGFpbCA9IEV4cGVyaWVuY2UuQVBJX0tFWSAhaW4gYW5zd2Vycy5leHBlcmllbmNlLAogICAgKQp9Cg==
+package dev.huecoder.md3agent.feature.onboarding
+
+import dev.huecoder.md3agent.data.settings.ModePreset
+
+enum class Goal(val signal: Signal) {
+    ASK(Signal.EVERYDAY),
+    SCREEN(Signal.EVERYDAY),
+    REMINDERS(Signal.EVERYDAY),
+    VOICE_CONTROL(Signal.EVERYDAY),
+    FILES_CODE(Signal.POWER),
+    AUTOMATE(Signal.POWER),
+}
+
+enum class Experience { API_KEY, TERMINAL, SIDELOAD, NONE }
+
+enum class Place { CHAT, OVERLAY, VOICE }
+
+enum class Signal { EVERYDAY, POWER }
+
+data class SurveyAnswers(
+    val goals: Set<Goal> = emptySet(),
+    val experience: Set<Experience> = emptySet(),
+    val places: Set<Place> = emptySet(),
+) {
+    fun toggle(goal: Goal) = copy(goals = goals.toggled(goal))
+
+    fun toggle(item: Experience): SurveyAnswers {
+        val next = if (item == Experience.NONE) {
+            if (Experience.NONE in experience) emptySet() else setOf(Experience.NONE)
+        } else {
+            experience.toggled(item) - Experience.NONE
+        }
+        return copy(experience = next)
+    }
+
+    fun toggle(place: Place) = copy(places = places.toggled(place))
+
+    private fun <T> Set<T>.toggled(item: T): Set<T> = if (item in this) this - item else this + item
+}
+
+data class SurveyNeeds(
+    val phoneControl: Boolean,
+    val assistant: Boolean,
+    val allFiles: Boolean,
+    val termux: Boolean,
+    val microphone: Boolean,
+    val keyHelpInDetail: Boolean,
+)
+
+object Survey {
+    fun recommend(answers: SurveyAnswers): ModePreset? {
+        if (answers.goals.isEmpty() && answers.experience.isEmpty()) return null
+        val power = answers.goals.count { it.signal == Signal.POWER } + answers.experience.count { it != Experience.NONE }
+        val everyday = answers.goals.count { it.signal == Signal.EVERYDAY }
+        return when {
+            power == 0 -> ModePreset.EVERYDAY
+            everyday == 0 && answers.goals.isNotEmpty() -> ModePreset.DEVELOPER
+            else -> ModePreset.BOTH
+        }
+    }
+
+    fun needs(answers: SurveyAnswers) = SurveyNeeds(
+        phoneControl = Goal.VOICE_CONTROL in answers.goals,
+        assistant = Goal.SCREEN in answers.goals || Place.OVERLAY in answers.places,
+        allFiles = Goal.FILES_CODE in answers.goals || Goal.AUTOMATE in answers.goals,
+        termux = Experience.TERMINAL in answers.experience,
+        microphone = Place.VOICE in answers.places || Goal.VOICE_CONTROL in answers.goals,
+        keyHelpInDetail = Experience.API_KEY !in answers.experience,
+    )
+}

@@ -1,1 +1,9 @@
-LmdyYWRsZS8KYnVpbGQvCi9sb2NhbC5wcm9wZXJ0aWVzCi8uaWRlYS8KKi5pbWwKL2tleXN0b3JlLwoua290bGluLwpkaXN0LwpfX3B5Y2FjaGVfXy8K
+.gradle/
+build/
+/local.properties
+/.idea/
+*.iml
+/keystore/
+.kotlin/
+dist/
+__pycache__/

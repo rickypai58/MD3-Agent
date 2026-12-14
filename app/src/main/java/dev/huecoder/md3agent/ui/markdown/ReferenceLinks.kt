@@ -1,1 +1,52 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkubWFya2Rvd24KCmltcG9ydCBqYXZhLm5ldC5VUkxEZWNvZGVyCgpzZWFsZWQgaW50ZXJmYWNlIFJlZmVyZW5jZSB7CiAgICBkYXRhIGNsYXNzIFBhdGgodmFsIHBhdGg6IFN0cmluZywgdmFsIGlzRm9sZGVyOiBCb29sZWFuKSA6IFJlZmVyZW5jZQoKICAgIGRhdGEgY2xhc3MgQ2hhdCh2YWwgY2hhdElkOiBTdHJpbmcpIDogUmVmZXJlbmNlCn0KCmRhdGEgY2xhc3MgUmVmZXJlbmNlTGluayh2YWwgZGVzdGluYXRpb246IFN0cmluZywgdmFsIGxhYmVsOiBTdHJpbmcsIHZhbCByZWZlcmVuY2U6IFJlZmVyZW5jZSkKCm9iamVjdCBSZWZlcmVuY2VMaW5rcyB7CiAgICBjb25zdCB2YWwgRklMRV9TQ0hFTUUgPSAiZmlsZTovLyIKICAgIGNvbnN0IHZhbCBDSEFUX1NDSEVNRSA9ICJjaGF0Oi8vIgogICAgcHJpdmF0ZSBjb25zdCB2YWwgUEFUSF9TRVBBUkFUT1IgPSAnLycKICAgIHByaXZhdGUgdmFsIExJTksgPSBSZWdleCgiIiIoPzwhISlcWyhbXlxdXG5dKildXChccyooPFtePlxuXSs+fFteKVxzXSspXHMqXCkiIiIpCiAgICBwcml2YXRlIHZhbCBDSEFUX0lEID0gUmVnZXgoIiIiW0EtWmEtejAtOV9cLV0rIiIiKQoKICAgIGZ1biBub3JtYWxpemVkKGRlc3RpbmF0aW9uOiBTdHJpbmcpOiBTdHJpbmcgPSBkZXN0aW5hdGlvbi50cmltKCkucmVtb3ZlU3Vycm91bmRpbmcoIjwiLCAiPiIpLnRyaW0oKQoKICAgIGZ1biBwYXJzZShkZXN0aW5hdGlvbjogU3RyaW5nKTogUmVmZXJlbmNlPyB7CiAgICAgICAgdmFsIHJhdyA9IG5vcm1hbGl6ZWQoZGVzdGluYXRpb24pCiAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICByYXcuc3RhcnRzV2l0aChDSEFUX1NDSEVNRSkgLT4gcmF3LnJlbW92ZVByZWZpeChDSEFUX1NDSEVNRSkudHJpbUVuZChQQVRIX1NFUEFSQVRPUikudGFrZUlmKENIQVRfSUQ6Om1hdGNoZXMpPy5sZXQoUmVmZXJlbmNlOjpDaGF0KQogICAgICAgICAgICByYXcuc3RhcnRzV2l0aChGSUxFX1NDSEVNRSkgLT4gcGF0aE9mKGRlY29kZWQocmF3LnJlbW92ZVByZWZpeChGSUxFX1NDSEVNRSkpKQogICAgICAgICAgICByYXcuc3RhcnRzV2l0aChQQVRIX1NFUEFSQVRPUikgJiYgIXJhdy5zdGFydHNXaXRoKCIvLyIpIC0+IHBhdGhPZihkZWNvZGVkKHJhdykpCiAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZmluZEFsbChtYXJrZG93bjogU3RyaW5nKTogTGlzdDxSZWZlcmVuY2VMaW5rPiA9CiAgICAgICAgTElOSy5maW5kQWxsKG1hcmtkb3duKQogICAgICAgICAgICAubWFwTm90TnVsbCB7IG1hdGNoIC0+CiAgICAgICAgICAgICAgICB2YWwgZGVzdGluYXRpb24gPSBtYXRjaC5ncm91cFZhbHVlc1syXQogICAgICAgICAgICAgICAgcGFyc2UoZGVzdGluYXRpb24pPy5sZXQgeyBSZWZlcmVuY2VMaW5rKG5vcm1hbGl6ZWQoZGVzdGluYXRpb24pLCBtYXRjaC5ncm91cFZhbHVlc1sxXS50cmltKCksIGl0KSB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgLmRpc3RpbmN0QnkgeyBpdC5kZXN0aW5hdGlvbiB9CiAgICAgICAgICAgIC50b0xpc3QoKQoKICAgIGZ1biBkaXNwbGF5TmFtZShyZWZlcmVuY2U6IFJlZmVyZW5jZS5QYXRoKTogU3RyaW5nID0KICAgICAgICByZWZlcmVuY2UucGF0aC50cmltRW5kKFBBVEhfU0VQQVJBVE9SKS5zdWJzdHJpbmdBZnRlckxhc3QoUEFUSF9TRVBBUkFUT1IpLmlmRW1wdHkgeyByZWZlcmVuY2UucGF0aCB9CgogICAgcHJpdmF0ZSBmdW4gcGF0aE9mKHBhdGg6IFN0cmluZyk6IFJlZmVyZW5jZS5QYXRoPyB7CiAgICAgICAgaWYgKCFwYXRoLnN0YXJ0c1dpdGgoUEFUSF9TRVBBUkFUT1IpKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBpc0ZvbGRlciA9IHBhdGgubGVuZ3RoID4gMSAmJiBwYXRoLmVuZHNXaXRoKFBBVEhfU0VQQVJBVE9SKQogICAgICAgIHJldHVybiBSZWZlcmVuY2UuUGF0aChpZiAoaXNGb2xkZXIpIHBhdGgudHJpbUVuZChQQVRIX1NFUEFSQVRPUikgZWxzZSBwYXRoLCBpc0ZvbGRlcikKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZWNvZGVkKHRleHQ6IFN0cmluZyk6IFN0cmluZyA9CiAgICAgICAgcnVuQ2F0Y2hpbmcgeyBVUkxEZWNvZGVyLmRlY29kZSh0ZXh0LnJlcGxhY2UoIisiLCAiJTJCIiksIENoYXJzZXRzLlVURl84Lm5hbWUoKSkgfS5nZXRPckRlZmF1bHQodGV4dCkKfQo=
+package dev.huecoder.md3agent.ui.markdown
+
+import java.net.URLDecoder
+
+sealed interface Reference {
+    data class Path(val path: String, val isFolder: Boolean) : Reference
+
+    data class Chat(val chatId: String) : Reference
+}
+
+data class ReferenceLink(val destination: String, val label: String, val reference: Reference)
+
+object ReferenceLinks {
+    const val FILE_SCHEME = "file://"
+    const val CHAT_SCHEME = "chat://"
+    private const val PATH_SEPARATOR = '/'
+    private val LINK = Regex("""(?<!!)\[([^\]\n]*)]\(\s*(<[^>\n]+>|[^)\s]+)\s*\)""")
+    private val CHAT_ID = Regex("""[A-Za-z0-9_\-]+""")
+
+    fun normalized(destination: String): String = destination.trim().removeSurrounding("<", ">").trim()
+
+    fun parse(destination: String): Reference? {
+        val raw = normalized(destination)
+        return when {
+            raw.startsWith(CHAT_SCHEME) -> raw.removePrefix(CHAT_SCHEME).trimEnd(PATH_SEPARATOR).takeIf(CHAT_ID::matches)?.let(Reference::Chat)
+            raw.startsWith(FILE_SCHEME) -> pathOf(decoded(raw.removePrefix(FILE_SCHEME)))
+            raw.startsWith(PATH_SEPARATOR) && !raw.startsWith("//") -> pathOf(decoded(raw))
+            else -> null
+        }
+    }
+
+    fun findAll(markdown: String): List<ReferenceLink> =
+        LINK.findAll(markdown)
+            .mapNotNull { match ->
+                val destination = match.groupValues[2]
+                parse(destination)?.let { ReferenceLink(normalized(destination), match.groupValues[1].trim(), it) }
+            }
+            .distinctBy { it.destination }
+            .toList()
+
+    fun displayName(reference: Reference.Path): String =
+        reference.path.trimEnd(PATH_SEPARATOR).substringAfterLast(PATH_SEPARATOR).ifEmpty { reference.path }
+
+    private fun pathOf(path: String): Reference.Path? {
+        if (!path.startsWith(PATH_SEPARATOR)) return null
+        val isFolder = path.length > 1 && path.endsWith(PATH_SEPARATOR)
+        return Reference.Path(if (isFolder) path.trimEnd(PATH_SEPARATOR) else path, isFolder)
+    }
+
+    private fun decoded(text: String): String =
+        runCatching { URLDecoder.decode(text.replace("+", "%2B"), Charsets.UTF_8.name()) }.getOrDefault(text)
+}

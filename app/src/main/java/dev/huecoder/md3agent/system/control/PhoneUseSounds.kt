@@ -1,1 +1,49 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5tZWRpYS5BdWRpb0F0dHJpYnV0ZXMKaW1wb3J0IGFuZHJvaWQubWVkaWEuUmluZ3RvbmVNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLm9zLkhhbmRsZXIKaW1wb3J0IGFuZHJvaWQub3MuTG9vcGVyCmltcG9ydCBhbmRyb2lkLm1lZGlhLlNvdW5kUG9vbAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LlIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlRhcFNvdW5kCgpjbGFzcyBQaG9uZVVzZVNvdW5kcyhwcml2YXRlIHZhbCBhcHBDb250ZXh0OiBDb250ZXh0KSB7CiAgICBwcml2YXRlIHZhbCBtYWluSGFuZGxlciA9IEhhbmRsZXIoTG9vcGVyLmdldE1haW5Mb29wZXIoKSkKICAgIHByaXZhdGUgdmFsIHBvb2wgPSBTb3VuZFBvb2wuQnVpbGRlcigpCiAgICAgICAgLnNldE1heFN0cmVhbXMoTUFYX1NUUkVBTVMpCiAgICAgICAgLnNldEF1ZGlvQXR0cmlidXRlcygKICAgICAgICAgICAgQXVkaW9BdHRyaWJ1dGVzLkJ1aWxkZXIoKQogICAgICAgICAgICAgICAgLnNldFVzYWdlKEF1ZGlvQXR0cmlidXRlcy5VU0FHRV9BU1NJU1RBTkNFX1NPTklGSUNBVElPTikKICAgICAgICAgICAgICAgIC5zZXRDb250ZW50VHlwZShBdWRpb0F0dHJpYnV0ZXMuQ09OVEVOVF9UWVBFX1NPTklGSUNBVElPTikKICAgICAgICAgICAgICAgIC5idWlsZCgpLAogICAgICAgICkKICAgICAgICAuYnVpbGQoKQogICAgcHJpdmF0ZSB2YWwgbG9hZGVkID0gbWFwT2YoCiAgICAgICAgVGFwU291bmQuU09GVF9BIHRvIHBvb2wubG9hZChhcHBDb250ZXh0LCBSLnJhdy50YXBfc29mdF9hLCAxKSwKICAgICAgICBUYXBTb3VuZC5TT0ZUX0IgdG8gcG9vbC5sb2FkKGFwcENvbnRleHQsIFIucmF3LnRhcF9zb2Z0X2IsIDEpLAogICAgICAgIFRhcFNvdW5kLk1PVVNFIHRvIHBvb2wubG9hZChhcHBDb250ZXh0LCBSLnJhdy5jbGlja19tb3VzZSwgMSksCiAgICApCgogICAgZnVuIGFsZXJ0KHVyZ2VudDogQm9vbGVhbikgewogICAgICAgIHZhbCB0eXBlID0gaWYgKHVyZ2VudCkgUmluZ3RvbmVNYW5hZ2VyLlRZUEVfUklOR1RPTkUgZWxzZSBSaW5ndG9uZU1hbmFnZXIuVFlQRV9OT1RJRklDQVRJT04KICAgICAgICB2YWwgcmluZ3RvbmUgPSBSaW5ndG9uZU1hbmFnZXIuZ2V0UmluZ3RvbmUoYXBwQ29udGV4dCwgUmluZ3RvbmVNYW5hZ2VyLmdldERlZmF1bHRVcmkodHlwZSkpID86IHJldHVybgogICAgICAgIHJpbmd0b25lLmF1ZGlvQXR0cmlidXRlcyA9IEF1ZGlvQXR0cmlidXRlcy5CdWlsZGVyKCkKICAgICAgICAgICAgLnNldFVzYWdlKGlmICh1cmdlbnQpIEF1ZGlvQXR0cmlidXRlcy5VU0FHRV9OT1RJRklDQVRJT05fUklOR1RPTkUgZWxzZSBBdWRpb0F0dHJpYnV0ZXMuVVNBR0VfTk9USUZJQ0FUSU9OKQogICAgICAgICAgICAuc2V0Q29udGVudFR5cGUoQXVkaW9BdHRyaWJ1dGVzLkNPTlRFTlRfVFlQRV9TT05JRklDQVRJT04pCiAgICAgICAgICAgIC5idWlsZCgpCiAgICAgICAgcmluZ3RvbmUucGxheSgpCiAgICAgICAgbWFpbkhhbmRsZXIucG9zdERlbGF5ZWQocmluZ3RvbmU6OnN0b3AsIEFMRVJUX01BWF9NUykKICAgIH0KCiAgICBmdW4gcGxheShzb3VuZDogVGFwU291bmQsIHZvbHVtZTogRmxvYXQpIHsKICAgICAgICB2YWwgaWQgPSBsb2FkZWRbc291bmRdID86IHJldHVybgogICAgICAgIHBvb2wucGxheShpZCwgdm9sdW1lLCB2b2x1bWUsIDEsIDAsIDFmKQogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIE1BWF9TVFJFQU1TID0gNAogICAgICAgIGNvbnN0IHZhbCBBTEVSVF9NQVhfTVMgPSAzXzUwMEwKICAgIH0KfQo=
+package dev.huecoder.md3agent.system.control
+
+import android.content.Context
+import android.media.AudioAttributes
+import android.media.RingtoneManager
+import android.os.Handler
+import android.os.Looper
+import android.media.SoundPool
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.settings.TapSound
+
+class PhoneUseSounds(private val appContext: Context) {
+    private val mainHandler = Handler(Looper.getMainLooper())
+    private val pool = SoundPool.Builder()
+        .setMaxStreams(MAX_STREAMS)
+        .setAudioAttributes(
+            AudioAttributes.Builder()
+                .setUsage(AudioAttributes.USAGE_ASSISTANCE_SONIFICATION)
+                .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
+                .build(),
+        )
+        .build()
+    private val loaded = mapOf(
+        TapSound.SOFT_A to pool.load(appContext, R.raw.tap_soft_a, 1),
+        TapSound.SOFT_B to pool.load(appContext, R.raw.tap_soft_b, 1),
+        TapSound.MOUSE to pool.load(appContext, R.raw.click_mouse, 1),
+    )
+
+    fun alert(urgent: Boolean) {
+        val type = if (urgent) RingtoneManager.TYPE_RINGTONE else RingtoneManager.TYPE_NOTIFICATION
+        val ringtone = RingtoneManager.getRingtone(appContext, RingtoneManager.getDefaultUri(type)) ?: return
+        ringtone.audioAttributes = AudioAttributes.Builder()
+            .setUsage(if (urgent) AudioAttributes.USAGE_NOTIFICATION_RINGTONE else AudioAttributes.USAGE_NOTIFICATION)
+            .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
+            .build()
+        ringtone.play()
+        mainHandler.postDelayed(ringtone::stop, ALERT_MAX_MS)
+    }
+
+    fun play(sound: TapSound, volume: Float) {
+        val id = loaded[sound] ?: return
+        pool.play(id, volume, volume, 1, 0, 1f)
+    }
+
+    private companion object {
+        const val MAX_STREAMS = 4
+        const val ALERT_MAX_MS = 3_500L
+    }
+}

@@ -1,1 +1,19 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nLnBhZ2VzCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUub25ib2FyZGluZy5QYWdlU2NhZmZvbGQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLm9uYm9hcmRpbmcucmV2ZWFsCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nLnNpbXMuQXNrU2NlbmUKCkBDb21wb3NhYmxlCmZ1biBBYm91dFBhZ2UoKSB7CiAgICBQYWdlU2NhZmZvbGQoCiAgICAgICAgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5vbmJvYXJkaW5nX2Fib3V0X3RpdGxlKSwKICAgICAgICBib2R5ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcub25ib2FyZGluZ19hYm91dF9ib2R5KSwKICAgICkgewogICAgICAgIEFza1NjZW5lKE1vZGlmaWVyLnJldmVhbCgyKSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.onboarding.pages
+
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.feature.onboarding.PageScaffold
+import dev.huecoder.md3agent.feature.onboarding.reveal
+import dev.huecoder.md3agent.feature.onboarding.sims.AskScene
+
+@Composable
+fun AboutPage() {
+    PageScaffold(
+        title = stringResource(R.string.onboarding_about_title),
+        body = stringResource(R.string.onboarding_about_body),
+    ) {
+        AskScene(Modifier.reveal(2))
+    }
+}

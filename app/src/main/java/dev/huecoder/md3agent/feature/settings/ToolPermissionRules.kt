@@ -1,1 +1,11 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlRvb2xQZXJtaXNzaW9uCgppbnRlcm5hbCBmdW4gbWF0Y2hlc1NlYXJjaChxdWVyeTogU3RyaW5nLCB2YXJhcmcgZmllbGRzOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgIHZhbCBoYXlzdGFjayA9IGZpZWxkcy5qb2luVG9TdHJpbmcoIiAiKQogICAgcmV0dXJuIHF1ZXJ5LnNwbGl0KCcgJykuZmlsdGVyIHsgaXQuaXNOb3RCbGFuaygpIH0uYWxsIHsgaGF5c3RhY2suY29udGFpbnMoaXQsIGlnbm9yZUNhc2UgPSB0cnVlKSB9Cn0KCmludGVybmFsIGZ1biBtb2RlQmVoaW5kKHBlcm1pc3Npb246IFRvb2xQZXJtaXNzaW9uLCByZW1lbWJlcmVkOiBUb29sUGVybWlzc2lvbj8sIGRlZmF1bHQ6IFRvb2xQZXJtaXNzaW9uKTogVG9vbFBlcm1pc3Npb24gPQogICAgbGlzdE9mTm90TnVsbChwZXJtaXNzaW9uLCByZW1lbWJlcmVkLCBkZWZhdWx0KS5maXJzdE9yTnVsbCB7IGl0ICE9IFRvb2xQZXJtaXNzaW9uLk9GRiB9ID86IFRvb2xQZXJtaXNzaW9uLkFTSwo=
+package dev.huecoder.md3agent.feature.settings
+
+import dev.huecoder.md3agent.data.settings.ToolPermission
+
+internal fun matchesSearch(query: String, vararg fields: String): Boolean {
+    val haystack = fields.joinToString(" ")
+    return query.split(' ').filter { it.isNotBlank() }.all { haystack.contains(it, ignoreCase = true) }
+}
+
+internal fun modeBehind(permission: ToolPermission, remembered: ToolPermission?, default: ToolPermission): ToolPermission =
+    listOfNotNull(permission, remembered, default).firstOrNull { it != ToolPermission.OFF } ?: ToolPermission.ASK

@@ -1,1 +1,49 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnNoZWxsCgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMucnVuSW50ZXJydXB0aWJsZQppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCgppbnRlcmZhY2UgU2hlbGwgewogICAgc3VzcGVuZCBmdW4gcnVuKGNvbW1hbmQ6IFN0cmluZywgdGltZW91dE1zOiBMb25nKTogU2hlbGxSZXN1bHQKfQoKZW51bSBjbGFzcyBBY2Nlc3NTdGF0dXMgeyBSRUFEWSwgVU5LTk9XTiwgTk9UX0lOU1RBTExFRCwgTk9UX1JVTk5JTkcsIE5FRURTX1BFUk1JU1NJT04sIFVOQVZBSUxBQkxFIH0KCmNsYXNzIFNhbmRib3hTaGVsbChwcml2YXRlIHZhbCB3b3Jrc3BhY2U6IEZpbGUsIHByaXZhdGUgdmFsIHRlbXBEaXI6IEZpbGUpIDogU2hlbGwgewogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gcnVuKGNvbW1hbmQ6IFN0cmluZywgdGltZW91dE1zOiBMb25nKTogU2hlbGxSZXN1bHQgPSBydW5JbnRlcnJ1cHRpYmxlKERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgd29ya3NwYWNlLm1rZGlycygpCiAgICAgICAgUHJvY2Vzc1J1bm5lci5ydW4oCiAgICAgICAgICAgIGxpc3RPZihTWVNURU1fU0gsICItYyIsIGNvbW1hbmQpLAogICAgICAgICAgICB0aW1lb3V0TXMsCiAgICAgICAgICAgIHdvcmtkaXIgPSB3b3Jrc3BhY2UsCiAgICAgICAgICAgIGVudmlyb25tZW50ID0gbWFwT2YoIkhPTUUiIHRvIHdvcmtzcGFjZS5wYXRoLCAiVE1QRElSIiB0byB0ZW1wRGlyLnBhdGgpLAogICAgICAgICkKICAgIH0KfQoKY2xhc3MgUm9vdFNoZWxsIDogU2hlbGwgewogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gcnVuKGNvbW1hbmQ6IFN0cmluZywgdGltZW91dE1zOiBMb25nKTogU2hlbGxSZXN1bHQgPSBydW5JbnRlcnJ1cHRpYmxlKERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgUHJvY2Vzc1J1bm5lci5ydW4obGlzdE9mKFNVLCAiLWMiLCBjb21tYW5kKSwgdGltZW91dE1zKQogICAgICAgIH0gY2F0Y2ggKGU6IElPRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIHRocm93IElsbGVnYWxTdGF0ZUV4Y2VwdGlvbigic3UgaXMgbm90IGF2YWlsYWJsZSBvbiB0aGlzIGRldmljZTogJHtlLm1lc3NhZ2V9IikKICAgICAgICB9CiAgICB9CgogICAgc3VzcGVuZCBmdW4gc3RhdHVzKCk6IEFjY2Vzc1N0YXR1cyA9IHRyeSB7CiAgICAgICAgdmFsIHByb2JlID0gcnVuKCJpZCAtdSIsIFBST0JFX1RJTUVPVVRfTVMpCiAgICAgICAgaWYgKHByb2JlLmV4aXRDb2RlID09IDAgJiYgcHJvYmUuc3Rkb3V0LnRyaW0oKSA9PSBST09UX1VJRCkgQWNjZXNzU3RhdHVzLlJFQURZIGVsc2UgQWNjZXNzU3RhdHVzLk5FRURTX1BFUk1JU1NJT04KICAgIH0gY2F0Y2ggKGU6IElsbGVnYWxTdGF0ZUV4Y2VwdGlvbikgewogICAgICAgIEFjY2Vzc1N0YXR1cy5VTkFWQUlMQUJMRQogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIFNVID0gInN1IgogICAgICAgIGNvbnN0IHZhbCBST09UX1VJRCA9ICIwIgogICAgICAgIGNvbnN0IHZhbCBQUk9CRV9USU1FT1VUX01TID0gMjBfMDAwTAogICAgfQp9CgppbnRlcm5hbCBjb25zdCB2YWwgU1lTVEVNX1NIID0gIi9zeXN0ZW0vYmluL3NoIgo=
+package dev.huecoder.md3agent.system.shell
+
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.runInterruptible
+import java.io.File
+import java.io.IOException
+
+interface Shell {
+    suspend fun run(command: String, timeoutMs: Long): ShellResult
+}
+
+enum class AccessStatus { READY, UNKNOWN, NOT_INSTALLED, NOT_RUNNING, NEEDS_PERMISSION, UNAVAILABLE }
+
+class SandboxShell(private val workspace: File, private val tempDir: File) : Shell {
+    override suspend fun run(command: String, timeoutMs: Long): ShellResult = runInterruptible(Dispatchers.IO) {
+        workspace.mkdirs()
+        ProcessRunner.run(
+            listOf(SYSTEM_SH, "-c", command),
+            timeoutMs,
+            workdir = workspace,
+            environment = mapOf("HOME" to workspace.path, "TMPDIR" to tempDir.path),
+        )
+    }
+}
+
+class RootShell : Shell {
+    override suspend fun run(command: String, timeoutMs: Long): ShellResult = runInterruptible(Dispatchers.IO) {
+        try {
+            ProcessRunner.run(listOf(SU, "-c", command), timeoutMs)
+        } catch (e: IOException) {
+            throw IllegalStateException("su is not available on this device: ${e.message}")
+        }
+    }
+
+    suspend fun status(): AccessStatus = try {
+        val probe = run("id -u", PROBE_TIMEOUT_MS)
+        if (probe.exitCode == 0 && probe.stdout.trim() == ROOT_UID) AccessStatus.READY else AccessStatus.NEEDS_PERMISSION
+    } catch (e: IllegalStateException) {
+        AccessStatus.UNAVAILABLE
+    }
+
+    private companion object {
+        const val SU = "su"
+        const val ROOT_UID = "0"
+        const val PROBE_TIMEOUT_MS = 20_000L
+    }
+}
+
+internal const val SYSTEM_SH = "/system/bin/sh"

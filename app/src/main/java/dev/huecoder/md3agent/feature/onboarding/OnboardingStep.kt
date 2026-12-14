@@ -1,1 +1,50 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuTW9kZVByZXNldAoKZW51bSBjbGFzcyBPbmJvYXJkaW5nU3RlcCh2YWwgY2FsbTogQm9vbGVhbikgewogICAgV0VMQ09NRShjYWxtID0gZmFsc2UpLAogICAgQUJPVVQoY2FsbSA9IHRydWUpLAogICAgR09BTFMoY2FsbSA9IHRydWUpLAogICAgRVhQRVJJRU5DRShjYWxtID0gdHJ1ZSksCiAgICBQTEFDRVMoY2FsbSA9IHRydWUpLAogICAgTU9ERShjYWxtID0gdHJ1ZSksCiAgICBBR0VOVFMoY2FsbSA9IGZhbHNlKSwKICAgIEFCSUxJVElFUyhjYWxtID0gdHJ1ZSksCiAgICBQUk9WSURFUihjYWxtID0gdHJ1ZSksCiAgICBBU1NJU1RBTlQoY2FsbSA9IHRydWUpLAogICAgUEVSTUlTU0lPTlMoY2FsbSA9IHRydWUpLAogICAgRklSU1RfQUdFTlQoY2FsbSA9IHRydWUpLAogICAgRE9ORShjYWxtID0gdHJ1ZSksCn0KCmRhdGEgY2xhc3MgRmxvd0ZhY3RzKAogICAgdmFsIHByZXNldDogTW9kZVByZXNldCwKICAgIHZhbCBuZWVkc1Byb3ZpZGVyOiBCb29sZWFuLAogICAgdmFsIG5lZWRzQXNzaXN0YW50OiBCb29sZWFuLAogICAgdmFsIG5lZWRzUGVybWlzc2lvbnM6IEJvb2xlYW4sCikKCm9iamVjdCBPbmJvYXJkaW5nRmxvdyB7CiAgICBwcml2YXRlIHZhbCBTVVJWRVkgPSBsaXN0T2YoT25ib2FyZGluZ1N0ZXAuR09BTFMsIE9uYm9hcmRpbmdTdGVwLkVYUEVSSUVOQ0UsIE9uYm9hcmRpbmdTdGVwLlBMQUNFUywgT25ib2FyZGluZ1N0ZXAuTU9ERSkKCiAgICBmdW4gcmV0YWtlKCk6IExpc3Q8T25ib2FyZGluZ1N0ZXA+ID0gU1VSVkVZCgogICAgZnVuIGZ1bGwoZmFjdHM6IEZsb3dGYWN0cyk6IExpc3Q8T25ib2FyZGluZ1N0ZXA+IHsKICAgICAgICB2YWwgd2l0aEFnZW50cyA9IGZhY3RzLnByZXNldCAhPSBNb2RlUHJlc2V0LkVWRVJZREFZCiAgICAgICAgcmV0dXJuIGJ1aWxkTGlzdCB7CiAgICAgICAgICAgIGFkZChPbmJvYXJkaW5nU3RlcC5XRUxDT01FKQogICAgICAgICAgICBhZGQoT25ib2FyZGluZ1N0ZXAuQUJPVVQpCiAgICAgICAgICAgIGFkZEFsbChTVVJWRVkpCiAgICAgICAgICAgIGlmICh3aXRoQWdlbnRzKSB7CiAgICAgICAgICAgICAgICBhZGQoT25ib2FyZGluZ1N0ZXAuQUdFTlRTKQogICAgICAgICAgICAgICAgYWRkKE9uYm9hcmRpbmdTdGVwLkFCSUxJVElFUykKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoZmFjdHMubmVlZHNQcm92aWRlcikgYWRkKE9uYm9hcmRpbmdTdGVwLlBST1ZJREVSKQogICAgICAgICAgICBpZiAoZmFjdHMubmVlZHNBc3Npc3RhbnQpIGFkZChPbmJvYXJkaW5nU3RlcC5BU1NJU1RBTlQpCiAgICAgICAgICAgIGlmIChmYWN0cy5uZWVkc1Blcm1pc3Npb25zKSBhZGQoT25ib2FyZGluZ1N0ZXAuUEVSTUlTU0lPTlMpCiAgICAgICAgICAgIGlmICh3aXRoQWdlbnRzKSBhZGQoT25ib2FyZGluZ1N0ZXAuRklSU1RfQUdFTlQpCiAgICAgICAgICAgIGFkZChPbmJvYXJkaW5nU3RlcC5ET05FKQogICAgICAgIH0KICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.onboarding
+
+import dev.huecoder.md3agent.data.settings.ModePreset
+
+enum class OnboardingStep(val calm: Boolean) {
+    WELCOME(calm = false),
+    ABOUT(calm = true),
+    GOALS(calm = true),
+    EXPERIENCE(calm = true),
+    PLACES(calm = true),
+    MODE(calm = true),
+    AGENTS(calm = false),
+    ABILITIES(calm = true),
+    PROVIDER(calm = true),
+    ASSISTANT(calm = true),
+    PERMISSIONS(calm = true),
+    FIRST_AGENT(calm = true),
+    DONE(calm = true),
+}
+
+data class FlowFacts(
+    val preset: ModePreset,
+    val needsProvider: Boolean,
+    val needsAssistant: Boolean,
+    val needsPermissions: Boolean,
+)
+
+object OnboardingFlow {
+    private val SURVEY = listOf(OnboardingStep.GOALS, OnboardingStep.EXPERIENCE, OnboardingStep.PLACES, OnboardingStep.MODE)
+
+    fun retake(): List<OnboardingStep> = SURVEY
+
+    fun full(facts: FlowFacts): List<OnboardingStep> {
+        val withAgents = facts.preset != ModePreset.EVERYDAY
+        return buildList {
+            add(OnboardingStep.WELCOME)
+            add(OnboardingStep.ABOUT)
+            addAll(SURVEY)
+            if (withAgents) {
+                add(OnboardingStep.AGENTS)
+                add(OnboardingStep.ABILITIES)
+            }
+            if (facts.needsProvider) add(OnboardingStep.PROVIDER)
+            if (facts.needsAssistant) add(OnboardingStep.ASSISTANT)
+            if (facts.needsPermissions) add(OnboardingStep.PERMISSIONS)
+            if (withAgents) add(OnboardingStep.FIRST_AGENT)
+            add(OnboardingStep.DONE)
+        }
+    }
+}

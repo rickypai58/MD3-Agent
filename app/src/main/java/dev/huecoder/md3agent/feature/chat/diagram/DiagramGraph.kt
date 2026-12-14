@@ -1,1 +1,124 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0LmRpYWdyYW0KCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuRGlhZ3JhbVNwZWMKaW1wb3J0IGtvdGxpbi5tYXRoLm1heAoKY2xhc3MgTGF5ZXJlZEdyYXBoIHByaXZhdGUgY29uc3RydWN0b3IoCiAgICB2YWwgbGF5ZXJzOiBMaXN0PExpc3Q8U3RyaW5nPj4sCiAgICB2YWwgbGlua3M6IExpc3Q8UGFpcjxTdHJpbmcsIFN0cmluZz4+LAogICAgdmFsIGNoYWluczogTWFwPEludCwgTGlzdDxTdHJpbmc+PiwKKSB7CiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBmdW4gYnVpbGQoc3BlYzogRGlhZ3JhbVNwZWMpOiBMYXllcmVkR3JhcGggewogICAgICAgICAgICB2YWwgaWRzID0gc3BlYy5ub2Rlcy5tYXAgeyBpdC5pZCB9CiAgICAgICAgICAgIHZhbCBiYWNrID0gYmFja0VkZ2VzKGlkcywgc3BlYykKICAgICAgICAgICAgdmFsIGZvcndhcmQgPSBzcGVjLmVkZ2VzLndpdGhJbmRleCgpLmZpbHRlciB7IGl0LmluZGV4ICFpbiBiYWNrIH0KICAgICAgICAgICAgdmFsIGxheWVyID0gYXNzaWduTGF5ZXJzKGlkcywgZm9yd2FyZC5tYXAgeyBpdC52YWx1ZS5mcm9tIHRvIGl0LnZhbHVlLnRvIH0pCgogICAgICAgICAgICB2YWwgbGF5ZXJzID0gTXV0YWJsZUxpc3QoKGxheWVyLnZhbHVlcy5tYXhPck51bGwoKSA/OiAwKSArIDEpIHsgbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkgfQogICAgICAgICAgICBpZHMuZm9yRWFjaCB7IGxheWVyc1tsYXllci5nZXRWYWx1ZShpdCldICs9IGl0IH0KICAgICAgICAgICAgdmFsIGxpbmtzID0gbXV0YWJsZUxpc3RPZjxQYWlyPFN0cmluZywgU3RyaW5nPj4oKQogICAgICAgICAgICB2YWwgY2hhaW5zID0gbXV0YWJsZU1hcE9mPEludCwgTGlzdDxTdHJpbmc+PigpCiAgICAgICAgICAgIGZvcndhcmQuZm9yRWFjaCB7IChpbmRleCwgZWRnZSkgLT4KICAgICAgICAgICAgICAgIHZhbCBkdW1taWVzID0gKGxheWVyLmdldFZhbHVlKGVkZ2UuZnJvbSkgKyAxIHVudGlsIGxheWVyLmdldFZhbHVlKGVkZ2UudG8pKS5tYXAgeyBkZXB0aCAtPgogICAgICAgICAgICAgICAgICAgICIkRFVNTVlfUFJFRklYJGluZGV4LSRkZXB0aCIuYWxzbyB7IGxheWVyc1tkZXB0aF0gKz0gaXQgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFsIHBhdGggPSBsaXN0T2YoZWRnZS5mcm9tKSArIGR1bW1pZXMgKyBlZGdlLnRvCiAgICAgICAgICAgICAgICBsaW5rcyArPSBwYXRoLnppcFdpdGhOZXh0KCkKICAgICAgICAgICAgICAgIGNoYWluc1tpbmRleF0gPSBkdW1taWVzCiAgICAgICAgICAgIH0KICAgICAgICAgICAgb3JkZXIobGF5ZXJzLCBsaW5rcykKICAgICAgICAgICAgcmV0dXJuIExheWVyZWRHcmFwaChsYXllcnMsIGxpbmtzLCBjaGFpbnMpCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBiYWNrRWRnZXMoaWRzOiBMaXN0PFN0cmluZz4sIHNwZWM6IERpYWdyYW1TcGVjKTogU2V0PEludD4gewogICAgICAgICAgICB2YWwgb3V0Z29pbmcgPSBzcGVjLmVkZ2VzLndpdGhJbmRleCgpLmdyb3VwQnkoeyBpdC52YWx1ZS5mcm9tIH0sIHsgaXQuaW5kZXggfSkKICAgICAgICAgICAgdmFsIHZpc2l0aW5nID0gbXV0YWJsZVNldE9mPFN0cmluZz4oKQogICAgICAgICAgICB2YWwgZG9uZSA9IG11dGFibGVTZXRPZjxTdHJpbmc+KCkKICAgICAgICAgICAgdmFsIGJhY2sgPSBtdXRhYmxlU2V0T2Y8SW50PigpCiAgICAgICAgICAgIGZ1biB2aXNpdChpZDogU3RyaW5nKSB7CiAgICAgICAgICAgICAgICB2aXNpdGluZyArPSBpZAogICAgICAgICAgICAgICAgb3V0Z29pbmdbaWRdLm9yRW1wdHkoKS5mb3JFYWNoIHsgaW5kZXggLT4KICAgICAgICAgICAgICAgICAgICB2YWwgdGFyZ2V0ID0gc3BlYy5lZGdlc1tpbmRleF0udG8KICAgICAgICAgICAgICAgICAgICBpZiAodGFyZ2V0IGluIHZpc2l0aW5nKSBiYWNrICs9IGluZGV4IGVsc2UgaWYgKHRhcmdldCAhaW4gZG9uZSkgdmlzaXQodGFyZ2V0KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmlzaXRpbmcgLT0gaWQKICAgICAgICAgICAgICAgIGRvbmUgKz0gaWQKICAgICAgICAgICAgfQogICAgICAgICAgICBpZHMuZm9yRWFjaCB7IGlmIChpdCAhaW4gZG9uZSkgdmlzaXQoaXQpIH0KICAgICAgICAgICAgcmV0dXJuIGJhY2sKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGFzc2lnbkxheWVycyhpZHM6IExpc3Q8U3RyaW5nPiwgZWRnZXM6IExpc3Q8UGFpcjxTdHJpbmcsIFN0cmluZz4+KTogTWFwPFN0cmluZywgSW50PiB7CiAgICAgICAgICAgIHZhbCBpbmNvbWluZyA9IGlkcy5hc3NvY2lhdGVXaXRoIHsgaWQgLT4gZWRnZXMuY291bnQgeyBpdC5zZWNvbmQgPT0gaWQgfSB9LnRvTXV0YWJsZU1hcCgpCiAgICAgICAgICAgIHZhbCBsYXllciA9IGlkcy5hc3NvY2lhdGVXaXRoIHsgMCB9LnRvTXV0YWJsZU1hcCgpCiAgICAgICAgICAgIHZhbCByZWFkeSA9IEFycmF5RGVxdWUoaWRzLmZpbHRlciB7IGluY29taW5nW2l0XSA9PSAwIH0pCiAgICAgICAgICAgIHdoaWxlIChyZWFkeS5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgICAgIHZhbCBpZCA9IHJlYWR5LnJlbW92ZUZpcnN0KCkKICAgICAgICAgICAgICAgIGVkZ2VzLmZpbHRlciB7IGl0LmZpcnN0ID09IGlkIH0uZm9yRWFjaCB7IChfLCB0YXJnZXQpIC0+CiAgICAgICAgICAgICAgICAgICAgbGF5ZXJbdGFyZ2V0XSA9IG1heChsYXllci5nZXRWYWx1ZSh0YXJnZXQpLCBsYXllci5nZXRWYWx1ZShpZCkgKyAxKQogICAgICAgICAgICAgICAgICAgIGluY29taW5nW3RhcmdldF0gPSBpbmNvbWluZy5nZXRWYWx1ZSh0YXJnZXQpIC0gMQogICAgICAgICAgICAgICAgICAgIGlmIChpbmNvbWluZ1t0YXJnZXRdID09IDApIHJlYWR5ICs9IHRhcmdldAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlkcy5maWx0ZXIgeyBpZCAtPiBlZGdlcy5ub25lIHsgaXQuc2Vjb25kID09IGlkIH0gfS5mb3JFYWNoIHsgc291cmNlIC0+CiAgICAgICAgICAgICAgICB2YWwgbmVhcmVzdCA9IGVkZ2VzLmZpbHRlciB7IGl0LmZpcnN0ID09IHNvdXJjZSB9Lm1pbk9mT3JOdWxsIHsgbGF5ZXIuZ2V0VmFsdWUoaXQuc2Vjb25kKSB9ID86IHJldHVybkBmb3JFYWNoCiAgICAgICAgICAgICAgICBsYXllcltzb3VyY2VdID0gbWF4KGxheWVyLmdldFZhbHVlKHNvdXJjZSksIG5lYXJlc3QgLSAxKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBsYXllcgogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gb3JkZXIobGF5ZXJzOiBMaXN0PE11dGFibGVMaXN0PFN0cmluZz4+LCBsaW5rczogTGlzdDxQYWlyPFN0cmluZywgU3RyaW5nPj4pIHsKICAgICAgICAgICAgcmVwZWF0KE9SREVSSU5HX1NXRUVQUykgeyBzd2VlcCAtPgogICAgICAgICAgICAgICAgdmFsIGRvd253YXJkID0gc3dlZXAgJSAyID09IDAKICAgICAgICAgICAgICAgIHZhbCByYW5nZSA9IGlmIChkb3dud2FyZCkgMSB1bnRpbCBsYXllcnMuc2l6ZSBlbHNlIChsYXllcnMuc2l6ZSAtIDIpIGRvd25UbyAwCiAgICAgICAgICAgICAgICBmb3IgKGluZGV4IGluIHJhbmdlKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIG5laWdoYm9yID0gbGF5ZXJzW2lmIChkb3dud2FyZCkgaW5kZXggLSAxIGVsc2UgaW5kZXggKyAxXS53aXRoSW5kZXgoKS5hc3NvY2lhdGUgeyBpdC52YWx1ZSB0byBpdC5pbmRleC50b0Zsb2F0KCkgfQogICAgICAgICAgICAgICAgICAgIHZhbCBjdXJyZW50ID0gbGF5ZXJzW2luZGV4XQogICAgICAgICAgICAgICAgICAgIHZhbCB3ZWlnaHQgPSBjdXJyZW50LndpdGhJbmRleCgpLmFzc29jaWF0ZSB7IChzbG90LCBpZCkgLT4KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGxpbmtlZCA9IGxpbmtzLm1hcE5vdE51bGwgeyAoZnJvbSwgdG8pIC0+IGlmIChkb3dud2FyZCAmJiB0byA9PSBpZCkgbmVpZ2hib3JbZnJvbV0gZWxzZSBpZiAoIWRvd253YXJkICYmIGZyb20gPT0gaWQpIG5laWdoYm9yW3RvXSBlbHNlIG51bGwgfQogICAgICAgICAgICAgICAgICAgICAgICBpZCB0byAoaWYgKGxpbmtlZC5pc0VtcHR5KCkpIHNsb3QudG9GbG9hdCgpIGVsc2UgbGlua2VkLmF2ZXJhZ2UoKS50b0Zsb2F0KCkpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGN1cnJlbnQuc29ydEJ5IHsgd2VpZ2h0LmdldFZhbHVlKGl0KSB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIERVTU1ZX1BSRUZJWCA9ICJcdTAwMDAiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgT1JERVJJTkdfU1dFRVBTID0gNgogICAgfQp9CgpvYmplY3QgQ3Jvc3NQbGFjZW1lbnQgewogICAgZnVuIHBsYWNlKGdyYXBoOiBMYXllcmVkR3JhcGgsIHNwYW46IChTdHJpbmcpIC0+IEZsb2F0LCBnYXA6IEZsb2F0KTogTWFwPFN0cmluZywgRmxvYXQ+IHsKICAgICAgICB2YWwgY2VudGVyID0gbXV0YWJsZU1hcE9mPFN0cmluZywgRmxvYXQ+KCkKICAgICAgICBncmFwaC5sYXllcnMuZm9yRWFjaCB7IGxheWVyIC0+IHBhY2sobGF5ZXIsIGxheWVyLmFzc29jaWF0ZVdpdGggeyAwZiB9LCBzcGFuLCBnYXAsIGNlbnRlcikgfQogICAgICAgIHJlcGVhdChQQVNTRVMpIHsgcGFzcyAtPgogICAgICAgICAgICB2YWwgZG93bndhcmQgPSBwYXNzICUgMiA9PSAwCiAgICAgICAgICAgIHZhbCBvcmRlciA9IGlmIChkb3dud2FyZCkgZ3JhcGgubGF5ZXJzLmluZGljZXMuZHJvcCgxKSBlbHNlIGdyYXBoLmxheWVycy5pbmRpY2VzLnJldmVyc2VkKCkuZHJvcCgxKQogICAgICAgICAgICBvcmRlci5mb3JFYWNoIHsgaW5kZXggLT4KICAgICAgICAgICAgICAgIHZhbCBsYXllciA9IGdyYXBoLmxheWVyc1tpbmRleF0KICAgICAgICAgICAgICAgIHZhbCBkZXNpcmVkID0gbGF5ZXIuYXNzb2NpYXRlV2l0aCB7IGlkIC0+CiAgICAgICAgICAgICAgICAgICAgdmFsIGxpbmtlZCA9IGdyYXBoLmxpbmtzLm1hcE5vdE51bGwgeyAoZnJvbSwgdG8pIC0+IGlmIChkb3dud2FyZCAmJiB0byA9PSBpZCkgY2VudGVyW2Zyb21dIGVsc2UgaWYgKCFkb3dud2FyZCAmJiBmcm9tID09IGlkKSBjZW50ZXJbdG9dIGVsc2UgbnVsbCB9CiAgICAgICAgICAgICAgICAgICAgaWYgKGxpbmtlZC5pc0VtcHR5KCkpIGNlbnRlci5nZXRWYWx1ZShpZCkgZWxzZSBsaW5rZWQuYXZlcmFnZSgpLnRvRmxvYXQoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcGFjayhsYXllciwgZGVzaXJlZCwgc3BhbiwgZ2FwLCBjZW50ZXIpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGNlbnRlcgogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhY2sobGF5ZXI6IExpc3Q8U3RyaW5nPiwgZGVzaXJlZDogTWFwPFN0cmluZywgRmxvYXQ+LCBzcGFuOiAoU3RyaW5nKSAtPiBGbG9hdCwgZ2FwOiBGbG9hdCwgb3V0OiBNdXRhYmxlTWFwPFN0cmluZywgRmxvYXQ+KSB7CiAgICAgICAgdmFyIGVkZ2UgPSBGbG9hdC5ORUdBVElWRV9JTkZJTklUWQogICAgICAgIHZhbCBwbGFjZWQgPSBsYXllci5tYXAgeyBpZCAtPgogICAgICAgICAgICB2YWwgaGFsZiA9IHNwYW4oaWQpIC8gMmYKICAgICAgICAgICAgdmFsIHBvc2l0aW9uID0gbWF4KGRlc2lyZWQuZ2V0VmFsdWUoaWQpLCBlZGdlICsgaGFsZikKICAgICAgICAgICAgZWRnZSA9IHBvc2l0aW9uICsgaGFsZiArIGdhcAogICAgICAgICAgICBwb3NpdGlvbgogICAgICAgIH0KICAgICAgICB2YWwgZHJpZnQgPSBsYXllci5pbmRpY2VzLm1hcCB7IGRlc2lyZWQuZ2V0VmFsdWUobGF5ZXJbaXRdKSAtIHBsYWNlZFtpdF0gfS5hdmVyYWdlKCkudG9GbG9hdCgpCiAgICAgICAgbGF5ZXIuZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgaWQgLT4gb3V0W2lkXSA9IHBsYWNlZFtpbmRleF0gKyBkcmlmdCB9CiAgICB9CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgUEFTU0VTID0gNAp9Cg==
+package dev.huecoder.md3agent.feature.chat.diagram
+
+import dev.huecoder.md3agent.tools.DiagramSpec
+import kotlin.math.max
+
+class LayeredGraph private constructor(
+    val layers: List<List<String>>,
+    val links: List<Pair<String, String>>,
+    val chains: Map<Int, List<String>>,
+) {
+    companion object {
+        fun build(spec: DiagramSpec): LayeredGraph {
+            val ids = spec.nodes.map { it.id }
+            val back = backEdges(ids, spec)
+            val forward = spec.edges.withIndex().filter { it.index !in back }
+            val layer = assignLayers(ids, forward.map { it.value.from to it.value.to })
+
+            val layers = MutableList((layer.values.maxOrNull() ?: 0) + 1) { mutableListOf<String>() }
+            ids.forEach { layers[layer.getValue(it)] += it }
+            val links = mutableListOf<Pair<String, String>>()
+            val chains = mutableMapOf<Int, List<String>>()
+            forward.forEach { (index, edge) ->
+                val dummies = (layer.getValue(edge.from) + 1 until layer.getValue(edge.to)).map { depth ->
+                    "$DUMMY_PREFIX$index-$depth".also { layers[depth] += it }
+                }
+                val path = listOf(edge.from) + dummies + edge.to
+                links += path.zipWithNext()
+                chains[index] = dummies
+            }
+            order(layers, links)
+            return LayeredGraph(layers, links, chains)
+        }
+
+        private fun backEdges(ids: List<String>, spec: DiagramSpec): Set<Int> {
+            val outgoing = spec.edges.withIndex().groupBy({ it.value.from }, { it.index })
+            val visiting = mutableSetOf<String>()
+            val done = mutableSetOf<String>()
+            val back = mutableSetOf<Int>()
+            fun visit(id: String) {
+                visiting += id
+                outgoing[id].orEmpty().forEach { index ->
+                    val target = spec.edges[index].to
+                    if (target in visiting) back += index else if (target !in done) visit(target)
+                }
+                visiting -= id
+                done += id
+            }
+            ids.forEach { if (it !in done) visit(it) }
+            return back
+        }
+
+        private fun assignLayers(ids: List<String>, edges: List<Pair<String, String>>): Map<String, Int> {
+            val incoming = ids.associateWith { id -> edges.count { it.second == id } }.toMutableMap()
+            val layer = ids.associateWith { 0 }.toMutableMap()
+            val ready = ArrayDeque(ids.filter { incoming[it] == 0 })
+            while (ready.isNotEmpty()) {
+                val id = ready.removeFirst()
+                edges.filter { it.first == id }.forEach { (_, target) ->
+                    layer[target] = max(layer.getValue(target), layer.getValue(id) + 1)
+                    incoming[target] = incoming.getValue(target) - 1
+                    if (incoming[target] == 0) ready += target
+                }
+            }
+            ids.filter { id -> edges.none { it.second == id } }.forEach { source ->
+                val nearest = edges.filter { it.first == source }.minOfOrNull { layer.getValue(it.second) } ?: return@forEach
+                layer[source] = max(layer.getValue(source), nearest - 1)
+            }
+            return layer
+        }
+
+        private fun order(layers: List<MutableList<String>>, links: List<Pair<String, String>>) {
+            repeat(ORDERING_SWEEPS) { sweep ->
+                val downward = sweep % 2 == 0
+                val range = if (downward) 1 until layers.size else (layers.size - 2) downTo 0
+                for (index in range) {
+                    val neighbor = layers[if (downward) index - 1 else index + 1].withIndex().associate { it.value to it.index.toFloat() }
+                    val current = layers[index]
+                    val weight = current.withIndex().associate { (slot, id) ->
+                        val linked = links.mapNotNull { (from, to) -> if (downward && to == id) neighbor[from] else if (!downward && from == id) neighbor[to] else null }
+                        id to (if (linked.isEmpty()) slot.toFloat() else linked.average().toFloat())
+                    }
+                    current.sortBy { weight.getValue(it) }
+                }
+            }
+        }
+
+        private const val DUMMY_PREFIX = "\u0000"
+        private const val ORDERING_SWEEPS = 6
+    }
+}
+
+object CrossPlacement {
+    fun place(graph: LayeredGraph, span: (String) -> Float, gap: Float): Map<String, Float> {
+        val center = mutableMapOf<String, Float>()
+        graph.layers.forEach { layer -> pack(layer, layer.associateWith { 0f }, span, gap, center) }
+        repeat(PASSES) { pass ->
+            val downward = pass % 2 == 0
+            val order = if (downward) graph.layers.indices.drop(1) else graph.layers.indices.reversed().drop(1)
+            order.forEach { index ->
+                val layer = graph.layers[index]
+                val desired = layer.associateWith { id ->
+                    val linked = graph.links.mapNotNull { (from, to) -> if (downward && to == id) center[from] else if (!downward && from == id) center[to] else null }
+                    if (linked.isEmpty()) center.getValue(id) else linked.average().toFloat()
+                }
+                pack(layer, desired, span, gap, center)
+            }
+        }
+        return center
+    }
+
+    private fun pack(layer: List<String>, desired: Map<String, Float>, span: (String) -> Float, gap: Float, out: MutableMap<String, Float>) {
+        var edge = Float.NEGATIVE_INFINITY
+        val placed = layer.map { id ->
+            val half = span(id) / 2f
+            val position = max(desired.getValue(id), edge + half)
+            edge = position + half + gap
+            position
+        }
+        val drift = layer.indices.map { desired.getValue(layer[it]) - placed[it] }.average().toFloat()
+        layer.forEachIndexed { index, id -> out[id] = placed[index] + drift }
+    }
+
+    private const val PASSES = 4
+}

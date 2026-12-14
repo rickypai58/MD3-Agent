@@ -1,1 +1,28 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncwoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUKCmVudW0gY2xhc3MgTW9kZVByZXNldCB7IEVWRVJZREFZLCBCT1RILCBERVZFTE9QRVIgfQoKQFNlcmlhbGl6YWJsZQpkYXRhIGNsYXNzIE1vZGVTZXR0aW5ncygKICAgIHZhbCBvbmJvYXJkZWQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBwaG9uZUNvbnRyb2w6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIHNoZWxsQW5kRmlsZXM6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIG1jcDogQm9vbGVhbiA9IHRydWUsCiAgICB2YWwgbXVsdGlwbGVBZ2VudHM6IEJvb2xlYW4gPSB0cnVlLAopIHsKICAgIHZhbCBwcmVzZXQ6IE1vZGVQcmVzZXQ/CiAgICAgICAgZ2V0KCkgPSB3aGVuIHsKICAgICAgICAgICAgcGhvbmVDb250cm9sICYmIHNoZWxsQW5kRmlsZXMgJiYgbWNwICYmIG11bHRpcGxlQWdlbnRzIC0+IE1vZGVQcmVzZXQuREVWRUxPUEVSCiAgICAgICAgICAgICFzaGVsbEFuZEZpbGVzICYmICFtY3AgJiYgbXVsdGlwbGVBZ2VudHMgLT4gTW9kZVByZXNldC5CT1RICiAgICAgICAgICAgICFzaGVsbEFuZEZpbGVzICYmICFtY3AgJiYgIW11bHRpcGxlQWdlbnRzIC0+IE1vZGVQcmVzZXQuRVZFUllEQVkKICAgICAgICAgICAgZWxzZSAtPiBudWxsCiAgICAgICAgfQoKICAgIGZ1biB3aXRoKHByZXNldDogTW9kZVByZXNldCwgcGhvbmVDb250cm9sOiBCb29sZWFuKTogTW9kZVNldHRpbmdzID0gd2hlbiAocHJlc2V0KSB7CiAgICAgICAgTW9kZVByZXNldC5FVkVSWURBWSAtPiBjb3B5KHBob25lQ29udHJvbCA9IHBob25lQ29udHJvbCwgc2hlbGxBbmRGaWxlcyA9IGZhbHNlLCBtY3AgPSBmYWxzZSwgbXVsdGlwbGVBZ2VudHMgPSBmYWxzZSkKICAgICAgICBNb2RlUHJlc2V0LkJPVEggLT4gY29weShwaG9uZUNvbnRyb2wgPSBwaG9uZUNvbnRyb2wsIHNoZWxsQW5kRmlsZXMgPSBmYWxzZSwgbWNwID0gZmFsc2UsIG11bHRpcGxlQWdlbnRzID0gdHJ1ZSkKICAgICAgICBNb2RlUHJlc2V0LkRFVkVMT1BFUiAtPiBjb3B5KHBob25lQ29udHJvbCA9IHRydWUsIHNoZWxsQW5kRmlsZXMgPSB0cnVlLCBtY3AgPSB0cnVlLCBtdWx0aXBsZUFnZW50cyA9IHRydWUpCiAgICB9Cn0K
+package dev.huecoder.md3agent.data.settings
+
+import kotlinx.serialization.Serializable
+
+enum class ModePreset { EVERYDAY, BOTH, DEVELOPER }
+
+@Serializable
+data class ModeSettings(
+    val onboarded: Boolean = false,
+    val phoneControl: Boolean = true,
+    val shellAndFiles: Boolean = true,
+    val mcp: Boolean = true,
+    val multipleAgents: Boolean = true,
+) {
+    val preset: ModePreset?
+        get() = when {
+            phoneControl && shellAndFiles && mcp && multipleAgents -> ModePreset.DEVELOPER
+            !shellAndFiles && !mcp && multipleAgents -> ModePreset.BOTH
+            !shellAndFiles && !mcp && !multipleAgents -> ModePreset.EVERYDAY
+            else -> null
+        }
+
+    fun with(preset: ModePreset, phoneControl: Boolean): ModeSettings = when (preset) {
+        ModePreset.EVERYDAY -> copy(phoneControl = phoneControl, shellAndFiles = false, mcp = false, multipleAgents = false)
+        ModePreset.BOTH -> copy(phoneControl = phoneControl, shellAndFiles = false, mcp = false, multipleAgents = true)
+        ModePreset.DEVELOPER -> copy(phoneControl = true, shellAndFiles = true, mcp = true, multipleAgents = true)
+    }
+}

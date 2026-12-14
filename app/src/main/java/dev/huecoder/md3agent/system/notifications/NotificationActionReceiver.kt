@@ -1,1 +1,49 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLm5vdGlmaWNhdGlvbnMKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQnJvYWRjYXN0UmVjZWl2ZXIKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLnV0aWwuTG9nCmltcG9ydCBhbmRyb2lkLndpZGdldC5Ub2FzdAppbXBvcnQgYW5kcm9pZHguY29yZS5hcHAuTm90aWZpY2F0aW9uTWFuYWdlckNvbXBhdAppbXBvcnQgYW5kcm9pZHguY29yZS5hcHAuUmVtb3RlSW5wdXQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5BcHAKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5SCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uLkFwcHJvdmFsRGVjaXNpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5jb252ZXJzYXRpb24uUHJvbXB0QW5zd2VyCgpjbGFzcyBOb3RpZmljYXRpb25BY3Rpb25SZWNlaXZlciA6IEJyb2FkY2FzdFJlY2VpdmVyKCkgewogICAgb3ZlcnJpZGUgZnVuIG9uUmVjZWl2ZShjb250ZXh0OiBDb250ZXh0LCBpbnRlbnQ6IEludGVudCkgewogICAgICAgIHZhbCBjaGF0SWQgPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoQXBwTm90aWZpY2F0aW9ucy5FWFRSQV9DSEFUX0lEKSA/OiByZXR1cm4KICAgICAgICB3aGVuIChpbnRlbnQuYWN0aW9uKSB7CiAgICAgICAgICAgIEFwcE5vdGlmaWNhdGlvbnMuQUNUSU9OX0FQUFJPVkFMIC0+IGFuc3dlckFwcHJvdmFsKGNvbnRleHQsIGNoYXRJZCwgaW50ZW50KQogICAgICAgICAgICBBcHBOb3RpZmljYXRpb25zLkFDVElPTl9BTlNXRVIgLT4gYW5zd2VyUXVlc3Rpb24oY29udGV4dCwgY2hhdElkLCBpbnRlbnQpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGFuc3dlclF1ZXN0aW9uKGNvbnRleHQ6IENvbnRleHQsIGNoYXRJZDogU3RyaW5nLCBpbnRlbnQ6IEludGVudCkgewogICAgICAgIHZhbCBwcm9tcHRJZCA9IGludGVudC5nZXRTdHJpbmdFeHRyYShBcHBOb3RpZmljYXRpb25zLkVYVFJBX1BST01QVF9JRCkgPzogcmV0dXJuCiAgICAgICAgdmFsIHR5cGVkID0gUmVtb3RlSW5wdXQuZ2V0UmVzdWx0c0Zyb21JbnRlbnQoaW50ZW50KT8uZ2V0Q2hhclNlcXVlbmNlKEFwcE5vdGlmaWNhdGlvbnMuUkVQTFlfS0VZKT8udG9TdHJpbmcoKT8udHJpbSgpCiAgICAgICAgdmFsIG9wdGlvbiA9IGludGVudC5nZXRTdHJpbmdFeHRyYShBcHBOb3RpZmljYXRpb25zLkVYVFJBX0FOU1dFUikKICAgICAgICB2YWwgYW5zd2VyID0gd2hlbiB7CiAgICAgICAgICAgICF0eXBlZC5pc051bGxPckVtcHR5KCkgLT4gUHJvbXB0QW5zd2VyLkNob3NlbihjaG9zZW4gPSBlbXB0eUxpc3QoKSwgY3VzdG9tID0gdHlwZWQpCiAgICAgICAgICAgIG9wdGlvbiAhPSBudWxsIC0+IFByb21wdEFuc3dlci5DaG9zZW4oY2hvc2VuID0gbGlzdE9mKG9wdGlvbiksIGN1c3RvbSA9IG51bGwpCiAgICAgICAgICAgIGVsc2UgLT4gcmV0dXJuCiAgICAgICAgfQogICAgICAgIHZhbCBjb250YWluZXIgPSAoY29udGV4dC5hcHBsaWNhdGlvbkNvbnRleHQgYXMgQXBwKS5jb250YWluZXIKICAgICAgICB2YWwgZGVsaXZlcmVkID0gY29udGFpbmVyLnByb21wdHMuYW5zd2VyKHByb21wdElkLCBhbnN3ZXIpCiAgICAgICAgTG9nLmkoQXBwTm90aWZpY2F0aW9ucy5UQUcsICJxdWVzdGlvbiBhY3Rpb24gdHlwZWQ9JHshdHlwZWQuaXNOdWxsT3JFbXB0eSgpfSBkZWxpdmVyZWQ9JGRlbGl2ZXJlZCIpCiAgICAgICAgTm90aWZpY2F0aW9uTWFuYWdlckNvbXBhdC5mcm9tKGNvbnRleHQpLmNhbmNlbChjaGF0SWQsIE5vdGlmaWNhdGlvbklkcy5BUFBST1ZBTCkKICAgICAgICBpZiAoIWRlbGl2ZXJlZCkgVG9hc3QubWFrZVRleHQoY29udGV4dCwgUi5zdHJpbmcubm90aWZpY2F0aW9uX3JlcXVlc3RfZXhwaXJlZCwgVG9hc3QuTEVOR1RIX0xPTkcpLnNob3coKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGFuc3dlckFwcHJvdmFsKGNvbnRleHQ6IENvbnRleHQsIGNoYXRJZDogU3RyaW5nLCBpbnRlbnQ6IEludGVudCkgewogICAgICAgIHZhbCBjYWxsSWQgPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoQXBwTm90aWZpY2F0aW9ucy5FWFRSQV9DQUxMX0lEKSA/OiByZXR1cm4KICAgICAgICB2YWwgZGVjaXNpb24gPSBBcHByb3ZhbERlY2lzaW9uLmVudHJpZXMuZmlyc3RPck51bGwgeyBpdC5uYW1lID09IGludGVudC5nZXRTdHJpbmdFeHRyYShBcHBOb3RpZmljYXRpb25zLkVYVFJBX0RFQ0lTSU9OKSB9ID86IHJldHVybgogICAgICAgIHZhbCBjb250YWluZXIgPSAoY29udGV4dC5hcHBsaWNhdGlvbkNvbnRleHQgYXMgQXBwKS5jb250YWluZXIKICAgICAgICB2YWwgZGVsaXZlcmVkID0gY29udGFpbmVyLmFwcHJvdmFscy5yZXNwb25kKGNoYXRJZCwgY2FsbElkLCBkZWNpc2lvbikKICAgICAgICBMb2cuaShBcHBOb3RpZmljYXRpb25zLlRBRywgImFwcHJvdmFsIGFjdGlvbiBkZWNpc2lvbj0kZGVjaXNpb24gZGVsaXZlcmVkPSRkZWxpdmVyZWQiKQogICAgICAgIE5vdGlmaWNhdGlvbk1hbmFnZXJDb21wYXQuZnJvbShjb250ZXh0KS5jYW5jZWwoY2hhdElkLCBOb3RpZmljYXRpb25JZHMuQVBQUk9WQUwpCiAgICAgICAgaWYgKCFkZWxpdmVyZWQpIFRvYXN0Lm1ha2VUZXh0KGNvbnRleHQsIFIuc3RyaW5nLm5vdGlmaWNhdGlvbl9yZXF1ZXN0X2V4cGlyZWQsIFRvYXN0LkxFTkdUSF9MT05HKS5zaG93KCkKICAgIH0KfQo=
+package dev.huecoder.md3agent.system.notifications
+
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import android.util.Log
+import android.widget.Toast
+import androidx.core.app.NotificationManagerCompat
+import androidx.core.app.RemoteInput
+import dev.huecoder.md3agent.App
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.conversation.ApprovalDecision
+import dev.huecoder.md3agent.conversation.PromptAnswer
+
+class NotificationActionReceiver : BroadcastReceiver() {
+    override fun onReceive(context: Context, intent: Intent) {
+        val chatId = intent.getStringExtra(AppNotifications.EXTRA_CHAT_ID) ?: return
+        when (intent.action) {
+            AppNotifications.ACTION_APPROVAL -> answerApproval(context, chatId, intent)
+            AppNotifications.ACTION_ANSWER -> answerQuestion(context, chatId, intent)
+        }
+    }
+
+    private fun answerQuestion(context: Context, chatId: String, intent: Intent) {
+        val promptId = intent.getStringExtra(AppNotifications.EXTRA_PROMPT_ID) ?: return
+        val typed = RemoteInput.getResultsFromIntent(intent)?.getCharSequence(AppNotifications.REPLY_KEY)?.toString()?.trim()
+        val option = intent.getStringExtra(AppNotifications.EXTRA_ANSWER)
+        val answer = when {
+            !typed.isNullOrEmpty() -> PromptAnswer.Chosen(chosen = emptyList(), custom = typed)
+            option != null -> PromptAnswer.Chosen(chosen = listOf(option), custom = null)
+            else -> return
+        }
+        val container = (context.applicationContext as App).container
+        val delivered = container.prompts.answer(promptId, answer)
+        Log.i(AppNotifications.TAG, "question action typed=${!typed.isNullOrEmpty()} delivered=$delivered")
+        NotificationManagerCompat.from(context).cancel(chatId, NotificationIds.APPROVAL)
+        if (!delivered) Toast.makeText(context, R.string.notification_request_expired, Toast.LENGTH_LONG).show()
+    }
+
+    private fun answerApproval(context: Context, chatId: String, intent: Intent) {
+        val callId = intent.getStringExtra(AppNotifications.EXTRA_CALL_ID) ?: return
+        val decision = ApprovalDecision.entries.firstOrNull { it.name == intent.getStringExtra(AppNotifications.EXTRA_DECISION) } ?: return
+        val container = (context.applicationContext as App).container
+        val delivered = container.approvals.respond(chatId, callId, decision)
+        Log.i(AppNotifications.TAG, "approval action decision=$decision delivered=$delivered")
+        NotificationManagerCompat.from(context).cancel(chatId, NotificationIds.APPROVAL)
+        if (!delivered) Toast.makeText(context, R.string.notification_request_expired, Toast.LENGTH_LONG).show()
+    }
+}

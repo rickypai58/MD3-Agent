@@ -1,1 +1,110 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKZnVuIHRlc3RFbGVtZW50KAogICAgbnVtYmVyOiBJbnQsCiAgICBsYWJlbDogU3RyaW5nLAogICAgcm9sZTogU3RyaW5nID0gIkl0ZW0iLAogICAgdmlld0lkOiBTdHJpbmc/ID0gbnVsbCwKICAgIGNsaWNrYWJsZTogQm9vbGVhbiA9IHRydWUsCiAgICBlZGl0YWJsZTogQm9vbGVhbiA9IGZhbHNlLAogICAgc2Nyb2xsYWJsZTogQm9vbGVhbiA9IGZhbHNlLAogICAgcGFydGlhbDogQm9vbGVhbiA9IGZhbHNlLAogICAgc2Nyb2xsTW92ZXM6IFN0cmluZyA9ICIiLAogICAgYm94OiBTY3JlZW5Cb3ggPSBTY3JlZW5Cb3goMCwgbnVtYmVyICogMTAwLCAxMDgwLCBudW1iZXIgKiAxMDAgKyA4MCksCikgPSBTY3JlZW5FbGVtZW50KAogICAgbnVtYmVyID0gbnVtYmVyLAogICAgcm9sZSA9IHJvbGUsCiAgICBsYWJlbCA9IGxhYmVsLAogICAgYm91bmRzID0gYm94LAogICAgY2xpY2thYmxlID0gY2xpY2thYmxlLAogICAgZWRpdGFibGUgPSBlZGl0YWJsZSwKICAgIHNjcm9sbGFibGUgPSBzY3JvbGxhYmxlLAogICAgY2hlY2tlZCA9IG51bGwsCiAgICBmb2N1c2VkID0gZmFsc2UsCiAgICB2aWV3SWQgPSB2aWV3SWQsCiAgICBjbGFzc05hbWUgPSAiYW5kcm9pZC53aWRnZXQuJHJvbGUiLAogICAgcGFydGlhbCA9IHBhcnRpYWwsCiAgICBzY3JvbGxNb3ZlcyA9IHNjcm9sbE1vdmVzLAopCgpjbGFzcyBFbGVtZW50UGlja2VyVGVzdCB7CiAgICBwcml2YXRlIHZhbCBlbGVtZW50cyA9IGxpc3RPZigKICAgICAgICB0ZXN0RWxlbWVudCgxLCAiTmV0d29yayAmIGludGVybmV0Iiwgdmlld0lkID0gInRpdGxlIiksCiAgICAgICAgdGVzdEVsZW1lbnQoMiwgIldpLUZpIiwgdmlld0lkID0gInRpdGxlIiksCiAgICAgICAgdGVzdEVsZW1lbnQoMywgIldpLUZpIGNhbGxpbmciLCB2aWV3SWQgPSAidGl0bGUiKSwKICAgICAgICB0ZXN0RWxlbWVudCg0LCAiU2VhcmNoIHNldHRpbmdzIiwgcm9sZSA9ICJJbnB1dCIsIGVkaXRhYmxlID0gdHJ1ZSwgdmlld0lkID0gInNlYXJjaF9iYXIiKSwKICAgICAgICB0ZXN0RWxlbWVudCg1LCAiQmFjayDCtyBOYXZpZ2F0ZSB1cCIsIHJvbGUgPSAiQnV0dG9uIiwgdmlld0lkID0gInVwIiksCiAgICApCgogICAgQFRlc3QKICAgIGZ1biBgdGV4dCBtYXRjaGVzIGFueSBwYXJ0IG9mIHRoZSBsYWJlbCBpZ25vcmluZyBjYXNlYCgpIHsKICAgICAgICB2YWwgcGlja2VkID0gRWxlbWVudFBpY2tlci5waWNrKEVsZW1lbnRTZWxlY3Rvcih0ZXh0ID0gIm5ldHdvcmsiKSwgZWxlbWVudHMpCgogICAgICAgIGFzc2VydEVxdWFscyhQaWNrLkZvdW5kKGVsZW1lbnRzWzBdKSwgcGlja2VkKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGV4YWN0IHRleHQgbXVzdCBlcXVhbCB0aGUgbGFiZWwgb3Igb25lIHBhcnQgb2YgaXRgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhQaWNrLkZvdW5kKGVsZW1lbnRzWzRdKSwgRWxlbWVudFBpY2tlci5waWNrKEVsZW1lbnRTZWxlY3Rvcih0ZXh0ID0gIm5hdmlnYXRlIHVwIiwgZXhhY3QgPSB0cnVlKSwgZWxlbWVudHMpKQogICAgICAgIGFzc2VydEVxdWFscyhQaWNrLk1pc3NpbmcoMCksIEVsZW1lbnRQaWNrZXIucGljayhFbGVtZW50U2VsZWN0b3IodGV4dCA9ICJXaSIsIGV4YWN0ID0gdHJ1ZSksIGVsZW1lbnRzKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhbiBleGFjdCBsYWJlbCB3aW5zIG92ZXIgbG9uZ2VyIGxhYmVscyB0aGF0IG1lcmVseSBjb250YWluIGl0YCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoUGljay5Gb3VuZChlbGVtZW50c1sxXSksIEVsZW1lbnRQaWNrZXIucGljayhFbGVtZW50U2VsZWN0b3IodGV4dCA9ICJ3aS1maSIpLCBlbGVtZW50cykpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc2V2ZXJhbCBlcXVhbCBtYXRjaGVzIGFyZSBhbWJpZ3VvdXMgYW5kIGxpc3RlZGAoKSB7CiAgICAgICAgdmFsIHR3aW5zID0gbGlzdE9mKHRlc3RFbGVtZW50KDEsICJTYXZlIiksIHRlc3RFbGVtZW50KDIsICJTYXZlIiksIHRlc3RFbGVtZW50KDMsICJDYW5jZWwiKSkKCiAgICAgICAgdmFsIHBpY2tlZCA9IEVsZW1lbnRQaWNrZXIucGljayhFbGVtZW50U2VsZWN0b3IodGV4dCA9ICJzYXZlIiksIHR3aW5zKQoKICAgICAgICBhc3NlcnRFcXVhbHMoUGljay5BbWJpZ3VvdXMobGlzdE9mKHR3aW5zWzBdLCB0d2luc1sxXSkpLCBwaWNrZWQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYW4gaW5kZXggcGlja3MgYW1vbmcgdGhlIG1hdGNoZXMgY291bnRpbmcgZnJvbSBvbmVgKCkgewogICAgICAgIHZhbCB0d2lucyA9IGxpc3RPZih0ZXN0RWxlbWVudCgxLCAiU2F2ZSIpLCB0ZXN0RWxlbWVudCgyLCAiU2F2ZSIpLCB0ZXN0RWxlbWVudCgzLCAiQ2FuY2VsIikpCgogICAgICAgIGFzc2VydEVxdWFscyhQaWNrLkZvdW5kKHR3aW5zWzFdKSwgRWxlbWVudFBpY2tlci5waWNrKEVsZW1lbnRTZWxlY3Rvcih0ZXh0ID0gInNhdmUiLCBpbmRleCA9IDIpLCB0d2lucykpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFBpY2suTWlzc2luZygyKSwgRWxlbWVudFBpY2tlci5waWNrKEVsZW1lbnRTZWxlY3Rvcih0ZXh0ID0gInNhdmUiLCBpbmRleCA9IDMpLCB0d2lucykpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgaWQgYWNjZXB0cyB0aGUgc2hvcnQgb3IgdGhlIGZ1bGwgcmVzb3VyY2UgbmFtZWAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKFBpY2suRm91bmQoZWxlbWVudHNbM10pLCBFbGVtZW50UGlja2VyLnBpY2soRWxlbWVudFNlbGVjdG9yKGlkID0gInNlYXJjaF9iYXIiKSwgZWxlbWVudHMpKQogICAgICAgIGFzc2VydEVxdWFscyhQaWNrLkZvdW5kKGVsZW1lbnRzWzNdKSwgRWxlbWVudFBpY2tlci5waWNrKEVsZW1lbnRTZWxlY3RvcihpZCA9ICJjb20uYW5kcm9pZC5zZXR0aW5nczppZC9zZWFyY2hfYmFyIiksIGVsZW1lbnRzKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGByb2xlIG5hcnJvd3MgdGhlIG1hdGNoIGFuZCBjb21iaW5lcyB3aXRoIHRleHRgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhQaWNrLkZvdW5kKGVsZW1lbnRzWzNdKSwgRWxlbWVudFBpY2tlci5waWNrKEVsZW1lbnRTZWxlY3Rvcihyb2xlID0gImlucHV0IiksIGVsZW1lbnRzKSkKICAgICAgICBhc3NlcnRFcXVhbHMoUGljay5Gb3VuZChlbGVtZW50c1szXSksIEVsZW1lbnRQaWNrZXIucGljayhFbGVtZW50U2VsZWN0b3IodGV4dCA9ICJzZXR0aW5ncyIsIHJvbGUgPSAiSW5wdXQiKSwgZWxlbWVudHMpKQogICAgICAgIGFzc2VydEVxdWFscyhQaWNrLk1pc3NpbmcoMCksIEVsZW1lbnRQaWNrZXIucGljayhFbGVtZW50U2VsZWN0b3IodGV4dCA9ICJXaS1GaSIsIHJvbGUgPSAiQnV0dG9uIiksIGVsZW1lbnRzKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBub3RoaW5nIG1hdGNoZXMgcmVwb3J0cyB6ZXJvYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoUGljay5NaXNzaW5nKDApLCBFbGVtZW50UGlja2VyLnBpY2soRWxlbWVudFNlbGVjdG9yKHRleHQgPSAiYmx1ZXRvb3RoIiksIGVsZW1lbnRzKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBjYW5kaWRhdGVzIGFyZSBjYXBwZWRgKCkgewogICAgICAgIHZhbCBtYW55ID0gKDEuLjIwKS5tYXAgeyB0ZXN0RWxlbWVudChpdCwgIlJvdyAkaXQiKSB9CgogICAgICAgIHZhbCBwaWNrZWQgPSBFbGVtZW50UGlja2VyLnBpY2soRWxlbWVudFNlbGVjdG9yKHRleHQgPSAicm93IiksIG1hbnkpIGFzIFBpY2suQW1iaWd1b3VzCgogICAgICAgIGFzc2VydEVxdWFscyhFbGVtZW50UGlja2VyLk1BWF9DQU5ESURBVEVTLCBwaWNrZWQuY2FuZGlkYXRlcy5zaXplKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgc2VsZWN0b3IgZGVzY3JpYmVzIGl0c2VsZiBmb3IgbWVzc2FnZXNgKCkgewogICAgICAgIGFzc2VydEVxdWFscygidGV4dCBcIldpLUZpXCIgcm9sZSBCdXR0b24gIzIiLCBFbGVtZW50U2VsZWN0b3IodGV4dCA9ICJXaS1GaSIsIHJvbGUgPSAiQnV0dG9uIiwgaW5kZXggPSAyKS5kZXNjcmliZSgpKQogICAgICAgIGFzc2VydFRydWUoRWxlbWVudFNlbGVjdG9yKCkuaXNCbGFuaykKICAgIH0KfQo=
+package dev.huecoder.md3agent.system.control
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+fun testElement(
+    number: Int,
+    label: String,
+    role: String = "Item",
+    viewId: String? = null,
+    clickable: Boolean = true,
+    editable: Boolean = false,
+    scrollable: Boolean = false,
+    partial: Boolean = false,
+    scrollMoves: String = "",
+    box: ScreenBox = ScreenBox(0, number * 100, 1080, number * 100 + 80),
+) = ScreenElement(
+    number = number,
+    role = role,
+    label = label,
+    bounds = box,
+    clickable = clickable,
+    editable = editable,
+    scrollable = scrollable,
+    checked = null,
+    focused = false,
+    viewId = viewId,
+    className = "android.widget.$role",
+    partial = partial,
+    scrollMoves = scrollMoves,
+)
+
+class ElementPickerTest {
+    private val elements = listOf(
+        testElement(1, "Network & internet", viewId = "title"),
+        testElement(2, "Wi-Fi", viewId = "title"),
+        testElement(3, "Wi-Fi calling", viewId = "title"),
+        testElement(4, "Search settings", role = "Input", editable = true, viewId = "search_bar"),
+        testElement(5, "Back · Navigate up", role = "Button", viewId = "up"),
+    )
+
+    @Test
+    fun `text matches any part of the label ignoring case`() {
+        val picked = ElementPicker.pick(ElementSelector(text = "network"), elements)
+
+        assertEquals(Pick.Found(elements[0]), picked)
+    }
+
+    @Test
+    fun `exact text must equal the label or one part of it`() {
+        assertEquals(Pick.Found(elements[4]), ElementPicker.pick(ElementSelector(text = "navigate up", exact = true), elements))
+        assertEquals(Pick.Missing(0), ElementPicker.pick(ElementSelector(text = "Wi", exact = true), elements))
+    }
+
+    @Test
+    fun `an exact label wins over longer labels that merely contain it`() {
+        assertEquals(Pick.Found(elements[1]), ElementPicker.pick(ElementSelector(text = "wi-fi"), elements))
+    }
+
+    @Test
+    fun `several equal matches are ambiguous and listed`() {
+        val twins = listOf(testElement(1, "Save"), testElement(2, "Save"), testElement(3, "Cancel"))
+
+        val picked = ElementPicker.pick(ElementSelector(text = "save"), twins)
+
+        assertEquals(Pick.Ambiguous(listOf(twins[0], twins[1])), picked)
+    }
+
+    @Test
+    fun `an index picks among the matches counting from one`() {
+        val twins = listOf(testElement(1, "Save"), testElement(2, "Save"), testElement(3, "Cancel"))
+
+        assertEquals(Pick.Found(twins[1]), ElementPicker.pick(ElementSelector(text = "save", index = 2), twins))
+        assertEquals(Pick.Missing(2), ElementPicker.pick(ElementSelector(text = "save", index = 3), twins))
+    }
+
+    @Test
+    fun `id accepts the short or the full resource name`() {
+        assertEquals(Pick.Found(elements[3]), ElementPicker.pick(ElementSelector(id = "search_bar"), elements))
+        assertEquals(Pick.Found(elements[3]), ElementPicker.pick(ElementSelector(id = "com.android.settings:id/search_bar"), elements))
+    }
+
+    @Test
+    fun `role narrows the match and combines with text`() {
+        assertEquals(Pick.Found(elements[3]), ElementPicker.pick(ElementSelector(role = "input"), elements))
+        assertEquals(Pick.Found(elements[3]), ElementPicker.pick(ElementSelector(text = "settings", role = "Input"), elements))
+        assertEquals(Pick.Missing(0), ElementPicker.pick(ElementSelector(text = "Wi-Fi", role = "Button"), elements))
+    }
+
+    @Test
+    fun `nothing matches reports zero`() {
+        assertEquals(Pick.Missing(0), ElementPicker.pick(ElementSelector(text = "bluetooth"), elements))
+    }
+
+    @Test
+    fun `candidates are capped`() {
+        val many = (1..20).map { testElement(it, "Row $it") }
+
+        val picked = ElementPicker.pick(ElementSelector(text = "row"), many) as Pick.Ambiguous
+
+        assertEquals(ElementPicker.MAX_CANDIDATES, picked.candidates.size)
+    }
+
+    @Test
+    fun `a selector describes itself for messages`() {
+        assertEquals("text \"Wi-Fi\" role Button #2", ElementSelector(text = "Wi-Fi", role = "Button", index = 2).describe())
+        assertTrue(ElementSelector().isBlank)
+    }
+}

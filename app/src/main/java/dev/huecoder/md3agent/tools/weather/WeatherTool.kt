@@ -1,1 +1,109 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMud2VhdGhlcgoKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlRvb2xTZXR0aW5ncwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5Ub29sU3BlYwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50Lm5ldC5IdHRwQ2xpZW50UHJvdmlkZXIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5uZXQuZmV0Y2hUZXh0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuVG9vbAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2xBcmd1bWVudEV4Y2VwdGlvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2xPdXRjb21lCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuaW50ZWdlclByb3BlcnR5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMub2JqZWN0U2NoZW1hCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMub3B0aW9uYWxJbnQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5yZXF1aXJlU3RyaW5nCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuc3RyaW5nUHJvcGVydHkKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxOYW1lCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uT2JqZWN0CmltcG9ydCBva2h0dHAzLkh0dHBVcmwKaW1wb3J0IG9raHR0cDMuSHR0cFVybC5Db21wYW5pb24udG9IdHRwVXJsT3JOdWxsCmltcG9ydCBva2h0dHAzLlJlcXVlc3QKCmNsYXNzIFdlYXRoZXJUb29sKHByaXZhdGUgdmFsIGh0dHBDbGllbnRzOiBIdHRwQ2xpZW50UHJvdmlkZXIpIDogVG9vbCB7CiAgICBwcml2YXRlIHZhbCBqc29uID0gSnNvbiB7IGlnbm9yZVVua25vd25LZXlzID0gdHJ1ZSB9CgogICAgb3ZlcnJpZGUgdmFsIHNwZWMgPSBUb29sU3BlYygKICAgICAgICBuYW1lID0gTkFNRSwKICAgICAgICBkZXNjcmlwdGlvbiA9ICJDdXJyZW50IHdlYXRoZXIgYW5kIGRhaWx5IGZvcmVjYXN0IGZvciBhIHBsYWNlLiIsCiAgICAgICAgcGFyYW1ldGVycyA9IG9iamVjdFNjaGVtYShyZXF1aXJlZCA9IGxpc3RPZigibG9jYXRpb24iKSkgewogICAgICAgICAgICBzdHJpbmdQcm9wZXJ0eSgibG9jYXRpb24iLCAiQ2l0eSBvciB0b3duLCBmb3IgZXhhbXBsZSBcIllla2F0ZXJpbmJ1cmdcIiIpCiAgICAgICAgICAgIGludGVnZXJQcm9wZXJ0eSgiZGF5cyIsICJIb3cgbWFueSBkYXlzIG9mIGZvcmVjYXN0IHRvIHJldHVybiIsIG1pbmltdW0gPSAxLCBtYXhpbXVtID0gTUFYX0RBWVMpCiAgICAgICAgfSwKICAgICkKCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biBleGVjdXRlKGFyZ3VtZW50czogSnNvbk9iamVjdCwgc2V0dGluZ3M6IFRvb2xTZXR0aW5ncyk6IFRvb2xPdXRjb21lIHsKICAgICAgICB2YWwgcXVlcnkgPSBhcmd1bWVudHMucmVxdWlyZVN0cmluZygibG9jYXRpb24iKQogICAgICAgIHZhbCBkYXlzID0gKGFyZ3VtZW50cy5vcHRpb25hbEludCgiZGF5cyIpID86IERFRkFVTFRfREFZUykuY29lcmNlSW4oMSwgTUFYX0RBWVMpCiAgICAgICAgdmFsIHBsYWNlID0gZ2VvY29kZShxdWVyeSwgc2V0dGluZ3MpID86IHJldHVybiBUb29sT3V0Y29tZS5lcnJvcigiQ291bGQgbm90IGZpbmQgYSBwbGFjZSBjYWxsZWQgXCIkcXVlcnlcIiIpCiAgICAgICAgdmFsIGZvcmVjYXN0ID0gZm9yZWNhc3QocGxhY2UsIGRheXMsIHNldHRpbmdzKQogICAgICAgIHJldHVybiBUb29sT3V0Y29tZShXZWF0aGVyUmVwb3J0LmZvcm1hdChwbGFjZSwgZm9yZWNhc3QpKQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gZ2VvY29kZShxdWVyeTogU3RyaW5nLCBzZXR0aW5nczogVG9vbFNldHRpbmdzKTogUGxhY2U/IHsKICAgICAgICB2YWwgdXJsID0gZW5kcG9pbnQoc2V0dGluZ3Mud2VhdGhlci5nZW9jb2RpbmdVcmwpLm5ld0J1aWxkZXIoKQogICAgICAgICAgICAuYWRkUXVlcnlQYXJhbWV0ZXIoIm5hbWUiLCBxdWVyeSkKICAgICAgICAgICAgLmFkZFF1ZXJ5UGFyYW1ldGVyKCJjb3VudCIsICIxIikKICAgICAgICAgICAgLmFkZFF1ZXJ5UGFyYW1ldGVyKCJsYW5ndWFnZSIsICJlbiIpCiAgICAgICAgICAgIC5hZGRRdWVyeVBhcmFtZXRlcigiZm9ybWF0IiwgImpzb24iKQogICAgICAgICAgICAuYnVpbGQoKQogICAgICAgIHZhbCBib2R5ID0gaHR0cENsaWVudHMuY3VycmVudCgpLmZldGNoVGV4dChSZXF1ZXN0LkJ1aWxkZXIoKS51cmwodXJsKS5idWlsZCgpKQogICAgICAgIHJldHVybiBqc29uLmRlY29kZUZyb21TdHJpbmcoR2VvY29kaW5nUmVzcG9uc2Uuc2VyaWFsaXplcigpLCBib2R5KS5yZXN1bHRzLmZpcnN0T3JOdWxsKCkKICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGZvcmVjYXN0KHBsYWNlOiBQbGFjZSwgZGF5czogSW50LCBzZXR0aW5nczogVG9vbFNldHRpbmdzKTogRm9yZWNhc3RSZXNwb25zZSB7CiAgICAgICAgdmFsIHVybCA9IGVuZHBvaW50KHNldHRpbmdzLndlYXRoZXIuZm9yZWNhc3RVcmwpLm5ld0J1aWxkZXIoKQogICAgICAgICAgICAuYWRkUXVlcnlQYXJhbWV0ZXIoImxhdGl0dWRlIiwgcGxhY2UubGF0aXR1ZGUudG9TdHJpbmcoKSkKICAgICAgICAgICAgLmFkZFF1ZXJ5UGFyYW1ldGVyKCJsb25naXR1ZGUiLCBwbGFjZS5sb25naXR1ZGUudG9TdHJpbmcoKSkKICAgICAgICAgICAgLmFkZFF1ZXJ5UGFyYW1ldGVyKCJjdXJyZW50IiwgInRlbXBlcmF0dXJlXzJtLGFwcGFyZW50X3RlbXBlcmF0dXJlLHJlbGF0aXZlX2h1bWlkaXR5XzJtLHdlYXRoZXJfY29kZSx3aW5kX3NwZWVkXzEwbSIpCiAgICAgICAgICAgIC5hZGRRdWVyeVBhcmFtZXRlcigiZGFpbHkiLCAid2VhdGhlcl9jb2RlLHRlbXBlcmF0dXJlXzJtX21heCx0ZW1wZXJhdHVyZV8ybV9taW4scHJlY2lwaXRhdGlvbl9wcm9iYWJpbGl0eV9tYXgiKQogICAgICAgICAgICAuYWRkUXVlcnlQYXJhbWV0ZXIoIndpbmRfc3BlZWRfdW5pdCIsICJtcyIpCiAgICAgICAgICAgIC5hZGRRdWVyeVBhcmFtZXRlcigidGltZXpvbmUiLCAiYXV0byIpCiAgICAgICAgICAgIC5hZGRRdWVyeVBhcmFtZXRlcigiZm9yZWNhc3RfZGF5cyIsIGRheXMudG9TdHJpbmcoKSkKICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICB2YWwgYm9keSA9IGh0dHBDbGllbnRzLmN1cnJlbnQoKS5mZXRjaFRleHQoUmVxdWVzdC5CdWlsZGVyKCkudXJsKHVybCkuYnVpbGQoKSkKICAgICAgICByZXR1cm4ganNvbi5kZWNvZGVGcm9tU3RyaW5nKEZvcmVjYXN0UmVzcG9uc2Uuc2VyaWFsaXplcigpLCBib2R5KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGVuZHBvaW50KHJhdzogU3RyaW5nKTogSHR0cFVybCA9CiAgICAgICAgcmF3LnRyaW0oKS50b0h0dHBVcmxPck51bGwoKSA/OiB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oIkludmFsaWQgYWRkcmVzcyBpbiB3ZWF0aGVyIHNldHRpbmdzOiBcIiRyYXdcIiIpCgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIE5BTUUgPSAiZ2V0X3dlYXRoZXIiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgREVGQVVMVF9EQVlTID0gMwogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9EQVlTID0gNwogICAgfQp9CgpAU2VyaWFsaXphYmxlCmludGVybmFsIGRhdGEgY2xhc3MgR2VvY29kaW5nUmVzcG9uc2UodmFsIHJlc3VsdHM6IExpc3Q8UGxhY2U+ID0gZW1wdHlMaXN0KCkpCgpAU2VyaWFsaXphYmxlCmludGVybmFsIGRhdGEgY2xhc3MgUGxhY2UoCiAgICB2YWwgbmFtZTogU3RyaW5nLAogICAgdmFsIGxhdGl0dWRlOiBEb3VibGUsCiAgICB2YWwgbG9uZ2l0dWRlOiBEb3VibGUsCiAgICB2YWwgY291bnRyeTogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgYWRtaW4xOiBTdHJpbmc/ID0gbnVsbCwKKQoKQFNlcmlhbGl6YWJsZQppbnRlcm5hbCBkYXRhIGNsYXNzIEZvcmVjYXN0UmVzcG9uc2UodmFsIGN1cnJlbnQ6IEN1cnJlbnQ/ID0gbnVsbCwgdmFsIGRhaWx5OiBEYWlseT8gPSBudWxsKSB7CiAgICBAU2VyaWFsaXphYmxlCiAgICBkYXRhIGNsYXNzIEN1cnJlbnQoCiAgICAgICAgQFNlcmlhbE5hbWUoInRlbXBlcmF0dXJlXzJtIikgdmFsIHRlbXBlcmF0dXJlOiBEb3VibGU/ID0gbnVsbCwKICAgICAgICBAU2VyaWFsTmFtZSgiYXBwYXJlbnRfdGVtcGVyYXR1cmUiKSB2YWwgZmVlbHNMaWtlOiBEb3VibGU/ID0gbnVsbCwKICAgICAgICBAU2VyaWFsTmFtZSgicmVsYXRpdmVfaHVtaWRpdHlfMm0iKSB2YWwgaHVtaWRpdHk6IEludD8gPSBudWxsLAogICAgICAgIEBTZXJpYWxOYW1lKCJ3ZWF0aGVyX2NvZGUiKSB2YWwgY29kZTogSW50PyA9IG51bGwsCiAgICAgICAgQFNlcmlhbE5hbWUoIndpbmRfc3BlZWRfMTBtIikgdmFsIHdpbmQ6IERvdWJsZT8gPSBudWxsLAogICAgKQoKICAgIEBTZXJpYWxpemFibGUKICAgIGRhdGEgY2xhc3MgRGFpbHkoCiAgICAgICAgdmFsIHRpbWU6IExpc3Q8U3RyaW5nPiA9IGVtcHR5TGlzdCgpLAogICAgICAgIEBTZXJpYWxOYW1lKCJ3ZWF0aGVyX2NvZGUiKSB2YWwgY29kZTogTGlzdDxJbnQ/PiA9IGVtcHR5TGlzdCgpLAogICAgICAgIEBTZXJpYWxOYW1lKCJ0ZW1wZXJhdHVyZV8ybV9tYXgiKSB2YWwgbWF4OiBMaXN0PERvdWJsZT8+ID0gZW1wdHlMaXN0KCksCiAgICAgICAgQFNlcmlhbE5hbWUoInRlbXBlcmF0dXJlXzJtX21pbiIpIHZhbCBtaW46IExpc3Q8RG91YmxlPz4gPSBlbXB0eUxpc3QoKSwKICAgICAgICBAU2VyaWFsTmFtZSgicHJlY2lwaXRhdGlvbl9wcm9iYWJpbGl0eV9tYXgiKSB2YWwgcHJlY2lwaXRhdGlvbjogTGlzdDxJbnQ/PiA9IGVtcHR5TGlzdCgpLAogICAgKQp9Cg==
+package dev.huecoder.md3agent.tools.weather
+
+import dev.huecoder.md3agent.data.settings.ToolSettings
+import dev.huecoder.md3agent.llm.ToolSpec
+import dev.huecoder.md3agent.net.HttpClientProvider
+import dev.huecoder.md3agent.net.fetchText
+import dev.huecoder.md3agent.tools.Tool
+import dev.huecoder.md3agent.tools.ToolArgumentException
+import dev.huecoder.md3agent.tools.ToolOutcome
+import dev.huecoder.md3agent.tools.integerProperty
+import dev.huecoder.md3agent.tools.objectSchema
+import dev.huecoder.md3agent.tools.optionalInt
+import dev.huecoder.md3agent.tools.requireString
+import dev.huecoder.md3agent.tools.stringProperty
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonObject
+import okhttp3.HttpUrl
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+import okhttp3.Request
+
+class WeatherTool(private val httpClients: HttpClientProvider) : Tool {
+    private val json = Json { ignoreUnknownKeys = true }
+
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Current weather and daily forecast for a place.",
+        parameters = objectSchema(required = listOf("location")) {
+            stringProperty("location", "City or town, for example \"Yekaterinburg\"")
+            integerProperty("days", "How many days of forecast to return", minimum = 1, maximum = MAX_DAYS)
+        },
+    )
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings): ToolOutcome {
+        val query = arguments.requireString("location")
+        val days = (arguments.optionalInt("days") ?: DEFAULT_DAYS).coerceIn(1, MAX_DAYS)
+        val place = geocode(query, settings) ?: return ToolOutcome.error("Could not find a place called \"$query\"")
+        val forecast = forecast(place, days, settings)
+        return ToolOutcome(WeatherReport.format(place, forecast))
+    }
+
+    private suspend fun geocode(query: String, settings: ToolSettings): Place? {
+        val url = endpoint(settings.weather.geocodingUrl).newBuilder()
+            .addQueryParameter("name", query)
+            .addQueryParameter("count", "1")
+            .addQueryParameter("language", "en")
+            .addQueryParameter("format", "json")
+            .build()
+        val body = httpClients.current().fetchText(Request.Builder().url(url).build())
+        return json.decodeFromString(GeocodingResponse.serializer(), body).results.firstOrNull()
+    }
+
+    private suspend fun forecast(place: Place, days: Int, settings: ToolSettings): ForecastResponse {
+        val url = endpoint(settings.weather.forecastUrl).newBuilder()
+            .addQueryParameter("latitude", place.latitude.toString())
+            .addQueryParameter("longitude", place.longitude.toString())
+            .addQueryParameter("current", "temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m")
+            .addQueryParameter("daily", "weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max")
+            .addQueryParameter("wind_speed_unit", "ms")
+            .addQueryParameter("timezone", "auto")
+            .addQueryParameter("forecast_days", days.toString())
+            .build()
+        val body = httpClients.current().fetchText(Request.Builder().url(url).build())
+        return json.decodeFromString(ForecastResponse.serializer(), body)
+    }
+
+    private fun endpoint(raw: String): HttpUrl =
+        raw.trim().toHttpUrlOrNull() ?: throw ToolArgumentException("Invalid address in weather settings: \"$raw\"")
+
+    companion object {
+        const val NAME = "get_weather"
+        private const val DEFAULT_DAYS = 3
+        private const val MAX_DAYS = 7
+    }
+}
+
+@Serializable
+internal data class GeocodingResponse(val results: List<Place> = emptyList())
+
+@Serializable
+internal data class Place(
+    val name: String,
+    val latitude: Double,
+    val longitude: Double,
+    val country: String? = null,
+    val admin1: String? = null,
+)
+
+@Serializable
+internal data class ForecastResponse(val current: Current? = null, val daily: Daily? = null) {
+    @Serializable
+    data class Current(
+        @SerialName("temperature_2m") val temperature: Double? = null,
+        @SerialName("apparent_temperature") val feelsLike: Double? = null,
+        @SerialName("relative_humidity_2m") val humidity: Int? = null,
+        @SerialName("weather_code") val code: Int? = null,
+        @SerialName("wind_speed_10m") val wind: Double? = null,
+    )
+
+    @Serializable
+    data class Daily(
+        val time: List<String> = emptyList(),
+        @SerialName("weather_code") val code: List<Int?> = emptyList(),
+        @SerialName("temperature_2m_max") val max: List<Double?> = emptyList(),
+        @SerialName("temperature_2m_min") val min: List<Double?> = emptyList(),
+        @SerialName("precipitation_probability_max") val precipitation: List<Int?> = emptyList(),
+    )
+}

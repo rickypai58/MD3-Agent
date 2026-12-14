@@ -1,1 +1,43 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuYXNzaXN0YW50Lmdsb3cKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Bc3Npc3RhbnRTZXR0aW5ncwoKZGF0YSBjbGFzcyBHbG93RW52ZWxvcGUoCiAgICB2YWwgZmFkZUluU2Vjb25kczogRmxvYXQsCiAgICB2YWwgaG9sZFNlY29uZHM6IEZsb2F0LAogICAgdmFsIGZhZGVPdXRTZWNvbmRzOiBGbG9hdCwKKSB7CiAgICB2YWwgZHVyYXRpb25TZWNvbmRzOiBGbG9hdCBnZXQoKSA9IGZhZGVJblNlY29uZHMgKyBob2xkU2Vjb25kcyArIGZhZGVPdXRTZWNvbmRzCgogICAgZnVuIGF0KHNlY29uZHM6IEZsb2F0KTogRmxvYXQgewogICAgICAgIHZhbCByaXNlID0gc21vb3RoKHNlY29uZHMgLyBmYWRlSW5TZWNvbmRzKQogICAgICAgIHZhbCBmYWxsID0gMWYgLSBzbW9vdGgoKHNlY29uZHMgLSBmYWRlSW5TZWNvbmRzIC0gaG9sZFNlY29uZHMpIC8gZmFkZU91dFNlY29uZHMpCiAgICAgICAgcmV0dXJuIHJpc2UgKiBmYWxsCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc21vb3RoKHByb2dyZXNzOiBGbG9hdCk6IEZsb2F0IHsKICAgICAgICB2YWwgdCA9IHByb2dyZXNzLmNvZXJjZUluKDBmLCAxZikKICAgICAgICByZXR1cm4gdCAqIHQgKiAoM2YgLSAyZiAqIHQpCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgUklTRV9TSEFSRSA9IDAuMjVmCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgRkFMTF9TSEFSRSA9IDAuM2YKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBTV0VFUF9SSVNFX1NFQ09ORFMgPSAwLjJmCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgU1dFRVBfRkFMTF9TRUNPTkRTID0gMC4zZgoKICAgICAgICBmdW4gc3dlZXBpbmcodG90YWxTZWNvbmRzOiBGbG9hdCk6IEdsb3dFbnZlbG9wZSB7CiAgICAgICAgICAgIHZhbCB0b3RhbCA9IHRvdGFsU2Vjb25kcy5jb2VyY2VBdExlYXN0KEFzc2lzdGFudFNldHRpbmdzLk1JTl9HTE9XX1NFQ09ORFMpCiAgICAgICAgICAgIHJldHVybiBHbG93RW52ZWxvcGUoU1dFRVBfUklTRV9TRUNPTkRTLCB0b3RhbCAtIFNXRUVQX1JJU0VfU0VDT05EUyAtIFNXRUVQX0ZBTExfU0VDT05EUywgU1dFRVBfRkFMTF9TRUNPTkRTKQogICAgICAgIH0KCiAgICAgICAgZnVuIHNwYW5uaW5nKHRvdGFsU2Vjb25kczogRmxvYXQpOiBHbG93RW52ZWxvcGUgewogICAgICAgICAgICB2YWwgdG90YWwgPSB0b3RhbFNlY29uZHMuY29lcmNlSW4oQXNzaXN0YW50U2V0dGluZ3MuTUlOX0dMT1dfU0VDT05EUywgQXNzaXN0YW50U2V0dGluZ3MuTUFYX0dMT1dfU0VDT05EUykKICAgICAgICAgICAgcmV0dXJuIEdsb3dFbnZlbG9wZSgKICAgICAgICAgICAgICAgIGZhZGVJblNlY29uZHMgPSB0b3RhbCAqIFJJU0VfU0hBUkUsCiAgICAgICAgICAgICAgICBob2xkU2Vjb25kcyA9IHRvdGFsICogKDFmIC0gUklTRV9TSEFSRSAtIEZBTExfU0hBUkUpLAogICAgICAgICAgICAgICAgZmFkZU91dFNlY29uZHMgPSB0b3RhbCAqIEZBTExfU0hBUkUsCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9Cn0K
+package dev.huecoder.md3agent.assistant.glow
+
+import dev.huecoder.md3agent.data.settings.AssistantSettings
+
+data class GlowEnvelope(
+    val fadeInSeconds: Float,
+    val holdSeconds: Float,
+    val fadeOutSeconds: Float,
+) {
+    val durationSeconds: Float get() = fadeInSeconds + holdSeconds + fadeOutSeconds
+
+    fun at(seconds: Float): Float {
+        val rise = smooth(seconds / fadeInSeconds)
+        val fall = 1f - smooth((seconds - fadeInSeconds - holdSeconds) / fadeOutSeconds)
+        return rise * fall
+    }
+
+    private fun smooth(progress: Float): Float {
+        val t = progress.coerceIn(0f, 1f)
+        return t * t * (3f - 2f * t)
+    }
+
+    companion object {
+        private const val RISE_SHARE = 0.25f
+        private const val FALL_SHARE = 0.3f
+        private const val SWEEP_RISE_SECONDS = 0.2f
+        private const val SWEEP_FALL_SECONDS = 0.3f
+
+        fun sweeping(totalSeconds: Float): GlowEnvelope {
+            val total = totalSeconds.coerceAtLeast(AssistantSettings.MIN_GLOW_SECONDS)
+            return GlowEnvelope(SWEEP_RISE_SECONDS, total - SWEEP_RISE_SECONDS - SWEEP_FALL_SECONDS, SWEEP_FALL_SECONDS)
+        }
+
+        fun spanning(totalSeconds: Float): GlowEnvelope {
+            val total = totalSeconds.coerceIn(AssistantSettings.MIN_GLOW_SECONDS, AssistantSettings.MAX_GLOW_SECONDS)
+            return GlowEnvelope(
+                fadeInSeconds = total * RISE_SHARE,
+                holdSeconds = total * (1f - RISE_SHARE - FALL_SHARE),
+                fadeOutSeconds = total * FALL_SHARE,
+            )
+        }
+    }
+}

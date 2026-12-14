@@ -1,1 +1,36 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5tZWRpYQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmxpZmVjeWNsZS5BcHBWaXNpYmlsaXR5CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLlN1cGVydmlzb3JKb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lk11dGFibGVTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LlN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuYXNTdGF0ZUZsb3cKCmNsYXNzIElubGluZU1lZGlhKGNvbnRleHQ6IENvbnRleHQsIHZhbCB2aXNpYmlsaXR5OiBBcHBWaXNpYmlsaXR5LCBiYWNrZ3JvdW5kU2NvcGU6IENvcm91dGluZVNjb3BlKSB7CiAgICB2YWwgYXVkaW8gPSBBdWRpb1BsYXllcihjb250ZXh0LCB2aXNpYmlsaXR5LCBDb3JvdXRpbmVTY29wZShTdXBlcnZpc29ySm9iKCkgKyBEaXNwYXRjaGVycy5NYWluLmltbWVkaWF0ZSkpCiAgICB2YWwgbWV0YWRhdGEgPSBNZWRpYU1ldGFkYXRhTG9hZGVyKGJhY2tncm91bmRTY29wZSkKICAgIHByaXZhdGUgdmFsIF9hY3RpdmVWaWRlbyA9IE11dGFibGVTdGF0ZUZsb3c8U3RyaW5nPz4obnVsbCkKICAgIHZhbCBhY3RpdmVWaWRlbzogU3RhdGVGbG93PFN0cmluZz8+ID0gX2FjdGl2ZVZpZGVvLmFzU3RhdGVGbG93KCkKCiAgICBmdW4gc3RhcnRWaWRlbyhsb2NhdGlvbjogU3RyaW5nKSB7CiAgICAgICAgYXVkaW8uc3RvcCgpCiAgICAgICAgX2FjdGl2ZVZpZGVvLnZhbHVlID0gbG9jYXRpb24KICAgIH0KCiAgICBmdW4gc3RvcFZpZGVvKGxvY2F0aW9uOiBTdHJpbmcpIHsKICAgICAgICBpZiAoX2FjdGl2ZVZpZGVvLnZhbHVlID09IGxvY2F0aW9uKSBfYWN0aXZlVmlkZW8udmFsdWUgPSBudWxsCiAgICB9CgogICAgZnVuIHRvZ2dsZUF1ZGlvKHNvdXJjZTogTWVkaWFTb3VyY2UpIHsKICAgICAgICBfYWN0aXZlVmlkZW8udmFsdWUgPSBudWxsCiAgICAgICAgYXVkaW8udG9nZ2xlKHNvdXJjZSkKICAgIH0KCiAgICBmdW4gc2Vla0F1ZGlvKHNvdXJjZTogTWVkaWFTb3VyY2UsIHBvc2l0aW9uTXM6IExvbmcpIHsKICAgICAgICBfYWN0aXZlVmlkZW8udmFsdWUgPSBudWxsCiAgICAgICAgYXVkaW8uc2Vlayhzb3VyY2UsIHBvc2l0aW9uTXMpCiAgICB9Cn0K
+package dev.huecoder.md3agent.data.media
+
+import android.content.Context
+import dev.huecoder.md3agent.system.lifecycle.AppVisibility
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+
+class InlineMedia(context: Context, val visibility: AppVisibility, backgroundScope: CoroutineScope) {
+    val audio = AudioPlayer(context, visibility, CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate))
+    val metadata = MediaMetadataLoader(backgroundScope)
+    private val _activeVideo = MutableStateFlow<String?>(null)
+    val activeVideo: StateFlow<String?> = _activeVideo.asStateFlow()
+
+    fun startVideo(location: String) {
+        audio.stop()
+        _activeVideo.value = location
+    }
+
+    fun stopVideo(location: String) {
+        if (_activeVideo.value == location) _activeVideo.value = null
+    }
+
+    fun toggleAudio(source: MediaSource) {
+        _activeVideo.value = null
+        audio.toggle(source)
+    }
+
+    fun seekAudio(source: MediaSource, positionMs: Long) {
+        _activeVideo.value = null
+        audio.seek(source, positionMs)
+    }
+}

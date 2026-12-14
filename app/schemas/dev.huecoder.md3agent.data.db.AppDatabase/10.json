@@ -1,1 +1,443 @@
-ewogICJmb3JtYXRWZXJzaW9uIjogMSwKICAiZGF0YWJhc2UiOiB7CiAgICAidmVyc2lvbiI6IDEwLAogICAgImlkZW50aXR5SGFzaCI6ICI0Njk5NmE3YmIwYTliNDgzMGViYzhhN2E0MTAyODU0YSIsCiAgICAiZW50aXRpZXMiOiBbCiAgICAgIHsKICAgICAgICAidGFibGVOYW1lIjogImNoYXRzIiwKICAgICAgICAiY3JlYXRlU3FsIjogIkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIGAke1RBQkxFX05BTUV9YCAoYGlkYCBURVhUIE5PVCBOVUxMLCBgdGl0bGVgIFRFWFQgTk9UIE5VTEwsIGBjcmVhdGVkQXRgIElOVEVHRVIgTk9UIE5VTEwsIGB1cGRhdGVkQXRgIElOVEVHRVIgTk9UIE5VTEwsIGBwcm92aWRlcklkYCBURVhULCBgbW9kZWxJZGAgVEVYVCwgYHJlYXNvbmluZ0VmZm9ydGAgVEVYVCwgYGZvbGRlcklkYCBURVhULCBgaWNvbktleWAgVEVYVCwgYGNvbG9yS2V5YCBURVhULCBgc2hhcGVLZXlgIFRFWFQsIGB0aXRsZVNvdXJjZWAgVEVYVCBOT1QgTlVMTCBERUZBVUxUICdGSVJTVF9NRVNTQUdFJywgYGFyY2hpdmVkQXRgIElOVEVHRVIsIGB0cmFzaGVkQXRgIElOVEVHRVIsIGBhZ2VudElkYCBURVhULCBgbGVhZklkYCBURVhULCBQUklNQVJZIEtFWShgaWRgKSwgRk9SRUlHTiBLRVkoYGZvbGRlcklkYCkgUkVGRVJFTkNFUyBgZm9sZGVyc2AoYGlkYCkgT04gVVBEQVRFIE5PIEFDVElPTiBPTiBERUxFVEUgU0VUIE5VTEwgKSIsCiAgICAgICAgImZpZWxkcyI6IFsKICAgICAgICAgIHsKICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJpZCIsCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogImlkIiwKICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiLAogICAgICAgICAgICAibm90TnVsbCI6IHRydWUKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAidGl0bGUiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJ0aXRsZSIsCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIiwKICAgICAgICAgICAgIm5vdE51bGwiOiB0cnVlCiAgICAgICAgICB9LAogICAgICAgICAgewogICAgICAgICAgICAiZmllbGRQYXRoIjogImNyZWF0ZWRBdCIsCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogImNyZWF0ZWRBdCIsCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJJTlRFR0VSIiwKICAgICAgICAgICAgIm5vdE51bGwiOiB0cnVlCiAgICAgICAgICB9LAogICAgICAgICAgewogICAgICAgICAgICAiZmllbGRQYXRoIjogInVwZGF0ZWRBdCIsCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogInVwZGF0ZWRBdCIsCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJJTlRFR0VSIiwKICAgICAgICAgICAgIm5vdE51bGwiOiB0cnVlCiAgICAgICAgICB9LAogICAgICAgICAgewogICAgICAgICAgICAiZmllbGRQYXRoIjogInByb3ZpZGVySWQiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJwcm92aWRlcklkIiwKICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiCiAgICAgICAgICB9LAogICAgICAgICAgewogICAgICAgICAgICAiZmllbGRQYXRoIjogIm1vZGVsSWQiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJtb2RlbElkIiwKICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiCiAgICAgICAgICB9LAogICAgICAgICAgewogICAgICAgICAgICAiZmllbGRQYXRoIjogInJlYXNvbmluZ0VmZm9ydCIsCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogInJlYXNvbmluZ0VmZm9ydCIsCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIgogICAgICAgICAgfSwKICAgICAgICAgIHsKICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJmb2xkZXJJZCIsCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogImZvbGRlcklkIiwKICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiCiAgICAgICAgICB9LAogICAgICAgICAgewogICAgICAgICAgICAiZmllbGRQYXRoIjogImljb25LZXkiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJpY29uS2V5IiwKICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiCiAgICAgICAgICB9LAogICAgICAgICAgewogICAgICAgICAgICAiZmllbGRQYXRoIjogImNvbG9yS2V5IiwKICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiY29sb3JLZXkiLAogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAic2hhcGVLZXkiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJzaGFwZUtleSIsCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIgogICAgICAgICAgfSwKICAgICAgICAgIHsKICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJ0aXRsZVNvdXJjZSIsCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogInRpdGxlU291cmNlIiwKICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiLAogICAgICAgICAgICAibm90TnVsbCI6IHRydWUsCiAgICAgICAgICAgICJkZWZhdWx0VmFsdWUiOiAiJ0ZJUlNUX01FU1NBR0UnIgogICAgICAgICAgfSwKICAgICAgICAgIHsKICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJhcmNoaXZlZEF0IiwKICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiYXJjaGl2ZWRBdCIsCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJJTlRFR0VSIgogICAgICAgICAgfSwKICAgICAgICAgIHsKICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJ0cmFzaGVkQXQiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJ0cmFzaGVkQXQiLAogICAgICAgICAgICAiYWZmaW5pdHkiOiAiSU5URUdFUiIKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiYWdlbnRJZCIsCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogImFnZW50SWQiLAogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAibGVhZklkIiwKICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAibGVhZklkIiwKICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiCiAgICAgICAgICB9CiAgICAgICAgXSwKICAgICAgICAicHJpbWFyeUtleSI6IHsKICAgICAgICAgICJhdXRvR2VuZXJhdGUiOiBmYWxzZSwKICAgICAgICAgICJjb2x1bW5OYW1lcyI6IFsKICAgICAgICAgICAgImlkIgogICAgICAgICAgXQogICAgICAgIH0sCiAgICAgICAgImluZGljZXMiOiBbCiAgICAgICAgICB7CiAgICAgICAgICAgICJuYW1lIjogImluZGV4X2NoYXRzX3VwZGF0ZWRBdCIsCiAgICAgICAgICAgICJ1bmlxdWUiOiBmYWxzZSwKICAgICAgICAgICAgImNvbHVtbk5hbWVzIjogWwogICAgICAgICAgICAgICJ1cGRhdGVkQXQiCiAgICAgICAgICAgIF0sCiAgICAgICAgICAgICJvcmRlcnMiOiBbXSwKICAgICAgICAgICAgImNyZWF0ZVNxbCI6ICJDUkVBVEUgSU5ERVggSUYgTk9UIEVYSVNUUyBgaW5kZXhfY2hhdHNfdXBkYXRlZEF0YCBPTiBgJHtUQUJMRV9OQU1FfWAgKGB1cGRhdGVkQXRgKSIKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJuYW1lIjogImluZGV4X2NoYXRzX2ZvbGRlcklkIiwKICAgICAgICAgICAgInVuaXF1ZSI6IGZhbHNlLAogICAgICAgICAgICAiY29sdW1uTmFtZXMiOiBbCiAgICAgICAgICAgICAgImZvbGRlcklkIgogICAgICAgICAgICBdLAogICAgICAgICAgICAib3JkZXJzIjogW10sCiAgICAgICAgICAgICJjcmVhdGVTcWwiOiAiQ1JFQVRFIElOREVYIElGIE5PVCBFWElTVFMgYGluZGV4X2NoYXRzX2ZvbGRlcklkYCBPTiBgJHtUQUJMRV9OQU1FfWAgKGBmb2xkZXJJZGApIgogICAgICAgICAgfQogICAgICAgIF0sCiAgICAgICAgImZvcmVpZ25LZXlzIjogWwogICAgICAgICAgewogICAgICAgICAgICAidGFibGUiOiAiZm9sZGVycyIsCiAgICAgICAgICAgICJvbkRlbGV0ZSI6ICJTRVQgTlVMTCIsCiAgICAgICAgICAgICJvblVwZGF0ZSI6ICJOTyBBQ1RJT04iLAogICAgICAgICAgICAiY29sdW1ucyI6IFsKICAgICAgICAgICAgICAiZm9sZGVySWQiCiAgICAgICAgICAgIF0sCiAgICAgICAgICAgICJyZWZlcmVuY2VkQ29sdW1ucyI6IFsKICAgICAgICAgICAgICAiaWQiCiAgICAgICAgICAgIF0KICAgICAgICAgIH0KICAgICAgICBdCiAgICAgIH0sCiAgICAgIHsKICAgICAgICAidGFibGVOYW1lIjogIm1lc3NhZ2VzIiwKICAgICAgICAiY3JlYXRlU3FsIjogIkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIGAke1RBQkxFX05BTUV9YCAoYGlkYCBURVhUIE5PVCBOVUxMLCBgY2hhdElkYCBURVhUIE5PVCBOVUxMLCBgcm9sZWAgVEVYVCBOT1QgTlVMTCwgYGNvbnRlbnRgIFRFWFQgTk9UIE5VTEwsIGByZWFzb25pbmdgIFRFWFQsIGBzdGF0dXNgIFRFWFQgTk9UIE5VTEwsIGBlcnJvclRleHRgIFRFWFQsIGBjcmVhdGVkQXRgIElOVEVHRVIgTk9UIE5VTEwsIGBtb2RlbElkYCBURVhULCBgdG9vbENhbGxzSnNvbmAgVEVYVCwgYHRvb2xDYWxsSWRgIFRFWFQsIGBhdHRhY2htZW50c0pzb25gIFRFWFQsIGBmaW5pc2hlZEF0YCBJTlRFR0VSLCBgcHJvbXB0VG9rZW5zYCBJTlRFR0VSLCBgY29tcGxldGlvblRva2Vuc2AgSU5URUdFUiwgYGNhY2hlZFRva2Vuc2AgSU5URUdFUiwgYGNvbnRleHROb3RlYCBURVhULCBgcmVhc29uaW5nVHJhY2VKc29uYCBURVhULCBgcGFyZW50SWRgIFRFWFQsIFBSSU1BUlkgS0VZKGBpZGApLCBGT1JFSUdOIEtFWShgY2hhdElkYCkgUkVGRVJFTkNFUyBgY2hhdHNgKGBpZGApIE9OIFVQREFURSBOTyBBQ1RJT04gT04gREVMRVRFIENBU0NBREUgKSIsCiAgICAgICAgImZpZWxkcyI6IFsKICAgICAgICAgIHsKICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJpZCIsCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogImlkIiwKICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiLAogICAgICAgICAgICAibm90TnVsbCI6IHRydWUKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiY2hhdElkIiwKICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiY2hhdElkIiwKICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiLAogICAgICAgICAgICAibm90TnVsbCI6IHRydWUKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAicm9sZSIsCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogInJvbGUiLAogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIsCiAgICAgICAgICAgICJub3ROdWxsIjogdHJ1ZQogICAgICAgICAgfSwKICAgICAgICAgIHsKICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJjb250ZW50IiwKICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiY29udGVudCIsCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIiwKICAgICAgICAgICAgIm5vdE51bGwiOiB0cnVlCiAgICAgICAgICB9LAogICAgICAgICAgewogICAgICAgICAgICAiZmllbGRQYXRoIjogInJlYXNvbmluZyIsCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogInJlYXNvbmluZyIsCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIgogICAgICAgICAgfSwKICAgICAgICAgIHsKICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJzdGF0dXMiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJzdGF0dXMiLAogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIsCiAgICAgICAgICAgICJub3ROdWxsIjogdHJ1ZQogICAgICAgICAgfSwKICAgICAgICAgIHsKICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJlcnJvclRleHQiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJlcnJvclRleHQiLAogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiY3JlYXRlZEF0IiwKICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiY3JlYXRlZEF0IiwKICAgICAgICAgICAgImFmZmluaXR5IjogIklOVEVHRVIiLAogICAgICAgICAgICAibm90TnVsbCI6IHRydWUKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAibW9kZWxJZCIsCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogIm1vZGVsSWQiLAogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAidG9vbENhbGxzSnNvbiIsCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogInRvb2xDYWxsc0pzb24iLAogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAidG9vbENhbGxJZCIsCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogInRvb2xDYWxsSWQiLAogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiYXR0YWNobWVudHNKc29uIiwKICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiYXR0YWNobWVudHNKc29uIiwKICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiCiAgICAgICAgICB9LAogICAgICAgICAgewogICAgICAgICAgICAiZmllbGRQYXRoIjogImZpbmlzaGVkQXQiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJmaW5pc2hlZEF0IiwKICAgICAgICAgICAgImFmZmluaXR5IjogIklOVEVHRVIiCiAgICAgICAgICB9LAogICAgICAgICAgewogICAgICAgICAgICAiZmllbGRQYXRoIjogInByb21wdFRva2VucyIsCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogInByb21wdFRva2VucyIsCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJJTlRFR0VSIgogICAgICAgICAgfSwKICAgICAgICAgIHsKICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJjb21wbGV0aW9uVG9rZW5zIiwKICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiY29tcGxldGlvblRva2VucyIsCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJJTlRFR0VSIgogICAgICAgICAgfSwKICAgICAgICAgIHsKICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJjYWNoZWRUb2tlbnMiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJjYWNoZWRUb2tlbnMiLAogICAgICAgICAgICAiYWZmaW5pdHkiOiAiSU5URUdFUiIKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiY29udGV4dE5vdGUiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJjb250ZXh0Tm90ZSIsCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIgogICAgICAgICAgfSwKICAgICAgICAgIHsKICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJyZWFzb25pbmdUcmFjZUpzb24iLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJyZWFzb25pbmdUcmFjZUpzb24iLAogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAicGFyZW50SWQiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJwYXJlbnRJZCIsCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIgogICAgICAgICAgfQogICAgICAgIF0sCiAgICAgICAgInByaW1hcnlLZXkiOiB7CiAgICAgICAgICAiYXV0b0dlbmVyYXRlIjogZmFsc2UsCiAgICAgICAgICAiY29sdW1uTmFtZXMiOiBbCiAgICAgICAgICAgICJpZCIKICAgICAgICAgIF0KICAgICAgICB9LAogICAgICAgICJpbmRpY2VzIjogWwogICAgICAgICAgewogICAgICAgICAgICAibmFtZSI6ICJpbmRleF9tZXNzYWdlc19jaGF0SWRfY3JlYXRlZEF0IiwKICAgICAgICAgICAgInVuaXF1ZSI6IGZhbHNlLAogICAgICAgICAgICAiY29sdW1uTmFtZXMiOiBbCiAgICAgICAgICAgICAgImNoYXRJZCIsCiAgICAgICAgICAgICAgImNyZWF0ZWRBdCIKICAgICAgICAgICAgXSwKICAgICAgICAgICAgIm9yZGVycyI6IFtdLAogICAgICAgICAgICAiY3JlYXRlU3FsIjogIkNSRUFURSBJTkRFWCBJRiBOT1QgRVhJU1RTIGBpbmRleF9tZXNzYWdlc19jaGF0SWRfY3JlYXRlZEF0YCBPTiBgJHtUQUJMRV9OQU1FfWAgKGBjaGF0SWRgLCBgY3JlYXRlZEF0YCkiCiAgICAgICAgICB9CiAgICAgICAgXSwKICAgICAgICAiZm9yZWlnbktleXMiOiBbCiAgICAgICAgICB7CiAgICAgICAgICAgICJ0YWJsZSI6ICJjaGF0cyIsCiAgICAgICAgICAgICJvbkRlbGV0ZSI6ICJDQVNDQURFIiwKICAgICAgICAgICAgIm9uVXBkYXRlIjogIk5PIEFDVElPTiIsCiAgICAgICAgICAgICJjb2x1bW5zIjogWwogICAgICAgICAgICAgICJjaGF0SWQiCiAgICAgICAgICAgIF0sCiAgICAgICAgICAgICJyZWZlcmVuY2VkQ29sdW1ucyI6IFsKICAgICAgICAgICAgICAiaWQiCiAgICAgICAgICAgIF0KICAgICAgICAgIH0KICAgICAgICBdCiAgICAgIH0sCiAgICAgIHsKICAgICAgICAidGFibGVOYW1lIjogImZvbGRlcnMiLAogICAgICAgICJjcmVhdGVTcWwiOiAiQ1JFQVRFIFRBQkxFIElGIE5PVCBFWElTVFMgYCR7VEFCTEVfTkFNRX1gIChgaWRgIFRFWFQgTk9UIE5VTEwsIGBuYW1lYCBURVhUIE5PVCBOVUxMLCBgY3JlYXRlZEF0YCBJTlRFR0VSIE5PVCBOVUxMLCBgaWNvbktleWAgVEVYVCwgYGNvbG9yS2V5YCBURVhULCBQUklNQVJZIEtFWShgaWRgKSkiLAogICAgICAgICJmaWVsZHMiOiBbCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiaWQiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJpZCIsCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIiwKICAgICAgICAgICAgIm5vdE51bGwiOiB0cnVlCiAgICAgICAgICB9LAogICAgICAgICAgewogICAgICAgICAgICAiZmllbGRQYXRoIjogIm5hbWUiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJuYW1lIiwKICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiLAogICAgICAgICAgICAibm90TnVsbCI6IHRydWUKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiY3JlYXRlZEF0IiwKICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiY3JlYXRlZEF0IiwKICAgICAgICAgICAgImFmZmluaXR5IjogIklOVEVHRVIiLAogICAgICAgICAgICAibm90TnVsbCI6IHRydWUKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiaWNvbktleSIsCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogImljb25LZXkiLAogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiY29sb3JLZXkiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJjb2xvcktleSIsCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIgogICAgICAgICAgfQogICAgICAgIF0sCiAgICAgICAgInByaW1hcnlLZXkiOiB7CiAgICAgICAgICAiYXV0b0dlbmVyYXRlIjogZmFsc2UsCiAgICAgICAgICAiY29sdW1uTmFtZXMiOiBbCiAgICAgICAgICAgICJpZCIKICAgICAgICAgIF0KICAgICAgICB9CiAgICAgIH0sCiAgICAgIHsKICAgICAgICAidGFibGVOYW1lIjogIm1lbW9yaWVzIiwKICAgICAgICAiY3JlYXRlU3FsIjogIkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIGAke1RBQkxFX05BTUV9YCAoYGlkYCBURVhUIE5PVCBOVUxMLCBgdGllcmAgVEVYVCBOT1QgTlVMTCwgYHRpdGxlYCBURVhUIE5PVCBOVUxMLCBgY29udGVudGAgVEVYVCBOT1QgTlVMTCwgYGNyZWF0ZWRBdGAgSU5URUdFUiBOT1QgTlVMTCwgYHVwZGF0ZWRBdGAgSU5URUdFUiBOT1QgTlVMTCwgYGVtYmVkZGluZ2AgVEVYVCwgYGVtYmVkZGluZ01vZGVsYCBURVhULCBQUklNQVJZIEtFWShgaWRgKSkiLAogICAgICAgICJmaWVsZHMiOiBbCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiaWQiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJpZCIsCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIiwKICAgICAgICAgICAgIm5vdE51bGwiOiB0cnVlCiAgICAgICAgICB9LAogICAgICAgICAgewogICAgICAgICAgICAiZmllbGRQYXRoIjogInRpZXIiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJ0aWVyIiwKICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiLAogICAgICAgICAgICAibm90TnVsbCI6IHRydWUKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAidGl0bGUiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJ0aXRsZSIsCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIiwKICAgICAgICAgICAgIm5vdE51bGwiOiB0cnVlCiAgICAgICAgICB9LAogICAgICAgICAgewogICAgICAgICAgICAiZmllbGRQYXRoIjogImNvbnRlbnQiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJjb250ZW50IiwKICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiLAogICAgICAgICAgICAibm90TnVsbCI6IHRydWUKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiY3JlYXRlZEF0IiwKICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiY3JlYXRlZEF0IiwKICAgICAgICAgICAgImFmZmluaXR5IjogIklOVEVHRVIiLAogICAgICAgICAgICAibm90TnVsbCI6IHRydWUKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAidXBkYXRlZEF0IiwKICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAidXBkYXRlZEF0IiwKICAgICAgICAgICAgImFmZmluaXR5IjogIklOVEVHRVIiLAogICAgICAgICAgICAibm90TnVsbCI6IHRydWUKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiZW1iZWRkaW5nIiwKICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiZW1iZWRkaW5nIiwKICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiCiAgICAgICAgICB9LAogICAgICAgICAgewogICAgICAgICAgICAiZmllbGRQYXRoIjogImVtYmVkZGluZ01vZGVsIiwKICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiZW1iZWRkaW5nTW9kZWwiLAogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIKICAgICAgICAgIH0KICAgICAgICBdLAogICAgICAgICJwcmltYXJ5S2V5IjogewogICAgICAgICAgImF1dG9HZW5lcmF0ZSI6IGZhbHNlLAogICAgICAgICAgImNvbHVtbk5hbWVzIjogWwogICAgICAgICAgICAiaWQiCiAgICAgICAgICBdCiAgICAgICAgfSwKICAgICAgICAiaW5kaWNlcyI6IFsKICAgICAgICAgIHsKICAgICAgICAgICAgIm5hbWUiOiAiaW5kZXhfbWVtb3JpZXNfdGllciIsCiAgICAgICAgICAgICJ1bmlxdWUiOiBmYWxzZSwKICAgICAgICAgICAgImNvbHVtbk5hbWVzIjogWwogICAgICAgICAgICAgICJ0aWVyIgogICAgICAgICAgICBdLAogICAgICAgICAgICAib3JkZXJzIjogW10sCiAgICAgICAgICAgICJjcmVhdGVTcWwiOiAiQ1JFQVRFIElOREVYIElGIE5PVCBFWElTVFMgYGluZGV4X21lbW9yaWVzX3RpZXJgIE9OIGAke1RBQkxFX05BTUV9YCAoYHRpZXJgKSIKICAgICAgICAgIH0KICAgICAgICBdCiAgICAgIH0sCiAgICAgIHsKICAgICAgICAidGFibGVOYW1lIjogInJlbWluZGVycyIsCiAgICAgICAgImNyZWF0ZVNxbCI6ICJDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyBgJHtUQUJMRV9OQU1FfWAgKGBpZGAgVEVYVCBOT1QgTlVMTCwgYHRleHRgIFRFWFQgTk9UIE5VTEwsIGB0cmlnZ2VyQXRgIElOVEVHRVIgTk9UIE5VTEwsIGBjaGF0SWRgIFRFWFQsIGBjcmVhdGVkQXRgIElOVEVHRVIgTk9UIE5VTEwsIFBSSU1BUlkgS0VZKGBpZGApKSIsCiAgICAgICAgImZpZWxkcyI6IFsKICAgICAgICAgIHsKICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJpZCIsCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogImlkIiwKICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiLAogICAgICAgICAgICAibm90TnVsbCI6IHRydWUKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAidGV4dCIsCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogInRleHQiLAogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIsCiAgICAgICAgICAgICJub3ROdWxsIjogdHJ1ZQogICAgICAgICAgfSwKICAgICAgICAgIHsKICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJ0cmlnZ2VyQXQiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJ0cmlnZ2VyQXQiLAogICAgICAgICAgICAiYWZmaW5pdHkiOiAiSU5URUdFUiIsCiAgICAgICAgICAgICJub3ROdWxsIjogdHJ1ZQogICAgICAgICAgfSwKICAgICAgICAgIHsKICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJjaGF0SWQiLAogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJjaGF0SWQiLAogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiY3JlYXRlZEF0IiwKICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiY3JlYXRlZEF0IiwKICAgICAgICAgICAgImFmZmluaXR5IjogIklOVEVHRVIiLAogICAgICAgICAgICAibm90TnVsbCI6IHRydWUKICAgICAgICAgIH0KICAgICAgICBdLAogICAgICAgICJwcmltYXJ5S2V5IjogewogICAgICAgICAgImF1dG9HZW5lcmF0ZSI6IGZhbHNlLAogICAgICAgICAgImNvbHVtbk5hbWVzIjogWwogICAgICAgICAgICAiaWQiCiAgICAgICAgICBdCiAgICAgICAgfSwKICAgICAgICAiaW5kaWNlcyI6IFsKICAgICAgICAgIHsKICAgICAgICAgICAgIm5hbWUiOiAiaW5kZXhfcmVtaW5kZXJzX3RyaWdnZXJBdCIsCiAgICAgICAgICAgICJ1bmlxdWUiOiBmYWxzZSwKICAgICAgICAgICAgImNvbHVtbk5hbWVzIjogWwogICAgICAgICAgICAgICJ0cmlnZ2VyQXQiCiAgICAgICAgICAgIF0sCiAgICAgICAgICAgICJvcmRlcnMiOiBbXSwKICAgICAgICAgICAgImNyZWF0ZVNxbCI6ICJDUkVBVEUgSU5ERVggSUYgTk9UIEVYSVNUUyBgaW5kZXhfcmVtaW5kZXJzX3RyaWdnZXJBdGAgT04gYCR7VEFCTEVfTkFNRX1gIChgdHJpZ2dlckF0YCkiCiAgICAgICAgICB9CiAgICAgICAgXQogICAgICB9CiAgICBdLAogICAgInNldHVwUXVlcmllcyI6IFsKICAgICAgIkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIHJvb21fbWFzdGVyX3RhYmxlIChpZCBJTlRFR0VSIFBSSU1BUlkgS0VZLGlkZW50aXR5X2hhc2ggVEVYVCkiLAogICAgICAiSU5TRVJUIE9SIFJFUExBQ0UgSU5UTyByb29tX21hc3Rlcl90YWJsZSAoaWQsaWRlbnRpdHlfaGFzaCkgVkFMVUVTKDQyLCAnNDY5OTZhN2JiMGE5YjQ4MzBlYmM4YTdhNDEwMjg1NGEnKSIKICAgIF0KICB9Cn0=
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 10,
+    "identityHash": "46996a7bb0a9b4830ebc8a7a4102854a",
+    "entities": [
+      {
+        "tableName": "chats",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `title` TEXT NOT NULL, `createdAt` INTEGER NOT NULL, `updatedAt` INTEGER NOT NULL, `providerId` TEXT, `modelId` TEXT, `reasoningEffort` TEXT, `folderId` TEXT, `iconKey` TEXT, `colorKey` TEXT, `shapeKey` TEXT, `titleSource` TEXT NOT NULL DEFAULT 'FIRST_MESSAGE', `archivedAt` INTEGER, `trashedAt` INTEGER, `agentId` TEXT, `leafId` TEXT, PRIMARY KEY(`id`), FOREIGN KEY(`folderId`) REFERENCES `folders`(`id`) ON UPDATE NO ACTION ON DELETE SET NULL )",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "title",
+            "columnName": "title",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "createdAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updatedAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "providerId",
+            "columnName": "providerId",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "modelId",
+            "columnName": "modelId",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "reasoningEffort",
+            "columnName": "reasoningEffort",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "folderId",
+            "columnName": "folderId",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "iconKey",
+            "columnName": "iconKey",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "colorKey",
+            "columnName": "colorKey",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "shapeKey",
+            "columnName": "shapeKey",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "titleSource",
+            "columnName": "titleSource",
+            "affinity": "TEXT",
+            "notNull": true,
+            "defaultValue": "'FIRST_MESSAGE'"
+          },
+          {
+            "fieldPath": "archivedAt",
+            "columnName": "archivedAt",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "trashedAt",
+            "columnName": "trashedAt",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "agentId",
+            "columnName": "agentId",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "leafId",
+            "columnName": "leafId",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_chats_updatedAt",
+            "unique": false,
+            "columnNames": [
+              "updatedAt"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_chats_updatedAt` ON `${TABLE_NAME}` (`updatedAt`)"
+          },
+          {
+            "name": "index_chats_folderId",
+            "unique": false,
+            "columnNames": [
+              "folderId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_chats_folderId` ON `${TABLE_NAME}` (`folderId`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "folders",
+            "onDelete": "SET NULL",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "folderId"
+            ],
+            "referencedColumns": [
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "messages",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `chatId` TEXT NOT NULL, `role` TEXT NOT NULL, `content` TEXT NOT NULL, `reasoning` TEXT, `status` TEXT NOT NULL, `errorText` TEXT, `createdAt` INTEGER NOT NULL, `modelId` TEXT, `toolCallsJson` TEXT, `toolCallId` TEXT, `attachmentsJson` TEXT, `finishedAt` INTEGER, `promptTokens` INTEGER, `completionTokens` INTEGER, `cachedTokens` INTEGER, `contextNote` TEXT, `reasoningTraceJson` TEXT, `parentId` TEXT, PRIMARY KEY(`id`), FOREIGN KEY(`chatId`) REFERENCES `chats`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "chatId",
+            "columnName": "chatId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "role",
+            "columnName": "role",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "content",
+            "columnName": "content",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "reasoning",
+            "columnName": "reasoning",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "status",
+            "columnName": "status",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "errorText",
+            "columnName": "errorText",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "createdAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "modelId",
+            "columnName": "modelId",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "toolCallsJson",
+            "columnName": "toolCallsJson",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "toolCallId",
+            "columnName": "toolCallId",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "attachmentsJson",
+            "columnName": "attachmentsJson",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "finishedAt",
+            "columnName": "finishedAt",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "promptTokens",
+            "columnName": "promptTokens",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "completionTokens",
+            "columnName": "completionTokens",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "cachedTokens",
+            "columnName": "cachedTokens",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "contextNote",
+            "columnName": "contextNote",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "reasoningTraceJson",
+            "columnName": "reasoningTraceJson",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "parentId",
+            "columnName": "parentId",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_messages_chatId_createdAt",
+            "unique": false,
+            "columnNames": [
+              "chatId",
+              "createdAt"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_messages_chatId_createdAt` ON `${TABLE_NAME}` (`chatId`, `createdAt`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "chats",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "chatId"
+            ],
+            "referencedColumns": [
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "folders",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `name` TEXT NOT NULL, `createdAt` INTEGER NOT NULL, `iconKey` TEXT, `colorKey` TEXT, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "createdAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "iconKey",
+            "columnName": "iconKey",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "colorKey",
+            "columnName": "colorKey",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "memories",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `tier` TEXT NOT NULL, `title` TEXT NOT NULL, `content` TEXT NOT NULL, `createdAt` INTEGER NOT NULL, `updatedAt` INTEGER NOT NULL, `embedding` TEXT, `embeddingModel` TEXT, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "tier",
+            "columnName": "tier",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "title",
+            "columnName": "title",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "content",
+            "columnName": "content",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "createdAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updatedAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "embedding",
+            "columnName": "embedding",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "embeddingModel",
+            "columnName": "embeddingModel",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_memories_tier",
+            "unique": false,
+            "columnNames": [
+              "tier"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_memories_tier` ON `${TABLE_NAME}` (`tier`)"
+          }
+        ]
+      },
+      {
+        "tableName": "reminders",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `text` TEXT NOT NULL, `triggerAt` INTEGER NOT NULL, `chatId` TEXT, `createdAt` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "text",
+            "columnName": "text",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "triggerAt",
+            "columnName": "triggerAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "chatId",
+            "columnName": "chatId",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "createdAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_reminders_triggerAt",
+            "unique": false,
+            "columnNames": [
+              "triggerAt"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_reminders_triggerAt` ON `${TABLE_NAME}` (`triggerAt`)"
+          }
+        ]
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '46996a7bb0a9b4830ebc8a7a4102854a')"
+    ]
+  }
+}

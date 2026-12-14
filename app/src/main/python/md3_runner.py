@@ -1,1 +1,107 @@
-aW1wb3J0IGN0eXBlcwppbXBvcnQgaW8KaW1wb3J0IG9zCmltcG9ydCBzeXMKaW1wb3J0IHRocmVhZGluZwppbXBvcnQgdGltZQppbXBvcnQgdHJhY2ViYWNrCgppbXBvcnQgcGhvbmUKClBPTExfU0VDT05EUyA9IDAuMDUKR1JBQ0VfU0VDT05EUyA9IDIKCl9pbnN0YWxsX2xvY2sgPSB0aHJlYWRpbmcuTG9jaygpCgoKY2xhc3MgX0NhcHR1cmUoaW8uVGV4dElPQmFzZSk6CiAgICBkZWYgX19pbml0X18oc2VsZiwgZmFsbGJhY2spOgogICAgICAgIHNlbGYuX2ZhbGxiYWNrID0gZmFsbGJhY2sKICAgICAgICBzZWxmLl9ieV90aHJlYWQgPSB7fQogICAgICAgIHNlbGYuX2xhdGVzdCA9IE5vbmUKCiAgICBkZWYgYXR0YWNoKHNlbGYsIGJ1ZmZlcik6CiAgICAgICAgc2VsZi5fYnlfdGhyZWFkW3RocmVhZGluZy5nZXRfaWRlbnQoKV0gPSBidWZmZXIKICAgICAgICBzZWxmLl9sYXRlc3QgPSBidWZmZXIKCiAgICBkZWYgZGV0YWNoKHNlbGYsIGJ1ZmZlcik6CiAgICAgICAgc2VsZi5fYnlfdGhyZWFkLnBvcCh0aHJlYWRpbmcuZ2V0X2lkZW50KCksIE5vbmUpCiAgICAgICAgaWYgc2VsZi5fbGF0ZXN0IGlzIGJ1ZmZlcjoKICAgICAgICAgICAgc2VsZi5fbGF0ZXN0ID0gTm9uZQoKICAgIGRlZiB3cml0YWJsZShzZWxmKToKICAgICAgICByZXR1cm4gVHJ1ZQoKICAgIGRlZiB3cml0ZShzZWxmLCB0ZXh0KToKICAgICAgICB0YXJnZXQgPSBzZWxmLl9ieV90aHJlYWQuZ2V0KHRocmVhZGluZy5nZXRfaWRlbnQoKSkgb3Igc2VsZi5fbGF0ZXN0IG9yIHNlbGYuX2ZhbGxiYWNrCiAgICAgICAgcmV0dXJuIHRhcmdldC53cml0ZSh0ZXh0KQoKICAgIGRlZiBmbHVzaChzZWxmKToKICAgICAgICBwYXNzCgoKZGVmIF9jYXB0dXJlcygpOgogICAgd2l0aCBfaW5zdGFsbF9sb2NrOgogICAgICAgIGlmIG5vdCBpc2luc3RhbmNlKHN5cy5zdGRvdXQsIF9DYXB0dXJlKToKICAgICAgICAgICAgc3lzLnN0ZG91dCA9IF9DYXB0dXJlKHN5cy5zdGRvdXQpCiAgICAgICAgaWYgbm90IGlzaW5zdGFuY2Uoc3lzLnN0ZGVyciwgX0NhcHR1cmUpOgogICAgICAgICAgICBzeXMuc3RkZXJyID0gX0NhcHR1cmUoc3lzLnN0ZGVycikKICAgICAgICByZXR1cm4gc3lzLnN0ZG91dCwgc3lzLnN0ZGVycgoKCmNsYXNzIFNjcmlwdDoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBjb2RlLCB3b3JrZGlyLCBicmlkZ2U9Tm9uZSk6CiAgICAgICAgc2VsZi5jb2RlID0gY29kZQogICAgICAgIHNlbGYud29ya2RpciA9IHdvcmtkaXIKICAgICAgICBzZWxmLmJyaWRnZSA9IGJyaWRnZQogICAgICAgIHNlbGYub3V0cHV0ID0gaW8uU3RyaW5nSU8oKQogICAgICAgIHNlbGYuZmFpbGVkID0gRmFsc2UKICAgICAgICBzZWxmLmNhbmNlbGxlZCA9IHRocmVhZGluZy5FdmVudCgpCiAgICAgICAgc2VsZi53b3JrZXIgPSB0aHJlYWRpbmcuVGhyZWFkKHRhcmdldD1zZWxmLl9leGVjdXRlLCBkYWVtb249VHJ1ZSkKCiAgICBkZWYgc3RhcnQoc2VsZik6CiAgICAgICAgc2VsZi53b3JrZXIuc3RhcnQoKQoKICAgIGRlZiB3YWl0KHNlbGYsIHRpbWVvdXRfc2Vjb25kcyk6CiAgICAgICAgZGVhZGxpbmUgPSB0aW1lLm1vbm90b25pYygpICsgdGltZW91dF9zZWNvbmRzCiAgICAgICAgd2hpbGUgc2VsZi53b3JrZXIuaXNfYWxpdmUoKSBhbmQgbm90IHNlbGYuY2FuY2VsbGVkLmlzX3NldCgpIGFuZCB0aW1lLm1vbm90b25pYygpIDwgZGVhZGxpbmU6CiAgICAgICAgICAgIHNlbGYud29ya2VyLmpvaW4oUE9MTF9TRUNPTkRTKQogICAgICAgIHRpbWVkX291dCA9IHNlbGYud29ya2VyLmlzX2FsaXZlKCkgYW5kIG5vdCBzZWxmLmNhbmNlbGxlZC5pc19zZXQoKQogICAgICAgIGlmIHRpbWVkX291dDoKICAgICAgICAgICAgc2VsZi5faW50ZXJydXB0KFRpbWVvdXRFcnJvcikKICAgICAgICAgICAgc2VsZi53b3JrZXIuam9pbihHUkFDRV9TRUNPTkRTKQogICAgICAgIHJldHVybiBbc2VsZi5vdXRwdXQuZ2V0dmFsdWUoKSwgc2VsZi5mYWlsZWQsIHRpbWVkX291dF0KCiAgICBkZWYgY2FuY2VsKHNlbGYpOgogICAgICAgIHNlbGYuY2FuY2VsbGVkLnNldCgpCiAgICAgICAgc2VsZi5faW50ZXJydXB0KEtleWJvYXJkSW50ZXJydXB0KQoKICAgIGRlZiBfaW50ZXJydXB0KHNlbGYsIGVycm9yKToKICAgICAgICBpZiBzZWxmLndvcmtlci5pc19hbGl2ZSgpOgogICAgICAgICAgICBjdHlwZXMucHl0aG9uYXBpLlB5VGhyZWFkU3RhdGVfU2V0QXN5bmNFeGMoY3R5cGVzLmNfdWxvbmcoc2VsZi53b3JrZXIuaWRlbnQpLCBjdHlwZXMucHlfb2JqZWN0KGVycm9yKSkKCiAgICBkZWYgX2V4ZWN1dGUoc2VsZik6CiAgICAgICAgY2FwdHVyZXMgPSBfY2FwdHVyZXMoKQogICAgICAgIGZvciBjYXB0dXJlIGluIGNhcHR1cmVzOgogICAgICAgICAgICBjYXB0dXJlLmF0dGFjaChzZWxmLm91dHB1dCkKICAgICAgICBwaG9uZS5hdHRhY2goc2VsZi5icmlkZ2UpCiAgICAgICAgdHJ5OgogICAgICAgICAgICBvcy5jaGRpcihzZWxmLndvcmtkaXIpCiAgICAgICAgICAgIGV4ZWMoY29tcGlsZShzZWxmLmNvZGUsICI8YWdlbnQ+IiwgImV4ZWMiKSwgeyJfX25hbWVfXyI6ICJfX21haW5fXyJ9KQogICAgICAgIGV4Y2VwdCBTeXN0ZW1FeGl0IGFzIGV4aXRfcmVxdWVzdDoKICAgICAgICAgICAgaWYgZXhpdF9yZXF1ZXN0LmNvZGUgbm90IGluIChOb25lLCAwKToKICAgICAgICAgICAgICAgIHNlbGYuZmFpbGVkID0gVHJ1ZQogICAgICAgICAgICAgICAgc2VsZi5vdXRwdXQud3JpdGUoZiJcbkV4aXRlZCB3aXRoIGNvZGUge2V4aXRfcmVxdWVzdC5jb2RlfSIpCiAgICAgICAgZXhjZXB0IEJhc2VFeGNlcHRpb246CiAgICAgICAgICAgIHNlbGYuZmFpbGVkID0gVHJ1ZQogICAgICAgICAgICBzZWxmLm91dHB1dC53cml0ZSh0cmFjZWJhY2suZm9ybWF0X2V4YygpKQogICAgICAgIGZpbmFsbHk6CiAgICAgICAgICAgIHBob25lLmRldGFjaCgpCiAgICAgICAgICAgIGZvciBjYXB0dXJlIGluIGNhcHR1cmVzOgogICAgICAgICAgICAgICAgY2FwdHVyZS5kZXRhY2goc2VsZi5vdXRwdXQpCgoKZGVmIHN0YXJ0KGNvZGUsIHdvcmtkaXIsIGJyaWRnZT1Ob25lKToKICAgIHNjcmlwdCA9IFNjcmlwdChjb2RlLCB3b3JrZGlyLCBicmlkZ2UpCiAgICBzY3JpcHQuc3RhcnQoKQogICAgcmV0dXJuIHNjcmlwdAo=
+import ctypes
+import io
+import os
+import sys
+import threading
+import time
+import traceback
+
+import phone
+
+POLL_SECONDS = 0.05
+GRACE_SECONDS = 2
+
+_install_lock = threading.Lock()
+
+
+class _Capture(io.TextIOBase):
+    def __init__(self, fallback):
+        self._fallback = fallback
+        self._by_thread = {}
+        self._latest = None
+
+    def attach(self, buffer):
+        self._by_thread[threading.get_ident()] = buffer
+        self._latest = buffer
+
+    def detach(self, buffer):
+        self._by_thread.pop(threading.get_ident(), None)
+        if self._latest is buffer:
+            self._latest = None
+
+    def writable(self):
+        return True
+
+    def write(self, text):
+        target = self._by_thread.get(threading.get_ident()) or self._latest or self._fallback
+        return target.write(text)
+
+    def flush(self):
+        pass
+
+
+def _captures():
+    with _install_lock:
+        if not isinstance(sys.stdout, _Capture):
+            sys.stdout = _Capture(sys.stdout)
+        if not isinstance(sys.stderr, _Capture):
+            sys.stderr = _Capture(sys.stderr)
+        return sys.stdout, sys.stderr
+
+
+class Script:
+    def __init__(self, code, workdir, bridge=None):
+        self.code = code
+        self.workdir = workdir
+        self.bridge = bridge
+        self.output = io.StringIO()
+        self.failed = False
+        self.cancelled = threading.Event()
+        self.worker = threading.Thread(target=self._execute, daemon=True)
+
+    def start(self):
+        self.worker.start()
+
+    def wait(self, timeout_seconds):
+        deadline = time.monotonic() + timeout_seconds
+        while self.worker.is_alive() and not self.cancelled.is_set() and time.monotonic() < deadline:
+            self.worker.join(POLL_SECONDS)
+        timed_out = self.worker.is_alive() and not self.cancelled.is_set()
+        if timed_out:
+            self._interrupt(TimeoutError)
+            self.worker.join(GRACE_SECONDS)
+        return [self.output.getvalue(), self.failed, timed_out]
+
+    def cancel(self):
+        self.cancelled.set()
+        self._interrupt(KeyboardInterrupt)
+
+    def _interrupt(self, error):
+        if self.worker.is_alive():
+            ctypes.pythonapi.PyThreadState_SetAsyncExc(ctypes.c_ulong(self.worker.ident), ctypes.py_object(error))
+
+    def _execute(self):
+        captures = _captures()
+        for capture in captures:
+            capture.attach(self.output)
+        phone.attach(self.bridge)
+        try:
+            os.chdir(self.workdir)
+            exec(compile(self.code, "<agent>", "exec"), {"__name__": "__main__"})
+        except SystemExit as exit_request:
+            if exit_request.code not in (None, 0):
+                self.failed = True
+                self.output.write(f"\nExited with code {exit_request.code}")
+        except BaseException:
+            self.failed = True
+            self.output.write(traceback.format_exc())
+        finally:
+            phone.detach()
+            for capture in captures:
+                capture.detach(self.output)
+
+
+def start(code, workdir, bridge=None):
+    script = Script(code, workdir, bridge)
+    script.start()
+    return script

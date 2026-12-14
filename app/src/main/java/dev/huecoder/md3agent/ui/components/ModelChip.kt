@@ -1,1 +1,64 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodEluCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aEluCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuQ2lyY2xlU2hhcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN1cmZhY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0T3ZlcmZsb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5NYXRlcmlhbFN5bWJvbHMKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5BcnJvd19kcm9wX2Rvd24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5SCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLm1vZGVscy5Nb2RlbEZhbWlseQoKQENvbXBvc2FibGUKZnVuIE1vZGVsQ2hpcCgKICAgIGZhbWlseTogTW9kZWxGYW1pbHk/LAogICAgbGFiZWw6IFN0cmluZz8sCiAgICBvbkNsaWNrOiAoKSAtPiBVbml0LAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsCikgewogICAgdmFsIHRpbnQgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQKICAgIFN1cmZhY2Uob25DbGljayA9IG9uQ2xpY2ssIHNoYXBlID0gQ2lyY2xlU2hhcGUsIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlQ29udGFpbmVySGlnaCwgbW9kaWZpZXIgPSBtb2RpZmllcikgewogICAgICAgIFJvdygKICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwKICAgICAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoR0FQKSwKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5oZWlnaHRJbihtaW4gPSBNb2RlbENoaXBIZWlnaHQpLnBhZGRpbmcoc3RhcnQgPSBTVEFSVF9QQURESU5HLCBlbmQgPSBFTkRfUEFERElORyksCiAgICAgICAgKSB7CiAgICAgICAgICAgIFZlbmRvckdseXBoKGZhbWlseSwgc2l6ZSA9IEdMWVBILCB0aW50ID0gdGludCkKICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgIGxhYmVsID86IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmNoYXRfY2hhbmdlX21vZGVsKSwKICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsTGFyZ2UsCiAgICAgICAgICAgICAgICBjb2xvciA9IHRpbnQsCiAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDEsCiAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcywKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmLCBmaWxsID0gZmFsc2UpLndpZHRoSW4obWF4ID0gTUFYX1RFWFRfV0lEVEgpLAogICAgICAgICAgICApCiAgICAgICAgICAgIEljb24oCiAgICAgICAgICAgICAgICBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5BcnJvd19kcm9wX2Rvd24sCiAgICAgICAgICAgICAgICBjb250ZW50RGVzY3JpcHRpb24gPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5jaGF0X2NoYW5nZV9tb2RlbCksCiAgICAgICAgICAgICAgICB0aW50ID0gdGludCwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZShBUlJPVyksCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9Cn0KCnZhbCBNb2RlbENoaXBIZWlnaHQgPSAzNi5kcApwcml2YXRlIHZhbCBHTFlQSCA9IDE2LmRwCnByaXZhdGUgdmFsIEFSUk9XID0gMjAuZHAKcHJpdmF0ZSB2YWwgR0FQID0gNi5kcApwcml2YXRlIHZhbCBTVEFSVF9QQURESU5HID0gMTIuZHAKcHJpdmF0ZSB2YWwgRU5EX1BBRERJTkcgPSA2LmRwCnByaXZhdGUgdmFsIE1BWF9URVhUX1dJRFRIID0gMTUwLmRwCg==
+package dev.huecoder.md3agent.ui.components
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Arrow_drop_down
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.llm.models.ModelFamily
+
+@Composable
+fun ModelChip(
+    family: ModelFamily?,
+    label: String?,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val tint = MaterialTheme.colorScheme.onSurfaceVariant
+    Surface(onClick = onClick, shape = CircleShape, color = MaterialTheme.colorScheme.surfaceContainerHigh, modifier = modifier) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(GAP),
+            modifier = Modifier.heightIn(min = ModelChipHeight).padding(start = START_PADDING, end = END_PADDING),
+        ) {
+            VendorGlyph(family, size = GLYPH, tint = tint)
+            Text(
+                label ?: stringResource(R.string.chat_change_model),
+                style = MaterialTheme.typography.labelLarge,
+                color = tint,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.weight(1f, fill = false).widthIn(max = MAX_TEXT_WIDTH),
+            )
+            Icon(
+                MaterialSymbols.Rounded.Arrow_drop_down,
+                contentDescription = stringResource(R.string.chat_change_model),
+                tint = tint,
+                modifier = Modifier.size(ARROW),
+            )
+        }
+    }
+}
+
+val ModelChipHeight = 36.dp
+private val GLYPH = 16.dp
+private val ARROW = 20.dp
+private val GAP = 6.dp
+private val START_PADDING = 12.dp
+private val END_PADDING = 6.dp
+private val MAX_TEXT_WIDTH = 150.dp

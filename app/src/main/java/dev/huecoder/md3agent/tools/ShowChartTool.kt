@@ -1,1 +1,89 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Ub29sU2V0dGluZ3MKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0uVG9vbFNwZWMKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25BcnJheQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbk9iamVjdAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvblByaW1pdGl2ZQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uYWRkCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5kb3VibGVPck51bGwKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLnB1dAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24ucHV0SnNvbkFycmF5CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5wdXRKc29uT2JqZWN0CgplbnVtIGNsYXNzIENoYXJ0S2luZCh2YWwgd2lyZU5hbWU6IFN0cmluZykgeyBMSU5FKCJsaW5lIiksIEJBUigiYmFyIiksIFBJRSgicGllIikgfQoKZGF0YSBjbGFzcyBDaGFydFNlcmllcyh2YWwgbmFtZTogU3RyaW5nLCB2YWwgdmFsdWVzOiBMaXN0PERvdWJsZT4pCgpkYXRhIGNsYXNzIENoYXJ0U3BlYyh2YWwga2luZDogQ2hhcnRLaW5kLCB2YWwgdGl0bGU6IFN0cmluZz8sIHZhbCB1bml0OiBTdHJpbmc/LCB2YWwgbGFiZWxzOiBMaXN0PFN0cmluZz4sIHZhbCBzZXJpZXM6IExpc3Q8Q2hhcnRTZXJpZXM+KSB7CiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfUE9JTlRTID0gNjAKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfU0VSSUVTID0gNgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9MQUJFTF9DSEFSUyA9IDQwCgogICAgICAgIGZ1biBwYXJzZShhcmd1bWVudHM6IEpzb25PYmplY3QpOiBSZXN1bHQ8Q2hhcnRTcGVjPiA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIGtpbmQgPSBDaGFydEtpbmQuZW50cmllcy5maXJzdE9yTnVsbCB7IGl0LndpcmVOYW1lID09IGFyZ3VtZW50cy5vcHRpb25hbFN0cmluZygidHlwZSIpIH0KICAgICAgICAgICAgICAgID86IHRocm93IFRvb2xBcmd1bWVudEV4Y2VwdGlvbigiJ3R5cGUnIG11c3QgYmUgb25lIG9mICR7Q2hhcnRLaW5kLmVudHJpZXMuam9pblRvU3RyaW5nIHsgaXQud2lyZU5hbWUgfX0iKQogICAgICAgICAgICB2YWwgbGFiZWxzID0gYXJndW1lbnRzLm9wdGlvbmFsQXJyYXkoImxhYmVscyIpLm1hcE5vdE51bGwgeyAoaXQgYXM/IEpzb25QcmltaXRpdmUpPy5jb250ZW50Py50YWtlKE1BWF9MQUJFTF9DSEFSUykgfQogICAgICAgICAgICBpZiAobGFiZWxzLmlzRW1wdHkoKSkgdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJHaXZlIGF0IGxlYXN0IG9uZSBsYWJlbCBpbiAnbGFiZWxzJyIpCiAgICAgICAgICAgIGlmIChsYWJlbHMuc2l6ZSA+IE1BWF9QT0lOVFMpIHRocm93IFRvb2xBcmd1bWVudEV4Y2VwdGlvbigiQXQgbW9zdCAkTUFYX1BPSU5UUyBsYWJlbHMiKQogICAgICAgICAgICB2YWwgc2VyaWVzID0gYXJndW1lbnRzLm9wdGlvbmFsQXJyYXkoInNlcmllcyIpLm1hcE5vdE51bGwgeyAoaXQgYXM/IEpzb25PYmplY3QpPy5sZXQgeyByYXcgLT4gcGFyc2VTZXJpZXMocmF3LCBsYWJlbHMuc2l6ZSkgfSB9CiAgICAgICAgICAgIGlmIChzZXJpZXMuaXNFbXB0eSgpKSB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oIkdpdmUgYXQgbGVhc3Qgb25lIHNlcmllcyB3aXRoICR7bGFiZWxzLnNpemV9IG51bWVyaWMgdmFsdWVzIikKICAgICAgICAgICAgaWYgKHNlcmllcy5zaXplID4gTUFYX1NFUklFUykgdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJBdCBtb3N0ICRNQVhfU0VSSUVTIHNlcmllcyIpCiAgICAgICAgICAgIGlmIChraW5kID09IENoYXJ0S2luZC5QSUUgJiYgKHNlcmllcy5zaXplICE9IDEgfHwgc2VyaWVzLnNpbmdsZSgpLnZhbHVlcy5hbnkgeyBpdCA8IDAgfSkpIHsKICAgICAgICAgICAgICAgIHRocm93IFRvb2xBcmd1bWVudEV4Y2VwdGlvbigiQSBwaWUgY2hhcnQgdGFrZXMgZXhhY3RseSBvbmUgc2VyaWVzIG9mIG5vbi1uZWdhdGl2ZSB2YWx1ZXMiKQogICAgICAgICAgICB9CiAgICAgICAgICAgIENoYXJ0U3BlYyhraW5kLCBhcmd1bWVudHMub3B0aW9uYWxTdHJpbmcoInRpdGxlIiksIGFyZ3VtZW50cy5vcHRpb25hbFN0cmluZygidW5pdCIpLCBsYWJlbHMsIHNlcmllcykKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIHBhcnNlU2VyaWVzKHJhdzogSnNvbk9iamVjdCwgc2l6ZTogSW50KTogQ2hhcnRTZXJpZXMgewogICAgICAgICAgICB2YWwgbmFtZSA9IHJhdy5vcHRpb25hbFN0cmluZygibmFtZSIpLm9yRW1wdHkoKQogICAgICAgICAgICB2YWwgdmFsdWVzID0gKHJhd1sidmFsdWVzIl0gYXM/IEpzb25BcnJheSkub3JFbXB0eSgpLm1hcCB7CiAgICAgICAgICAgICAgICAoaXQgYXM/IEpzb25QcmltaXRpdmUpPy5kb3VibGVPck51bGw/LnRha2VJZihEb3VibGU6OmlzRmluaXRlKSA/OiB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oIlNlcmllcyAnJG5hbWUnIGhhcyBhIHZhbHVlIHRoYXQgaXMgbm90IGEgbnVtYmVyIikKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAodmFsdWVzLnNpemUgIT0gc2l6ZSkgdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJTZXJpZXMgJyRuYW1lJyBoYXMgJHt2YWx1ZXMuc2l6ZX0gdmFsdWVzIGJ1dCB0aGVyZSBhcmUgJHNpemUgbGFiZWxzIikKICAgICAgICAgICAgcmV0dXJuIENoYXJ0U2VyaWVzKG5hbWUsIHZhbHVlcykKICAgICAgICB9CiAgICB9Cn0KCmNsYXNzIFNob3dDaGFydFRvb2wgOiBUb29sIHsKICAgIG92ZXJyaWRlIHZhbCBzcGVjID0gVG9vbFNwZWMoCiAgICAgICAgbmFtZSA9IE5BTUUsCiAgICAgICAgZGVzY3JpcHRpb24gPSAiRHJhd3MgYSBjaGFydCBmb3IgdGhlIHVzZXIgcmlnaHQgaW4gdGhlIGNoYXQuIFVzZSBpdCB3aGVuIG51bWJlcnMgYXJlIGVhc2llciB0byByZWFkIGFzIGEgcGljdHVyZTogIiArCiAgICAgICAgICAgICJ0cmVuZHMgb3ZlciB0aW1lIGFzIGEgbGluZSwgY29tcGFyaXNvbnMgYXMgYmFycywgc2hhcmVzIG9mIGEgd2hvbGUgYXMgYSBwaWUuIE1lbnRpb24gdGhlIGtleSB0YWtlYXdheSBpbiB5b3VyIHRleHQgdG9vLiIsCiAgICAgICAgcGFyYW1ldGVycyA9IG9iamVjdFNjaGVtYShyZXF1aXJlZCA9IGxpc3RPZigidHlwZSIsICJsYWJlbHMiLCAic2VyaWVzIikpIHsKICAgICAgICAgICAgcHV0SnNvbk9iamVjdCgidHlwZSIpIHsKICAgICAgICAgICAgICAgIHB1dCgidHlwZSIsICJzdHJpbmciKQogICAgICAgICAgICAgICAgcHV0SnNvbkFycmF5KCJlbnVtIikgeyBDaGFydEtpbmQuZW50cmllcy5mb3JFYWNoIHsgYWRkKGl0LndpcmVOYW1lKSB9IH0KICAgICAgICAgICAgfQogICAgICAgICAgICBzdHJpbmdQcm9wZXJ0eSgidGl0bGUiLCAiU2hvcnQgY2hhcnQgdGl0bGUiKQogICAgICAgICAgICBzdHJpbmdQcm9wZXJ0eSgidW5pdCIsICJVbml0IG9mIHRoZSB2YWx1ZXMsIGxpa2UgwrBDLCDigr0gb3IgJSIpCiAgICAgICAgICAgIHN0cmluZ0FycmF5UHJvcGVydHkoImxhYmVscyIsICJYIGF4aXMgbGFiZWxzLCBvciBzbGljZSBuYW1lcyBmb3IgYSBwaWUiKQogICAgICAgICAgICBwdXRKc29uT2JqZWN0KCJzZXJpZXMiKSB7CiAgICAgICAgICAgICAgICBwdXQoInR5cGUiLCAiYXJyYXkiKQogICAgICAgICAgICAgICAgcHV0KCJkZXNjcmlwdGlvbiIsICJEYXRhIHNlcmllcywgZWFjaCB3aXRoIG9uZSB2YWx1ZSBwZXIgbGFiZWwuIEEgcGllIHRha2VzIGV4YWN0bHkgb25lIHNlcmllcyIpCiAgICAgICAgICAgICAgICBwdXRKc29uT2JqZWN0KCJpdGVtcyIpIHsKICAgICAgICAgICAgICAgICAgICBwdXQoInR5cGUiLCAib2JqZWN0IikKICAgICAgICAgICAgICAgICAgICBwdXRKc29uT2JqZWN0KCJwcm9wZXJ0aWVzIikgewogICAgICAgICAgICAgICAgICAgICAgICBzdHJpbmdQcm9wZXJ0eSgibmFtZSIsICJTZXJpZXMgbmFtZSBmb3IgdGhlIGxlZ2VuZCIpCiAgICAgICAgICAgICAgICAgICAgICAgIHB1dEpzb25PYmplY3QoInZhbHVlcyIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgidHlwZSIsICJhcnJheSIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwdXRKc29uT2JqZWN0KCJpdGVtcyIpIHsgcHV0KCJ0eXBlIiwgIm51bWJlciIpIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBwdXRKc29uQXJyYXkoInJlcXVpcmVkIikgeyBhZGQoInZhbHVlcyIpIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0sCiAgICApCgogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gZXhlY3V0ZShhcmd1bWVudHM6IEpzb25PYmplY3QsIHNldHRpbmdzOiBUb29sU2V0dGluZ3MpOiBUb29sT3V0Y29tZSB7CiAgICAgICAgQ2hhcnRTcGVjLnBhcnNlKGFyZ3VtZW50cykuZ2V0T3JUaHJvdygpCiAgICAgICAgcmV0dXJuIFRvb2xPdXRjb21lKCJUaGUgY2hhcnQgaXMgc2hvd24gdG8gdGhlIHVzZXIiKQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBOQU1FID0gInNob3dfY2hhcnQiCiAgICB9Cn0K
+package dev.huecoder.md3agent.tools
+
+import dev.huecoder.md3agent.data.settings.ToolSettings
+import dev.huecoder.md3agent.llm.ToolSpec
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.add
+import kotlinx.serialization.json.doubleOrNull
+import kotlinx.serialization.json.put
+import kotlinx.serialization.json.putJsonArray
+import kotlinx.serialization.json.putJsonObject
+
+enum class ChartKind(val wireName: String) { LINE("line"), BAR("bar"), PIE("pie") }
+
+data class ChartSeries(val name: String, val values: List<Double>)
+
+data class ChartSpec(val kind: ChartKind, val title: String?, val unit: String?, val labels: List<String>, val series: List<ChartSeries>) {
+    companion object {
+        private const val MAX_POINTS = 60
+        private const val MAX_SERIES = 6
+        private const val MAX_LABEL_CHARS = 40
+
+        fun parse(arguments: JsonObject): Result<ChartSpec> = runCatching {
+            val kind = ChartKind.entries.firstOrNull { it.wireName == arguments.optionalString("type") }
+                ?: throw ToolArgumentException("'type' must be one of ${ChartKind.entries.joinToString { it.wireName }}")
+            val labels = arguments.optionalArray("labels").mapNotNull { (it as? JsonPrimitive)?.content?.take(MAX_LABEL_CHARS) }
+            if (labels.isEmpty()) throw ToolArgumentException("Give at least one label in 'labels'")
+            if (labels.size > MAX_POINTS) throw ToolArgumentException("At most $MAX_POINTS labels")
+            val series = arguments.optionalArray("series").mapNotNull { (it as? JsonObject)?.let { raw -> parseSeries(raw, labels.size) } }
+            if (series.isEmpty()) throw ToolArgumentException("Give at least one series with ${labels.size} numeric values")
+            if (series.size > MAX_SERIES) throw ToolArgumentException("At most $MAX_SERIES series")
+            if (kind == ChartKind.PIE && (series.size != 1 || series.single().values.any { it < 0 })) {
+                throw ToolArgumentException("A pie chart takes exactly one series of non-negative values")
+            }
+            ChartSpec(kind, arguments.optionalString("title"), arguments.optionalString("unit"), labels, series)
+        }
+
+        private fun parseSeries(raw: JsonObject, size: Int): ChartSeries {
+            val name = raw.optionalString("name").orEmpty()
+            val values = (raw["values"] as? JsonArray).orEmpty().map {
+                (it as? JsonPrimitive)?.doubleOrNull?.takeIf(Double::isFinite) ?: throw ToolArgumentException("Series '$name' has a value that is not a number")
+            }
+            if (values.size != size) throw ToolArgumentException("Series '$name' has ${values.size} values but there are $size labels")
+            return ChartSeries(name, values)
+        }
+    }
+}
+
+class ShowChartTool : Tool {
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Draws a chart for the user right in the chat. Use it when numbers are easier to read as a picture: " +
+            "trends over time as a line, comparisons as bars, shares of a whole as a pie. Mention the key takeaway in your text too.",
+        parameters = objectSchema(required = listOf("type", "labels", "series")) {
+            putJsonObject("type") {
+                put("type", "string")
+                putJsonArray("enum") { ChartKind.entries.forEach { add(it.wireName) } }
+            }
+            stringProperty("title", "Short chart title")
+            stringProperty("unit", "Unit of the values, like °C, ₽ or %")
+            stringArrayProperty("labels", "X axis labels, or slice names for a pie")
+            putJsonObject("series") {
+                put("type", "array")
+                put("description", "Data series, each with one value per label. A pie takes exactly one series")
+                putJsonObject("items") {
+                    put("type", "object")
+                    putJsonObject("properties") {
+                        stringProperty("name", "Series name for the legend")
+                        putJsonObject("values") {
+                            put("type", "array")
+                            putJsonObject("items") { put("type", "number") }
+                        }
+                    }
+                    putJsonArray("required") { add("values") }
+                }
+            }
+        },
+    )
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings): ToolOutcome {
+        ChartSpec.parse(arguments).getOrThrow()
+        return ToolOutcome("The chart is shown to the user")
+    }
+
+    companion object {
+        const val NAME = "show_chart"
+    }
+}

@@ -1,1 +1,103 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnNoZWxsCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbXBvbmVudE5hbWUKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuU2VydmljZUNvbm5lY3Rpb24KaW1wb3J0IGFuZHJvaWQuY29udGVudC5wbS5QYWNrYWdlTWFuYWdlcgppbXBvcnQgYW5kcm9pZC5vcy5JQmluZGVyCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5ydW5JbnRlcnJ1cHRpYmxlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuc3VzcGVuZENhbmNlbGxhYmxlQ29yb3V0aW5lCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuc3luYy5NdXRleAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN5bmMud2l0aExvY2sKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhUaW1lb3V0CmltcG9ydCByaWtrYS5zaGl6dWt1LlNoaXp1a3UKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQga290bGluLmNvcm91dGluZXMucmVzdW1lCmltcG9ydCBrb3RsaW4uc3lzdGVtLmV4aXRQcm9jZXNzCgpjbGFzcyBTaGl6dWt1U2hlbGwoY29udGV4dDogQ29udGV4dCkgOiBTaGVsbCB7CiAgICBwcml2YXRlIHZhbCBzZXJ2aWNlQXJncyA9IFNoaXp1a3UuVXNlclNlcnZpY2VBcmdzKENvbXBvbmVudE5hbWUoY29udGV4dC5wYWNrYWdlTmFtZSwgU2hlbGxVc2VyU2VydmljZTo6Y2xhc3MuamF2YS5uYW1lKSkKICAgICAgICAuZGFlbW9uKGZhbHNlKQogICAgICAgIC5wcm9jZXNzTmFtZVN1ZmZpeChQUk9DRVNTX1NVRkZJWCkKICAgICAgICAudmVyc2lvbihTRVJWSUNFX1ZFUlNJT04pCiAgICBwcml2YXRlIHZhbCBjb25uZWN0TG9jayA9IE11dGV4KCkKICAgIEBWb2xhdGlsZSBwcml2YXRlIHZhciBzZXJ2aWNlOiBJU2hlbGxTZXJ2aWNlPyA9IG51bGwKCiAgICBmdW4gc3RhdHVzKCk6IEFjY2Vzc1N0YXR1cyA9IHdoZW4gewogICAgICAgICFTaGl6dWt1LnBpbmdCaW5kZXIoKSAtPiBBY2Nlc3NTdGF0dXMuTk9UX1JVTk5JTkcKICAgICAgICBTaGl6dWt1LmlzUHJlVjExKCkgLT4gQWNjZXNzU3RhdHVzLlVOQVZBSUxBQkxFCiAgICAgICAgU2hpenVrdS5jaGVja1NlbGZQZXJtaXNzaW9uKCkgIT0gUGFja2FnZU1hbmFnZXIuUEVSTUlTU0lPTl9HUkFOVEVEIC0+IEFjY2Vzc1N0YXR1cy5ORUVEU19QRVJNSVNTSU9OCiAgICAgICAgZWxzZSAtPiBBY2Nlc3NTdGF0dXMuUkVBRFkKICAgIH0KCiAgICBzdXNwZW5kIGZ1biByZXF1ZXN0UGVybWlzc2lvbigpOiBCb29sZWFuIHsKICAgICAgICBpZiAoc3RhdHVzKCkgIT0gQWNjZXNzU3RhdHVzLk5FRURTX1BFUk1JU1NJT04pIHJldHVybiBzdGF0dXMoKSA9PSBBY2Nlc3NTdGF0dXMuUkVBRFkKICAgICAgICByZXR1cm4gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuTWFpbikgewogICAgICAgICAgICBzdXNwZW5kQ2FuY2VsbGFibGVDb3JvdXRpbmUgeyBjb250aW51YXRpb24gLT4KICAgICAgICAgICAgICAgIHZhbCBsaXN0ZW5lciA9IG9iamVjdCA6IFNoaXp1a3UuT25SZXF1ZXN0UGVybWlzc2lvblJlc3VsdExpc3RlbmVyIHsKICAgICAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25SZXF1ZXN0UGVybWlzc2lvblJlc3VsdChyZXF1ZXN0Q29kZTogSW50LCBncmFudFJlc3VsdDogSW50KSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChyZXF1ZXN0Q29kZSAhPSBQRVJNSVNTSU9OX1JFUVVFU1QpIHJldHVybgogICAgICAgICAgICAgICAgICAgICAgICBTaGl6dWt1LnJlbW92ZVJlcXVlc3RQZXJtaXNzaW9uUmVzdWx0TGlzdGVuZXIodGhpcykKICAgICAgICAgICAgICAgICAgICAgICAgY29udGludWF0aW9uLnJlc3VtZShncmFudFJlc3VsdCA9PSBQYWNrYWdlTWFuYWdlci5QRVJNSVNTSU9OX0dSQU5URUQpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgU2hpenVrdS5hZGRSZXF1ZXN0UGVybWlzc2lvblJlc3VsdExpc3RlbmVyKGxpc3RlbmVyKQogICAgICAgICAgICAgICAgY29udGludWF0aW9uLmludm9rZU9uQ2FuY2VsbGF0aW9uIHsgU2hpenVrdS5yZW1vdmVSZXF1ZXN0UGVybWlzc2lvblJlc3VsdExpc3RlbmVyKGxpc3RlbmVyKSB9CiAgICAgICAgICAgICAgICBTaGl6dWt1LnJlcXVlc3RQZXJtaXNzaW9uKFBFUk1JU1NJT05fUkVRVUVTVCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biBydW4oY29tbWFuZDogU3RyaW5nLCB0aW1lb3V0TXM6IExvbmcpOiBTaGVsbFJlc3VsdCB7CiAgICAgICAgd2hlbiAoc3RhdHVzKCkpIHsKICAgICAgICAgICAgQWNjZXNzU3RhdHVzLk5PVF9SVU5OSU5HIC0+IGVycm9yKCJTaGl6dWt1IGlzIG5vdCBydW5uaW5nLiBTdGFydCBpdCBpbiB0aGUgU2hpenVrdSBhcHAiKQogICAgICAgICAgICBBY2Nlc3NTdGF0dXMuTkVFRFNfUEVSTUlTU0lPTiAtPiBlcnJvcigiU2hpenVrdSBwZXJtaXNzaW9uIGlzIG5vdCBncmFudGVkIHRvIHRoZSBhc3Npc3RhbnQiKQogICAgICAgICAgICBBY2Nlc3NTdGF0dXMuVU5BVkFJTEFCTEUgLT4gZXJyb3IoIlRoaXMgU2hpenVrdSB2ZXJzaW9uIGlzIHRvbyBvbGQiKQogICAgICAgICAgICBlbHNlIC0+IFVuaXQKICAgICAgICB9CiAgICAgICAgdmFsIHJlbW90ZSA9IGNvbm5lY3QoKQogICAgICAgIHJldHVybiBydW5JbnRlcnJ1cHRpYmxlKERpc3BhdGNoZXJzLklPKSB7IFNoZWxsUmVzdWx0LmZyb21CdW5kbGUocmVtb3RlLnJ1bihjb21tYW5kLCB0aW1lb3V0TXMpKSB9CiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBjb25uZWN0KCk6IElTaGVsbFNlcnZpY2UgPSBjb25uZWN0TG9jay53aXRoTG9jayB7CiAgICAgICAgc2VydmljZT8udGFrZUlmIHsgaXQuYXNCaW5kZXIoKS5waW5nQmluZGVyKCkgfT8ubGV0IHsgcmV0dXJuIGl0IH0KICAgICAgICB3aXRoVGltZW91dChCSU5EX1RJTUVPVVRfTVMpIHsgYmluZCgpIH0uYWxzbyB7IHNlcnZpY2UgPSBpdCB9CiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBiaW5kKCk6IElTaGVsbFNlcnZpY2UgPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5NYWluKSB7CiAgICAgICAgc3VzcGVuZENhbmNlbGxhYmxlQ29yb3V0aW5lIHsgY29udGludWF0aW9uIC0+CiAgICAgICAgICAgIHZhbCBjb25uZWN0aW9uID0gb2JqZWN0IDogU2VydmljZUNvbm5lY3Rpb24gewogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uU2VydmljZUNvbm5lY3RlZChuYW1lOiBDb21wb25lbnROYW1lLCBiaW5kZXI6IElCaW5kZXIpIHsKICAgICAgICAgICAgICAgICAgICBpZiAoY29udGludWF0aW9uLmlzQWN0aXZlKSBjb250aW51YXRpb24ucmVzdW1lKElTaGVsbFNlcnZpY2UuU3R1Yi5hc0ludGVyZmFjZShiaW5kZXIpKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblNlcnZpY2VEaXNjb25uZWN0ZWQobmFtZTogQ29tcG9uZW50TmFtZSkgewogICAgICAgICAgICAgICAgICAgIHNlcnZpY2UgPSBudWxsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgU2hpenVrdS5iaW5kVXNlclNlcnZpY2Uoc2VydmljZUFyZ3MsIGNvbm5lY3Rpb24pCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIFBST0NFU1NfU1VGRklYID0gInNoZWxsIgogICAgICAgIGNvbnN0IHZhbCBTRVJWSUNFX1ZFUlNJT04gPSAxCiAgICAgICAgY29uc3QgdmFsIFBFUk1JU1NJT05fUkVRVUVTVCA9IDQyMDEKICAgICAgICBjb25zdCB2YWwgQklORF9USU1FT1VUX01TID0gMTVfMDAwTAogICAgfQp9CgpjbGFzcyBTaGVsbFVzZXJTZXJ2aWNlIDogSVNoZWxsU2VydmljZS5TdHViKCkgewogICAgb3ZlcnJpZGUgZnVuIGRlc3Ryb3koKSB7CiAgICAgICAgZXhpdFByb2Nlc3MoMCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gcnVuKGNvbW1hbmQ6IFN0cmluZywgdGltZW91dE1zOiBMb25nKSA9CiAgICAgICAgUHJvY2Vzc1J1bm5lci5ydW4obGlzdE9mKFNZU1RFTV9TSCwgIi1jIiwgY29tbWFuZCksIHRpbWVvdXRNcywgd29ya2RpciA9IFNIRUxMX0hPTUUpLnRvQnVuZGxlKCkKCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHZhbCBTSEVMTF9IT01FID0gRmlsZSgiL2RhdGEvbG9jYWwvdG1wIikKICAgIH0KfQo=
+package dev.huecoder.md3agent.system.shell
+
+import android.content.ComponentName
+import android.content.Context
+import android.content.ServiceConnection
+import android.content.pm.PackageManager
+import android.os.IBinder
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.runInterruptible
+import kotlinx.coroutines.suspendCancellableCoroutine
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeout
+import rikka.shizuku.Shizuku
+import java.io.File
+import kotlin.coroutines.resume
+import kotlin.system.exitProcess
+
+class ShizukuShell(context: Context) : Shell {
+    private val serviceArgs = Shizuku.UserServiceArgs(ComponentName(context.packageName, ShellUserService::class.java.name))
+        .daemon(false)
+        .processNameSuffix(PROCESS_SUFFIX)
+        .version(SERVICE_VERSION)
+    private val connectLock = Mutex()
+    @Volatile private var service: IShellService? = null
+
+    fun status(): AccessStatus = when {
+        !Shizuku.pingBinder() -> AccessStatus.NOT_RUNNING
+        Shizuku.isPreV11() -> AccessStatus.UNAVAILABLE
+        Shizuku.checkSelfPermission() != PackageManager.PERMISSION_GRANTED -> AccessStatus.NEEDS_PERMISSION
+        else -> AccessStatus.READY
+    }
+
+    suspend fun requestPermission(): Boolean {
+        if (status() != AccessStatus.NEEDS_PERMISSION) return status() == AccessStatus.READY
+        return withContext(Dispatchers.Main) {
+            suspendCancellableCoroutine { continuation ->
+                val listener = object : Shizuku.OnRequestPermissionResultListener {
+                    override fun onRequestPermissionResult(requestCode: Int, grantResult: Int) {
+                        if (requestCode != PERMISSION_REQUEST) return
+                        Shizuku.removeRequestPermissionResultListener(this)
+                        continuation.resume(grantResult == PackageManager.PERMISSION_GRANTED)
+                    }
+                }
+                Shizuku.addRequestPermissionResultListener(listener)
+                continuation.invokeOnCancellation { Shizuku.removeRequestPermissionResultListener(listener) }
+                Shizuku.requestPermission(PERMISSION_REQUEST)
+            }
+        }
+    }
+
+    override suspend fun run(command: String, timeoutMs: Long): ShellResult {
+        when (status()) {
+            AccessStatus.NOT_RUNNING -> error("Shizuku is not running. Start it in the Shizuku app")
+            AccessStatus.NEEDS_PERMISSION -> error("Shizuku permission is not granted to the assistant")
+            AccessStatus.UNAVAILABLE -> error("This Shizuku version is too old")
+            else -> Unit
+        }
+        val remote = connect()
+        return runInterruptible(Dispatchers.IO) { ShellResult.fromBundle(remote.run(command, timeoutMs)) }
+    }
+
+    private suspend fun connect(): IShellService = connectLock.withLock {
+        service?.takeIf { it.asBinder().pingBinder() }?.let { return it }
+        withTimeout(BIND_TIMEOUT_MS) { bind() }.also { service = it }
+    }
+
+    private suspend fun bind(): IShellService = withContext(Dispatchers.Main) {
+        suspendCancellableCoroutine { continuation ->
+            val connection = object : ServiceConnection {
+                override fun onServiceConnected(name: ComponentName, binder: IBinder) {
+                    if (continuation.isActive) continuation.resume(IShellService.Stub.asInterface(binder))
+                }
+
+                override fun onServiceDisconnected(name: ComponentName) {
+                    service = null
+                }
+            }
+            Shizuku.bindUserService(serviceArgs, connection)
+        }
+    }
+
+    private companion object {
+        const val PROCESS_SUFFIX = "shell"
+        const val SERVICE_VERSION = 1
+        const val PERMISSION_REQUEST = 4201
+        const val BIND_TIMEOUT_MS = 15_000L
+    }
+}
+
+class ShellUserService : IShellService.Stub() {
+    override fun destroy() {
+        exitProcess(0)
+    }
+
+    override fun run(command: String, timeoutMs: Long) =
+        ProcessRunner.run(listOf(SYSTEM_SH, "-c", command), timeoutMs, workdir = SHELL_HOME).toBundle()
+
+    private companion object {
+        val SHELL_HOME = File("/data/local/tmp")
+    }
+}

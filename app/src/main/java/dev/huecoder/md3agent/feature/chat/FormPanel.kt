@@ -1,1 +1,100 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodEluCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ucmVtZW1iZXJTY3JvbGxTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnRleHQuS2V5Ym9hcmRPcHRpb25zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udmVydGljYWxTY3JvbGwKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk91dGxpbmVkVGV4dEZpZWxkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zYXZlYWJsZS5yZW1lbWJlclNhdmVhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuaW5wdXQuS2V5Ym9hcmRUeXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuaW5wdXQuUGFzc3dvcmRWaXN1YWxUcmFuc2Zvcm1hdGlvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmlucHV0LlZpc3VhbFRyYW5zZm9ybWF0aW9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMuTWF0ZXJpYWxTeW1ib2xzCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuRWRpdF9ub3RlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmNvbnZlcnNhdGlvbi5Gb3JtRmllbGQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5jb252ZXJzYXRpb24uRm9ybUZpZWxkS2luZAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmNvbnZlcnNhdGlvbi5Gb3JtUmVxdWVzdAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmNvbnZlcnNhdGlvbi5Qcm9tcHRBbnN3ZXIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLkRyb3Bkb3duT3B0aW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5MYWJlbGVkU3dpdGNoCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5PcHRpb25Ecm9wZG93bgoKQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIEZvcm1QYW5lbChwcm9tcHRJZDogU3RyaW5nLCBmb3JtOiBGb3JtUmVxdWVzdCwgb25BbnN3ZXI6IChQcm9tcHRBbnN3ZXIpIC0+IFVuaXQsIG1vZGlmaWVyOiBNb2RpZmllcikgewogICAgdmFyIHZhbHVlcyBieSByZW1lbWJlclNhdmVhYmxlKHByb21wdElkKSB7IG11dGFibGVTdGF0ZU9mKGZvcm0uZmllbGRzLmFzc29jaWF0ZSB7IGl0LmtleSB0byBpdC5kZWZhdWx0Lm9yRW1wdHkoKSB9KSB9CiAgICB2YWwgaXNDb21wbGV0ZSA9IGZvcm0uZmllbGRzLmFsbCB7IGZpZWxkIC0+IGlzVmFsaWQoZmllbGQsIHZhbHVlc1tmaWVsZC5rZXldLm9yRW1wdHkoKSkgfQoKICAgIFByb21wdENhcmQoTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuRWRpdF9ub3RlLCBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5mb3JtX2hlYWRlciwgZm9ybS5zb3VyY2UpLCBmb3JtLm1lc3NhZ2UsIG1vZGlmaWVyKSB7CiAgICAgICAgQ29sdW1uKAogICAgICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCksCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0SW4obWF4ID0gRklFTERTX01BWF9IRUlHSFQpLnZlcnRpY2FsU2Nyb2xsKHJlbWVtYmVyU2Nyb2xsU3RhdGUoKSksCiAgICAgICAgKSB7CiAgICAgICAgICAgIGZvcm0uZmllbGRzLmZvckVhY2ggeyBmaWVsZCAtPgogICAgICAgICAgICAgICAgRmllbGRJbnB1dChmaWVsZCwgdmFsdWVzW2ZpZWxkLmtleV0ub3JFbXB0eSgpKSB7IHZhbHVlcyA9IHZhbHVlcyArIChmaWVsZC5rZXkgdG8gaXQpIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBQcm9tcHRBY3Rpb25zKAogICAgICAgICAgICBjYW5TZW5kID0gaXNDb21wbGV0ZSwKICAgICAgICAgICAgb25Ta2lwID0geyBvbkFuc3dlcihQcm9tcHRBbnN3ZXIuU2tpcHBlZCkgfSwKICAgICAgICAgICAgb25TZW5kID0geyBvbkFuc3dlcihQcm9tcHRBbnN3ZXIuU3VibWl0dGVkKHZhbHVlcy5maWx0ZXJWYWx1ZXMgeyBpdC5pc05vdEVtcHR5KCkgfSkpIH0sCiAgICAgICAgKQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBGaWVsZElucHV0KGZpZWxkOiBGb3JtRmllbGQsIHZhbHVlOiBTdHJpbmcsIG9uQ2hhbmdlOiAoU3RyaW5nKSAtPiBVbml0KSB7CiAgICB2YWwgbGFiZWwgPSBpZiAoZmllbGQucmVxdWlyZWQpIGZpZWxkLnRpdGxlICsgUkVRVUlSRURfTUFSSyBlbHNlIGZpZWxkLnRpdGxlCiAgICB3aGVuICh2YWwga2luZCA9IGZpZWxkLmtpbmQpIHsKICAgICAgICBGb3JtRmllbGRLaW5kLlRvZ2dsZSAtPiBMYWJlbGVkU3dpdGNoKAogICAgICAgICAgICB0aXRsZSA9IGxhYmVsLAogICAgICAgICAgICBzdW1tYXJ5ID0gZmllbGQuZGVzY3JpcHRpb24sCiAgICAgICAgICAgIGNoZWNrZWQgPSB2YWx1ZS50b0Jvb2xlYW5TdHJpY3RPck51bGwoKSA/OiBmYWxzZSwKICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0geyBvbkNoYW5nZShpdC50b1N0cmluZygpKSB9LAogICAgICAgICkKICAgICAgICBpcyBGb3JtRmllbGRLaW5kLkNob2ljZSAtPiBPcHRpb25Ecm9wZG93bigKICAgICAgICAgICAgbGFiZWwgPSBsYWJlbCwKICAgICAgICAgICAgb3B0aW9ucyA9IGtpbmQudmFsdWVzLnppcChraW5kLmxhYmVscykgeyBvcHRpb24sIHRpdGxlIC0+IERyb3Bkb3duT3B0aW9uKG9wdGlvbiwgdGl0bGUpIH0sCiAgICAgICAgICAgIHNlbGVjdGVkID0gdmFsdWUuaWZFbXB0eSB7IG51bGwgfSwKICAgICAgICAgICAgb25TZWxlY3QgPSBvbkNoYW5nZSwKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICApCiAgICAgICAgaXMgRm9ybUZpZWxkS2luZC5OdW1iZXIsIEZvcm1GaWVsZEtpbmQuVGV4dCAtPiBPdXRsaW5lZFRleHRGaWVsZCgKICAgICAgICAgICAgdmFsdWUgPSB2YWx1ZSwKICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IG9uQ2hhbmdlLAogICAgICAgICAgICBsYWJlbCA9IHsgVGV4dChsYWJlbCkgfSwKICAgICAgICAgICAgc3VwcG9ydGluZ1RleHQgPSBmaWVsZC5kZXNjcmlwdGlvbj8ubGV0IHsgeyBUZXh0KGl0KSB9IH0sCiAgICAgICAgICAgIGlzRXJyb3IgPSB2YWx1ZS5pc05vdEVtcHR5KCkgJiYgIWlzVmFsaWQoZmllbGQsIHZhbHVlKSwKICAgICAgICAgICAgc2luZ2xlTGluZSA9IHRydWUsCiAgICAgICAgICAgIHNoYXBlID0gTWF0ZXJpYWxUaGVtZS5zaGFwZXMubGFyZ2UsCiAgICAgICAgICAgIGtleWJvYXJkT3B0aW9ucyA9IEtleWJvYXJkT3B0aW9ucyhrZXlib2FyZFR5cGUgPSBpZiAoa2luZCBpcyBGb3JtRmllbGRLaW5kLk51bWJlcikgS2V5Ym9hcmRUeXBlLkRlY2ltYWwgZWxzZSBLZXlib2FyZFR5cGUuVGV4dCksCiAgICAgICAgICAgIHZpc3VhbFRyYW5zZm9ybWF0aW9uID0gaWYgKGZpZWxkLmxvb2tzU2VjcmV0KCkpIFBhc3N3b3JkVmlzdWFsVHJhbnNmb3JtYXRpb24oKSBlbHNlIFZpc3VhbFRyYW5zZm9ybWF0aW9uLk5vbmUsCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICAgICAgKQogICAgfQp9Cgpwcml2YXRlIGZ1biBpc1ZhbGlkKGZpZWxkOiBGb3JtRmllbGQsIHZhbHVlOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgIGlmICh2YWx1ZS5pc0VtcHR5KCkpIHJldHVybiAhZmllbGQucmVxdWlyZWQKICAgIHZhbCBraW5kID0gZmllbGQua2luZCBhcz8gRm9ybUZpZWxkS2luZC5OdW1iZXIgPzogcmV0dXJuIHRydWUKICAgIHZhbCBudW1iZXIgPSAoaWYgKGtpbmQuaW50ZWdlcikgdmFsdWUudG9Mb25nT3JOdWxsKCk/LnRvRG91YmxlKCkgZWxzZSB2YWx1ZS50b0RvdWJsZU9yTnVsbCgpKSA/OiByZXR1cm4gZmFsc2UKICAgIHJldHVybiAoa2luZC5taW5pbXVtID09IG51bGwgfHwgbnVtYmVyID49IGtpbmQubWluaW11bSkgJiYgKGtpbmQubWF4aW11bSA9PSBudWxsIHx8IG51bWJlciA8PSBraW5kLm1heGltdW0pCn0KCnByaXZhdGUgZnVuIEZvcm1GaWVsZC5sb29rc1NlY3JldCgpOiBCb29sZWFuID0gU0VDUkVUX0hJTlRTLmFueSB7IGtleS5jb250YWlucyhpdCwgaWdub3JlQ2FzZSA9IHRydWUpIHx8IHRpdGxlLmNvbnRhaW5zKGl0LCBpZ25vcmVDYXNlID0gdHJ1ZSkgfQoKcHJpdmF0ZSB2YWwgU0VDUkVUX0hJTlRTID0gbGlzdE9mKCJrZXkiLCAidG9rZW4iLCAic2VjcmV0IiwgInBhc3N3b3JkIikKcHJpdmF0ZSB2YWwgRklFTERTX01BWF9IRUlHSFQgPSAzNjAuZHAKcHJpdmF0ZSBjb25zdCB2YWwgUkVRVUlSRURfTUFSSyA9ICIgKiIK
+package dev.huecoder.md3agent.feature.chat
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.compose.ui.text.input.VisualTransformation
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Edit_note
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.conversation.FormField
+import dev.huecoder.md3agent.conversation.FormFieldKind
+import dev.huecoder.md3agent.conversation.FormRequest
+import dev.huecoder.md3agent.conversation.PromptAnswer
+import dev.huecoder.md3agent.ui.components.DropdownOption
+import dev.huecoder.md3agent.ui.components.LabeledSwitch
+import dev.huecoder.md3agent.ui.components.OptionDropdown
+
+@Composable
+internal fun FormPanel(promptId: String, form: FormRequest, onAnswer: (PromptAnswer) -> Unit, modifier: Modifier) {
+    var values by rememberSaveable(promptId) { mutableStateOf(form.fields.associate { it.key to it.default.orEmpty() }) }
+    val isComplete = form.fields.all { field -> isValid(field, values[field.key].orEmpty()) }
+
+    PromptCard(MaterialSymbols.Rounded.Edit_note, stringResource(R.string.form_header, form.source), form.message, modifier) {
+        Column(
+            verticalArrangement = Arrangement.spacedBy(8.dp),
+            modifier = Modifier.heightIn(max = FIELDS_MAX_HEIGHT).verticalScroll(rememberScrollState()),
+        ) {
+            form.fields.forEach { field ->
+                FieldInput(field, values[field.key].orEmpty()) { values = values + (field.key to it) }
+            }
+        }
+        PromptActions(
+            canSend = isComplete,
+            onSkip = { onAnswer(PromptAnswer.Skipped) },
+            onSend = { onAnswer(PromptAnswer.Submitted(values.filterValues { it.isNotEmpty() })) },
+        )
+    }
+}
+
+@Composable
+private fun FieldInput(field: FormField, value: String, onChange: (String) -> Unit) {
+    val label = if (field.required) field.title + REQUIRED_MARK else field.title
+    when (val kind = field.kind) {
+        FormFieldKind.Toggle -> LabeledSwitch(
+            title = label,
+            summary = field.description,
+            checked = value.toBooleanStrictOrNull() ?: false,
+            onCheckedChange = { onChange(it.toString()) },
+        )
+        is FormFieldKind.Choice -> OptionDropdown(
+            label = label,
+            options = kind.values.zip(kind.labels) { option, title -> DropdownOption(option, title) },
+            selected = value.ifEmpty { null },
+            onSelect = onChange,
+            modifier = Modifier.fillMaxWidth(),
+        )
+        is FormFieldKind.Number, FormFieldKind.Text -> OutlinedTextField(
+            value = value,
+            onValueChange = onChange,
+            label = { Text(label) },
+            supportingText = field.description?.let { { Text(it) } },
+            isError = value.isNotEmpty() && !isValid(field, value),
+            singleLine = true,
+            shape = MaterialTheme.shapes.large,
+            keyboardOptions = KeyboardOptions(keyboardType = if (kind is FormFieldKind.Number) KeyboardType.Decimal else KeyboardType.Text),
+            visualTransformation = if (field.looksSecret()) PasswordVisualTransformation() else VisualTransformation.None,
+            modifier = Modifier.fillMaxWidth(),
+        )
+    }
+}
+
+private fun isValid(field: FormField, value: String): Boolean {
+    if (value.isEmpty()) return !field.required
+    val kind = field.kind as? FormFieldKind.Number ?: return true
+    val number = (if (kind.integer) value.toLongOrNull()?.toDouble() else value.toDoubleOrNull()) ?: return false
+    return (kind.minimum == null || number >= kind.minimum) && (kind.maximum == null || number <= kind.maximum)
+}
+
+private fun FormField.looksSecret(): Boolean = SECRET_HINTS.any { key.contains(it, ignoreCase = true) || title.contains(it, ignoreCase = true) }
+
+private val SECRET_HINTS = listOf("key", "token", "secret", "password")
+private val FIELDS_MAX_HEIGHT = 360.dp
+private const val REQUIRED_MARK = " *"

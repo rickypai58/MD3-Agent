@@ -1,1 +1,162 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5WaWV3TW9kZWwKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS52aWV3TW9kZWxTY29wZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LlIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkFwaUZvcm1hdAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuQ2hhdEdwdEF1dGgKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0uUHJvdmlkZXJFeGNlcHRpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0uYXV0aC5DaGF0R3B0QXV0aENsaWVudAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5hdXRoLkRldmljZUNvZGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Kb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lk11dGFibGVTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmFzU3RhdGVGbG93CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5IZWFkZXJFbnRyeQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuUHJvdmlkZXJQcm9maWxlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5TZXR0aW5nc1JlcG9zaXRvcnkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLm1vZGVscy5Nb2RlbENhdGFsb2cKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS50ZXh0LlVpVGV4dAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IG9raHR0cDMuSHR0cFVybC5Db21wYW5pb24udG9IdHRwVXJsT3JOdWxsCgpkYXRhIGNsYXNzIFByb3ZpZGVyRm9ybSgKICAgIHZhbCBpZDogU3RyaW5nLAogICAgdmFsIGlzTmV3OiBCb29sZWFuLAogICAgdmFsIG5hbWU6IFN0cmluZyA9ICIiLAogICAgdmFsIGJhc2VVcmw6IFN0cmluZyA9ICIiLAogICAgdmFsIGFwaUtleTogU3RyaW5nID0gIiIsCiAgICB2YWwgaGVhZGVyczogTGlzdDxIZWFkZXJFbnRyeT4gPSBlbXB0eUxpc3QoKSwKICAgIHZhbCBmb3JtYXQ6IEFwaUZvcm1hdCA9IEFwaUZvcm1hdC5PUEVOQUksCiAgICB2YWwgY2hhdEdwdEF1dGg6IENoYXRHcHRBdXRoPyA9IG51bGwsCiAgICB2YWwgYXV0aENoYW5nZWQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBzdWJzY3JpcHRpb246IEJvb2xlYW4gPSBmYWxzZSwKKSB7CiAgICBmdW4gd2l0aEZvcm1hdChuZXh0OiBBcGlGb3JtYXQpOiBQcm92aWRlckZvcm0gewogICAgICAgIHZhbCBzd2l0Y2hlZCA9IGNvcHkoZm9ybWF0ID0gbmV4dCwgc3Vic2NyaXB0aW9uID0gZmFsc2UsIGJhc2VVcmwgPSBuZXh0LmFkb3B0QmFzZVVybChiYXNlVXJsLnRha2VVbmxlc3MgeyBzdWJzY3JpcHRpb24gfS5vckVtcHR5KCkpKQogICAgICAgIHJldHVybiBpZiAoY2hhdEdwdEF1dGggIT0gbnVsbCkgc3dpdGNoZWQuc2lnbmVkT3V0KCkgZWxzZSBzd2l0Y2hlZAogICAgfQoKICAgIGZ1biB3aXRoU3Vic2NyaXB0aW9uKCkgPSBjb3B5KAogICAgICAgIGZvcm1hdCA9IEFwaUZvcm1hdC5PUEVOQUlfUkVTUE9OU0VTLAogICAgICAgIHN1YnNjcmlwdGlvbiA9IHRydWUsCiAgICAgICAgYmFzZVVybCA9IENoYXRHcHRBdXRoLkJBU0VfVVJMLAogICAgICAgIG5hbWUgPSBuYW1lLmlmQmxhbmsgeyBDSEFUR1BUX05BTUUgfSwKICAgICAgICBhcGlLZXkgPSAiIiwKICAgICkKCiAgICBmdW4gc2lnbmVkSW4oYXV0aDogQ2hhdEdwdEF1dGgpID0gd2l0aFN1YnNjcmlwdGlvbigpLmNvcHkoY2hhdEdwdEF1dGggPSBhdXRoLCBhdXRoQ2hhbmdlZCA9IHRydWUpCgogICAgZnVuIHNpZ25lZE91dCgpID0gY29weShjaGF0R3B0QXV0aCA9IG51bGwsIGF1dGhDaGFuZ2VkID0gdHJ1ZSwgYmFzZVVybCA9IGlmIChzdWJzY3JpcHRpb24pIENoYXRHcHRBdXRoLkJBU0VfVVJMIGVsc2UgZm9ybWF0LmRlZmF1bHRCYXNlVXJsKQoKICAgIHZhbCBiYXNlVXJsRXJyb3I6IFVpVGV4dD8KICAgICAgICBnZXQoKSA9IGlmIChiYXNlVXJsLmlzQmxhbmsoKSB8fCBiYXNlVXJsLnRyaW0oKS50b0h0dHBVcmxPck51bGwoKSAhPSBudWxsKSBudWxsIGVsc2UgVWlUZXh0LlJlc291cmNlKFIuc3RyaW5nLnByb3ZpZGVyX2Jhc2VfdXJsX2ludmFsaWQpCgogICAgdmFsIGNhblNhdmU6IEJvb2xlYW4KICAgICAgICBnZXQoKSA9IG5hbWUuaXNOb3RCbGFuaygpICYmIGJhc2VVcmwuaXNOb3RCbGFuaygpICYmIGJhc2VVcmxFcnJvciA9PSBudWxsICYmICghc3Vic2NyaXB0aW9uIHx8IGNoYXRHcHRBdXRoICE9IG51bGwpCgogICAgZnVuIHRvUHJvZmlsZShzdG9yZWRBdXRoOiBDaGF0R3B0QXV0aD8pID0gUHJvdmlkZXJQcm9maWxlKAogICAgICAgIGlkID0gaWQsCiAgICAgICAgbmFtZSA9IG5hbWUudHJpbSgpLAogICAgICAgIGJhc2VVcmwgPSBiYXNlVXJsLnRyaW0oKSwKICAgICAgICBhcGlLZXkgPSBhcGlLZXkudHJpbSgpLAogICAgICAgIGV4dHJhSGVhZGVycyA9IGhlYWRlcnMuZmlsdGVyIHsgaXQubmFtZS5pc05vdEJsYW5rKCkgfSwKICAgICAgICBmb3JtYXQgPSBmb3JtYXQsCiAgICAgICAgY2hhdEdwdEF1dGggPSBpZiAoYXV0aENoYW5nZWQpIGNoYXRHcHRBdXRoIGVsc2Ugc3RvcmVkQXV0aCwKICAgICkKCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBDSEFUR1BUX05BTUUgPSAiQ2hhdEdQVCIKICAgIH0KfQoKc2VhbGVkIGludGVyZmFjZSBTaWduSW5TdGF0ZSB7CiAgICBkYXRhIG9iamVjdCBJZGxlIDogU2lnbkluU3RhdGUKICAgIGRhdGEgb2JqZWN0IFJlcXVlc3RpbmcgOiBTaWduSW5TdGF0ZQogICAgZGF0YSBjbGFzcyBXYWl0aW5nKHZhbCBjb2RlOiBEZXZpY2VDb2RlKSA6IFNpZ25JblN0YXRlCiAgICBkYXRhIGNsYXNzIEZhaWxlZCh2YWwgcmVhc29uOiBTdHJpbmcpIDogU2lnbkluU3RhdGUKfQoKY2xhc3MgUHJvdmlkZXJFZGl0b3JWaWV3TW9kZWwoCiAgICBwcml2YXRlIHZhbCBwcm92aWRlcklkOiBTdHJpbmc/LAogICAgcHJpdmF0ZSB2YWwgc2V0dGluZ3M6IFNldHRpbmdzUmVwb3NpdG9yeSwKICAgIHByaXZhdGUgdmFsIGNhdGFsb2c6IE1vZGVsQ2F0YWxvZywKICAgIHByaXZhdGUgdmFsIGFwcFNjb3BlOiBDb3JvdXRpbmVTY29wZSwKICAgIHByaXZhdGUgdmFsIGNoYXRHcHRBdXRoOiBDaGF0R3B0QXV0aENsaWVudCwKKSA6IFZpZXdNb2RlbCgpIHsKICAgIHByaXZhdGUgdmFsIF9zaWduSW4gPSBNdXRhYmxlU3RhdGVGbG93PFNpZ25JblN0YXRlPihTaWduSW5TdGF0ZS5JZGxlKQogICAgdmFsIHNpZ25JbjogU3RhdGVGbG93PFNpZ25JblN0YXRlPiA9IF9zaWduSW4uYXNTdGF0ZUZsb3coKQogICAgcHJpdmF0ZSB2YXIgc2lnbkluSm9iOiBKb2I/ID0gbnVsbAoKICAgIHByaXZhdGUgdmFsIGRyYWZ0ID0gRm9ybURyYWZ0PFByb3ZpZGVyRm9ybT4odmlld01vZGVsU2NvcGUpCiAgICB2YWwgZm9ybTogU3RhdGVGbG93PFByb3ZpZGVyRm9ybT8+ID0gZHJhZnQudmFsdWUKCiAgICB2YWwgaXNEaXJ0eTogU3RhdGVGbG93PEJvb2xlYW4+ID0gZHJhZnQuaXNEaXJ0eQoKICAgIGluaXQgewogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHZhbCBleGlzdGluZyA9IHNldHRpbmdzLmN1cnJlbnQoKS5wcm92aWRlcihwcm92aWRlcklkKQogICAgICAgICAgICBkcmFmdC5sb2FkKGlmIChleGlzdGluZyA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICBQcm92aWRlckZvcm0oaWQgPSBzZXR0aW5ncy5uZXdQcm92aWRlcklkKCksIGlzTmV3ID0gdHJ1ZSkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIFByb3ZpZGVyRm9ybSgKICAgICAgICAgICAgICAgICAgICBpZCA9IGV4aXN0aW5nLmlkLAogICAgICAgICAgICAgICAgICAgIGlzTmV3ID0gZmFsc2UsCiAgICAgICAgICAgICAgICAgICAgbmFtZSA9IGV4aXN0aW5nLm5hbWUsCiAgICAgICAgICAgICAgICAgICAgYmFzZVVybCA9IGV4aXN0aW5nLmJhc2VVcmwsCiAgICAgICAgICAgICAgICAgICAgYXBpS2V5ID0gZXhpc3RpbmcuYXBpS2V5LAogICAgICAgICAgICAgICAgICAgIGhlYWRlcnMgPSBleGlzdGluZy5leHRyYUhlYWRlcnMsCiAgICAgICAgICAgICAgICAgICAgZm9ybWF0ID0gZXhpc3RpbmcuZm9ybWF0LAogICAgICAgICAgICAgICAgICAgIGNoYXRHcHRBdXRoID0gZXhpc3RpbmcuY2hhdEdwdEF1dGgsCiAgICAgICAgICAgICAgICAgICAgc3Vic2NyaXB0aW9uID0gZXhpc3RpbmcuY2hhdEdwdEF1dGggIT0gbnVsbCwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGVkaXQodHJhbnNmb3JtOiAoUHJvdmlkZXJGb3JtKSAtPiBQcm92aWRlckZvcm0pID0gZHJhZnQuZWRpdCh0cmFuc2Zvcm0pCgogICAgZnVuIHN0YXJ0U2lnbkluKCkgewogICAgICAgIHNpZ25JbkpvYj8uY2FuY2VsKCkKICAgICAgICBzaWduSW5Kb2IgPSB2aWV3TW9kZWxTY29wZS5sYXVuY2ggewogICAgICAgICAgICBfc2lnbkluLnZhbHVlID0gU2lnbkluU3RhdGUuUmVxdWVzdGluZwogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgdmFsIGNvZGUgPSBjaGF0R3B0QXV0aC5yZXF1ZXN0RGV2aWNlQ29kZSgpCiAgICAgICAgICAgICAgICBfc2lnbkluLnZhbHVlID0gU2lnbkluU3RhdGUuV2FpdGluZyhjb2RlKQogICAgICAgICAgICAgICAgdmFsIGF1dGggPSBjaGF0R3B0QXV0aC5hd2FpdFNpZ25Jbihjb2RlKQogICAgICAgICAgICAgICAgZHJhZnQuZWRpdCB7IGl0LnNpZ25lZEluKGF1dGgpIH0KICAgICAgICAgICAgICAgIF9zaWduSW4udmFsdWUgPSBTaWduSW5TdGF0ZS5JZGxlCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IFByb3ZpZGVyRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBfc2lnbkluLnZhbHVlID0gU2lnbkluU3RhdGUuRmFpbGVkKGUubWVzc2FnZS5vckVtcHR5KCkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIGNhbmNlbFNpZ25JbigpIHsKICAgICAgICBzaWduSW5Kb2I/LmNhbmNlbCgpCiAgICAgICAgX3NpZ25Jbi52YWx1ZSA9IFNpZ25JblN0YXRlLklkbGUKICAgIH0KCiAgICBmdW4gc2lnbk91dCgpID0gZHJhZnQuZWRpdCB7IGl0LnNpZ25lZE91dCgpIH0KCiAgICBmdW4gc2F2ZShvblNhdmVkOiAoKSAtPiBVbml0KSB7CiAgICAgICAgdmFsIGN1cnJlbnQgPSBkcmFmdC5jdXJyZW50Py50YWtlSWYgeyBpdC5jYW5TYXZlIH0gPzogcmV0dXJuCiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgdmFsIHByb2ZpbGUgPSBjdXJyZW50LnRvUHJvZmlsZShzZXR0aW5ncy5jdXJyZW50KCkucHJvdmlkZXIoY3VycmVudC5pZCk/LmNoYXRHcHRBdXRoKQogICAgICAgICAgICBzZXR0aW5ncy51cHNlcnRQcm92aWRlcihwcm9maWxlKQogICAgICAgICAgICBkcmFmdC5tYXJrU2F2ZWQoKQogICAgICAgICAgICBhcHBTY29wZS5sYXVuY2ggeyBjYXRhbG9nLnJlZnJlc2hRdWlldGx5KHByb2ZpbGUpIH0KICAgICAgICAgICAgb25TYXZlZCgpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBkZWxldGUob25EZWxldGVkOiAoKSAtPiBVbml0KSB7CiAgICAgICAgdmFsIGlkID0gcHJvdmlkZXJJZCA/OiByZXR1cm4gb25EZWxldGVkKCkKICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggewogICAgICAgICAgICBzZXR0aW5ncy5kZWxldGVQcm92aWRlcihpZCkKICAgICAgICAgICAgY2F0YWxvZy5mb3JnZXQoaWQpCiAgICAgICAgICAgIG9uRGVsZXRlZCgpCiAgICAgICAgfQogICAgfQp9Cg==
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.settings.ApiFormat
+import dev.huecoder.md3agent.data.settings.ChatGptAuth
+import dev.huecoder.md3agent.llm.ProviderException
+import dev.huecoder.md3agent.llm.auth.ChatGptAuthClient
+import dev.huecoder.md3agent.llm.auth.DeviceCode
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import dev.huecoder.md3agent.data.settings.HeaderEntry
+import dev.huecoder.md3agent.data.settings.ProviderProfile
+import dev.huecoder.md3agent.data.settings.SettingsRepository
+import dev.huecoder.md3agent.data.models.ModelCatalog
+import dev.huecoder.md3agent.ui.text.UiText
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.launch
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+
+data class ProviderForm(
+    val id: String,
+    val isNew: Boolean,
+    val name: String = "",
+    val baseUrl: String = "",
+    val apiKey: String = "",
+    val headers: List<HeaderEntry> = emptyList(),
+    val format: ApiFormat = ApiFormat.OPENAI,
+    val chatGptAuth: ChatGptAuth? = null,
+    val authChanged: Boolean = false,
+    val subscription: Boolean = false,
+) {
+    fun withFormat(next: ApiFormat): ProviderForm {
+        val switched = copy(format = next, subscription = false, baseUrl = next.adoptBaseUrl(baseUrl.takeUnless { subscription }.orEmpty()))
+        return if (chatGptAuth != null) switched.signedOut() else switched
+    }
+
+    fun withSubscription() = copy(
+        format = ApiFormat.OPENAI_RESPONSES,
+        subscription = true,
+        baseUrl = ChatGptAuth.BASE_URL,
+        name = name.ifBlank { CHATGPT_NAME },
+        apiKey = "",
+    )
+
+    fun signedIn(auth: ChatGptAuth) = withSubscription().copy(chatGptAuth = auth, authChanged = true)
+
+    fun signedOut() = copy(chatGptAuth = null, authChanged = true, baseUrl = if (subscription) ChatGptAuth.BASE_URL else format.defaultBaseUrl)
+
+    val baseUrlError: UiText?
+        get() = if (baseUrl.isBlank() || baseUrl.trim().toHttpUrlOrNull() != null) null else UiText.Resource(R.string.provider_base_url_invalid)
+
+    val canSave: Boolean
+        get() = name.isNotBlank() && baseUrl.isNotBlank() && baseUrlError == null && (!subscription || chatGptAuth != null)
+
+    fun toProfile(storedAuth: ChatGptAuth?) = ProviderProfile(
+        id = id,
+        name = name.trim(),
+        baseUrl = baseUrl.trim(),
+        apiKey = apiKey.trim(),
+        extraHeaders = headers.filter { it.name.isNotBlank() },
+        format = format,
+        chatGptAuth = if (authChanged) chatGptAuth else storedAuth,
+    )
+
+    private companion object {
+        const val CHATGPT_NAME = "ChatGPT"
+    }
+}
+
+sealed interface SignInState {
+    data object Idle : SignInState
+    data object Requesting : SignInState
+    data class Waiting(val code: DeviceCode) : SignInState
+    data class Failed(val reason: String) : SignInState
+}
+
+class ProviderEditorViewModel(
+    private val providerId: String?,
+    private val settings: SettingsRepository,
+    private val catalog: ModelCatalog,
+    private val appScope: CoroutineScope,
+    private val chatGptAuth: ChatGptAuthClient,
+) : ViewModel() {
+    private val _signIn = MutableStateFlow<SignInState>(SignInState.Idle)
+    val signIn: StateFlow<SignInState> = _signIn.asStateFlow()
+    private var signInJob: Job? = null
+
+    private val draft = FormDraft<ProviderForm>(viewModelScope)
+    val form: StateFlow<ProviderForm?> = draft.value
+
+    val isDirty: StateFlow<Boolean> = draft.isDirty
+
+    init {
+        viewModelScope.launch {
+            val existing = settings.current().provider(providerId)
+            draft.load(if (existing == null) {
+                ProviderForm(id = settings.newProviderId(), isNew = true)
+            } else {
+                ProviderForm(
+                    id = existing.id,
+                    isNew = false,
+                    name = existing.name,
+                    baseUrl = existing.baseUrl,
+                    apiKey = existing.apiKey,
+                    headers = existing.extraHeaders,
+                    format = existing.format,
+                    chatGptAuth = existing.chatGptAuth,
+                    subscription = existing.chatGptAuth != null,
+                )
+            })
+        }
+    }
+
+    fun edit(transform: (ProviderForm) -> ProviderForm) = draft.edit(transform)
+
+    fun startSignIn() {
+        signInJob?.cancel()
+        signInJob = viewModelScope.launch {
+            _signIn.value = SignInState.Requesting
+            try {
+                val code = chatGptAuth.requestDeviceCode()
+                _signIn.value = SignInState.Waiting(code)
+                val auth = chatGptAuth.awaitSignIn(code)
+                draft.edit { it.signedIn(auth) }
+                _signIn.value = SignInState.Idle
+            } catch (e: ProviderException) {
+                _signIn.value = SignInState.Failed(e.message.orEmpty())
+            }
+        }
+    }
+
+    fun cancelSignIn() {
+        signInJob?.cancel()
+        _signIn.value = SignInState.Idle
+    }
+
+    fun signOut() = draft.edit { it.signedOut() }
+
+    fun save(onSaved: () -> Unit) {
+        val current = draft.current?.takeIf { it.canSave } ?: return
+        viewModelScope.launch {
+            val profile = current.toProfile(settings.current().provider(current.id)?.chatGptAuth)
+            settings.upsertProvider(profile)
+            draft.markSaved()
+            appScope.launch { catalog.refreshQuietly(profile) }
+            onSaved()
+        }
+    }
+
+    fun delete(onDeleted: () -> Unit) {
+        val id = providerId ?: return onDeleted()
+        viewModelScope.launch {
+            settings.deleteProvider(id)
+            catalog.forget(id)
+            onDeleted()
+        }
+    }
+}

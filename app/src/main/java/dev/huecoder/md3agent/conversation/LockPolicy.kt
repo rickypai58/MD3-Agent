@@ -1,1 +1,14 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuTG9ja0d1YXJkCgplbnVtIGNsYXNzIExvY2tSZXF1aXJlbWVudCB7IE5PTkUsIENPTkZJUk0sIFVOTE9DSyB9CgpvYmplY3QgTG9ja1BvbGljeSB7CiAgICBmdW4gcmVxdWlyZW1lbnQobW9kZTogTG9ja0d1YXJkLCBsb2NrZWRBbmRTZWN1cmU6IEJvb2xlYW4sIGNvbmZpcm1lZDogQm9vbGVhbiwgdG9vbE5hbWU6IFN0cmluZyk6IExvY2tSZXF1aXJlbWVudCA9IHdoZW4gewogICAgICAgIG1vZGUgPT0gTG9ja0d1YXJkLk9GRiB8fCAhbG9ja2VkQW5kU2VjdXJlIHx8IGNvbmZpcm1lZCAtPiBMb2NrUmVxdWlyZW1lbnQuTk9ORQogICAgICAgICFBcHByb3ZhbFJpc2sucmVxdWlyZXNDb25maXJtYXRpb25XaGVuTG9ja2VkKHRvb2xOYW1lKSAtPiBMb2NrUmVxdWlyZW1lbnQuTk9ORQogICAgICAgIG1vZGUgPT0gTG9ja0d1YXJkLlVOTE9DSyAtPiBMb2NrUmVxdWlyZW1lbnQuVU5MT0NLCiAgICAgICAgZWxzZSAtPiBMb2NrUmVxdWlyZW1lbnQuQ09ORklSTQogICAgfQp9Cg==
+package dev.huecoder.md3agent.conversation
+
+import dev.huecoder.md3agent.data.settings.LockGuard
+
+enum class LockRequirement { NONE, CONFIRM, UNLOCK }
+
+object LockPolicy {
+    fun requirement(mode: LockGuard, lockedAndSecure: Boolean, confirmed: Boolean, toolName: String): LockRequirement = when {
+        mode == LockGuard.OFF || !lockedAndSecure || confirmed -> LockRequirement.NONE
+        !ApprovalRisk.requiresConfirmationWhenLocked(toolName) -> LockRequirement.NONE
+        mode == LockGuard.UNLOCK -> LockRequirement.UNLOCK
+        else -> LockRequirement.CONFIRM
+    }
+}

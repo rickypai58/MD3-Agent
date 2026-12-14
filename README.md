@@ -1,1 +1,190 @@
-PGgxIGFsaWduPSJjZW50ZXIiPgogIDxpbWcgc3JjPSJkb2NzL2hlYWRlci5zdmciIGFsdD0iTUQzIEFnZW50IiB3aWR0aD0iNTYzIj4KPC9oMT4KCjxwIGFsaWduPSJjZW50ZXIiPgogIE9wZW4tc291cmNlIHJlcGxhY2VtZW50IGZvciBHZW1pbmkgb24gQW5kcm9pZC4gU3VtbW9uIGl0IGJ5IGdlc3R1cmUsIGJyaW5nIHlvdXIgb3duIEFQSSBrZXksPGJyPgogIGFuZCBpdCByZWFkcyB0aGUgc2NyZWVuIGFuZCBvcGVyYXRlcyB5b3VyIHBob25lLiBNYXRlcmlhbCAzIEV4cHJlc3NpdmUsIG5vIGFjY291bnQsIG5vIGFuYWx5dGljcy4KPC9wPgoKPHAgYWxpZ249ImNlbnRlciI+CiAgPGltZyBzcmM9ImRvY3MvYmFubmVyLnN2ZyIgYWx0PSJDb2xvcmZ1bCBNYXRlcmlhbCAzIHNoYXBlcyB3aXRoIGZhY2VzIGxvb2sgdXAgYXQgdGhlIHdvcmRzIEFuZHJvaWQgQWdlbnQgU3lzdGVtIj4KPC9wPgoKPHAgYWxpZ249ImNlbnRlciI+CiAgPGEgaHJlZj0iaHR0cHM6Ly9naXRodWIuY29tL2h1ZWNvZGVyL01EMy1BZ2VudC9yZWxlYXNlcy9sYXRlc3QiPjxpbWcgYWx0PSJMYXRlc3QgcmVsZWFzZSIgc3JjPSJodHRwczovL2ltZy5zaGllbGRzLmlvL2dpdGh1Yi92L3JlbGVhc2UvaHVlY29kZXIvTUQzLUFnZW50P3N0eWxlPWZsYXQtc3F1YXJlIj48L2E+CiAgPGEgaHJlZj0iTElDRU5TRSI+PGltZyBhbHQ9IkxpY2Vuc2U6IEdQTCB2MyIgc3JjPSJodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL2xpY2Vuc2UtR1BMdjMtYmx1ZT9zdHlsZT1mbGF0LXNxdWFyZSI+PC9hPgogIDxpbWcgYWx0PSJBbmRyb2lkIDEwIGFuZCB1cCIgc3JjPSJodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0FuZHJvaWQtMTAlMkItM0REQzg0P3N0eWxlPWZsYXQtc3F1YXJlJmxvZ289YW5kcm9pZCZsb2dvQ29sb3I9d2hpdGUiPgogIDxpbWcgYWx0PSJLb3RsaW4iIHNyYz0iaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9Lb3RsaW4tMi40LTdGNTJGRj9zdHlsZT1mbGF0LXNxdWFyZSZsb2dvPWtvdGxpbiZsb2dvQ29sb3I9d2hpdGUiPgogIDxpbWcgYWx0PSJKZXRwYWNrIENvbXBvc2UiIHNyYz0iaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9KZXRwYWNrX0NvbXBvc2UtTWF0ZXJpYWxfM19FeHByZXNzaXZlLTQyODVGND9zdHlsZT1mbGF0LXNxdWFyZSZsb2dvPWpldHBhY2tjb21wb3NlJmxvZ29Db2xvcj13aGl0ZSI+CjwvcD4KCjxwIGFsaWduPSJjZW50ZXIiPgogIDxpbWcgc3JjPSJkb2NzL3NjcmVlbnNob3RzL2NoYXRzLnBuZyIgd2lkdGg9IjMyJSIgYWx0PSJUaGUgY2hhdCBsaXN0LCBlYWNoIGNoYXQgd2l0aCBpdHMgb3duIGljb24sIGNvbG9yIGFuZCBzaGFwZSI+CiAgPGltZyBzcmM9ImRvY3Mvc2NyZWVuc2hvdHMvY2hhdC10b29scy5wbmciIHdpZHRoPSIzMiUiIGFsdD0iQSByZXBseSB0aGF0IGNoZWNrZWQgdGhlIHdlYXRoZXIgYW5kIHNlYXJjaGVkIHRoZSB3ZWIiPgogIDxpbWcgc3JjPSJkb2NzL3NjcmVlbnNob3RzL2NoYXQtY2hhcnQucG5nIiB3aWR0aD0iMzIlIiBhbHQ9IkEgY2hhcnQgZHJhd24gaW5zaWRlIGEgcmVwbHkiPgo8L3A+CjxwIGFsaWduPSJjZW50ZXIiPgogIDxpbWcgc3JjPSJkb2NzL3NjcmVlbnNob3RzL2Fzc2lzdGFudC5wbmciIHdpZHRoPSIzMiUiIGFsdD0iVGhlIGFzc2lzdGFudCBzaGVldCBvcGVuZWQgb3ZlciBhIHdlYiBwYWdlLCByZWFkaW5nIHRoZSBzY3JlZW4gYW5kIHNlYXJjaGluZyBmb3Igc2ltaWxhciBwaWN0dXJlcyI+CiAgPGltZyBzcmM9ImRvY3Mvc2NyZWVuc2hvdHMvbW9kZWxzLnBuZyIgd2lkdGg9IjMyJSIgYWx0PSJNb2RlbCBwaWNrZXIgd2l0aCBzZWFyY2ggYW5kIGNhcGFiaWxpdHkgZmlsdGVycyI+CiAgPGltZyBzcmM9ImRvY3Mvc2NyZWVuc2hvdHMvcGxheWdyb3VuZC5wbmciIHdpZHRoPSIzMiUiIGFsdD0iVGhlIGhpZGRlbiBwbGF5Z3JvdW5kLCB3aGVyZSBhdmF0YXIgc2hhcGVzIGZhbGwgYW5kIHBpbGUgdXAiPgo8L3A+CgojIyBXaGF0IGl0IGlzCgpNRDMgQWdlbnQgdGFsa3MgdG8gdGhlIG1vZGVsIHByb3ZpZGVyIHlvdSBjaG9vc2UgYW5kIGhhbmRzIHRoZSBtb2RlbCBhIHNldCBvZiB0b29scy4gQXNrIGl0IHRvIGNoZWNrIHRoZSB3ZWF0aGVyLCByZWFkIGEgd2ViIHBhZ2UsIHJ1biBhIFB5dGhvbiBzY3JpcHQsIHNldCBhIHJlbWluZGVyLCBzb3J0IGEgZm9sZGVyIG9yIHRhcCB0aHJvdWdoIGFub3RoZXIgYXBwLCBhbmQgaXQgZG9lcyB0aGF0IG9uIHlvdXIgcGhvbmUuIEV2ZXJ5IHRvb2wgaGFzIGFuIE9mZiwgQXNrIG9yIEF1dG8gc3dpdGNoLCBhbmQgdGhlIHJpc2t5IG9uZXMgYXNrIGZpcnN0IGJ5IGRlZmF1bHQuCgpJdCBpcyBvbmx5IGEgY2xpZW50LiBUaGVyZSBpcyBubyBiYWNrZW5kLCBubyBzaWduLXVwIGFuZCBubyB0ZWxlbWV0cnkuIENoYXRzIGxpdmUgaW4gYSBsb2NhbCBkYXRhYmFzZSwgQVBJIGtleXMgYXJlIGVuY3J5cHRlZCB3aXRoIHRoZSBBbmRyb2lkIEtleXN0b3JlLCBhbmQgdGhlIGFwcCB0YWxrcyB0byB5b3VyIHByb3ZpZGVyIGRpcmVjdGx5LgoKVGhlIHByb2plY3QgaXMgYXQgdmVyc2lvbiAwLjgsIHNvIGV4cGVjdCBzb21lIHJvdWdoIGVkZ2VzLiBCdWcgcmVwb3J0cyBhcmUgd2VsY29tZS4KCiMjIEZlYXR1cmVzCgoqKlByb3ZpZGVycyBhbmQgbW9kZWxzKioKLSBUaHJlZSBuYXRpdmUgQVBJIGZvcm1hdHM6IE9wZW5BSS1jb21wYXRpYmxlIChPcGVuQUksIE9wZW5Sb3V0ZXIsIE9sbGFtYSwgTE0gU3R1ZGlvLCBhbnl0aGluZyB0aGF0IHNlcnZlcyBgL2NoYXQvY29tcGxldGlvbnNgKSwgQW50aHJvcGljIE1lc3NhZ2VzIGFuZCBHb29nbGUgR2VtaW5pLgotIEN1c3RvbSBiYXNlIFVSTCBhbmQgYW55IG51bWJlciBvZiBleHRyYSBoZWFkZXJzIGZvciBldmVyeSBwcm92aWRlci4KLSBMaXZlIG1vZGVsIGxpc3QgZnJvbSB0aGUgcHJvdmlkZXIsIGNhY2hlZCBvbiB0aGUgZGV2aWNlLCB3aXRoIHNlYXJjaCBhbmQgZmlsdGVycyBmb3IgdmlzaW9uLCByZWFzb25pbmcgYW5kIGltYWdlIG91dHB1dC4KLSBTdHJlYW1pbmcgaW4gYWxsIHRocmVlIGZvcm1hdHMsIGluY2x1ZGluZyB0b29sIGNhbGxzIGFuZCB0b2tlbiB1c2FnZS4KLSBSZWFzb25pbmcgZWZmb3J0IHBlciBjaGF0LCB3aXRoIHRoZSBtb2RlbCdzIHRoaW5raW5nIHNob3duIGluIGEgY29sbGFwc2libGUgYmxvY2suIFNpZ25lZCB0aGlua2luZyBibG9ja3MgZnJvbSBBbnRocm9waWMsIHRob3VnaHQgc2lnbmF0dXJlcyBmcm9tIEdlbWluaSBhbmQgYHJlYXNvbmluZ19kZXRhaWxzYCBmcm9tIE9wZW5BSS1mb3JtYXQgc2VydmVycyBhcmUga2VwdCBhbmQgc2VudCBiYWNrIHdoaWxlIHRoZSBtb2RlbCB3b3JrcyB0aHJvdWdoIHRvb2wgY2FsbHMuCi0gUHJvbXB0IGNhY2hpbmcgZm9yIENsYXVkZSBtb2RlbHMgYW5kIGltYWdlIG91dHB1dCBmb3IgbW9kZWxzIHRoYXQgY2FuIGRyYXcuCgoqKkNoYXRzKioKLSBGb2xkZXJzLCBhcmNoaXZlLCBhIHRyYXNoIHRoYXQgZW1wdGllcyBhZnRlciAzMCBkYXlzLCBzd2lwZSBhY3Rpb25zIHlvdSBjYW4gY2hhbmdlLCBhbmQgbG9uZy1wcmVzcyBvciBkcmFnIHRvIHNlbGVjdCBtYW55IGNoYXRzLgotIFNlYXJjaCBhY3Jvc3MgdGl0bGVzIGFuZCBtZXNzYWdlIHRleHQsIHdpdGggaGlnaGxpZ2h0ZWQgc25pcHBldHMgdGhhdCBqdW1wIHRvIHRoZSBtZXNzYWdlLgotIEFmdGVyIHRoZSBmaXJzdCByZXBseSBhIGNoYXQgZ2V0cyBhIHRpdGxlLCBhbiBpY29uLCBhIGNvbG9yIGFuZCBhIHNoYXBlICg0MSBpY29ucywgMTIgY29sb3JzLCAxNiBzaGFwZXMpLiBDaGFuZ2UgdGhlbSBhbnkgdGltZSBvciB0dXJuIGF1dG9tYXRpYyBuYW1pbmcgb2ZmLgotIFJlcGxpZXMga2VlcCBzdHJlYW1pbmcgaW4gdGhlIGJhY2tncm91bmQgd2hlbiB5b3UgbGVhdmUgdGhlIGFwcCwgYW5kIHRoZSBub3RpZmljYXRpb24gaGFzIGEgU3RvcCBidXR0b24uCi0gRHJhZnRzIHBlciBjaGF0LCByZWdlbmVyYXRlLCBhbmQgYXR0YWNobWVudHM6IGltYWdlcyBhcmUgcmVzaXplZCwgdGV4dCBmaWxlcyBhcmUgaW5saW5lZC4KLSBNYXJrZG93biB3aXRoIGhpZ2hsaWdodGVkIGNvZGUsIGNoYXJ0cyBhbmQgZmxvdyBkaWFncmFtcyBkcmF3biBpbiB0aGUgY2hhdCwgcXVpY2stcmVwbHkgY2hpcHMsIGFuZCBzb3VyY2UgcGlsbHMgd2l0aCBmYXZpY29ucy4KCioqQWdlbnRzKioKLSBNYWtlIGFzIG1hbnkgYWdlbnRzIGFzIHlvdSBsaWtlLiBFYWNoIG9uZSBoYXMgYSBuYW1lLCBhIHN5c3RlbSBwcm9tcHQsIGFuIGF2YXRhciBzaGFwZSBhbmQgY29sb3IgKDI4IHNoYXBlcywgMTIgY29sb3JzKSwgaXRzIG93biB0b29sIHBlcm1pc3Npb25zIGFuZCwgaWYgeW91IGFkZCBhIHZvaWNlIHByb3ZpZGVyLCBpdHMgb3duIHZvaWNlLiBPbmUgYWdlbnQgaXMgdGhlIGRlZmF1bHQgZm9yIG5ldyBjaGF0cyBhbmQgZXZlcnkgY2hhdCByZW1lbWJlcnMgaXRzIG93bi4KLSBQcm9tcHRzIGFjY2VwdCBwbGFjZWhvbGRlcnM6IGB7YWdlbnRfbmFtZX1gLCBge2RhdGV9YCwgYHt0aW1lfWAsIGB7d2Vla2RheX1gLCBge3RpbWV6b25lfWAsIGB7ZGV2aWNlfWAsIGB7YW5kcm9pZH1gLCBge2JhdHRlcnl9YCBhbmQgYHtsb2NhbGV9YC4KLSBUaGUgYXZhdGFyIGlzIGEgc21hbGwgYW5pbWF0ZWQgY2hhcmFjdGVyLiBJdCBtb3JwaHMgdGhyb3VnaCB0aGUgYWdlbnQncyBzaGFwZXMgd2hpbGUgaXQgd29ya3MsIGJsaW5rcywgZm9sbG93cyB3aGF0IHlvdSB0eXBlIGFuZCByZWFjdHMgd2hlbiBwb2tlZC4gQSBoaWRkZW4gcGxheWdyb3VuZCBsZXRzIHlvdSB0aHJvdyB0aGUgc2hhcGVzIGFyb3VuZCB3aXRoIHJlYWwgcGh5c2ljcy4KCjxwIGFsaWduPSJjZW50ZXIiPgogIDxpbWcgc3JjPSJkb2NzL3NjcmVlbnNob3RzL2FnZW50cy5wbmciIHdpZHRoPSIyNCUiIGFsdD0iVGhlIGFnZW50IGxpc3Qgd2l0aCBBc3Npc3RhbnQsIENvZGVyLCBDaGVmIGFuZCBUdXRvciI+CiAgPGltZyBzcmM9ImRvY3Mvc2NyZWVuc2hvdHMvZWRpdG9yLWFzc2lzdGFudC5wbmciIHdpZHRoPSIyNCUiIGFsdD0iVGhlIGFnZW50IGVkaXRvciBmb3IgQXNzaXN0YW50LCB3aXRoIGEgbmFtZSBmaWVsZCBhbmQgYSBncmlkIG9mIGF2YXRhciBzaGFwZXMiPgogIDxpbWcgc3JjPSJkb2NzL3NjcmVlbnNob3RzL2VkaXRvci10dXRvci5wbmciIHdpZHRoPSIyNCUiIGFsdD0iVGhlIGFnZW50IGVkaXRvciBmb3IgVHV0b3IsIHdpdGggYSBmb3VyLWxlYWYgY2xvdmVyIGF2YXRhciBpbiBtaW50Ij4KICA8aW1nIHNyYz0iZG9jcy9zY3JlZW5zaG90cy9lZGl0b3ItY2hlZi5wbmciIHdpZHRoPSIyNCUiIGFsdD0iVGhlIGFnZW50IGVkaXRvciBmb3IgQ2hlZiwgd2l0aCBhIGZsb3dlciBhdmF0YXIgaW4gcGVhY2giPgo8L3A+CgoqKlRvb2xzKioKCjI5IGJ1aWx0LWluIHRvb2xzIHBsdXMgYW55IG51bWJlciBvZiBbTUNQXShodHRwczovL21vZGVsY29udGV4dHByb3RvY29sLmlvKSBzZXJ2ZXJzLiBFYWNoIHRvb2wgaXMgT2ZmLCBBc2sgb3IgQXV0bywgZ2xvYmFsbHkgaW4gU2V0dGluZ3MgYW5kIHBlciBhZ2VudCBpbiB0aGUgYWdlbnQgZWRpdG9yLiBBbiBBc2sgdG9vbCBwYXVzZXMgdGhlIHJlcGx5IGFuZCBzaG93cyBhIGNhcmQgd2l0aCB0aGUgYXJndW1lbnRzOiBBbGxvdywgRGVueSwgb3IgQWx3YXlzIGFsbG93IGluIHRoaXMgc2Vzc2lvbi4gQSBub3RpZmljYXRpb24gYXNrcyBpZiB0aGUgYXBwIGlzIGluIHRoZSBiYWNrZ3JvdW5kLgoKPGRldGFpbHM+CjxzdW1tYXJ5PkFsbCBidWlsdC1pbiB0b29sczwvc3VtbWFyeT4KCnwgVG9vbCB8IFdoYXQgaXQgZG9lcyB8IERlZmF1bHQgfAp8LS0tfC0tLXwtLS18CnwgYHdlYl9zZWFyY2hgIHwgU2VhcmNoIHRocm91Z2ggRHVja0R1Y2tHbyAoZGVmYXVsdCksIFNlYXJYTkcsIHRoZSBCcmF2ZSBBUEkgb3IgYW55IEpTT04gc2VhcmNoIEFQSSB5b3UgZGVzY3JpYmUgeW91cnNlbGYsIHdpdGggYSByZWFkeSB0ZW1wbGF0ZSBmb3IgRXhhIHwgQXV0byB8CnwgYHJlYWRfd2VicGFnZWAgfCBSZWFkIGEgcGFnZSBhcyBjbGVhbiB0ZXh0IHRocm91Z2ggSmluYSBSZWFkZXIgKGRlZmF1bHQpLCBkaXJlY3RseSBvciBhIHJlYWRlciBvZiB5b3VyIG93biB8IEF1dG8gfAp8IGBnZXRfd2VhdGhlcmAgfCBDdXJyZW50IHdlYXRoZXIgYW5kIGEgMSB0byA3IGRheSBmb3JlY2FzdCBmcm9tIE9wZW4tTWV0ZW8gfCBBdXRvIHwKfCBgcmVhZF9zY3JlZW5gIHwgVGV4dCBvZiB0aGUgYXBwIHRoZSBhc3Npc3RhbnQgb3ZlcmxheSB3YXMgb3BlbmVkIG92ZXIgfCBBdXRvIHwKfCBgcGhvbmVfc2NyZWVuYCB8IFRoZSBsaXZlIHNjcmVlbiBhcyBhIG51bWJlcmVkIGxpc3Qgb2YgZWxlbWVudHMsIHRocm91Z2ggdGhlIGFjY2Vzc2liaWxpdHkgc2VydmljZSB8IEF1dG8gfAp8IGBwaG9uZV9hY3Rpb25gIHwgVGFwLCB0eXBlLCBzY3JvbGwsIHN3aXBlLCBwcmVzcyBzeXN0ZW0ga2V5cywgb3BlbiBhcHBzIHwgQXNrIHwKfCBgc2hvd191aWAgfCBRdWljay1yZXBseSBjaGlwcyBhbmQgYnV0dG9ucyB1bmRlciBhbiBhbnN3ZXIgfCBBdXRvIHwKfCBgc2hvd19jaGFydGAgfCBMaW5lLCBiYXIgb3IgcGllIGNoYXJ0IGRyYXduIGluIHRoZSBjaGF0IHwgQXV0byB8CnwgYHNob3dfZGlhZ3JhbWAgfCBGbG93IGRpYWdyYW0gZHJhd24gaW4gdGhlIGNoYXQgfCBBdXRvIHwKfCBgYXNrX3VzZXJgIHwgQSBtdWx0aXBsZS1jaG9pY2UgcXVlc3Rpb24gdGhhdCB3YWl0cyBmb3IgeW91IHwgQXV0byB8CnwgYG1lbW9yeV9zYXZlYCwgYG1lbW9yeV91cGRhdGVgLCBgbWVtb3J5X2RlbGV0ZWAsIGBtZW1vcnlfc2VhcmNoYCB8IE1hbmFnZSBhbmQgc2VhcmNoIG1lbW9yaWVzIHwgQXV0byB8CnwgYHJ1bl9jb21tYW5kYCB8IFNoZWxsIGNvbW1hbmQgaW4gdGhlIHNhbmRib3gsIFRlcm11eCwgU2hpenVrdSBvciByb290IHwgQXNrIHwKfCBgcnVuX3B5dGhvbmAgfCBQeXRob24gMy4xMyBzY3JpcHQsIHN0YW5kYXJkIGxpYnJhcnkgb25seSB8IEFzayB8CnwgYGxpc3RfZmlsZXNgLCBgcmVhZF9maWxlYCB8IEJyb3dzZSBhbmQgcmVhZCBmaWxlcyBpbnNpZGUgdGhlIGFsbG93ZWQgc2NvcGUgfCBBdXRvIHwKfCBgd3JpdGVfZmlsZWAgfCBXcml0ZSBvciBhcHBlbmQgdGV4dCB8IEFzayB8CnwgYHNlbmRfZmlsZXNgIHwgU2hvdyBwaG9uZSBmaWxlcyBhbmQgaW1hZ2VzIGluIHRoZSBjaGF0IHwgQXV0byB8CnwgYHNldF9yZW1pbmRlcmAsIGBsaXN0X3JlbWluZGVyc2AsIGBjYW5jZWxfcmVtaW5kZXJgIHwgUmVtaW5kZXJzIHRoYXQgbm90aWZ5IHlvdSBhbmQgb3BlbiB0aGUgY2hhdCB8IEF1dG8gfAp8IGBzZXRfYWxhcm1gLCBgc2V0X3RpbWVyYCB8IEFsYXJtIG9yIHRpbWVyIGluIHRoZSBzeXN0ZW0gY2xvY2sgYXBwLCBuZWVkcyBNRDMgQWdlbnQgb24gc2NyZWVuIHwgQXV0byB8CnwgYGxpc3RfY2hhdHNgLCBgcmVhZF9jaGF0YCwgYHNlYXJjaF9tZXNzYWdlc2AgfCBMb29rIHRocm91Z2ggeW91ciBvdGhlciBjaGF0cyB8IEF1dG8gfAp8IGBleHBvcnRfY2hhdGAgfCBTYXZlIGEgY2hhdCBhcyBhIE1hcmtkb3duIGZpbGUgfCBBc2sgfAoKVG9vbHMgdGhhdCBjb21lIGZyb20gTUNQIHNlcnZlcnMgYWx3YXlzIHN0YXJ0IGFzIEFzay4KCjwvZGV0YWlscz4KCioqTUNQKioKLSBSZW1vdGUgc2VydmVycyBvdmVyIFN0cmVhbWFibGUgSFRUUCwgd2l0aCBhIGJlYXJlciB0b2tlbiBvciBPQXV0aCAobWV0YWRhdGEgZGlzY292ZXJ5LCBkeW5hbWljIGNsaWVudCByZWdpc3RyYXRpb24sIFBLQ0UpLgotIFNlcnZlciB0b29scyBzaG93IHVwIGFzIGBtY3BfPHNlcnZlcj5fPHRvb2w+YCwgc2VydmVyIGluc3RydWN0aW9ucyBnbyBpbnRvIHRoZSBwcm9tcHQsIGFuZCBlbGljaXRhdGlvbiByZXF1ZXN0cyBhcHBlYXIgYXMgZm9ybXMgaW4gdGhlIGNoYXQuCgoqKkRldmljZSBhY2Nlc3MgKG9wdGlvbmFsKSoqCi0gU2hlbGwgbW9kZXM6IHNhbmRib3ggKGRlZmF1bHQsIG5vIHJvb3QpLCBUZXJtdXgsIFNoaXp1a3Ugb3Igcm9vdC4KLSBQaG9uZSBjb250cm9sIHRocm91Z2ggYW4gYWNjZXNzaWJpbGl0eSBzZXJ2aWNlLiBJdCByZWFkcyB0aGUgc2NyZWVuIGFzIG51bWJlcmVkIGVsZW1lbnRzIGFuZCByZWZ1c2VzIHRvIGFjdCBvbiBNRDMgQWdlbnQncyBvd24gc2NyZWVuLgotIEZpbGUgc2NvcGU6IHRoZSBhcHAgZm9sZGVyIChkZWZhdWx0KSwgcGhvbmUgc3RvcmFnZSB3aXRoIEFsbCBmaWxlcyBhY2Nlc3MsIG9yIHJvb3QuCi0gUHl0aG9uIDMuMTMgdGhyb3VnaCBDaGFxdW9weSwgYnVuZGxlZCwgc3RhbmRhcmQgbGlicmFyeSBvbmx5LgoKKipNZW1vcnkqKgotIFR3byB0aWVyczogaW5zdGFudCBtZW1vcmllcyBhcmUgYWx3YXlzIGluIHRoZSBzeXN0ZW0gcHJvbXB0LCBsb25nLXRlcm0gb25lcyBhcmUgc2VhcmNoZWQgd2hlbiBuZWVkZWQuCi0gS2V5d29yZCBzZWFyY2ggYnkgZGVmYXVsdCwgd2l0aCBvcHRpb25hbCBlbWJlZGRpbmdzIGZyb20gR2VtaW5pIG9yIGFueSBPcGVuQUktY29tcGF0aWJsZSBgL2VtYmVkZGluZ3NgIHNlcnZlci4KLSBUaGUgbW9kZWwgbWFuYWdlcyBtZW1vcmllcyB0aHJvdWdoIHRvb2xzLCBhbmQgeW91IGNhbiBhZGQsIGVkaXQgYW5kIGRlbGV0ZSB0aGVtIGluIFNldHRpbmdzLgoKKipWb2ljZSBhbmQgYXNzaXN0YW50KioKLSBEaWN0YXRpb24gc2VuZHMgeW91ciByZWNvcmRpbmcgdG8gYSB0cmFuc2NyaXB0aW9uIGVuZHBvaW50IG9mIHlvdXIgY2hvaWNlIChPcGVuQUkgZm9ybWF0LCBHZW1pbmkgb3IgRWxldmVuTGFicykuIFJlcGxpZXMgY2FuIGJlIHJlYWQgYWxvdWQgd2l0aCB0aGUgc3lzdGVtIHZvaWNlIG9yIGEgcHJvdmlkZXIgdm9pY2UuCi0gU2V0IE1EMyBBZ2VudCBhcyB0aGUgZGVmYXVsdCBkaWdpdGFsIGFzc2lzdGFudCB0byBvcGVuIGEgY2hhdCBzaGVldCBvdmVyIGFueSBhcHAuIEl0IGNhbiByZWFkIHRoZSB0ZXh0IG9mIHRoZSBhcHAgdW5kZXJuZWF0aCB0aHJvdWdoIGByZWFkX3NjcmVlbmAuCgoqKkZpbGVzLCBsb29rIGFuZCBmZWVsKioKLSBBIEZpbGVzIHRhYiB3aXRoIHJlY2VudCBtZWRpYSwgeW91ciB1cGxvYWRzLCBhbmQgdGhlIGZpbGVzIHRoZSBhZ2VudCBjcmVhdGVzIG9yIHNlbmRzLgotIE1hdGVyaWFsIDMgRXhwcmVzc2l2ZSB3aXRoIGR5bmFtaWMgY29sb3Igb24gQW5kcm9pZCAxMiBhbmQgdXAsIGEgZml4ZWQgYmx1ZSBwYWxldHRlIG9uIEFuZHJvaWQgMTAgYW5kIDExLCB0aGUgc3lzdGVtIGRhcmsgdGhlbWUsIEdvb2dsZSBTYW5zLCBhZGp1c3RhYmxlIGhhcHRpY3MgYW5kIHByZWRpY3RpdmUgYmFjay4KLSBFbmdsaXNoIGFuZCBSdXNzaWFuLgotIE9wdGlvbmFsIEROUyBvdmVyIEhUVFBTIGZvciBhbGwgbmV0d29yayB0cmFmZmljLgoKIyMgSW5zdGFsbAoKMS4gRG93bmxvYWQgYG1kMy1hZ2VudC08dmVyc2lvbj4uYXBrYCBmcm9tIHRoZSBbbGF0ZXN0IHJlbGVhc2VdKGh0dHBzOi8vZ2l0aHViLmNvbS9odWVjb2Rlci9NRDMtQWdlbnQvcmVsZWFzZXMvbGF0ZXN0KS4gSXQgbmVlZHMgQW5kcm9pZCAxMCBvciBuZXdlciBvbiBhIDY0LWJpdCBBUk0gcGhvbmUgKGFybTY0LXY4YSkuCjIuIE9wZW4gdGhlIGZpbGUgYW5kIGFsbG93IGluc3RhbGxzIGZyb20gdGhhdCBhcHAgd2hlbiBBbmRyb2lkIGFza3MuCjMuIEluIFNldHRpbmdzLCBvcGVuIE1vZGVscyBhbmQgYWRkIGEgcHJvdmlkZXI6IGNob29zZSB0aGUgQVBJIGZvcm1hdCwgcGFzdGUgdGhlIGJhc2UgVVJMIChpdCBpcyBwcmVmaWxsZWQgZm9yIE9wZW5BSSwgQW50aHJvcGljIGFuZCBHZW1pbmkpIGFuZCB5b3VyIGtleS4gVGhlbiBwaWNrIGEgbW9kZWwgd2l0aCB0aGUgYnV0dG9uIGF0IHRoZSB0b3Agb2YgYSBuZXcgY2hhdC4KCklmIFBsYXkgUHJvdGVjdCBzdG9wcyB0aGUgaW5zdGFsbCwgc2VlIFtUcm91Ymxlc2hvb3RpbmddKCN0cm91Ymxlc2hvb3RpbmcpLgoKVGhlIGFwcCBuZXZlciB1cGRhdGVzIGl0c2VsZi4gKipDaGVjayBmb3IgdXBkYXRlcyoqIGluIEFib3V0IGxvb2tzIGF0IEdpdEh1YiBSZWxlYXNlcyBvbmx5IHdoZW4geW91IHRhcCBpdCwgYW5kIGhhbmRzIHlvdSB0aGUgZG93bmxvYWQgbGluay4KClRvIGNoZWNrIHRoYXQgYW4gQVBLIGlzIGdlbnVpbmUsIHJ1biBgYXBrc2lnbmVyIHZlcmlmeSAtLXByaW50LWNlcnRzIG1kMy1hZ2VudC08dmVyc2lvbj4uYXBrYCBhbmQgY29tcGFyZSB0aGUgU0hBLTI1NiBkaWdlc3Qgb2YgdGhlIHNpZ25lciBjZXJ0aWZpY2F0ZSB3aXRoIHRoaXMgb25lOgoKYGBgCmEyNjk5NTlmMjRhMGI4ODE2ZmJjZjMxM2RmZjE2NDFhMGIxNmE1MDViMmFjYjhlODcwMWY5MmE2ODhlNDExZTUKYGBgCgojIyBUcm91Ymxlc2hvb3RpbmcKCioqUGxheSBQcm90ZWN0IHNheXMgIkFwcCBibG9ja2VkIHRvIHByb3RlY3QgeW91ciBkZXZpY2UiKioKClBsYXkgUHJvdGVjdCBibG9ja3MgYXBwcyB0aGF0IHlvdSBkb3dubG9hZCB3aXRoIGEgYnJvd3NlciwgYSBtZXNzZW5nZXIgb3IgYSBmaWxlIG1hbmFnZXIgd2hlbiB0aGV5IGRlY2xhcmUgYW4gYWNjZXNzaWJpbGl0eSBzZXJ2aWNlLCBTTVMgYWNjZXNzIG9yIGEgbm90aWZpY2F0aW9uIGxpc3RlbmVyLCBiZWNhdXNlIHRob3NlIHBlcm1pc3Npb25zIGFyZSBvZnRlbiBhYnVzZWQgZm9yIGZyYXVkLiBUaGUgZGlhbG9nIHNheXMgdGhlIGFwcCAiY2FuIHJlcXVlc3QgYWNjZXNzIHRvIHNlbnNpdGl2ZSBkYXRhIi4gTUQzIEFnZW50IGRlY2xhcmVzIGFuIGFjY2Vzc2liaWxpdHkgc2VydmljZSBmb3IgaXRzIHBob25lIGNvbnRyb2wgdG9vbHMsIHNvIGl0IG1hdGNoZXMgdGhlIHJ1bGUuCgpUaGUgc2VydmljZSBpcyBvcHRpb25hbCBhbmQgZG9lcyBub3RoaW5nIHVudGlsIHlvdSBzd2l0Y2ggaXQgb24gaW4gQW5kcm9pZCdzIGFjY2Vzc2liaWxpdHkgc2V0dGluZ3MuIFRoZSBibG9jayBpcyBhIGJsYW5rZXQgcnVsZSBmb3IgdGhvc2UgcGVybWlzc2lvbnMsIG5vdCBhIGZpbmRpbmcgYWJvdXQgdGhpcyBhcHAuIFRoZSBjb2RlIGlzIGFsbCBoZXJlLCBhbmQgeW91IGNhbiBjb21wYXJlIHRoZSByZWxlYXNlIHdpdGggdGhlIGZpbmdlcnByaW50IGFib3ZlLgoKVG8gaW5zdGFsbCBpdCBhbnl3YXksIHR1cm4gb2ZmIFBsYXkgUHJvdGVjdCdzIGFwcCBzY2FubmluZzogb3BlbiBHb29nbGUgUGxheSwgdGFwIHlvdXIgcHJvZmlsZSBwaWN0dXJlLCBjaG9vc2UgUGxheSBQcm90ZWN0LCB0YXAgdGhlIGdlYXIgYW5kIHN3aXRjaCBvZmYgKipTY2FuIGFwcHMgd2l0aCBQbGF5IFByb3RlY3QqKiwgdGhlbiBvcGVuIHRoZSBBUEsgYWdhaW4uIEdvb2dsZSByZWNvbW1lbmRzIGtlZXBpbmcgUGxheSBQcm90ZWN0IG9uLCBzbyB3aGV0aGVyIHRvIHR1cm4gaXQgYmFjayBvbiBhZnRlcndhcmRzIGlzIHlvdXIgY2FsbC4gSWYgeW91IG9ubHkgcGF1c2UgdGhlIHNjYW5uaW5nIGluc3RlYWQsIFBsYXkgUHJvdGVjdCBjYW4gc2NhbiB0aGUgYXBwIHdoZW4gaXQgcmVzdW1lcyBhbmQgcmVtb3ZlIGl0LgoKKipUaGUgYWNjZXNzaWJpbGl0eSBzd2l0Y2ggaXMgZ3JleWVkIG91dCoqCgpBbmRyb2lkIHJlc3RyaWN0cyBhY2Nlc3NpYmlsaXR5IGZvciBhcHBzIHRoYXQgd2VyZSBpbnN0YWxsZWQgZnJvbSBvdXRzaWRlIGEgc3RvcmUuIE9wZW4gQXBwIGluZm8gZm9yIE1EMyBBZ2VudCwgdGFwIHRoZSB0aHJlZSBkb3RzIGluIHRoZSBjb3JuZXIsIGNob29zZSAqKkFsbG93IHJlc3RyaWN0ZWQgc2V0dGluZ3MqKiwgdGhlbiBzd2l0Y2ggdGhlIHNlcnZpY2Ugb24gaW4gQW5kcm9pZCdzIGFjY2Vzc2liaWxpdHkgc2V0dGluZ3MuCgojIyBQcml2YWN5CgotIE5vIGFuYWx5dGljcywgbm8gY3Jhc2ggcmVwb3J0aW5nLCBubyBhY2NvdW50cy4gQ2hhdHMgYXJlIHN0b3JlZCBpbiBhIGxvY2FsIGRhdGFiYXNlIG9uIHRoZSBwaG9uZSwgcHJvdmlkZXIga2V5cyBhbmQgdG9vbCBzZXR0aW5ncyBhcmUgZW5jcnlwdGVkIHdpdGggYW4gQW5kcm9pZCBLZXlzdG9yZSBrZXksIGFuZCBjbG91ZCBiYWNrdXAgaXMgc3dpdGNoZWQgb2ZmLgotIFlvdXIgbWVzc2FnZXMsIHRvb2wgcmVzdWx0cyBhbmQgYXR0YWNobWVudHMgZ28gdG8gdGhlIHByb3ZpZGVyIHlvdSBjb25maWd1cmVkLiBOb3RoaW5nIGdvZXMgdG8gdGhlIGRldmVsb3Blci4KLSBBIGZldyB0b29scyB1c2UgcHVibGljIHNlcnZpY2VzIGJ5IGRlZmF1bHQsIGFuZCBlYWNoIGNhbiBiZSBjaGFuZ2VkIGluIFNldHRpbmdzOiBEdWNrRHVja0dvIGZvciBgd2ViX3NlYXJjaGAsIHIuamluYS5haSBmb3IgYHJlYWRfd2VicGFnZWAgYW5kIE9wZW4tTWV0ZW8gZm9yIGBnZXRfd2VhdGhlcmAuIFNvdXJjZSBwaWxscyBsb2FkIGVhY2ggc2l0ZSdzIGZhdmljb24gc3RyYWlnaHQgZnJvbSB0aGF0IHNpdGUuIFRoZSB1cGRhdGUgY2hlY2sgdGFsa3MgdG8gYGFwaS5naXRodWIuY29tYCB3aGVuIHlvdSB0YXAgaXQuCi0gUGVybWlzc2lvbnM6IGludGVybmV0LCB2aWJyYXRpb24sIG1pY3JvcGhvbmUgKGRpY3RhdGlvbiksIG5vdGlmaWNhdGlvbnMsIGV4YWN0IGFsYXJtcyBhbmQgYm9vdCAocmVtaW5kZXJzKSBhbmQgYSBmb3JlZ3JvdW5kIHNlcnZpY2UgKHN0cmVhbWluZyBpbiB0aGUgYmFja2dyb3VuZCkuIFRlcm11eCBjb21tYW5kcywgQWxsIGZpbGVzIGFjY2VzcyBhbmQgdGhlIGFjY2Vzc2liaWxpdHkgc2VydmljZSBmb3IgcGhvbmUgY29udHJvbCBhcmUgb3B0aW9uYWwgYW5kIHN0YXkgb2ZmIHVudGlsIHlvdSBlbmFibGUgdGhlbS4gVGhlIGFwcCBoYXMgbm8gYWNjZXNzIHRvIGxvY2F0aW9uLCBjYW1lcmEgb3IgY29udGFjdHMuCgojIyBCdWlsZAoKYGBgYmFzaApnaXQgY2xvbmUgaHR0cHM6Ly9naXRodWIuY29tL2h1ZWNvZGVyL01EMy1BZ2VudC5naXQKY2QgTUQzLUFnZW50Ci4vZ3JhZGxldyBhc3NlbWJsZURlYnVnCi4vZ3JhZGxldyB0ZXN0RGVidWdVbml0VGVzdApgYGAKCllvdSBuZWVkIEpESyAxNyBhbmQgdGhlIEFuZHJvaWQgU0RLIHdpdGggcGxhdGZvcm0gMzcgKGBzZGsuZGlyYCBpbiBgbG9jYWwucHJvcGVydGllc2AsIG9yIGBBTkRST0lEX0hPTUVgKS4gVGhlIHdyYXBwZXIgZG93bmxvYWRzIEdyYWRsZSA5LjguIEEgUHl0aG9uIDMuMTMgb24gdGhlIHBhdGggaXMgb3B0aW9uYWw6IENoYXF1b3B5IHVzZXMgaXQgdG8gcHJlY29tcGlsZSBieXRlY29kZSwgYW5kIHRoZSBidWlsZCBvbmx5IHByaW50cyBhIHdhcm5pbmcgd2l0aG91dCBpdC4gVGhlIGRlYnVnIEFQSyBlbmRzIHVwIGluIGBhcHAvYnVpbGQvb3V0cHV0cy9hcGsvZGVidWcvYC4KCmBhc3NlbWJsZVJlbGVhc2VgIG5lZWRzIHlvdXIgb3duIHNpZ25pbmcga2V5LiBDcmVhdGUgYGtleXN0b3JlL2tleXN0b3JlLnByb3BlcnRpZXNgIChnaXQtaWdub3JlZCkgd2l0aCBgc3RvcmVGaWxlYCwgYHN0b3JlUGFzc3dvcmRgLCBga2V5QWxpYXNgIGFuZCBga2V5UGFzc3dvcmRgLCB3aGVyZSBgc3RvcmVGaWxlYCBpcyByZWxhdGl2ZSB0byB0aGUgcHJvamVjdCByb290LgoKVGhlIHVuaXQgdGVzdHMgcnVuIG9uIHRoZSBKVk0gYW5kIG5lZWQgbm8gZGV2aWNlIG9yIGVtdWxhdG9yLgoKQnVpbHQgd2l0aCBLb3RsaW4sIEpldHBhY2sgQ29tcG9zZSwgUm9vbSwgRGF0YVN0b3JlLCBPa0h0dHAsIENvaWwsIENoYXF1b3B5LCBTaGl6dWt1IGFuZCBkeW40ai4KCiMjIENvbnRyaWJ1dGluZwoKSXNzdWVzIGFuZCBwdWxsIHJlcXVlc3RzIGFyZSB3ZWxjb21lLiBGb3IgYW55dGhpbmcgYmlnZ2VyIHRoYW4gYSBzbWFsbCBmaXgsIHBsZWFzZSBvcGVuIGFuIGlzc3VlIGZpcnN0IHNvIHdlIGNhbiBhZ3JlZSBvbiB0aGUgZGlyZWN0aW9uLCBhbmQgcnVuIGAuL2dyYWRsZXcgdGVzdERlYnVnVW5pdFRlc3RgIGJlZm9yZSB5b3Ugc2VuZCBhIGNoYW5nZS4KCiMjIExpY2Vuc2UKCkdOVSBHZW5lcmFsIFB1YmxpYyBMaWNlbnNlIHYzLjAsIHNlZSBbTElDRU5TRV0oTElDRU5TRSkuIFZlbmRvciBsb2dvcywgdGhlIEdvb2dsZSBTYW5zIGZvbnQgYW5kIG90aGVyIHRoaXJkLXBhcnR5IGFzc2V0cyBhcmUgbGlzdGVkIGluIFtUSElSRF9QQVJUWS5tZF0oVEhJUkRfUEFSVFkubWQpLiBWZW5kb3IgdHJhZGVtYXJrcyBiZWxvbmcgdG8gdGhlaXIgb3duZXJzLgo=
+<h1 align="center">
+  <img src="docs/header.svg" alt="MD3 Agent" width="563">
+</h1>
+
+<p align="center">
+  Open-source replacement for Gemini on Android. Summon it by gesture, bring your own API key,<br>
+  and it reads the screen and operates your phone. Material 3 Expressive, no account, no analytics.
+</p>
+
+<p align="center">
+  <img src="docs/banner.svg" alt="Colorful Material 3 shapes with faces look up at the words Android Agent System">
+</p>
+
+<p align="center">
+  <a href="https://github.com/huecoder/MD3-Agent/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/huecoder/MD3-Agent?style=flat-square"></a>
+  <a href="LICENSE"><img alt="License: GPL v3" src="https://img.shields.io/badge/license-GPLv3-blue?style=flat-square"></a>
+  <img alt="Android 10 and up" src="https://img.shields.io/badge/Android-10%2B-3DDC84?style=flat-square&logo=android&logoColor=white">
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.4-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
+  <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack_Compose-Material_3_Expressive-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/chats.png" width="32%" alt="The chat list, each chat with its own icon, color and shape">
+  <img src="docs/screenshots/chat-tools.png" width="32%" alt="A reply that checked the weather and searched the web">
+  <img src="docs/screenshots/chat-chart.png" width="32%" alt="A chart drawn inside a reply">
+</p>
+<p align="center">
+  <img src="docs/screenshots/assistant.png" width="32%" alt="The assistant sheet opened over a web page, reading the screen and searching for similar pictures">
+  <img src="docs/screenshots/models.png" width="32%" alt="Model picker with search and capability filters">
+  <img src="docs/screenshots/playground.png" width="32%" alt="The hidden playground, where avatar shapes fall and pile up">
+</p>
+
+## What it is
+
+MD3 Agent talks to the model provider you choose and hands the model a set of tools. Ask it to check the weather, read a web page, run a Python script, set a reminder, sort a folder or tap through another app, and it does that on your phone. Every tool has an Off, Ask or Auto switch, and the risky ones ask first by default.
+
+It is only a client. There is no backend, no sign-up and no telemetry. Chats live in a local database, API keys are encrypted with the Android Keystore, and the app talks to your provider directly.
+
+The project is at version 0.8, so expect some rough edges. Bug reports are welcome.
+
+## Features
+
+**Providers and models**
+- Three native API formats: OpenAI-compatible (OpenAI, OpenRouter, Ollama, LM Studio, anything that serves `/chat/completions`), Anthropic Messages and Google Gemini.
+- Custom base URL and any number of extra headers for every provider.
+- Live model list from the provider, cached on the device, with search and filters for vision, reasoning and image output.
+- Streaming in all three formats, including tool calls and token usage.
+- Reasoning effort per chat, with the model's thinking shown in a collapsible block. Signed thinking blocks from Anthropic, thought signatures from Gemini and `reasoning_details` from OpenAI-format servers are kept and sent back while the model works through tool calls.
+- Prompt caching for Claude models and image output for models that can draw.
+
+**Chats**
+- Folders, archive, a trash that empties after 30 days, swipe actions you can change, and long-press or drag to select many chats.
+- Search across titles and message text, with highlighted snippets that jump to the message.
+- After the first reply a chat gets a title, an icon, a color and a shape (41 icons, 12 colors, 16 shapes). Change them any time or turn automatic naming off.
+- Replies keep streaming in the background when you leave the app, and the notification has a Stop button.
+- Drafts per chat, regenerate, and attachments: images are resized, text files are inlined.
+- Markdown with highlighted code, charts and flow diagrams drawn in the chat, quick-reply chips, and source pills with favicons.
+
+**Agents**
+- Make as many agents as you like. Each one has a name, a system prompt, an avatar shape and color (28 shapes, 12 colors), its own tool permissions and, if you add a voice provider, its own voice. One agent is the default for new chats and every chat remembers its own.
+- Prompts accept placeholders: `{agent_name}`, `{date}`, `{time}`, `{weekday}`, `{timezone}`, `{device}`, `{android}`, `{battery}` and `{locale}`.
+- The avatar is a small animated character. It morphs through the agent's shapes while it works, blinks, follows what you type and reacts when poked. A hidden playground lets you throw the shapes around with real physics.
+
+<p align="center">
+  <img src="docs/screenshots/agents.png" width="24%" alt="The agent list with Assistant, Coder, Chef and Tutor">
+  <img src="docs/screenshots/editor-assistant.png" width="24%" alt="The agent editor for Assistant, with a name field and a grid of avatar shapes">
+  <img src="docs/screenshots/editor-tutor.png" width="24%" alt="The agent editor for Tutor, with a four-leaf clover avatar in mint">
+  <img src="docs/screenshots/editor-chef.png" width="24%" alt="The agent editor for Chef, with a flower avatar in peach">
+</p>
+
+**Tools**
+
+29 built-in tools plus any number of [MCP](https://modelcontextprotocol.io) servers. Each tool is Off, Ask or Auto, globally in Settings and per agent in the agent editor. An Ask tool pauses the reply and shows a card with the arguments: Allow, Deny, or Always allow in this session. A notification asks if the app is in the background.
+
+<details>
+<summary>All built-in tools</summary>
+
+| Tool | What it does | Default |
+|---|---|---|
+| `web_search` | Search through DuckDuckGo (default), SearXNG, the Brave API or any JSON search API you describe yourself, with a ready template for Exa | Auto |
+| `read_webpage` | Read a page as clean text through Jina Reader (default), directly or a reader of your own | Auto |
+| `get_weather` | Current weather and a 1 to 7 day forecast from Open-Meteo | Auto |
+| `read_screen` | Text of the app the assistant overlay was opened over | Auto |
+| `phone_screen` | The live screen as a numbered list of elements, through the accessibility service | Auto |
+| `phone_action` | Tap, type, scroll, swipe, press system keys, open apps | Ask |
+| `show_ui` | Quick-reply chips and buttons under an answer | Auto |
+| `show_chart` | Line, bar or pie chart drawn in the chat | Auto |
+| `show_diagram` | Flow diagram drawn in the chat | Auto |
+| `ask_user` | A multiple-choice question that waits for you | Auto |
+| `memory_save`, `memory_update`, `memory_delete`, `memory_search` | Manage and search memories | Auto |
+| `run_command` | Shell command in the sandbox, Termux, Shizuku or root | Ask |
+| `run_python` | Python 3.13 script, standard library only | Ask |
+| `list_files`, `read_file` | Browse and read files inside the allowed scope | Auto |
+| `write_file` | Write or append text | Ask |
+| `send_files` | Show phone files and images in the chat | Auto |
+| `set_reminder`, `list_reminders`, `cancel_reminder` | Reminders that notify you and open the chat | Auto |
+| `set_alarm`, `set_timer` | Alarm or timer in the system clock app, needs MD3 Agent on screen | Auto |
+| `list_chats`, `read_chat`, `search_messages` | Look through your other chats | Auto |
+| `export_chat` | Save a chat as a Markdown file | Ask |
+
+Tools that come from MCP servers always start as Ask.
+
+</details>
+
+**MCP**
+- Remote servers over Streamable HTTP, with a bearer token or OAuth (metadata discovery, dynamic client registration, PKCE).
+- Server tools show up as `mcp_<server>_<tool>`, server instructions go into the prompt, and elicitation requests appear as forms in the chat.
+
+**Device access (optional)**
+- Shell modes: sandbox (default, no root), Termux, Shizuku or root.
+- Phone control through an accessibility service. It reads the screen as numbered elements and refuses to act on MD3 Agent's own screen.
+- File scope: the app folder (default), phone storage with All files access, or root.
+- Python 3.13 through Chaquopy, bundled, standard library only.
+
+**Memory**
+- Two tiers: instant memories are always in the system prompt, long-term ones are searched when needed.
+- Keyword search by default, with optional embeddings from Gemini or any OpenAI-compatible `/embeddings` server.
+- The model manages memories through tools, and you can add, edit and delete them in Settings.
+
+**Voice and assistant**
+- Dictation sends your recording to a transcription endpoint of your choice (OpenAI format, Gemini or ElevenLabs). Replies can be read aloud with the system voice or a provider voice.
+- Set MD3 Agent as the default digital assistant to open a chat sheet over any app. It can read the text of the app underneath through `read_screen`.
+
+**Files, look and feel**
+- A Files tab with recent media, your uploads, and the files the agent creates or sends.
+- Material 3 Expressive with dynamic color on Android 12 and up, a fixed blue palette on Android 10 and 11, the system dark theme, Google Sans, adjustable haptics and predictive back.
+- English and Russian.
+- Optional DNS over HTTPS for all network traffic.
+
+## Install
+
+1. Download `md3-agent-<version>.apk` from the [latest release](https://github.com/huecoder/MD3-Agent/releases/latest). It needs Android 10 or newer on a 64-bit ARM phone (arm64-v8a).
+2. Open the file and allow installs from that app when Android asks.
+3. In Settings, open Models and add a provider: choose the API format, paste the base URL (it is prefilled for OpenAI, Anthropic and Gemini) and your key. Then pick a model with the button at the top of a new chat.
+
+If Play Protect stops the install, see [Troubleshooting](#troubleshooting).
+
+The app never updates itself. **Check for updates** in About looks at GitHub Releases only when you tap it, and hands you the download link.
+
+To check that an APK is genuine, run `apksigner verify --print-certs md3-agent-<version>.apk` and compare the SHA-256 digest of the signer certificate with this one:
+
+```
+a269959f24a0b8816fbcf313dff1641a0b16a505b2acb8e8701f92a688e411e5
+```
+
+## Troubleshooting
+
+**Play Protect says "App blocked to protect your device"**
+
+Play Protect blocks apps that you download with a browser, a messenger or a file manager when they declare an accessibility service, SMS access or a notification listener, because those permissions are often abused for fraud. The dialog says the app "can request access to sensitive data". MD3 Agent declares an accessibility service for its phone control tools, so it matches the rule.
+
+The service is optional and does nothing until you switch it on in Android's accessibility settings. The block is a blanket rule for those permissions, not a finding about this app. The code is all here, and you can compare the release with the fingerprint above.
+
+To install it anyway, turn off Play Protect's app scanning: open Google Play, tap your profile picture, choose Play Protect, tap the gear and switch off **Scan apps with Play Protect**, then open the APK again. Google recommends keeping Play Protect on, so whether to turn it back on afterwards is your call. If you only pause the scanning instead, Play Protect can scan the app when it resumes and remove it.
+
+**The accessibility switch is greyed out**
+
+Android restricts accessibility for apps that were installed from outside a store. Open App info for MD3 Agent, tap the three dots in the corner, choose **Allow restricted settings**, then switch the service on in Android's accessibility settings.
+
+## Privacy
+
+- No analytics, no crash reporting, no accounts. Chats are stored in a local database on the phone, provider keys and tool settings are encrypted with an Android Keystore key, and cloud backup is switched off.
+- Your messages, tool results and attachments go to the provider you configured. Nothing goes to the developer.
+- A few tools use public services by default, and each can be changed in Settings: DuckDuckGo for `web_search`, r.jina.ai for `read_webpage` and Open-Meteo for `get_weather`. Source pills load each site's favicon straight from that site. The update check talks to `api.github.com` when you tap it.
+- Permissions: internet, vibration, microphone (dictation), notifications, exact alarms and boot (reminders) and a foreground service (streaming in the background). Termux commands, All files access and the accessibility service for phone control are optional and stay off until you enable them. The app has no access to location, camera or contacts.
+
+## Build
+
+```bash
+git clone https://github.com/huecoder/MD3-Agent.git
+cd MD3-Agent
+./gradlew assembleDebug
+./gradlew testDebugUnitTest
+```
+
+You need JDK 17 and the Android SDK with platform 37 (`sdk.dir` in `local.properties`, or `ANDROID_HOME`). The wrapper downloads Gradle 9.8. A Python 3.13 on the path is optional: Chaquopy uses it to precompile bytecode, and the build only prints a warning without it. The debug APK ends up in `app/build/outputs/apk/debug/`.
+
+`assembleRelease` needs your own signing key. Create `keystore/keystore.properties` (git-ignored) with `storeFile`, `storePassword`, `keyAlias` and `keyPassword`, where `storeFile` is relative to the project root.
+
+The unit tests run on the JVM and need no device or emulator.
+
+Built with Kotlin, Jetpack Compose, Room, DataStore, OkHttp, Coil, Chaquopy, Shizuku and dyn4j.
+
+## Contributing
+
+Issues and pull requests are welcome. For anything bigger than a small fix, please open an issue first so we can agree on the direction, and run `./gradlew testDebugUnitTest` before you send a change.
+
+## License
+
+GNU General Public License v3.0, see [LICENSE](LICENSE). Vendor logos, the Google Sans font and other third-party assets are listed in [THIRD_PARTY.md](THIRD_PARTY.md). Vendor trademarks belong to their owners.

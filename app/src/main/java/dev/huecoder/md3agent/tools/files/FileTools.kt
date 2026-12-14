@@ -1,1 +1,164 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuZmlsZXMKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5hdHRhY2htZW50cy5BdHRhY2htZW50U3RvcmUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmF0dGFjaG1lbnRzLkJ5dGVTaXplCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5hdHRhY2htZW50cy5UZXh0Rm9ybWF0cwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuY2hhbmdlcy5DaGFuZ2VTb3VyY2UKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmNoYW5nZXMuRmlsZUhpc3RvcnkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkZpbGVTY29wZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuVG9vbFBlcm1pc3Npb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlRvb2xTZXR0aW5ncwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5Ub29sU3BlYwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5maWxlcy5EZXZpY2VGaWxlcwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5maWxlcy5GaWxlQWNjZXNzRXhjZXB0aW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuVG9vbAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2xDb250ZXh0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuVG9vbEFyZ3VtZW50RXhjZXB0aW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuVG9vbE91dGNvbWUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5ib29sZWFuUHJvcGVydHkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5pbnRlZ2VyUHJvcGVydHkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5vYmplY3RTY2hlbWEKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5vcHRpb25hbEJvb2xlYW4KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5vcHRpb25hbEludAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLm9wdGlvbmFsU3RyaW5nCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMucmVxdWlyZVN0cmluZwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLnN0cmluZ1Byb3BlcnR5CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uUHJpbWl0aXZlCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uT2JqZWN0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5jb250ZW50T3JOdWxsCmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEudGV4dC5TaW1wbGVEYXRlRm9ybWF0CmltcG9ydCBqYXZhLnV0aWwuRGF0ZQppbXBvcnQgamF2YS51dGlsLkxvY2FsZQoKaW50ZXJuYWwgZnVuIGNoYW5nZVNvdXJjZShjb250ZXh0OiBUb29sQ29udGV4dCk6IENoYW5nZVNvdXJjZT8gPSBjb250ZXh0LmNhbGxJZD8ubGV0IHsgQ2hhbmdlU291cmNlKGNvbnRleHQuY2hhdElkLCBpdCkgfQoKaW50ZXJuYWwgc3VzcGVuZCBmdW4gRmlsZUhpc3Rvcnk/LnJlY29yZChzb3VyY2U6IENoYW5nZVNvdXJjZT8sIGZpbGU6IEZpbGUsIHNjb3BlOiBGaWxlU2NvcGUsIGNoYW5nZTogc3VzcGVuZCAoKSAtPiBVbml0KSB7CiAgICBpZiAodGhpcyA9PSBudWxsKSBjaGFuZ2UoKSBlbHNlIHJlY29yZGluZyhzb3VyY2UsIGZpbGUsIHNjb3BlLCBjaGFuZ2UpCn0KCmludGVybmFsIGZ1biBmaWxlU2NvcGVOb3RlKGZpbGVzOiBEZXZpY2VGaWxlcywgc2V0dGluZ3M6IFRvb2xTZXR0aW5ncyk6IFN0cmluZyB7CiAgICB2YWwgYmFzZSA9ICJGaWxlIHRvb2xzICgke0xpc3RGaWxlc1Rvb2wuTkFNRX0sICR7UmVhZEZpbGVUb29sLk5BTUV9LCAke1dyaXRlRmlsZVRvb2wuTkFNRX0sICR7RWRpdEZpbGVUb29sLk5BTUV9LCAke1NlbmRGaWxlc1Rvb2wuTkFNRX0pIHRha2UgYWJzb2x1dGUgcGF0aHM7ICIgKwogICAgICAgICJyZWxhdGl2ZSBwYXRocyByZXNvbHZlIGluc2lkZSB0aGUgYXBwIHdvcmtzcGFjZSAke2ZpbGVzLndvcmtzcGFjZS5wYXRofS4gRmlsZXMgdGhlIHVzZXIgYXR0YWNoZWQgdG8gdGhlIGNoYXQgbGl2ZSBpbiAke2ZpbGVzLmF0dGFjaG1lbnRzLnBhdGh9IGFuZCBhcmUgcmVhZGFibGUuICIgKwogICAgICAgICJUaGUgdXNlcidzIG93biBmb2xkZXIgZnJvbSB0aGUgRmlsZXMgdGFiIGlzICR7ZmlsZXMudXBsb2Fkcy5wYXRofSwgcmVhZGFibGUgYXMgd2VsbC4iCiAgICB2YWwgcmVhY2ggPSB3aGVuIChzZXR0aW5ncy5hY2Nlc3MuZmlsZXMpIHsKICAgICAgICBGaWxlU2NvcGUuQVBQIC0+ICJPbmx5IHRoZSB3b3Jrc3BhY2UsIGF0dGFjaG1lbnRzIGFuZCB0aGUgdXNlcidzIGZvbGRlciBhcmUgcmVhY2hhYmxlLCB0aGUgcmVzdCBvZiB0aGUgZGV2aWNlIGlzIG5vdC4iCiAgICAgICAgRmlsZVNjb3BlLlNIQVJFRF9TVE9SQUdFIC0+ICJUaGUgcGhvbmUncyBzaGFyZWQgc3RvcmFnZSAke2ZpbGVzLnNoYXJlZFN0b3JhZ2VQYXRofSAoRG93bmxvYWQsIERDSU0sIFBpY3R1cmVzLCBEb2N1bWVudHMgYW5kIHNvIG9uKSBpcyByZWFjaGFibGUgdG9vLCB3aXRob3V0IHJvb3QuIgogICAgICAgIEZpbGVTY29wZS5ST09UIC0+ICJBbnkgcGF0aCBvbiB0aGUgZGV2aWNlIGlzIHJlYWNoYWJsZSB0aHJvdWdoIHJvb3QuIgogICAgfQogICAgcmV0dXJuICIkYmFzZSAkcmVhY2ggVG8gY2hhbmdlIHBhcnQgb2YgYW4gZXhpc3RpbmcgZmlsZSB1c2UgJHtFZGl0RmlsZVRvb2wuTkFNRX0gaW5zdGVhZCBvZiByZXdyaXRpbmcgaXQgd2l0aCAke1dyaXRlRmlsZVRvb2wuTkFNRX0uIgp9CgpjbGFzcyBMaXN0RmlsZXNUb29sKHByaXZhdGUgdmFsIGZpbGVzOiBEZXZpY2VGaWxlcykgOiBUb29sIHsKICAgIG92ZXJyaWRlIHZhbCBzcGVjID0gVG9vbFNwZWMoCiAgICAgICAgbmFtZSA9IE5BTUUsCiAgICAgICAgZGVzY3JpcHRpb24gPSAiTGlzdHMgYSBmb2xkZXIgb24gdGhlIHBob25lOiBzdWJmb2xkZXJzIGZpcnN0LCB0aGVuIGZpbGVzIHdpdGggc2l6ZSBhbmQgbW9kaWZpY2F0aW9uIHRpbWUuIiwKICAgICAgICBwYXJhbWV0ZXJzID0gb2JqZWN0U2NoZW1hKHJlcXVpcmVkID0gZW1wdHlMaXN0KCkpIHsKICAgICAgICAgICAgc3RyaW5nUHJvcGVydHkoInBhdGgiLCAiRm9sZGVyIHBhdGgsIGRlZmF1bHRzIHRvIHRoZSBhcHAgd29ya3NwYWNlIikKICAgICAgICB9LAogICAgKQoKICAgIG92ZXJyaWRlIGZ1biBwcm9tcHROb3RlKHNldHRpbmdzOiBUb29sU2V0dGluZ3MpID0gZmlsZVNjb3BlTm90ZShmaWxlcywgc2V0dGluZ3MpCgogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gZXhlY3V0ZShhcmd1bWVudHM6IEpzb25PYmplY3QsIHNldHRpbmdzOiBUb29sU2V0dGluZ3MpOiBUb29sT3V0Y29tZSB7CiAgICAgICAgdmFsIGZvbGRlciA9IGZpbGVzLnJlc29sdmUoYXJndW1lbnRzLm9wdGlvbmFsU3RyaW5nKCJwYXRoIikub3JFbXB0eSgpKQogICAgICAgIHZhbCBlbnRyaWVzID0gZmlsZXMubGlzdChmb2xkZXIsIHNldHRpbmdzLmFjY2Vzcy5maWxlcykuc29ydGVkV2l0aChjb21wYXJlQnkoeyAhaXQuaXNEaXJlY3RvcnkgfSwgeyBpdC5uYW1lLmxvd2VyY2FzZSgpIH0pKQogICAgICAgIGlmIChlbnRyaWVzLmlzRW1wdHkoKSkgcmV0dXJuIFRvb2xPdXRjb21lKCIke2ZvbGRlci5wYXRofSBpcyBlbXB0eSIpCiAgICAgICAgdmFsIGRhdGVGb3JtYXQgPSBTaW1wbGVEYXRlRm9ybWF0KERBVEVfUEFUVEVSTiwgTG9jYWxlLlJPT1QpCiAgICAgICAgdmFsIGxpbmVzID0gZW50cmllcy50YWtlKE1BWF9FTlRSSUVTKS5tYXAgeyBlbnRyeSAtPgogICAgICAgICAgICBpZiAoZW50cnkuaXNEaXJlY3RvcnkpICIke2VudHJ5Lm5hbWV9LyIgZWxzZSAiJHtlbnRyeS5uYW1lfSAgJHtCeXRlU2l6ZS5kZXNjcmliZShlbnRyeS5zaXplQnl0ZXMpfSAgJHtkYXRlRm9ybWF0LmZvcm1hdChEYXRlKGVudHJ5Lm1vZGlmaWVkQXQpKX0iCiAgICAgICAgfQogICAgICAgIHZhbCBtb3JlID0gaWYgKGVudHJpZXMuc2l6ZSA+IE1BWF9FTlRSSUVTKSBsaXN0T2YoIuKApiAke2VudHJpZXMuc2l6ZSAtIE1BWF9FTlRSSUVTfSBtb3JlIGVudHJpZXMgbm90IHNob3duIikgZWxzZSBlbXB0eUxpc3QoKQogICAgICAgIHJldHVybiBUb29sT3V0Y29tZSgobGlzdE9mKCIke2ZvbGRlci5wYXRofSAoJHtlbnRyaWVzLnNpemV9IGVudHJpZXMpIikgKyBsaW5lcyArIG1vcmUpLmpvaW5Ub1N0cmluZygiXG4iKSkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgTkFNRSA9ICJsaXN0X2ZpbGVzIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9FTlRSSUVTID0gMjAwCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgREFURV9QQVRURVJOID0gInl5eXktTU0tZGQgSEg6bW0iCiAgICB9Cn0KCmNsYXNzIFJlYWRGaWxlVG9vbChwcml2YXRlIHZhbCBmaWxlczogRGV2aWNlRmlsZXMsIHByaXZhdGUgdmFsIHN0b3JlOiBBdHRhY2htZW50U3RvcmUpIDogVG9vbCB7CiAgICBvdmVycmlkZSB2YWwgc3BlYyA9IFRvb2xTcGVjKAogICAgICAgIG5hbWUgPSBOQU1FLAogICAgICAgIGRlc2NyaXB0aW9uID0gIlJlYWRzIGEgZmlsZSBvbiB0aGUgcGhvbmUuIFRleHQgZmlsZXMgY29tZSBiYWNrIGFzIHRleHQsIGluIHBhcnRzIGZvciBsb25nIGZpbGVzOiAiICsKICAgICAgICAgICAgIndoZW4gdGhlIHJlc3VsdCBzYXlzIGl0IGlzIHRydW5jYXRlZCwgY2FsbCBhZ2FpbiB3aXRoIHRoZSBnaXZlbiBvZmZzZXQuIEltYWdlcyBhcmUgc2hvd24gdG8geW91IHNvIHlvdSBjYW4gbG9vayBhdCB0aGVtLiAiICsKICAgICAgICAgICAgIk90aGVyIGJpbmFyeSBmaWxlcyBjYW5ub3QgYmUgcmVhZCBoZXJlLiIsCiAgICAgICAgcGFyYW1ldGVycyA9IG9iamVjdFNjaGVtYShyZXF1aXJlZCA9IGxpc3RPZigicGF0aCIpKSB7CiAgICAgICAgICAgIHN0cmluZ1Byb3BlcnR5KCJwYXRoIiwgIkZpbGUgcGF0aCIpCiAgICAgICAgICAgIGludGVnZXJQcm9wZXJ0eSgib2Zmc2V0IiwgIkNoYXJhY3RlciBvZmZzZXQgdG8gY29udGludWUgcmVhZGluZyB0ZXh0IGZyb20sIGRlZmF1bHQgMCIsIG1pbmltdW0gPSAwLCBtYXhpbXVtID0gSW50Lk1BWF9WQUxVRSkKICAgICAgICB9LAogICAgKQoKICAgIG92ZXJyaWRlIGZ1biBwcm9tcHROb3RlKHNldHRpbmdzOiBUb29sU2V0dGluZ3MpID0gZmlsZVNjb3BlTm90ZShmaWxlcywgc2V0dGluZ3MpCgogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gZXhlY3V0ZShhcmd1bWVudHM6IEpzb25PYmplY3QsIHNldHRpbmdzOiBUb29sU2V0dGluZ3MpOiBUb29sT3V0Y29tZSB7CiAgICAgICAgdmFsIGZpbGUgPSBmaWxlcy5yZXNvbHZlKGFyZ3VtZW50cy5yZXF1aXJlU3RyaW5nKCJwYXRoIikpCiAgICAgICAgdmFsIG9mZnNldCA9IChhcmd1bWVudHMub3B0aW9uYWxJbnQoIm9mZnNldCIpID86IDApLmNvZXJjZUF0TGVhc3QoMCkKICAgICAgICB2YWwgbWltZVR5cGUgPSBUZXh0Rm9ybWF0cy5ndWVzc01pbWVUeXBlKGZpbGUubmFtZSkKICAgICAgICByZXR1cm4gaWYgKG1pbWVUeXBlLnN0YXJ0c1dpdGgoImltYWdlLyIpKSB7CiAgICAgICAgICAgIHZhbCBpbWFnZSA9IGZpbGVzLndpdGhMb2NhbENvcHkoZmlsZSwgc2V0dGluZ3MuYWNjZXNzLmZpbGVzLCBNQVhfSU1BR0VfQllURVMpIHsgc3RvcmUuaW1wb3J0TG9jYWwoaXQsIGZvck1vZGVsID0gdHJ1ZSkgfQogICAgICAgICAgICBUb29sT3V0Y29tZSgiJHtmaWxlLnBhdGh9IGlzIGF0dGFjaGVkIGJlbG93IGFzIGFuIGltYWdlIiwgYXR0YWNobWVudHMgPSBsaXN0T2YoaW1hZ2UpKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHZhbCBieXRlcyA9IGZpbGVzLndpdGhMb2NhbENvcHkoZmlsZSwgc2V0dGluZ3MuYWNjZXNzLmZpbGVzLCBNQVhfVEVYVF9CWVRFUykgeyBpdC5yZWFkQnl0ZXMoKSB9CiAgICAgICAgICAgIGlmIChieXRlcy50YWtlKEJJTkFSWV9TTklGRl9CWVRFUykuYW55IHsgaXQgPT0gTlVMIH0pIHsKICAgICAgICAgICAgICAgIHRocm93IEZpbGVBY2Nlc3NFeGNlcHRpb24oIiR7ZmlsZS5uYW1lfSBpcyBhIGJpbmFyeSBmaWxlICgkbWltZVR5cGUsICR7Qnl0ZVNpemUuZGVzY3JpYmUoYnl0ZXMuc2l6ZS50b0xvbmcoKSl9KSBhbmQgY2Fubm90IGJlIHJlYWQgYXMgdGV4dCIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgVG9vbE91dGNvbWUodGV4dFBhZ2UoZmlsZSwgYnl0ZXMuZGVjb2RlVG9TdHJpbmcoKSwgb2Zmc2V0KSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdGV4dFBhZ2UoZmlsZTogRmlsZSwgdGV4dDogU3RyaW5nLCBvZmZzZXQ6IEludCk6IFN0cmluZyB7CiAgICAgICAgaWYgKHRleHQuaXNFbXB0eSgpKSByZXR1cm4gIiR7ZmlsZS5wYXRofSBpcyBlbXB0eSIKICAgICAgICBpZiAob2Zmc2V0ID49IHRleHQubGVuZ3RoKSB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oIk9mZnNldCAkb2Zmc2V0IGlzIHBhc3QgdGhlIGVuZCBvZiB0aGUgZmlsZSAoJHt0ZXh0Lmxlbmd0aH0gY2hhcmFjdGVycykiKQogICAgICAgIHZhbCBlbmQgPSBtaW5PZihvZmZzZXQgKyBNQVhfVEVYVF9DSEFSUywgdGV4dC5sZW5ndGgpCiAgICAgICAgdmFsIHRhaWwgPSBpZiAoZW5kIDwgdGV4dC5sZW5ndGgpICJcbuKAplt0cnVuY2F0ZWQgYXQgJGVuZCBvZiAke3RleHQubGVuZ3RofSBjaGFyYWN0ZXJzLCBjb250aW51ZSB3aXRoIG9mZnNldD0kZW5kXSIgZWxzZSAiIgogICAgICAgIHJldHVybiB0ZXh0LnN1YnN0cmluZyhvZmZzZXQsIGVuZCkgKyB0YWlsCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIE5BTUUgPSAicmVhZF9maWxlIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9URVhUX0NIQVJTID0gMTZfMDAwCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX1RFWFRfQllURVMgPSA0TCAqIDEwMjQgKiAxMDI0CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0lNQUdFX0JZVEVTID0gMzJMICogMTAyNCAqIDEwMjQKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBCSU5BUllfU05JRkZfQllURVMgPSA4ICogMTAyNAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE5VTDogQnl0ZSA9IDAKICAgIH0KfQoKY2xhc3MgV3JpdGVGaWxlVG9vbChwcml2YXRlIHZhbCBmaWxlczogRGV2aWNlRmlsZXMsIHByaXZhdGUgdmFsIGhpc3Rvcnk6IEZpbGVIaXN0b3J5PyA9IG51bGwpIDogVG9vbCB7CiAgICBvdmVycmlkZSB2YWwgZGVmYXVsdFBlcm1pc3Npb24gPSBUb29sUGVybWlzc2lvbi5BU0sKCiAgICBvdmVycmlkZSB2YWwgc3BlYyA9IFRvb2xTcGVjKAogICAgICAgIG5hbWUgPSBOQU1FLAogICAgICAgIGRlc2NyaXB0aW9uID0gIldyaXRlcyB0ZXh0IHRvIGEgZmlsZSBvbiB0aGUgcGhvbmUsIGNyZWF0aW5nIG1pc3NpbmcgZm9sZGVycy4gUmVwbGFjZXMgdGhlIGZpbGUgdW5sZXNzIGFwcGVuZCBpcyB0cnVlLiIsCiAgICAgICAgcGFyYW1ldGVycyA9IG9iamVjdFNjaGVtYShyZXF1aXJlZCA9IGxpc3RPZigicGF0aCIsICJjb250ZW50IikpIHsKICAgICAgICAgICAgc3RyaW5nUHJvcGVydHkoInBhdGgiLCAiRmlsZSBwYXRoIikKICAgICAgICAgICAgc3RyaW5nUHJvcGVydHkoImNvbnRlbnQiLCAiVGV4dCB0byB3cml0ZSIpCiAgICAgICAgICAgIGJvb2xlYW5Qcm9wZXJ0eSgiYXBwZW5kIiwgIkFkZCB0byB0aGUgZW5kIG9mIHRoZSBmaWxlIGluc3RlYWQgb2YgcmVwbGFjaW5nIGl0IikKICAgICAgICB9LAogICAgKQoKICAgIG92ZXJyaWRlIGZ1biBwcm9tcHROb3RlKHNldHRpbmdzOiBUb29sU2V0dGluZ3MpID0gZmlsZVNjb3BlTm90ZShmaWxlcywgc2V0dGluZ3MpCgogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gZXhlY3V0ZShhcmd1bWVudHM6IEpzb25PYmplY3QsIHNldHRpbmdzOiBUb29sU2V0dGluZ3MpOiBUb29sT3V0Y29tZSA9IHdyaXRlKGFyZ3VtZW50cywgc2V0dGluZ3MsIG51bGwpCgogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gZXhlY3V0ZShhcmd1bWVudHM6IEpzb25PYmplY3QsIHNldHRpbmdzOiBUb29sU2V0dGluZ3MsIGNvbnRleHQ6IFRvb2xDb250ZXh0KTogVG9vbE91dGNvbWUgPQogICAgICAgIHdyaXRlKGFyZ3VtZW50cywgc2V0dGluZ3MsIGNoYW5nZVNvdXJjZShjb250ZXh0KSkKCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIHdyaXRlKGFyZ3VtZW50czogSnNvbk9iamVjdCwgc2V0dGluZ3M6IFRvb2xTZXR0aW5ncywgc291cmNlOiBDaGFuZ2VTb3VyY2U/KTogVG9vbE91dGNvbWUgewogICAgICAgIHZhbCBmaWxlID0gZmlsZXMucmVzb2x2ZShhcmd1bWVudHMucmVxdWlyZVN0cmluZygicGF0aCIpKQogICAgICAgIHZhbCBjb250ZW50ID0gKGFyZ3VtZW50c1siY29udGVudCJdIGFzPyBKc29uUHJpbWl0aXZlKT8uY29udGVudE9yTnVsbAogICAgICAgICAgICA/OiB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oIkEgc3RyaW5nIHBhcmFtZXRlciAnY29udGVudCcgaXMgcmVxdWlyZWQiKQogICAgICAgIHZhbCBhcHBlbmQgPSBhcmd1bWVudHMub3B0aW9uYWxCb29sZWFuKCJhcHBlbmQiKSA/OiBmYWxzZQogICAgICAgIHZhbCBieXRlcyA9IGNvbnRlbnQuZW5jb2RlVG9CeXRlQXJyYXkoKQogICAgICAgIGhpc3RvcnkucmVjb3JkKHNvdXJjZSwgZmlsZSwgc2V0dGluZ3MuYWNjZXNzLmZpbGVzKSB7IGZpbGVzLndyaXRlKGZpbGUsIHNldHRpbmdzLmFjY2Vzcy5maWxlcywgYnl0ZXMsIGFwcGVuZCkgfQogICAgICAgIHZhbCB2ZXJiID0gaWYgKGFwcGVuZCkgIkFwcGVuZGVkIiBlbHNlICJXcm90ZSIKICAgICAgICByZXR1cm4gVG9vbE91dGNvbWUoIiR2ZXJiICR7Qnl0ZVNpemUuZGVzY3JpYmUoYnl0ZXMuc2l6ZS50b0xvbmcoKSl9IHRvICR7ZmlsZS5wYXRofSIpCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIE5BTUUgPSAid3JpdGVfZmlsZSIKICAgIH0KfQo=
+package dev.huecoder.md3agent.tools.files
+
+import dev.huecoder.md3agent.data.attachments.AttachmentStore
+import dev.huecoder.md3agent.data.attachments.ByteSize
+import dev.huecoder.md3agent.data.attachments.TextFormats
+import dev.huecoder.md3agent.data.changes.ChangeSource
+import dev.huecoder.md3agent.data.changes.FileHistory
+import dev.huecoder.md3agent.data.settings.FileScope
+import dev.huecoder.md3agent.data.settings.ToolPermission
+import dev.huecoder.md3agent.data.settings.ToolSettings
+import dev.huecoder.md3agent.llm.ToolSpec
+import dev.huecoder.md3agent.system.files.DeviceFiles
+import dev.huecoder.md3agent.system.files.FileAccessException
+import dev.huecoder.md3agent.tools.Tool
+import dev.huecoder.md3agent.tools.ToolContext
+import dev.huecoder.md3agent.tools.ToolArgumentException
+import dev.huecoder.md3agent.tools.ToolOutcome
+import dev.huecoder.md3agent.tools.booleanProperty
+import dev.huecoder.md3agent.tools.integerProperty
+import dev.huecoder.md3agent.tools.objectSchema
+import dev.huecoder.md3agent.tools.optionalBoolean
+import dev.huecoder.md3agent.tools.optionalInt
+import dev.huecoder.md3agent.tools.optionalString
+import dev.huecoder.md3agent.tools.requireString
+import dev.huecoder.md3agent.tools.stringProperty
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.contentOrNull
+import java.io.File
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
+internal fun changeSource(context: ToolContext): ChangeSource? = context.callId?.let { ChangeSource(context.chatId, it) }
+
+internal suspend fun FileHistory?.record(source: ChangeSource?, file: File, scope: FileScope, change: suspend () -> Unit) {
+    if (this == null) change() else recording(source, file, scope, change)
+}
+
+internal fun fileScopeNote(files: DeviceFiles, settings: ToolSettings): String {
+    val base = "File tools (${ListFilesTool.NAME}, ${ReadFileTool.NAME}, ${WriteFileTool.NAME}, ${EditFileTool.NAME}, ${SendFilesTool.NAME}) take absolute paths; " +
+        "relative paths resolve inside the app workspace ${files.workspace.path}. Files the user attached to the chat live in ${files.attachments.path} and are readable. " +
+        "The user's own folder from the Files tab is ${files.uploads.path}, readable as well."
+    val reach = when (settings.access.files) {
+        FileScope.APP -> "Only the workspace, attachments and the user's folder are reachable, the rest of the device is not."
+        FileScope.SHARED_STORAGE -> "The phone's shared storage ${files.sharedStoragePath} (Download, DCIM, Pictures, Documents and so on) is reachable too, without root."
+        FileScope.ROOT -> "Any path on the device is reachable through root."
+    }
+    return "$base $reach To change part of an existing file use ${EditFileTool.NAME} instead of rewriting it with ${WriteFileTool.NAME}."
+}
+
+class ListFilesTool(private val files: DeviceFiles) : Tool {
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Lists a folder on the phone: subfolders first, then files with size and modification time.",
+        parameters = objectSchema(required = emptyList()) {
+            stringProperty("path", "Folder path, defaults to the app workspace")
+        },
+    )
+
+    override fun promptNote(settings: ToolSettings) = fileScopeNote(files, settings)
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings): ToolOutcome {
+        val folder = files.resolve(arguments.optionalString("path").orEmpty())
+        val entries = files.list(folder, settings.access.files).sortedWith(compareBy({ !it.isDirectory }, { it.name.lowercase() }))
+        if (entries.isEmpty()) return ToolOutcome("${folder.path} is empty")
+        val dateFormat = SimpleDateFormat(DATE_PATTERN, Locale.ROOT)
+        val lines = entries.take(MAX_ENTRIES).map { entry ->
+            if (entry.isDirectory) "${entry.name}/" else "${entry.name}  ${ByteSize.describe(entry.sizeBytes)}  ${dateFormat.format(Date(entry.modifiedAt))}"
+        }
+        val more = if (entries.size > MAX_ENTRIES) listOf("… ${entries.size - MAX_ENTRIES} more entries not shown") else emptyList()
+        return ToolOutcome((listOf("${folder.path} (${entries.size} entries)") + lines + more).joinToString("\n"))
+    }
+
+    companion object {
+        const val NAME = "list_files"
+        private const val MAX_ENTRIES = 200
+        private const val DATE_PATTERN = "yyyy-MM-dd HH:mm"
+    }
+}
+
+class ReadFileTool(private val files: DeviceFiles, private val store: AttachmentStore) : Tool {
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Reads a file on the phone. Text files come back as text, in parts for long files: " +
+            "when the result says it is truncated, call again with the given offset. Images are shown to you so you can look at them. " +
+            "Other binary files cannot be read here.",
+        parameters = objectSchema(required = listOf("path")) {
+            stringProperty("path", "File path")
+            integerProperty("offset", "Character offset to continue reading text from, default 0", minimum = 0, maximum = Int.MAX_VALUE)
+        },
+    )
+
+    override fun promptNote(settings: ToolSettings) = fileScopeNote(files, settings)
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings): ToolOutcome {
+        val file = files.resolve(arguments.requireString("path"))
+        val offset = (arguments.optionalInt("offset") ?: 0).coerceAtLeast(0)
+        val mimeType = TextFormats.guessMimeType(file.name)
+        return if (mimeType.startsWith("image/")) {
+            val image = files.withLocalCopy(file, settings.access.files, MAX_IMAGE_BYTES) { store.importLocal(it, forModel = true) }
+            ToolOutcome("${file.path} is attached below as an image", attachments = listOf(image))
+        } else {
+            val bytes = files.withLocalCopy(file, settings.access.files, MAX_TEXT_BYTES) { it.readBytes() }
+            if (bytes.take(BINARY_SNIFF_BYTES).any { it == NUL }) {
+                throw FileAccessException("${file.name} is a binary file ($mimeType, ${ByteSize.describe(bytes.size.toLong())}) and cannot be read as text")
+            }
+            ToolOutcome(textPage(file, bytes.decodeToString(), offset))
+        }
+    }
+
+    private fun textPage(file: File, text: String, offset: Int): String {
+        if (text.isEmpty()) return "${file.path} is empty"
+        if (offset >= text.length) throw ToolArgumentException("Offset $offset is past the end of the file (${text.length} characters)")
+        val end = minOf(offset + MAX_TEXT_CHARS, text.length)
+        val tail = if (end < text.length) "\n…[truncated at $end of ${text.length} characters, continue with offset=$end]" else ""
+        return text.substring(offset, end) + tail
+    }
+
+    companion object {
+        const val NAME = "read_file"
+        private const val MAX_TEXT_CHARS = 16_000
+        private const val MAX_TEXT_BYTES = 4L * 1024 * 1024
+        private const val MAX_IMAGE_BYTES = 32L * 1024 * 1024
+        private const val BINARY_SNIFF_BYTES = 8 * 1024
+        private const val NUL: Byte = 0
+    }
+}
+
+class WriteFileTool(private val files: DeviceFiles, private val history: FileHistory? = null) : Tool {
+    override val defaultPermission = ToolPermission.ASK
+
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Writes text to a file on the phone, creating missing folders. Replaces the file unless append is true.",
+        parameters = objectSchema(required = listOf("path", "content")) {
+            stringProperty("path", "File path")
+            stringProperty("content", "Text to write")
+            booleanProperty("append", "Add to the end of the file instead of replacing it")
+        },
+    )
+
+    override fun promptNote(settings: ToolSettings) = fileScopeNote(files, settings)
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings): ToolOutcome = write(arguments, settings, null)
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings, context: ToolContext): ToolOutcome =
+        write(arguments, settings, changeSource(context))
+
+    private suspend fun write(arguments: JsonObject, settings: ToolSettings, source: ChangeSource?): ToolOutcome {
+        val file = files.resolve(arguments.requireString("path"))
+        val content = (arguments["content"] as? JsonPrimitive)?.contentOrNull
+            ?: throw ToolArgumentException("A string parameter 'content' is required")
+        val append = arguments.optionalBoolean("append") ?: false
+        val bytes = content.encodeToByteArray()
+        history.record(source, file, settings.access.files) { files.write(file, settings.access.files, bytes, append) }
+        val verb = if (append) "Appended" else "Wrote"
+        return ToolOutcome("$verb ${ByteSize.describe(bytes.size.toLong())} to ${file.path}")
+    }
+
+    companion object {
+        const val NAME = "write_file"
+    }
+}

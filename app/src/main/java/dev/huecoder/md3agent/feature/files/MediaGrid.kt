@@ -1,1 +1,130 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5maWxlcwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuYW5pbWF0ZURwQXNTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLkV4cGVyaW1lbnRhbEZvdW5kYXRpb25BcGkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5iYWNrZ3JvdW5kCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uYm9yZGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uY29tYmluZWRDbGlja2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQm94CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlBhZGRpbmdWYWx1ZXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuYXNwZWN0UmF0aW8KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5zaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF6eS5ncmlkLkdyaWRDZWxscwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxhenkuZ3JpZC5MYXp5VmVydGljYWxHcmlkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF6eS5ncmlkLml0ZW1zSW5kZXhlZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxhenkuZ3JpZC5yZW1lbWJlckxhenlHcmlkU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5DaXJjbGVTaGFwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlclVwZGF0ZWRTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZHJhdy5jbGlwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmxheW91dC5Db250ZW50U2NhbGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy5zZWxlY3RlZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5zZW1hbnRpY3Muc2VtYW50aWNzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuRHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29pbDMuY29tcG9zZS5Bc3luY0ltYWdlCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLk1hdGVyaWFsU3ltYm9scwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkNoZWNrCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZmlsZXMuVmlld2FibGVGaWxlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5ob21lLmRyYWdUb1NlbGVjdAoKQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIE1lZGlhR3JpZCgKICAgIGltYWdlczogTGlzdDxWaWV3YWJsZUZpbGU+LAogICAgc2VsZWN0aW9uOiBTZXQ8U3RyaW5nPiwKICAgIHRvcFBhZGRpbmc6IERwLAogICAgb25PcGVuOiAoaW5kZXg6IEludCkgLT4gVW5pdCwKICAgIG9uVG9nZ2xlOiAoVmlld2FibGVGaWxlKSAtPiBVbml0LAogICAgb25TZWxlY3RSYW5nZTogKGFuY2hvcjogU3RyaW5nLCBjdXJyZW50OiBTdHJpbmcpIC0+IFVuaXQsCiAgICBvblJhbmdlRW5kOiAoKSAtPiBVbml0LAopIHsKICAgIHZhbCBncmlkU3RhdGUgPSByZW1lbWJlckxhenlHcmlkU3RhdGUoKQogICAgdmFsIHNjb3BlID0gcmVtZW1iZXJDb3JvdXRpbmVTY29wZSgpCiAgICB2YWwgcGF0aHMgPSBpbWFnZXMubWFwIHsgaXQuZmlsZS5wYXRoIH0udG9TZXQoKQogICAgdmFsIGlzSW1hZ2UgYnkgcmVtZW1iZXJVcGRhdGVkU3RhdGU8KEFueSkgLT4gQm9vbGVhbj4geyBrZXkgLT4ga2V5IGluIHBhdGhzIH0KICAgIExhenlWZXJ0aWNhbEdyaWQoCiAgICAgICAgc3RhdGUgPSBncmlkU3RhdGUsCiAgICAgICAgY29sdW1ucyA9IEdyaWRDZWxscy5BZGFwdGl2ZShDRUxMX1NJWkUpLAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhTaXplKCkKICAgICAgICAgICAgLmRyYWdUb1NlbGVjdChncmlkU3RhdGUsIHNjb3BlLCBpc1NlbGVjdGFibGUgPSB7IGlzSW1hZ2UoaXQpIH0sIG9uUmFuZ2UgPSBvblNlbGVjdFJhbmdlLCBvbkVuZCA9IG9uUmFuZ2VFbmQpLAogICAgICAgIGNvbnRlbnRQYWRkaW5nID0gUGFkZGluZ1ZhbHVlcyhzdGFydCA9IDEyLmRwLCBlbmQgPSAxMi5kcCwgdG9wID0gdG9wUGFkZGluZywgYm90dG9tID0gMjQuZHApLAogICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KEdBUCksCiAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KEdBUCksCiAgICApIHsKICAgICAgICBpdGVtc0luZGV4ZWQoaW1hZ2VzLCBrZXkgPSB7IF8sIGltYWdlIC0+IGltYWdlLmZpbGUucGF0aCB9KSB7IGluZGV4LCBpbWFnZSAtPgogICAgICAgICAgICBNZWRpYVRpbGUoCiAgICAgICAgICAgICAgICBpbWFnZSA9IGltYWdlLAogICAgICAgICAgICAgICAgc2VsZWN0ZWQgPSBpbWFnZS5maWxlLnBhdGggaW4gc2VsZWN0aW9uLAogICAgICAgICAgICAgICAgc2VsZWN0aW5nID0gc2VsZWN0aW9uLmlzTm90RW1wdHkoKSwKICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IGlmIChzZWxlY3Rpb24uaXNFbXB0eSgpKSBvbk9wZW4oaW5kZXgpIGVsc2Ugb25Ub2dnbGUoaW1hZ2UpIH0sCiAgICAgICAgICAgICAgICBvbkxvbmdDbGljayA9IHsgb25Ub2dnbGUoaW1hZ2UpIH0sCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmFuaW1hdGVJdGVtKCksCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9Cn0KCkBPcHRJbihFeHBlcmltZW50YWxGb3VuZGF0aW9uQXBpOjpjbGFzcykKQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIE1lZGlhVGlsZSgKICAgIGltYWdlOiBWaWV3YWJsZUZpbGUsCiAgICBzZWxlY3RlZDogQm9vbGVhbiwKICAgIHNlbGVjdGluZzogQm9vbGVhbiwKICAgIG9uQ2xpY2s6ICgpIC0+IFVuaXQsCiAgICBvbkxvbmdDbGljazogKCkgLT4gVW5pdCwKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAopIHsKICAgIHZhbCBpbnNldCBieSBhbmltYXRlRHBBc1N0YXRlKGlmIChzZWxlY3RlZCkgU0VMRUNURURfSU5TRVQgZWxzZSAwLmRwLCBsYWJlbCA9ICJ0aWxlLWluc2V0IikKICAgIEJveCgKICAgICAgICBtb2RpZmllcgogICAgICAgICAgICAuYXNwZWN0UmF0aW8oMWYpCiAgICAgICAgICAgIC5zZW1hbnRpY3MgeyB0aGlzLnNlbGVjdGVkID0gc2VsZWN0ZWQgfQogICAgICAgICAgICAuY2xpcChNYXRlcmlhbFRoZW1lLnNoYXBlcy5tZWRpdW0pCiAgICAgICAgICAgIC5jb21iaW5lZENsaWNrYWJsZShvbkNsaWNrID0gb25DbGljaywgb25Mb25nQ2xpY2sgPSBvbkxvbmdDbGljaywgb25Mb25nQ2xpY2tMYWJlbCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmhvbWVfc2VsZWN0KSksCiAgICApIHsKICAgICAgICBBc3luY0ltYWdlKAogICAgICAgICAgICBtb2RlbCA9IGltYWdlLmZpbGUsCiAgICAgICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9IGltYWdlLm5hbWUsCiAgICAgICAgICAgIGNvbnRlbnRTY2FsZSA9IENvbnRlbnRTY2FsZS5Dcm9wLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhTaXplKCkucGFkZGluZyhpbnNldCkuY2xpcChNYXRlcmlhbFRoZW1lLnNoYXBlcy5tZWRpdW0pLAogICAgICAgICkKICAgICAgICBpZiAoc2VsZWN0aW5nKSBTZWxlY3Rpb25NYXJrKHNlbGVjdGVkLCBNb2RpZmllci5hbGlnbihBbGlnbm1lbnQuVG9wU3RhcnQpLnBhZGRpbmcoTUFSS19NQVJHSU4pKQogICAgfQp9CgpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gU2VsZWN0aW9uTWFyayhzZWxlY3RlZDogQm9vbGVhbiwgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIpIHsKICAgIHZhbCBjb2xvcnMgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lCiAgICBCb3goCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllcgogICAgICAgICAgICAuc2l6ZShNQVJLX1NJWkUpCiAgICAgICAgICAgIC5jbGlwKENpcmNsZVNoYXBlKQogICAgICAgICAgICAuYmFja2dyb3VuZChpZiAoc2VsZWN0ZWQpIGNvbG9ycy5wcmltYXJ5IGVsc2UgQ29sb3IuQmxhY2suY29weShhbHBoYSA9IE1BUktfU0NSSU1fQUxQSEEpKQogICAgICAgICAgICAudGhlbihpZiAoc2VsZWN0ZWQpIE1vZGlmaWVyIGVsc2UgTW9kaWZpZXIuYm9yZGVyKE1BUktfQk9SREVSLCBDb2xvci5XaGl0ZSwgQ2lyY2xlU2hhcGUpKSwKICAgICAgICBjb250ZW50QWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlciwKICAgICkgewogICAgICAgIGlmIChzZWxlY3RlZCkgSWNvbihNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5DaGVjaywgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCwgdGludCA9IGNvbG9ycy5vblByaW1hcnksIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZShNQVJLX0lDT04pKQogICAgfQp9Cgpwcml2YXRlIHZhbCBDRUxMX1NJWkUgPSAxMDguZHAKcHJpdmF0ZSB2YWwgR0FQID0gNC5kcApwcml2YXRlIHZhbCBTRUxFQ1RFRF9JTlNFVCA9IDEwLmRwCnByaXZhdGUgdmFsIE1BUktfU0laRSA9IDI0LmRwCnByaXZhdGUgdmFsIE1BUktfSUNPTiA9IDE2LmRwCnByaXZhdGUgdmFsIE1BUktfTUFSR0lOID0gMTAuZHAKcHJpdmF0ZSB2YWwgTUFSS19CT1JERVIgPSAyLmRwCnByaXZhdGUgY29uc3QgdmFsIE1BUktfU0NSSU1fQUxQSEEgPSAwLjNmCg==
+package dev.huecoder.md3agent.feature.files
+
+import androidx.compose.animation.core.animateDpAsState
+import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.combinedClickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
+import androidx.compose.foundation.lazy.grid.itemsIndexed
+import androidx.compose.foundation.lazy.grid.rememberLazyGridState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import coil3.compose.AsyncImage
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Check
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.files.ViewableFile
+import dev.huecoder.md3agent.feature.home.dragToSelect
+
+@Composable
+internal fun MediaGrid(
+    images: List<ViewableFile>,
+    selection: Set<String>,
+    topPadding: Dp,
+    onOpen: (index: Int) -> Unit,
+    onToggle: (ViewableFile) -> Unit,
+    onSelectRange: (anchor: String, current: String) -> Unit,
+    onRangeEnd: () -> Unit,
+) {
+    val gridState = rememberLazyGridState()
+    val scope = rememberCoroutineScope()
+    val paths = images.map { it.file.path }.toSet()
+    val isImage by rememberUpdatedState<(Any) -> Boolean> { key -> key in paths }
+    LazyVerticalGrid(
+        state = gridState,
+        columns = GridCells.Adaptive(CELL_SIZE),
+        modifier = Modifier
+            .fillMaxSize()
+            .dragToSelect(gridState, scope, isSelectable = { isImage(it) }, onRange = onSelectRange, onEnd = onRangeEnd),
+        contentPadding = PaddingValues(start = 12.dp, end = 12.dp, top = topPadding, bottom = 24.dp),
+        horizontalArrangement = Arrangement.spacedBy(GAP),
+        verticalArrangement = Arrangement.spacedBy(GAP),
+    ) {
+        itemsIndexed(images, key = { _, image -> image.file.path }) { index, image ->
+            MediaTile(
+                image = image,
+                selected = image.file.path in selection,
+                selecting = selection.isNotEmpty(),
+                onClick = { if (selection.isEmpty()) onOpen(index) else onToggle(image) },
+                onLongClick = { onToggle(image) },
+                modifier = Modifier.animateItem(),
+            )
+        }
+    }
+}
+
+@OptIn(ExperimentalFoundationApi::class)
+@Composable
+internal fun MediaTile(
+    image: ViewableFile,
+    selected: Boolean,
+    selecting: Boolean,
+    onClick: () -> Unit,
+    onLongClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val inset by animateDpAsState(if (selected) SELECTED_INSET else 0.dp, label = "tile-inset")
+    Box(
+        modifier
+            .aspectRatio(1f)
+            .semantics { this.selected = selected }
+            .clip(MaterialTheme.shapes.medium)
+            .combinedClickable(onClick = onClick, onLongClick = onLongClick, onLongClickLabel = stringResource(R.string.home_select)),
+    ) {
+        AsyncImage(
+            model = image.file,
+            contentDescription = image.name,
+            contentScale = ContentScale.Crop,
+            modifier = Modifier.fillMaxSize().padding(inset).clip(MaterialTheme.shapes.medium),
+        )
+        if (selecting) SelectionMark(selected, Modifier.align(Alignment.TopStart).padding(MARK_MARGIN))
+    }
+}
+
+@Composable
+internal fun SelectionMark(selected: Boolean, modifier: Modifier = Modifier) {
+    val colors = MaterialTheme.colorScheme
+    Box(
+        modifier = modifier
+            .size(MARK_SIZE)
+            .clip(CircleShape)
+            .background(if (selected) colors.primary else Color.Black.copy(alpha = MARK_SCRIM_ALPHA))
+            .then(if (selected) Modifier else Modifier.border(MARK_BORDER, Color.White, CircleShape)),
+        contentAlignment = Alignment.Center,
+    ) {
+        if (selected) Icon(MaterialSymbols.Rounded.Check, contentDescription = null, tint = colors.onPrimary, modifier = Modifier.size(MARK_ICON))
+    }
+}
+
+private val CELL_SIZE = 108.dp
+private val GAP = 4.dp
+private val SELECTED_INSET = 10.dp
+private val MARK_SIZE = 24.dp
+private val MARK_ICON = 16.dp
+private val MARK_MARGIN = 10.dp
+private val MARK_BORDER = 2.dp
+private const val MARK_SCRIM_ALPHA = 0.3f

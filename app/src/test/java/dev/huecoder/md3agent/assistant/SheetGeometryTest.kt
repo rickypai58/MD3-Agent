@@ -1,1 +1,92 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuYXNzaXN0YW50CgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFNoZWV0R2VvbWV0cnlUZXN0IHsKICAgIHByaXZhdGUgdmFsIHdpbmRvd0hlaWdodCA9IDIwMDBmCiAgICBwcml2YXRlIHZhbCBoYWxmSGVpZ2h0ID0gOTAwZgogICAgcHJpdmF0ZSB2YWwgcGFuZWwgPSBTaGVldEdlb21ldHJ5KHdpbmRvd0hlaWdodCwgaGFsZkhlaWdodCwgY29tcGFjdEhlaWdodCA9IG51bGwpCiAgICBwcml2YXRlIHZhbCBjb21wYWN0ID0gU2hlZXRHZW9tZXRyeSh3aW5kb3dIZWlnaHQsIGhhbGZIZWlnaHQsIGNvbXBhY3RIZWlnaHQgPSAzMDBmKQoKICAgIEBUZXN0CiAgICBmdW4gYHBhbmVsIGFuY2hvcnMgc2l0IHdoZXJlIHRoZSBzaGVldCBpcyBmdWxsLCBoYWxmIGFuZCBoaWRkZW5gKCkgewogICAgICAgIHZhbCBhbmNob3JzID0gcGFuZWwuYW5jaG9ycygpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDBmLCBhbmNob3JzLnBvc2l0aW9uT2YoU2hlZXRWYWx1ZS5GdWxsKSwgMGYpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDExMDBmLCBhbmNob3JzLnBvc2l0aW9uT2YoU2hlZXRWYWx1ZS5IYWxmKSwgMGYpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIwMDBmLCBhbmNob3JzLnBvc2l0aW9uT2YoU2hlZXRWYWx1ZS5IaWRkZW4pLCAwZikKICAgICAgICBhc3NlcnRUcnVlKGFuY2hvcnMucG9zaXRpb25PZihTaGVldFZhbHVlLkNvbXBhY3QpLmlzTmFOKCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgY29tcGFjdCBhZGRzIGFuIGFuY2hvciBiZXR3ZWVuIGhhbGYgYW5kIGhpZGRlbmAoKSB7CiAgICAgICAgdmFsIGFuY2hvcnMgPSBjb21wYWN0LmFuY2hvcnMoKQogICAgICAgIGFzc2VydEVxdWFscygxNzAwZiwgYW5jaG9ycy5wb3NpdGlvbk9mKFNoZWV0VmFsdWUuQ29tcGFjdCksIDBmKQogICAgICAgIGFzc2VydFRydWUoYW5jaG9ycy5wb3NpdGlvbk9mKFNoZWV0VmFsdWUuSGFsZikgPCBhbmNob3JzLnBvc2l0aW9uT2YoU2hlZXRWYWx1ZS5Db21wYWN0KSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB3aXRob3V0IGEga2V5Ym9hcmQgdGhlIHNoZWV0IHRvcCBpcyB0aGUgZHJhZ2dlZCBvZmZzZXRgKCkgewogICAgICAgIGxpc3RPZigwZiwgNDAwZiwgMTEwMGYsIDE1MDBmLCAyMDAwZikuZm9yRWFjaCB7IG9mZnNldCAtPgogICAgICAgICAgICBhc3NlcnRFcXVhbHMob2Zmc2V0LCBwYW5lbC50b3Aob2Zmc2V0LCBrZXlib2FyZCA9IDBmKSwgMC4wMWYpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEga2V5Ym9hcmQgbGlmdHMgdGhlIGhhbGYgcG9zaXRpb24gYWJvdmUgaXQgYW5kIHNocmlua3MgdGhlIHNoZWV0IHRvIHRoZSBhdmFpbGFibGUgc3BhY2VgKCkgewogICAgICAgIHZhbCBrZXlib2FyZCA9IDgwMGYKICAgICAgICB2YWwgYXZhaWxhYmxlID0gd2luZG93SGVpZ2h0IC0ga2V5Ym9hcmQKICAgICAgICB2YWwgdG9wID0gcGFuZWwudG9wKHBhbmVsLmhhbGZPZmZzZXQsIGtleWJvYXJkKQogICAgICAgIGFzc2VydEVxdWFscyhhdmFpbGFibGUgLSBhdmFpbGFibGUgKiAwLjdmLCB0b3AsIDAuMDFmKQogICAgICAgIGFzc2VydFRydWUodG9wIDwgcGFuZWwuaGFsZk9mZnNldCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB0aGUgZnVsbCBwb3NpdGlvbiBzdGF5cyBhdCB0aGUgdG9wIHdoYXRldmVyIHRoZSBrZXlib2FyZCBkb2VzYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoMGYsIHBhbmVsLnRvcCgwZiwga2V5Ym9hcmQgPSA4MDBmKSwgMGYpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdGhlIHRvcCBtb3ZlcyBzbW9vdGhseSB3aXRoIHRoZSBrZXlib2FyZCB3aGlsZSB0aGUgc2hlZXQgcmVzdHMgYXQgaGFsZmAoKSB7CiAgICAgICAgdmFyIHByZXZpb3VzID0gcGFuZWwudG9wKHBhbmVsLmhhbGZPZmZzZXQsIGtleWJvYXJkID0gMGYpCiAgICAgICAgKDEuLjgwKS5mb3JFYWNoIHsgc3RlcCAtPgogICAgICAgICAgICB2YWwgdG9wID0gcGFuZWwudG9wKHBhbmVsLmhhbGZPZmZzZXQsIGtleWJvYXJkID0gc3RlcCAqIDEwZikKICAgICAgICAgICAgYXNzZXJ0VHJ1ZSh0b3AgPD0gcHJldmlvdXMpCiAgICAgICAgICAgIHByZXZpb3VzID0gdG9wCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRoZSB0b3AgbmV2ZXIgZGVjcmVhc2VzIGFzIHRoZSBzaGVldCBpcyBkcmFnZ2VkIGRvd25gKCkgewogICAgICAgIHZhbCBrZXlib2FyZCA9IDcwMGYKICAgICAgICB2YXIgcHJldmlvdXMgPSAtMWYKICAgICAgICAoMC4uMjAwKS5mb3JFYWNoIHsgc3RlcCAtPgogICAgICAgICAgICB2YWwgdG9wID0gY29tcGFjdC50b3Aoc3RlcCAqIDEwZiwga2V5Ym9hcmQpCiAgICAgICAgICAgIGFzc2VydFRydWUodG9wID49IHByZXZpb3VzKQogICAgICAgICAgICBwcmV2aW91cyA9IHRvcAogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBjb21wYWN0IGNvbnRlbnQgcmVzdHMgcmlnaHQgYWJvdmUgdGhlIGtleWJvYXJkYCgpIHsKICAgICAgICB2YWwga2V5Ym9hcmQgPSA3MDBmCiAgICAgICAgYXNzZXJ0RXF1YWxzKHdpbmRvd0hlaWdodCAtIGtleWJvYXJkIC0gMzAwZiwgY29tcGFjdC50b3AoY29tcGFjdC5jb21wYWN0T2Zmc2V0ISEsIGtleWJvYXJkKSwgMC4wMWYpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgY2hyb21lIGlzIGhpZGRlbiBhdCBjb21wYWN0IGFuZCBjb21wbGV0ZSBhdCBoYWxmYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoMGYsIGNvbXBhY3QuY2hyb21lKGNvbXBhY3QuY29tcGFjdE9mZnNldCEhKSwgMGYpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDFmLCBjb21wYWN0LmNocm9tZShjb21wYWN0LmhhbGZPZmZzZXQpLCAwZikKICAgICAgICBhc3NlcnRFcXVhbHMoMWYsIGNvbXBhY3QuY2hyb21lKDBmKSwgMGYpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDBmLCBjb21wYWN0LmNocm9tZSh3aW5kb3dIZWlnaHQpLCAwZikKICAgICAgICBhc3NlcnRFcXVhbHMoMWYsIHBhbmVsLmNocm9tZSh3aW5kb3dIZWlnaHQpLCAwZikKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBvcGVubmVzcyBncm93cyBmcm9tIGhpZGRlbiB0byBmdWxsYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoMGYsIHBhbmVsLm9wZW5uZXNzKHdpbmRvd0hlaWdodCksIDBmKQogICAgICAgIGFzc2VydEVxdWFscygxZiwgcGFuZWwub3Blbm5lc3MoMGYpLCAwZikKICAgICAgICBhc3NlcnRFcXVhbHMoMC40NWYsIHBhbmVsLm9wZW5uZXNzKHBhbmVsLmhhbGZPZmZzZXQpLCAwLjAwMWYpCiAgICB9Cn0K
+package dev.huecoder.md3agent.assistant
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class SheetGeometryTest {
+    private val windowHeight = 2000f
+    private val halfHeight = 900f
+    private val panel = SheetGeometry(windowHeight, halfHeight, compactHeight = null)
+    private val compact = SheetGeometry(windowHeight, halfHeight, compactHeight = 300f)
+
+    @Test
+    fun `panel anchors sit where the sheet is full, half and hidden`() {
+        val anchors = panel.anchors()
+        assertEquals(0f, anchors.positionOf(SheetValue.Full), 0f)
+        assertEquals(1100f, anchors.positionOf(SheetValue.Half), 0f)
+        assertEquals(2000f, anchors.positionOf(SheetValue.Hidden), 0f)
+        assertTrue(anchors.positionOf(SheetValue.Compact).isNaN())
+    }
+
+    @Test
+    fun `compact adds an anchor between half and hidden`() {
+        val anchors = compact.anchors()
+        assertEquals(1700f, anchors.positionOf(SheetValue.Compact), 0f)
+        assertTrue(anchors.positionOf(SheetValue.Half) < anchors.positionOf(SheetValue.Compact))
+    }
+
+    @Test
+    fun `without a keyboard the sheet top is the dragged offset`() {
+        listOf(0f, 400f, 1100f, 1500f, 2000f).forEach { offset ->
+            assertEquals(offset, panel.top(offset, keyboard = 0f), 0.01f)
+        }
+    }
+
+    @Test
+    fun `a keyboard lifts the half position above it and shrinks the sheet to the available space`() {
+        val keyboard = 800f
+        val available = windowHeight - keyboard
+        val top = panel.top(panel.halfOffset, keyboard)
+        assertEquals(available - available * 0.7f, top, 0.01f)
+        assertTrue(top < panel.halfOffset)
+    }
+
+    @Test
+    fun `the full position stays at the top whatever the keyboard does`() {
+        assertEquals(0f, panel.top(0f, keyboard = 800f), 0f)
+    }
+
+    @Test
+    fun `the top moves smoothly with the keyboard while the sheet rests at half`() {
+        var previous = panel.top(panel.halfOffset, keyboard = 0f)
+        (1..80).forEach { step ->
+            val top = panel.top(panel.halfOffset, keyboard = step * 10f)
+            assertTrue(top <= previous)
+            previous = top
+        }
+    }
+
+    @Test
+    fun `the top never decreases as the sheet is dragged down`() {
+        val keyboard = 700f
+        var previous = -1f
+        (0..200).forEach { step ->
+            val top = compact.top(step * 10f, keyboard)
+            assertTrue(top >= previous)
+            previous = top
+        }
+    }
+
+    @Test
+    fun `compact content rests right above the keyboard`() {
+        val keyboard = 700f
+        assertEquals(windowHeight - keyboard - 300f, compact.top(compact.compactOffset!!, keyboard), 0.01f)
+    }
+
+    @Test
+    fun `chrome is hidden at compact and complete at half`() {
+        assertEquals(0f, compact.chrome(compact.compactOffset!!), 0f)
+        assertEquals(1f, compact.chrome(compact.halfOffset), 0f)
+        assertEquals(1f, compact.chrome(0f), 0f)
+        assertEquals(0f, compact.chrome(windowHeight), 0f)
+        assertEquals(1f, panel.chrome(windowHeight), 0f)
+    }
+
+    @Test
+    fun `openness grows from hidden to full`() {
+        assertEquals(0f, panel.openness(windowHeight), 0f)
+        assertEquals(1f, panel.openness(0f), 0f)
+        assertEquals(0.45f, panel.openness(panel.halfOffset), 0.001f)
+    }
+}

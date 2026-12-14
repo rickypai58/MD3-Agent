@@ -1,1 +1,16 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKZGF0YSBjbGFzcyBTZXR0aW5nc1NlYXJjaFJvdyh2YWwgcGFnZTogU2V0dGluZ3NQYWdlLCB2YWwgdGl0bGU6IFN0cmluZywgdmFsIHBhdGg6IFN0cmluZykKCm9iamVjdCBTZXR0aW5nc1NlYXJjaCB7CiAgICBmdW4gZmlsdGVyKHJvd3M6IExpc3Q8U2V0dGluZ3NTZWFyY2hSb3c+LCBxdWVyeTogU3RyaW5nKTogTGlzdDxTZXR0aW5nc1NlYXJjaFJvdz4gewogICAgICAgIHZhbCB3b3JkcyA9IHF1ZXJ5Lmxvd2VyY2FzZSgpLnNwbGl0KCcgJykuZmlsdGVyKFN0cmluZzo6aXNOb3RFbXB0eSkKICAgICAgICBpZiAod29yZHMuaXNFbXB0eSgpKSByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICByZXR1cm4gcm93cwogICAgICAgICAgICAuZmlsdGVyIHsgcm93IC0+ICIke3Jvdy50aXRsZX0gJHtyb3cucGF0aH0iLmxvd2VyY2FzZSgpLmxldCB7IHRleHQgLT4gd29yZHMuYWxsKHRleHQ6OmNvbnRhaW5zKSB9IH0KICAgICAgICAgICAgLnNvcnRlZEJ5IHsgcm93IC0+IGlmIChyb3cudGl0bGUubG93ZXJjYXNlKCkuY29udGFpbnMod29yZHMuZmlyc3QoKSkpIFRJVExFX01BVENIIGVsc2UgUEFUSF9NQVRDSCB9CiAgICB9CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgVElUTEVfTUFUQ0ggPSAwCiAgICBwcml2YXRlIGNvbnN0IHZhbCBQQVRIX01BVENIID0gMQp9Cg==
+package dev.huecoder.md3agent.feature.settings
+
+data class SettingsSearchRow(val page: SettingsPage, val title: String, val path: String)
+
+object SettingsSearch {
+    fun filter(rows: List<SettingsSearchRow>, query: String): List<SettingsSearchRow> {
+        val words = query.lowercase().split(' ').filter(String::isNotEmpty)
+        if (words.isEmpty()) return emptyList()
+        return rows
+            .filter { row -> "${row.title} ${row.path}".lowercase().let { text -> words.all(text::contains) } }
+            .sortedBy { row -> if (row.title.lowercase().contains(words.first())) TITLE_MATCH else PATH_MATCH }
+    }
+
+    private const val TITLE_MATCH = 0
+    private const val PATH_MATCH = 1
+}

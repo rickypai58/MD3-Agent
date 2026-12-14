@@ -1,1 +1,100 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5waG9uZXVzZQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LldpbmRvd01hbmFnZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkNvbXBvc2VWaWV3CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLlZpZXdDb21wb3NpdGlvblN0cmF0ZWd5CmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuTGlmZWN5Y2xlCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuTGlmZWN5Y2xlT3duZXIKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5MaWZlY3ljbGVSZWdpc3RyeQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLlZpZXdNb2RlbFN0b3JlCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuVmlld01vZGVsU3RvcmVPd25lcgppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLnNldFZpZXdUcmVlTGlmZWN5Y2xlT3duZXIKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5zZXRWaWV3VHJlZVZpZXdNb2RlbFN0b3JlT3duZXIKaW1wb3J0IGFuZHJvaWR4LnNhdmVkc3RhdGUuU2F2ZWRTdGF0ZVJlZ2lzdHJ5CmltcG9ydCBhbmRyb2lkeC5zYXZlZHN0YXRlLlNhdmVkU3RhdGVSZWdpc3RyeUNvbnRyb2xsZXIKaW1wb3J0IGFuZHJvaWR4LnNhdmVkc3RhdGUuU2F2ZWRTdGF0ZVJlZ2lzdHJ5T3duZXIKaW1wb3J0IGFuZHJvaWR4LnNhdmVkc3RhdGUuc2V0Vmlld1RyZWVTYXZlZFN0YXRlUmVnaXN0cnlPd25lcgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5jb250cm9sLlRvdWNoQXJlYQoKY2xhc3MgT3ZlcmxheVdpbmRvdygKICAgIHByaXZhdGUgdmFsIGNvbnRleHQ6IENvbnRleHQsCiAgICBwcml2YXRlIHZhbCB3aW5kb3dNYW5hZ2VyOiBXaW5kb3dNYW5hZ2VyLAogICAgcHJpdmF0ZSB2YWwgcGFyYW1zOiBXaW5kb3dNYW5hZ2VyLkxheW91dFBhcmFtcywKICAgIHByaXZhdGUgdmFsIGNvbnRlbnQ6IEBDb21wb3NhYmxlICgpIC0+IFVuaXQsCikgewogICAgcHJpdmF0ZSB2YXIgaG9zdDogSG9zdD8gPSBudWxsCgogICAgdmFsIGlzU2hvd246IEJvb2xlYW4gZ2V0KCkgPSBob3N0ICE9IG51bGwKCiAgICBmdW4gc2hvdygpIHsKICAgICAgICBpZiAoaG9zdCAhPSBudWxsKSByZXR1cm4KICAgICAgICB2YWwgY3JlYXRlZCA9IEhvc3QoY29udGV4dCwgY29udGVudCkKICAgICAgICBob3N0ID0gY3JlYXRlZAogICAgICAgIHdpbmRvd01hbmFnZXIuYWRkVmlldyhjcmVhdGVkLnZpZXcsIHBhcmFtcykKICAgICAgICBjcmVhdGVkLnJlc3VtZSgpCiAgICB9CgogICAgZnVuIGhpZGUoKSB7CiAgICAgICAgdmFsIGN1cnJlbnQgPSBob3N0ID86IHJldHVybgogICAgICAgIGhvc3QgPSBudWxsCiAgICAgICAgY3VycmVudC5kZXN0cm95KCkKICAgICAgICB3aW5kb3dNYW5hZ2VyLnJlbW92ZVZpZXdJbW1lZGlhdGUoY3VycmVudC52aWV3KQogICAgfQoKICAgIGZ1biB1cGRhdGUoY2hhbmdlOiBXaW5kb3dNYW5hZ2VyLkxheW91dFBhcmFtcy4oKSAtPiBVbml0KSB7CiAgICAgICAgcGFyYW1zLmNoYW5nZSgpCiAgICAgICAgaG9zdD8ubGV0IHsgd2luZG93TWFuYWdlci51cGRhdGVWaWV3TGF5b3V0KGl0LnZpZXcsIHBhcmFtcykgfQogICAgfQoKICAgIGZ1biBzZXRWaXNpYmxlKHZpc2libGU6IEJvb2xlYW4pIHsKICAgICAgICBob3N0Py52aWV3Py52aXNpYmlsaXR5ID0gaWYgKHZpc2libGUpIFZpZXcuVklTSUJMRSBlbHNlIFZpZXcuSU5WSVNJQkxFCiAgICB9CgogICAgZnVuIHNldFRvdWNoYWJsZSh0b3VjaGFibGU6IEJvb2xlYW4pID0gdXBkYXRlIHsKICAgICAgICBmbGFncyA9IGlmICh0b3VjaGFibGUpIGZsYWdzIGFuZCBXaW5kb3dNYW5hZ2VyLkxheW91dFBhcmFtcy5GTEFHX05PVF9UT1VDSEFCTEUuaW52KCkgZWxzZSBmbGFncyBvciBXaW5kb3dNYW5hZ2VyLkxheW91dFBhcmFtcy5GTEFHX05PVF9UT1VDSEFCTEUKICAgIH0KCiAgICBmdW4gYm91bmRzKCk6IFRvdWNoQXJlYT8gewogICAgICAgIHZhbCB2aWV3ID0gaG9zdD8udmlldz8udGFrZUlmIHsgaXQuaXNBdHRhY2hlZFRvV2luZG93ICYmIGl0LndpZHRoID4gMCB9ID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIG9yaWdpbiA9IEludEFycmF5KDIpCiAgICAgICAgdmlldy5nZXRMb2NhdGlvbk9uU2NyZWVuKG9yaWdpbikKICAgICAgICByZXR1cm4gVG91Y2hBcmVhKG9yaWdpblswXSwgb3JpZ2luWzFdLCBvcmlnaW5bMF0gKyB2aWV3LndpZHRoLCBvcmlnaW5bMV0gKyB2aWV3LmhlaWdodCkKICAgIH0KCiAgICBwcml2YXRlIGNsYXNzIEhvc3QoY29udGV4dDogQ29udGV4dCwgY29udGVudDogQENvbXBvc2FibGUgKCkgLT4gVW5pdCkgOiBMaWZlY3ljbGVPd25lciwgVmlld01vZGVsU3RvcmVPd25lciwgU2F2ZWRTdGF0ZVJlZ2lzdHJ5T3duZXIgewogICAgICAgIHByaXZhdGUgdmFsIHJlZ2lzdHJ5ID0gTGlmZWN5Y2xlUmVnaXN0cnkodGhpcykKICAgICAgICBwcml2YXRlIHZhbCBzYXZlZFN0YXRlID0gU2F2ZWRTdGF0ZVJlZ2lzdHJ5Q29udHJvbGxlci5jcmVhdGUodGhpcykKCiAgICAgICAgb3ZlcnJpZGUgdmFsIGxpZmVjeWNsZTogTGlmZWN5Y2xlIGdldCgpID0gcmVnaXN0cnkKICAgICAgICBvdmVycmlkZSB2YWwgdmlld01vZGVsU3RvcmUgPSBWaWV3TW9kZWxTdG9yZSgpCiAgICAgICAgb3ZlcnJpZGUgdmFsIHNhdmVkU3RhdGVSZWdpc3RyeTogU2F2ZWRTdGF0ZVJlZ2lzdHJ5IGdldCgpID0gc2F2ZWRTdGF0ZS5zYXZlZFN0YXRlUmVnaXN0cnkKCiAgICAgICAgdmFsIHZpZXcgPSBDb21wb3NlVmlldyhjb250ZXh0KS5hcHBseSB7CiAgICAgICAgICAgIHNldFZpZXdUcmVlTGlmZWN5Y2xlT3duZXIodGhpc0BIb3N0KQogICAgICAgICAgICBzZXRWaWV3VHJlZVZpZXdNb2RlbFN0b3JlT3duZXIodGhpc0BIb3N0KQogICAgICAgICAgICBzZXRWaWV3VHJlZVNhdmVkU3RhdGVSZWdpc3RyeU93bmVyKHRoaXNASG9zdCkKICAgICAgICAgICAgc2V0Vmlld0NvbXBvc2l0aW9uU3RyYXRlZ3koVmlld0NvbXBvc2l0aW9uU3RyYXRlZ3kuRGlzcG9zZU9uRGV0YWNoZWRGcm9tV2luZG93KQogICAgICAgICAgICBzZXRDb250ZW50KGNvbnRlbnQpCiAgICAgICAgfQoKICAgICAgICBpbml0IHsKICAgICAgICAgICAgc2F2ZWRTdGF0ZS5wZXJmb3JtUmVzdG9yZShudWxsKQogICAgICAgICAgICByZWdpc3RyeS5oYW5kbGVMaWZlY3ljbGVFdmVudChMaWZlY3ljbGUuRXZlbnQuT05fQ1JFQVRFKQogICAgICAgIH0KCiAgICAgICAgZnVuIHJlc3VtZSgpIHsKICAgICAgICAgICAgcmVnaXN0cnkuaGFuZGxlTGlmZWN5Y2xlRXZlbnQoTGlmZWN5Y2xlLkV2ZW50Lk9OX1NUQVJUKQogICAgICAgICAgICByZWdpc3RyeS5oYW5kbGVMaWZlY3ljbGVFdmVudChMaWZlY3ljbGUuRXZlbnQuT05fUkVTVU1FKQogICAgICAgIH0KCiAgICAgICAgZnVuIGRlc3Ryb3koKSB7CiAgICAgICAgICAgIHJlZ2lzdHJ5LmhhbmRsZUxpZmVjeWNsZUV2ZW50KExpZmVjeWNsZS5FdmVudC5PTl9QQVVTRSkKICAgICAgICAgICAgcmVnaXN0cnkuaGFuZGxlTGlmZWN5Y2xlRXZlbnQoTGlmZWN5Y2xlLkV2ZW50Lk9OX1NUT1ApCiAgICAgICAgICAgIHJlZ2lzdHJ5LmhhbmRsZUxpZmVjeWNsZUV2ZW50KExpZmVjeWNsZS5FdmVudC5PTl9ERVNUUk9ZKQogICAgICAgICAgICB2aWV3TW9kZWxTdG9yZS5jbGVhcigpCiAgICAgICAgfQogICAgfQp9Cg==
+package dev.huecoder.md3agent.feature.phoneuse
+
+import android.content.Context
+import android.view.View
+import android.view.WindowManager
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleOwner
+import androidx.lifecycle.LifecycleRegistry
+import androidx.lifecycle.ViewModelStore
+import androidx.lifecycle.ViewModelStoreOwner
+import androidx.lifecycle.setViewTreeLifecycleOwner
+import androidx.lifecycle.setViewTreeViewModelStoreOwner
+import androidx.savedstate.SavedStateRegistry
+import androidx.savedstate.SavedStateRegistryController
+import androidx.savedstate.SavedStateRegistryOwner
+import androidx.savedstate.setViewTreeSavedStateRegistryOwner
+import dev.huecoder.md3agent.system.control.TouchArea
+
+class OverlayWindow(
+    private val context: Context,
+    private val windowManager: WindowManager,
+    private val params: WindowManager.LayoutParams,
+    private val content: @Composable () -> Unit,
+) {
+    private var host: Host? = null
+
+    val isShown: Boolean get() = host != null
+
+    fun show() {
+        if (host != null) return
+        val created = Host(context, content)
+        host = created
+        windowManager.addView(created.view, params)
+        created.resume()
+    }
+
+    fun hide() {
+        val current = host ?: return
+        host = null
+        current.destroy()
+        windowManager.removeViewImmediate(current.view)
+    }
+
+    fun update(change: WindowManager.LayoutParams.() -> Unit) {
+        params.change()
+        host?.let { windowManager.updateViewLayout(it.view, params) }
+    }
+
+    fun setVisible(visible: Boolean) {
+        host?.view?.visibility = if (visible) View.VISIBLE else View.INVISIBLE
+    }
+
+    fun setTouchable(touchable: Boolean) = update {
+        flags = if (touchable) flags and WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE.inv() else flags or WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE
+    }
+
+    fun bounds(): TouchArea? {
+        val view = host?.view?.takeIf { it.isAttachedToWindow && it.width > 0 } ?: return null
+        val origin = IntArray(2)
+        view.getLocationOnScreen(origin)
+        return TouchArea(origin[0], origin[1], origin[0] + view.width, origin[1] + view.height)
+    }
+
+    private class Host(context: Context, content: @Composable () -> Unit) : LifecycleOwner, ViewModelStoreOwner, SavedStateRegistryOwner {
+        private val registry = LifecycleRegistry(this)
+        private val savedState = SavedStateRegistryController.create(this)
+
+        override val lifecycle: Lifecycle get() = registry
+        override val viewModelStore = ViewModelStore()
+        override val savedStateRegistry: SavedStateRegistry get() = savedState.savedStateRegistry
+
+        val view = ComposeView(context).apply {
+            setViewTreeLifecycleOwner(this@Host)
+            setViewTreeViewModelStoreOwner(this@Host)
+            setViewTreeSavedStateRegistryOwner(this@Host)
+            setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnDetachedFromWindow)
+            setContent(content)
+        }
+
+        init {
+            savedState.performRestore(null)
+            registry.handleLifecycleEvent(Lifecycle.Event.ON_CREATE)
+        }
+
+        fun resume() {
+            registry.handleLifecycleEvent(Lifecycle.Event.ON_START)
+            registry.handleLifecycleEvent(Lifecycle.Event.ON_RESUME)
+        }
+
+        fun destroy() {
+            registry.handleLifecycleEvent(Lifecycle.Event.ON_PAUSE)
+            registry.handleLifecycleEvent(Lifecycle.Event.ON_STOP)
+            registry.handleLifecycleEvent(Lifecycle.Event.ON_DESTROY)
+            viewModelStore.clear()
+        }
+    }
+}

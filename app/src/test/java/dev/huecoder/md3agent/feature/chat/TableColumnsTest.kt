@@ -1,1 +1,52 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFRhYmxlQ29sdW1uc1Rlc3QgewogICAgQFRlc3QKICAgIGZ1biBgY29sdW1ucyB0aGF0IGZpdCBhcmUgc3RyZXRjaGVkIGluIHByb3BvcnRpb24gdG8gZmlsbCB0aGUgd2lkdGhgKCkgewogICAgICAgIHZhbCB3aWR0aHMgPSBUYWJsZUNvbHVtbnMud2lkdGhzKG1pbmltdW1zID0gbGlzdE9mKDUwLCA1MCksIHByZWZlcnJlZCA9IGxpc3RPZigxMDAsIDMwMCksIGF2YWlsYWJsZSA9IDgwMCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigyMDAsIDYwMCksIHdpZHRocykKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB0aGUgcm91bmRpbmcgcmVtYWluZGVyIGdvZXMgdG8gdGhlIGxhc3QgY29sdW1uIHNvIHRoZSB3aWR0aCBpcyBleGFjdGAoKSB7CiAgICAgICAgdmFsIHdpZHRocyA9IFRhYmxlQ29sdW1ucy53aWR0aHMobWluaW11bXMgPSBsaXN0T2YoMTAsIDEwLCAxMCksIHByZWZlcnJlZCA9IGxpc3RPZigxMDAsIDEwMCwgMTAwKSwgYXZhaWxhYmxlID0gMTAwMCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEwMDAsIHdpZHRocy5zdW0oKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDMzMywgMzMzLCAzMzQpLCB3aWR0aHMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgd2lkZSBjb2x1bW5zIHNocmluayB0b3dhcmQgdGhlaXIgbWluaW11bXMgd2hlbiBldmVyeXRoaW5nIGNhbiBzdGlsbCBmaXRgKCkgewogICAgICAgIHZhbCB3aWR0aHMgPSBUYWJsZUNvbHVtbnMud2lkdGhzKG1pbmltdW1zID0gbGlzdE9mKDEwMCwgMTAwKSwgcHJlZmVycmVkID0gbGlzdE9mKDUwMCwgMzAwKSwgYXZhaWxhYmxlID0gNjAwKQoKICAgICAgICBhc3NlcnRFcXVhbHMoNjAwLCB3aWR0aHMuc3VtKCkpCiAgICAgICAgYXNzZXJ0VHJ1ZSh3aWR0aHNbMF0gaW4gMTAwLi41MDApCiAgICAgICAgYXNzZXJ0VHJ1ZSh3aWR0aHNbMV0gaW4gMTAwLi4zMDApCiAgICAgICAgYXNzZXJ0VHJ1ZSgidGhlIGNvbHVtbiB0aGF0IHdhbnRzIG1vcmUga2VlcHMgbW9yZSIsIHdpZHRoc1swXSA+IHdpZHRoc1sxXSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIHRhYmxlIHRoYXQgY2Fubm90IGZpdCBldmVuIGF0IG1pbmltdW0gd2lkdGhzIGtlZXBzIGl0cyBwcmVmZXJyZWQgd2lkdGhzIHRvIHNjcm9sbGAoKSB7CiAgICAgICAgdmFsIHdpZHRocyA9IFRhYmxlQ29sdW1ucy53aWR0aHMobWluaW11bXMgPSBsaXN0T2YoMzAwLCAzMDAsIDMwMCksIHByZWZlcnJlZCA9IGxpc3RPZig0MDAsIDUwMCwgNjAwKSwgYXZhaWxhYmxlID0gODAwKQoKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDQwMCwgNTAwLCA2MDApLCB3aWR0aHMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbm8gY29sdW1ucyBvciBubyByb29tIHJldHVybnMgdGhlIHByZWZlcnJlZCB3aWR0aHMgdW50b3VjaGVkYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoZW1wdHlMaXN0PEludD4oKSwgVGFibGVDb2x1bW5zLndpZHRocyhlbXB0eUxpc3QoKSwgZW1wdHlMaXN0KCksIDUwMCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigxMjAsIDgwKSwgVGFibGVDb2x1bW5zLndpZHRocyhsaXN0T2YoNTAsIDUwKSwgbGlzdE9mKDEyMCwgODApLCAwKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBjb2x1bW5zIG9mIGVxdWFsIG1pbmltdW0gYW5kIHByZWZlcnJlZCB3aWR0aCBzdGF5IGFzIHRoZXkgYXJlIHdoZW4gc3BhY2UgaXMgc2hvcnRgKCkgewogICAgICAgIHZhbCB3aWR0aHMgPSBUYWJsZUNvbHVtbnMud2lkdGhzKG1pbmltdW1zID0gbGlzdE9mKDIwMCwgMjAwKSwgcHJlZmVycmVkID0gbGlzdE9mKDIwMCwgMjAwKSwgYXZhaWxhYmxlID0gMzAwKQoKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDIwMCwgMjAwKSwgd2lkdGhzKQogICAgfQp9Cg==
+package dev.huecoder.md3agent.feature.chat
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class TableColumnsTest {
+    @Test
+    fun `columns that fit are stretched in proportion to fill the width`() {
+        val widths = TableColumns.widths(minimums = listOf(50, 50), preferred = listOf(100, 300), available = 800)
+
+        assertEquals(listOf(200, 600), widths)
+    }
+
+    @Test
+    fun `the rounding remainder goes to the last column so the width is exact`() {
+        val widths = TableColumns.widths(minimums = listOf(10, 10, 10), preferred = listOf(100, 100, 100), available = 1000)
+
+        assertEquals(1000, widths.sum())
+        assertEquals(listOf(333, 333, 334), widths)
+    }
+
+    @Test
+    fun `wide columns shrink toward their minimums when everything can still fit`() {
+        val widths = TableColumns.widths(minimums = listOf(100, 100), preferred = listOf(500, 300), available = 600)
+
+        assertEquals(600, widths.sum())
+        assertTrue(widths[0] in 100..500)
+        assertTrue(widths[1] in 100..300)
+        assertTrue("the column that wants more keeps more", widths[0] > widths[1])
+    }
+
+    @Test
+    fun `a table that cannot fit even at minimum widths keeps its preferred widths to scroll`() {
+        val widths = TableColumns.widths(minimums = listOf(300, 300, 300), preferred = listOf(400, 500, 600), available = 800)
+
+        assertEquals(listOf(400, 500, 600), widths)
+    }
+
+    @Test
+    fun `no columns or no room returns the preferred widths untouched`() {
+        assertEquals(emptyList<Int>(), TableColumns.widths(emptyList(), emptyList(), 500))
+        assertEquals(listOf(120, 80), TableColumns.widths(listOf(50, 50), listOf(120, 80), 0))
+    }
+
+    @Test
+    fun `columns of equal minimum and preferred width stay as they are when space is short`() {
+        val widths = TableColumns.widths(minimums = listOf(200, 200), preferred = listOf(200, 200), available = 300)
+
+        assertEquals(listOf(200, 200), widths)
+    }
+}

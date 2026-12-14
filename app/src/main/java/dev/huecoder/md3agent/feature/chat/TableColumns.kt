@@ -1,1 +1,22 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgpvYmplY3QgVGFibGVDb2x1bW5zIHsKICAgIGZ1biB3aWR0aHMobWluaW11bXM6IExpc3Q8SW50PiwgcHJlZmVycmVkOiBMaXN0PEludD4sIGF2YWlsYWJsZTogSW50KTogTGlzdDxJbnQ+IHsKICAgICAgICBpZiAocHJlZmVycmVkLmlzRW1wdHkoKSB8fCBhdmFpbGFibGUgPD0gMCkgcmV0dXJuIHByZWZlcnJlZAogICAgICAgIHZhbCB3YW50ZWQgPSBwcmVmZXJyZWQuc3VtKCkKICAgICAgICB2YWwgbmFycm93ZXN0ID0gbWluaW11bXMuc3VtKCkKICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgIHdhbnRlZCA8PSBhdmFpbGFibGUgLT4gZGlzdHJpYnV0ZShwcmVmZXJyZWQsIHByZWZlcnJlZCwgYXZhaWxhYmxlIC0gd2FudGVkKQogICAgICAgICAgICBuYXJyb3dlc3QgPD0gYXZhaWxhYmxlIC0+IGRpc3RyaWJ1dGUobWluaW11bXMsIHByZWZlcnJlZC56aXAobWluaW11bXMpIHsgbW9zdCwgbGVhc3QgLT4gbW9zdCAtIGxlYXN0IH0sIGF2YWlsYWJsZSAtIG5hcnJvd2VzdCkKICAgICAgICAgICAgZWxzZSAtPiBwcmVmZXJyZWQKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGlzdHJpYnV0ZShiYXNlOiBMaXN0PEludD4sIHdlaWdodHM6IExpc3Q8SW50Piwgc3BhcmU6IEludCk6IExpc3Q8SW50PiB7CiAgICAgICAgdmFsIHRvdGFsID0gd2VpZ2h0cy5zdW0oKQogICAgICAgIGlmICh0b3RhbCA9PSAwKSByZXR1cm4gYmFzZQogICAgICAgIHZhbCBzaGFyZXMgPSB3ZWlnaHRzLm1hcCB7IChzcGFyZS50b0xvbmcoKSAqIGl0IC8gdG90YWwpLnRvSW50KCkgfQogICAgICAgIHZhbCBsZWZ0b3ZlciA9IHNwYXJlIC0gc2hhcmVzLnN1bSgpCiAgICAgICAgcmV0dXJuIGJhc2UubWFwSW5kZXhlZCB7IGluZGV4LCB3aWR0aCAtPiB3aWR0aCArIHNoYXJlc1tpbmRleF0gKyBpZiAoaW5kZXggPT0gYmFzZS5sYXN0SW5kZXgpIGxlZnRvdmVyIGVsc2UgMCB9CiAgICB9Cn0K
+package dev.huecoder.md3agent.feature.chat
+
+object TableColumns {
+    fun widths(minimums: List<Int>, preferred: List<Int>, available: Int): List<Int> {
+        if (preferred.isEmpty() || available <= 0) return preferred
+        val wanted = preferred.sum()
+        val narrowest = minimums.sum()
+        return when {
+            wanted <= available -> distribute(preferred, preferred, available - wanted)
+            narrowest <= available -> distribute(minimums, preferred.zip(minimums) { most, least -> most - least }, available - narrowest)
+            else -> preferred
+        }
+    }
+
+    private fun distribute(base: List<Int>, weights: List<Int>, spare: Int): List<Int> {
+        val total = weights.sum()
+        if (total == 0) return base
+        val shares = weights.map { (spare.toLong() * it / total).toInt() }
+        val leftover = spare - shares.sum()
+        return base.mapIndexed { index, width -> width + shares[index] + if (index == base.lastIndex) leftover else 0 }
+    }
+}

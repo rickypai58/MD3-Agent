@@ -1,1 +1,55 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5waG9uZXVzZQoKaW1wb3J0IGFuZHJvaWQuYW5ub3RhdGlvbi5TdXBwcmVzc0xpbnQKaW1wb3J0IGFuZHJvaWQudmlldy5Nb3Rpb25FdmVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXJVcGRhdGVkU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuT2Zmc2V0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmlucHV0LnBvaW50ZXIucG9pbnRlckludGVyb3BGaWx0ZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxWaWV3Q29uZmlndXJhdGlvbgoKLy8gV2luZG93IGRyYWdzIG11c3QgYmUgY29tcHV0ZWQgZnJvbSByYXcgc2NyZWVuIGNvb3JkaW5hdGVzOiB2aWV3LWxvY2FsCi8vIHBvc2l0aW9ucyBzaGlmdCB1bmRlciB0aGUgZmluZ2VyIHdoZW4gdGhlIHdpbmRvdyBpdHNlbGYgbW92ZXMsIHdoaWNoIGZlZWRzCi8vIHRoZSB3aW5kb3cncyBvd24gbW90aW9uIGJhY2sgaW50byB0aGUgZ2VzdHVyZSBhbmQgbWFrZXMgaXQgb3NjaWxsYXRlLgpwcml2YXRlIGNsYXNzIERyYWdTZXNzaW9uIHsKICAgIHZhciBkb3duID0gT2Zmc2V0Llplcm8KICAgIHZhciBsYXN0ID0gT2Zmc2V0Llplcm8KICAgIHZhciBkcmFnZ2luZyA9IGZhbHNlCn0KCkBTdXBwcmVzc0xpbnQoIkNsaWNrYWJsZVZpZXdBY2Nlc3NpYmlsaXR5IikKQENvbXBvc2FibGUKZnVuIE1vZGlmaWVyLndpbmRvd0RyYWcob25EcmFnOiAoT2Zmc2V0KSAtPiBVbml0LCBvbkVuZDogKCkgLT4gVW5pdCwgb25UYXA6ICgoKSAtPiBVbml0KT8gPSBudWxsKTogTW9kaWZpZXIgewogICAgdmFsIHNsb3AgPSBMb2NhbFZpZXdDb25maWd1cmF0aW9uLmN1cnJlbnQudG91Y2hTbG9wCiAgICB2YWwgbGF0ZXN0RHJhZyBieSByZW1lbWJlclVwZGF0ZWRTdGF0ZShvbkRyYWcpCiAgICB2YWwgbGF0ZXN0RW5kIGJ5IHJlbWVtYmVyVXBkYXRlZFN0YXRlKG9uRW5kKQogICAgdmFsIGxhdGVzdFRhcCBieSByZW1lbWJlclVwZGF0ZWRTdGF0ZShvblRhcCkKICAgIHZhbCBzZXNzaW9uID0gcmVtZW1iZXIgeyBEcmFnU2Vzc2lvbigpIH0KICAgIHJldHVybiBwb2ludGVySW50ZXJvcEZpbHRlciB7IGV2ZW50IC0+CiAgICAgICAgd2hlbiAoZXZlbnQuYWN0aW9uTWFza2VkKSB7CiAgICAgICAgICAgIE1vdGlvbkV2ZW50LkFDVElPTl9ET1dOIC0+IHsKICAgICAgICAgICAgICAgIHNlc3Npb24uZG93biA9IE9mZnNldChldmVudC5yYXdYLCBldmVudC5yYXdZKQogICAgICAgICAgICAgICAgc2Vzc2lvbi5sYXN0ID0gc2Vzc2lvbi5kb3duCiAgICAgICAgICAgICAgICBzZXNzaW9uLmRyYWdnaW5nID0gZmFsc2UKICAgICAgICAgICAgfQogICAgICAgICAgICBNb3Rpb25FdmVudC5BQ1RJT05fTU9WRSAtPiB7CiAgICAgICAgICAgICAgICB2YWwgbm93ID0gT2Zmc2V0KGV2ZW50LnJhd1gsIGV2ZW50LnJhd1kpCiAgICAgICAgICAgICAgICBpZiAoIXNlc3Npb24uZHJhZ2dpbmcgJiYgKG5vdyAtIHNlc3Npb24uZG93bikuZ2V0RGlzdGFuY2UoKSA+IHNsb3ApIHNlc3Npb24uZHJhZ2dpbmcgPSB0cnVlCiAgICAgICAgICAgICAgICBpZiAoc2Vzc2lvbi5kcmFnZ2luZykgbGF0ZXN0RHJhZyhub3cgLSBzZXNzaW9uLmxhc3QpCiAgICAgICAgICAgICAgICBzZXNzaW9uLmxhc3QgPSBub3cKICAgICAgICAgICAgfQogICAgICAgICAgICBNb3Rpb25FdmVudC5BQ1RJT05fVVAgLT4gewogICAgICAgICAgICAgICAgaWYgKHNlc3Npb24uZHJhZ2dpbmcpIGxhdGVzdEVuZCgpIGVsc2UgbGF0ZXN0VGFwPy5pbnZva2UoKQogICAgICAgICAgICAgICAgc2Vzc2lvbi5kcmFnZ2luZyA9IGZhbHNlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgTW90aW9uRXZlbnQuQUNUSU9OX0NBTkNFTCAtPiB7CiAgICAgICAgICAgICAgICBpZiAoc2Vzc2lvbi5kcmFnZ2luZykgbGF0ZXN0RW5kKCkKICAgICAgICAgICAgICAgIHNlc3Npb24uZHJhZ2dpbmcgPSBmYWxzZQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHRydWUKICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.phoneuse
+
+import android.annotation.SuppressLint
+import android.view.MotionEvent
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.input.pointer.pointerInteropFilter
+import androidx.compose.ui.platform.LocalViewConfiguration
+
+// Window drags must be computed from raw screen coordinates: view-local
+// positions shift under the finger when the window itself moves, which feeds
+// the window's own motion back into the gesture and makes it oscillate.
+private class DragSession {
+    var down = Offset.Zero
+    var last = Offset.Zero
+    var dragging = false
+}
+
+@SuppressLint("ClickableViewAccessibility")
+@Composable
+fun Modifier.windowDrag(onDrag: (Offset) -> Unit, onEnd: () -> Unit, onTap: (() -> Unit)? = null): Modifier {
+    val slop = LocalViewConfiguration.current.touchSlop
+    val latestDrag by rememberUpdatedState(onDrag)
+    val latestEnd by rememberUpdatedState(onEnd)
+    val latestTap by rememberUpdatedState(onTap)
+    val session = remember { DragSession() }
+    return pointerInteropFilter { event ->
+        when (event.actionMasked) {
+            MotionEvent.ACTION_DOWN -> {
+                session.down = Offset(event.rawX, event.rawY)
+                session.last = session.down
+                session.dragging = false
+            }
+            MotionEvent.ACTION_MOVE -> {
+                val now = Offset(event.rawX, event.rawY)
+                if (!session.dragging && (now - session.down).getDistance() > slop) session.dragging = true
+                if (session.dragging) latestDrag(now - session.last)
+                session.last = now
+            }
+            MotionEvent.ACTION_UP -> {
+                if (session.dragging) latestEnd() else latestTap?.invoke()
+                session.dragging = false
+            }
+            MotionEvent.ACTION_CANCEL -> {
+                if (session.dragging) latestEnd()
+                session.dragging = false
+            }
+        }
+        true
+    }
+}

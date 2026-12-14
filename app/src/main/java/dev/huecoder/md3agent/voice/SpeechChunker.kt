@@ -1,1 +1,87 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudm9pY2UKCmNsYXNzIFNwZWVjaENodW5rZXIgewogICAgcHJpdmF0ZSB2YXIgY29uc3VtZWQgPSAwCgogICAgZnVuIHJlYWR5KHN0cmVhbWVkOiBTdHJpbmcpOiBMaXN0PFN0cmluZz4gewogICAgICAgIHZhbCBjdXQgPSBsYXN0Qm91bmRhcnkoc3RyZWFtZWQpCiAgICAgICAgaWYgKGN1dCA8PSBjb25zdW1lZCkgcmV0dXJuIGVtcHR5TGlzdCgpCiAgICAgICAgcmV0dXJuIHRha2Uoc3RyZWFtZWQsIGN1dCkKICAgIH0KCiAgICBmdW4gcmVzdChmdWxsOiBTdHJpbmcpOiBMaXN0PFN0cmluZz4gPSBpZiAoZnVsbC5sZW5ndGggPD0gY29uc3VtZWQpIGVtcHR5TGlzdCgpIGVsc2UgdGFrZShmdWxsLCBmdWxsLmxlbmd0aCkKCiAgICBwcml2YXRlIGZ1biB0YWtlKHRleHQ6IFN0cmluZywgZW5kOiBJbnQpOiBMaXN0PFN0cmluZz4gewogICAgICAgIHZhbCBwaWVjZSA9IFNwZWFrYWJsZVRleHQub2YodGV4dC5zdWJzdHJpbmcoY29uc3VtZWQsIGVuZCkpCiAgICAgICAgY29uc3VtZWQgPSBlbmQKICAgICAgICByZXR1cm4gc3BsaXRMb25nKHBpZWNlKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGxhc3RCb3VuZGFyeSh0ZXh0OiBTdHJpbmcpOiBJbnQgewogICAgICAgIHZhbCBmZW5jZXMgPSBGRU5DRS5maW5kQWxsKHRleHQpLnRvTGlzdCgpCiAgICAgICAgdmFsIGVuZCA9IGlmIChmZW5jZXMuc2l6ZSAlIDIgPT0gMSkgZmVuY2VzLmxhc3QoKS5yYW5nZS5maXJzdCBlbHNlIHRleHQubGVuZ3RoCiAgICAgICAgdmFyIGluZGV4ID0gZW5kIC0gMQogICAgICAgIHdoaWxlIChpbmRleCA+PSBjb25zdW1lZCkgewogICAgICAgICAgICB2YWwgY2hhciA9IHRleHRbaW5kZXhdCiAgICAgICAgICAgIGlmIChjaGFyID09ICdcbicgfHwgKGNoYXIgaW4gU0VOVEVOQ0VfRU5EUyAmJiB0ZXh0LmdldE9yTnVsbChpbmRleCArIDEpPy5pc1doaXRlc3BhY2UoKSA9PSB0cnVlKSkgewogICAgICAgICAgICAgICAgcmV0dXJuIGlmIChpbmRleCArIDEgLSBjb25zdW1lZCA+PSBNSU5fQ0hVTksgfHwgY2hhciA9PSAnXG4nKSBpbmRleCArIDEgZWxzZSBjb25zdW1lZAogICAgICAgICAgICB9CiAgICAgICAgICAgIGluZGV4LS0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGNvbnN1bWVkCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3BsaXRMb25nKHRleHQ6IFN0cmluZyk6IExpc3Q8U3RyaW5nPiB7CiAgICAgICAgaWYgKHRleHQuaXNCbGFuaygpKSByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICBpZiAodGV4dC5sZW5ndGggPD0gTUFYX0NIVU5LKSByZXR1cm4gbGlzdE9mKHRleHQpCiAgICAgICAgdmFsIHBhcnRzID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICB2YXIgcmVzdCA9IHRleHQKICAgICAgICB3aGlsZSAocmVzdC5sZW5ndGggPiBNQVhfQ0hVTkspIHsKICAgICAgICAgICAgdmFsIGF0ID0gcmVzdC5sYXN0SW5kZXhPZignICcsIE1BWF9DSFVOSykudGFrZUlmIHsgaXQgPiAwIH0gPzogTUFYX0NIVU5LCiAgICAgICAgICAgIHBhcnRzICs9IHJlc3Quc3Vic3RyaW5nKDAsIGF0KS50cmltKCkKICAgICAgICAgICAgcmVzdCA9IHJlc3Quc3Vic3RyaW5nKGF0KS50cmltKCkKICAgICAgICB9CiAgICAgICAgaWYgKHJlc3QuaXNOb3RCbGFuaygpKSBwYXJ0cyArPSByZXN0CiAgICAgICAgcmV0dXJuIHBhcnRzCiAgICB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgTUlOX0NIVU5LID0gMjQKICAgICAgICBjb25zdCB2YWwgTUFYX0NIVU5LID0gNDAwCiAgICAgICAgdmFsIFNFTlRFTkNFX0VORFMgPSBzZXRPZignLicsICchJywgJz8nLCAn4oCmJywgJzonLCAnOycpCiAgICAgICAgdmFsIEZFTkNFID0gUmVnZXgoImBgYCIpCiAgICB9Cn0KCm9iamVjdCBTcGVha2FibGVUZXh0IHsKICAgIHByaXZhdGUgdmFsIGNvZGVCbG9jayA9IFJlZ2V4KCJgYGBbXFxzXFxTXSo/YGBgIikKICAgIHByaXZhdGUgdmFsIGlubGluZUNvZGUgPSBSZWdleCgiYChbXmBdKilgIikKICAgIHByaXZhdGUgdmFsIGltYWdlID0gUmVnZXgoIiFcXFtbXl1dKl1cXChbXildKlxcKSIpCiAgICBwcml2YXRlIHZhbCBsaW5rID0gUmVnZXgoIlxcWyhbXl1dKyldXFwoW14pXSpcXCkiKQogICAgcHJpdmF0ZSB2YWwgYmFyZVVybCA9IFJlZ2V4KCJodHRwcz86Ly9cXFMrIikKICAgIHByaXZhdGUgdmFsIGxpbmVQcmVmaXggPSBSZWdleCgiKD9tKV5cXHN7MCwzfSgjezEsNn1cXHMrfD5cXHM/fFstKitdXFxzK3xcXGQrWy4pXVxccyspIikKICAgIHByaXZhdGUgdmFsIGVtcGhhc2lzID0gUmVnZXgoIlsqX35dezEsM30iKQogICAgcHJpdmF0ZSB2YWwgaGlnaGxpZ2h0ID0gUmVnZXgoIj09KD89XFxTKXwoPzw9XFxTKT09IikKICAgIHByaXZhdGUgdmFsIGZvb3Rub3RlTWFyayA9IFJlZ2V4KCJcXFtcXF5bXl1dK106PyIpCiAgICBwcml2YXRlIHZhbCBjYWxsb3V0TWFya2VyID0gUmVnZXgoIlxcWyFbQS1aYS16XVtcXHctXSpdWystXT8iKQogICAgcHJpdmF0ZSB2YWwgZGV0YWlsc1RhZyA9IFJlZ2V4KCI8Lz8oZGV0YWlsc3xzdW1tYXJ5KVtePl0qPiIsIFJlZ2V4T3B0aW9uLklHTk9SRV9DQVNFKQogICAgcHJpdmF0ZSB2YWwgdGFibGVSdWxlID0gUmVnZXgoIig/bSleXFxzKlxcfD9bXFxzOnwtXStcXHw/XFxzKiQiKQogICAgcHJpdmF0ZSB2YWwgc3BhY2VzID0gUmVnZXgoIlxccysiKQoKICAgIGZ1biBvZihtYXJrZG93bjogU3RyaW5nKTogU3RyaW5nID0gbWFya2Rvd24KICAgICAgICAucmVwbGFjZShjb2RlQmxvY2ssICIgIikKICAgICAgICAucmVwbGFjZShpbWFnZSwgIiAiKQogICAgICAgIC5yZXBsYWNlKGRldGFpbHNUYWcsICIgIikKICAgICAgICAucmVwbGFjZShmb290bm90ZU1hcmssICIiKQogICAgICAgIC5yZXBsYWNlKGNhbGxvdXRNYXJrZXIsICIiKQogICAgICAgIC5yZXBsYWNlKGxpbmssICIkMSIpCiAgICAgICAgLnJlcGxhY2UoYmFyZVVybCwgIiAiKQogICAgICAgIC5yZXBsYWNlKGlubGluZUNvZGUsICIkMSIpCiAgICAgICAgLnJlcGxhY2UodGFibGVSdWxlLCAiICIpCiAgICAgICAgLnJlcGxhY2UobGluZVByZWZpeCwgIiIpCiAgICAgICAgLnJlcGxhY2UoZW1waGFzaXMsICIiKQogICAgICAgIC5yZXBsYWNlKGhpZ2hsaWdodCwgIiIpCiAgICAgICAgLnJlcGxhY2UoJ3wnLCAnICcpCiAgICAgICAgLnJlcGxhY2Uoc3BhY2VzLCAiICIpCiAgICAgICAgLnRyaW0oKQp9Cg==
+package dev.huecoder.md3agent.voice
+
+class SpeechChunker {
+    private var consumed = 0
+
+    fun ready(streamed: String): List<String> {
+        val cut = lastBoundary(streamed)
+        if (cut <= consumed) return emptyList()
+        return take(streamed, cut)
+    }
+
+    fun rest(full: String): List<String> = if (full.length <= consumed) emptyList() else take(full, full.length)
+
+    private fun take(text: String, end: Int): List<String> {
+        val piece = SpeakableText.of(text.substring(consumed, end))
+        consumed = end
+        return splitLong(piece)
+    }
+
+    private fun lastBoundary(text: String): Int {
+        val fences = FENCE.findAll(text).toList()
+        val end = if (fences.size % 2 == 1) fences.last().range.first else text.length
+        var index = end - 1
+        while (index >= consumed) {
+            val char = text[index]
+            if (char == '\n' || (char in SENTENCE_ENDS && text.getOrNull(index + 1)?.isWhitespace() == true)) {
+                return if (index + 1 - consumed >= MIN_CHUNK || char == '\n') index + 1 else consumed
+            }
+            index--
+        }
+        return consumed
+    }
+
+    private fun splitLong(text: String): List<String> {
+        if (text.isBlank()) return emptyList()
+        if (text.length <= MAX_CHUNK) return listOf(text)
+        val parts = mutableListOf<String>()
+        var rest = text
+        while (rest.length > MAX_CHUNK) {
+            val at = rest.lastIndexOf(' ', MAX_CHUNK).takeIf { it > 0 } ?: MAX_CHUNK
+            parts += rest.substring(0, at).trim()
+            rest = rest.substring(at).trim()
+        }
+        if (rest.isNotBlank()) parts += rest
+        return parts
+    }
+
+    private companion object {
+        const val MIN_CHUNK = 24
+        const val MAX_CHUNK = 400
+        val SENTENCE_ENDS = setOf('.', '!', '?', '…', ':', ';')
+        val FENCE = Regex("```")
+    }
+}
+
+object SpeakableText {
+    private val codeBlock = Regex("```[\\s\\S]*?```")
+    private val inlineCode = Regex("`([^`]*)`")
+    private val image = Regex("!\\[[^]]*]\\([^)]*\\)")
+    private val link = Regex("\\[([^]]+)]\\([^)]*\\)")
+    private val bareUrl = Regex("https?://\\S+")
+    private val linePrefix = Regex("(?m)^\\s{0,3}(#{1,6}\\s+|>\\s?|[-*+]\\s+|\\d+[.)]\\s+)")
+    private val emphasis = Regex("[*_~]{1,3}")
+    private val highlight = Regex("==(?=\\S)|(?<=\\S)==")
+    private val footnoteMark = Regex("\\[\\^[^]]+]:?")
+    private val calloutMarker = Regex("\\[![A-Za-z][\\w-]*][+-]?")
+    private val detailsTag = Regex("</?(details|summary)[^>]*>", RegexOption.IGNORE_CASE)
+    private val tableRule = Regex("(?m)^\\s*\\|?[\\s:|-]+\\|?\\s*$")
+    private val spaces = Regex("\\s+")
+
+    fun of(markdown: String): String = markdown
+        .replace(codeBlock, " ")
+        .replace(image, " ")
+        .replace(detailsTag, " ")
+        .replace(footnoteMark, "")
+        .replace(calloutMarker, "")
+        .replace(link, "$1")
+        .replace(bareUrl, " ")
+        .replace(inlineCode, "$1")
+        .replace(tableRule, " ")
+        .replace(linePrefix, "")
+        .replace(emphasis, "")
+        .replace(highlight, "")
+        .replace('|', ' ')
+        .replace(spaces, " ")
+        .trim()
+}

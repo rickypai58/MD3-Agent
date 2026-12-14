@@ -1,1 +1,105 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wKCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMudGVzdC5UZXN0U2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy50ZXN0LmN1cnJlbnRUaW1lCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMudGVzdC5ydW5UZXN0CmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgV2FpdGVyVGVzdCB7CiAgICBwcml2YXRlIGZ1biBwcm9iZShmaW5nZXJwcmludDogTG9uZywgdmFyYXJnIGxhYmVsczogU3RyaW5nLCBhcHA6IFN0cmluZyA9ICJhcHAiKSA9IFNjcmVlblByb2JlKGFwcCwgZmluZ2VycHJpbnQsIGxhYmVscy50b0xpc3QoKSkKCiAgICBwcml2YXRlIGZ1biBUZXN0U2NvcGUud2FpdGVyKHRpbWVsaW5lOiAoZWxhcHNlZE1zOiBMb25nKSAtPiBTY3JlZW5Qcm9iZSkgPSBXYWl0ZXIocHJvYmUgPSB7IHRpbWVsaW5lKGN1cnJlbnRUaW1lKSB9LCBjbG9jayA9IHsgY3VycmVudFRpbWUgfSkKCiAgICBAVGVzdAogICAgZnVuIGB0ZXh0IHRoYXQgaXMgYWxyZWFkeSB0aGVyZSBpcyBtZXQgYXQgb25jZWAoKSA9IHJ1blRlc3QgewogICAgICAgIHZhbCBvdXRjb21lID0gd2FpdGVyIHsgcHJvYmUoMSwgIkNvbm5lY3RlZCB0byBIb21lIikgfS5hd2FpdChXYWl0Q29uZGl0aW9uLlRleHRWaXNpYmxlKCJjb25uZWN0ZWQiKSwgNV8wMDApCgogICAgICAgIGFzc2VydFRydWUob3V0Y29tZS5tZXQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDBMLCBvdXRjb21lLndhaXRlZE1zKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRleHQgdGhhdCBhcHBlYXJzIGxhdGVyIGlzIG1ldCBhdCB0aGUgZmlyc3QgcG9sbCBhZnRlciBpdCBzaG93c2AoKSA9IHJ1blRlc3QgewogICAgICAgIHZhbCBvdXRjb21lID0gd2FpdGVyIHsgaWYgKGl0IDwgMV8wMDApIHByb2JlKDEsICJDb25uZWN0aW5nIikgZWxzZSBwcm9iZSgyLCAiQ29ubmVjdGVkIikgfS5hd2FpdChXYWl0Q29uZGl0aW9uLlRleHRWaXNpYmxlKCJDb25uZWN0ZWQiKSwgNV8wMDApCgogICAgICAgIGFzc2VydFRydWUob3V0Y29tZS5tZXQpCiAgICAgICAgYXNzZXJ0VHJ1ZSgid2FpdGVkICR7b3V0Y29tZS53YWl0ZWRNc30iLCBvdXRjb21lLndhaXRlZE1zIGluIDFfMDAwLi4xXzAwMCArIFdhaXRlci5QT0xMX01TKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRleHQgdGhhdCBuZXZlciBzaG93cyB0aW1lcyBvdXQgd2l0aCBhIGNsZWFyIG1lc3NhZ2VgKCkgPSBydW5UZXN0IHsKICAgICAgICB2YWwgb3V0Y29tZSA9IHdhaXRlciB7IHByb2JlKDEsICJDb25uZWN0aW5nIikgfS5hd2FpdChXYWl0Q29uZGl0aW9uLlRleHRWaXNpYmxlKCJDb25uZWN0ZWQiKSwgMl8wMDApCgogICAgICAgIGFzc2VydEZhbHNlKG91dGNvbWUubWV0KQogICAgICAgIGFzc2VydEVxdWFscygyXzAwMEwsIG91dGNvbWUud2FpdGVkTXMpCiAgICAgICAgYXNzZXJ0VHJ1ZShvdXRjb21lLmRldGFpbC5jb250YWlucygiXCJDb25uZWN0ZWRcIiBuZXZlciBhcHBlYXJlZCIpKQogICAgICAgIGFzc2VydEVxdWFscygyXzAwMEwsIGN1cnJlbnRUaW1lKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRleHQgdGhhdCBnb2VzIGF3YXkgaXMgbWV0IHdoZW4gaXQgaXMgZ29uZWAoKSA9IHJ1blRlc3QgewogICAgICAgIHZhbCBvdXRjb21lID0gd2FpdGVyIHsgaWYgKGl0IDwgNjAwKSBwcm9iZSgxLCAiTG9hZGluZ+KApiIpIGVsc2UgcHJvYmUoMiwgIkRvbmUiKSB9LmF3YWl0KFdhaXRDb25kaXRpb24uVGV4dEdvbmUoImxvYWRpbmciKSwgNV8wMDApCgogICAgICAgIGFzc2VydFRydWUob3V0Y29tZS5tZXQpCiAgICAgICAgYXNzZXJ0VHJ1ZShvdXRjb21lLndhaXRlZE1zIGluIDYwMC4uNjAwICsgV2FpdGVyLlBPTExfTVMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYW4gYXBwIGluIGZyb250IGlzIG1hdGNoZWQgYnkgcGFja2FnZWAoKSA9IHJ1blRlc3QgewogICAgICAgIHZhbCBvdXRjb21lID0gd2FpdGVyIHsgaWYgKGl0IDwgNDAwKSBwcm9iZSgxLCBhcHAgPSAiY29tLmxhdW5jaGVyIikgZWxzZSBwcm9iZSgyLCBhcHAgPSAiY29tLmFuZHJvaWQuc2V0dGluZ3MiKSB9CiAgICAgICAgICAgIC5hd2FpdChXYWl0Q29uZGl0aW9uLkFwcEluRnJvbnQoImNvbS5hbmRyb2lkLnNldHRpbmdzIiksIDVfMDAwKQoKICAgICAgICBhc3NlcnRUcnVlKG91dGNvbWUubWV0KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGlkbGUgbmVlZHMgdGhlIHNjcmVlbiB0byBzdGF5IHN0aWxsIGZvciB0aGUgcXVpZXQgdGltZWAoKSA9IHJ1blRlc3QgewogICAgICAgIHZhbCBvdXRjb21lID0gd2FpdGVyIHsgaWYgKGl0IDwgMV8wMDApIHByb2JlKGl0IC8gMTAwKSBlbHNlIHByb2JlKDk5OSkgfS5hd2FpdChXYWl0Q29uZGl0aW9uLklkbGUoNDAwKSwgMTBfMDAwKQoKICAgICAgICBhc3NlcnRUcnVlKG91dGNvbWUubWV0KQogICAgICAgIGFzc2VydFRydWUoIndhaXRlZCAke291dGNvbWUud2FpdGVkTXN9Iiwgb3V0Y29tZS53YWl0ZWRNcyA+PSAxXzAwMCArIDQwMCkKICAgICAgICBhc3NlcnRUcnVlKG91dGNvbWUud2FpdGVkTXMgPD0gMV8wMDAgKyA0MDAgKyAyICogV2FpdGVyLlBPTExfTVMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgaWRsZSBpcyBtZXQgcXVpY2tseSBvbiBhIHN0aWxsIHNjcmVlbmAoKSA9IHJ1blRlc3QgewogICAgICAgIHZhbCBvdXRjb21lID0gd2FpdGVyIHsgcHJvYmUoNykgfS5hd2FpdChXYWl0Q29uZGl0aW9uLklkbGUoNDAwKSwgMTBfMDAwKQoKICAgICAgICBhc3NlcnRUcnVlKG91dGNvbWUubWV0KQogICAgICAgIGFzc2VydFRydWUob3V0Y29tZS53YWl0ZWRNcyBpbiA0MDAuLjQwMCArIFdhaXRlci5QT0xMX01TKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGlkbGUgdGltZXMgb3V0IHdoZW4gdGhlIHNjcmVlbiBuZXZlciBzZXR0bGVzYCgpID0gcnVuVGVzdCB7CiAgICAgICAgdmFsIG91dGNvbWUgPSB3YWl0ZXIgeyBwcm9iZShpdCkgfS5hd2FpdChXYWl0Q29uZGl0aW9uLklkbGUoNDAwKSwgMV81MDApCgogICAgICAgIGFzc2VydEZhbHNlKG91dGNvbWUubWV0KQogICAgICAgIGFzc2VydFRydWUob3V0Y29tZS5kZXRhaWwuY29udGFpbnMoImtlcHQgY2hhbmdpbmciKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzY3JlZW5fY2hhbmdlZCB3YWl0cyBmb3IgYW55IGRpZmZlcmVuY2UgZnJvbSB0aGUgZmlyc3QgbG9va2AoKSA9IHJ1blRlc3QgewogICAgICAgIHZhbCBvdXRjb21lID0gd2FpdGVyIHsgaWYgKGl0IDwgODAwKSBwcm9iZSgxKSBlbHNlIHByb2JlKDIpIH0uYXdhaXQoV2FpdENvbmRpdGlvbi5TY3JlZW5DaGFuZ2VkLCA1XzAwMCkKCiAgICAgICAgYXNzZXJ0VHJ1ZShvdXRjb21lLm1ldCkKICAgICAgICBhc3NlcnRUcnVlKG91dGNvbWUud2FpdGVkTXMgaW4gODAwLi44MDAgKyBXYWl0ZXIuUE9MTF9NUykKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzY3JlZW5fY2hhbmdlZCB0aW1lcyBvdXQgb24gYSBzdGlsbCBzY3JlZW5gKCkgPSBydW5UZXN0IHsKICAgICAgICB2YWwgb3V0Y29tZSA9IHdhaXRlciB7IHByb2JlKDEpIH0uYXdhaXQoV2FpdENvbmRpdGlvbi5TY3JlZW5DaGFuZ2VkLCAxXzAwMCkKCiAgICAgICAgYXNzZXJ0RmFsc2Uob3V0Y29tZS5tZXQpCiAgICAgICAgYXNzZXJ0VHJ1ZShvdXRjb21lLmRldGFpbC5jb250YWlucygiZGlkIG5vdCBjaGFuZ2UiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB3YWl0aW5nIG5ldmVyIG92ZXJzaG9vdHMgdGhlIHRpbWVvdXQgYnkgYSB3aG9sZSBwb2xsYCgpID0gcnVuVGVzdCB7CiAgICAgICAgd2FpdGVyIHsgcHJvYmUoMSkgfS5hd2FpdChXYWl0Q29uZGl0aW9uLlRleHRWaXNpYmxlKCJ4IiksIDI1MCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDI1MEwsIGN1cnJlbnRUaW1lKQogICAgfQp9Cg==
+package dev.huecoder.md3agent.system.control
+
+import kotlinx.coroutines.test.TestScope
+import kotlinx.coroutines.test.currentTime
+import kotlinx.coroutines.test.runTest
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class WaiterTest {
+    private fun probe(fingerprint: Long, vararg labels: String, app: String = "app") = ScreenProbe(app, fingerprint, labels.toList())
+
+    private fun TestScope.waiter(timeline: (elapsedMs: Long) -> ScreenProbe) = Waiter(probe = { timeline(currentTime) }, clock = { currentTime })
+
+    @Test
+    fun `text that is already there is met at once`() = runTest {
+        val outcome = waiter { probe(1, "Connected to Home") }.await(WaitCondition.TextVisible("connected"), 5_000)
+
+        assertTrue(outcome.met)
+        assertEquals(0L, outcome.waitedMs)
+    }
+
+    @Test
+    fun `text that appears later is met at the first poll after it shows`() = runTest {
+        val outcome = waiter { if (it < 1_000) probe(1, "Connecting") else probe(2, "Connected") }.await(WaitCondition.TextVisible("Connected"), 5_000)
+
+        assertTrue(outcome.met)
+        assertTrue("waited ${outcome.waitedMs}", outcome.waitedMs in 1_000..1_000 + Waiter.POLL_MS)
+    }
+
+    @Test
+    fun `text that never shows times out with a clear message`() = runTest {
+        val outcome = waiter { probe(1, "Connecting") }.await(WaitCondition.TextVisible("Connected"), 2_000)
+
+        assertFalse(outcome.met)
+        assertEquals(2_000L, outcome.waitedMs)
+        assertTrue(outcome.detail.contains("\"Connected\" never appeared"))
+        assertEquals(2_000L, currentTime)
+    }
+
+    @Test
+    fun `text that goes away is met when it is gone`() = runTest {
+        val outcome = waiter { if (it < 600) probe(1, "Loading…") else probe(2, "Done") }.await(WaitCondition.TextGone("loading"), 5_000)
+
+        assertTrue(outcome.met)
+        assertTrue(outcome.waitedMs in 600..600 + Waiter.POLL_MS)
+    }
+
+    @Test
+    fun `an app in front is matched by package`() = runTest {
+        val outcome = waiter { if (it < 400) probe(1, app = "com.launcher") else probe(2, app = "com.android.settings") }
+            .await(WaitCondition.AppInFront("com.android.settings"), 5_000)
+
+        assertTrue(outcome.met)
+    }
+
+    @Test
+    fun `idle needs the screen to stay still for the quiet time`() = runTest {
+        val outcome = waiter { if (it < 1_000) probe(it / 100) else probe(999) }.await(WaitCondition.Idle(400), 10_000)
+
+        assertTrue(outcome.met)
+        assertTrue("waited ${outcome.waitedMs}", outcome.waitedMs >= 1_000 + 400)
+        assertTrue(outcome.waitedMs <= 1_000 + 400 + 2 * Waiter.POLL_MS)
+    }
+
+    @Test
+    fun `idle is met quickly on a still screen`() = runTest {
+        val outcome = waiter { probe(7) }.await(WaitCondition.Idle(400), 10_000)
+
+        assertTrue(outcome.met)
+        assertTrue(outcome.waitedMs in 400..400 + Waiter.POLL_MS)
+    }
+
+    @Test
+    fun `idle times out when the screen never settles`() = runTest {
+        val outcome = waiter { probe(it) }.await(WaitCondition.Idle(400), 1_500)
+
+        assertFalse(outcome.met)
+        assertTrue(outcome.detail.contains("kept changing"))
+    }
+
+    @Test
+    fun `screen_changed waits for any difference from the first look`() = runTest {
+        val outcome = waiter { if (it < 800) probe(1) else probe(2) }.await(WaitCondition.ScreenChanged, 5_000)
+
+        assertTrue(outcome.met)
+        assertTrue(outcome.waitedMs in 800..800 + Waiter.POLL_MS)
+    }
+
+    @Test
+    fun `screen_changed times out on a still screen`() = runTest {
+        val outcome = waiter { probe(1) }.await(WaitCondition.ScreenChanged, 1_000)
+
+        assertFalse(outcome.met)
+        assertTrue(outcome.detail.contains("did not change"))
+    }
+
+    @Test
+    fun `waiting never overshoots the timeout by a whole poll`() = runTest {
+        waiter { probe(1) }.await(WaitCondition.TextVisible("x"), 250)
+
+        assertEquals(250L, currentTime)
+    }
+}

@@ -1,1 +1,124 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0LmxpZ2h0Ym94CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5hbmltYXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uZ2VzdHVyZXMuYXdhaXRFYWNoR2VzdHVyZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmdlc3R1cmVzLmF3YWl0Rmlyc3REb3duCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uZ2VzdHVyZXMuY2FsY3VsYXRlQ2VudHJvaWQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5nZXN0dXJlcy5jYWxjdWxhdGVQYW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5nZXN0dXJlcy5jYWxjdWxhdGVab29tCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uZ2VzdHVyZXMuZGV0ZWN0VGFwR2VzdHVyZXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuU3RhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlRmxvYXRTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5nZW9tZXRyeS5PZmZzZXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkubGVycAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5ncmFwaGljc0xheWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmlucHV0LnBvaW50ZXIucG9pbnRlcklucHV0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmlucHV0LnBvaW50ZXIucG9zaXRpb25DaGFuZ2VkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmxheW91dC5vblNpemVDaGFuZ2VkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuSW50U2l6ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuSm9iCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCgpAU3RhYmxlCmNsYXNzIFpvb21TdGF0ZShwcml2YXRlIHZhbCBzY29wZTogQ29yb3V0aW5lU2NvcGUpIHsKICAgIHZhciBzY2FsZSBieSBtdXRhYmxlRmxvYXRTdGF0ZU9mKE1JTl9TQ0FMRSkKICAgICAgICBwcml2YXRlIHNldAogICAgdmFyIG9mZnNldCBieSBtdXRhYmxlU3RhdGVPZihPZmZzZXQuWmVybykKICAgICAgICBwcml2YXRlIHNldAogICAgcHJpdmF0ZSB2YXIgdmlld3BvcnQgPSBJbnRTaXplLlplcm8KICAgIHByaXZhdGUgdmFyIGFuaW1hdGlvbjogSm9iPyA9IG51bGwKCiAgICB2YWwgaXNab29tZWQgZ2V0KCkgPSBzY2FsZSA+IE1JTl9TQ0FMRSArIFpPT01fRVBTSUxPTgoKICAgIGludGVybmFsIGZ1biBvblZpZXdwb3J0KHNpemU6IEludFNpemUpIHsKICAgICAgICB2aWV3cG9ydCA9IHNpemUKICAgIH0KCiAgICBpbnRlcm5hbCBmdW4gdHJhbnNmb3JtQnkoem9vbTogRmxvYXQsIHBhbjogT2Zmc2V0LCBjZW50cm9pZDogT2Zmc2V0KSB7CiAgICAgICAgYW5pbWF0aW9uPy5jYW5jZWwoKQogICAgICAgIHZhbCB0YXJnZXQgPSAoc2NhbGUgKiB6b29tKS5jb2VyY2VJbihNSU5fU0NBTEUsIE1BWF9TQ0FMRSkKICAgICAgICB2YWwgZm9jdXMgPSBjZW50cm9pZCAtIHZpZXdwb3J0Q2VudGVyKCkKICAgICAgICB2YWwgbW92ZWQgPSAob2Zmc2V0IC0gZm9jdXMpICogKHRhcmdldCAvIHNjYWxlKSArIGZvY3VzICsgcGFuCiAgICAgICAgc2NhbGUgPSB0YXJnZXQKICAgICAgICBvZmZzZXQgPSBjbGFtcChtb3ZlZCwgdGFyZ2V0KQogICAgfQoKICAgIGludGVybmFsIGZ1biB0b2dnbGVBdCh0YXA6IE9mZnNldCkgewogICAgICAgIGlmIChpc1pvb21lZCkgewogICAgICAgICAgICBhbmltYXRlVG8oTUlOX1NDQUxFLCBPZmZzZXQuWmVybykKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBhbmltYXRlVG8oRE9VQkxFX1RBUF9TQ0FMRSwgY2xhbXAoKHZpZXdwb3J0Q2VudGVyKCkgLSB0YXApICogKERPVUJMRV9UQVBfU0NBTEUgLSAxZiksIERPVUJMRV9UQVBfU0NBTEUpKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcmVzZXQoKSB7CiAgICAgICAgYW5pbWF0aW9uPy5jYW5jZWwoKQogICAgICAgIHNjYWxlID0gTUlOX1NDQUxFCiAgICAgICAgb2Zmc2V0ID0gT2Zmc2V0Llplcm8KICAgIH0KCiAgICBwcml2YXRlIGZ1biBhbmltYXRlVG8odGFyZ2V0U2NhbGU6IEZsb2F0LCB0YXJnZXRPZmZzZXQ6IE9mZnNldCkgewogICAgICAgIGFuaW1hdGlvbj8uY2FuY2VsKCkKICAgICAgICB2YWwgc3RhcnRTY2FsZSA9IHNjYWxlCiAgICAgICAgdmFsIHN0YXJ0T2Zmc2V0ID0gb2Zmc2V0CiAgICAgICAgYW5pbWF0aW9uID0gc2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgYW5pbWF0ZSgwZiwgMWYpIHsgcHJvZ3Jlc3MsIF8gLT4KICAgICAgICAgICAgICAgIHNjYWxlID0gc3RhcnRTY2FsZSArICh0YXJnZXRTY2FsZSAtIHN0YXJ0U2NhbGUpICogcHJvZ3Jlc3MKICAgICAgICAgICAgICAgIG9mZnNldCA9IGxlcnAoc3RhcnRPZmZzZXQsIHRhcmdldE9mZnNldCwgcHJvZ3Jlc3MpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdmlld3BvcnRDZW50ZXIoKSA9IE9mZnNldCh2aWV3cG9ydC53aWR0aCAvIDJmLCB2aWV3cG9ydC5oZWlnaHQgLyAyZikKCiAgICBwcml2YXRlIGZ1biBjbGFtcCh2YWx1ZTogT2Zmc2V0LCBzY2FsZTogRmxvYXQpOiBPZmZzZXQgewogICAgICAgIHZhbCBsaW1pdFggPSB2aWV3cG9ydC53aWR0aCAqIChzY2FsZSAtIDFmKSAvIDJmCiAgICAgICAgdmFsIGxpbWl0WSA9IHZpZXdwb3J0LmhlaWdodCAqIChzY2FsZSAtIDFmKSAvIDJmCiAgICAgICAgcmV0dXJuIE9mZnNldCh2YWx1ZS54LmNvZXJjZUluKC1saW1pdFgsIGxpbWl0WCksIHZhbHVlLnkuY29lcmNlSW4oLWxpbWl0WSwgbGltaXRZKSkKICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBNSU5fU0NBTEUgPSAxZgogICAgICAgIGNvbnN0IHZhbCBNQVhfU0NBTEUgPSA1ZgogICAgICAgIGNvbnN0IHZhbCBET1VCTEVfVEFQX1NDQUxFID0gMi41ZgogICAgICAgIGNvbnN0IHZhbCBaT09NX0VQU0lMT04gPSAwLjAxZgogICAgfQp9CgpAQ29tcG9zYWJsZQpmdW4gcmVtZW1iZXJab29tU3RhdGUoKTogWm9vbVN0YXRlIHsKICAgIHZhbCBzY29wZSA9IHJlbWVtYmVyQ29yb3V0aW5lU2NvcGUoKQogICAgcmV0dXJuIHJlbWVtYmVyIHsgWm9vbVN0YXRlKHNjb3BlKSB9Cn0KCmZ1biBNb2RpZmllci56b29tYWJsZShzdGF0ZTogWm9vbVN0YXRlLCBvblRhcDogKCkgLT4gVW5pdCk6IE1vZGlmaWVyID0gdGhpcwogICAgLm9uU2l6ZUNoYW5nZWQoc3RhdGU6Om9uVmlld3BvcnQpCiAgICAucG9pbnRlcklucHV0KHN0YXRlKSB7CiAgICAgICAgYXdhaXRFYWNoR2VzdHVyZSB7CiAgICAgICAgICAgIGF3YWl0Rmlyc3REb3duKHJlcXVpcmVVbmNvbnN1bWVkID0gZmFsc2UpCiAgICAgICAgICAgIGRvIHsKICAgICAgICAgICAgICAgIHZhbCBldmVudCA9IGF3YWl0UG9pbnRlckV2ZW50KCkKICAgICAgICAgICAgICAgIHZhbCBwcmVzc2VkID0gZXZlbnQuY2hhbmdlcy5jb3VudCB7IGl0LnByZXNzZWQgfQogICAgICAgICAgICAgICAgaWYgKHByZXNzZWQgPiAxIHx8IHN0YXRlLmlzWm9vbWVkKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGNlbnRyb2lkID0gZXZlbnQuY2FsY3VsYXRlQ2VudHJvaWQodXNlQ3VycmVudCA9IGZhbHNlKQogICAgICAgICAgICAgICAgICAgIGlmIChjZW50cm9pZCAhPSBPZmZzZXQuVW5zcGVjaWZpZWQpIHN0YXRlLnRyYW5zZm9ybUJ5KGV2ZW50LmNhbGN1bGF0ZVpvb20oKSwgZXZlbnQuY2FsY3VsYXRlUGFuKCksIGNlbnRyb2lkKQogICAgICAgICAgICAgICAgICAgIGV2ZW50LmNoYW5nZXMuZm9yRWFjaCB7IGlmIChpdC5wb3NpdGlvbkNoYW5nZWQoKSkgaXQuY29uc3VtZSgpIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSB3aGlsZSAoZXZlbnQuY2hhbmdlcy5hbnkgeyBpdC5wcmVzc2VkIH0pCiAgICAgICAgfQogICAgfQogICAgLnBvaW50ZXJJbnB1dChzdGF0ZSkgeyBkZXRlY3RUYXBHZXN0dXJlcyhvblRhcCA9IHsgb25UYXAoKSB9LCBvbkRvdWJsZVRhcCA9IHN0YXRlOjp0b2dnbGVBdCkgfQogICAgLmdyYXBoaWNzTGF5ZXIgewogICAgICAgIHNjYWxlWCA9IHN0YXRlLnNjYWxlCiAgICAgICAgc2NhbGVZID0gc3RhdGUuc2NhbGUKICAgICAgICB0cmFuc2xhdGlvblggPSBzdGF0ZS5vZmZzZXQueAogICAgICAgIHRyYW5zbGF0aW9uWSA9IHN0YXRlLm9mZnNldC55CiAgICB9Cg==
+package dev.huecoder.md3agent.feature.chat.lightbox
+
+import androidx.compose.animation.core.animate
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.foundation.gestures.calculateCentroid
+import androidx.compose.foundation.gestures.calculatePan
+import androidx.compose.foundation.gestures.calculateZoom
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Stable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.lerp
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.input.pointer.positionChanged
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.unit.IntSize
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.launch
+
+@Stable
+class ZoomState(private val scope: CoroutineScope) {
+    var scale by mutableFloatStateOf(MIN_SCALE)
+        private set
+    var offset by mutableStateOf(Offset.Zero)
+        private set
+    private var viewport = IntSize.Zero
+    private var animation: Job? = null
+
+    val isZoomed get() = scale > MIN_SCALE + ZOOM_EPSILON
+
+    internal fun onViewport(size: IntSize) {
+        viewport = size
+    }
+
+    internal fun transformBy(zoom: Float, pan: Offset, centroid: Offset) {
+        animation?.cancel()
+        val target = (scale * zoom).coerceIn(MIN_SCALE, MAX_SCALE)
+        val focus = centroid - viewportCenter()
+        val moved = (offset - focus) * (target / scale) + focus + pan
+        scale = target
+        offset = clamp(moved, target)
+    }
+
+    internal fun toggleAt(tap: Offset) {
+        if (isZoomed) {
+            animateTo(MIN_SCALE, Offset.Zero)
+        } else {
+            animateTo(DOUBLE_TAP_SCALE, clamp((viewportCenter() - tap) * (DOUBLE_TAP_SCALE - 1f), DOUBLE_TAP_SCALE))
+        }
+    }
+
+    fun reset() {
+        animation?.cancel()
+        scale = MIN_SCALE
+        offset = Offset.Zero
+    }
+
+    private fun animateTo(targetScale: Float, targetOffset: Offset) {
+        animation?.cancel()
+        val startScale = scale
+        val startOffset = offset
+        animation = scope.launch {
+            animate(0f, 1f) { progress, _ ->
+                scale = startScale + (targetScale - startScale) * progress
+                offset = lerp(startOffset, targetOffset, progress)
+            }
+        }
+    }
+
+    private fun viewportCenter() = Offset(viewport.width / 2f, viewport.height / 2f)
+
+    private fun clamp(value: Offset, scale: Float): Offset {
+        val limitX = viewport.width * (scale - 1f) / 2f
+        val limitY = viewport.height * (scale - 1f) / 2f
+        return Offset(value.x.coerceIn(-limitX, limitX), value.y.coerceIn(-limitY, limitY))
+    }
+
+    private companion object {
+        const val MIN_SCALE = 1f
+        const val MAX_SCALE = 5f
+        const val DOUBLE_TAP_SCALE = 2.5f
+        const val ZOOM_EPSILON = 0.01f
+    }
+}
+
+@Composable
+fun rememberZoomState(): ZoomState {
+    val scope = rememberCoroutineScope()
+    return remember { ZoomState(scope) }
+}
+
+fun Modifier.zoomable(state: ZoomState, onTap: () -> Unit): Modifier = this
+    .onSizeChanged(state::onViewport)
+    .pointerInput(state) {
+        awaitEachGesture {
+            awaitFirstDown(requireUnconsumed = false)
+            do {
+                val event = awaitPointerEvent()
+                val pressed = event.changes.count { it.pressed }
+                if (pressed > 1 || state.isZoomed) {
+                    val centroid = event.calculateCentroid(useCurrent = false)
+                    if (centroid != Offset.Unspecified) state.transformBy(event.calculateZoom(), event.calculatePan(), centroid)
+                    event.changes.forEach { if (it.positionChanged()) it.consume() }
+                }
+            } while (event.changes.any { it.pressed })
+        }
+    }
+    .pointerInput(state) { detectTapGestures(onTap = { onTap() }, onDoubleTap = state::toggleAt) }
+    .graphicsLayer {
+        scaleX = state.scale
+        scaleY = state.scale
+        translationX = state.offset.x
+        translationY = state.offset.y
+    }

@@ -1,1 +1,93 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmZpbGVzCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5zaGVsbC5TaGVsbAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5zaGVsbC5TaGVsbFJlc3VsdAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmF3YWl0Q2FuY2VsbGF0aW9uCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMudGVzdC5ydW5UZXN0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aFRpbWVvdXQKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5SdWxlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgb3JnLmp1bml0LnJ1bGVzLlRlbXBvcmFyeUZvbGRlcgppbXBvcnQgamF2YS5pby5GaWxlCgpjbGFzcyBTaGVsbFJlbW92YWxUZXN0IHsKICAgIEBnZXQ6UnVsZQogICAgdmFsIHRlbXAgPSBUZW1wb3JhcnlGb2xkZXIoKQoKICAgIHByaXZhdGUgdmFsIGFwcEZpbGVzIGJ5IGxhenkgeyB0ZW1wLm5ld0ZvbGRlcigiZmlsZXMiKSB9CiAgICBwcml2YXRlIHZhbCBjb21tYW5kcyA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICBwcml2YXRlIHZhciBleGl0Q29kZTogSW50PyA9IDAKICAgIHByaXZhdGUgdmFyIGZhaWx1cmU6IChzdXNwZW5kICgpIC0+IFVuaXQpPyA9IG51bGwKICAgIHByaXZhdGUgdmFsIHNoZWxsID0gb2JqZWN0IDogU2hlbGwgewogICAgICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIHJ1bihjb21tYW5kOiBTdHJpbmcsIHRpbWVvdXRNczogTG9uZyk6IFNoZWxsUmVzdWx0IHsKICAgICAgICAgICAgY29tbWFuZHMgKz0gY29tbWFuZAogICAgICAgICAgICBmYWlsdXJlPy5pbnZva2UoKQogICAgICAgICAgICByZXR1cm4gU2hlbGxSZXN1bHQoZXhpdENvZGUsICIiLCAiIikKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVtb3ZhbChhdmFpbGFibGU6IFNoZWxsPyA9IHNoZWxsKSA9IFNoZWxsUmVtb3ZhbChhcHBGaWxlcykgeyBhdmFpbGFibGUgfQoKICAgIEBUZXN0CiAgICBmdW4gYGFuIGl0ZW0gaW5zaWRlIHRoZSBhcHAgZm9sZGVyIGlzIHJlbW92ZWQgd2l0aCBybWAoKSA9IHJ1blRlc3QgewogICAgICAgIHZhbCB0YXJnZXQgPSBGaWxlKGFwcEZpbGVzLCAid29ya3NwYWNlL2l0J3MgaGVyZSIpCgogICAgICAgIHZhbCByZW1vdmVkID0gcmVtb3ZhbCgpLnJlbW92ZSh0YXJnZXQpCgogICAgICAgIGFzc2VydFRydWUocmVtb3ZlZCkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJybSAtcmYgLS0gJyR7dGFyZ2V0LnBhdGgucmVwbGFjZSgiJyIsICInXFwnJyIpfSciKSwgY29tbWFuZHMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbm90aGluZyBydW5zIHdoZW4gbm8gc2hlbGwgaXMgYXZhaWxhYmxlYCgpID0gcnVuVGVzdCB7CiAgICAgICAgdmFsIHJlbW92ZWQgPSByZW1vdmFsKGF2YWlsYWJsZSA9IG51bGwpLnJlbW92ZShGaWxlKGFwcEZpbGVzLCAid29ya3NwYWNlL2EiKSkKCiAgICAgICAgYXNzZXJ0RmFsc2UocmVtb3ZlZCkKICAgICAgICBhc3NlcnRUcnVlKGNvbW1hbmRzLmlzRW1wdHkoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBwYXRocyBvdXRzaWRlIHRoZSBhcHAgZm9sZGVyIGFyZSBuZXZlciB0b3VjaGVkYCgpID0gcnVuVGVzdCB7CiAgICAgICAgdmFsIG91dHNpZGUgPSB0ZW1wLm5ld0ZvbGRlcigiZWxzZXdoZXJlIikKICAgICAgICB2YWwgcmVtb3ZhbCA9IHJlbW92YWwoKQoKICAgICAgICBhc3NlcnRGYWxzZShyZW1vdmFsLnJlbW92ZShvdXRzaWRlKSkKICAgICAgICBhc3NlcnRGYWxzZShyZW1vdmFsLnJlbW92ZShhcHBGaWxlcykpCiAgICAgICAgYXNzZXJ0RmFsc2UocmVtb3ZhbC5yZW1vdmUoRmlsZShhcHBGaWxlcywgIi4uL2Vsc2V3aGVyZSIpKSkKICAgICAgICBhc3NlcnRUcnVlKGNvbW1hbmRzLmlzRW1wdHkoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhbiBpdGVtIHRoYXQgaXMgc3RpbGwgdGhlcmUgYWZ0ZXIgcm0gY291bnRzIGFzIG5vdCByZW1vdmVkYCgpID0gcnVuVGVzdCB7CiAgICAgICAgdmFsIHN0dWJib3JuID0gRmlsZShhcHBGaWxlcywgIndvcmtzcGFjZS9zdHVjay50eHQiKS5hcHBseSB7IHBhcmVudEZpbGU/Lm1rZGlycygpOyB3cml0ZVRleHQoIngiKSB9CgogICAgICAgIGFzc2VydEZhbHNlKHJlbW92YWwoKS5yZW1vdmUoc3R1YmJvcm4pKQogICAgICAgIGFzc2VydEVxdWFscygxLCBjb21tYW5kcy5zaXplKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgZmFpbGluZyBybSBjb3VudHMgYXMgbm90IHJlbW92ZWRgKCkgPSBydW5UZXN0IHsKICAgICAgICBleGl0Q29kZSA9IDEKICAgICAgICBhc3NlcnRGYWxzZShyZW1vdmFsKCkucmVtb3ZlKEZpbGUoYXBwRmlsZXMsICJ3b3Jrc3BhY2UvYSIpKSkKCiAgICAgICAgZXhpdENvZGUgPSBudWxsCiAgICAgICAgYXNzZXJ0RmFsc2UocmVtb3ZhbCgpLnJlbW92ZShGaWxlKGFwcEZpbGVzLCAid29ya3NwYWNlL2EiKSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBzaGVsbCB0aGF0IGlzIG1pc3Npbmcgb3Igbm90IHJ1bm5pbmcgY291bnRzIGFzIG5vdCByZW1vdmVkYCgpID0gcnVuVGVzdCB7CiAgICAgICAgZmFpbHVyZSA9IHsgdGhyb3cgSWxsZWdhbFN0YXRlRXhjZXB0aW9uKCJTaGl6dWt1IGlzIG5vdCBydW5uaW5nIikgfQoKICAgICAgICBhc3NlcnRGYWxzZShyZW1vdmFsKCkucmVtb3ZlKEZpbGUoYXBwRmlsZXMsICJ3b3Jrc3BhY2UvYSIpKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIHNoZWxsIHRoYXQgdGFrZXMgdG9vIGxvbmcgdG8gY29ubmVjdCBjb3VudHMgYXMgbm90IHJlbW92ZWRgKCkgPSBydW5UZXN0IHsKICAgICAgICBmYWlsdXJlID0geyB3aXRoVGltZW91dCgxXzAwMCkgeyBhd2FpdENhbmNlbGxhdGlvbigpIH0gfQoKICAgICAgICBhc3NlcnRGYWxzZShyZW1vdmFsKCkucmVtb3ZlKEZpbGUoYXBwRmlsZXMsICJ3b3Jrc3BhY2UvYSIpKSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.system.files
+
+import dev.huecoder.md3agent.system.shell.Shell
+import dev.huecoder.md3agent.system.shell.ShellResult
+import kotlinx.coroutines.awaitCancellation
+import kotlinx.coroutines.test.runTest
+import kotlinx.coroutines.withTimeout
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+import java.io.File
+
+class ShellRemovalTest {
+    @get:Rule
+    val temp = TemporaryFolder()
+
+    private val appFiles by lazy { temp.newFolder("files") }
+    private val commands = mutableListOf<String>()
+    private var exitCode: Int? = 0
+    private var failure: (suspend () -> Unit)? = null
+    private val shell = object : Shell {
+        override suspend fun run(command: String, timeoutMs: Long): ShellResult {
+            commands += command
+            failure?.invoke()
+            return ShellResult(exitCode, "", "")
+        }
+    }
+
+    private fun removal(available: Shell? = shell) = ShellRemoval(appFiles) { available }
+
+    @Test
+    fun `an item inside the app folder is removed with rm`() = runTest {
+        val target = File(appFiles, "workspace/it's here")
+
+        val removed = removal().remove(target)
+
+        assertTrue(removed)
+        assertEquals(listOf("rm -rf -- '${target.path.replace("'", "'\\''")}'"), commands)
+    }
+
+    @Test
+    fun `nothing runs when no shell is available`() = runTest {
+        val removed = removal(available = null).remove(File(appFiles, "workspace/a"))
+
+        assertFalse(removed)
+        assertTrue(commands.isEmpty())
+    }
+
+    @Test
+    fun `paths outside the app folder are never touched`() = runTest {
+        val outside = temp.newFolder("elsewhere")
+        val removal = removal()
+
+        assertFalse(removal.remove(outside))
+        assertFalse(removal.remove(appFiles))
+        assertFalse(removal.remove(File(appFiles, "../elsewhere")))
+        assertTrue(commands.isEmpty())
+    }
+
+    @Test
+    fun `an item that is still there after rm counts as not removed`() = runTest {
+        val stubborn = File(appFiles, "workspace/stuck.txt").apply { parentFile?.mkdirs(); writeText("x") }
+
+        assertFalse(removal().remove(stubborn))
+        assertEquals(1, commands.size)
+    }
+
+    @Test
+    fun `a failing rm counts as not removed`() = runTest {
+        exitCode = 1
+        assertFalse(removal().remove(File(appFiles, "workspace/a")))
+
+        exitCode = null
+        assertFalse(removal().remove(File(appFiles, "workspace/a")))
+    }
+
+    @Test
+    fun `a shell that is missing or not running counts as not removed`() = runTest {
+        failure = { throw IllegalStateException("Shizuku is not running") }
+
+        assertFalse(removal().remove(File(appFiles, "workspace/a")))
+    }
+
+    @Test
+    fun `a shell that takes too long to connect counts as not removed`() = runTest {
+        failure = { withTimeout(1_000) { awaitCancellation() } }
+
+        assertFalse(removal().remove(File(appFiles, "workspace/a")))
+    }
+}

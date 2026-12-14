@@ -1,1 +1,26 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdSZXNvdXJjZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LlIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkFwaUZvcm1hdAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuRHJvcGRvd25PcHRpb24KCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBhcGlGb3JtYXRPcHRpb25zKGZvcm1hdHM6IExpc3Q8QXBpRm9ybWF0Piwgd2l0aFN1YnNjcmlwdGlvbjogQm9vbGVhbik6IExpc3Q8RHJvcGRvd25PcHRpb248QXBpRm9ybWF0Pz4+IHsKICAgIHZhbCBvcHRpb25zID0gZm9ybWF0cy5tYXAgeyBEcm9wZG93bk9wdGlvbjxBcGlGb3JtYXQ/PihpdCwgc3RyaW5nUmVzb3VyY2UoaXQubGFiZWwpKSB9CiAgICBpZiAoIXdpdGhTdWJzY3JpcHRpb24pIHJldHVybiBvcHRpb25zCiAgICB2YWwgc3Vic2NyaXB0aW9uID0gRHJvcGRvd25PcHRpb248QXBpRm9ybWF0Pz4obnVsbCwgc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYXBpX2Zvcm1hdF9jaGF0Z3B0X3N1YnNjcmlwdGlvbikpCiAgICB2YWwgaW5zZXJ0QXQgPSBvcHRpb25zLmluZGV4T2ZGaXJzdCB7IGl0LnZhbHVlID09IEFwaUZvcm1hdC5PUEVOQUlfUkVTUE9OU0VTIH0gKyAxCiAgICByZXR1cm4gb3B0aW9ucy50YWtlKGluc2VydEF0KSArIHN1YnNjcmlwdGlvbiArIG9wdGlvbnMuZHJvcChpbnNlcnRBdCkKfQoKcHJpdmF0ZSB2YWwgQXBpRm9ybWF0LmxhYmVsOiBJbnQKICAgIGdldCgpID0gd2hlbiAodGhpcykgewogICAgICAgIEFwaUZvcm1hdC5PUEVOQUkgLT4gUi5zdHJpbmcuYXBpX2Zvcm1hdF9vcGVuYWkKICAgICAgICBBcGlGb3JtYXQuT1BFTkFJX1JFU1BPTlNFUyAtPiBSLnN0cmluZy5hcGlfZm9ybWF0X29wZW5haV9yZXNwb25zZXMKICAgICAgICBBcGlGb3JtYXQuQU5USFJPUElDIC0+IFIuc3RyaW5nLmFwaV9mb3JtYXRfYW50aHJvcGljCiAgICAgICAgQXBpRm9ybWF0LkdFTUlOSSAtPiBSLnN0cmluZy5hcGlfZm9ybWF0X2dlbWluaQogICAgICAgIEFwaUZvcm1hdC5FTEVWRU5MQUJTIC0+IFIuc3RyaW5nLmFwaV9mb3JtYXRfZWxldmVubGFicwogICAgICAgIEFwaUZvcm1hdC5ERUVQU0VFSyAtPiBSLnN0cmluZy5hcGlfZm9ybWF0X2RlZXBzZWVrCiAgICB9Cg==
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.res.stringResource
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.settings.ApiFormat
+import dev.huecoder.md3agent.ui.components.DropdownOption
+
+@Composable
+internal fun apiFormatOptions(formats: List<ApiFormat>, withSubscription: Boolean): List<DropdownOption<ApiFormat?>> {
+    val options = formats.map { DropdownOption<ApiFormat?>(it, stringResource(it.label)) }
+    if (!withSubscription) return options
+    val subscription = DropdownOption<ApiFormat?>(null, stringResource(R.string.api_format_chatgpt_subscription))
+    val insertAt = options.indexOfFirst { it.value == ApiFormat.OPENAI_RESPONSES } + 1
+    return options.take(insertAt) + subscription + options.drop(insertAt)
+}
+
+private val ApiFormat.label: Int
+    get() = when (this) {
+        ApiFormat.OPENAI -> R.string.api_format_openai
+        ApiFormat.OPENAI_RESPONSES -> R.string.api_format_openai_responses
+        ApiFormat.ANTHROPIC -> R.string.api_format_anthropic
+        ApiFormat.GEMINI -> R.string.api_format_gemini
+        ApiFormat.ELEVENLABS -> R.string.api_format_elevenlabs
+        ApiFormat.DEEPSEEK -> R.string.api_format_deepseek
+    }

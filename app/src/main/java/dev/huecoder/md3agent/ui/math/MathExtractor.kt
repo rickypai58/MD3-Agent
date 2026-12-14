@@ -1,1 +1,135 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkubWF0aAoKZGF0YSBjbGFzcyBNYXRoRm9ybXVsYSh2YWwgbGF0ZXg6IFN0cmluZywgdmFsIGlzRGlzcGxheTogQm9vbGVhbikgewogICAgdmFsIGFsdFRleHQ6IFN0cmluZyBnZXQoKSA9IGxhdGV4LnJlcGxhY2UoV0hJVEVTUEFDRV9SVU4sICIgIikKCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHZhbCBXSElURVNQQUNFX1JVTiA9IFJlZ2V4KCJcXHMrIikKICAgIH0KfQoKY2xhc3MgRXh0cmFjdGVkTWF0aCh2YWwgbWFya2Rvd246IFN0cmluZywgdmFsIGZvcm11bGFzOiBMaXN0PE1hdGhGb3JtdWxhPikKCm9iamVjdCBNYXRoRXh0cmFjdG9yIHsKICAgIHByaXZhdGUgY29uc3QgdmFsIFNMT1RfUFJFRklYID0gIk1BVEhTTE9UIgogICAgcHJpdmF0ZSBjb25zdCB2YWwgU0xPVF9TVUZGSVggPSAiWCIKICAgIHByaXZhdGUgY29uc3QgdmFsIEJBQ0tUSUNLID0gJ2AnCiAgICBwcml2YXRlIGNvbnN0IHZhbCBFU0NBUEUgPSAnXFwnCiAgICBwcml2YXRlIGNvbnN0IHZhbCBET0xMQVIgPSAnJCcKICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9GRU5DRV9JTkRFTlQgPSAzCiAgICBwcml2YXRlIHZhbCBGRU5DRVMgPSBsaXN0T2YoImBgYCIsICJ+fn4iKQogICAgdmFsIHNsb3RQYXR0ZXJuID0gUmVnZXgoIiRTTE9UX1BSRUZJWChcXGQrKSRTTE9UX1NVRkZJWCIpCgogICAgZnVuIHNsb3QoaW5kZXg6IEludCk6IFN0cmluZyA9ICIkU0xPVF9QUkVGSVgkaW5kZXgkU0xPVF9TVUZGSVgiCgogICAgZnVuIGV4dHJhY3Qoc291cmNlOiBTdHJpbmcsIGlzUmVuZGVyYWJsZTogKE1hdGhGb3JtdWxhKSAtPiBCb29sZWFuKTogRXh0cmFjdGVkTWF0aCB7CiAgICAgICAgaWYgKERPTExBUiAhaW4gc291cmNlICYmICJcXCgiICFpbiBzb3VyY2UgJiYgIlxcWyIgIWluIHNvdXJjZSkgcmV0dXJuIEV4dHJhY3RlZE1hdGgoc291cmNlLCBlbXB0eUxpc3QoKSkKICAgICAgICByZXR1cm4gU2Nhbihzb3VyY2UsIGlzUmVuZGVyYWJsZSkucnVuKCkKICAgIH0KCiAgICBwcml2YXRlIGNsYXNzIFNjYW4ocHJpdmF0ZSB2YWwgc291cmNlOiBTdHJpbmcsIHByaXZhdGUgdmFsIGlzUmVuZGVyYWJsZTogKE1hdGhGb3JtdWxhKSAtPiBCb29sZWFuKSB7CiAgICAgICAgcHJpdmF0ZSB2YWwgb3V0ID0gU3RyaW5nQnVpbGRlcihzb3VyY2UubGVuZ3RoKQogICAgICAgIHByaXZhdGUgdmFsIGZvcm11bGFzID0gbXV0YWJsZUxpc3RPZjxNYXRoRm9ybXVsYT4oKQogICAgICAgIHByaXZhdGUgdmFyIGN1cnNvciA9IDAKCiAgICAgICAgZnVuIHJ1bigpOiBFeHRyYWN0ZWRNYXRoIHsKICAgICAgICAgICAgd2hpbGUgKGN1cnNvciA8IHNvdXJjZS5sZW5ndGgpIHN0ZXAoKQogICAgICAgICAgICByZXR1cm4gRXh0cmFjdGVkTWF0aChvdXQudG9TdHJpbmcoKSwgZm9ybXVsYXMpCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBzdGVwKCkgewogICAgICAgICAgICB2YWwgZmVuY2UgPSBmZW5jZUF0KGN1cnNvcikKICAgICAgICAgICAgd2hlbiB7CiAgICAgICAgICAgICAgICBmZW5jZSAhPSBudWxsIC0+IGNvcHlGZW5jZWRCbG9jayhmZW5jZSkKICAgICAgICAgICAgICAgIHNvdXJjZVtjdXJzb3JdID09IEJBQ0tUSUNLIC0+IGNvcHlDb2RlU3BhbigpCiAgICAgICAgICAgICAgICBzb3VyY2VbY3Vyc29yXSA9PSBFU0NBUEUgLT4gZXNjYXBlKCkKICAgICAgICAgICAgICAgIHNvdXJjZVtjdXJzb3JdID09IERPTExBUiAtPiBkb2xsYXIoKQogICAgICAgICAgICAgICAgZWxzZSAtPiBjb3B5KDEpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGZlbmNlQXQoaW5kZXg6IEludCk6IFN0cmluZz8gewogICAgICAgICAgICBpZiAoaW5kZXggPiAwICYmIHNvdXJjZVtpbmRleCAtIDFdICE9ICdcbicpIHJldHVybiBudWxsCiAgICAgICAgICAgIHZhbCBpbmRlbnQgPSBzb3VyY2UuZHJvcChpbmRleCkudGFrZVdoaWxlIHsgaXQgPT0gJyAnIH0ubGVuZ3RoCiAgICAgICAgICAgIGlmIChpbmRlbnQgPiBNQVhfRkVOQ0VfSU5ERU5UKSByZXR1cm4gbnVsbAogICAgICAgICAgICByZXR1cm4gRkVOQ0VTLmZpcnN0T3JOdWxsIHsgc291cmNlLnN0YXJ0c1dpdGgoaXQsIGluZGV4ICsgaW5kZW50KSB9CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBjb3B5RmVuY2VkQmxvY2soZmVuY2U6IFN0cmluZykgewogICAgICAgICAgICB2YXIgbGluZVN0YXJ0ID0gc291cmNlLmluZGV4T2YoJ1xuJywgY3Vyc29yKS5sZXQgeyBpZiAoaXQgPCAwKSBzb3VyY2UubGVuZ3RoIGVsc2UgaXQgKyAxIH0KICAgICAgICAgICAgd2hpbGUgKGxpbmVTdGFydCA8IHNvdXJjZS5sZW5ndGgpIHsKICAgICAgICAgICAgICAgIHZhbCBsaW5lRW5kID0gc291cmNlLmluZGV4T2YoJ1xuJywgbGluZVN0YXJ0KS5sZXQgeyBpZiAoaXQgPCAwKSBzb3VyY2UubGVuZ3RoIGVsc2UgaXQgKyAxIH0KICAgICAgICAgICAgICAgIHZhbCBjbG9zZXMgPSBzb3VyY2Uuc3Vic3RyaW5nKGxpbmVTdGFydCwgbGluZUVuZCkudHJpbVN0YXJ0KCkuc3RhcnRzV2l0aChmZW5jZSkKICAgICAgICAgICAgICAgIGxpbmVTdGFydCA9IGxpbmVFbmQKICAgICAgICAgICAgICAgIGlmIChjbG9zZXMpIGJyZWFrCiAgICAgICAgICAgIH0KICAgICAgICAgICAgY29weShsaW5lU3RhcnQgLSBjdXJzb3IpCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBjb3B5Q29kZVNwYW4oKSB7CiAgICAgICAgICAgIHZhbCB0aWNrcyA9IHNvdXJjZS5kcm9wKGN1cnNvcikudGFrZVdoaWxlIHsgaXQgPT0gQkFDS1RJQ0sgfS5sZW5ndGgKICAgICAgICAgICAgdmFsIG1hcmtlciA9IEJBQ0tUSUNLLnRvU3RyaW5nKCkucmVwZWF0KHRpY2tzKQogICAgICAgICAgICB2YWwgY2xvc2UgPSBzb3VyY2UuaW5kZXhPZihtYXJrZXIsIGN1cnNvciArIHRpY2tzKQogICAgICAgICAgICBjb3B5KGlmIChjbG9zZSA8IDApIHRpY2tzIGVsc2UgY2xvc2UgKyB0aWNrcyAtIGN1cnNvcikKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGVzY2FwZSgpIHsKICAgICAgICAgICAgdmFsIG5leHQgPSBzb3VyY2UuZ2V0T3JOdWxsKGN1cnNvciArIDEpCiAgICAgICAgICAgIHdoZW4gKG5leHQpIHsKICAgICAgICAgICAgICAgICcoJyAtPiBkZWxpbWl0ZWQob3BlbiA9ICJcXCgiLCBjbG9zZSA9ICJcXCkiLCBpc0Rpc3BsYXkgPSBmYWxzZSkKICAgICAgICAgICAgICAgICdbJyAtPiBkZWxpbWl0ZWQob3BlbiA9ICJcXFsiLCBjbG9zZSA9ICJcXF0iLCBpc0Rpc3BsYXkgPSB0cnVlKQogICAgICAgICAgICAgICAgZWxzZSAtPiBjb3B5KGlmIChuZXh0ID09IG51bGwpIDEgZWxzZSAyKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBkb2xsYXIoKSB7CiAgICAgICAgICAgIGlmIChzb3VyY2Uuc3RhcnRzV2l0aCgiJCQiLCBjdXJzb3IpKSBkZWxpbWl0ZWQob3BlbiA9ICIkJCIsIGNsb3NlID0gIiQkIiwgaXNEaXNwbGF5ID0gdHJ1ZSkgZWxzZSBpbmxpbmVEb2xsYXIoKQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gZGVsaW1pdGVkKG9wZW46IFN0cmluZywgY2xvc2U6IFN0cmluZywgaXNEaXNwbGF5OiBCb29sZWFuKSB7CiAgICAgICAgICAgIHZhbCBlbmQgPSBzb3VyY2UuaW5kZXhPZihjbG9zZSwgY3Vyc29yICsgb3Blbi5sZW5ndGgpCiAgICAgICAgICAgIGlmIChlbmQgPCAwKSByZXR1cm4gY29weShvcGVuLmxlbmd0aCkKICAgICAgICAgICAgZW1pdChzb3VyY2Uuc3Vic3RyaW5nKGN1cnNvciArIG9wZW4ubGVuZ3RoLCBlbmQpLCBpc0Rpc3BsYXksIGNvbnN1bWVkID0gZW5kICsgY2xvc2UubGVuZ3RoIC0gY3Vyc29yKQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gaW5saW5lRG9sbGFyKCkgewogICAgICAgICAgICB2YWwgc3RhcnQgPSBjdXJzb3IgKyAxCiAgICAgICAgICAgIHZhbCBlbmQgPSBjbG9zaW5nRG9sbGFyKHN0YXJ0KQogICAgICAgICAgICBpZiAoZW5kIDwgMCkgcmV0dXJuIGNvcHkoMSkKICAgICAgICAgICAgZW1pdChzb3VyY2Uuc3Vic3RyaW5nKHN0YXJ0LCBlbmQpLCBpc0Rpc3BsYXkgPSBmYWxzZSwgY29uc3VtZWQgPSBlbmQgKyAxIC0gY3Vyc29yKQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gY2xvc2luZ0RvbGxhcihzdGFydDogSW50KTogSW50IHsKICAgICAgICAgICAgaWYgKHN0YXJ0ID49IHNvdXJjZS5sZW5ndGggfHwgc291cmNlW3N0YXJ0XS5pc1doaXRlc3BhY2UoKSkgcmV0dXJuIC0xCiAgICAgICAgICAgIHZhciBpbmRleCA9IHN0YXJ0CiAgICAgICAgICAgIHdoaWxlIChpbmRleCA8IHNvdXJjZS5sZW5ndGggJiYgc291cmNlW2luZGV4XSAhPSAnXG4nKSB7CiAgICAgICAgICAgICAgICBpZiAoc291cmNlW2luZGV4XSA9PSBFU0NBUEUpIHsKICAgICAgICAgICAgICAgICAgICBpbmRleCArPSAyCiAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChzb3VyY2VbaW5kZXhdID09IERPTExBUikgcmV0dXJuIGlmIChjbG9zZXNJbmxpbmUoc3RhcnQsIGluZGV4KSkgaW5kZXggZWxzZSAtMQogICAgICAgICAgICAgICAgaW5kZXgrKwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiAtMQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gY2xvc2VzSW5saW5lKHN0YXJ0OiBJbnQsIGluZGV4OiBJbnQpOiBCb29sZWFuID0KICAgICAgICAgICAgaW5kZXggPiBzdGFydCAmJiAhc291cmNlW2luZGV4IC0gMV0uaXNXaGl0ZXNwYWNlKCkgJiYgc291cmNlLmdldE9yTnVsbChpbmRleCArIDEpPy5pc0RpZ2l0KCkgIT0gdHJ1ZQoKICAgICAgICBwcml2YXRlIGZ1biBlbWl0KGxhdGV4OiBTdHJpbmcsIGlzRGlzcGxheTogQm9vbGVhbiwgY29uc3VtZWQ6IEludCkgewogICAgICAgICAgICB2YWwgZm9ybXVsYSA9IE1hdGhGb3JtdWxhKGxhdGV4LnRyaW0oKSwgaXNEaXNwbGF5KQogICAgICAgICAgICBpZiAoZm9ybXVsYS5sYXRleC5pc05vdEVtcHR5KCkgJiYgaXNSZW5kZXJhYmxlKGZvcm11bGEpKSB7CiAgICAgICAgICAgICAgICBvdXQuYXBwZW5kKHNsb3QoZm9ybXVsYXMuc2l6ZSkpCiAgICAgICAgICAgICAgICBmb3JtdWxhcyArPSBmb3JtdWxhCiAgICAgICAgICAgICAgICBjdXJzb3IgKz0gY29uc3VtZWQKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGNvcHkoY29uc3VtZWQpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGNvcHkobGVuZ3RoOiBJbnQpIHsKICAgICAgICAgICAgb3V0LmFwcGVuZChzb3VyY2UsIGN1cnNvciwgY3Vyc29yICsgbGVuZ3RoKQogICAgICAgICAgICBjdXJzb3IgKz0gbGVuZ3RoCiAgICAgICAgfQogICAgfQp9Cg==
+package dev.huecoder.md3agent.ui.math
+
+data class MathFormula(val latex: String, val isDisplay: Boolean) {
+    val altText: String get() = latex.replace(WHITESPACE_RUN, " ")
+
+    private companion object {
+        val WHITESPACE_RUN = Regex("\\s+")
+    }
+}
+
+class ExtractedMath(val markdown: String, val formulas: List<MathFormula>)
+
+object MathExtractor {
+    private const val SLOT_PREFIX = "MATHSLOT"
+    private const val SLOT_SUFFIX = "X"
+    private const val BACKTICK = '`'
+    private const val ESCAPE = '\\'
+    private const val DOLLAR = '$'
+    private const val MAX_FENCE_INDENT = 3
+    private val FENCES = listOf("```", "~~~")
+    val slotPattern = Regex("$SLOT_PREFIX(\\d+)$SLOT_SUFFIX")
+
+    fun slot(index: Int): String = "$SLOT_PREFIX$index$SLOT_SUFFIX"
+
+    fun extract(source: String, isRenderable: (MathFormula) -> Boolean): ExtractedMath {
+        if (DOLLAR !in source && "\\(" !in source && "\\[" !in source) return ExtractedMath(source, emptyList())
+        return Scan(source, isRenderable).run()
+    }
+
+    private class Scan(private val source: String, private val isRenderable: (MathFormula) -> Boolean) {
+        private val out = StringBuilder(source.length)
+        private val formulas = mutableListOf<MathFormula>()
+        private var cursor = 0
+
+        fun run(): ExtractedMath {
+            while (cursor < source.length) step()
+            return ExtractedMath(out.toString(), formulas)
+        }
+
+        private fun step() {
+            val fence = fenceAt(cursor)
+            when {
+                fence != null -> copyFencedBlock(fence)
+                source[cursor] == BACKTICK -> copyCodeSpan()
+                source[cursor] == ESCAPE -> escape()
+                source[cursor] == DOLLAR -> dollar()
+                else -> copy(1)
+            }
+        }
+
+        private fun fenceAt(index: Int): String? {
+            if (index > 0 && source[index - 1] != '\n') return null
+            val indent = source.drop(index).takeWhile { it == ' ' }.length
+            if (indent > MAX_FENCE_INDENT) return null
+            return FENCES.firstOrNull { source.startsWith(it, index + indent) }
+        }
+
+        private fun copyFencedBlock(fence: String) {
+            var lineStart = source.indexOf('\n', cursor).let { if (it < 0) source.length else it + 1 }
+            while (lineStart < source.length) {
+                val lineEnd = source.indexOf('\n', lineStart).let { if (it < 0) source.length else it + 1 }
+                val closes = source.substring(lineStart, lineEnd).trimStart().startsWith(fence)
+                lineStart = lineEnd
+                if (closes) break
+            }
+            copy(lineStart - cursor)
+        }
+
+        private fun copyCodeSpan() {
+            val ticks = source.drop(cursor).takeWhile { it == BACKTICK }.length
+            val marker = BACKTICK.toString().repeat(ticks)
+            val close = source.indexOf(marker, cursor + ticks)
+            copy(if (close < 0) ticks else close + ticks - cursor)
+        }
+
+        private fun escape() {
+            val next = source.getOrNull(cursor + 1)
+            when (next) {
+                '(' -> delimited(open = "\\(", close = "\\)", isDisplay = false)
+                '[' -> delimited(open = "\\[", close = "\\]", isDisplay = true)
+                else -> copy(if (next == null) 1 else 2)
+            }
+        }
+
+        private fun dollar() {
+            if (source.startsWith("$$", cursor)) delimited(open = "$$", close = "$$", isDisplay = true) else inlineDollar()
+        }
+
+        private fun delimited(open: String, close: String, isDisplay: Boolean) {
+            val end = source.indexOf(close, cursor + open.length)
+            if (end < 0) return copy(open.length)
+            emit(source.substring(cursor + open.length, end), isDisplay, consumed = end + close.length - cursor)
+        }
+
+        private fun inlineDollar() {
+            val start = cursor + 1
+            val end = closingDollar(start)
+            if (end < 0) return copy(1)
+            emit(source.substring(start, end), isDisplay = false, consumed = end + 1 - cursor)
+        }
+
+        private fun closingDollar(start: Int): Int {
+            if (start >= source.length || source[start].isWhitespace()) return -1
+            var index = start
+            while (index < source.length && source[index] != '\n') {
+                if (source[index] == ESCAPE) {
+                    index += 2
+                    continue
+                }
+                if (source[index] == DOLLAR) return if (closesInline(start, index)) index else -1
+                index++
+            }
+            return -1
+        }
+
+        private fun closesInline(start: Int, index: Int): Boolean =
+            index > start && !source[index - 1].isWhitespace() && source.getOrNull(index + 1)?.isDigit() != true
+
+        private fun emit(latex: String, isDisplay: Boolean, consumed: Int) {
+            val formula = MathFormula(latex.trim(), isDisplay)
+            if (formula.latex.isNotEmpty() && isRenderable(formula)) {
+                out.append(slot(formulas.size))
+                formulas += formula
+                cursor += consumed
+            } else {
+                copy(consumed)
+            }
+        }
+
+        private fun copy(length: Int) {
+            out.append(source, cursor, cursor + length)
+            cursor += length
+        }
+    }
+}

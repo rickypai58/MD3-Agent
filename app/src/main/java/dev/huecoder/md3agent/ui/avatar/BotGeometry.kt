@@ -1,1 +1,191 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuYXZhdGFyCgppbXBvcnQgYW5kcm9pZHguZ3JhcGhpY3Muc2hhcGVzLkN1YmljCmltcG9ydCBrb3RsaW4ubWF0aC5QSQppbXBvcnQga290bGluLm1hdGguYXRhbjIKaW1wb3J0IGtvdGxpbi5tYXRoLmNvcwppbXBvcnQga290bGluLm1hdGguaHlwb3QKaW1wb3J0IGtvdGxpbi5tYXRoLm1heAppbXBvcnQga290bGluLm1hdGgubWluCmltcG9ydCBrb3RsaW4ubWF0aC5zaW4KCmNsYXNzIE91dGxpbmUodmFsIHhzOiBGbG9hdEFycmF5LCB2YWwgeXM6IEZsb2F0QXJyYXkpIHsKICAgIHZhbCByZWFjaDogRmxvYXQgZ2V0KCkgPSB4cy5pbmRpY2VzLm1heE9mIHsgaHlwb3QoeHNbaXRdLCB5c1tpdF0pIH0KfQoKY2xhc3MgRXllKHZhbCBvdXRsaW5lczogTGlzdDxPdXRsaW5lPikgewogICAgdmFsIHJlYWNoOiBGbG9hdCBnZXQoKSA9IG91dGxpbmVzLm1heE9mIHsgaXQucmVhY2ggfQogICAgdmFsIHdpZHRoOiBGbG9hdCBnZXQoKSA9IHJpZ2h0IC0gbGVmdAogICAgdmFsIGhlaWdodDogRmxvYXQgZ2V0KCkgPSBib3R0b20gLSB0b3AKICAgIHZhbCBjZW50ZXJYOiBGbG9hdCBnZXQoKSA9IChyaWdodCArIGxlZnQpIC8gMmYKICAgIHZhbCBjZW50ZXJZOiBGbG9hdCBnZXQoKSA9IChib3R0b20gKyB0b3ApIC8gMmYKCiAgICBwcml2YXRlIHZhbCBsZWZ0OiBGbG9hdCBnZXQoKSA9IG91dGxpbmVzLm1pbk9mIHsgaXQueHMubWluKCkgfQogICAgcHJpdmF0ZSB2YWwgcmlnaHQ6IEZsb2F0IGdldCgpID0gb3V0bGluZXMubWF4T2YgeyBpdC54cy5tYXgoKSB9CiAgICBwcml2YXRlIHZhbCB0b3A6IEZsb2F0IGdldCgpID0gb3V0bGluZXMubWluT2YgeyBpdC55cy5taW4oKSB9CiAgICBwcml2YXRlIHZhbCBib3R0b206IEZsb2F0IGdldCgpID0gb3V0bGluZXMubWF4T2YgeyBpdC55cy5tYXgoKSB9Cn0KCmRhdGEgY2xhc3MgR2F6ZSh2YWwgeWF3OiBGbG9hdCwgdmFsIHBpdGNoOiBGbG9hdCkgewogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgdmFsIENlbnRlciA9IEdhemUoMGYsIDBmKQogICAgICAgIGNvbnN0IHZhbCBNQVhfWUFXID0gMC42ZgogICAgICAgIGNvbnN0IHZhbCBNQVhfUElUQ0ggPSAwLjRmCiAgICB9Cn0KCm9iamVjdCBCb3RHZW9tZXRyeSB7CiAgICBjb25zdCB2YWwgQ0VOVEVSID0gMC41ZgogICAgcHJpdmF0ZSBjb25zdCB2YWwgU0FNUExFU19QRVJfQ1VCSUMgPSAyNAogICAgcHJpdmF0ZSBjb25zdCB2YWwgRVlFX0hBTEZfTEVOR1RIID0gMC40MWYKICAgIHByaXZhdGUgY29uc3QgdmFsIEVZRV9SQURJVVMgPSAwLjE1NWYKICAgIHByaXZhdGUgY29uc3QgdmFsIEVZRV9TUFJFQUQgPSAwLjM2ZgogICAgcHJpdmF0ZSBjb25zdCB2YWwgRVlFX0xJRlQgPSAwLjE2ZgogICAgcHJpdmF0ZSBjb25zdCB2YWwgQ0xPU0VEX0VZRSA9IDAuMTRmCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfV09CQkxFID0gMC4xZgogICAgcHJpdmF0ZSBjb25zdCB2YWwgQkxJTktfU1RSRVRDSCA9IDAuMjVmCiAgICBwcml2YXRlIGNvbnN0IHZhbCBTVFJPS0VfUkFESVVTID0gMC4wNzVmCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNSU5fU0NBTEUgPSAwLjAxZgogICAgcHJpdmF0ZSBjb25zdCB2YWwgQ0FQX1BPSU5UUyA9IDE2CiAgICBwcml2YXRlIGNvbnN0IHZhbCBTSURFX1BPSU5UUyA9IDEyCiAgICBwcml2YXRlIGNvbnN0IHZhbCBFUFNJTE9OID0gMWUtNGYKICAgIHByaXZhdGUgY29uc3QgdmFsIE1JTl9QT0xZR09OID0gMwogICAgcHJpdmF0ZSB2YWwgRlJPTlQgPSBWZWMzLkZyb250CgogICAgZnVuIGlubmVyUmFkaXVzKGN1YmljczogTGlzdDxDdWJpYz4pOiBGbG9hdCB7CiAgICAgICAgdmFyIG5lYXJlc3QgPSBGbG9hdC5NQVhfVkFMVUUKICAgICAgICBjdWJpY3MuZm9yRWFjaCB7IGN1YmljIC0+CiAgICAgICAgICAgIGZvciAoc3RlcCBpbiAwLi5TQU1QTEVTX1BFUl9DVUJJQykgewogICAgICAgICAgICAgICAgdmFsIHQgPSBzdGVwIC8gU0FNUExFU19QRVJfQ1VCSUMudG9GbG9hdCgpCiAgICAgICAgICAgICAgICB2YWwgeCA9IGJlemllcih0LCBjdWJpYy5hbmNob3IwWCwgY3ViaWMuY29udHJvbDBYLCBjdWJpYy5jb250cm9sMVgsIGN1YmljLmFuY2hvcjFYKQogICAgICAgICAgICAgICAgdmFsIHkgPSBiZXppZXIodCwgY3ViaWMuYW5jaG9yMFksIGN1YmljLmNvbnRyb2wwWSwgY3ViaWMuY29udHJvbDFZLCBjdWJpYy5hbmNob3IxWSkKICAgICAgICAgICAgICAgIG5lYXJlc3QgPSBtaW4obmVhcmVzdCwgaHlwb3QoeCAtIENFTlRFUiwgeSAtIENFTlRFUikpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG5lYXJlc3QKICAgIH0KCiAgICBmdW4gZXllcyhnYXplOiBHYXplLCBibGluazogRmxvYXQsIHdvYmJsZTogRmxvYXQsIHNhZmVSYWRpdXM6IEZsb2F0KTogUGFpcjxFeWUsIEV5ZT4gewogICAgICAgIHZhbCB5YXcgPSBnYXplLnlhdy5jb2VyY2VJbigtR2F6ZS5NQVhfWUFXLCBHYXplLk1BWF9ZQVcpCiAgICAgICAgdmFsIHBpdGNoID0gZ2F6ZS5waXRjaC5jb2VyY2VJbigtR2F6ZS5NQVhfUElUQ0gsIEdhemUuTUFYX1BJVENIKSArIEVZRV9MSUZUCiAgICAgICAgdmFsIGNhcHN1bGUgPSBwbGFpbkNhcHN1bGUoYmxpbmssIHdvYmJsZSwgc2NhbGUgPSAxZikKICAgICAgICB2YWwgbGVmdCA9IGZsYXR0ZW4ocGxhY2UoY2Fwc3VsZSwgeWF3IC0gRVlFX1NQUkVBRCwgcGl0Y2gpLCBzYWZlUmFkaXVzKQogICAgICAgIHZhbCByaWdodCA9IGZsYXR0ZW4ocGxhY2UoY2Fwc3VsZSwgeWF3ICsgRVlFX1NQUkVBRCwgcGl0Y2gpLCBzYWZlUmFkaXVzKQogICAgICAgIHJldHVybiBsZWZ0IHRvIHJpZ2h0CiAgICB9CgogICAgZnVuIGV5ZXMoCiAgICAgICAgb3JpZW50YXRpb246IE9yaWVudGF0aW9uLAogICAgICAgIGJsaW5rOiBGbG9hdCwKICAgICAgICBzYWZlUmFkaXVzOiBGbG9hdCwKICAgICAgICBnYXplOiBHYXplID0gR2F6ZS5DZW50ZXIsCiAgICAgICAgd29iYmxlOiBGbG9hdCA9IDBmLAogICAgICAgIGdseXBoOiBFeWVHbHlwaCA9IEV5ZUdseXBoLlBsYWluLAogICAgICAgIHNjYWxlOiBGbG9hdCA9IDFmLAogICAgKTogUGFpcjxFeWU/LCBFeWU/PiB7CiAgICAgICAgaWYgKHNjYWxlIDwgTUlOX1NDQUxFKSByZXR1cm4gbnVsbCB0byBudWxsCiAgICAgICAgdmFsIHlhdyA9IGdhemUueWF3LmNvZXJjZUluKC1HYXplLk1BWF9ZQVcsIEdhemUuTUFYX1lBVykKICAgICAgICB2YWwgcGl0Y2ggPSBnYXplLnBpdGNoLmNvZXJjZUluKC1HYXplLk1BWF9QSVRDSCwgR2F6ZS5NQVhfUElUQ0gpICsgRVlFX0xJRlQKICAgICAgICB2YWwgbGVmdFNoYXBlcyA9IGdseXBoU2hhcGVzKGdseXBoLCBtaXJyb3JlZCA9IGZhbHNlLCBibGluaywgd29iYmxlLCBzY2FsZSkKICAgICAgICB2YWwgcmlnaHRTaGFwZXMgPSBpZiAoZ2x5cGggPT0gRXllR2x5cGguUGxhaW4pIGxlZnRTaGFwZXMgZWxzZSBnbHlwaFNoYXBlcyhnbHlwaCwgbWlycm9yZWQgPSB0cnVlLCBibGluaywgd29iYmxlLCBzY2FsZSkKICAgICAgICBmdW4gdHVybmVkKHNoYXBlczogTGlzdDxMaXN0PFZlYzM+Piwgc3ByZWFkOiBGbG9hdCk6IEV5ZT8gewogICAgICAgICAgICB2YWwgdmlzaWJsZSA9IHNoYXBlcy5tYXBOb3ROdWxsIHsgc2hhcGUgLT4KICAgICAgICAgICAgICAgIGNsaXBUb0Zyb250KHBsYWNlKHNoYXBlLCB5YXcgKyBzcHJlYWQsIHBpdGNoKS5tYXAob3JpZW50YXRpb246OnJvdGF0ZSkpLnRha2VJZiB7IGl0LnNpemUgPj0gTUlOX1BPTFlHT04gfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBpZiAodmlzaWJsZS5pc0VtcHR5KCkpIG51bGwgZWxzZSBFeWUodmlzaWJsZS5tYXAgeyBvdXRsaW5lKGl0LCBzYWZlUmFkaXVzKSB9KQogICAgICAgIH0KICAgICAgICByZXR1cm4gdHVybmVkKGxlZnRTaGFwZXMsIC1FWUVfU1BSRUFEKSB0byB0dXJuZWQocmlnaHRTaGFwZXMsIEVZRV9TUFJFQUQpCiAgICB9CgogICAgZnVuIGdhemVUb3dhcmRzKGR4OiBGbG9hdCwgZHk6IEZsb2F0KTogR2F6ZSA9IEdhemUoZHggKiBHYXplLk1BWF9ZQVcsIC1keSAqIEdhemUuTUFYX1BJVENIKQoKICAgIGZ1biBpc0luc2lkZShleWU6IEV5ZSwgc2FmZVJhZGl1czogRmxvYXQpID0gZXllLnJlYWNoIDw9IHNhZmVSYWRpdXMgKyBFUFNJTE9OCgogICAgcHJpdmF0ZSBmdW4gZ2x5cGhTaGFwZXMoZ2x5cGg6IEV5ZUdseXBoLCBtaXJyb3JlZDogQm9vbGVhbiwgYmxpbms6IEZsb2F0LCB3b2JibGU6IEZsb2F0LCBzY2FsZTogRmxvYXQpOiBMaXN0PExpc3Q8VmVjMz4+ID0KICAgICAgICBpZiAoZ2x5cGggPT0gRXllR2x5cGguUGxhaW4pIHsKICAgICAgICAgICAgbGlzdE9mKHBsYWluQ2Fwc3VsZShibGluaywgd29iYmxlLCBzY2FsZSkpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgZ2x5cGguc3Ryb2tlcyhtaXJyb3JlZCkubWFwIHsgc3Ryb2tlQ2Fwc3VsZShpdCwgc2NhbGUpIH0KICAgICAgICB9CgogICAgcHJpdmF0ZSBmdW4gcGxhaW5DYXBzdWxlKGJsaW5rOiBGbG9hdCwgd29iYmxlOiBGbG9hdCwgc2NhbGU6IEZsb2F0KTogTGlzdDxWZWMzPiB7CiAgICAgICAgdmFsIGNsb3NpbmcgPSBibGluay5jb2VyY2VJbigwZiwgMWYpCiAgICAgICAgdmFsIHJhZGl1cyA9IEVZRV9SQURJVVMgKiAoMWYgKyBNQVhfV09CQkxFICogd29iYmxlLmNvZXJjZUluKC0xZiwgMWYpKSAqICgxZiArIEJMSU5LX1NUUkVUQ0ggKiBjbG9zaW5nKQogICAgICAgIHZhbCBoYWxmTGVuZ3RoID0gRVlFX0hBTEZfTEVOR1RIICogKDFmIC0gKDFmIC0gQ0xPU0VEX0VZRSkgKiBjbG9zaW5nKQogICAgICAgIHJldHVybiBzcGhlcmljYWxDYXBzdWxlKGhhbGZMZW5ndGggKiBzY2FsZSwgcmFkaXVzICogc2NhbGUpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3Ryb2tlQ2Fwc3VsZShzdHJva2U6IEdseXBoU3Ryb2tlLCBzY2FsZTogRmxvYXQpOiBMaXN0PFZlYzM+IHsKICAgICAgICB2YWwgZHggPSAoc3Ryb2tlLmVuZFggLSBzdHJva2Uuc3RhcnRYKSAqIHNjYWxlCiAgICAgICAgdmFsIGR5ID0gKHN0cm9rZS5lbmRZIC0gc3Ryb2tlLnN0YXJ0WSkgKiBzY2FsZQogICAgICAgIHZhbCByYWRpdXMgPSBTVFJPS0VfUkFESVVTICogc2NhbGUKICAgICAgICB2YWwgY2Fwc3VsZSA9IHNwaGVyaWNhbENhcHN1bGUoaHlwb3QoZHgsIGR5KSAvIDJmICsgcmFkaXVzLCByYWRpdXMpCiAgICAgICAgdmFsIGNlbnRlclggPSAoc3Ryb2tlLnN0YXJ0WCArIHN0cm9rZS5lbmRYKSAvIDJmICogc2NhbGUKICAgICAgICB2YWwgY2VudGVyWSA9IChzdHJva2Uuc3RhcnRZICsgc3Ryb2tlLmVuZFkpIC8gMmYgKiBzY2FsZQogICAgICAgIHJldHVybiBwbGFjZShyb2xsZWQoY2Fwc3VsZSwgYXRhbjIoLWR4LCBkeSkpLCBjZW50ZXJYLCAtY2VudGVyWSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzcGhlcmljYWxDYXBzdWxlKGhhbGZMZW5ndGg6IEZsb2F0LCByYWRpdXM6IEZsb2F0KTogTGlzdDxWZWMzPiB7CiAgICAgICAgdmFsIHVwcmlnaHQgPSBoYWxmTGVuZ3RoID49IHJhZGl1cwogICAgICAgIHZhbCBheGlzQW5nbGUgPSBpZiAodXByaWdodCkgMGYgZWxzZSBQSS50b0Zsb2F0KCkgLyAyZgogICAgICAgIHZhbCBjYXBSYWRpdXMgPSBtaW4oaGFsZkxlbmd0aCwgcmFkaXVzKQogICAgICAgIHZhbCBhcmMgPSBtYXgoaGFsZkxlbmd0aCwgcmFkaXVzKSAtIGNhcFJhZGl1cwogICAgICAgIHZhbCBhbG9uZyA9IFZlYzMoLXNpbihheGlzQW5nbGUpLCBjb3MoYXhpc0FuZ2xlKSwgMGYpCiAgICAgICAgdmFsIHNpZGUgPSBWZWMzKGNvcyhheGlzQW5nbGUpLCBzaW4oYXhpc0FuZ2xlKSwgMGYpCiAgICAgICAgdmFsIHN0YXJ0ID0gRlJPTlQgKiBjb3MoYXJjKSAtIGFsb25nICogc2luKGFyYykKICAgICAgICB2YWwgZW5kID0gRlJPTlQgKiBjb3MoYXJjKSArIGFsb25nICogc2luKGFyYykKICAgICAgICB2YWwgc3RhcnRPdXR3YXJkID0gLShGUk9OVCAqIHNpbihhcmMpICsgYWxvbmcgKiBjb3MoYXJjKSkKICAgICAgICB2YWwgZW5kT3V0d2FyZCA9IGFsb25nICogY29zKGFyYykgLSBGUk9OVCAqIHNpbihhcmMpCiAgICAgICAgdmFsIGhhbGYgPSBQSS50b0Zsb2F0KCkKICAgICAgICB2YWwgcmlnaHRTaWRlID0gKDAuLlNJREVfUE9JTlRTKS5tYXAgeyBzdGVwIC0+CiAgICAgICAgICAgIHZhbCB0ID0gLWFyYyArIDJmICogYXJjICogc3RlcCAvIFNJREVfUE9JTlRTCiAgICAgICAgICAgIGFyY1BvaW50KHQsIGFsb25nKSAqIGNvcyhjYXBSYWRpdXMpICsgc2lkZSAqIHNpbihjYXBSYWRpdXMpCiAgICAgICAgfQogICAgICAgIHZhbCBlbmRDYXAgPSAoMSB1bnRpbCBDQVBfUE9JTlRTKS5tYXAgeyBzdGVwIC0+CiAgICAgICAgICAgIHZhbCBwaGkgPSBoYWxmICogc3RlcCAvIENBUF9QT0lOVFMKICAgICAgICAgICAgZW5kICogY29zKGNhcFJhZGl1cykgKyAoc2lkZSAqIGNvcyhwaGkpICsgZW5kT3V0d2FyZCAqIHNpbihwaGkpKSAqIHNpbihjYXBSYWRpdXMpCiAgICAgICAgfQogICAgICAgIHZhbCBsZWZ0U2lkZSA9IHJpZ2h0U2lkZS5tYXAgeyBpdCAtIHNpZGUgKiAoMmYgKiBzaW4oY2FwUmFkaXVzKSkgfS5yZXZlcnNlZCgpCiAgICAgICAgdmFsIHN0YXJ0Q2FwID0gKDEgdW50aWwgQ0FQX1BPSU5UUykubWFwIHsgc3RlcCAtPgogICAgICAgICAgICB2YWwgcGhpID0gaGFsZiAqIHN0ZXAgLyBDQVBfUE9JTlRTCiAgICAgICAgICAgIHN0YXJ0ICogY29zKGNhcFJhZGl1cykgKyAoLXNpZGUgKiBjb3MocGhpKSArIHN0YXJ0T3V0d2FyZCAqIHNpbihwaGkpKSAqIHNpbihjYXBSYWRpdXMpCiAgICAgICAgfQogICAgICAgIHJldHVybiByaWdodFNpZGUgKyBlbmRDYXAgKyBsZWZ0U2lkZSArIHN0YXJ0Q2FwCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYXJjUG9pbnQodDogRmxvYXQsIGFsb25nOiBWZWMzKSA9IEZST05UICogY29zKHQpICsgYWxvbmcgKiBzaW4odCkKCiAgICBwcml2YXRlIGZ1biBwbGFjZShwb2ludHM6IExpc3Q8VmVjMz4sIHlhdzogRmxvYXQsIHBpdGNoOiBGbG9hdCk6IExpc3Q8VmVjMz4gPSBwb2ludHMubWFwIHsgcG9pbnQgLT4KICAgICAgICB2YWwgbGlmdGVkWSA9IHBvaW50LnkgKiBjb3MocGl0Y2gpIC0gcG9pbnQueiAqIHNpbihwaXRjaCkKICAgICAgICB2YWwgbGlmdGVkWiA9IHBvaW50LnkgKiBzaW4ocGl0Y2gpICsgcG9pbnQueiAqIGNvcyhwaXRjaCkKICAgICAgICBWZWMzKHBvaW50LnggKiBjb3MoeWF3KSArIGxpZnRlZFogKiBzaW4oeWF3KSwgbGlmdGVkWSwgbGlmdGVkWiAqIGNvcyh5YXcpIC0gcG9pbnQueCAqIHNpbih5YXcpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJvbGxlZChwb2ludHM6IExpc3Q8VmVjMz4sIGFuZ2xlOiBGbG9hdCk6IExpc3Q8VmVjMz4gewogICAgICAgIHZhbCBjb3NpbmUgPSBjb3MoYW5nbGUpCiAgICAgICAgdmFsIHNpbmUgPSBzaW4oYW5nbGUpCiAgICAgICAgcmV0dXJuIHBvaW50cy5tYXAgeyBWZWMzKGl0LnggKiBjb3NpbmUgLSBpdC55ICogc2luZSwgaXQueCAqIHNpbmUgKyBpdC55ICogY29zaW5lLCBpdC56KSB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZmxhdHRlbihwb2ludHM6IExpc3Q8VmVjMz4sIHJhZGl1czogRmxvYXQpOiBFeWUgPSBFeWUobGlzdE9mKG91dGxpbmUocG9pbnRzLCByYWRpdXMpKSkKCiAgICBwcml2YXRlIGZ1biBvdXRsaW5lKHBvaW50czogTGlzdDxWZWMzPiwgcmFkaXVzOiBGbG9hdCk6IE91dGxpbmUgPQogICAgICAgIE91dGxpbmUoRmxvYXRBcnJheShwb2ludHMuc2l6ZSkgeyBwb2ludHNbaXRdLnggKiByYWRpdXMgfSwgRmxvYXRBcnJheShwb2ludHMuc2l6ZSkgeyBwb2ludHNbaXRdLnkgKiByYWRpdXMgfSkKCiAgICBwcml2YXRlIGZ1biBjbGlwVG9Gcm9udChwb2ludHM6IExpc3Q8VmVjMz4pOiBMaXN0PFZlYzM+ID0gYnVpbGRMaXN0IHsKICAgICAgICBwb2ludHMuaW5kaWNlcy5mb3JFYWNoIHsgaW5kZXggLT4KICAgICAgICAgICAgdmFsIGN1cnJlbnQgPSBwb2ludHNbaW5kZXhdCiAgICAgICAgICAgIHZhbCBuZXh0ID0gcG9pbnRzWyhpbmRleCArIDEpICUgcG9pbnRzLnNpemVdCiAgICAgICAgICAgIGlmIChjdXJyZW50LnogPj0gMGYpIGFkZChjdXJyZW50KQogICAgICAgICAgICBpZiAoKGN1cnJlbnQueiA+PSAwZikgIT0gKG5leHQueiA+PSAwZikpIHsKICAgICAgICAgICAgICAgIHZhbCB0ID0gY3VycmVudC56IC8gKGN1cnJlbnQueiAtIG5leHQueikKICAgICAgICAgICAgICAgIGFkZChjdXJyZW50ICsgKG5leHQgLSBjdXJyZW50KSAqIHQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYmV6aWVyKHQ6IEZsb2F0LCBwMDogRmxvYXQsIHAxOiBGbG9hdCwgcDI6IEZsb2F0LCBwMzogRmxvYXQpOiBGbG9hdCB7CiAgICAgICAgdmFsIHUgPSAxZiAtIHQKICAgICAgICByZXR1cm4gdSAqIHUgKiB1ICogcDAgKyAzICogdSAqIHUgKiB0ICogcDEgKyAzICogdSAqIHQgKiB0ICogcDIgKyB0ICogdCAqIHQgKiBwMwogICAgfQp9Cg==
+package dev.huecoder.md3agent.ui.avatar
+
+import androidx.graphics.shapes.Cubic
+import kotlin.math.PI
+import kotlin.math.atan2
+import kotlin.math.cos
+import kotlin.math.hypot
+import kotlin.math.max
+import kotlin.math.min
+import kotlin.math.sin
+
+class Outline(val xs: FloatArray, val ys: FloatArray) {
+    val reach: Float get() = xs.indices.maxOf { hypot(xs[it], ys[it]) }
+}
+
+class Eye(val outlines: List<Outline>) {
+    val reach: Float get() = outlines.maxOf { it.reach }
+    val width: Float get() = right - left
+    val height: Float get() = bottom - top
+    val centerX: Float get() = (right + left) / 2f
+    val centerY: Float get() = (bottom + top) / 2f
+
+    private val left: Float get() = outlines.minOf { it.xs.min() }
+    private val right: Float get() = outlines.maxOf { it.xs.max() }
+    private val top: Float get() = outlines.minOf { it.ys.min() }
+    private val bottom: Float get() = outlines.maxOf { it.ys.max() }
+}
+
+data class Gaze(val yaw: Float, val pitch: Float) {
+    companion object {
+        val Center = Gaze(0f, 0f)
+        const val MAX_YAW = 0.6f
+        const val MAX_PITCH = 0.4f
+    }
+}
+
+object BotGeometry {
+    const val CENTER = 0.5f
+    private const val SAMPLES_PER_CUBIC = 24
+    private const val EYE_HALF_LENGTH = 0.41f
+    private const val EYE_RADIUS = 0.155f
+    private const val EYE_SPREAD = 0.36f
+    private const val EYE_LIFT = 0.16f
+    private const val CLOSED_EYE = 0.14f
+    private const val MAX_WOBBLE = 0.1f
+    private const val BLINK_STRETCH = 0.25f
+    private const val STROKE_RADIUS = 0.075f
+    private const val MIN_SCALE = 0.01f
+    private const val CAP_POINTS = 16
+    private const val SIDE_POINTS = 12
+    private const val EPSILON = 1e-4f
+    private const val MIN_POLYGON = 3
+    private val FRONT = Vec3.Front
+
+    fun innerRadius(cubics: List<Cubic>): Float {
+        var nearest = Float.MAX_VALUE
+        cubics.forEach { cubic ->
+            for (step in 0..SAMPLES_PER_CUBIC) {
+                val t = step / SAMPLES_PER_CUBIC.toFloat()
+                val x = bezier(t, cubic.anchor0X, cubic.control0X, cubic.control1X, cubic.anchor1X)
+                val y = bezier(t, cubic.anchor0Y, cubic.control0Y, cubic.control1Y, cubic.anchor1Y)
+                nearest = min(nearest, hypot(x - CENTER, y - CENTER))
+            }
+        }
+        return nearest
+    }
+
+    fun eyes(gaze: Gaze, blink: Float, wobble: Float, safeRadius: Float): Pair<Eye, Eye> {
+        val yaw = gaze.yaw.coerceIn(-Gaze.MAX_YAW, Gaze.MAX_YAW)
+        val pitch = gaze.pitch.coerceIn(-Gaze.MAX_PITCH, Gaze.MAX_PITCH) + EYE_LIFT
+        val capsule = plainCapsule(blink, wobble, scale = 1f)
+        val left = flatten(place(capsule, yaw - EYE_SPREAD, pitch), safeRadius)
+        val right = flatten(place(capsule, yaw + EYE_SPREAD, pitch), safeRadius)
+        return left to right
+    }
+
+    fun eyes(
+        orientation: Orientation,
+        blink: Float,
+        safeRadius: Float,
+        gaze: Gaze = Gaze.Center,
+        wobble: Float = 0f,
+        glyph: EyeGlyph = EyeGlyph.Plain,
+        scale: Float = 1f,
+    ): Pair<Eye?, Eye?> {
+        if (scale < MIN_SCALE) return null to null
+        val yaw = gaze.yaw.coerceIn(-Gaze.MAX_YAW, Gaze.MAX_YAW)
+        val pitch = gaze.pitch.coerceIn(-Gaze.MAX_PITCH, Gaze.MAX_PITCH) + EYE_LIFT
+        val leftShapes = glyphShapes(glyph, mirrored = false, blink, wobble, scale)
+        val rightShapes = if (glyph == EyeGlyph.Plain) leftShapes else glyphShapes(glyph, mirrored = true, blink, wobble, scale)
+        fun turned(shapes: List<List<Vec3>>, spread: Float): Eye? {
+            val visible = shapes.mapNotNull { shape ->
+                clipToFront(place(shape, yaw + spread, pitch).map(orientation::rotate)).takeIf { it.size >= MIN_POLYGON }
+            }
+            return if (visible.isEmpty()) null else Eye(visible.map { outline(it, safeRadius) })
+        }
+        return turned(leftShapes, -EYE_SPREAD) to turned(rightShapes, EYE_SPREAD)
+    }
+
+    fun gazeTowards(dx: Float, dy: Float): Gaze = Gaze(dx * Gaze.MAX_YAW, -dy * Gaze.MAX_PITCH)
+
+    fun isInside(eye: Eye, safeRadius: Float) = eye.reach <= safeRadius + EPSILON
+
+    private fun glyphShapes(glyph: EyeGlyph, mirrored: Boolean, blink: Float, wobble: Float, scale: Float): List<List<Vec3>> =
+        if (glyph == EyeGlyph.Plain) {
+            listOf(plainCapsule(blink, wobble, scale))
+        } else {
+            glyph.strokes(mirrored).map { strokeCapsule(it, scale) }
+        }
+
+    private fun plainCapsule(blink: Float, wobble: Float, scale: Float): List<Vec3> {
+        val closing = blink.coerceIn(0f, 1f)
+        val radius = EYE_RADIUS * (1f + MAX_WOBBLE * wobble.coerceIn(-1f, 1f)) * (1f + BLINK_STRETCH * closing)
+        val halfLength = EYE_HALF_LENGTH * (1f - (1f - CLOSED_EYE) * closing)
+        return sphericalCapsule(halfLength * scale, radius * scale)
+    }
+
+    private fun strokeCapsule(stroke: GlyphStroke, scale: Float): List<Vec3> {
+        val dx = (stroke.endX - stroke.startX) * scale
+        val dy = (stroke.endY - stroke.startY) * scale
+        val radius = STROKE_RADIUS * scale
+        val capsule = sphericalCapsule(hypot(dx, dy) / 2f + radius, radius)
+        val centerX = (stroke.startX + stroke.endX) / 2f * scale
+        val centerY = (stroke.startY + stroke.endY) / 2f * scale
+        return place(rolled(capsule, atan2(-dx, dy)), centerX, -centerY)
+    }
+
+    private fun sphericalCapsule(halfLength: Float, radius: Float): List<Vec3> {
+        val upright = halfLength >= radius
+        val axisAngle = if (upright) 0f else PI.toFloat() / 2f
+        val capRadius = min(halfLength, radius)
+        val arc = max(halfLength, radius) - capRadius
+        val along = Vec3(-sin(axisAngle), cos(axisAngle), 0f)
+        val side = Vec3(cos(axisAngle), sin(axisAngle), 0f)
+        val start = FRONT * cos(arc) - along * sin(arc)
+        val end = FRONT * cos(arc) + along * sin(arc)
+        val startOutward = -(FRONT * sin(arc) + along * cos(arc))
+        val endOutward = along * cos(arc) - FRONT * sin(arc)
+        val half = PI.toFloat()
+        val rightSide = (0..SIDE_POINTS).map { step ->
+            val t = -arc + 2f * arc * step / SIDE_POINTS
+            arcPoint(t, along) * cos(capRadius) + side * sin(capRadius)
+        }
+        val endCap = (1 until CAP_POINTS).map { step ->
+            val phi = half * step / CAP_POINTS
+            end * cos(capRadius) + (side * cos(phi) + endOutward * sin(phi)) * sin(capRadius)
+        }
+        val leftSide = rightSide.map { it - side * (2f * sin(capRadius)) }.reversed()
+        val startCap = (1 until CAP_POINTS).map { step ->
+            val phi = half * step / CAP_POINTS
+            start * cos(capRadius) + (-side * cos(phi) + startOutward * sin(phi)) * sin(capRadius)
+        }
+        return rightSide + endCap + leftSide + startCap
+    }
+
+    private fun arcPoint(t: Float, along: Vec3) = FRONT * cos(t) + along * sin(t)
+
+    private fun place(points: List<Vec3>, yaw: Float, pitch: Float): List<Vec3> = points.map { point ->
+        val liftedY = point.y * cos(pitch) - point.z * sin(pitch)
+        val liftedZ = point.y * sin(pitch) + point.z * cos(pitch)
+        Vec3(point.x * cos(yaw) + liftedZ * sin(yaw), liftedY, liftedZ * cos(yaw) - point.x * sin(yaw))
+    }
+
+    private fun rolled(points: List<Vec3>, angle: Float): List<Vec3> {
+        val cosine = cos(angle)
+        val sine = sin(angle)
+        return points.map { Vec3(it.x * cosine - it.y * sine, it.x * sine + it.y * cosine, it.z) }
+    }
+
+    private fun flatten(points: List<Vec3>, radius: Float): Eye = Eye(listOf(outline(points, radius)))
+
+    private fun outline(points: List<Vec3>, radius: Float): Outline =
+        Outline(FloatArray(points.size) { points[it].x * radius }, FloatArray(points.size) { points[it].y * radius })
+
+    private fun clipToFront(points: List<Vec3>): List<Vec3> = buildList {
+        points.indices.forEach { index ->
+            val current = points[index]
+            val next = points[(index + 1) % points.size]
+            if (current.z >= 0f) add(current)
+            if ((current.z >= 0f) != (next.z >= 0f)) {
+                val t = current.z / (current.z - next.z)
+                add(current + (next - current) * t)
+            }
+        }
+    }
+
+    private fun bezier(t: Float, p0: Float, p1: Float, p2: Float, p3: Float): Float {
+        val u = 1f - t
+        return u * u * u * p0 + 3 * u * u * t * p1 + 3 * u * t * t * p2 + t * t * t * p3
+    }
+}

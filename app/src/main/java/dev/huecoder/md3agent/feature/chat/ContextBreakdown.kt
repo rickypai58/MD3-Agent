@@ -1,1 +1,59 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5TdHJpbmdSZXMKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5SCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLkNoYXRUdXJuCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlRvb2xTcGVjCmltcG9ydCBqYXZhLnV0aWwuRW51bU1hcAppbXBvcnQga290bGluLm1hdGgucm91bmRUb0ludAoKZW51bSBjbGFzcyBDb250ZXh0UGFydChAU3RyaW5nUmVzIHZhbCBsYWJlbDogSW50KSB7CiAgICBJTlNUUlVDVElPTlMoUi5zdHJpbmcuY2hhdF9jb250ZXh0X2luc3RydWN0aW9ucyksCiAgICBUT09MX0RFRklOSVRJT05TKFIuc3RyaW5nLmNoYXRfY29udGV4dF90b29sX2RlZmluaXRpb25zKSwKICAgIFlPVVJfTUVTU0FHRVMoUi5zdHJpbmcuY2hhdF9jb250ZXh0X3lvdXJfbWVzc2FnZXMpLAogICAgUkVQTElFUyhSLnN0cmluZy5jaGF0X2NvbnRleHRfcmVwbGllcyksCiAgICBUT09MX0NBTExTKFIuc3RyaW5nLmNoYXRfY29udGV4dF90b29sX2NhbGxzKSwKICAgIElNQUdFUyhSLnN0cmluZy5jaGF0X2NvbnRleHRfaW1hZ2VzKSwKfQoKZGF0YSBjbGFzcyBDb250ZXh0U2xpY2UodmFsIHBhcnQ6IENvbnRleHRQYXJ0LCB2YWwgdG9rZW5zOiBJbnQpCgpkYXRhIGNsYXNzIENvbnRleHRCcmVha2Rvd24odmFsIHNsaWNlczogTGlzdDxDb250ZXh0U2xpY2U+KSB7CiAgICB2YWwgdG9rZW5zOiBJbnQgZ2V0KCkgPSBzbGljZXMuc3VtT2YgeyBpdC50b2tlbnMgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFTQ0lJX0xJTUlUID0gMTI4CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQVNDSUlfQ0hBUl9UT0tFTlMgPSAwLjI1CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgV0lERV9DSEFSX1RPS0VOUyA9IDAuNQogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIElNQUdFX1RPS0VOUyA9IDFfMDAwLjAKCiAgICAgICAgZnVuIG9mKHR1cm5zOiBMaXN0PENoYXRUdXJuPiwgdG9vbHM6IExpc3Q8VG9vbFNwZWM+LCB1c2VkVG9rZW5zOiBJbnQpOiBDb250ZXh0QnJlYWtkb3duIHsKICAgICAgICAgICAgdmFsIHdlaWdodHMgPSBFbnVtTWFwPENvbnRleHRQYXJ0LCBEb3VibGU+KENvbnRleHRQYXJ0OjpjbGFzcy5qYXZhKQogICAgICAgICAgICBmdW4gYWRkKHBhcnQ6IENvbnRleHRQYXJ0LCB3ZWlnaHQ6IERvdWJsZSkgewogICAgICAgICAgICAgICAgd2VpZ2h0cy5tZXJnZShwYXJ0LCB3ZWlnaHQsIERvdWJsZTo6cGx1cykKICAgICAgICAgICAgfQogICAgICAgICAgICBmb3IgKHR1cm4gaW4gdHVybnMpIHsKICAgICAgICAgICAgICAgIHZhbCB0ZXh0UGFydCA9IHdoZW4gKHR1cm4ucm9sZSkgewogICAgICAgICAgICAgICAgICAgIENoYXRUdXJuLlJvbGUuU1lTVEVNIC0+IENvbnRleHRQYXJ0LklOU1RSVUNUSU9OUwogICAgICAgICAgICAgICAgICAgIENoYXRUdXJuLlJvbGUuVVNFUiAtPiBDb250ZXh0UGFydC5ZT1VSX01FU1NBR0VTCiAgICAgICAgICAgICAgICAgICAgQ2hhdFR1cm4uUm9sZS5BU1NJU1RBTlQgLT4gQ29udGV4dFBhcnQuUkVQTElFUwogICAgICAgICAgICAgICAgICAgIENoYXRUdXJuLlJvbGUuVE9PTCAtPiBDb250ZXh0UGFydC5UT09MX0NBTExTCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBhZGQodGV4dFBhcnQsIHdlaWdoKHR1cm4uY29udGVudCkpCiAgICAgICAgICAgICAgICB0dXJuLnRvb2xDYWxscy5mb3JFYWNoIHsgYWRkKENvbnRleHRQYXJ0LlRPT0xfQ0FMTFMsIHdlaWdoKGl0Lm5hbWUpICsgd2VpZ2goaXQuYXJndW1lbnRzKSkgfQogICAgICAgICAgICAgICAgdHVybi5yZWFzb25pbmc/LmJsb2Nrcz8uZm9yRWFjaCB7IGFkZChDb250ZXh0UGFydC5SRVBMSUVTLCB3ZWlnaChpdC5qc29uLnRvU3RyaW5nKCkpKSB9CiAgICAgICAgICAgICAgICBhZGQoQ29udGV4dFBhcnQuSU1BR0VTLCB0dXJuLmltYWdlVXJscy5zaXplICogSU1BR0VfVE9LRU5TKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHRvb2xzLmZvckVhY2ggeyBhZGQoQ29udGV4dFBhcnQuVE9PTF9ERUZJTklUSU9OUywgd2VpZ2goaXQubmFtZSkgKyB3ZWlnaChpdC5kZXNjcmlwdGlvbikgKyB3ZWlnaChpdC5wYXJhbWV0ZXJzLnRvU3RyaW5nKCkpKSB9CiAgICAgICAgICAgIHZhbCB0b3RhbCA9IHdlaWdodHMudmFsdWVzLnN1bSgpCiAgICAgICAgICAgIGlmICh0b3RhbCA8PSAwKSByZXR1cm4gQ29udGV4dEJyZWFrZG93bihlbXB0eUxpc3QoKSkKICAgICAgICAgICAgdmFsIHNsaWNlcyA9IHdlaWdodHMuZW50cmllcwogICAgICAgICAgICAgICAgLmZpbHRlciB7IGl0LnZhbHVlID4gMCB9CiAgICAgICAgICAgICAgICAubWFwIHsgQ29udGV4dFNsaWNlKGl0LmtleSwgKHVzZWRUb2tlbnMgKiBpdC52YWx1ZSAvIHRvdGFsKS5yb3VuZFRvSW50KCkpIH0KICAgICAgICAgICAgICAgIC5zb3J0ZWRCeURlc2NlbmRpbmcgeyBpdC50b2tlbnMgfQogICAgICAgICAgICByZXR1cm4gQ29udGV4dEJyZWFrZG93bihzbGljZXMpCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biB3ZWlnaCh0ZXh0OiBTdHJpbmcpOiBEb3VibGUgPSB0ZXh0LnN1bU9mIHsgaWYgKGl0LmNvZGUgPCBBU0NJSV9MSU1JVCkgQVNDSUlfQ0hBUl9UT0tFTlMgZWxzZSBXSURFX0NIQVJfVE9LRU5TIH0KICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.chat
+
+import androidx.annotation.StringRes
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.llm.ChatTurn
+import dev.huecoder.md3agent.llm.ToolSpec
+import java.util.EnumMap
+import kotlin.math.roundToInt
+
+enum class ContextPart(@StringRes val label: Int) {
+    INSTRUCTIONS(R.string.chat_context_instructions),
+    TOOL_DEFINITIONS(R.string.chat_context_tool_definitions),
+    YOUR_MESSAGES(R.string.chat_context_your_messages),
+    REPLIES(R.string.chat_context_replies),
+    TOOL_CALLS(R.string.chat_context_tool_calls),
+    IMAGES(R.string.chat_context_images),
+}
+
+data class ContextSlice(val part: ContextPart, val tokens: Int)
+
+data class ContextBreakdown(val slices: List<ContextSlice>) {
+    val tokens: Int get() = slices.sumOf { it.tokens }
+
+    companion object {
+        private const val ASCII_LIMIT = 128
+        private const val ASCII_CHAR_TOKENS = 0.25
+        private const val WIDE_CHAR_TOKENS = 0.5
+        private const val IMAGE_TOKENS = 1_000.0
+
+        fun of(turns: List<ChatTurn>, tools: List<ToolSpec>, usedTokens: Int): ContextBreakdown {
+            val weights = EnumMap<ContextPart, Double>(ContextPart::class.java)
+            fun add(part: ContextPart, weight: Double) {
+                weights.merge(part, weight, Double::plus)
+            }
+            for (turn in turns) {
+                val textPart = when (turn.role) {
+                    ChatTurn.Role.SYSTEM -> ContextPart.INSTRUCTIONS
+                    ChatTurn.Role.USER -> ContextPart.YOUR_MESSAGES
+                    ChatTurn.Role.ASSISTANT -> ContextPart.REPLIES
+                    ChatTurn.Role.TOOL -> ContextPart.TOOL_CALLS
+                }
+                add(textPart, weigh(turn.content))
+                turn.toolCalls.forEach { add(ContextPart.TOOL_CALLS, weigh(it.name) + weigh(it.arguments)) }
+                turn.reasoning?.blocks?.forEach { add(ContextPart.REPLIES, weigh(it.json.toString())) }
+                add(ContextPart.IMAGES, turn.imageUrls.size * IMAGE_TOKENS)
+            }
+            tools.forEach { add(ContextPart.TOOL_DEFINITIONS, weigh(it.name) + weigh(it.description) + weigh(it.parameters.toString())) }
+            val total = weights.values.sum()
+            if (total <= 0) return ContextBreakdown(emptyList())
+            val slices = weights.entries
+                .filter { it.value > 0 }
+                .map { ContextSlice(it.key, (usedTokens * it.value / total).roundToInt()) }
+                .sortedByDescending { it.tokens }
+            return ContextBreakdown(slices)
+        }
+
+        private fun weigh(text: String): Double = text.sumOf { if (it.code < ASCII_LIMIT) ASCII_CHAR_TOKENS else WIDE_CHAR_TOKENS }
+    }
+}

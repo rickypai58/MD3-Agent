@@ -1,1 +1,31 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5Qcm92aWRlckV4Y2VwdGlvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50Lm5ldC5OZXR3b3JrRmFpbHVyZUtpbmQKCmRhdGEgY2xhc3MgU3RvcmVkTmV0d29ya0Vycm9yKHZhbCBraW5kOiBOZXR3b3JrRmFpbHVyZUtpbmQsIHZhbCBkZXRhaWw6IFN0cmluZykKCm9iamVjdCBSZXBseUVycm9ycyB7CiAgICBwcml2YXRlIGNvbnN0IHZhbCBORVRXT1JLX1BSRUZJWCA9ICJuZXR3b3JrLiIKICAgIHByaXZhdGUgY29uc3QgdmFsIFNFUEFSQVRPUiA9ICI6ICIKICAgIHByaXZhdGUgY29uc3QgdmFsIERFVEFJTF9NQVhfQ0hBUlMgPSAyMDAKCiAgICBmdW4gZW5jb2RlKGZhaWx1cmU6IEV4Y2VwdGlvbik6IFN0cmluZyA9IHdoZW4gKGZhaWx1cmUpIHsKICAgICAgICBpcyBQcm92aWRlckV4Y2VwdGlvbi5OZXR3b3JrIC0+ICIkTkVUV09SS19QUkVGSVgke2ZhaWx1cmUua2luZC5uYW1lLmxvd2VyY2FzZSgpfSRTRVBBUkFUT1Ike2RldGFpbE9mKGZhaWx1cmUpfSIKICAgICAgICBlbHNlIC0+IGZhaWx1cmUubWVzc2FnZSA/OiBmYWlsdXJlLmphdmFDbGFzcy5zaW1wbGVOYW1lCiAgICB9CgogICAgZnVuIGRlY29kZU5ldHdvcmsoc3RvcmVkOiBTdHJpbmcpOiBTdG9yZWROZXR3b3JrRXJyb3I/IHsKICAgICAgICBpZiAoIXN0b3JlZC5zdGFydHNXaXRoKE5FVFdPUktfUFJFRklYKSB8fCBTRVBBUkFUT1IgIWluIHN0b3JlZCkgcmV0dXJuIG51bGwKICAgICAgICB2YWwga2luZE5hbWUgPSBzdG9yZWQucmVtb3ZlUHJlZml4KE5FVFdPUktfUFJFRklYKS5zdWJzdHJpbmdCZWZvcmUoU0VQQVJBVE9SKQogICAgICAgIHZhbCBraW5kID0gTmV0d29ya0ZhaWx1cmVLaW5kLmVudHJpZXMuZmlyc3RPck51bGwgeyBpdC5uYW1lLmxvd2VyY2FzZSgpID09IGtpbmROYW1lIH0gPzogcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gU3RvcmVkTmV0d29ya0Vycm9yKGtpbmQsIHN0b3JlZC5zdWJzdHJpbmdBZnRlcihTRVBBUkFUT1IpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRldGFpbE9mKGZhaWx1cmU6IFByb3ZpZGVyRXhjZXB0aW9uLk5ldHdvcmspOiBTdHJpbmcgewogICAgICAgIHZhbCBjYXVzZSA9IGZhaWx1cmUuY2F1c2UgPzogZmFpbHVyZQogICAgICAgIHJldHVybiBsaXN0T2ZOb3ROdWxsKGNhdXNlLmphdmFDbGFzcy5zaW1wbGVOYW1lLCBjYXVzZS5tZXNzYWdlPy50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfSkKICAgICAgICAgICAgLmpvaW5Ub1N0cmluZyhTRVBBUkFUT1IpCiAgICAgICAgICAgIC50YWtlKERFVEFJTF9NQVhfQ0hBUlMpCiAgICB9Cn0K
+package dev.huecoder.md3agent.conversation
+
+import dev.huecoder.md3agent.llm.ProviderException
+import dev.huecoder.md3agent.net.NetworkFailureKind
+
+data class StoredNetworkError(val kind: NetworkFailureKind, val detail: String)
+
+object ReplyErrors {
+    private const val NETWORK_PREFIX = "network."
+    private const val SEPARATOR = ": "
+    private const val DETAIL_MAX_CHARS = 200
+
+    fun encode(failure: Exception): String = when (failure) {
+        is ProviderException.Network -> "$NETWORK_PREFIX${failure.kind.name.lowercase()}$SEPARATOR${detailOf(failure)}"
+        else -> failure.message ?: failure.javaClass.simpleName
+    }
+
+    fun decodeNetwork(stored: String): StoredNetworkError? {
+        if (!stored.startsWith(NETWORK_PREFIX) || SEPARATOR !in stored) return null
+        val kindName = stored.removePrefix(NETWORK_PREFIX).substringBefore(SEPARATOR)
+        val kind = NetworkFailureKind.entries.firstOrNull { it.name.lowercase() == kindName } ?: return null
+        return StoredNetworkError(kind, stored.substringAfter(SEPARATOR))
+    }
+
+    private fun detailOf(failure: ProviderException.Network): String {
+        val cause = failure.cause ?: failure
+        return listOfNotNull(cause.javaClass.simpleName, cause.message?.takeIf { it.isNotBlank() })
+            .joinToString(SEPARATOR)
+            .take(DETAIL_MAX_CHARS)
+    }
+}

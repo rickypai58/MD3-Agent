@@ -1,1 +1,88 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nLnNpbXMKCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLkFuaW1hdGFibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuc3ByaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLnR3ZWVuCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5zaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuUm91bmRlZENvcm5lclNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5TdXJmYWNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkxhdW5jaGVkRWZmZWN0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmdyYXBoaWNzTGF5ZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMuTWF0ZXJpYWxTeW1ib2xzCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuQm9va21hcmsKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5OZXVyb2xvZ3kKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5SCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKCkBDb21wb3NhYmxlCmZ1biBNZW1vcnlTY2VuZShtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwgb25DeWNsZTogKCkgLT4gVW5pdCA9IHt9KSB7CiAgICB2YWwgYXBwZWFyID0gcmVtZW1iZXIgeyBBbmltYXRhYmxlKDBmKSB9CiAgICB2YWwgcGluID0gcmVtZW1iZXIgeyBBbmltYXRhYmxlKDBmKSB9CgogICAgTGF1bmNoZWRFZmZlY3QoVW5pdCkgewogICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgIGFwcGVhci5zbmFwVG8oMGYpCiAgICAgICAgICAgIHBpbi5zbmFwVG8oMGYpCiAgICAgICAgICAgIGRlbGF5KEhPTERfTVMpCiAgICAgICAgICAgIGFwcGVhci5hbmltYXRlVG8oMWYsIHNwcmluZyhkYW1waW5nUmF0aW8gPSAwLjZmLCBzdGlmZm5lc3MgPSAyNjBmKSkKICAgICAgICAgICAgZGVsYXkoSE9MRF9NUyAvIDIpCiAgICAgICAgICAgIHBpbi5hbmltYXRlVG8oMWYsIHNwcmluZyhkYW1waW5nUmF0aW8gPSAwLjM1Ziwgc3RpZmZuZXNzID0gNTAwZikpCiAgICAgICAgICAgIGRlbGF5KEhPTERfTVMgKiAzKQogICAgICAgICAgICBhcHBlYXIuYW5pbWF0ZVRvKDBmLCB0d2VlbihGQURFX01TKSkKICAgICAgICAgICAgb25DeWNsZSgpCiAgICAgICAgfQogICAgfQoKICAgIFNjZW5lRnJhbWUobW9kaWZpZXIpIHsKICAgICAgICBDb2x1bW4oCiAgICAgICAgICAgIE1vZGlmaWVyLmFsaWduKEFsaWdubWVudC5DZW50ZXIpLAogICAgICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMTIuZHApLAogICAgICAgICAgICBob3Jpem9udGFsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlckhvcml6b250YWxseSwKICAgICAgICApIHsKICAgICAgICAgICAgU3VyZmFjZSgKICAgICAgICAgICAgICAgIHNoYXBlID0gUm91bmRlZENvcm5lclNoYXBlKDIyLmRwKSwKICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zZWNvbmRhcnlDb250YWluZXIsCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmdyYXBoaWNzTGF5ZXIgewogICAgICAgICAgICAgICAgICAgIGFscGhhID0gYXBwZWFyLnZhbHVlLmNvZXJjZUluKDBmLCAxZikKICAgICAgICAgICAgICAgICAgICB2YWwgc2NhbGUgPSAwLjhmICsgMC4yZiAqIGFwcGVhci52YWx1ZQogICAgICAgICAgICAgICAgICAgIHNjYWxlWCA9IHNjYWxlCiAgICAgICAgICAgICAgICAgICAgc2NhbGVZID0gc2NhbGUKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgUm93KE1vZGlmaWVyLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDE4LmRwLCB2ZXJ0aWNhbCA9IDE2LmRwKSwgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMTIuZHApLCB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5KSB7CiAgICAgICAgICAgICAgICAgICAgSWNvbihNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5OZXVyb2xvZ3ksIGNvbnRlbnREZXNjcmlwdGlvbiA9IG51bGwsIHRpbnQgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU2Vjb25kYXJ5Q29udGFpbmVyLCBtb2RpZmllciA9IE1vZGlmaWVyLnNpemUoMjguZHApKQogICAgICAgICAgICAgICAgICAgIFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcub25ib2FyZGluZ19zY2VuZV9tZW1vcnlfdGV4dCksIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlTWVkaXVtLCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TZWNvbmRhcnlDb250YWluZXIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgUm93KAogICAgICAgICAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoNi5kcCksCiAgICAgICAgICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5LAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5ncmFwaGljc0xheWVyIHsKICAgICAgICAgICAgICAgICAgICBhbHBoYSA9IHBpbi52YWx1ZS5jb2VyY2VJbigwZiwgMWYpCiAgICAgICAgICAgICAgICAgICAgdmFsIHNjYWxlID0gMC42ZiArIDAuNGYgKiBwaW4udmFsdWUKICAgICAgICAgICAgICAgICAgICBzY2FsZVggPSBzY2FsZQogICAgICAgICAgICAgICAgICAgIHNjYWxlWSA9IHNjYWxlCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIEljb24oTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuQm9va21hcmssIGNvbnRlbnREZXNjcmlwdGlvbiA9IG51bGwsIHRpbnQgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnksIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSgyMC5kcCkpCiAgICAgICAgICAgICAgICBUZXh0KHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLm9uYm9hcmRpbmdfc2NlbmVfbWVtb3J5X3NhdmVkKSwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkubGFiZWxMYXJnZSwgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCnByaXZhdGUgY29uc3QgdmFsIEhPTERfTVMgPSA3MDBMCnByaXZhdGUgY29uc3QgdmFsIEZBREVfTVMgPSAzNTAK
+package dev.huecoder.md3agent.feature.onboarding.sims
+
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Bookmark
+import com.composables.icons.materialsymbols.rounded.Neurology
+import dev.huecoder.md3agent.R
+import kotlinx.coroutines.delay
+
+@Composable
+fun MemoryScene(modifier: Modifier = Modifier, onCycle: () -> Unit = {}) {
+    val appear = remember { Animatable(0f) }
+    val pin = remember { Animatable(0f) }
+
+    LaunchedEffect(Unit) {
+        while (true) {
+            appear.snapTo(0f)
+            pin.snapTo(0f)
+            delay(HOLD_MS)
+            appear.animateTo(1f, spring(dampingRatio = 0.6f, stiffness = 260f))
+            delay(HOLD_MS / 2)
+            pin.animateTo(1f, spring(dampingRatio = 0.35f, stiffness = 500f))
+            delay(HOLD_MS * 3)
+            appear.animateTo(0f, tween(FADE_MS))
+            onCycle()
+        }
+    }
+
+    SceneFrame(modifier) {
+        Column(
+            Modifier.align(Alignment.Center),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
+        ) {
+            Surface(
+                shape = RoundedCornerShape(22.dp),
+                color = MaterialTheme.colorScheme.secondaryContainer,
+                modifier = Modifier.graphicsLayer {
+                    alpha = appear.value.coerceIn(0f, 1f)
+                    val scale = 0.8f + 0.2f * appear.value
+                    scaleX = scale
+                    scaleY = scale
+                },
+            ) {
+                Row(Modifier.padding(horizontal = 18.dp, vertical = 16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Icon(MaterialSymbols.Rounded.Neurology, contentDescription = null, tint = MaterialTheme.colorScheme.onSecondaryContainer, modifier = Modifier.size(28.dp))
+                    Text(stringResource(R.string.onboarding_scene_memory_text), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSecondaryContainer)
+                }
+            }
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(6.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier.graphicsLayer {
+                    alpha = pin.value.coerceIn(0f, 1f)
+                    val scale = 0.6f + 0.4f * pin.value
+                    scaleX = scale
+                    scaleY = scale
+                },
+            ) {
+                Icon(MaterialSymbols.Rounded.Bookmark, contentDescription = null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(20.dp))
+                Text(stringResource(R.string.onboarding_scene_memory_saved), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+            }
+        }
+    }
+}
+
+private const val HOLD_MS = 700L
+private const val FADE_MS = 350

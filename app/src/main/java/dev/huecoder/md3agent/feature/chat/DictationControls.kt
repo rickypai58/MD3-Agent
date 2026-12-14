@@ -1,1 +1,46 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgYW5kcm9pZC5NYW5pZmVzdAppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLlBhY2thZ2VNYW5hZ2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkxhdW5jaGVkRWZmZWN0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlclVwZGF0ZWRTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmNvcmUuY29udGVudC5Db250ZXh0Q29tcGF0CmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuY29tcG9zZS5jb2xsZWN0QXNTdGF0ZVdpdGhMaWZlY3ljbGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC52b2ljZS5EaWN0YXRpb25TdGF0ZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnZvaWNlLkRpY3RhdGlvblZpZXdNb2RlbAoKY2xhc3MgRGljdGF0aW9uQ29udHJvbHMoCiAgICB2YWwgc3RhdGU6IERpY3RhdGlvblN0YXRlLAogICAgdmFsIG9uU3RhcnQ6ICgpIC0+IFVuaXQsCiAgICB2YWwgb25GaW5pc2g6ICgpIC0+IFVuaXQsCiAgICB2YWwgb25DYW5jZWw6ICgpIC0+IFVuaXQsCiAgICB2YWwgb25EaXNtaXNzRXJyb3I6ICgpIC0+IFVuaXQsCikKCkBDb21wb3NhYmxlCmZ1biByZW1lbWJlckRpY3RhdGlvbkNvbnRyb2xzKAogICAgbW9kZWw6IERpY3RhdGlvblZpZXdNb2RlbCwKICAgIG9uVHJhbnNjcmlwdDogKFN0cmluZykgLT4gVW5pdCwKICAgIG9uUGVybWlzc2lvbk1pc3Npbmc6ICgpIC0+IFVuaXQsCik6IERpY3RhdGlvbkNvbnRyb2xzIHsKICAgIHZhbCBjb250ZXh0ID0gTG9jYWxDb250ZXh0LmN1cnJlbnQKICAgIHZhbCBzdGF0ZSBieSBtb2RlbC5zdGF0ZS5jb2xsZWN0QXNTdGF0ZVdpdGhMaWZlY3ljbGUoKQogICAgdmFsIGRlbGl2ZXIgYnkgcmVtZW1iZXJVcGRhdGVkU3RhdGUob25UcmFuc2NyaXB0KQogICAgTGF1bmNoZWRFZmZlY3QobW9kZWwpIHsgbW9kZWwudHJhbnNjcmlwdHMuY29sbGVjdCB7IGRlbGl2ZXIoaXQpIH0gfQogICAgcmV0dXJuIERpY3RhdGlvbkNvbnRyb2xzKAogICAgICAgIHN0YXRlID0gc3RhdGUsCiAgICAgICAgb25TdGFydCA9IHsKICAgICAgICAgICAgdmFsIGdyYW50ZWQgPSBDb250ZXh0Q29tcGF0LmNoZWNrU2VsZlBlcm1pc3Npb24oY29udGV4dCwgTWFuaWZlc3QucGVybWlzc2lvbi5SRUNPUkRfQVVESU8pID09IFBhY2thZ2VNYW5hZ2VyLlBFUk1JU1NJT05fR1JBTlRFRAogICAgICAgICAgICBpZiAoZ3JhbnRlZCkgbW9kZWwuc3RhcnQoKSBlbHNlIG9uUGVybWlzc2lvbk1pc3NpbmcoKQogICAgICAgIH0sCiAgICAgICAgb25GaW5pc2ggPSBtb2RlbDo6ZmluaXNoLAogICAgICAgIG9uQ2FuY2VsID0gbW9kZWw6OmNhbmNlbCwKICAgICAgICBvbkRpc21pc3NFcnJvciA9IG1vZGVsOjpkaXNtaXNzRXJyb3IsCiAgICApCn0KCmZ1biBhcHBlbmREaWN0YXRlZChjdXJyZW50OiBTdHJpbmcsIGRpY3RhdGVkOiBTdHJpbmcpOiBTdHJpbmcgPQogICAgaWYgKGN1cnJlbnQuaXNCbGFuaygpKSBkaWN0YXRlZCBlbHNlIGN1cnJlbnQudHJpbUVuZCgpICsgIiAiICsgZGljdGF0ZWQK
+package dev.huecoder.md3agent.feature.chat
+
+import android.Manifest
+import android.content.pm.PackageManager
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.ui.platform.LocalContext
+import androidx.core.content.ContextCompat
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import dev.huecoder.md3agent.voice.DictationState
+import dev.huecoder.md3agent.voice.DictationViewModel
+
+class DictationControls(
+    val state: DictationState,
+    val onStart: () -> Unit,
+    val onFinish: () -> Unit,
+    val onCancel: () -> Unit,
+    val onDismissError: () -> Unit,
+)
+
+@Composable
+fun rememberDictationControls(
+    model: DictationViewModel,
+    onTranscript: (String) -> Unit,
+    onPermissionMissing: () -> Unit,
+): DictationControls {
+    val context = LocalContext.current
+    val state by model.state.collectAsStateWithLifecycle()
+    val deliver by rememberUpdatedState(onTranscript)
+    LaunchedEffect(model) { model.transcripts.collect { deliver(it) } }
+    return DictationControls(
+        state = state,
+        onStart = {
+            val granted = ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED
+            if (granted) model.start() else onPermissionMissing()
+        },
+        onFinish = model::finish,
+        onCancel = model::cancel,
+        onDismissError = model::dismissError,
+    )
+}
+
+fun appendDictated(current: String, dictated: String): String =
+    if (current.isBlank()) dictated else current.trimEnd() + " " + dictated

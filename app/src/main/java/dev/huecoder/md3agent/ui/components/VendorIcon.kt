@@ -1,1 +1,79 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uRHJhd2FibGVSZXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQm94CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN1cmZhY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMucGFpbnRlclJlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuRHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgYW5kcm9pZHguZ3JhcGhpY3Muc2hhcGVzLlJvdW5kZWRQb2x5Z29uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy50b1NoYXBlCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLk1hdGVyaWFsU3ltYm9scwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLk5ldHdvcmtfaW50ZWxsaWdlbmNlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5tb2RlbHMuTW9kZWxGYW1pbHkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0ubW9kZWxzLk1vZGVsVmVuZG9yCgpAZ2V0OkRyYXdhYmxlUmVzCnZhbCBNb2RlbFZlbmRvci5pY29uUmVzOiBJbnQKICAgIGdldCgpID0gd2hlbiAodGhpcykgewogICAgICAgIE1vZGVsVmVuZG9yLkFOVEhST1BJQyAtPiBSLmRyYXdhYmxlLmljX3ZlbmRvcl9hbnRocm9waWMKICAgICAgICBNb2RlbFZlbmRvci5PUEVOQUkgLT4gUi5kcmF3YWJsZS5pY192ZW5kb3Jfb3BlbmFpCiAgICAgICAgTW9kZWxWZW5kb3IuR09PR0xFIC0+IFIuZHJhd2FibGUuaWNfdmVuZG9yX2dlbWluaQogICAgICAgIE1vZGVsVmVuZG9yLk1FVEEgLT4gUi5kcmF3YWJsZS5pY192ZW5kb3JfbWV0YQogICAgICAgIE1vZGVsVmVuZG9yLk1JU1RSQUwgLT4gUi5kcmF3YWJsZS5pY192ZW5kb3JfbWlzdHJhbAogICAgICAgIE1vZGVsVmVuZG9yLkRFRVBTRUVLIC0+IFIuZHJhd2FibGUuaWNfdmVuZG9yX2RlZXBzZWVrCiAgICAgICAgTW9kZWxWZW5kb3IuQUxJQkFCQSAtPiBSLmRyYXdhYmxlLmljX3ZlbmRvcl9xd2VuCiAgICAgICAgTW9kZWxWZW5kb3IuTU9PTlNIT1QgLT4gUi5kcmF3YWJsZS5pY192ZW5kb3JfbW9vbnNob3QKICAgICAgICBNb2RlbFZlbmRvci5aQUkgLT4gUi5kcmF3YWJsZS5pY192ZW5kb3JfemFpCiAgICAgICAgTW9kZWxWZW5kb3IuWEFJIC0+IFIuZHJhd2FibGUuaWNfdmVuZG9yX3hhaQogICAgICAgIE1vZGVsVmVuZG9yLlBFUlBMRVhJVFkgLT4gUi5kcmF3YWJsZS5pY192ZW5kb3JfcGVycGxleGl0eQogICAgICAgIE1vZGVsVmVuZG9yLk1JTklNQVggLT4gUi5kcmF3YWJsZS5pY192ZW5kb3JfbWluaW1heAogICAgICAgIE1vZGVsVmVuZG9yLkJZVEVEQU5DRSAtPiBSLmRyYXdhYmxlLmljX3ZlbmRvcl9ieXRlZGFuY2UKICAgICAgICBNb2RlbFZlbmRvci5YSUFPTUkgLT4gUi5kcmF3YWJsZS5pY192ZW5kb3JfeGlhb21pCiAgICAgICAgTW9kZWxWZW5kb3IuU1RFUEZVTiAtPiBSLmRyYXdhYmxlLmljX3ZlbmRvcl9zdGVwZnVuCiAgICAgICAgTW9kZWxWZW5kb3IuTlZJRElBIC0+IFIuZHJhd2FibGUuaWNfdmVuZG9yX252aWRpYQogICAgICAgIE1vZGVsVmVuZG9yLkNPSEVSRSAtPiBSLmRyYXdhYmxlLmljX3ZlbmRvcl9jb2hlcmUKICAgICAgICBNb2RlbFZlbmRvci5NSUNST1NPRlQgLT4gUi5kcmF3YWJsZS5pY192ZW5kb3JfbWljcm9zb2Z0CiAgICB9CgpAZ2V0OkRyYXdhYmxlUmVzCnZhbCBNb2RlbEZhbWlseS5pY29uUmVzOiBJbnQKICAgIGdldCgpID0gd2hlbiAodGhpcykgewogICAgICAgIE1vZGVsRmFtaWx5LkdFTU1BIC0+IFIuZHJhd2FibGUuaWNfdmVuZG9yX2dlbW1hCiAgICAgICAgZWxzZSAtPiB2ZW5kb3IuaWNvblJlcwogICAgfQoKQENvbXBvc2FibGUKZnVuIFZlbmRvckdseXBoKGZhbWlseTogTW9kZWxGYW1pbHk/LCBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwgc2l6ZTogRHAgPSAyMC5kcCwgdGludDogQ29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZSkgewogICAgaWYgKGZhbWlseSA9PSBudWxsKSB7CiAgICAgICAgSWNvbihNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5OZXR3b3JrX2ludGVsbGlnZW5jZSwgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCwgdGludCA9IHRpbnQsIG1vZGlmaWVyID0gbW9kaWZpZXIuc2l6ZShzaXplKSkKICAgIH0gZWxzZSB7CiAgICAgICAgSWNvbihwYWludGVyUmVzb3VyY2UoZmFtaWx5Lmljb25SZXMpLCBjb250ZW50RGVzY3JpcHRpb24gPSBmYW1pbHkudmVuZG9yLmRpc3BsYXlOYW1lLCB0aW50ID0gdGludCwgbW9kaWZpZXIgPSBtb2RpZmllci5zaXplKHNpemUpKQogICAgfQp9CgpAQ29tcG9zYWJsZQpmdW4gVmVuZG9yQmFkZ2UoCiAgICBmYW1pbHk6IE1vZGVsRmFtaWx5PywKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAogICAgc2l6ZTogRHAgPSA0MC5kcCwKICAgIHNoYXBlOiBSb3VuZGVkUG9seWdvbiA9IEJhZGdlUG9seWdvbiwKICAgIGNvbnRhaW5lckNvbG9yOiBDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZUNvbnRhaW5lckhpZ2hlc3QsCiAgICBjb250ZW50Q29sb3I6IENvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2UsCikgewogICAgU3VyZmFjZShzaGFwZSA9IHNoYXBlLnRvU2hhcGUoKSwgY29sb3IgPSBjb250YWluZXJDb2xvciwgbW9kaWZpZXIgPSBtb2RpZmllci5zaXplKHNpemUpKSB7CiAgICAgICAgQm94KGNvbnRlbnRBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyKSB7CiAgICAgICAgICAgIFZlbmRvckdseXBoKGZhbWlseSwgc2l6ZSA9IHNpemUgKiBHTFlQSF9GUkFDVElPTiwgdGludCA9IGNvbnRlbnRDb2xvcikKICAgICAgICB9CiAgICB9Cn0KCnByaXZhdGUgY29uc3QgdmFsIEdMWVBIX0ZSQUNUSU9OID0gMC41Zgo=
+package dev.huecoder.md3agent.ui.components
+
+import androidx.annotation.DrawableRes
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.size
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import androidx.graphics.shapes.RoundedPolygon
+import androidx.compose.material3.toShape
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Network_intelligence
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.llm.models.ModelFamily
+import dev.huecoder.md3agent.llm.models.ModelVendor
+
+@get:DrawableRes
+val ModelVendor.iconRes: Int
+    get() = when (this) {
+        ModelVendor.ANTHROPIC -> R.drawable.ic_vendor_anthropic
+        ModelVendor.OPENAI -> R.drawable.ic_vendor_openai
+        ModelVendor.GOOGLE -> R.drawable.ic_vendor_gemini
+        ModelVendor.META -> R.drawable.ic_vendor_meta
+        ModelVendor.MISTRAL -> R.drawable.ic_vendor_mistral
+        ModelVendor.DEEPSEEK -> R.drawable.ic_vendor_deepseek
+        ModelVendor.ALIBABA -> R.drawable.ic_vendor_qwen
+        ModelVendor.MOONSHOT -> R.drawable.ic_vendor_moonshot
+        ModelVendor.ZAI -> R.drawable.ic_vendor_zai
+        ModelVendor.XAI -> R.drawable.ic_vendor_xai
+        ModelVendor.PERPLEXITY -> R.drawable.ic_vendor_perplexity
+        ModelVendor.MINIMAX -> R.drawable.ic_vendor_minimax
+        ModelVendor.BYTEDANCE -> R.drawable.ic_vendor_bytedance
+        ModelVendor.XIAOMI -> R.drawable.ic_vendor_xiaomi
+        ModelVendor.STEPFUN -> R.drawable.ic_vendor_stepfun
+        ModelVendor.NVIDIA -> R.drawable.ic_vendor_nvidia
+        ModelVendor.COHERE -> R.drawable.ic_vendor_cohere
+        ModelVendor.MICROSOFT -> R.drawable.ic_vendor_microsoft
+    }
+
+@get:DrawableRes
+val ModelFamily.iconRes: Int
+    get() = when (this) {
+        ModelFamily.GEMMA -> R.drawable.ic_vendor_gemma
+        else -> vendor.iconRes
+    }
+
+@Composable
+fun VendorGlyph(family: ModelFamily?, modifier: Modifier = Modifier, size: Dp = 20.dp, tint: Color = MaterialTheme.colorScheme.onSurface) {
+    if (family == null) {
+        Icon(MaterialSymbols.Rounded.Network_intelligence, contentDescription = null, tint = tint, modifier = modifier.size(size))
+    } else {
+        Icon(painterResource(family.iconRes), contentDescription = family.vendor.displayName, tint = tint, modifier = modifier.size(size))
+    }
+}
+
+@Composable
+fun VendorBadge(
+    family: ModelFamily?,
+    modifier: Modifier = Modifier,
+    size: Dp = 40.dp,
+    shape: RoundedPolygon = BadgePolygon,
+    containerColor: Color = MaterialTheme.colorScheme.surfaceContainerHighest,
+    contentColor: Color = MaterialTheme.colorScheme.onSurface,
+) {
+    Surface(shape = shape.toShape(), color = containerColor, modifier = modifier.size(size)) {
+        Box(contentAlignment = Alignment.Center) {
+            VendorGlyph(family, size = size * GLYPH_FRACTION, tint = contentColor)
+        }
+    }
+}
+
+private const val GLYPH_FRACTION = 0.5f

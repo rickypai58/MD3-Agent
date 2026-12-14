@@ -1,1 +1,83 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuYXZhdGFyCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxTaGFwZXMKaW1wb3J0IGFuZHJvaWR4LmdyYXBoaWNzLnNoYXBlcy5Db3JuZXJSb3VuZGluZwppbXBvcnQgYW5kcm9pZHguZ3JhcGhpY3Muc2hhcGVzLlJvdW5kZWRQb2x5Z29uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5BZ2VudFNoYXBlCgp2YWwgQWdlbnRTaGFwZS5wb2x5Z29uOiBSb3VuZGVkUG9seWdvbgogICAgZ2V0KCkgPSB3aGVuICh0aGlzKSB7CiAgICAgICAgQWdlbnRTaGFwZS5DSVJDTEUgLT4gTWF0ZXJpYWxTaGFwZXMuQ2lyY2xlCiAgICAgICAgQWdlbnRTaGFwZS5IRVhBR09OIC0+IFJvdW5kZWRIZXhhZ29uCiAgICAgICAgQWdlbnRTaGFwZS5TUVVBUkUgLT4gTWF0ZXJpYWxTaGFwZXMuU3F1YXJlCiAgICAgICAgQWdlbnRTaGFwZS5TTEFOVEVEIC0+IE1hdGVyaWFsU2hhcGVzLlNsYW50ZWQKICAgICAgICBBZ2VudFNoYXBlLkFSQ0ggLT4gTWF0ZXJpYWxTaGFwZXMuQXJjaAogICAgICAgIEFnZW50U2hhcGUuRkFOIC0+IE1hdGVyaWFsU2hhcGVzLkZhbgogICAgICAgIEFnZW50U2hhcGUuQVJST1cgLT4gTWF0ZXJpYWxTaGFwZXMuQXJyb3cKICAgICAgICBBZ2VudFNoYXBlLlNFTUlfQ0lSQ0xFIC0+IE1hdGVyaWFsU2hhcGVzLlNlbWlDaXJjbGUKICAgICAgICBBZ2VudFNoYXBlLk9WQUwgLT4gTWF0ZXJpYWxTaGFwZXMuT3ZhbAogICAgICAgIEFnZW50U2hhcGUuUElMTCAtPiBNYXRlcmlhbFNoYXBlcy5QaWxsCiAgICAgICAgQWdlbnRTaGFwZS5UUklBTkdMRSAtPiBNYXRlcmlhbFNoYXBlcy5UcmlhbmdsZQogICAgICAgIEFnZW50U2hhcGUuRElBTU9ORCAtPiBNYXRlcmlhbFNoYXBlcy5EaWFtb25kCiAgICAgICAgQWdlbnRTaGFwZS5DTEFNX1NIRUxMIC0+IE1hdGVyaWFsU2hhcGVzLkNsYW1TaGVsbAogICAgICAgIEFnZW50U2hhcGUuUEVOVEFHT04gLT4gTWF0ZXJpYWxTaGFwZXMuUGVudGFnb24KICAgICAgICBBZ2VudFNoYXBlLkdFTSAtPiBNYXRlcmlhbFNoYXBlcy5HZW0KICAgICAgICBBZ2VudFNoYXBlLlNVTk5ZIC0+IE1hdGVyaWFsU2hhcGVzLlN1bm55CiAgICAgICAgQWdlbnRTaGFwZS5WRVJZX1NVTk5ZIC0+IE1hdGVyaWFsU2hhcGVzLlZlcnlTdW5ueQogICAgICAgIEFnZW50U2hhcGUuQ09PS0lFXzQgLT4gTWF0ZXJpYWxTaGFwZXMuQ29va2llNFNpZGVkCiAgICAgICAgQWdlbnRTaGFwZS5DT09LSUVfNiAtPiBNYXRlcmlhbFNoYXBlcy5Db29raWU2U2lkZWQKICAgICAgICBBZ2VudFNoYXBlLkNPT0tJRV83IC0+IE1hdGVyaWFsU2hhcGVzLkNvb2tpZTdTaWRlZAogICAgICAgIEFnZW50U2hhcGUuQ09PS0lFXzkgLT4gTWF0ZXJpYWxTaGFwZXMuQ29va2llOVNpZGVkCiAgICAgICAgQWdlbnRTaGFwZS5DT09LSUVfMTIgLT4gTWF0ZXJpYWxTaGFwZXMuQ29va2llMTJTaWRlZAogICAgICAgIEFnZW50U2hhcGUuR0hPU1RJU0ggLT4gTWF0ZXJpYWxTaGFwZXMuR2hvc3Rpc2gKICAgICAgICBBZ2VudFNoYXBlLkNMT1ZFUl80IC0+IE1hdGVyaWFsU2hhcGVzLkNsb3ZlcjRMZWFmCiAgICAgICAgQWdlbnRTaGFwZS5DTE9WRVJfOCAtPiBNYXRlcmlhbFNoYXBlcy5DbG92ZXI4TGVhZgogICAgICAgIEFnZW50U2hhcGUuQlVSU1QgLT4gTWF0ZXJpYWxTaGFwZXMuQnVyc3QKICAgICAgICBBZ2VudFNoYXBlLlNPRlRfQlVSU1QgLT4gTWF0ZXJpYWxTaGFwZXMuU29mdEJ1cnN0CiAgICAgICAgQWdlbnRTaGFwZS5CT09NIC0+IE1hdGVyaWFsU2hhcGVzLkJvb20KICAgICAgICBBZ2VudFNoYXBlLlNPRlRfQk9PTSAtPiBNYXRlcmlhbFNoYXBlcy5Tb2Z0Qm9vbQogICAgICAgIEFnZW50U2hhcGUuRkxPV0VSIC0+IE1hdGVyaWFsU2hhcGVzLkZsb3dlcgogICAgICAgIEFnZW50U2hhcGUuUFVGRlkgLT4gTWF0ZXJpYWxTaGFwZXMuUHVmZnkKICAgICAgICBBZ2VudFNoYXBlLlBVRkZZX0RJQU1PTkQgLT4gTWF0ZXJpYWxTaGFwZXMuUHVmZnlEaWFtb25kCiAgICAgICAgQWdlbnRTaGFwZS5QSVhFTF9DSVJDTEUgLT4gTWF0ZXJpYWxTaGFwZXMuUGl4ZWxDaXJjbGUKICAgICAgICBBZ2VudFNoYXBlLlBJWEVMX1RSSUFOR0xFIC0+IE1hdGVyaWFsU2hhcGVzLlBpeGVsVHJpYW5nbGUKICAgICAgICBBZ2VudFNoYXBlLkJVTiAtPiBNYXRlcmlhbFNoYXBlcy5CdW4KICAgICAgICBBZ2VudFNoYXBlLkhFQVJUIC0+IE1hdGVyaWFsU2hhcGVzLkhlYXJ0CiAgICB9Cgp2YWwgQWdlbnRTaGFwZS5zeW1tZXRyeURlZ3JlZXM6IEZsb2F0CiAgICBnZXQoKSA9IHdoZW4gKHRoaXMpIHsKICAgICAgICBBZ2VudFNoYXBlLkNJUkNMRSAtPiAwZgogICAgICAgIEFnZW50U2hhcGUuSEVYQUdPTiwgQWdlbnRTaGFwZS5DT09LSUVfNiAtPiA2MGYKICAgICAgICBBZ2VudFNoYXBlLlNRVUFSRSwgQWdlbnRTaGFwZS5DT09LSUVfNCwgQWdlbnRTaGFwZS5DTE9WRVJfNCAtPiA5MGYKICAgICAgICBBZ2VudFNoYXBlLlBFTlRBR09OIC0+IDcyZgogICAgICAgIEFnZW50U2hhcGUuQ09PS0lFXzcgLT4gRlVMTF9UVVJOIC8gN2YKICAgICAgICBBZ2VudFNoYXBlLkNPT0tJRV85IC0+IDQwZgogICAgICAgIEFnZW50U2hhcGUuQ09PS0lFXzEyLCBBZ2VudFNoYXBlLkJVUlNULCBBZ2VudFNoYXBlLlNPRlRfQlVSU1QgLT4gMzBmCiAgICAgICAgQWdlbnRTaGFwZS5TVU5OWSwgQWdlbnRTaGFwZS5WRVJZX1NVTk5ZLCBBZ2VudFNoYXBlLkNMT1ZFUl84LCBBZ2VudFNoYXBlLkZMT1dFUiAtPiA0NWYKICAgICAgICBBZ2VudFNoYXBlLk9WQUwsIEFnZW50U2hhcGUuUElMTCwgQWdlbnRTaGFwZS5ESUFNT05EIC0+IDE4MGYKICAgICAgICBlbHNlIC0+IEZVTExfVFVSTgogICAgfQoKb2JqZWN0IEFnZW50U2hhcGVzIHsKICAgIHByaXZhdGUgY29uc3QgdmFsIEZBQ0VfU0FGRVRZID0gMC45NGYKICAgIHByaXZhdGUgY29uc3QgdmFsIE1JTl9GQUNFX1JBRElVUyA9IDAuM2YKCiAgICB2YWwgZmFjZXM6IExpc3Q8QWdlbnRTaGFwZT4gYnkgbGF6eSB7IEFnZW50U2hhcGUuZW50cmllcy5maWx0ZXIgeyBmYWNlUmFkaXVzKGl0KSAhPSBudWxsIH0gfQoKICAgIGZ1biBmYWNlUmFkaXVzKHNoYXBlOiBBZ2VudFNoYXBlKTogRmxvYXQ/ID0KICAgICAgICAoQm90R2VvbWV0cnkuaW5uZXJSYWRpdXMoc2hhcGUucG9seWdvbi5jdWJpY3MpICogRkFDRV9TQUZFVFkpLnRha2VJZiB7IGl0ID49IE1JTl9GQUNFX1JBRElVUyB9Cn0KCnByaXZhdGUgY29uc3QgdmFsIEZVTExfVFVSTiA9IDM2MGYKcHJpdmF0ZSBjb25zdCB2YWwgSEVYQUdPTl9ST1VORElORyA9IDAuMjhmCgpwcml2YXRlIHZhbCBSb3VuZGVkSGV4YWdvbjogUm91bmRlZFBvbHlnb24gYnkgbGF6eSB7CiAgICBSb3VuZGVkUG9seWdvbigKICAgICAgICBudW1WZXJ0aWNlcyA9IDYsCiAgICAgICAgcmFkaXVzID0gQm90R2VvbWV0cnkuQ0VOVEVSLAogICAgICAgIGNlbnRlclggPSBCb3RHZW9tZXRyeS5DRU5URVIsCiAgICAgICAgY2VudGVyWSA9IEJvdEdlb21ldHJ5LkNFTlRFUiwKICAgICAgICByb3VuZGluZyA9IENvcm5lclJvdW5kaW5nKEhFWEFHT05fUk9VTkRJTkcpLAogICAgKS5ub3JtYWxpemVkKCkKfQo=
+package dev.huecoder.md3agent.ui.avatar
+
+import androidx.compose.material3.MaterialShapes
+import androidx.graphics.shapes.CornerRounding
+import androidx.graphics.shapes.RoundedPolygon
+import dev.huecoder.md3agent.data.settings.AgentShape
+
+val AgentShape.polygon: RoundedPolygon
+    get() = when (this) {
+        AgentShape.CIRCLE -> MaterialShapes.Circle
+        AgentShape.HEXAGON -> RoundedHexagon
+        AgentShape.SQUARE -> MaterialShapes.Square
+        AgentShape.SLANTED -> MaterialShapes.Slanted
+        AgentShape.ARCH -> MaterialShapes.Arch
+        AgentShape.FAN -> MaterialShapes.Fan
+        AgentShape.ARROW -> MaterialShapes.Arrow
+        AgentShape.SEMI_CIRCLE -> MaterialShapes.SemiCircle
+        AgentShape.OVAL -> MaterialShapes.Oval
+        AgentShape.PILL -> MaterialShapes.Pill
+        AgentShape.TRIANGLE -> MaterialShapes.Triangle
+        AgentShape.DIAMOND -> MaterialShapes.Diamond
+        AgentShape.CLAM_SHELL -> MaterialShapes.ClamShell
+        AgentShape.PENTAGON -> MaterialShapes.Pentagon
+        AgentShape.GEM -> MaterialShapes.Gem
+        AgentShape.SUNNY -> MaterialShapes.Sunny
+        AgentShape.VERY_SUNNY -> MaterialShapes.VerySunny
+        AgentShape.COOKIE_4 -> MaterialShapes.Cookie4Sided
+        AgentShape.COOKIE_6 -> MaterialShapes.Cookie6Sided
+        AgentShape.COOKIE_7 -> MaterialShapes.Cookie7Sided
+        AgentShape.COOKIE_9 -> MaterialShapes.Cookie9Sided
+        AgentShape.COOKIE_12 -> MaterialShapes.Cookie12Sided
+        AgentShape.GHOSTISH -> MaterialShapes.Ghostish
+        AgentShape.CLOVER_4 -> MaterialShapes.Clover4Leaf
+        AgentShape.CLOVER_8 -> MaterialShapes.Clover8Leaf
+        AgentShape.BURST -> MaterialShapes.Burst
+        AgentShape.SOFT_BURST -> MaterialShapes.SoftBurst
+        AgentShape.BOOM -> MaterialShapes.Boom
+        AgentShape.SOFT_BOOM -> MaterialShapes.SoftBoom
+        AgentShape.FLOWER -> MaterialShapes.Flower
+        AgentShape.PUFFY -> MaterialShapes.Puffy
+        AgentShape.PUFFY_DIAMOND -> MaterialShapes.PuffyDiamond
+        AgentShape.PIXEL_CIRCLE -> MaterialShapes.PixelCircle
+        AgentShape.PIXEL_TRIANGLE -> MaterialShapes.PixelTriangle
+        AgentShape.BUN -> MaterialShapes.Bun
+        AgentShape.HEART -> MaterialShapes.Heart
+    }
+
+val AgentShape.symmetryDegrees: Float
+    get() = when (this) {
+        AgentShape.CIRCLE -> 0f
+        AgentShape.HEXAGON, AgentShape.COOKIE_6 -> 60f
+        AgentShape.SQUARE, AgentShape.COOKIE_4, AgentShape.CLOVER_4 -> 90f
+        AgentShape.PENTAGON -> 72f
+        AgentShape.COOKIE_7 -> FULL_TURN / 7f
+        AgentShape.COOKIE_9 -> 40f
+        AgentShape.COOKIE_12, AgentShape.BURST, AgentShape.SOFT_BURST -> 30f
+        AgentShape.SUNNY, AgentShape.VERY_SUNNY, AgentShape.CLOVER_8, AgentShape.FLOWER -> 45f
+        AgentShape.OVAL, AgentShape.PILL, AgentShape.DIAMOND -> 180f
+        else -> FULL_TURN
+    }
+
+object AgentShapes {
+    private const val FACE_SAFETY = 0.94f
+    private const val MIN_FACE_RADIUS = 0.3f
+
+    val faces: List<AgentShape> by lazy { AgentShape.entries.filter { faceRadius(it) != null } }
+
+    fun faceRadius(shape: AgentShape): Float? =
+        (BotGeometry.innerRadius(shape.polygon.cubics) * FACE_SAFETY).takeIf { it >= MIN_FACE_RADIUS }
+}
+
+private const val FULL_TURN = 360f
+private const val HEXAGON_ROUNDING = 0.28f
+
+private val RoundedHexagon: RoundedPolygon by lazy {
+    RoundedPolygon(
+        numVertices = 6,
+        radius = BotGeometry.CENTER,
+        centerX = BotGeometry.CENTER,
+        centerY = BotGeometry.CENTER,
+        rounding = CornerRounding(HEXAGON_ROUNDING),
+    ).normalized()
+}

@@ -1,1 +1,32 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncwoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUKCkBTZXJpYWxpemFibGUKZGF0YSBjbGFzcyBBc3Npc3RhbnRTZXR0aW5ncygKICAgIHZhbCBsYXlvdXQ6IEFzc2lzdGFudExheW91dCA9IEFzc2lzdGFudExheW91dC5QQU5FTCwKICAgIHZhbCBzaG93T3JiOiBCb29sZWFuID0gdHJ1ZSwKICAgIHZhbCBnbG93OiBBc3Npc3RhbnRHbG93ID0gQXNzaXN0YW50R2xvdy5BQ0NFTlQsCiAgICB2YWwgZ2xvd0dyaWQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBnbG93VGhpY2tuZXNzOiBGbG9hdCA9IERFRkFVTFRfR0xPV19USElDS05FU1MsCiAgICB2YWwgZ2xvd1NlY29uZHM6IEZsb2F0ID0gREVGQVVMVF9HTE9XX1NFQ09ORFMsCiAgICB2YWwgbG9ja0d1YXJkOiBMb2NrR3VhcmQgPSBMb2NrR3VhcmQuQklPTUVUUklDLAopIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBNSU5fR0xPV19USElDS05FU1MgPSAwLjNmCiAgICAgICAgY29uc3QgdmFsIE1BWF9HTE9XX1RISUNLTkVTUyA9IDEuNWYKICAgICAgICBjb25zdCB2YWwgREVGQVVMVF9HTE9XX1RISUNLTkVTUyA9IDAuNzVmCiAgICAgICAgY29uc3QgdmFsIE1JTl9HTE9XX1NFQ09ORFMgPSAxZgogICAgICAgIGNvbnN0IHZhbCBNQVhfR0xPV19TRUNPTkRTID0gNmYKICAgICAgICBjb25zdCB2YWwgREVGQVVMVF9HTE9XX1NFQ09ORFMgPSAyLjRmCiAgICB9Cn0KCkBTZXJpYWxpemFibGUKZW51bSBjbGFzcyBBc3Npc3RhbnRMYXlvdXQgeyBQQU5FTCwgQ09NUEFDVCB9CgpAU2VyaWFsaXphYmxlCmVudW0gY2xhc3MgQXNzaXN0YW50R2xvdyB7IE9GRiwgQUNDRU5ULCBSQUlOQk9XIH0KCkBTZXJpYWxpemFibGUKZW51bSBjbGFzcyBMb2NrR3VhcmQgeyBPRkYsIEJJT01FVFJJQywgVU5MT0NLIH0K
+package dev.huecoder.md3agent.data.settings
+
+import kotlinx.serialization.Serializable
+
+@Serializable
+data class AssistantSettings(
+    val layout: AssistantLayout = AssistantLayout.PANEL,
+    val showOrb: Boolean = true,
+    val glow: AssistantGlow = AssistantGlow.ACCENT,
+    val glowGrid: Boolean = false,
+    val glowThickness: Float = DEFAULT_GLOW_THICKNESS,
+    val glowSeconds: Float = DEFAULT_GLOW_SECONDS,
+    val lockGuard: LockGuard = LockGuard.BIOMETRIC,
+) {
+    companion object {
+        const val MIN_GLOW_THICKNESS = 0.3f
+        const val MAX_GLOW_THICKNESS = 1.5f
+        const val DEFAULT_GLOW_THICKNESS = 0.75f
+        const val MIN_GLOW_SECONDS = 1f
+        const val MAX_GLOW_SECONDS = 6f
+        const val DEFAULT_GLOW_SECONDS = 2.4f
+    }
+}
+
+@Serializable
+enum class AssistantLayout { PANEL, COMPACT }
+
+@Serializable
+enum class AssistantGlow { OFF, ACCENT, RAINBOW }
+
+@Serializable
+enum class LockGuard { OFF, BIOMETRIC, UNLOCK }

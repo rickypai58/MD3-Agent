@@ -1,1 +1,107 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nLnNjZW5lCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLkNhbnZhcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5MYXVuY2hlZEVmZmVjdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdlb21ldHJ5Lk9mZnNldAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5TdHJva2VDYXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuU3Ryb2tlSm9pbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5kcmF3c2NvcGUuRHJhd1Njb3BlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmRyYXdzY29wZS5TdHJva2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuZHJhd3Njb3BlLndpdGhUcmFuc2Zvcm0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MubGVycAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5sYXlvdXQub25TaXplQ2hhbmdlZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbERlbnNpdHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5JbnRTaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGtvdGxpbi5tYXRoLmF0YW4yCgpAQ29tcG9zYWJsZQpmdW4gQmFja2Ryb3BDYW52YXMoc2NlbmU6IEJhY2tkcm9wU2NlbmUsIHBvc2VzOiBMaXN0PFNjZW5lUG9zZT4sIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyKSB7CiAgICB2YWwgY29sb3JzID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZQogICAgdmFsIHBhbGV0dGUgPSByZW1lbWJlcihjb2xvcnMpIHsgU2NlbmVQYWxldHRlKGNvbG9ycy5wcmltYXJ5LCBjb2xvcnMuc2Vjb25kYXJ5LCBjb2xvcnMudGVydGlhcnkpIH0KICAgIHZhbCBkZW5zaXR5ID0gTG9jYWxEZW5zaXR5LmN1cnJlbnQKICAgIHZhbCBzdHJva2VzID0gcmVtZW1iZXIoZGVuc2l0eSkgewogICAgICAgIHdpdGgoZGVuc2l0eSkgeyBTdHJva2VzKFNjZW5lTW90aW9uLlRPUF9TVFJPS0VfRFAuZHAudG9QeCgpLCBTY2VuZU1vdGlvbi5CT1RUT01fU1RST0tFX0RQLmRwLnRvUHgoKSwgU2NlbmVNb3Rpb24uU0NFTkVSWV9TVFJPS0VfRFAuZHAudG9QeCgpKSB9CiAgICB9CiAgICB2YXIgc2l6ZSBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKEludFNpemUuWmVybykgfQoKICAgIExhdW5jaGVkRWZmZWN0KHNpemUpIHsKICAgICAgICBpZiAoc2l6ZS53aWR0aCA+IDAgJiYgc2l6ZS5oZWlnaHQgPiAwKSBzY2VuZS5wcmVwYXJlKFNjZW5lU3RhZ2Uoc2l6ZS53aWR0aC50b0Zsb2F0KCksIHNpemUuaGVpZ2h0LnRvRmxvYXQoKSkpCiAgICB9CgogICAgQ2FudmFzKG1vZGlmaWVyLm9uU2l6ZUNoYW5nZWQgeyBzaXplID0gaXQgfSkgewogICAgICAgIHZhbCBzdGFnZSA9IHNjZW5lLnN0YWdlID86IHJldHVybkBDYW52YXMKICAgICAgICB2YWwgYmxlbmQgPSBTY2VuZVBsYW4uYmxlbmQocG9zZXMsIHNjZW5lLnBvc2l0aW9uKQogICAgICAgIGRyYXdTY2VuZXJ5KHNjZW5lLCBzdGFnZSwgYmxlbmQuZnJvbSwgLWJsZW5kLmZyYWN0aW9uLCAxZiAtIGJsZW5kLmZyYWN0aW9uLCBwYWxldHRlLCBzdHJva2VzLnNjZW5lcnkpCiAgICAgICAgaWYgKGJsZW5kLmZyYWN0aW9uID4gMGYpIGRyYXdTY2VuZXJ5KHNjZW5lLCBzdGFnZSwgYmxlbmQudG8sIDFmIC0gYmxlbmQuZnJhY3Rpb24sIGJsZW5kLmZyYWN0aW9uLCBwYWxldHRlLCBzdHJva2VzLnNjZW5lcnkpCiAgICAgICAgZHJhd0JvdHRvbShzY2VuZSwgc3RhZ2UsIGJsZW5kLCBwYWxldHRlLCBzdHJva2VzLmJvdHRvbSkKICAgICAgICBkcmF3VG9wKHNjZW5lLCBzdGFnZSwgYmxlbmQsIHBhbGV0dGUsIHN0cm9rZXMudG9wKQogICAgfQp9CgpjbGFzcyBTY2VuZVBhbGV0dGUocHJpdmF0ZSB2YWwgcHJpbWFyeTogQ29sb3IsIHByaXZhdGUgdmFsIHNlY29uZGFyeTogQ29sb3IsIHByaXZhdGUgdmFsIHRlcnRpYXJ5OiBDb2xvcikgewogICAgZnVuIG9mKGNvbG9yOiBTY2VuZUNvbG9yKTogQ29sb3IgPSB3aGVuIChjb2xvcikgewogICAgICAgIFNjZW5lQ29sb3IuUFJJTUFSWSAtPiBwcmltYXJ5CiAgICAgICAgU2NlbmVDb2xvci5TRUNPTkRBUlkgLT4gc2Vjb25kYXJ5CiAgICAgICAgU2NlbmVDb2xvci5URVJUSUFSWSAtPiB0ZXJ0aWFyeQogICAgfQp9Cgpwcml2YXRlIGNsYXNzIFN0cm9rZXModmFsIHRvcDogRmxvYXQsIHZhbCBib3R0b206IEZsb2F0LCB2YWwgc2NlbmVyeTogRmxvYXQpCgpwcml2YXRlIGZ1biBEcmF3U2NvcGUuZHJhd1NjZW5lcnkoc2NlbmU6IEJhY2tkcm9wU2NlbmUsIHN0YWdlOiBTY2VuZVN0YWdlLCBwb3NlOiBTY2VuZVBvc2UsIHNoaWZ0OiBGbG9hdCwgcHJlc2VuY2U6IEZsb2F0LCBwYWxldHRlOiBTY2VuZVBhbGV0dGUsIHN0cm9rZVdpZHRoOiBGbG9hdCkgewogICAgdmFsIGNvbG9yID0gcGFsZXR0ZS5vZihwb3NlLmJvdHRvbUNvbG9yKS5jb3B5KGFscGhhID0gU2NlbmVNb3Rpb24uU0NFTkVSWV9BTFBIQSAqIHBvc2UuaW50ZW5zaXR5ICogcHJlc2VuY2UpCiAgICBwb3NlLnNjZW5lcnkuZm9yRWFjaCB7IGl0ZW0gLT4KICAgICAgICB2YWwgc2lkZSA9IHN0YWdlLmJhc2UgKiBpdGVtLnNpemUKICAgICAgICB3aXRoVHJhbnNmb3JtKHsKICAgICAgICAgICAgdHJhbnNsYXRlKHN0YWdlLndpZHRoICogaXRlbS5jZW50ZXIueCArIHNoaWZ0ICogc3RhZ2Uud2lkdGggKiBpdGVtLnBhcmFsbGF4LCBzdGFnZS5oZWlnaHQgKiBpdGVtLmNlbnRlci55KQogICAgICAgICAgICByb3RhdGUoTWF0aC50b0RlZ3JlZXMoKGl0ZW0udHVybiArIHNoaWZ0ICogU2NlbmVNb3Rpb24uU0NFTkVSWV9UVVJOX1BFUl9QQUdFKS50b0RvdWJsZSgpKS50b0Zsb2F0KCksIE9mZnNldC5aZXJvKQogICAgICAgICAgICBzY2FsZShzaWRlLCBzaWRlLCBPZmZzZXQuWmVybykKICAgICAgICAgICAgdHJhbnNsYXRlKC1DRU5URVIsIC1DRU5URVIpCiAgICAgICAgfSkgewogICAgICAgICAgICBkcmF3UGF0aChzY2VuZS5wYXRoKGl0ZW0uc2hhcGUpLCBjb2xvciwgc3R5bGUgPSBvdXRsaW5lKHN0cm9rZVdpZHRoIC8gc2lkZSkpCiAgICAgICAgfQogICAgfQp9Cgpwcml2YXRlIGZ1biBEcmF3U2NvcGUuZHJhd0JvdHRvbShzY2VuZTogQmFja2Ryb3BTY2VuZSwgc3RhZ2U6IFNjZW5lU3RhZ2UsIGJsZW5kOiBQb3NlQmxlbmQsIHBhbGV0dGU6IFNjZW5lUGFsZXR0ZSwgc3Ryb2tlV2lkdGg6IEZsb2F0KSB7CiAgICB2YWwgY29sb3IgPSBsZXJwKHBhbGV0dGUub2YoYmxlbmQuZnJvbS5ib3R0b21Db2xvciksIHBhbGV0dGUub2YoYmxlbmQudG8uYm90dG9tQ29sb3IpLCBibGVuZC5mcmFjdGlvbikKICAgIHZhbCByZWNvaWwgPSBzY2VuZS5oaXRBeGlzICogKHNjZW5lLnNxdWFzaCAqIFNjZW5lTW90aW9uLkJPVFRPTV9SRUNPSUxfU0hBUkUgKiBzdGFnZS5iYXNlKQogICAgd2l0aFRyYW5zZm9ybSh7CiAgICAgICAgdHJhbnNsYXRlKHN0YWdlLmJvdHRvbUNlbnRlci54ICsgcmVjb2lsLngsIHN0YWdlLmJvdHRvbUNlbnRlci55ICsgcmVjb2lsLnkpCiAgICAgICAgcm90YXRlKE1hdGgudG9EZWdyZWVzKHNjZW5lLmJvdHRvbUFuZ2xlLnRvRG91YmxlKCkpLnRvRmxvYXQoKSwgT2Zmc2V0Llplcm8pCiAgICAgICAgc2NhbGUoc3RhZ2UuYm90dG9tU2l6ZSwgc3RhZ2UuYm90dG9tU2l6ZSwgT2Zmc2V0Llplcm8pCiAgICAgICAgdHJhbnNsYXRlKC1DRU5URVIsIC1DRU5URVIpCiAgICB9KSB7CiAgICAgICAgZHJhd1BhdGgoc2NlbmUuYm90dG9tUGF0aCwgY29sb3IuY29weShhbHBoYSA9IFNjZW5lTW90aW9uLkJPVFRPTV9BTFBIQSAqIGJsZW5kLmludGVuc2l0eSksIHN0eWxlID0gb3V0bGluZShzdHJva2VXaWR0aCAvIHN0YWdlLmJvdHRvbVNpemUpKQogICAgfQp9Cgpwcml2YXRlIGZ1biBEcmF3U2NvcGUuZHJhd1RvcChzY2VuZTogQmFja2Ryb3BTY2VuZSwgc3RhZ2U6IFNjZW5lU3RhZ2UsIGJsZW5kOiBQb3NlQmxlbmQsIHBhbGV0dGU6IFNjZW5lUGFsZXR0ZSwgc3Ryb2tlV2lkdGg6IEZsb2F0KSB7CiAgICB2YWwgY29sb3IgPSBsZXJwKHBhbGV0dGUub2YoYmxlbmQuZnJvbS50b3BDb2xvciksIHBhbGV0dGUub2YoYmxlbmQudG8udG9wQ29sb3IpLCBibGVuZC5mcmFjdGlvbikKICAgIHZhbCBheGlzRGVncmVlcyA9IE1hdGgudG9EZWdyZWVzKGF0YW4yKHNjZW5lLmhpdEF4aXMueS50b0RvdWJsZSgpLCBzY2VuZS5oaXRBeGlzLngudG9Eb3VibGUoKSkpLnRvRmxvYXQoKQogICAgd2l0aFRyYW5zZm9ybSh7CiAgICAgICAgdHJhbnNsYXRlKHNjZW5lLmhpdFBvaW50LngsIHNjZW5lLmhpdFBvaW50LnkpCiAgICAgICAgcm90YXRlKGF4aXNEZWdyZWVzLCBPZmZzZXQuWmVybykKICAgICAgICBzY2FsZSgxZiAtIHNjZW5lLnNxdWFzaCwgMWYgKyBzY2VuZS5zcXVhc2ggKiBTY2VuZU1vdGlvbi5TUVVBU0hfQlVMR0UsIE9mZnNldC5aZXJvKQogICAgICAgIHJvdGF0ZSgtYXhpc0RlZ3JlZXMsIE9mZnNldC5aZXJvKQogICAgICAgIHRyYW5zbGF0ZSgtc2NlbmUuaGl0UG9pbnQueCwgLXNjZW5lLmhpdFBvaW50LnkpCiAgICAgICAgdHJhbnNsYXRlKHNjZW5lLnRvcFgsIHNjZW5lLnRvcFkpCiAgICAgICAgc2NhbGUoc3RhZ2UudG9wU2l6ZSwgc3RhZ2UudG9wU2l6ZSwgT2Zmc2V0Llplcm8pCiAgICAgICAgdHJhbnNsYXRlKC1DRU5URVIsIC1DRU5URVIpCiAgICB9KSB7CiAgICAgICAgZHJhd1BhdGgoc2NlbmUucGF0aChTY2VuZVBsYW4udG9wU2hhcGUpLCBjb2xvci5jb3B5KGFscGhhID0gU2NlbmVNb3Rpb24uVE9QX0FMUEhBICogYmxlbmQuaW50ZW5zaXR5KSwgc3R5bGUgPSBvdXRsaW5lKHN0cm9rZVdpZHRoIC8gc3RhZ2UudG9wU2l6ZSkpCiAgICB9Cn0KCnByaXZhdGUgZnVuIG91dGxpbmUod2lkdGg6IEZsb2F0KSA9IFN0cm9rZSh3aWR0aCA9IHdpZHRoLCBjYXAgPSBTdHJva2VDYXAuUm91bmQsIGpvaW4gPSBTdHJva2VKb2luLlJvdW5kKQoKcHJpdmF0ZSBjb25zdCB2YWwgQ0VOVEVSID0gMC41Zgo=
+package dev.huecoder.md3agent.feature.onboarding.scene
+
+import androidx.compose.foundation.Canvas
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.StrokeJoin
+import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.withTransform
+import androidx.compose.ui.graphics.lerp
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.unit.IntSize
+import androidx.compose.ui.unit.dp
+import kotlin.math.atan2
+
+@Composable
+fun BackdropCanvas(scene: BackdropScene, poses: List<ScenePose>, modifier: Modifier = Modifier) {
+    val colors = MaterialTheme.colorScheme
+    val palette = remember(colors) { ScenePalette(colors.primary, colors.secondary, colors.tertiary) }
+    val density = LocalDensity.current
+    val strokes = remember(density) {
+        with(density) { Strokes(SceneMotion.TOP_STROKE_DP.dp.toPx(), SceneMotion.BOTTOM_STROKE_DP.dp.toPx(), SceneMotion.SCENERY_STROKE_DP.dp.toPx()) }
+    }
+    var size by remember { mutableStateOf(IntSize.Zero) }
+
+    LaunchedEffect(size) {
+        if (size.width > 0 && size.height > 0) scene.prepare(SceneStage(size.width.toFloat(), size.height.toFloat()))
+    }
+
+    Canvas(modifier.onSizeChanged { size = it }) {
+        val stage = scene.stage ?: return@Canvas
+        val blend = ScenePlan.blend(poses, scene.position)
+        drawScenery(scene, stage, blend.from, -blend.fraction, 1f - blend.fraction, palette, strokes.scenery)
+        if (blend.fraction > 0f) drawScenery(scene, stage, blend.to, 1f - blend.fraction, blend.fraction, palette, strokes.scenery)
+        drawBottom(scene, stage, blend, palette, strokes.bottom)
+        drawTop(scene, stage, blend, palette, strokes.top)
+    }
+}
+
+class ScenePalette(private val primary: Color, private val secondary: Color, private val tertiary: Color) {
+    fun of(color: SceneColor): Color = when (color) {
+        SceneColor.PRIMARY -> primary
+        SceneColor.SECONDARY -> secondary
+        SceneColor.TERTIARY -> tertiary
+    }
+}
+
+private class Strokes(val top: Float, val bottom: Float, val scenery: Float)
+
+private fun DrawScope.drawScenery(scene: BackdropScene, stage: SceneStage, pose: ScenePose, shift: Float, presence: Float, palette: ScenePalette, strokeWidth: Float) {
+    val color = palette.of(pose.bottomColor).copy(alpha = SceneMotion.SCENERY_ALPHA * pose.intensity * presence)
+    pose.scenery.forEach { item ->
+        val side = stage.base * item.size
+        withTransform({
+            translate(stage.width * item.center.x + shift * stage.width * item.parallax, stage.height * item.center.y)
+            rotate(Math.toDegrees((item.turn + shift * SceneMotion.SCENERY_TURN_PER_PAGE).toDouble()).toFloat(), Offset.Zero)
+            scale(side, side, Offset.Zero)
+            translate(-CENTER, -CENTER)
+        }) {
+            drawPath(scene.path(item.shape), color, style = outline(strokeWidth / side))
+        }
+    }
+}
+
+private fun DrawScope.drawBottom(scene: BackdropScene, stage: SceneStage, blend: PoseBlend, palette: ScenePalette, strokeWidth: Float) {
+    val color = lerp(palette.of(blend.from.bottomColor), palette.of(blend.to.bottomColor), blend.fraction)
+    val recoil = scene.hitAxis * (scene.squash * SceneMotion.BOTTOM_RECOIL_SHARE * stage.base)
+    withTransform({
+        translate(stage.bottomCenter.x + recoil.x, stage.bottomCenter.y + recoil.y)
+        rotate(Math.toDegrees(scene.bottomAngle.toDouble()).toFloat(), Offset.Zero)
+        scale(stage.bottomSize, stage.bottomSize, Offset.Zero)
+        translate(-CENTER, -CENTER)
+    }) {
+        drawPath(scene.bottomPath, color.copy(alpha = SceneMotion.BOTTOM_ALPHA * blend.intensity), style = outline(strokeWidth / stage.bottomSize))
+    }
+}
+
+private fun DrawScope.drawTop(scene: BackdropScene, stage: SceneStage, blend: PoseBlend, palette: ScenePalette, strokeWidth: Float) {
+    val color = lerp(palette.of(blend.from.topColor), palette.of(blend.to.topColor), blend.fraction)
+    val axisDegrees = Math.toDegrees(atan2(scene.hitAxis.y.toDouble(), scene.hitAxis.x.toDouble())).toFloat()
+    withTransform({
+        translate(scene.hitPoint.x, scene.hitPoint.y)
+        rotate(axisDegrees, Offset.Zero)
+        scale(1f - scene.squash, 1f + scene.squash * SceneMotion.SQUASH_BULGE, Offset.Zero)
+        rotate(-axisDegrees, Offset.Zero)
+        translate(-scene.hitPoint.x, -scene.hitPoint.y)
+        translate(scene.topX, scene.topY)
+        scale(stage.topSize, stage.topSize, Offset.Zero)
+        translate(-CENTER, -CENTER)
+    }) {
+        drawPath(scene.path(ScenePlan.topShape), color.copy(alpha = SceneMotion.TOP_ALPHA * blend.intensity), style = outline(strokeWidth / stage.topSize))
+    }
+}
+
+private fun outline(width: Float) = Stroke(width = width, cap = StrokeCap.Round, join = StrokeJoin.Round)
+
+private const val CENTER = 0.5f

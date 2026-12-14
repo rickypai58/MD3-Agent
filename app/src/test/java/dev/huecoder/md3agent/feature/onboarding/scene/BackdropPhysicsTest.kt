@@ -1,1 +1,133 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nLnNjZW5lCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5nZW9tZXRyeS5PZmZzZXQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkFnZW50U2hhcGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5hdmF0YXIucG9seWdvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLnBoeXNpY3MuU2hhcGVQYXJ0cwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLnBoeXNpY3MuZGlzdGFuY2VUb091dGxpbmUKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBrb3RsaW4ubWF0aC5jb3MKaW1wb3J0IGtvdGxpbi5tYXRoLnNpbgoKY2xhc3MgQmFja2Ryb3BQaHlzaWNzVGVzdCB7CiAgICBwcml2YXRlIHZhbCBzdGFnZSA9IFNjZW5lU3RhZ2UoMTA4MGYsIDI0MDBmKQogICAgcHJpdmF0ZSB2YWwgZmFsbCA9IChzdGFnZS5ib3R0b21DZW50ZXIgLSBzdGFnZS5ob21lKS5sZXQgeyBpdCAvIGl0LmdldERpc3RhbmNlKCkgfQoKICAgIHByaXZhdGUgY2xhc3MgSnVtcCh2YWwgdGltZTogRmxvYXQsIHZhbCBoaXQ6IEJhY2tkcm9wUGh5c2ljcy5IaXQpCgogICAgcHJpdmF0ZSBmdW4gcGh5c2ljcygpID0gQmFja2Ryb3BQaHlzaWNzKHN0YWdlLCBTY2VuZVBsYW4udG9wU2hhcGUsIFNjZW5lUGxhbi5ib3R0b21TaGFwZXMuZmlyc3QoKSkKCiAgICBwcml2YXRlIGZ1biBzaW11bGF0ZShzZWNvbmRzOiBGbG9hdCwgZW5naW5lOiBCYWNrZHJvcFBoeXNpY3MgPSBwaHlzaWNzKCksIG9uRnJhbWU6IChCYWNrZHJvcFBoeXNpY3MsIEZsb2F0KSAtPiBVbml0ID0geyBfLCBfIC0+IH0pOiBMaXN0PEp1bXA+IHsKICAgICAgICB2YWwganVtcHMgPSBBcnJheUxpc3Q8SnVtcD4oKQogICAgICAgIHZhciB0aW1lID0gMGYKICAgICAgICB3aGlsZSAodGltZSA8IHNlY29uZHMpIHsKICAgICAgICAgICAgZW5naW5lLnN0ZXAoRlJBTUUpIHsganVtcHMgKz0gSnVtcCh0aW1lLCBpdCkgfQogICAgICAgICAgICBvbkZyYW1lKGVuZ2luZSwgdGltZSkKICAgICAgICAgICAgdGltZSArPSBGUkFNRQogICAgICAgIH0KICAgICAgICByZXR1cm4ganVtcHMKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjb250b3VyKHNoYXBlOiBBZ2VudFNoYXBlLCBzaXplOiBGbG9hdCwgY2VudGVyOiBPZmZzZXQsIHR1cm46IEZsb2F0KTogTGlzdDxPZmZzZXQ+ID0KICAgICAgICBTaGFwZVBhcnRzLm91dGxpbmUoc2hhcGUucG9seWdvbikubWFwIHsgY29ybmVyIC0+CiAgICAgICAgICAgIHZhbCB4ID0gY29ybmVyLnggKiBzaXplCiAgICAgICAgICAgIHZhbCB5ID0gY29ybmVyLnkgKiBzaXplCiAgICAgICAgICAgIE9mZnNldCh4ICogY29zKHR1cm4pIC0geSAqIHNpbih0dXJuKSwgeCAqIHNpbih0dXJuKSArIHkgKiBjb3ModHVybikpICsgY2VudGVyCiAgICAgICAgfQoKICAgIHByaXZhdGUgZnVuIGFzc2VydFRvdWNoZXMoc2hhcGU6IEFnZW50U2hhcGUsIGp1bXA6IEp1bXApIHsKICAgICAgICB2YWwgYm90dG9tID0gY29udG91cihzaGFwZSwgc3RhZ2UuYm90dG9tU2l6ZSwgc3RhZ2UuYm90dG9tQ2VudGVyLCBqdW1wLmhpdC5ib3R0b21BbmdsZSkKICAgICAgICB2YWwgdG9wID0gY29udG91cihTY2VuZVBsYW4udG9wU2hhcGUsIHN0YWdlLnRvcFNpemUsIGp1bXAuaGl0LnRvcENlbnRlciwgMGYpCiAgICAgICAgYXNzZXJ0VHJ1ZSgiJHtkaXN0YW5jZVRvT3V0bGluZShqdW1wLmhpdC5wb2ludCwgYm90dG9tKX1weCBmcm9tIHRoZSBib3R0b20iLCBkaXN0YW5jZVRvT3V0bGluZShqdW1wLmhpdC5wb2ludCwgYm90dG9tKSA8IFRPVUNIX1RPTEVSQU5DRSkKICAgICAgICBhc3NlcnRUcnVlKCIke2Rpc3RhbmNlVG9PdXRsaW5lKGp1bXAuaGl0LnBvaW50LCB0b3ApfXB4IGZyb20gdGhlIHRvcCIsIGRpc3RhbmNlVG9PdXRsaW5lKGp1bXAuaGl0LnBvaW50LCB0b3ApIDwgVE9VQ0hfVE9MRVJBTkNFKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGV2ZXJ5IGp1bXAgbG9va3MgdGhlIHNhbWUgYW5kIGlzIGEgc2luZ2xlIGhpdGAoKSB7CiAgICAgICAgdmFsIGp1bXBzID0gc2ltdWxhdGUoSEFMRl9NSU5VVEUpCiAgICAgICAgYXNzZXJ0VHJ1ZSgib25seSAke2p1bXBzLnNpemV9IGp1bXBzIiwganVtcHMuc2l6ZSA+PSBNSU5fSlVNUFMpCiAgICAgICAgdmFsIGdhcHMgPSBqdW1wcy56aXBXaXRoTmV4dCB7IGZpcnN0LCBzZWNvbmQgLT4gc2Vjb25kLnRpbWUgLSBmaXJzdC50aW1lIH0KICAgICAgICBhc3NlcnRUcnVlKCJhIHNlY29uZCBoaXQgY2FtZSAke2dhcHMubWluKCl9cyBhZnRlciB0aGUgZmlyc3QiLCBnYXBzLm1pbigpID4gTUlOX0dBUCkKICAgICAgICBhc3NlcnRUcnVlKCJqdW1wcyBhcmUgJHtnYXBzLm1heCgpIC0gZ2Fwcy5taW4oKX1zIG91dCBvZiBzdGVwIiwgZ2Fwcy5tYXgoKSAtIGdhcHMubWluKCkgPCBNQVhfR0FQX1NQUkVBRCkKICAgICAgICB2YWwgc3BlZWRzID0ganVtcHMubWFwIHsgaXQuaGl0Lm1ldGVyc1BlclNlY29uZCB9CiAgICAgICAgYXNzZXJ0VHJ1ZSgiaGl0IHNwZWVkcyBkaWZmZXIgJHtzcGVlZHMubWF4KCkgLyBzcGVlZHMubWluKCl9IHRpbWVzIiwgc3BlZWRzLm1heCgpIC8gc3BlZWRzLm1pbigpIDwgTUFYX1NQRUVEX1JBVElPKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRoZSB0b3Agc2hhcGUgaXMgYmFjayBob21lIGFuZCBzdGlsbCBiZWZvcmUgZXZlcnkgbmV4dCBqdW1wYCgpIHsKICAgICAgICB2YWwgZnJhbWVzID0gQXJyYXlMaXN0PFBhaXI8RmxvYXQsIE9mZnNldD4+KCkKICAgICAgICB2YWwganVtcHMgPSBzaW11bGF0ZShIQUxGX01JTlVURSkgeyBlbmdpbmUsIHRpbWUgLT4gZnJhbWVzICs9IHRpbWUgdG8gZW5naW5lLnRvcENlbnRlciB9CiAgICAgICAgdmFsIHJlc3RpbmcgPSBmcmFtZXMuZmlsdGVyIHsgKHRpbWUsIF8pIC0+CiAgICAgICAgICAgIGp1bXBzLmFueSB7IHRpbWUgPiBpdC50aW1lICsgU2NlbmVNb3Rpb24uUkVUVVJOX1NFQ09ORFMgKyBTRVRUTEVfTUFSR0lOICYmIHRpbWUgPCBpdC50aW1lICsgU2NlbmVNb3Rpb24uUkVUVVJOX1NFQ09ORFMgKyBTRVRUTEVfTUFSR0lOICsgU0VUVExFX1dJTkRPVyB9CiAgICAgICAgfQogICAgICAgIGFzc2VydFRydWUocmVzdGluZy5pc05vdEVtcHR5KCkpCiAgICAgICAgcmVzdGluZy5mb3JFYWNoIHsgKHRpbWUsIGNlbnRlcikgLT4gYXNzZXJ0RXF1YWxzKCJhdCAke3RpbWV9cyIsIDBmLCAoY2VudGVyIC0gc3RhZ2UuaG9tZSkuZ2V0RGlzdGFuY2UoKSwgSE9NRV9UT0xFUkFOQ0UpIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB0aGUgdG9wIHNoYXBlIHN0YXlzIG9uIGl0cyBsaW5lYCgpIHsKICAgICAgICBzaW11bGF0ZShIQUxGX01JTlVURSkgeyBlbmdpbmUsIF8gLT4KICAgICAgICAgICAgdmFsIG9mZnNldCA9IGVuZ2luZS50b3BDZW50ZXIgLSBzdGFnZS5ob21lCiAgICAgICAgICAgIHZhbCBhbG9uZyA9IG9mZnNldC54ICogZmFsbC54ICsgb2Zmc2V0LnkgKiBmYWxsLnkKICAgICAgICAgICAgdmFsIGxhdGVyYWwgPSAob2Zmc2V0IC0gZmFsbCAqIGFsb25nKS5nZXREaXN0YW5jZSgpCiAgICAgICAgICAgIGFzc2VydFRydWUoImRyaWZ0ZWQgJHtsYXRlcmFsfXB4IG9mZiB0aGUgbGluZSIsIGxhdGVyYWwgPCBMSU5FX1RPTEVSQU5DRSkKICAgICAgICAgICAgYXNzZXJ0VHJ1ZSgid2VudCAke2Fsb25nfXB4IGFsb25nIHRoZSBsaW5lIiwgYWxvbmcgPiAtTElORV9UT0xFUkFOQ0UgJiYgYWxvbmcgPCBzdGFnZS5iYXNlICogUkVBQ0gpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGV2ZXJ5IGhpdCBsaWVzIG9uIHRoZSBjb250b3VycyBvZiBib3RoIHNoYXBlcyBob3dldmVyIHRoZSBib3R0b20gb25lIGlzIHR1cm5lZGAoKSB7CiAgICAgICAgdmFsIGp1bXBzID0gc2ltdWxhdGUoSEFMRl9NSU5VVEUpCiAgICAgICAgYXNzZXJ0VHJ1ZShqdW1wcy5tYXAgeyBpdC5oaXQuYm90dG9tQW5nbGUgfS5kaXN0aW5jdCgpLnNpemUgPiAxKQogICAgICAgIGp1bXBzLmZvckVhY2ggeyBhc3NlcnRUb3VjaGVzKFNjZW5lUGxhbi5ib3R0b21TaGFwZXMuZmlyc3QoKSwgaXQpIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB0aGUgYm90dG9tIHNoYXBlIHR1cm5zIHNsb3dseSBhbmQgbmV2ZXIgc3RvcHMgb3IgcmV2ZXJzZXNgKCkgewogICAgICAgIHZhciBwcmV2aW91cyA9IDBmCiAgICAgICAgdmFsIGVuZ2luZSA9IHBoeXNpY3MoKQogICAgICAgIHNpbXVsYXRlKFRVUk5fU0VDT05EUywgZW5naW5lKSB7IHR1cm5lZCwgXyAtPgogICAgICAgICAgICBhc3NlcnRUcnVlKHR1cm5lZC5ib3R0b21BbmdsZSA+PSBwcmV2aW91cykKICAgICAgICAgICAgcHJldmlvdXMgPSB0dXJuZWQuYm90dG9tQW5nbGUKICAgICAgICB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKFNjZW5lTW90aW9uLkJPVFRPTV9UVVJOX1JBRElBTlNfUEVSX1NFQ09ORCAqIFRVUk5fU0VDT05EUywgZW5naW5lLmJvdHRvbUFuZ2xlLCBUVVJOX1RPTEVSQU5DRSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhZnRlciB0aGUgYm90dG9tIHNoYXBlIGlzIHN3YXBwZWQgdGhlIG5leHQgaGl0IGxhbmRzIG9uIHRoZSBuZXcgY29udG91cmAoKSB7CiAgICAgICAgdmFsIGVuZ2luZSA9IHBoeXNpY3MoKQogICAgICAgIGFzc2VydFRvdWNoZXMoU2NlbmVQbGFuLmJvdHRvbVNoYXBlcy5maXJzdCgpLCBuZXh0SGl0KGVuZ2luZSkpCiAgICAgICAgdmFsIG5leHQgPSBTY2VuZVBsYW4uYm90dG9tU2hhcGVzWzFdCiAgICAgICAgZW5naW5lLnJlc2hhcGVCb3R0b20obmV4dCkKICAgICAgICBhc3NlcnRUb3VjaGVzKG5leHQsIG5leHRIaXQoZW5naW5lKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBuZXh0SGl0KGVuZ2luZTogQmFja2Ryb3BQaHlzaWNzKTogSnVtcCB7CiAgICAgICAgdmFyIGhpdDogQmFja2Ryb3BQaHlzaWNzLkhpdD8gPSBudWxsCiAgICAgICAgdmFyIHRpbWUgPSAwZgogICAgICAgIHdoaWxlIChoaXQgPT0gbnVsbCAmJiB0aW1lIDwgSEFMRl9NSU5VVEUpIHsKICAgICAgICAgICAgZW5naW5lLnN0ZXAoRlJBTUUpIHsgaGl0ID0gaXQgfQogICAgICAgICAgICB0aW1lICs9IEZSQU1FCiAgICAgICAgfQogICAgICAgIHJldHVybiBKdW1wKHRpbWUsIGNoZWNrTm90TnVsbChoaXQpIHsgIm5vIGhpdCB3aXRoaW4gJHtIQUxGX01JTlVURX1zIiB9KQogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIEZSQU1FID0gMWYgLyA2MGYKICAgICAgICBjb25zdCB2YWwgSEFMRl9NSU5VVEUgPSAzMGYKICAgICAgICBjb25zdCB2YWwgVFVSTl9TRUNPTkRTID0gMjBmCiAgICAgICAgY29uc3QgdmFsIFRVUk5fVE9MRVJBTkNFID0gMC4wMWYKICAgICAgICBjb25zdCB2YWwgTUlOX0pVTVBTID0gOAogICAgICAgIGNvbnN0IHZhbCBNSU5fR0FQID0gMi41ZgogICAgICAgIGNvbnN0IHZhbCBNQVhfR0FQX1NQUkVBRCA9IDAuMTVmCiAgICAgICAgY29uc3QgdmFsIE1BWF9TUEVFRF9SQVRJTyA9IDEuMWYKICAgICAgICBjb25zdCB2YWwgU0VUVExFX01BUkdJTiA9IDAuMWYKICAgICAgICBjb25zdCB2YWwgU0VUVExFX1dJTkRPVyA9IDAuNWYKICAgICAgICBjb25zdCB2YWwgSE9NRV9UT0xFUkFOQ0UgPSAwLjVmCiAgICAgICAgY29uc3QgdmFsIExJTkVfVE9MRVJBTkNFID0gMmYKICAgICAgICBjb25zdCB2YWwgUkVBQ0ggPSAxLjJmCiAgICAgICAgY29uc3QgdmFsIFRPVUNIX1RPTEVSQU5DRSA9IDVmCiAgICB9Cn0K
+package dev.huecoder.md3agent.feature.onboarding.scene
+
+import androidx.compose.ui.geometry.Offset
+import dev.huecoder.md3agent.data.settings.AgentShape
+import dev.huecoder.md3agent.ui.avatar.polygon
+import dev.huecoder.md3agent.ui.physics.ShapeParts
+import dev.huecoder.md3agent.ui.physics.distanceToOutline
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import kotlin.math.cos
+import kotlin.math.sin
+
+class BackdropPhysicsTest {
+    private val stage = SceneStage(1080f, 2400f)
+    private val fall = (stage.bottomCenter - stage.home).let { it / it.getDistance() }
+
+    private class Jump(val time: Float, val hit: BackdropPhysics.Hit)
+
+    private fun physics() = BackdropPhysics(stage, ScenePlan.topShape, ScenePlan.bottomShapes.first())
+
+    private fun simulate(seconds: Float, engine: BackdropPhysics = physics(), onFrame: (BackdropPhysics, Float) -> Unit = { _, _ -> }): List<Jump> {
+        val jumps = ArrayList<Jump>()
+        var time = 0f
+        while (time < seconds) {
+            engine.step(FRAME) { jumps += Jump(time, it) }
+            onFrame(engine, time)
+            time += FRAME
+        }
+        return jumps
+    }
+
+    private fun contour(shape: AgentShape, size: Float, center: Offset, turn: Float): List<Offset> =
+        ShapeParts.outline(shape.polygon).map { corner ->
+            val x = corner.x * size
+            val y = corner.y * size
+            Offset(x * cos(turn) - y * sin(turn), x * sin(turn) + y * cos(turn)) + center
+        }
+
+    private fun assertTouches(shape: AgentShape, jump: Jump) {
+        val bottom = contour(shape, stage.bottomSize, stage.bottomCenter, jump.hit.bottomAngle)
+        val top = contour(ScenePlan.topShape, stage.topSize, jump.hit.topCenter, 0f)
+        assertTrue("${distanceToOutline(jump.hit.point, bottom)}px from the bottom", distanceToOutline(jump.hit.point, bottom) < TOUCH_TOLERANCE)
+        assertTrue("${distanceToOutline(jump.hit.point, top)}px from the top", distanceToOutline(jump.hit.point, top) < TOUCH_TOLERANCE)
+    }
+
+    @Test
+    fun `every jump looks the same and is a single hit`() {
+        val jumps = simulate(HALF_MINUTE)
+        assertTrue("only ${jumps.size} jumps", jumps.size >= MIN_JUMPS)
+        val gaps = jumps.zipWithNext { first, second -> second.time - first.time }
+        assertTrue("a second hit came ${gaps.min()}s after the first", gaps.min() > MIN_GAP)
+        assertTrue("jumps are ${gaps.max() - gaps.min()}s out of step", gaps.max() - gaps.min() < MAX_GAP_SPREAD)
+        val speeds = jumps.map { it.hit.metersPerSecond }
+        assertTrue("hit speeds differ ${speeds.max() / speeds.min()} times", speeds.max() / speeds.min() < MAX_SPEED_RATIO)
+    }
+
+    @Test
+    fun `the top shape is back home and still before every next jump`() {
+        val frames = ArrayList<Pair<Float, Offset>>()
+        val jumps = simulate(HALF_MINUTE) { engine, time -> frames += time to engine.topCenter }
+        val resting = frames.filter { (time, _) ->
+            jumps.any { time > it.time + SceneMotion.RETURN_SECONDS + SETTLE_MARGIN && time < it.time + SceneMotion.RETURN_SECONDS + SETTLE_MARGIN + SETTLE_WINDOW }
+        }
+        assertTrue(resting.isNotEmpty())
+        resting.forEach { (time, center) -> assertEquals("at ${time}s", 0f, (center - stage.home).getDistance(), HOME_TOLERANCE) }
+    }
+
+    @Test
+    fun `the top shape stays on its line`() {
+        simulate(HALF_MINUTE) { engine, _ ->
+            val offset = engine.topCenter - stage.home
+            val along = offset.x * fall.x + offset.y * fall.y
+            val lateral = (offset - fall * along).getDistance()
+            assertTrue("drifted ${lateral}px off the line", lateral < LINE_TOLERANCE)
+            assertTrue("went ${along}px along the line", along > -LINE_TOLERANCE && along < stage.base * REACH)
+        }
+    }
+
+    @Test
+    fun `every hit lies on the contours of both shapes however the bottom one is turned`() {
+        val jumps = simulate(HALF_MINUTE)
+        assertTrue(jumps.map { it.hit.bottomAngle }.distinct().size > 1)
+        jumps.forEach { assertTouches(ScenePlan.bottomShapes.first(), it) }
+    }
+
+    @Test
+    fun `the bottom shape turns slowly and never stops or reverses`() {
+        var previous = 0f
+        val engine = physics()
+        simulate(TURN_SECONDS, engine) { turned, _ ->
+            assertTrue(turned.bottomAngle >= previous)
+            previous = turned.bottomAngle
+        }
+        assertEquals(SceneMotion.BOTTOM_TURN_RADIANS_PER_SECOND * TURN_SECONDS, engine.bottomAngle, TURN_TOLERANCE)
+    }
+
+    @Test
+    fun `after the bottom shape is swapped the next hit lands on the new contour`() {
+        val engine = physics()
+        assertTouches(ScenePlan.bottomShapes.first(), nextHit(engine))
+        val next = ScenePlan.bottomShapes[1]
+        engine.reshapeBottom(next)
+        assertTouches(next, nextHit(engine))
+    }
+
+    private fun nextHit(engine: BackdropPhysics): Jump {
+        var hit: BackdropPhysics.Hit? = null
+        var time = 0f
+        while (hit == null && time < HALF_MINUTE) {
+            engine.step(FRAME) { hit = it }
+            time += FRAME
+        }
+        return Jump(time, checkNotNull(hit) { "no hit within ${HALF_MINUTE}s" })
+    }
+
+    private companion object {
+        const val FRAME = 1f / 60f
+        const val HALF_MINUTE = 30f
+        const val TURN_SECONDS = 20f
+        const val TURN_TOLERANCE = 0.01f
+        const val MIN_JUMPS = 8
+        const val MIN_GAP = 2.5f
+        const val MAX_GAP_SPREAD = 0.15f
+        const val MAX_SPEED_RATIO = 1.1f
+        const val SETTLE_MARGIN = 0.1f
+        const val SETTLE_WINDOW = 0.5f
+        const val HOME_TOLERANCE = 0.5f
+        const val LINE_TOLERANCE = 2f
+        const val REACH = 1.2f
+        const val TOUCH_TOLERANCE = 5f
+    }
+}

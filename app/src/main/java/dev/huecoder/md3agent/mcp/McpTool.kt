@@ -1,1 +1,81 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubWNwCgppbXBvcnQgYW5kcm9pZC51dGlsLkJhc2U2NAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuYXR0YWNobWVudHMuQXR0YWNobWVudAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuYXR0YWNobWVudHMuQXR0YWNobWVudFN0b3JlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Ub29sUGVybWlzc2lvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuVG9vbFNldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlRvb2xTcGVjCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uLlVzZXJQcm9tcHRzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuQ29udGV4dHVhbFRvb2wKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5Ub29sQ29udGV4dAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2xPdXRjb21lCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uT2JqZWN0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uUHJpbWl0aXZlCgpjbGFzcyBNY3BUb29sKAogICAgdmFsIHNlcnZlck5hbWU6IFN0cmluZywKICAgIHZhbCByZW1vdGU6IE1jcFJlbW90ZVRvb2wsCiAgICBwcml2YXRlIHZhbCBjbGllbnQ6IE1jcENsaWVudCwKICAgIHByaXZhdGUgdmFsIGF0dGFjaG1lbnRzOiBBdHRhY2htZW50U3RvcmUsCiAgICBwcml2YXRlIHZhbCBwcm9tcHRzOiBVc2VyUHJvbXB0cywKKSA6IENvbnRleHR1YWxUb29sIHsKICAgIG92ZXJyaWRlIHZhbCBzcGVjID0gVG9vbFNwZWMoCiAgICAgICAgbmFtZSA9IHRvb2xOYW1lKHNlcnZlck5hbWUsIHJlbW90ZS5uYW1lKSwKICAgICAgICBkZXNjcmlwdGlvbiA9IHJlbW90ZS5kZXNjcmlwdGlvbi5pZkJsYW5rIHsgcmVtb3RlLnRpdGxlID86IHJlbW90ZS5uYW1lIH0gKyAiIChNQ1Agc2VydmVyICRzZXJ2ZXJOYW1lKSIsCiAgICAgICAgcGFyYW1ldGVycyA9IG9iamVjdFNjaGVtYShyZW1vdGUuaW5wdXRTY2hlbWEpLAogICAgKQoKICAgIG92ZXJyaWRlIHZhbCBkZWZhdWx0UGVybWlzc2lvbiA9IFRvb2xQZXJtaXNzaW9uLkFTSwoKICAgIG92ZXJyaWRlIHZhbCB0aW1lb3V0TXMgPSBUSU1FT1VUX01TCgogICAgdmFsIGRpc3BsYXlOYW1lOiBTdHJpbmcgZ2V0KCkgPSByZW1vdGUudGl0bGUgPzogcmVhZGFibGUocmVtb3RlLm5hbWUpCgogICAgb3ZlcnJpZGUgZnVuIHByb21wdE5vdGUoc2V0dGluZ3M6IFRvb2xTZXR0aW5ncyk6IFN0cmluZz8gPQogICAgICAgIGNsaWVudC5pbnN0cnVjdGlvbnM/LmxldCB7ICJOb3RlcyBmcm9tIHRoZSBNQ1Agc2VydmVyICRzZXJ2ZXJOYW1lOiAke2l0LnRha2UoTUFYX0lOU1RSVUNUSU9OX0NIQVJTKX0iIH0KCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biBleGVjdXRlKGFyZ3VtZW50czogSnNvbk9iamVjdCwgc2V0dGluZ3M6IFRvb2xTZXR0aW5ncywgY29udGV4dDogVG9vbENvbnRleHQpOiBUb29sT3V0Y29tZSB7CiAgICAgICAgdmFsIHJlc3VsdCA9IGNsaWVudC5jYWxsVG9vbChyZW1vdGUubmFtZSwgYXJndW1lbnRzKSB7IG1ldGhvZCwgcGFyYW1zIC0+CiAgICAgICAgICAgIGlmIChtZXRob2QgIT0gTWNwRWxpY2l0YXRpb24uTUVUSE9EKSByZXR1cm5AY2FsbFRvb2wgbnVsbAogICAgICAgICAgICB2YWwgZm9ybSA9IE1jcEVsaWNpdGF0aW9uLmZvcm0oc2VydmVyTmFtZSwgcGFyYW1zKQogICAgICAgICAgICBNY3BFbGljaXRhdGlvbi5yZXN1bHQoZm9ybSwgcHJvbXB0cy5hc2soY29udGV4dC5jaGF0SWQsIGZvcm0pKQogICAgICAgIH0KICAgICAgICB2YWwgdGV4dHMgPSByZXN1bHQuY29udGVudC5maWx0ZXJJc0luc3RhbmNlPE1jcENvbnRlbnQuVGV4dD4oKS5tYXAgeyBpdC50ZXh0IH0KICAgICAgICB2YWwgaW1hZ2VzID0gcmVzdWx0LmNvbnRlbnQuZmlsdGVySXNJbnN0YW5jZTxNY3BDb250ZW50LkltYWdlPigpLm1hcEluZGV4ZWROb3ROdWxsIHsgaW5kZXgsIGltYWdlIC0+IHN0b3JlSW1hZ2UoaW5kZXgsIGltYWdlKSB9CiAgICAgICAgdmFsIHRleHQgPSB0ZXh0cy5qb2luVG9TdHJpbmcoIlxuXG4iKS5pZkJsYW5rIHsgaWYgKGltYWdlcy5pc0VtcHR5KCkpICJUaGUgdG9vbCByZXR1cm5lZCBub3RoaW5nIiBlbHNlICJUaGUgdG9vbCByZXR1cm5lZCAke2ltYWdlcy5zaXplfSBpbWFnZShzKSwgYXR0YWNoZWQgYmVsb3ciIH0KICAgICAgICByZXR1cm4gVG9vbE91dGNvbWUodGV4dC50YWtlKE1BWF9SRVNVTFRfQ0hBUlMpLCBpc0Vycm9yID0gcmVzdWx0LmlzRXJyb3IsIGF0dGFjaG1lbnRzID0gaW1hZ2VzKQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gc3RvcmVJbWFnZShpbmRleDogSW50LCBpbWFnZTogTWNwQ29udGVudC5JbWFnZSk6IEF0dGFjaG1lbnQ/IHsKICAgICAgICB2YWwgYnl0ZXMgPSBydW5DYXRjaGluZyB7IEJhc2U2NC5kZWNvZGUoaW1hZ2UuYmFzZTY0LCBCYXNlNjQuREVGQVVMVCkgfS5nZXRPck51bGwoKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBleHRlbnNpb24gPSBpbWFnZS5taW1lVHlwZS5zdWJzdHJpbmdBZnRlcignLycsIERFRkFVTFRfRVhURU5TSU9OKS5zdWJzdHJpbmdCZWZvcmUoJysnKQogICAgICAgIHJldHVybiBhdHRhY2htZW50cy5pbXBvcnRCeXRlcygiJHtyZW1vdGUubmFtZX0tJHtpbmRleCArIDF9LiRleHRlbnNpb24iLCBieXRlcywgZm9yTW9kZWwgPSB0cnVlKQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFBSRUZJWCA9ICJtY3AiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX05BTUVfTEVOR1RIID0gNjQKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBUSU1FT1VUX01TID0gMTIwXzAwMEwKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfUkVTVUxUX0NIQVJTID0gNjBfMDAwCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0lOU1RSVUNUSU9OX0NIQVJTID0gMl8wMDAKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBERUZBVUxUX0VYVEVOU0lPTiA9ICJwbmciCiAgICAgICAgcHJpdmF0ZSB2YWwgVU5TQUZFX0NIQVJTID0gUmVnZXgoIlteYS16QS1aMC05Xy1dKyIpCiAgICAgICAgcHJpdmF0ZSB2YWwgV09SRF9TRVBBUkFUT1JTID0gUmVnZXgoIltfLV0rIikKCiAgICAgICAgZnVuIHRvb2xOYW1lKHNlcnZlck5hbWU6IFN0cmluZywgcmVtb3RlTmFtZTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICAgICAgdmFsIHNlcnZlciA9IHNlcnZlck5hbWUucmVwbGFjZShVTlNBRkVfQ0hBUlMsICJfIikudHJpbSgnXycpLmxvd2VyY2FzZSgpLmlmRW1wdHkgeyAic2VydmVyIiB9CiAgICAgICAgICAgIHZhbCB0b29sID0gcmVtb3RlTmFtZS5yZXBsYWNlKFVOU0FGRV9DSEFSUywgIl8iKQogICAgICAgICAgICByZXR1cm4gIiR7UFJFRklYfV8ke3NlcnZlcn1fJHRvb2wiLnRha2UoTUFYX05BTUVfTEVOR1RIKQogICAgICAgIH0KCiAgICAgICAgZnVuIGlzTWNwTmFtZShuYW1lOiBTdHJpbmcpID0gbmFtZS5zdGFydHNXaXRoKCIke1BSRUZJWH1fIikKCiAgICAgICAgZnVuIHJlYWRhYmxlKG5hbWU6IFN0cmluZyk6IFN0cmluZyA9IG5hbWUucmVwbGFjZShXT1JEX1NFUEFSQVRPUlMsICIgIikudHJpbSgpLnJlcGxhY2VGaXJzdENoYXIgeyBpdC51cHBlcmNhc2UoKSB9CgogICAgICAgIGZ1biBzaG9ydE5hbWUobmFtZTogU3RyaW5nKSA9IG5hbWUucmVtb3ZlUHJlZml4KCIke1BSRUZJWH1fIikKCiAgICAgICAgcHJpdmF0ZSBmdW4gb2JqZWN0U2NoZW1hKHNjaGVtYTogSnNvbk9iamVjdCk6IEpzb25PYmplY3QgPQogICAgICAgICAgICBpZiAoc2NoZW1hWyJ0eXBlIl0gPT0gbnVsbCkgSnNvbk9iamVjdChzY2hlbWEgKyAoInR5cGUiIHRvIEpzb25QcmltaXRpdmUoIm9iamVjdCIpKSkgZWxzZSBzY2hlbWEKICAgIH0KfQo=
+package dev.huecoder.md3agent.mcp
+
+import android.util.Base64
+import dev.huecoder.md3agent.data.attachments.Attachment
+import dev.huecoder.md3agent.data.attachments.AttachmentStore
+import dev.huecoder.md3agent.data.settings.ToolPermission
+import dev.huecoder.md3agent.data.settings.ToolSettings
+import dev.huecoder.md3agent.llm.ToolSpec
+import dev.huecoder.md3agent.conversation.UserPrompts
+import dev.huecoder.md3agent.tools.ContextualTool
+import dev.huecoder.md3agent.tools.ToolContext
+import dev.huecoder.md3agent.tools.ToolOutcome
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+
+class McpTool(
+    val serverName: String,
+    val remote: McpRemoteTool,
+    private val client: McpClient,
+    private val attachments: AttachmentStore,
+    private val prompts: UserPrompts,
+) : ContextualTool {
+    override val spec = ToolSpec(
+        name = toolName(serverName, remote.name),
+        description = remote.description.ifBlank { remote.title ?: remote.name } + " (MCP server $serverName)",
+        parameters = objectSchema(remote.inputSchema),
+    )
+
+    override val defaultPermission = ToolPermission.ASK
+
+    override val timeoutMs = TIMEOUT_MS
+
+    val displayName: String get() = remote.title ?: readable(remote.name)
+
+    override fun promptNote(settings: ToolSettings): String? =
+        client.instructions?.let { "Notes from the MCP server $serverName: ${it.take(MAX_INSTRUCTION_CHARS)}" }
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings, context: ToolContext): ToolOutcome {
+        val result = client.callTool(remote.name, arguments) { method, params ->
+            if (method != McpElicitation.METHOD) return@callTool null
+            val form = McpElicitation.form(serverName, params)
+            McpElicitation.result(form, prompts.ask(context.chatId, form))
+        }
+        val texts = result.content.filterIsInstance<McpContent.Text>().map { it.text }
+        val images = result.content.filterIsInstance<McpContent.Image>().mapIndexedNotNull { index, image -> storeImage(index, image) }
+        val text = texts.joinToString("\n\n").ifBlank { if (images.isEmpty()) "The tool returned nothing" else "The tool returned ${images.size} image(s), attached below" }
+        return ToolOutcome(text.take(MAX_RESULT_CHARS), isError = result.isError, attachments = images)
+    }
+
+    private suspend fun storeImage(index: Int, image: McpContent.Image): Attachment? {
+        val bytes = runCatching { Base64.decode(image.base64, Base64.DEFAULT) }.getOrNull() ?: return null
+        val extension = image.mimeType.substringAfter('/', DEFAULT_EXTENSION).substringBefore('+')
+        return attachments.importBytes("${remote.name}-${index + 1}.$extension", bytes, forModel = true)
+    }
+
+    companion object {
+        private const val PREFIX = "mcp"
+        private const val MAX_NAME_LENGTH = 64
+        private const val TIMEOUT_MS = 120_000L
+        private const val MAX_RESULT_CHARS = 60_000
+        private const val MAX_INSTRUCTION_CHARS = 2_000
+        private const val DEFAULT_EXTENSION = "png"
+        private val UNSAFE_CHARS = Regex("[^a-zA-Z0-9_-]+")
+        private val WORD_SEPARATORS = Regex("[_-]+")
+
+        fun toolName(serverName: String, remoteName: String): String {
+            val server = serverName.replace(UNSAFE_CHARS, "_").trim('_').lowercase().ifEmpty { "server" }
+            val tool = remoteName.replace(UNSAFE_CHARS, "_")
+            return "${PREFIX}_${server}_$tool".take(MAX_NAME_LENGTH)
+        }
+
+        fun isMcpName(name: String) = name.startsWith("${PREFIX}_")
+
+        fun readable(name: String): String = name.replace(WORD_SEPARATORS, " ").trim().replaceFirstChar { it.uppercase() }
+
+        fun shortName(name: String) = name.removePrefix("${PREFIX}_")
+
+        private fun objectSchema(schema: JsonObject): JsonObject =
+            if (schema["type"] == null) JsonObject(schema + ("type" to JsonPrimitive("object"))) else schema
+    }
+}

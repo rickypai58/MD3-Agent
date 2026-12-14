@@ -1,1 +1,63 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDxzdHJpbmctYXJyYXkgbmFtZT0iZ3JlZXRpbmdzX2FueSI+CiAgICAgICAgPGl0ZW0+SG93IGNhbiBJIGhlbHA/PC9pdGVtPgogICAgICAgIDxpdGVtPldoYXRcJ3Mgb24geW91ciBtaW5kPzwvaXRlbT4KICAgICAgICA8aXRlbT5XaGF0IHNoYWxsIHdlIHdvcmsgb24/PC9pdGVtPgogICAgICAgIDxpdGVtPkFzayBtZSBhbnl0aGluZzwvaXRlbT4KICAgICAgICA8aXRlbT5XaGVyZSBkbyB3ZSBzdGFydD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+V2hhdCBkbyB5b3UgbmVlZD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+UmVhZHkgd2hlbiB5b3UgYXJlPC9pdGVtPgogICAgICAgIDxpdGVtPldoYXQgYXJlIHdlIHVwIHRvPzwvaXRlbT4KICAgICAgICA8aXRlbT5Hb3QgYSBxdWVzdGlvbj88L2l0ZW0+CiAgICAgICAgPGl0ZW0+TGV0XCdzIGdldCBzb21ldGhpbmcgZG9uZTwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJncmVldGluZ3NfbW9ybmluZyI+CiAgICAgICAgPGl0ZW0+R29vZCBtb3JuaW5nISBIb3cgY2FuIEkgaGVscD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+TW9ybmluZyEgV2hhdFwncyB0aGUgcGxhbiB0b2RheT88L2l0ZW0+CiAgICAgICAgPGl0ZW0+RnJlc2ggZGF5LCBmcmVzaCBpZGVhcz88L2l0ZW0+CiAgICAgICAgPGl0ZW0+Q29mZmVlIGZpcnN0LCB0aGVuIHF1ZXN0aW9ucz88L2l0ZW0+CiAgICAgICAgPGl0ZW0+R29vZCBtb3JuaW5nISBXaGVyZSBkbyB3ZSBzdGFydD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+UmlzZSBhbmQgc2hpbmUhIFdoYXRcJ3MgdXA/PC9pdGVtPgogICAgICAgIDxpdGVtPkEgbmV3IGRheS4gV2hhdCBzaGFsbCB3ZSBkbz88L2l0ZW0+CiAgICAgICAgPGl0ZW0+TW9ybmluZyEgUmVhZHkgd2hlbiB5b3UgYXJlPC9pdGVtPgogICAgICAgIDxpdGVtPkdvb2QgbW9ybmluZyEgQW55IHBsYW5zIHRvZGF5PzwvaXRlbT4KICAgICAgICA8aXRlbT5FYXJseSBzdGFydCEgV2hhdCBkbyB5b3UgbmVlZD88L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KICAgIDxzdHJpbmctYXJyYXkgbmFtZT0iZ3JlZXRpbmdzX2RheSI+CiAgICAgICAgPGl0ZW0+R29vZCBhZnRlcm5vb24hIEhvdyBjYW4gSSBoZWxwPzwvaXRlbT4KICAgICAgICA8aXRlbT5IZXkhIEhvd1wncyB0aGUgZGF5IGdvaW5nPzwvaXRlbT4KICAgICAgICA8aXRlbT5XaGF0XCdzIG9uIHRoaXMgYWZ0ZXJub29uPzwvaXRlbT4KICAgICAgICA8aXRlbT5NaWRkYXkgY2hlY2staW4uIFdoYXRcJ3MgdXA/PC9pdGVtPgogICAgICAgIDxpdGVtPkFmdGVybm9vbiEgV2hhdCBhcmUgd2UgdGFja2xpbmc/PC9pdGVtPgogICAgICAgIDxpdGVtPkJ1c3kgZGF5PyBMZXQgbWUgaGVscDwvaXRlbT4KICAgICAgICA8aXRlbT5Hb3QgYSBsdW5jaCBicmVhayBxdWVzdGlvbj88L2l0ZW0+CiAgICAgICAgPGl0ZW0+R29vZCBkYXkhIFdoYXRcJ3MgdXA/PC9pdGVtPgogICAgICAgIDxpdGVtPkxldFwncyBtYWtlIHRoZSBhZnRlcm5vb24gY291bnQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0+V2hhdCBjYW4gSSB0YWtlIG9mZiB5b3VyIHBsYXRlPzwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJncmVldGluZ3NfZXZlbmluZyI+CiAgICAgICAgPGl0ZW0+R29vZCBldmVuaW5nISBIb3cgY2FuIEkgaGVscD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+RXZlbmluZyEgV2hhdFwncyBvbiB5b3VyIG1pbmQ/PC9pdGVtPgogICAgICAgIDxpdGVtPkhvdyB3YXMgeW91ciBkYXk/PC9pdGVtPgogICAgICAgIDxpdGVtPldpbmRpbmcgZG93biBvciBzdGFydGluZyB1cD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+R29vZCBldmVuaW5nISBXaGF0IHNoYWxsIHdlIGRvPzwvaXRlbT4KICAgICAgICA8aXRlbT5FdmVuaW5nIHBsYW5zPyBMZXRcJ3MgdGFsazwvaXRlbT4KICAgICAgICA8aXRlbT5TdGlsbCBnb2luZz8gV2hhdCBkbyB5b3UgbmVlZD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+VGltZSB0byByZWxheCBvciB0aW1lIHRvIGJ1aWxkPzwvaXRlbT4KICAgICAgICA8aXRlbT5IZXksIGV2ZW5pbmchIFdoYXRcJ3MgdXA/PC9pdGVtPgogICAgICAgIDxpdGVtPldoYXQgYXJlIHdlIGZpZ3VyaW5nIG91dCB0b25pZ2h0PzwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJncmVldGluZ3NfbmlnaHQiPgogICAgICAgIDxpdGVtPlN0aWxsIHVwPyBXaGF0XCdzIG9uIHlvdXIgbWluZD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+TGF0ZSBuaWdodCB0aG91Z2h0cz88L2l0ZW0+CiAgICAgICAgPGl0ZW0+Q2FuXCd0IHNsZWVwPyBMZXRcJ3MgdGFsazwvaXRlbT4KICAgICAgICA8aXRlbT5OaWdodCBvd2wgbW9kZTogaG93IGNhbiBJIGhlbHA/PC9pdGVtPgogICAgICAgIDxpdGVtPlRoZSBuaWdodCBpcyB5b3VuZy4gV2hhdFwncyB1cD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+QnVybmluZyB0aGUgbWlkbmlnaHQgb2lsPzwvaXRlbT4KICAgICAgICA8aXRlbT5RdWlldCBob3Vycy4gV2hhdFwncyBvbiB5b3VyIG1pbmQ/PC9pdGVtPgogICAgICAgIDxpdGVtPkl0XCdzIGxhdGUuIFdoYXRcJ3MgdGhlIHBsYW4/PC9pdGVtPgogICAgICAgIDxpdGVtPk1pZG5pZ2h0IGlkZWFzIHdlbGNvbWU8L2l0ZW0+CiAgICAgICAgPGl0ZW0+V2lkZSBhd2FrZT8gV2hhdCBhcmUgd2UgZG9pbmc/PC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CjwvcmVzb3VyY2VzPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="greetings_any">
+        <item>How can I help?</item>
+        <item>What\'s on your mind?</item>
+        <item>What shall we work on?</item>
+        <item>Ask me anything</item>
+        <item>Where do we start?</item>
+        <item>What do you need?</item>
+        <item>Ready when you are</item>
+        <item>What are we up to?</item>
+        <item>Got a question?</item>
+        <item>Let\'s get something done</item>
+    </string-array>
+    <string-array name="greetings_morning">
+        <item>Good morning! How can I help?</item>
+        <item>Morning! What\'s the plan today?</item>
+        <item>Fresh day, fresh ideas?</item>
+        <item>Coffee first, then questions?</item>
+        <item>Good morning! Where do we start?</item>
+        <item>Rise and shine! What\'s up?</item>
+        <item>A new day. What shall we do?</item>
+        <item>Morning! Ready when you are</item>
+        <item>Good morning! Any plans today?</item>
+        <item>Early start! What do you need?</item>
+    </string-array>
+    <string-array name="greetings_day">
+        <item>Good afternoon! How can I help?</item>
+        <item>Hey! How\'s the day going?</item>
+        <item>What\'s on this afternoon?</item>
+        <item>Midday check-in. What\'s up?</item>
+        <item>Afternoon! What are we tackling?</item>
+        <item>Busy day? Let me help</item>
+        <item>Got a lunch break question?</item>
+        <item>Good day! What\'s up?</item>
+        <item>Let\'s make the afternoon count</item>
+        <item>What can I take off your plate?</item>
+    </string-array>
+    <string-array name="greetings_evening">
+        <item>Good evening! How can I help?</item>
+        <item>Evening! What\'s on your mind?</item>
+        <item>How was your day?</item>
+        <item>Winding down or starting up?</item>
+        <item>Good evening! What shall we do?</item>
+        <item>Evening plans? Let\'s talk</item>
+        <item>Still going? What do you need?</item>
+        <item>Time to relax or time to build?</item>
+        <item>Hey, evening! What\'s up?</item>
+        <item>What are we figuring out tonight?</item>
+    </string-array>
+    <string-array name="greetings_night">
+        <item>Still up? What\'s on your mind?</item>
+        <item>Late night thoughts?</item>
+        <item>Can\'t sleep? Let\'s talk</item>
+        <item>Night owl mode: how can I help?</item>
+        <item>The night is young. What\'s up?</item>
+        <item>Burning the midnight oil?</item>
+        <item>Quiet hours. What\'s on your mind?</item>
+        <item>It\'s late. What\'s the plan?</item>
+        <item>Midnight ideas welcome</item>
+        <item>Wide awake? What are we doing?</item>
+    </string-array>
+</resources>

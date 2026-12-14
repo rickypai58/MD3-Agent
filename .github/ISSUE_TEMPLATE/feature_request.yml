@@ -1,1 +1,29 @@
-bmFtZTogRmVhdHVyZSByZXF1ZXN0CmRlc2NyaXB0aW9uOiBBbiBpZGVhIG9yIGFuIGltcHJvdmVtZW50CmxhYmVsczogW2VuaGFuY2VtZW50XQpib2R5OgogIC0gdHlwZTogdGV4dGFyZWEKICAgIGlkOiBwcm9ibGVtCiAgICBhdHRyaWJ1dGVzOgogICAgICBsYWJlbDogUHJvYmxlbQogICAgICBkZXNjcmlwdGlvbjogV2hhdCBpcyBoYXJkIG9yIGltcG9zc2libGUgcmlnaHQgbm93LCBhbmQgd2hlbiBkb2VzIGl0IGdldCBpbiB5b3VyIHdheS4KICAgIHZhbGlkYXRpb25zOgogICAgICByZXF1aXJlZDogdHJ1ZQogIC0gdHlwZTogdGV4dGFyZWEKICAgIGlkOiBpZGVhCiAgICBhdHRyaWJ1dGVzOgogICAgICBsYWJlbDogV2hhdCB5b3Ugd2FudAogICAgICBkZXNjcmlwdGlvbjogSG93IGl0IHNob3VsZCB3b3JrIGZyb20gdGhlIHVzZXIncyBzaWRlLgogICAgdmFsaWRhdGlvbnM6CiAgICAgIHJlcXVpcmVkOiB0cnVlCiAgLSB0eXBlOiB0ZXh0YXJlYQogICAgaWQ6IG1lZGlhCiAgICBhdHRyaWJ1dGVzOgogICAgICBsYWJlbDogU2tldGNoIG9yIGV4YW1wbGUKICAgICAgZGVzY3JpcHRpb246IEEgbW9ja3VwLCBhIHNjcmVlbnNob3Qgb2YgYW5vdGhlciBhcHAsIGFueXRoaW5nIHRoYXQgc2hvd3MgdGhlIGlkZWEuIE9wdGlvbmFsLgogIC0gdHlwZTogY2hlY2tib3hlcwogICAgaWQ6IHByCiAgICBhdHRyaWJ1dGVzOgogICAgICBsYWJlbDogSGVscAogICAgICBvcHRpb25zOgogICAgICAgIC0gbGFiZWw6IEkgY2FuIHRyeSB0byBidWlsZCB0aGlzIG15c2VsZgo=
+name: Feature request
+description: An idea or an improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is hard or impossible right now, and when does it get in your way.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you want
+      description: How it should work from the user's side.
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Sketch or example
+      description: A mockup, a screenshot of another app, anything that shows the idea. Optional.
+  - type: checkboxes
+    id: pr
+    attributes:
+      label: Help
+      options:
+        - label: I can try to build this myself

@@ -1,1 +1,150 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMucGhvbmUKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LlIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5jb252ZXJzYXRpb24uUHJvbXB0QW5zd2VyCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uLlF1ZXN0aW9uT3B0aW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uLlVzZXJQcm9tcHRzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uLlVzZXJRdWVzdGlvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuVG9vbFNldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlRvb2xTcGVjCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wuUGhvbmVDb250cm9sCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wuUGhvbmVTYXkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5zeXN0ZW0uY29udHJvbC5QaG9uZVVzZVNvdW5kcwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5jb250cm9sLldhaXRDb25kaXRpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5Ub29sQXJndW1lbnRFeGNlcHRpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5Ub29sQ29udGV4dAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2xPdXRjb21lCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuYm9vbGVhblByb3BlcnR5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuaW50ZWdlclByb3BlcnR5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMub2JqZWN0U2NoZW1hCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMub3B0aW9uYWxCb29sZWFuCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMub3B0aW9uYWxJbnQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5vcHRpb25hbFN0cmluZwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLnJlcXVpcmVTdHJpbmcKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5zdHJpbmdQcm9wZXJ0eQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmFzeW5jCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuY2FuY2VsQ2hpbGRyZW4KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jb3JvdXRpbmVTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmF3YWl0Q2FuY2VsbGF0aW9uCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5zZWxlY3RzLnNlbGVjdAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhUaW1lb3V0T3JOdWxsCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uT2JqZWN0CmltcG9ydCBrb3RsaW4uY29yb3V0aW5lcy5jb3JvdXRpbmVDb250ZXh0CgpjbGFzcyBQaG9uZUhhbmRvZmZUb29sKAogICAgY29udHJvbDogUGhvbmVDb250cm9sLAogICAgcHJpdmF0ZSB2YWwgcHJvbXB0czogVXNlclByb21wdHMsCiAgICBwcml2YXRlIHZhbCBzb3VuZHM6IFBob25lVXNlU291bmRzLAogICAgcHJpdmF0ZSB2YWwgYXBwQ29udGV4dDogQ29udGV4dCwKKSA6IFBob25lVG9vbChjb250cm9sKSB7CiAgICBvdmVycmlkZSB2YWwgc3BlYyA9IFRvb2xTcGVjKAogICAgICAgIG5hbWUgPSBOQU1FLAogICAgICAgIGRlc2NyaXB0aW9uID0gIkFza3MgdGhlIHVzZXIgdG8gZG8gc29tZXRoaW5nIG9uIHRoZSBwaG9uZSB0aGF0IHlvdSBjYW5ub3QgZG8geW91cnNlbGYsIGxpa2UgYSBmaW5nZXJwcmludCBvciBmYWNlIHByb21wdCwgYSBQSU4sIHVubG9ja2luZyB0aGUgcGhvbmUsIGEgQ0FQVENIQSBvciBhIGNvZGUgZnJvbSBhIG1lc3NhZ2UsICIgKwogICAgICAgICAgICAiYW5kIHdhaXRzIHVudGlsIHRoZXkgYXJlIGRvbmUuIFRoZSBvdmVybGF5IHN0YXlzIG9uIHNjcmVlbiBhbmQgbGV0cyB0aGVpciB0b3VjaGVzIHRocm91Z2guIFlvdSBnZXQgdGhlIHNjcmVlbiBhcyBpdCBpcyBhZnRlciB0aGV5IGZpbmlzaC4gIiArCiAgICAgICAgICAgICJJZiBpdCBjb21lcyBiYWNrIHNheWluZyB0aGV5IGNvdWxkIG5vdCBoZWxwLCBzdG9wLCB0ZWxsIHRoZW0gaW4gb25lIHNob3J0IGxpbmUgd2hhdCBpcyBibG9ja2VkIGFuZCBwYXNzIHJldHVybl90b19jaGF0PXRydWUgb24geW91ciBsYXN0IHBob25lIGNhbGwuIiwKICAgICAgICBwYXJhbWV0ZXJzID0gb2JqZWN0U2NoZW1hKHJlcXVpcmVkID0gbGlzdE9mKFJFQVNPTikpIHsKICAgICAgICAgICAgc3RyaW5nUHJvcGVydHkoUkVBU09OLCAiV2hhdCB0aGUgdXNlciBoYXMgdG8gZG8sIG9uZSBzaG9ydCBzZW50ZW5jZSBpbiB0aGVpciBsYW5ndWFnZSwgc2hvd24gb24gYSBjYXJkIGFuZCBpbiB0aGUgbm90aWZpY2F0aW9uIiwgbWF4TGVuZ3RoID0gTUFYX1JFQVNPTl9DSEFSUykKICAgICAgICAgICAgYm9vbGVhblByb3BlcnR5KFVSR0VOVCwgInRydWUgd2hlbiBub3RoaW5nIGNhbiBnbyBvbiB3aXRob3V0IHRoZW0gKHVubG9ja2luZywgYmlvbWV0cmljcyk6IHBsYXlzIGEgcmluZ3RvbmUgaW5zdGVhZCBvZiBhIG5vdGlmaWNhdGlvbiBzb3VuZCIpCiAgICAgICAgICAgIGVudW1Qcm9wZXJ0eShVTlRJTCwgIkNvbnRpbnVlIGJ5IGl0c2VsZiB3aGVuIHRoaXMgaGFwcGVucywgdGhlIHVzZXIgY2FuIGFsd2F5cyBwcmVzcyBEb25lLiBMZWF2ZSBvdXQgdG8gd2FpdCBmb3IgRG9uZSIsIFVOVElMX1ZBTFVFUykKICAgICAgICAgICAgc3RyaW5nUHJvcGVydHkoInRleHQiLCAiVGV4dCBmb3IgdW50aWw9dGV4dF92aXNpYmxlIG9yIHRleHRfZ29uZSIpCiAgICAgICAgICAgIHN0cmluZ1Byb3BlcnR5KCJhcHAiLCAiQXBwIG5hbWUgb3IgcGFja2FnZSBmb3IgdW50aWw9YXBwIikKICAgICAgICAgICAgaW50ZWdlclByb3BlcnR5KFRJTUVPVVQsICJIb3cgbG9uZyB0byB3YWl0IGJlZm9yZSBnaXZpbmcgdXAsIGRlZmF1bHQgJHtERUZBVUxUX1RJTUVPVVRfTVN9IG1zIiwgTUlOX1RJTUVPVVRfTVMudG9JbnQoKSwgTUFYX1RJTUVPVVRfTVMudG9JbnQoKSkKICAgICAgICAgICAgc2F5UHJvcGVydHkocmVxdWlyZWQgPSBmYWxzZSkKICAgICAgICB9LAogICAgKQoKICAgIG92ZXJyaWRlIHZhbCB0aW1lb3V0TXMgPSBNQVhfVElNRU9VVF9NUyArIFRJTUVPVVRfTUFSR0lOX01TCgogICAgb3ZlcnJpZGUgZnVuIHByb21wdE5vdGUoc2V0dGluZ3M6IFRvb2xTZXR0aW5ncykgPQogICAgICAgICJXaGVuIHRoZSBzY3JlZW4gbmVlZHMgdGhlIHVzZXIsIGxpa2UgYSBmaW5nZXJwcmludCBvciBmYWNlIHByb21wdCwgYSBQSU4sIGFuIHVubG9jaywgYSBDQVBUQ0hBLCBhIGNvZGUgZnJvbSBhIG1lc3NhZ2Ugb3IgYSBwYXltZW50IGNvbmZpcm1hdGlvbiwgY2FsbCAkTkFNRSBpbnN0ZWFkIG9mIHNraXBwaW5nIGl0LCBndWVzc2luZyBvciBhc2tpbmcgaW4gdGhlIGNoYXQuICIgKwogICAgICAgICAgICAiTmV2ZXIgZW50ZXIgcGFzc3dvcmRzIG9yIGNvZGVzIGZvciB0aGVtLiBBZnRlciBEb25lLCByZWFkIHRoZSBzY3JlZW4gaXQgcmV0dXJucyBhbmQgY2Fycnkgb24uIgoKICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIGV4ZWN1dGUoYXJndW1lbnRzOiBKc29uT2JqZWN0LCBzZXR0aW5nczogVG9vbFNldHRpbmdzKTogVG9vbE91dGNvbWUgPSBUb29sT3V0Y29tZS5lcnJvcigiVGhpcyB0b29sIG9ubHkgd29ya3MgaW5zaWRlIGEgY2hhdCIpCgogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gZXhlY3V0ZShhcmd1bWVudHM6IEpzb25PYmplY3QsIHNldHRpbmdzOiBUb29sU2V0dGluZ3MsIGNvbnRleHQ6IFRvb2xDb250ZXh0KTogVG9vbE91dGNvbWUgewogICAgICAgIGlmICghY29udHJvbC5pc1JlYWR5KCkpIHJldHVybiBUb29sT3V0Y29tZS5lcnJvcihQaG9uZUNvbnRyb2wuTk9UX0NPTk5FQ1RFRCkKICAgICAgICBjb250cm9sLnNlc3Npb24uYmVnaW4oY29udGV4dC5jaGF0SWQpCiAgICAgICAgdmFsIHJlYXNvbiA9IGFyZ3VtZW50cy5yZXF1aXJlU3RyaW5nKFJFQVNPTikudGFrZShNQVhfUkVBU09OX0NIQVJTKQogICAgICAgIHZhbCBsb2NrZWQgPSBjb250cm9sLmlzTG9ja2VkKCkKICAgICAgICB2YWwgdGltZW91dCA9IChhcmd1bWVudHMub3B0aW9uYWxJbnQoVElNRU9VVCk/LnRvTG9uZygpID86IERFRkFVTFRfVElNRU9VVF9NUykuY29lcmNlSW4oTUlOX1RJTUVPVVRfTVMsIE1BWF9USU1FT1VUX01TKQogICAgICAgIHZhbCBkb25lID0gYXBwQ29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcuaGFuZG9mZl9kb25lKQogICAgICAgIHZhbCBjYW5ub3QgPSBhcHBDb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5oYW5kb2ZmX2Nhbm5vdCkKICAgICAgICB2YWwgcXVlc3Rpb24gPSBVc2VyUXVlc3Rpb24oCiAgICAgICAgICAgIHF1ZXN0aW9uID0gcmVhc29uLAogICAgICAgICAgICBoZWFkZXIgPSBhcHBDb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5oYW5kb2ZmX2hlYWRlciksCiAgICAgICAgICAgIG9wdGlvbnMgPSBsaXN0T2YoUXVlc3Rpb25PcHRpb24oZG9uZSwgbnVsbCksIFF1ZXN0aW9uT3B0aW9uKGNhbm5vdCwgbnVsbCkpLAogICAgICAgICAgICBtdWx0aVNlbGVjdCA9IGZhbHNlLAogICAgICAgICAgICBhbGxvd0N1c3RvbSA9IGZhbHNlLAogICAgICAgICAgICBoYW5kb2ZmID0gdHJ1ZSwKICAgICAgICApCiAgICAgICAgY29udHJvbC5zYXkoUGhvbmVTYXkuY2xlYW4oYXJndW1lbnRzLm9wdGlvbmFsU3RyaW5nKFNBWSkpID86IGFwcENvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLnBob25lX3VzZV9oYW5kb2ZmX3NheSkpCiAgICAgICAgaWYgKHNldHRpbmdzLnBob25lVXNlLmhlbHBTb3VuZCkgc291bmRzLmFsZXJ0KChhcmd1bWVudHMub3B0aW9uYWxCb29sZWFuKFVSR0VOVCkgPzogZmFsc2UpIHx8IGxvY2tlZCkKICAgICAgICBjb250cm9sLnNlc3Npb24ud2FpdGluZyh0cnVlKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCByZXNvbHV0aW9uID0gd2l0aFRpbWVvdXRPck51bGwodGltZW91dCkgeyB3YWl0Rm9yVXNlcihjb250ZXh0LmNoYXRJZCwgcXVlc3Rpb24sIGRvbmUsIHdhdGNoZXIoYXJndW1lbnRzLCBsb2NrZWQsIHRpbWVvdXQpKSB9CiAgICAgICAgICAgIHJldHVybiB3aGVuIChyZXNvbHV0aW9uKSB7CiAgICAgICAgICAgICAgICBSZXNvbHV0aW9uLkZpbmlzaGVkIC0+IGZpbmlzaGVkKCkKICAgICAgICAgICAgICAgIFJlc29sdXRpb24uRGVjbGluZWQgLT4gVG9vbE91dGNvbWUuZXJyb3IoREVDTElORUQpCiAgICAgICAgICAgICAgICBudWxsIC0+IFRvb2xPdXRjb21lLmVycm9yKFRJTUVEX09VVCkKICAgICAgICAgICAgfQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIGNvbnRyb2wuc2Vzc2lvbi53YWl0aW5nKGZhbHNlKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIHdhaXRGb3JVc2VyKGNoYXRJZDogU3RyaW5nLCBxdWVzdGlvbjogVXNlclF1ZXN0aW9uLCBkb25lOiBTdHJpbmcsIHdhdGNoZXI6IChzdXNwZW5kICgpIC0+IFVuaXQpPyk6IFJlc29sdXRpb24gPSBjb3JvdXRpbmVTY29wZSB7CiAgICAgICAgdmFsIGFuc3dlciA9IGFzeW5jIHsgcHJvbXB0cy5hc2soY2hhdElkLCBxdWVzdGlvbikgfQogICAgICAgIHZhbCBjb25kaXRpb24gPSB3YXRjaGVyPy5sZXQgeyB3YXRjaCAtPiBhc3luYyB7IHdhdGNoKCk7IFJlc29sdXRpb24uRmluaXNoZWQgfSB9CiAgICAgICAgdmFsIGZpcnN0ID0gc2VsZWN0PFJlc29sdXRpb24+IHsKICAgICAgICAgICAgYW5zd2VyLm9uQXdhaXQgeyBpZiAoaXQgaXMgUHJvbXB0QW5zd2VyLkNob3NlbiAmJiBpdC5jaG9zZW4uc2luZ2xlT3JOdWxsKCkgPT0gZG9uZSkgUmVzb2x1dGlvbi5GaW5pc2hlZCBlbHNlIFJlc29sdXRpb24uRGVjbGluZWQgfQogICAgICAgICAgICBjb25kaXRpb24/Lm9uQXdhaXQgeyBpdCB9CiAgICAgICAgfQogICAgICAgIGNvcm91dGluZUNvbnRleHQuY2FuY2VsQ2hpbGRyZW4oKQogICAgICAgIGZpcnN0CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gd2F0Y2hlcihhcmd1bWVudHM6IEpzb25PYmplY3QsIGxvY2tlZDogQm9vbGVhbiwgdGltZW91dDogTG9uZyk6IChzdXNwZW5kICgpIC0+IFVuaXQpPyB7CiAgICAgICAgaWYgKGxvY2tlZCkgcmV0dXJuIHsgd2hpbGUgKGNvbnRyb2wuaXNMb2NrZWQoKSkgZGVsYXkoVU5MT0NLX1BPTExfTVMpIH0KICAgICAgICB2YWwgY29uZGl0aW9uID0gY29uZGl0aW9uKGFyZ3VtZW50cykgPzogcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gewogICAgICAgICAgICBpZiAoY29udHJvbC5hd2FpdENvbmRpdGlvbihjb25kaXRpb24sIHRpbWVvdXQpPy5tZXQgIT0gdHJ1ZSkgYXdhaXRDYW5jZWxsYXRpb24oKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjb25kaXRpb24oYXJndW1lbnRzOiBKc29uT2JqZWN0KTogV2FpdENvbmRpdGlvbj8gPSB3aGVuICh2YWwgbmFtZSA9IGFyZ3VtZW50cy5vcHRpb25hbFN0cmluZyhVTlRJTCkpIHsKICAgICAgICBudWxsIC0+IG51bGwKICAgICAgICAidGV4dF92aXNpYmxlIiAtPiBXYWl0Q29uZGl0aW9uLlRleHRWaXNpYmxlKGFyZ3VtZW50cy5yZXF1aXJlU3RyaW5nKCJ0ZXh0IikpCiAgICAgICAgInRleHRfZ29uZSIgLT4gV2FpdENvbmRpdGlvbi5UZXh0R29uZShhcmd1bWVudHMucmVxdWlyZVN0cmluZygidGV4dCIpKQogICAgICAgICJhcHAiIC0+IFdhaXRDb25kaXRpb24uQXBwSW5Gcm9udChhcmd1bWVudHMucmVxdWlyZVN0cmluZygiYXBwIikpCiAgICAgICAgInNjcmVlbl9jaGFuZ2VkIiAtPiBXYWl0Q29uZGl0aW9uLlNjcmVlbkNoYW5nZWQKICAgICAgICBlbHNlIC0+IHRocm93IFRvb2xBcmd1bWVudEV4Y2VwdGlvbigiVW5rbm93biB1bnRpbCAnJG5hbWUnLCB1c2UgJHtVTlRJTF9WQUxVRVMuam9pblRvU3RyaW5nKCl9IikKICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGZpbmlzaGVkKCk6IFRvb2xPdXRjb21lIHsKICAgICAgICBkZWxheShBRlRFUl9IRUxQX1NFVFRMRV9NUykKICAgICAgICB2YWwgc2NyZWVuID0gY29udHJvbC5yZWFkKG51bGwsIGZhbHNlLCBudWxsKT8udGV4dCA/OiByZXR1cm4gVG9vbE91dGNvbWUoIlRoZSB1c2VyIHNheXMgdGhleSBhcmUgZG9uZS4iKQogICAgICAgIHJldHVybiBUb29sT3V0Y29tZSgiVGhlIHVzZXIgaXMgZG9uZS4gVGhlIHNjcmVlbiBub3c6XG4kc2NyZWVuIikKICAgIH0KCiAgICBwcml2YXRlIGVudW0gY2xhc3MgUmVzb2x1dGlvbiB7IEZpbmlzaGVkLCBEZWNsaW5lZCB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIE5BTUUgPSAicGhvbmVfaGFuZG9mZiIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBSRUFTT04gPSAicmVhc29uIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFVSR0VOVCA9ICJ1cmdlbnQiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgVU5USUwgPSAidW50aWwiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgVElNRU9VVCA9ICJ0aW1lb3V0X21zIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9SRUFTT05fQ0hBUlMgPSAxNjAKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBERUZBVUxUX1RJTUVPVVRfTVMgPSAxMjBfMDAwTAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1JTl9USU1FT1VUX01TID0gMTBfMDAwTAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9USU1FT1VUX01TID0gNjAwXzAwMEwKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBUSU1FT1VUX01BUkdJTl9NUyA9IDVfMDAwTAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFVOTE9DS19QT0xMX01TID0gMzAwTAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFGVEVSX0hFTFBfU0VUVExFX01TID0gNzAwTAogICAgICAgIHByaXZhdGUgdmFsIFVOVElMX1ZBTFVFUyA9IGxpc3RPZigidGV4dF92aXNpYmxlIiwgInRleHRfZ29uZSIsICJhcHAiLCAic2NyZWVuX2NoYW5nZWQiKQogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIERFQ0xJTkVEID0gIlRoZSB1c2VyIGNvdWxkIG5vdCBvciBkaWQgbm90IHdhbnQgdG8gaGVscC4gU3RvcCB0aGUgdGFzaywgdGVsbCB0aGVtIGluIG9uZSBzaG9ydCBsaW5lIHdoYXQgaXMgYmxvY2tlZCwgYW5kIHBhc3MgcmV0dXJuX3RvX2NoYXQ9dHJ1ZSBvbiB5b3VyIGxhc3QgcGhvbmUgY2FsbC4iCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgVElNRURfT1VUID0gIlRoZSB1c2VyIGRpZCBub3QgYW5zd2VyIGluIHRpbWUuIFN0b3AgdGhlIHRhc2ssIHRlbGwgdGhlbSBpbiBvbmUgc2hvcnQgbGluZSB3aGF0IGlzIGJsb2NrZWQsIGFuZCBwYXNzIHJldHVybl90b19jaGF0PXRydWUgb24geW91ciBsYXN0IHBob25lIGNhbGwuIgogICAgfQp9Cg==
+package dev.huecoder.md3agent.tools.phone
+
+import android.content.Context
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.conversation.PromptAnswer
+import dev.huecoder.md3agent.conversation.QuestionOption
+import dev.huecoder.md3agent.conversation.UserPrompts
+import dev.huecoder.md3agent.conversation.UserQuestion
+import dev.huecoder.md3agent.data.settings.ToolSettings
+import dev.huecoder.md3agent.llm.ToolSpec
+import dev.huecoder.md3agent.system.control.PhoneControl
+import dev.huecoder.md3agent.system.control.PhoneSay
+import dev.huecoder.md3agent.system.control.PhoneUseSounds
+import dev.huecoder.md3agent.system.control.WaitCondition
+import dev.huecoder.md3agent.tools.ToolArgumentException
+import dev.huecoder.md3agent.tools.ToolContext
+import dev.huecoder.md3agent.tools.ToolOutcome
+import dev.huecoder.md3agent.tools.booleanProperty
+import dev.huecoder.md3agent.tools.integerProperty
+import dev.huecoder.md3agent.tools.objectSchema
+import dev.huecoder.md3agent.tools.optionalBoolean
+import dev.huecoder.md3agent.tools.optionalInt
+import dev.huecoder.md3agent.tools.optionalString
+import dev.huecoder.md3agent.tools.requireString
+import dev.huecoder.md3agent.tools.stringProperty
+import kotlinx.coroutines.async
+import kotlinx.coroutines.cancelChildren
+import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.awaitCancellation
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.selects.select
+import kotlinx.coroutines.withTimeoutOrNull
+import kotlinx.serialization.json.JsonObject
+import kotlin.coroutines.coroutineContext
+
+class PhoneHandoffTool(
+    control: PhoneControl,
+    private val prompts: UserPrompts,
+    private val sounds: PhoneUseSounds,
+    private val appContext: Context,
+) : PhoneTool(control) {
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Asks the user to do something on the phone that you cannot do yourself, like a fingerprint or face prompt, a PIN, unlocking the phone, a CAPTCHA or a code from a message, " +
+            "and waits until they are done. The overlay stays on screen and lets their touches through. You get the screen as it is after they finish. " +
+            "If it comes back saying they could not help, stop, tell them in one short line what is blocked and pass return_to_chat=true on your last phone call.",
+        parameters = objectSchema(required = listOf(REASON)) {
+            stringProperty(REASON, "What the user has to do, one short sentence in their language, shown on a card and in the notification", maxLength = MAX_REASON_CHARS)
+            booleanProperty(URGENT, "true when nothing can go on without them (unlocking, biometrics): plays a ringtone instead of a notification sound")
+            enumProperty(UNTIL, "Continue by itself when this happens, the user can always press Done. Leave out to wait for Done", UNTIL_VALUES)
+            stringProperty("text", "Text for until=text_visible or text_gone")
+            stringProperty("app", "App name or package for until=app")
+            integerProperty(TIMEOUT, "How long to wait before giving up, default ${DEFAULT_TIMEOUT_MS} ms", MIN_TIMEOUT_MS.toInt(), MAX_TIMEOUT_MS.toInt())
+            sayProperty(required = false)
+        },
+    )
+
+    override val timeoutMs = MAX_TIMEOUT_MS + TIMEOUT_MARGIN_MS
+
+    override fun promptNote(settings: ToolSettings) =
+        "When the screen needs the user, like a fingerprint or face prompt, a PIN, an unlock, a CAPTCHA, a code from a message or a payment confirmation, call $NAME instead of skipping it, guessing or asking in the chat. " +
+            "Never enter passwords or codes for them. After Done, read the screen it returns and carry on."
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings): ToolOutcome = ToolOutcome.error("This tool only works inside a chat")
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings, context: ToolContext): ToolOutcome {
+        if (!control.isReady()) return ToolOutcome.error(PhoneControl.NOT_CONNECTED)
+        control.session.begin(context.chatId)
+        val reason = arguments.requireString(REASON).take(MAX_REASON_CHARS)
+        val locked = control.isLocked()
+        val timeout = (arguments.optionalInt(TIMEOUT)?.toLong() ?: DEFAULT_TIMEOUT_MS).coerceIn(MIN_TIMEOUT_MS, MAX_TIMEOUT_MS)
+        val done = appContext.getString(R.string.handoff_done)
+        val cannot = appContext.getString(R.string.handoff_cannot)
+        val question = UserQuestion(
+            question = reason,
+            header = appContext.getString(R.string.handoff_header),
+            options = listOf(QuestionOption(done, null), QuestionOption(cannot, null)),
+            multiSelect = false,
+            allowCustom = false,
+            handoff = true,
+        )
+        control.say(PhoneSay.clean(arguments.optionalString(SAY)) ?: appContext.getString(R.string.phone_use_handoff_say))
+        if (settings.phoneUse.helpSound) sounds.alert((arguments.optionalBoolean(URGENT) ?: false) || locked)
+        control.session.waiting(true)
+        try {
+            val resolution = withTimeoutOrNull(timeout) { waitForUser(context.chatId, question, done, watcher(arguments, locked, timeout)) }
+            return when (resolution) {
+                Resolution.Finished -> finished()
+                Resolution.Declined -> ToolOutcome.error(DECLINED)
+                null -> ToolOutcome.error(TIMED_OUT)
+            }
+        } finally {
+            control.session.waiting(false)
+        }
+    }
+
+    private suspend fun waitForUser(chatId: String, question: UserQuestion, done: String, watcher: (suspend () -> Unit)?): Resolution = coroutineScope {
+        val answer = async { prompts.ask(chatId, question) }
+        val condition = watcher?.let { watch -> async { watch(); Resolution.Finished } }
+        val first = select<Resolution> {
+            answer.onAwait { if (it is PromptAnswer.Chosen && it.chosen.singleOrNull() == done) Resolution.Finished else Resolution.Declined }
+            condition?.onAwait { it }
+        }
+        coroutineContext.cancelChildren()
+        first
+    }
+
+    private fun watcher(arguments: JsonObject, locked: Boolean, timeout: Long): (suspend () -> Unit)? {
+        if (locked) return { while (control.isLocked()) delay(UNLOCK_POLL_MS) }
+        val condition = condition(arguments) ?: return null
+        return {
+            if (control.awaitCondition(condition, timeout)?.met != true) awaitCancellation()
+        }
+    }
+
+    private fun condition(arguments: JsonObject): WaitCondition? = when (val name = arguments.optionalString(UNTIL)) {
+        null -> null
+        "text_visible" -> WaitCondition.TextVisible(arguments.requireString("text"))
+        "text_gone" -> WaitCondition.TextGone(arguments.requireString("text"))
+        "app" -> WaitCondition.AppInFront(arguments.requireString("app"))
+        "screen_changed" -> WaitCondition.ScreenChanged
+        else -> throw ToolArgumentException("Unknown until '$name', use ${UNTIL_VALUES.joinToString()}")
+    }
+
+    private suspend fun finished(): ToolOutcome {
+        delay(AFTER_HELP_SETTLE_MS)
+        val screen = control.read(null, false, null)?.text ?: return ToolOutcome("The user says they are done.")
+        return ToolOutcome("The user is done. The screen now:\n$screen")
+    }
+
+    private enum class Resolution { Finished, Declined }
+
+    companion object {
+        const val NAME = "phone_handoff"
+        private const val REASON = "reason"
+        private const val URGENT = "urgent"
+        private const val UNTIL = "until"
+        private const val TIMEOUT = "timeout_ms"
+        private const val MAX_REASON_CHARS = 160
+        private const val DEFAULT_TIMEOUT_MS = 120_000L
+        private const val MIN_TIMEOUT_MS = 10_000L
+        private const val MAX_TIMEOUT_MS = 600_000L
+        private const val TIMEOUT_MARGIN_MS = 5_000L
+        private const val UNLOCK_POLL_MS = 300L
+        private const val AFTER_HELP_SETTLE_MS = 700L
+        private val UNTIL_VALUES = listOf("text_visible", "text_gone", "app", "screen_changed")
+        private const val DECLINED = "The user could not or did not want to help. Stop the task, tell them in one short line what is blocked, and pass return_to_chat=true on your last phone call."
+        private const val TIMED_OUT = "The user did not answer in time. Stop the task, tell them in one short line what is blocked, and pass return_to_chat=true on your last phone call."
+    }
+}

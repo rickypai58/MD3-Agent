@@ -1,1 +1,42 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuUGF0aEZpbGxUeXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLlNvbGlkQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MudmVjdG9yLkltYWdlVmVjdG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLnZlY3Rvci5wYXRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKCnByaXZhdGUgY29uc3QgdmFsIFZJRVdQT1JUID0gMjRmCnByaXZhdGUgY29uc3QgdmFsIEJPRFlfUkFESVVTID0gN2YKcHJpdmF0ZSBjb25zdCB2YWwgRVlFX1JBRElVUyA9IDEuM2YKcHJpdmF0ZSBjb25zdCB2YWwgRVlFX0RJQU1FVEVSID0gRVlFX1JBRElVUyAqIDIKCnZhbCBHaG9zdEljb246IEltYWdlVmVjdG9yID0gSW1hZ2VWZWN0b3IuQnVpbGRlcigKICAgIG5hbWUgPSAiR2hvc3QiLAogICAgZGVmYXVsdFdpZHRoID0gMjQuZHAsCiAgICBkZWZhdWx0SGVpZ2h0ID0gMjQuZHAsCiAgICB2aWV3cG9ydFdpZHRoID0gVklFV1BPUlQsCiAgICB2aWV3cG9ydEhlaWdodCA9IFZJRVdQT1JULAopLnBhdGgoZmlsbCA9IFNvbGlkQ29sb3IoQ29sb3IuQmxhY2spLCBwYXRoRmlsbFR5cGUgPSBQYXRoRmlsbFR5cGUuRXZlbk9kZCkgewogICAgbW92ZVRvKDEyZiwgMmYpCiAgICBhcmNUb1JlbGF0aXZlKEJPRFlfUkFESVVTLCBCT0RZX1JBRElVUywgMGYsIGZhbHNlLCBmYWxzZSwgLUJPRFlfUkFESVVTLCBCT0RZX1JBRElVUykKICAgIHZlcnRpY2FsTGluZVRvUmVsYXRpdmUoMTJmKQogICAgbGluZVRvUmVsYXRpdmUoMi4zM2YsIC0yZikKICAgIGxpbmVUb1JlbGF0aXZlKDIuMzNmLCAyZikKICAgIGxpbmVUb1JlbGF0aXZlKDIuMzRmLCAtMmYpCiAgICBsaW5lVG9SZWxhdGl2ZSgyLjMzZiwgMmYpCiAgICBsaW5lVG9SZWxhdGl2ZSgyLjMzZiwgLTJmKQogICAgbGluZVRvUmVsYXRpdmUoMi4zNGYsIDJmKQogICAgdmVydGljYWxMaW5lVG8oOWYpCiAgICBhcmNUb1JlbGF0aXZlKEJPRFlfUkFESVVTLCBCT0RZX1JBRElVUywgMGYsIGZhbHNlLCBmYWxzZSwgLUJPRFlfUkFESVVTLCAtQk9EWV9SQURJVVMpCiAgICBjbG9zZSgpCiAgICBtb3ZlVG8oOC4yZiwgMTBmKQogICAgYXJjVG9SZWxhdGl2ZShFWUVfUkFESVVTLCBFWUVfUkFESVVTLCAwZiwgdHJ1ZSwgZmFsc2UsIEVZRV9ESUFNRVRFUiwgMGYpCiAgICBhcmNUb1JlbGF0aXZlKEVZRV9SQURJVVMsIEVZRV9SQURJVVMsIDBmLCB0cnVlLCBmYWxzZSwgLUVZRV9ESUFNRVRFUiwgMGYpCiAgICBjbG9zZSgpCiAgICBtb3ZlVG8oMTMuMmYsIDEwZikKICAgIGFyY1RvUmVsYXRpdmUoRVlFX1JBRElVUywgRVlFX1JBRElVUywgMGYsIHRydWUsIGZhbHNlLCBFWUVfRElBTUVURVIsIDBmKQogICAgYXJjVG9SZWxhdGl2ZShFWUVfUkFESVVTLCBFWUVfUkFESVVTLCAwZiwgdHJ1ZSwgZmFsc2UsIC1FWUVfRElBTUVURVIsIDBmKQogICAgY2xvc2UoKQp9LmJ1aWxkKCkK
+package dev.huecoder.md3agent.ui.components
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.PathFillType
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.unit.dp
+
+private const val VIEWPORT = 24f
+private const val BODY_RADIUS = 7f
+private const val EYE_RADIUS = 1.3f
+private const val EYE_DIAMETER = EYE_RADIUS * 2
+
+val GhostIcon: ImageVector = ImageVector.Builder(
+    name = "Ghost",
+    defaultWidth = 24.dp,
+    defaultHeight = 24.dp,
+    viewportWidth = VIEWPORT,
+    viewportHeight = VIEWPORT,
+).path(fill = SolidColor(Color.Black), pathFillType = PathFillType.EvenOdd) {
+    moveTo(12f, 2f)
+    arcToRelative(BODY_RADIUS, BODY_RADIUS, 0f, false, false, -BODY_RADIUS, BODY_RADIUS)
+    verticalLineToRelative(12f)
+    lineToRelative(2.33f, -2f)
+    lineToRelative(2.33f, 2f)
+    lineToRelative(2.34f, -2f)
+    lineToRelative(2.33f, 2f)
+    lineToRelative(2.33f, -2f)
+    lineToRelative(2.34f, 2f)
+    verticalLineTo(9f)
+    arcToRelative(BODY_RADIUS, BODY_RADIUS, 0f, false, false, -BODY_RADIUS, -BODY_RADIUS)
+    close()
+    moveTo(8.2f, 10f)
+    arcToRelative(EYE_RADIUS, EYE_RADIUS, 0f, true, false, EYE_DIAMETER, 0f)
+    arcToRelative(EYE_RADIUS, EYE_RADIUS, 0f, true, false, -EYE_DIAMETER, 0f)
+    close()
+    moveTo(13.2f, 10f)
+    arcToRelative(EYE_RADIUS, EYE_RADIUS, 0f, true, false, EYE_DIAMETER, 0f)
+    arcToRelative(EYE_RADIUS, EYE_RADIUS, 0f, true, false, -EYE_DIAMETER, 0f)
+    close()
+}.build()

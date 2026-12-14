@@ -1,1 +1,24 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnNoZWxsLlNoZWxsCgpjbGFzcyBJbnB1dEluamVjdG9yKHByaXZhdGUgdmFsIHNoZWxsOiBzdXNwZW5kICgpIC0+IFNoZWxsPykgewogICAgc3VzcGVuZCBmdW4gdGFwKHg6IEludCwgeTogSW50KTogQm9vbGVhbiA9IHJ1bigiaW5wdXQgdGFwICR4ICR5IikKCiAgICBzdXNwZW5kIGZ1biBsb25nUHJlc3MoeDogSW50LCB5OiBJbnQsIGR1cmF0aW9uTXM6IExvbmcpOiBCb29sZWFuID0gcnVuKCJpbnB1dCBzd2lwZSAkeCAkeSAkeCAkeSAkZHVyYXRpb25NcyIpCgogICAgc3VzcGVuZCBmdW4gc3dpcGUoZnJvbTogU2NyZWVuUG9pbnQsIHRvOiBTY3JlZW5Qb2ludCwgZHVyYXRpb25NczogTG9uZyk6IEJvb2xlYW4gPQogICAgICAgIHJ1bigiaW5wdXQgc3dpcGUgJHtmcm9tLnh9ICR7ZnJvbS55fSAke3RvLnh9ICR7dG8ueX0gJGR1cmF0aW9uTXMiKQoKICAgIHN1c3BlbmQgZnVuIGtleShjb2RlOiBJbnQpOiBCb29sZWFuID0gcnVuKCJpbnB1dCBrZXlldmVudCAkY29kZSIpCgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBydW4oY29tbWFuZDogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIGFjdGl2ZSA9IHNoZWxsKCkgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsgYWN0aXZlLnJ1bihjb21tYW5kLCBUSU1FT1VUX01TKS5leGl0Q29kZSA9PSAwIH0uZ2V0T3JEZWZhdWx0KGZhbHNlKQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBLRVlDT0RFX0VOVEVSID0gNjYKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBUSU1FT1VUX01TID0gNV8wMDBMCiAgICB9Cn0K
+package dev.huecoder.md3agent.system.control
+
+import dev.huecoder.md3agent.system.shell.Shell
+
+class InputInjector(private val shell: suspend () -> Shell?) {
+    suspend fun tap(x: Int, y: Int): Boolean = run("input tap $x $y")
+
+    suspend fun longPress(x: Int, y: Int, durationMs: Long): Boolean = run("input swipe $x $y $x $y $durationMs")
+
+    suspend fun swipe(from: ScreenPoint, to: ScreenPoint, durationMs: Long): Boolean =
+        run("input swipe ${from.x} ${from.y} ${to.x} ${to.y} $durationMs")
+
+    suspend fun key(code: Int): Boolean = run("input keyevent $code")
+
+    private suspend fun run(command: String): Boolean {
+        val active = shell() ?: return false
+        return runCatching { active.run(command, TIMEOUT_MS).exitCode == 0 }.getOrDefault(false)
+    }
+
+    companion object {
+        const val KEYCODE_ENTER = 66
+        private const val TIMEOUT_MS = 5_000L
+    }
+}

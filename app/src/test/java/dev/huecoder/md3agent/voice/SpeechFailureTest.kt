@@ -1,1 +1,27 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudm9pY2UKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubmV0Lkh0dHBTdGF0dXNFeGNlcHRpb24KaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgoKY2xhc3MgU3BlZWNoRmFpbHVyZVRlc3QgewogICAgQFRlc3QKICAgIGZ1biBgYSBwcm92aWRlciBtZXNzYWdlIGlzIHB1bGxlZCBvdXQgb2YgdGhlIGVycm9yIGJvZHlgKCkgewogICAgICAgIHZhbCBlcnJvciA9IEh0dHBTdGF0dXNFeGNlcHRpb24oNDAxLCAiIiJ7ImRldGFpbCI6eyJzdGF0dXMiOiJpbnZhbGlkX2FwaV9rZXkiLCJtZXNzYWdlIjoiSW52YWxpZCBBUEkga2V5In19IiIiKQoKICAgICAgICBhc3NlcnRFcXVhbHMoIkhUVFAgNDAxOiBJbnZhbGlkIEFQSSBrZXkiLCBTcGVlY2hGYWlsdXJlLmRlc2NyaWJlKGVycm9yKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIGJvZHkgd2l0aG91dCBhIG1lc3NhZ2Ugc3RheXMgYXMgaXQgY2FtZWAoKSB7CiAgICAgICAgdmFsIGVycm9yID0gSHR0cFN0YXR1c0V4Y2VwdGlvbig1MDIsICJCYWQgZ2F0ZXdheSIpCgogICAgICAgIGFzc2VydEVxdWFscygiSFRUUCA1MDI6IEJhZCBnYXRld2F5IiwgU3BlZWNoRmFpbHVyZS5kZXNjcmliZShlcnJvcikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgb3RoZXIgZmFpbHVyZXMga2VlcCB0aGVpciBvd24gdGV4dGAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJDb25uZWN0aW9uIHJlc2V0IiwgU3BlZWNoRmFpbHVyZS5kZXNjcmliZShJT0V4Y2VwdGlvbigiQ29ubmVjdGlvbiByZXNldCIpKSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.voice
+
+import dev.huecoder.md3agent.net.HttpStatusException
+import org.junit.Assert.assertEquals
+import org.junit.Test
+import java.io.IOException
+
+class SpeechFailureTest {
+    @Test
+    fun `a provider message is pulled out of the error body`() {
+        val error = HttpStatusException(401, """{"detail":{"status":"invalid_api_key","message":"Invalid API key"}}""")
+
+        assertEquals("HTTP 401: Invalid API key", SpeechFailure.describe(error))
+    }
+
+    @Test
+    fun `a body without a message stays as it came`() {
+        val error = HttpStatusException(502, "Bad gateway")
+
+        assertEquals("HTTP 502: Bad gateway", SpeechFailure.describe(error))
+    }
+
+    @Test
+    fun `other failures keep their own text`() {
+        assertEquals("Connection reset", SpeechFailure.describe(IOException("Connection reset")))
+    }
+}

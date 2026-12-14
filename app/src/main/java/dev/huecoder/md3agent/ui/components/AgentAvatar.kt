@@ -1,1 +1,43 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdlb21ldHJ5Lk9mZnNldAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LkRwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5hdmF0YXIuQWdlbnRMb29rCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuYXZhdGFyLkJvdEF2YXRhcgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmF2YXRhci5Lbm9ja291dFN0YWdlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuYXZhdGFyLkxvY2FsQWdlbnRMb29rCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuYXZhdGFyLlR5cGluZ0F0dGVudGlvbgoKQENvbXBvc2FibGUKZnVuIEFnZW50QXZhdGFyKAogICAgaXNXb3JraW5nOiBCb29sZWFuLAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsCiAgICBzaXplOiBEcCA9IDMyLmRwLAogICAgbG9vazogQWdlbnRMb29rID0gTG9jYWxBZ2VudExvb2suY3VycmVudCwKICAgIGludGVyYWN0aXZlOiBCb29sZWFuID0gZmFsc2UsCiAgICB0eXBpbmc6IFR5cGluZ0F0dGVudGlvbj8gPSBudWxsLAogICAgbGlzdGVuaW5nTGV2ZWw6IEZsb2F0PyA9IG51bGwsCiAgICBrbm9ja291dDogS25vY2tvdXRTdGFnZT8gPSBudWxsLAogICAgd2F0Y2hpbmdCZWxvdzogQm9vbGVhbiA9IGZhbHNlLAogICAgbG9va0F0OiBPZmZzZXQgPSBPZmZzZXQuWmVybywKKSB7CiAgICB2YWwgY29sb3JzID0gbG9vay50aW50LmJvbGRDb2xvcnMoKQogICAgQm90QXZhdGFyKAogICAgICAgIGlzV29ya2luZyA9IGlzV29ya2luZywKICAgICAgICByZXN0U2hhcGUgPSBsb29rLnNoYXBlLAogICAgICAgIHdvcmtpbmdTaGFwZXMgPSBsb29rLndvcmtpbmdTaGFwZXMsCiAgICAgICAgc2l6ZSA9IHNpemUsCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllciwKICAgICAgICBib2R5Q29sb3IgPSBjb2xvcnMuY29udGFpbmVyLAogICAgICAgIGV5ZUNvbG9yID0gY29sb3JzLmNvbnRlbnQsCiAgICAgICAgcHVuY2hhYmxlID0gaW50ZXJhY3RpdmUsCiAgICAgICAgdHlwaW5nID0gdHlwaW5nLAogICAgICAgIGxpc3RlbmluZ0xldmVsID0gbGlzdGVuaW5nTGV2ZWwsCiAgICAgICAga25vY2tvdXQgPSBrbm9ja291dCwKICAgICAgICB3YXRjaGluZ0JlbG93ID0gd2F0Y2hpbmdCZWxvdywKICAgICAgICBsb29rQXQgPSBsb29rQXQsCiAgICApCn0K
+package dev.huecoder.md3agent.ui.components
+
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import dev.huecoder.md3agent.ui.avatar.AgentLook
+import dev.huecoder.md3agent.ui.avatar.BotAvatar
+import dev.huecoder.md3agent.ui.avatar.KnockoutStage
+import dev.huecoder.md3agent.ui.avatar.LocalAgentLook
+import dev.huecoder.md3agent.ui.avatar.TypingAttention
+
+@Composable
+fun AgentAvatar(
+    isWorking: Boolean,
+    modifier: Modifier = Modifier,
+    size: Dp = 32.dp,
+    look: AgentLook = LocalAgentLook.current,
+    interactive: Boolean = false,
+    typing: TypingAttention? = null,
+    listeningLevel: Float? = null,
+    knockout: KnockoutStage? = null,
+    watchingBelow: Boolean = false,
+    lookAt: Offset = Offset.Zero,
+) {
+    val colors = look.tint.boldColors()
+    BotAvatar(
+        isWorking = isWorking,
+        restShape = look.shape,
+        workingShapes = look.workingShapes,
+        size = size,
+        modifier = modifier,
+        bodyColor = colors.container,
+        eyeColor = colors.content,
+        punchable = interactive,
+        typing = typing,
+        listeningLevel = listeningLevel,
+        knockout = knockout,
+        watchingBelow = watchingBelow,
+        lookAt = lookAt,
+    )
+}

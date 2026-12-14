@@ -1,1 +1,268 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5maWxlcwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZW50UmVzb2x2ZXIKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy50ZXN0LnJ1blRlc3QKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5SdWxlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgb3JnLmp1bml0LnJ1bGVzLlRlbXBvcmFyeUZvbGRlcgppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBqYXZhLm5pby5maWxlLkFjY2Vzc0RlbmllZEV4Y2VwdGlvbgppbXBvcnQgamF2YS5uaW8uZmlsZS5EaXJlY3RvcnlOb3RFbXB0eUV4Y2VwdGlvbgppbXBvcnQgamF2YS5uaW8uZmlsZS5GaWxlcwoKY2xhc3MgRmlsZUxpYnJhcnlUZXN0IHsKICAgIEBnZXQ6UnVsZQogICAgdmFsIHRlbXAgPSBUZW1wb3JhcnlGb2xkZXIoKQoKICAgIHByaXZhdGUgdmFsIHVwbG9hZHMgYnkgbGF6eSB7IHRlbXAubmV3Rm9sZGVyKCJ1cGxvYWRzIikgfQogICAgcHJpdmF0ZSB2YWwgd29ya3NwYWNlIGJ5IGxhenkgeyB0ZW1wLm5ld0ZvbGRlcigid29ya3NwYWNlIikgfQogICAgcHJpdmF0ZSB2YWwgYXR0YWNobWVudHMgYnkgbGF6eSB7IHRlbXAubmV3Rm9sZGVyKCJhdHRhY2htZW50cyIpIH0KICAgIHByaXZhdGUgdmFyIHNlbnQgPSBlbXB0eUxpc3Q8U2VudEZpbGU+KCkKICAgIHByaXZhdGUgdmFsIGxpYnJhcnkgYnkgbGF6eSB7CiAgICAgICAgRmlsZUxpYnJhcnkob2JqZWN0IDogQ29udGVudFJlc29sdmVyKG51bGwpIHt9LCB1cGxvYWRzLCB3b3Jrc3BhY2UsIHNlbnRGaWxlcyA9IHsgc2VudCB9KSB7IG5hbWUgLT4KICAgICAgICAgICAgaWYgKG5hbWUuZW5kc1dpdGgoIi5wbmciKSB8fCBuYW1lLmVuZHNXaXRoKCIuanBnIikpICJpbWFnZS9wbmciIGVsc2UgInRleHQvcGxhaW4iCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIEZpbGUud2l0aEJ5dGVzKHRleHQ6IFN0cmluZykgPSBhcHBseSB7IHBhcmVudEZpbGU/Lm1rZGlycygpOyB3cml0ZVRleHQodGV4dCkgfQoKICAgIHByaXZhdGUgZnVuIHNlbnRGaWxlKG5hbWU6IFN0cmluZywgdGV4dDogU3RyaW5nLCBieVVzZXI6IEJvb2xlYW4sIGF0OiBMb25nKTogU2VudEZpbGUgewogICAgICAgIHZhbCBzdG9yZWQgPSBGaWxlKGF0dGFjaG1lbnRzLCAiJGF0LSRuYW1lIikud2l0aEJ5dGVzKHRleHQpCiAgICAgICAgcmV0dXJuIFNlbnRGaWxlKHN0b3JlZC5uYW1lLCBWaWV3YWJsZUZpbGUoc3RvcmVkLCBuYW1lLCAiaW1hZ2UvcG5nIiksIGJ5VXNlciwgYXQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbWVkaWEga2VlcHMgb25lIGNvcHkgb2YgZWFjaCBwaWN0dXJlYCgpID0gcnVuVGVzdCB7CiAgICAgICAgRmlsZSh1cGxvYWRzLCAiY2F0LnBuZyIpLndpdGhCeXRlcygiY2F0IikKICAgICAgICBGaWxlKHdvcmtzcGFjZSwgInBsb3RzL2NhdC1jb3B5LnBuZyIpLndpdGhCeXRlcygiY2F0IikKICAgICAgICBGaWxlKHdvcmtzcGFjZSwgImRvZy5qcGciKS53aXRoQnl0ZXMoImRvZyIpCiAgICAgICAgRmlsZSh3b3Jrc3BhY2UsICJub3Rlcy50eHQiKS53aXRoQnl0ZXMoImNhdCIpCiAgICAgICAgc2VudCA9IGxpc3RPZihzZW50RmlsZSgiY2F0LnBuZyIsICJjYXQiLCBieVVzZXIgPSB0cnVlLCBhdCA9IDEpLCBzZW50RmlsZSgiYmlyZC5wbmciLCAiYmlyZCIsIGJ5VXNlciA9IGZhbHNlLCBhdCA9IDIpKQoKICAgICAgICB2YWwgbmFtZXMgPSBsaWJyYXJ5Lm1lZGlhKCkubWFwIHsgaXQubmFtZSB9LnNvcnRlZCgpCgogICAgICAgIGFzc2VydEVxdWFscygzLCBuYW1lcy5zaXplKQogICAgICAgIGFzc2VydFRydWUoImRvZy5qcGciIGluIG5hbWVzICYmICJiaXJkLnBuZyIgaW4gbmFtZXMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbWVkaWEgc2tpcHMgY2hhdCBwaWN0dXJlcyB3aG9zZSBmaWxlIGlzIGdvbmVgKCkgPSBydW5UZXN0IHsKICAgICAgICBzZW50ID0gbGlzdE9mKHNlbnRGaWxlKCJhLnBuZyIsICJhIiwgYnlVc2VyID0gdHJ1ZSwgYXQgPSAxKSwgc2VudEZpbGUoImIucG5nIiwgImIiLCBieVVzZXIgPSBmYWxzZSwgYXQgPSAyKSkKICAgICAgICBGaWxlKGF0dGFjaG1lbnRzLCAiMS1hLnBuZyIpLmRlbGV0ZSgpCgogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoImIucG5nIiksIGxpYnJhcnkubWVkaWEoKS5tYXAgeyBpdC5uYW1lIH0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZGVsZXRpbmcgYSBwaWN0dXJlIHJlbW92ZXMgZXZlcnkgY29weSBvZiBpdCBhbmQgbm90aGluZyBlbHNlYCgpID0gcnVuVGVzdCB7CiAgICAgICAgRmlsZSh1cGxvYWRzLCAiY2F0LnBuZyIpLndpdGhCeXRlcygiY2F0IikKICAgICAgICBGaWxlKHdvcmtzcGFjZSwgInBsb3RzL2NhdC1jb3B5LnBuZyIpLndpdGhCeXRlcygiY2F0IikKICAgICAgICBGaWxlKHdvcmtzcGFjZSwgImRvZy5wbmciKS53aXRoQnl0ZXMoImRvZyIpCiAgICAgICAgRmlsZSh3b3Jrc3BhY2UsICJub3Rlcy50eHQiKS53aXRoQnl0ZXMoImNhdCIpCiAgICAgICAgc2VudCA9IGxpc3RPZihzZW50RmlsZSgiY2F0LnBuZyIsICJjYXQiLCBieVVzZXIgPSB0cnVlLCBhdCA9IDEpKQogICAgICAgIHZhbCBjYXQgPSBsaWJyYXJ5Lm1lZGlhKCkuZmlyc3QgeyBpdC5uYW1lLnN0YXJ0c1dpdGgoImNhdCIpIH0KCiAgICAgICAgbGlicmFyeS5kZWxldGVNZWRpYShsaXN0T2YoY2F0KSkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiZG9nLnBuZyIpLCBsaWJyYXJ5Lm1lZGlhKCkubWFwIHsgaXQubmFtZSB9KQogICAgICAgIGFzc2VydEZhbHNlKEZpbGUodXBsb2FkcywgImNhdC5wbmciKS5leGlzdHMoKSkKICAgICAgICBhc3NlcnRGYWxzZShGaWxlKHdvcmtzcGFjZSwgInBsb3RzL2NhdC1jb3B5LnBuZyIpLmV4aXN0cygpKQogICAgICAgIGFzc2VydEZhbHNlKEZpbGUoYXR0YWNobWVudHMsICIxLWNhdC5wbmciKS5leGlzdHMoKSkKICAgICAgICBhc3NlcnRUcnVlKEZpbGUod29ya3NwYWNlLCAibm90ZXMudHh0IikuZXhpc3RzKCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc2V2ZXJhbCBwaWN0dXJlcyBhcmUgZGVsZXRlZCBpbiBvbmUgZ29gKCkgPSBydW5UZXN0IHsKICAgICAgICBGaWxlKHVwbG9hZHMsICJhLnBuZyIpLndpdGhCeXRlcygiYSIpCiAgICAgICAgRmlsZSh1cGxvYWRzLCAiYi5wbmciKS53aXRoQnl0ZXMoImIiKQogICAgICAgIEZpbGUodXBsb2FkcywgImMucG5nIikud2l0aEJ5dGVzKCJjIikKICAgICAgICB2YWwgc2hvd24gPSBsaWJyYXJ5Lm1lZGlhKCkKCiAgICAgICAgbGlicmFyeS5kZWxldGVNZWRpYShzaG93bi5maWx0ZXIgeyBpdC5uYW1lICE9ICJjLnBuZyIgfSkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiYy5wbmciKSwgbGlicmFyeS5tZWRpYSgpLm1hcCB7IGl0Lm5hbWUgfSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBkZWxldGluZyBhIHBpY3R1cmUgdGhhdCBpcyBhbHJlYWR5IGdvbmUgaXMgbm90IGFuIGVycm9yYCgpID0gcnVuVGVzdCB7CiAgICAgICAgRmlsZSh1cGxvYWRzLCAiZ29uZS5wbmciKS53aXRoQnl0ZXMoIngiKQogICAgICAgIHZhbCBzaG93biA9IGxpYnJhcnkubWVkaWEoKQogICAgICAgIEZpbGUodXBsb2FkcywgImdvbmUucG5nIikuZGVsZXRlKCkKCiAgICAgICAgbGlicmFyeS5kZWxldGVNZWRpYShzaG93bikKCiAgICAgICAgYXNzZXJ0VHJ1ZShsaWJyYXJ5Lm1lZGlhKCkuaXNFbXB0eSgpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGVudHJpZXMgYXJlIGtleWVkIGJ5IGZpbGUgc28gY2hhdCBmaWxlcyB3aXRoIHRoZSBzYW1lIG5hbWUgc3RheSBhcGFydGAoKSA9IHJ1blRlc3QgewogICAgICAgIHNlbnQgPSBsaXN0T2Yoc2VudEZpbGUoInNob3QucG5nIiwgImEiLCBieVVzZXIgPSB0cnVlLCBhdCA9IDEpLCBzZW50RmlsZSgic2hvdC5wbmciLCAiYiIsIGJ5VXNlciA9IHRydWUsIGF0ID0gMikpCgogICAgICAgIHZhbCBlbnRyaWVzID0gbGlicmFyeS5saXN0KExpYnJhcnlMb2NhdGlvbihMaWJyYXJ5Um9vdC5NSU5FLCBmcm9tQ2hhdHMgPSB0cnVlKSkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIGVudHJpZXMubWFwIHsgaXQua2V5IH0udG9TZXQoKS5zaXplKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGVhY2ggc2lkZSBzZWVzIG9ubHkgdGhlIGNoYXQgZmlsZXMgaXQgc2VudGAoKSA9IHJ1blRlc3QgewogICAgICAgIHNlbnQgPSBsaXN0T2Yoc2VudEZpbGUoIm1pbmUucG5nIiwgImEiLCBieVVzZXIgPSB0cnVlLCBhdCA9IDEpLCBzZW50RmlsZSgiYWdlbnRzLnBuZyIsICJiIiwgYnlVc2VyID0gZmFsc2UsIGF0ID0gMikpCgogICAgICAgIHZhbCBtaW5lID0gbGlicmFyeS5saXN0KExpYnJhcnlMb2NhdGlvbihMaWJyYXJ5Um9vdC5NSU5FLCBmcm9tQ2hhdHMgPSB0cnVlKSkubWFwIHsgaXQubmFtZSB9CiAgICAgICAgdmFsIGFnZW50cyA9IGxpYnJhcnkubGlzdChMaWJyYXJ5TG9jYXRpb24oTGlicmFyeVJvb3QuQUdFTlQsIGZyb21DaGF0cyA9IHRydWUpKS5tYXAgeyBpdC5uYW1lIH0KCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigibWluZS5wbmciKSwgbWluZSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJhZ2VudHMucG5nIiksIGFnZW50cykKICAgICAgICBhc3NlcnRFcXVhbHMoRW50cnlLaW5kLkNIQVRfRklMRVMsIGxpYnJhcnkubGlzdChMaWJyYXJ5TG9jYXRpb24oTGlicmFyeVJvb3QuTUlORSkpLmZpcnN0KCkua2luZCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBmb2xkZXJzIGNvbWUgZmlyc3QgYW5kIGhpZGRlbiBmaWxlcyBzdGF5IGhpZGRlbmAoKSA9IHJ1blRlc3QgewogICAgICAgIEZpbGUod29ya3NwYWNlLCAiYi50eHQiKS53aXRoQnl0ZXMoImIiKQogICAgICAgIEZpbGUod29ya3NwYWNlLCAiLmNhY2hlL3giKS53aXRoQnl0ZXMoIngiKQogICAgICAgIEZpbGUod29ya3NwYWNlLCAiYS1mb2xkZXIiKS5ta2RpcnMoKQoKICAgICAgICB2YWwgZW50cmllcyA9IGxpYnJhcnkubGlzdChMaWJyYXJ5TG9jYXRpb24oTGlicmFyeVJvb3QuQUdFTlQpKQoKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJhLWZvbGRlciIsICJiLnR4dCIpLCBlbnRyaWVzLm1hcCB7IGl0Lm5hbWUgfSkKICAgIH0KCiAgICBAVGVzdChleHBlY3RlZCA9IElPRXhjZXB0aW9uOjpjbGFzcykKICAgIGZ1biBgbG9jYXRpb25zIGNhbm5vdCBjbGltYiBvdXQgb2YgdGhlaXIgcm9vdGAoKSA9IHJ1blRlc3QgewogICAgICAgIGxpYnJhcnkubGlzdChMaWJyYXJ5TG9jYXRpb24oTGlicmFyeVJvb3QuTUlORSwgbGlzdE9mKCIuLiIsICJ3b3Jrc3BhY2UiKSkpCiAgICB9CgogICAgQFRlc3QoZXhwZWN0ZWQgPSBJbnZhbGlkRmlsZU5hbWVFeGNlcHRpb246OmNsYXNzKQogICAgZnVuIGBmb2xkZXIgbmFtZXMgY2Fubm90IGNvbnRhaW4gc2xhc2hlc2AoKSA9IHJ1blRlc3QgewogICAgICAgIGxpYnJhcnkuY3JlYXRlRm9sZGVyKExpYnJhcnlMb2NhdGlvbihMaWJyYXJ5Um9vdC5NSU5FKSwgImEvYiIpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcmVuYW1lIGFuZCBkZWxldGUgd29yayBpbnNpZGUgdGhlIHVzZXIncyBmb2xkZXJgKCkgPSBydW5UZXN0IHsKICAgICAgICBGaWxlKHVwbG9hZHMsICJkcmFmdC5tZCIpLndpdGhCeXRlcygieCIpCiAgICAgICAgdmFsIGxvY2F0aW9uID0gTGlicmFyeUxvY2F0aW9uKExpYnJhcnlSb290Lk1JTkUpCiAgICAgICAgbGlicmFyeS5yZW5hbWUobG9jYXRpb24sIGxpYnJhcnkubGlzdChsb2NhdGlvbikuc2luZ2xlKCksICJmaW5hbC5tZCIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiZmluYWwubWQiKSwgbGlicmFyeS5saXN0KGxvY2F0aW9uKS5tYXAgeyBpdC5uYW1lIH0pCiAgICAgICAgbGlicmFyeS5kZWxldGUobG9jYXRpb24sIGxpYnJhcnkubGlzdChsb2NhdGlvbikpCiAgICAgICAgYXNzZXJ0VHJ1ZShsaWJyYXJ5Lmxpc3QobG9jYXRpb24pLmlzRW1wdHkoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIGZvbGRlciB3aXRoIG5lc3RlZCBjb250ZW50IGFuZCBhIHJlYWQtb25seSBkaXJlY3RvcnkgaW5zaWRlIGlzIGRlbGV0ZWRgKCkgPSBydW5UZXN0IHsKICAgICAgICBGaWxlKHdvcmtzcGFjZSwgInByb2plY3Qvc3JjL2RlZXAvYS50eHQiKS53aXRoQnl0ZXMoImEiKQogICAgICAgIEZpbGUod29ya3NwYWNlLCAicHJvamVjdC9zcmMvYi50eHQiKS53aXRoQnl0ZXMoImIiKQogICAgICAgIEZpbGUod29ya3NwYWNlLCAicHJvamVjdC9zcmMiKS5zZXRXcml0YWJsZShmYWxzZSkKICAgICAgICBGaWxlKHdvcmtzcGFjZSwgInByb2plY3Qvc3JjL2RlZXAiKS5zZXRXcml0YWJsZShmYWxzZSkKICAgICAgICB2YWwgbG9jYXRpb24gPSBMaWJyYXJ5TG9jYXRpb24oTGlicmFyeVJvb3QuQUdFTlQpCgogICAgICAgIGxpYnJhcnkuZGVsZXRlKGxvY2F0aW9uLCBsaWJyYXJ5Lmxpc3QobG9jYXRpb24pKQoKICAgICAgICBhc3NlcnRUcnVlKGxpYnJhcnkubGlzdChsb2NhdGlvbikuaXNFbXB0eSgpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGRlbGV0aW5nIGEgZm9sZGVyIHJlbW92ZXMgYSBzeW1saW5rIGluc2lkZSBpdCBidXQgbmV2ZXIgd2hhdCBpdCBwb2ludHMgdG9gKCkgPSBydW5UZXN0IHsKICAgICAgICB2YWwgb3V0c2lkZSA9IHRlbXAubmV3Rm9sZGVyKCJvdXRzaWRlIikuYWxzbyB7IEZpbGUoaXQsICJrZWVwLnR4dCIpLndpdGhCeXRlcygia2VlcCIpIH0KICAgICAgICBGaWxlKHdvcmtzcGFjZSwgImxpbmtlZCIpLm1rZGlycygpCiAgICAgICAgRmlsZXMuY3JlYXRlU3ltYm9saWNMaW5rKEZpbGUod29ya3NwYWNlLCAibGlua2VkL3Nob3J0Y3V0IikudG9QYXRoKCksIG91dHNpZGUudG9QYXRoKCkpCiAgICAgICAgdmFsIGxvY2F0aW9uID0gTGlicmFyeUxvY2F0aW9uKExpYnJhcnlSb290LkFHRU5UKQoKICAgICAgICBsaWJyYXJ5LmRlbGV0ZShsb2NhdGlvbiwgbGlicmFyeS5saXN0KGxvY2F0aW9uKSkKCiAgICAgICAgYXNzZXJ0VHJ1ZShsaWJyYXJ5Lmxpc3QobG9jYXRpb24pLmlzRW1wdHkoKSkKICAgICAgICBhc3NlcnRFcXVhbHMoImtlZXAiLCBGaWxlKG91dHNpZGUsICJrZWVwLnR4dCIpLnJlYWRUZXh0KCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZGVsZXRpbmcgc29tZXRoaW5nIHRoYXQgaXMgYWxyZWFkeSBnb25lIGlzIG5vdCBhbiBlcnJvcmAoKSA9IHJ1blRlc3QgewogICAgICAgIEZpbGUodXBsb2FkcywgImdvbmUudHh0Iikud2l0aEJ5dGVzKCJ4IikKICAgICAgICB2YWwgbG9jYXRpb24gPSBMaWJyYXJ5TG9jYXRpb24oTGlicmFyeVJvb3QuTUlORSkKICAgICAgICB2YWwgbGlzdGVkID0gbGlicmFyeS5saXN0KGxvY2F0aW9uKQogICAgICAgIEZpbGUodXBsb2FkcywgImdvbmUudHh0IikuZGVsZXRlKCkKCiAgICAgICAgbGlicmFyeS5kZWxldGUobG9jYXRpb24sIGxpc3RlZCkKCiAgICAgICAgYXNzZXJ0VHJ1ZShsaWJyYXJ5Lmxpc3QobG9jYXRpb24pLmlzRW1wdHkoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB0aGUgcmVzdCBvZiBhIGZvbGRlciBpcyBzdGlsbCBkZWxldGVkIHdoZW4gb25lIGVudHJ5IGNhbm5vdCBiZSByZW1vdmVkYCgpIHsKICAgICAgICB2YWwgdHJlZSA9IHRlbXAubmV3Rm9sZGVyKCJ0cmVlIikKICAgICAgICBGaWxlKHRyZWUsICJmcmVlLnR4dCIpLndpdGhCeXRlcygieCIpCiAgICAgICAgRmlsZSh0cmVlLCAic3R1Y2svaW5uZXIudHh0Iikud2l0aEJ5dGVzKCJ5IikKICAgICAgICBGaWxlKHRyZWUsICJvdGhlci9tb3JlLnR4dCIpLndpdGhCeXRlcygieiIpCiAgICAgICAgdmFsIHN0dWNrRmlsZSA9IEZpbGUodHJlZSwgInN0dWNrL2lubmVyLnR4dCIpLnRvUGF0aCgpCgogICAgICAgIHZhbCBmYWlsdXJlID0gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICB0cmVlLmRlbGV0ZVRyZWUgeyBwYXRoIC0+IGlmIChwYXRoID09IHN0dWNrRmlsZSkgdGhyb3cgQWNjZXNzRGVuaWVkRXhjZXB0aW9uKHBhdGgudG9TdHJpbmcoKSkgZWxzZSBGaWxlcy5kZWxldGVJZkV4aXN0cyhwYXRoKSB9CiAgICAgICAgfS5leGNlcHRpb25Pck51bGwoKQoKICAgICAgICBhc3NlcnRUcnVlKGZhaWx1cmUgaXMgSU9FeGNlcHRpb24pCiAgICAgICAgYXNzZXJ0VHJ1ZSghRmlsZSh0cmVlLCAiZnJlZS50eHQiKS5leGlzdHMoKSkKICAgICAgICBhc3NlcnRUcnVlKCFGaWxlKHRyZWUsICJvdGhlciIpLmV4aXN0cygpKQogICAgICAgIGFzc2VydFRydWUoRmlsZSh0cmVlLCAic3R1Y2svaW5uZXIudHh0IikuZXhpc3RzKCkpCiAgICAgICAgYXNzZXJ0VHJ1ZSh0cmVlLmV4aXN0cygpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGltcG9zc2libGVFbnRyeShuYW1lOiBTdHJpbmcpID0gTGlicmFyeUVudHJ5KEVudHJ5S2luZC5GSUxFLCBuYW1lLCBudWxsLCAwLCAwLCBpc1JlYWRPbmx5ID0gZmFsc2UpCgogICAgcHJpdmF0ZSBmdW4gbGlicmFyeVdpdGgocmVtb3ZhbDogUmVtb3ZhbEZhbGxiYWNrKSA9CiAgICAgICAgRmlsZUxpYnJhcnkob2JqZWN0IDogQ29udGVudFJlc29sdmVyKG51bGwpIHt9LCB1cGxvYWRzLCB3b3Jrc3BhY2UsIHNlbnRGaWxlcyA9IHsgc2VudCB9LCByZW1vdmFsRmFsbGJhY2sgPSByZW1vdmFsKQoKICAgIEBUZXN0CiAgICBmdW4gYGEgZGVsZXRlIHRoYXQgY2Fubm90IGJlIGRvbmUgc2F5cyB3aGF0IGZhaWxlZCBhbmQgd2h5YCgpID0gcnVuVGVzdCB7CiAgICAgICAgRmlsZSh3b3Jrc3BhY2UsICJwbGFpbi50eHQiKS53aXRoQnl0ZXMoIngiKQogICAgICAgIHZhbCBsb2NhdGlvbiA9IExpYnJhcnlMb2NhdGlvbihMaWJyYXJ5Um9vdC5BR0VOVCkKCiAgICAgICAgdmFsIGZhaWx1cmUgPSBydW5DYXRjaGluZyB7IGxpYnJhcnlXaXRoKFJlbW92YWxGYWxsYmFjay5Ob25lKS5kZWxldGUobG9jYXRpb24sIGxpc3RPZihpbXBvc3NpYmxlRW50cnkoInBsYWluLnR4dC9pbnNpZGUiKSkpIH0uZXhjZXB0aW9uT3JOdWxsKCkKCiAgICAgICAgYXNzZXJ0VHJ1ZShmYWlsdXJlIGlzIERlbGV0ZUZhaWxlZEV4Y2VwdGlvbikKICAgICAgICBhc3NlcnRFcXVhbHMoRGVsZXRlUmVhc29uLk9USEVSLCAoZmFpbHVyZSBhcyBEZWxldGVGYWlsZWRFeGNlcHRpb24pLnJlYXNvbikKICAgICAgICBhc3NlcnRFcXVhbHMoIk5vdCBhIGRpcmVjdG9yeSIsIGZhaWx1cmUuZGV0YWlsKQogICAgICAgIGFzc2VydFRydWUoRmlsZSh3b3Jrc3BhY2UsICJwbGFpbi50eHQiKS5leGlzdHMoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB0aGUgZmFsbGJhY2sgc3RlcHMgaW4gb25seSBhZnRlciB0aGUgbm9ybWFsIGRlbGV0ZSBmYWlsZWRgKCkgPSBydW5UZXN0IHsKICAgICAgICBGaWxlKHdvcmtzcGFjZSwgInBsYWluLnR4dCIpLndpdGhCeXRlcygieCIpCiAgICAgICAgRmlsZSh3b3Jrc3BhY2UsICJmaW5lLnR4dCIpLndpdGhCeXRlcygieSIpCiAgICAgICAgdmFsIGFza2VkID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICB2YWwgbGlicmFyeSA9IGxpYnJhcnlXaXRoIHsgZmlsZSAtPiBhc2tlZCArPSBmaWxlLm5hbWU7IHRydWUgfQogICAgICAgIHZhbCBsb2NhdGlvbiA9IExpYnJhcnlMb2NhdGlvbihMaWJyYXJ5Um9vdC5BR0VOVCkKCiAgICAgICAgbGlicmFyeS5kZWxldGUobG9jYXRpb24sIGxpc3RPZihpbXBvc3NpYmxlRW50cnkoInBsYWluLnR4dC9pbnNpZGUiKSwgbGlicmFyeS5saXN0KGxvY2F0aW9uKS5maXJzdCB7IGl0Lm5hbWUgPT0gImZpbmUudHh0IiB9KSkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiaW5zaWRlIiksIGFza2VkKQogICAgICAgIGFzc2VydEZhbHNlKEZpbGUod29ya3NwYWNlLCAiZmluZS50eHQiKS5leGlzdHMoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIHJlZnVzZWQgZmFsbGJhY2sga2VlcHMgdGhlIG9yaWdpbmFsIGZhaWx1cmVgKCkgPSBydW5UZXN0IHsKICAgICAgICBGaWxlKHdvcmtzcGFjZSwgInBsYWluLnR4dCIpLndpdGhCeXRlcygieCIpCiAgICAgICAgdmFsIGxpYnJhcnkgPSBsaWJyYXJ5V2l0aCB7IGZhbHNlIH0KCiAgICAgICAgdmFsIGZhaWx1cmUgPSBydW5DYXRjaGluZyB7IGxpYnJhcnkuZGVsZXRlKExpYnJhcnlMb2NhdGlvbihMaWJyYXJ5Um9vdC5BR0VOVCksIGxpc3RPZihpbXBvc3NpYmxlRW50cnkoInBsYWluLnR4dC9pbnNpZGUiKSkpIH0uZXhjZXB0aW9uT3JOdWxsKCkKCiAgICAgICAgYXNzZXJ0VHJ1ZShmYWlsdXJlIGlzIERlbGV0ZUZhaWxlZEV4Y2VwdGlvbikKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBmYWlsdXJlcyBhcmUgZGVzY3JpYmVkIGJ5IHRoZWlyIGtpbmQgYW5kIHNob3duIHJlbGF0aXZlIHRvIHRoZSBkZWxldGVkIGl0ZW1gKCkgewogICAgICAgIHZhbCBkb29tZWQgPSBGaWxlKHdvcmtzcGFjZSwgInByb2plY3QiKQogICAgICAgIHZhbCBuZXN0ZWQgPSBGaWxlKGRvb21lZCwgInNyYy9kZWVwL2EudHh0IikKCiAgICAgICAgdmFsIGRlbmllZCA9IGRvb21lZC5kZXNjcmliZUZhaWx1cmUoQWNjZXNzRGVuaWVkRXhjZXB0aW9uKG5lc3RlZC5wYXRoKSkKICAgICAgICB2YWwgbm90RW1wdHkgPSBkb29tZWQuZGVzY3JpYmVGYWlsdXJlKERpcmVjdG9yeU5vdEVtcHR5RXhjZXB0aW9uKEZpbGUoZG9vbWVkLCAic3JjIikucGF0aCkpCiAgICAgICAgdmFsIG90aGVyID0gZG9vbWVkLmRlc2NyaWJlRmFpbHVyZShJT0V4Y2VwdGlvbigiZGlzayBvbiBmaXJlIikpCgogICAgICAgIGFzc2VydEVxdWFscygicHJvamVjdC9zcmMvZGVlcC9hLnR4dCIsIGRlbmllZC5wYXRoKQogICAgICAgIGFzc2VydEVxdWFscyhEZWxldGVSZWFzb24uUEVSTUlTU0lPTl9ERU5JRUQsIGRlbmllZC5yZWFzb24pCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJwcm9qZWN0L3NyYyIsIG5vdEVtcHR5LnBhdGgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKERlbGV0ZVJlYXNvbi5OT1RfRU1QVFksIG5vdEVtcHR5LnJlYXNvbikKICAgICAgICBhc3NlcnRFcXVhbHMoInByb2plY3QiLCBvdGhlci5wYXRoKQogICAgICAgIGFzc2VydEVxdWFscygiZGlzayBvbiBmaXJlIiwgb3RoZXIuZGV0YWlsKQogICAgfQp9Cg==
+package dev.huecoder.md3agent.data.files
+
+import android.content.ContentResolver
+import kotlinx.coroutines.test.runTest
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+import java.io.File
+import java.io.IOException
+import java.nio.file.AccessDeniedException
+import java.nio.file.DirectoryNotEmptyException
+import java.nio.file.Files
+
+class FileLibraryTest {
+    @get:Rule
+    val temp = TemporaryFolder()
+
+    private val uploads by lazy { temp.newFolder("uploads") }
+    private val workspace by lazy { temp.newFolder("workspace") }
+    private val attachments by lazy { temp.newFolder("attachments") }
+    private var sent = emptyList<SentFile>()
+    private val library by lazy {
+        FileLibrary(object : ContentResolver(null) {}, uploads, workspace, sentFiles = { sent }) { name ->
+            if (name.endsWith(".png") || name.endsWith(".jpg")) "image/png" else "text/plain"
+        }
+    }
+
+    private fun File.withBytes(text: String) = apply { parentFile?.mkdirs(); writeText(text) }
+
+    private fun sentFile(name: String, text: String, byUser: Boolean, at: Long): SentFile {
+        val stored = File(attachments, "$at-$name").withBytes(text)
+        return SentFile(stored.name, ViewableFile(stored, name, "image/png"), byUser, at)
+    }
+
+    @Test
+    fun `media keeps one copy of each picture`() = runTest {
+        File(uploads, "cat.png").withBytes("cat")
+        File(workspace, "plots/cat-copy.png").withBytes("cat")
+        File(workspace, "dog.jpg").withBytes("dog")
+        File(workspace, "notes.txt").withBytes("cat")
+        sent = listOf(sentFile("cat.png", "cat", byUser = true, at = 1), sentFile("bird.png", "bird", byUser = false, at = 2))
+
+        val names = library.media().map { it.name }.sorted()
+
+        assertEquals(3, names.size)
+        assertTrue("dog.jpg" in names && "bird.png" in names)
+    }
+
+    @Test
+    fun `media skips chat pictures whose file is gone`() = runTest {
+        sent = listOf(sentFile("a.png", "a", byUser = true, at = 1), sentFile("b.png", "b", byUser = false, at = 2))
+        File(attachments, "1-a.png").delete()
+
+        assertEquals(listOf("b.png"), library.media().map { it.name })
+    }
+
+    @Test
+    fun `deleting a picture removes every copy of it and nothing else`() = runTest {
+        File(uploads, "cat.png").withBytes("cat")
+        File(workspace, "plots/cat-copy.png").withBytes("cat")
+        File(workspace, "dog.png").withBytes("dog")
+        File(workspace, "notes.txt").withBytes("cat")
+        sent = listOf(sentFile("cat.png", "cat", byUser = true, at = 1))
+        val cat = library.media().first { it.name.startsWith("cat") }
+
+        library.deleteMedia(listOf(cat))
+
+        assertEquals(listOf("dog.png"), library.media().map { it.name })
+        assertFalse(File(uploads, "cat.png").exists())
+        assertFalse(File(workspace, "plots/cat-copy.png").exists())
+        assertFalse(File(attachments, "1-cat.png").exists())
+        assertTrue(File(workspace, "notes.txt").exists())
+    }
+
+    @Test
+    fun `several pictures are deleted in one go`() = runTest {
+        File(uploads, "a.png").withBytes("a")
+        File(uploads, "b.png").withBytes("b")
+        File(uploads, "c.png").withBytes("c")
+        val shown = library.media()
+
+        library.deleteMedia(shown.filter { it.name != "c.png" })
+
+        assertEquals(listOf("c.png"), library.media().map { it.name })
+    }
+
+    @Test
+    fun `deleting a picture that is already gone is not an error`() = runTest {
+        File(uploads, "gone.png").withBytes("x")
+        val shown = library.media()
+        File(uploads, "gone.png").delete()
+
+        library.deleteMedia(shown)
+
+        assertTrue(library.media().isEmpty())
+    }
+
+    @Test
+    fun `entries are keyed by file so chat files with the same name stay apart`() = runTest {
+        sent = listOf(sentFile("shot.png", "a", byUser = true, at = 1), sentFile("shot.png", "b", byUser = true, at = 2))
+
+        val entries = library.list(LibraryLocation(LibraryRoot.MINE, fromChats = true))
+
+        assertEquals(2, entries.map { it.key }.toSet().size)
+    }
+
+    @Test
+    fun `each side sees only the chat files it sent`() = runTest {
+        sent = listOf(sentFile("mine.png", "a", byUser = true, at = 1), sentFile("agents.png", "b", byUser = false, at = 2))
+
+        val mine = library.list(LibraryLocation(LibraryRoot.MINE, fromChats = true)).map { it.name }
+        val agents = library.list(LibraryLocation(LibraryRoot.AGENT, fromChats = true)).map { it.name }
+
+        assertEquals(listOf("mine.png"), mine)
+        assertEquals(listOf("agents.png"), agents)
+        assertEquals(EntryKind.CHAT_FILES, library.list(LibraryLocation(LibraryRoot.MINE)).first().kind)
+    }
+
+    @Test
+    fun `folders come first and hidden files stay hidden`() = runTest {
+        File(workspace, "b.txt").withBytes("b")
+        File(workspace, ".cache/x").withBytes("x")
+        File(workspace, "a-folder").mkdirs()
+
+        val entries = library.list(LibraryLocation(LibraryRoot.AGENT))
+
+        assertEquals(listOf("a-folder", "b.txt"), entries.map { it.name })
+    }
+
+    @Test(expected = IOException::class)
+    fun `locations cannot climb out of their root`() = runTest {
+        library.list(LibraryLocation(LibraryRoot.MINE, listOf("..", "workspace")))
+    }
+
+    @Test(expected = InvalidFileNameException::class)
+    fun `folder names cannot contain slashes`() = runTest {
+        library.createFolder(LibraryLocation(LibraryRoot.MINE), "a/b")
+    }
+
+    @Test
+    fun `rename and delete work inside the user's folder`() = runTest {
+        File(uploads, "draft.md").withBytes("x")
+        val location = LibraryLocation(LibraryRoot.MINE)
+        library.rename(location, library.list(location).single(), "final.md")
+        assertEquals(listOf("final.md"), library.list(location).map { it.name })
+        library.delete(location, library.list(location))
+        assertTrue(library.list(location).isEmpty())
+    }
+
+    @Test
+    fun `a folder with nested content and a read-only directory inside is deleted`() = runTest {
+        File(workspace, "project/src/deep/a.txt").withBytes("a")
+        File(workspace, "project/src/b.txt").withBytes("b")
+        File(workspace, "project/src").setWritable(false)
+        File(workspace, "project/src/deep").setWritable(false)
+        val location = LibraryLocation(LibraryRoot.AGENT)
+
+        library.delete(location, library.list(location))
+
+        assertTrue(library.list(location).isEmpty())
+    }
+
+    @Test
+    fun `deleting a folder removes a symlink inside it but never what it points to`() = runTest {
+        val outside = temp.newFolder("outside").also { File(it, "keep.txt").withBytes("keep") }
+        File(workspace, "linked").mkdirs()
+        Files.createSymbolicLink(File(workspace, "linked/shortcut").toPath(), outside.toPath())
+        val location = LibraryLocation(LibraryRoot.AGENT)
+
+        library.delete(location, library.list(location))
+
+        assertTrue(library.list(location).isEmpty())
+        assertEquals("keep", File(outside, "keep.txt").readText())
+    }
+
+    @Test
+    fun `deleting something that is already gone is not an error`() = runTest {
+        File(uploads, "gone.txt").withBytes("x")
+        val location = LibraryLocation(LibraryRoot.MINE)
+        val listed = library.list(location)
+        File(uploads, "gone.txt").delete()
+
+        library.delete(location, listed)
+
+        assertTrue(library.list(location).isEmpty())
+    }
+
+    @Test
+    fun `the rest of a folder is still deleted when one entry cannot be removed`() {
+        val tree = temp.newFolder("tree")
+        File(tree, "free.txt").withBytes("x")
+        File(tree, "stuck/inner.txt").withBytes("y")
+        File(tree, "other/more.txt").withBytes("z")
+        val stuckFile = File(tree, "stuck/inner.txt").toPath()
+
+        val failure = runCatching {
+            tree.deleteTree { path -> if (path == stuckFile) throw AccessDeniedException(path.toString()) else Files.deleteIfExists(path) }
+        }.exceptionOrNull()
+
+        assertTrue(failure is IOException)
+        assertTrue(!File(tree, "free.txt").exists())
+        assertTrue(!File(tree, "other").exists())
+        assertTrue(File(tree, "stuck/inner.txt").exists())
+        assertTrue(tree.exists())
+    }
+
+    private fun impossibleEntry(name: String) = LibraryEntry(EntryKind.FILE, name, null, 0, 0, isReadOnly = false)
+
+    private fun libraryWith(removal: RemovalFallback) =
+        FileLibrary(object : ContentResolver(null) {}, uploads, workspace, sentFiles = { sent }, removalFallback = removal)
+
+    @Test
+    fun `a delete that cannot be done says what failed and why`() = runTest {
+        File(workspace, "plain.txt").withBytes("x")
+        val location = LibraryLocation(LibraryRoot.AGENT)
+
+        val failure = runCatching { libraryWith(RemovalFallback.None).delete(location, listOf(impossibleEntry("plain.txt/inside"))) }.exceptionOrNull()
+
+        assertTrue(failure is DeleteFailedException)
+        assertEquals(DeleteReason.OTHER, (failure as DeleteFailedException).reason)
+        assertEquals("Not a directory", failure.detail)
+        assertTrue(File(workspace, "plain.txt").exists())
+    }
+
+    @Test
+    fun `the fallback steps in only after the normal delete failed`() = runTest {
+        File(workspace, "plain.txt").withBytes("x")
+        File(workspace, "fine.txt").withBytes("y")
+        val asked = mutableListOf<String>()
+        val library = libraryWith { file -> asked += file.name; true }
+        val location = LibraryLocation(LibraryRoot.AGENT)
+
+        library.delete(location, listOf(impossibleEntry("plain.txt/inside"), library.list(location).first { it.name == "fine.txt" }))
+
+        assertEquals(listOf("inside"), asked)
+        assertFalse(File(workspace, "fine.txt").exists())
+    }
+
+    @Test
+    fun `a refused fallback keeps the original failure`() = runTest {
+        File(workspace, "plain.txt").withBytes("x")
+        val library = libraryWith { false }
+
+        val failure = runCatching { library.delete(LibraryLocation(LibraryRoot.AGENT), listOf(impossibleEntry("plain.txt/inside"))) }.exceptionOrNull()
+
+        assertTrue(failure is DeleteFailedException)
+    }
+
+    @Test
+    fun `failures are described by their kind and shown relative to the deleted item`() {
+        val doomed = File(workspace, "project")
+        val nested = File(doomed, "src/deep/a.txt")
+
+        val denied = doomed.describeFailure(AccessDeniedException(nested.path))
+        val notEmpty = doomed.describeFailure(DirectoryNotEmptyException(File(doomed, "src").path))
+        val other = doomed.describeFailure(IOException("disk on fire"))
+
+        assertEquals("project/src/deep/a.txt", denied.path)
+        assertEquals(DeleteReason.PERMISSION_DENIED, denied.reason)
+        assertEquals("project/src", notEmpty.path)
+        assertEquals(DeleteReason.NOT_EMPTY, notEmpty.reason)
+        assertEquals("project", other.path)
+        assertEquals("disk on fire", other.detail)
+    }
+}

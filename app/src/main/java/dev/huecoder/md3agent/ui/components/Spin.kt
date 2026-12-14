@@ -1,1 +1,30 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuQW5pbWF0YWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5MaW5lYXJFYXNpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUudHdlZW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuTGF1bmNoZWRFZmZlY3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5ncmFwaGljc0xheWVyCmltcG9ydCBrb3RsaW4ubWF0aC5jZWlsCgpAQ29tcG9zYWJsZQpmdW4gTW9kaWZpZXIuc3BpbldoaWxlKGFjdGl2ZTogQm9vbGVhbik6IE1vZGlmaWVyIHsKICAgIHZhbCBhbmdsZSA9IHJlbWVtYmVyIHsgQW5pbWF0YWJsZSgwZikgfQogICAgTGF1bmNoZWRFZmZlY3QoYWN0aXZlKSB7CiAgICAgICAgaWYgKGFjdGl2ZSkgewogICAgICAgICAgICB3aGlsZSAodHJ1ZSkgYW5nbGUuYW5pbWF0ZVRvKGFuZ2xlLnZhbHVlICsgRlVMTF9UVVJOLCB0d2VlbihUVVJOX01TLCBlYXNpbmcgPSBMaW5lYXJFYXNpbmcpKQogICAgICAgIH0gZWxzZSBpZiAoYW5nbGUudmFsdWUgIT0gMGYpIHsKICAgICAgICAgICAgdmFsIHRhcmdldCA9IGNlaWwoYW5nbGUudmFsdWUgLyBGVUxMX1RVUk4pICogRlVMTF9UVVJOCiAgICAgICAgICAgIHZhbCBsZWZ0ID0gKCh0YXJnZXQgLSBhbmdsZS52YWx1ZSkgLyBGVUxMX1RVUk4gKiBUVVJOX01TKS50b0ludCgpLmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICAgICAgYW5nbGUuYW5pbWF0ZVRvKHRhcmdldCwgdHdlZW4obGVmdCwgZWFzaW5nID0gTGluZWFyRWFzaW5nKSkKICAgICAgICAgICAgYW5nbGUuc25hcFRvKDBmKQogICAgICAgIH0KICAgIH0KICAgIHJldHVybiBncmFwaGljc0xheWVyIHsgcm90YXRpb25aID0gYW5nbGUudmFsdWUgfQp9Cgpwcml2YXRlIGNvbnN0IHZhbCBGVUxMX1RVUk4gPSAzNjBmCnByaXZhdGUgY29uc3QgdmFsIFRVUk5fTVMgPSA5MDAK
+package dev.huecoder.md3agent.ui.components
+
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.tween
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.graphicsLayer
+import kotlin.math.ceil
+
+@Composable
+fun Modifier.spinWhile(active: Boolean): Modifier {
+    val angle = remember { Animatable(0f) }
+    LaunchedEffect(active) {
+        if (active) {
+            while (true) angle.animateTo(angle.value + FULL_TURN, tween(TURN_MS, easing = LinearEasing))
+        } else if (angle.value != 0f) {
+            val target = ceil(angle.value / FULL_TURN) * FULL_TURN
+            val left = ((target - angle.value) / FULL_TURN * TURN_MS).toInt().coerceAtLeast(1)
+            angle.animateTo(target, tween(left, easing = LinearEasing))
+            angle.snapTo(0f)
+        }
+    }
+    return graphicsLayer { rotationZ = angle.value }
+}
+
+private const val FULL_TURN = 360f
+private const val TURN_MS = 900

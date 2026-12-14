@@ -1,1 +1,320 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkubmF2aWdhdGlvbgoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5iYWNrZ3JvdW5kCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4U2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5MYXVuY2hlZEVmZmVjdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5jb21wb3NlLmNvbGxlY3RBc1N0YXRlV2l0aExpZmVjeWNsZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LkFwcAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUub25ib2FyZGluZy5PbmJvYXJkaW5nU2NyZWVuCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5kaXN0aW5jdFVudGlsQ2hhbmdlZAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cubWFwCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCmltcG9ydCBhbmRyb2lkeC5uYXZpZ2F0aW9uLk5hdkJhY2tTdGFja0VudHJ5CmltcG9ydCBhbmRyb2lkeC5uYXZpZ2F0aW9uLk5hdkdyYXBoQnVpbGRlcgppbXBvcnQgYW5kcm9pZHgubmF2aWdhdGlvbi5jb21wb3NlLk5hdkhvc3QKaW1wb3J0IGFuZHJvaWR4Lm5hdmlnYXRpb24uY29tcG9zZS5jb21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5uYXZpZ2F0aW9uLmNvbXBvc2UucmVtZW1iZXJOYXZDb250cm9sbGVyCmltcG9ydCBhbmRyb2lkeC5uYXZpZ2F0aW9uLnRvUm91dGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLmNoYXQuQ2hhdFNjcmVlbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUubWFpbi5NYWluU2NyZWVuCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5tb2RlLk1vZGVTY3JlZW4KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlZvaWNlUHVycG9zZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUuc2V0dGluZ3MuQWdlbnRFZGl0b3JTY3JlZW4KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLnNldHRpbmdzLlZvaWNlUGFnZVNjcmVlbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUuc2V0dGluZ3MuTWVtb3J5UGFnZVNjcmVlbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUuc2V0dGluZ3MuQWdlbnRQYWdlU2NyZWVuCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncy5Bc3Npc3RhbnRJbnZva2VTZXR0aW5nc1NjcmVlbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUuc2V0dGluZ3MuQWdlbnRzU2NyZWVuCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5maWxlcy5MaWJyYXJ5TG9jYXRpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmZpbGVzLkxpYnJhcnlSb290CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5maWxlcy5Gb2xkZXJTY3JlZW4KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLmZpbGVzLk1lZGlhU2NyZWVuCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5wbGF5Z3JvdW5kLlBsYXlncm91bmRTY3JlZW4KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLnNldHRpbmdzLkFib3V0U2NyZWVuCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncy5BcHBlYXJhbmNlU2NyZWVuCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncy5DaGF0U2V0dGluZ3NTY3JlZW4KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLnNldHRpbmdzLk1vZGVsc1NjcmVlbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUuc2V0dGluZ3MuUmVtaW5kZXJzU2NyZWVuCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncy5EZXZpY2VBY2Nlc3NTY3JlZW4KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLnNldHRpbmdzLlBob25lVXNlUGFnZVNjcmVlbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUuc2V0dGluZ3MuUGhvbmVVc2VTZXR0aW5nc1NjcmVlbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUuc2V0dGluZ3MuTWVtb3J5U2V0dGluZ3NTY3JlZW4KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLnNldHRpbmdzLlNraWxsc1NjcmVlbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUuc2V0dGluZ3MuVXNhZ2VTY3JlZW4KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLm1haW4uVXBkYXRlRG93bmxvYWREaWFsb2cKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLnNldHRpbmdzLkJhY2t1cFNjcmVlbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUuc2V0dGluZ3MuTmV0d29ya1NldHRpbmdzU2NyZWVuCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncy5Ob3RpZmljYXRpb25TZXR0aW5nc1NjcmVlbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUuc2V0dGluZ3MuUHJvdmlkZXJFZGl0b3JTY3JlZW4KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLnNldHRpbmdzLlNldHRpbmdzRGVzdGluYXRpb25zCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncy5Ub29sU2V0dGluZ3NTY3JlZW4KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLnNldHRpbmdzLk1jcFNlcnZlckVkaXRvclNjcmVlbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUuc2V0dGluZ3MuTWNwU2VydmVyc1NjcmVlbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUuc2V0dGluZ3MuVm9pY2VQcm92aWRlckVkaXRvclNjcmVlbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUuc2V0dGluZ3MuVm9pY2VTZXR0aW5nc1NjcmVlbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmhhcHRpY3MuY2xpY2tIYXB0aWNzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5ob21lLkNoYXRGaWx0ZXIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLmhvbWUuSG9tZVNjcmVlbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUuY2hhdC5saWdodGJveC5Mb2NhbFNob3dJbkNoYXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NpdGlvbkxvY2FsUHJvdmlkZXIKCkBDb21wb3NhYmxlCmZ1biBBcHBOYXZIb3N0KGNoYXRUb09wZW46IFN0cmluZz8sIG9uQ2hhdE9wZW5lZDogKCkgLT4gVW5pdCwgdGFyZ2V0OiBMYXVuY2hUYXJnZXQ/LCBvblRhcmdldEhhbmRsZWQ6ICgpIC0+IFVuaXQpIHsKICAgIHZhbCBjb250YWluZXIgPSAoTG9jYWxDb250ZXh0LmN1cnJlbnQuYXBwbGljYXRpb25Db250ZXh0IGFzIEFwcCkuY29udGFpbmVyCiAgICB2YWwgb25ib2FyZGVkIGJ5IHJlbWVtYmVyKGNvbnRhaW5lcikgeyBjb250YWluZXIuc2V0dGluZ3Muc2V0dGluZ3MubWFwIHsgaXQubW9kZS5vbmJvYXJkZWQgfS5kaXN0aW5jdFVudGlsQ2hhbmdlZCgpIH0KICAgICAgICAuY29sbGVjdEFzU3RhdGVXaXRoTGlmZWN5Y2xlKGluaXRpYWxWYWx1ZSA9IG51bGwpCiAgICB2YWwgc3RhcnQgPSByZW1lbWJlcihvbmJvYXJkZWQgIT0gbnVsbCkgeyBvbmJvYXJkZWQ/LmxldCB7IGlmIChpdCkgSG9tZVJvdXRlIGVsc2UgT25ib2FyZGluZ1JvdXRlKCkgfSB9CiAgICBpZiAoc3RhcnQgPT0gbnVsbCkgewogICAgICAgIEJveChNb2RpZmllci5maWxsTWF4U2l6ZSgpLmJhY2tncm91bmQoTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlKSkKICAgICAgICByZXR1cm4KICAgIH0KICAgIEFwcE5hdkdyYXBoKHN0YXJ0LCBjaGF0VG9PcGVuLCBvbkNoYXRPcGVuZWQsIHRhcmdldCwgb25UYXJnZXRIYW5kbGVkKQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBBcHBOYXZHcmFwaChzdGFydDogQW55LCBjaGF0VG9PcGVuOiBTdHJpbmc/LCBvbkNoYXRPcGVuZWQ6ICgpIC0+IFVuaXQsIHRhcmdldDogTGF1bmNoVGFyZ2V0Pywgb25UYXJnZXRIYW5kbGVkOiAoKSAtPiBVbml0KSB7CiAgICB2YWwgY29udGFpbmVyID0gKExvY2FsQ29udGV4dC5jdXJyZW50LmFwcGxpY2F0aW9uQ29udGV4dCBhcyBBcHApLmNvbnRhaW5lcgogICAgdmFsIHNjb3BlID0gcmVtZW1iZXJDb3JvdXRpbmVTY29wZSgpCiAgICB2YWwgbmF2Q29udHJvbGxlciA9IHJlbWVtYmVyTmF2Q29udHJvbGxlcigpCiAgICB2YWwgYmFja01vdGlvbiA9IHJlbWVtYmVyQmFja01vdGlvbihuYXZDb250cm9sbGVyKQogICAgdmFyIGhvbWVSZXF1ZXN0IGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2Y8TGF1bmNoVGFyZ2V0Pz4obnVsbCkgfQogICAgVXBkYXRlRG93bmxvYWREaWFsb2coY29udGFpbmVyLnVwZGF0ZURvd25sb2FkZXIpCiAgICBMYXVuY2hlZEVmZmVjdChjaGF0VG9PcGVuKSB7CiAgICAgICAgdmFsIGNoYXRJZCA9IGNoYXRUb09wZW4gPzogcmV0dXJuQExhdW5jaGVkRWZmZWN0CiAgICAgICAgbmF2Q29udHJvbGxlci5uYXZpZ2F0ZShDaGF0Um91dGUoY2hhdElkKSkgeyBwb3BVcFRvKEhvbWVSb3V0ZSkgfQogICAgICAgIG9uQ2hhdE9wZW5lZCgpCiAgICB9CiAgICBMYXVuY2hlZEVmZmVjdCh0YXJnZXQpIHsKICAgICAgICB2YWwgcmVxdWVzdGVkID0gdGFyZ2V0ID86IHJldHVybkBMYXVuY2hlZEVmZmVjdAogICAgICAgIG5hdkNvbnRyb2xsZXIucG9wQmFja1N0YWNrKEhvbWVSb3V0ZSwgaW5jbHVzaXZlID0gZmFsc2UpCiAgICAgICAgaG9tZVJlcXVlc3QgPSByZXF1ZXN0ZWQKICAgICAgICBvblRhcmdldEhhbmRsZWQoKQogICAgfQogICAgQ29tcG9zaXRpb25Mb2NhbFByb3ZpZGVyKExvY2FsU2hvd0luQ2hhdCBwcm92aWRlcyB7IG9yaWdpbiAtPiBuYXZDb250cm9sbGVyLm5hdmlnYXRlKENoYXRSb3V0ZShvcmlnaW4uY2hhdElkLCBmb2N1c01lc3NhZ2VJZCA9IG9yaWdpbi5tZXNzYWdlSWQpKSB9KSB7CiAgICBOYXZIb3N0KAogICAgICAgIG5hdkNvbnRyb2xsZXIgPSBuYXZDb250cm9sbGVyLAogICAgICAgIHN0YXJ0RGVzdGluYXRpb24gPSBzdGFydCwKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmJhY2tTdGFnZShiYWNrTW90aW9uKS5jbGlja0hhcHRpY3MoKSwKICAgICAgICBlbnRlclRyYW5zaXRpb24gPSBOYXZUcmFuc2l0aW9ucy5lbnRlciwKICAgICAgICBleGl0VHJhbnNpdGlvbiA9IE5hdlRyYW5zaXRpb25zLmV4aXQsCiAgICAgICAgcG9wRW50ZXJUcmFuc2l0aW9uID0gTmF2VHJhbnNpdGlvbnMucG9wRW50ZXIsCiAgICAgICAgcG9wRXhpdFRyYW5zaXRpb24gPSBOYXZUcmFuc2l0aW9ucy5wb3BFeGl0LAogICAgICAgIHByZWRpY3RpdmVQb3BFbnRlclRyYW5zaXRpb24gPSBOYXZUcmFuc2l0aW9ucy5wcmVkaWN0aXZlUG9wRW50ZXIsCiAgICAgICAgcHJlZGljdGl2ZVBvcEV4aXRUcmFuc2l0aW9uID0gTmF2VHJhbnNpdGlvbnMucHJlZGljdGl2ZVBvcEV4aXQsCiAgICApIHsKICAgICAgICBzY3JlZW48SG9tZVJvdXRlPihiYWNrTW90aW9uKSB7CiAgICAgICAgICAgIE1haW5TY3JlZW4oCiAgICAgICAgICAgICAgICByZXF1ZXN0ID0gaG9tZVJlcXVlc3QsCiAgICAgICAgICAgICAgICBvblJlcXVlc3RIYW5kbGVkID0geyBob21lUmVxdWVzdCA9IG51bGwgfSwKICAgICAgICAgICAgICAgIG9uT3BlbkNoYXQgPSB7IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoQ2hhdFJvdXRlKGl0KSkgfSwKICAgICAgICAgICAgICAgIG9uT3Blbk1lc3NhZ2UgPSB7IGNoYXRJZCwgbWVzc2FnZUlkIC0+IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoQ2hhdFJvdXRlKGNoYXRJZCwgZm9jdXNNZXNzYWdlSWQgPSBtZXNzYWdlSWQpKSB9LAogICAgICAgICAgICAgICAgb25PcGVuRm9sZGVyID0geyByb290IC0+IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoRm9sZGVyUm91dGUocm9vdC5uYW1lKSkgfSwKICAgICAgICAgICAgICAgIG9uT3Blbk1lZGlhID0geyBuYXZDb250cm9sbGVyLm5hdmlnYXRlKE1lZGlhUm91dGUpIH0sCiAgICAgICAgICAgICAgICBvbk9wZW5Db2xsZWN0aW9uID0geyBmaWx0ZXIgLT4KICAgICAgICAgICAgICAgICAgICB3aGVuIChmaWx0ZXIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgaXMgQ2hhdEZpbHRlci5Gb2xkZXIgLT4gbmF2Q29udHJvbGxlci5uYXZpZ2F0ZShDaGF0Q29sbGVjdGlvblJvdXRlKENvbGxlY3Rpb25LaW5kLkZPTERFUiwgZmlsdGVyLmlkKSkKICAgICAgICAgICAgICAgICAgICAgICAgQ2hhdEZpbHRlci5BcmNoaXZlIC0+IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoQ2hhdENvbGxlY3Rpb25Sb3V0ZShDb2xsZWN0aW9uS2luZC5BUkNISVZFKSkKICAgICAgICAgICAgICAgICAgICAgICAgQ2hhdEZpbHRlci5UcmFzaCAtPiBuYXZDb250cm9sbGVyLm5hdmlnYXRlKENoYXRDb2xsZWN0aW9uUm91dGUoQ29sbGVjdGlvbktpbmQuVFJBU0gpKQogICAgICAgICAgICAgICAgICAgICAgICBDaGF0RmlsdGVyLkFsbCAtPiBVbml0CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgIHNldHRpbmdzRGVzdGluYXRpb25zID0gU2V0dGluZ3NEZXN0aW5hdGlvbnMoCiAgICAgICAgICAgICAgICAgICAgbW9kZWxzID0geyBuYXZDb250cm9sbGVyLm5hdmlnYXRlKE1vZGVsc1JvdXRlKSB9LAogICAgICAgICAgICAgICAgICAgIGFwcGVhcmFuY2UgPSB7IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoQXBwZWFyYW5jZVJvdXRlKSB9LAogICAgICAgICAgICAgICAgICAgIGNoYXQgPSB7IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoQ2hhdFNldHRpbmdzUm91dGUpIH0sCiAgICAgICAgICAgICAgICAgICAgYWJvdXQgPSB7IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoQWJvdXRSb3V0ZSkgfSwKICAgICAgICAgICAgICAgICAgICBhZ2VudCA9IHsgbmF2Q29udHJvbGxlci5uYXZpZ2F0ZShBZ2VudHNSb3V0ZSkgfSwKICAgICAgICAgICAgICAgICAgICBtZW1vcnkgPSB7IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoTWVtb3J5U2V0dGluZ3NSb3V0ZSkgfSwKICAgICAgICAgICAgICAgICAgICBuZXR3b3JrID0geyBuYXZDb250cm9sbGVyLm5hdmlnYXRlKE5ldHdvcmtTZXR0aW5nc1JvdXRlKSB9LAogICAgICAgICAgICAgICAgICAgIHRvb2xzID0geyBuYXZDb250cm9sbGVyLm5hdmlnYXRlKFRvb2xTZXR0aW5nc1JvdXRlKSB9LAogICAgICAgICAgICAgICAgICAgIHJlbWluZGVycyA9IHsgbmF2Q29udHJvbGxlci5uYXZpZ2F0ZShSZW1pbmRlcnNSb3V0ZSkgfSwKICAgICAgICAgICAgICAgICAgICB2b2ljZSA9IHsgbmF2Q29udHJvbGxlci5uYXZpZ2F0ZShWb2ljZVNldHRpbmdzUm91dGUpIH0sCiAgICAgICAgICAgICAgICAgICAgYWNjZXNzID0geyBuYXZDb250cm9sbGVyLm5hdmlnYXRlKERldmljZUFjY2Vzc1JvdXRlKSB9LAogICAgICAgICAgICAgICAgICAgIG5vdGlmaWNhdGlvbnMgPSB7IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoTm90aWZpY2F0aW9uU2V0dGluZ3NSb3V0ZSkgfSwKICAgICAgICAgICAgICAgICAgICBhc3Npc3RhbnRJbnZva2UgPSB7IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoQXNzaXN0YW50SW52b2tlUm91dGUpIH0sCiAgICAgICAgICAgICAgICAgICAgcGhvbmVVc2UgPSB7IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoUGhvbmVVc2VSb3V0ZSkgfSwKICAgICAgICAgICAgICAgICAgICBtY3AgPSB7IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoTWNwU2VydmVyc1JvdXRlKSB9LAogICAgICAgICAgICAgICAgICAgIHNraWxscyA9IHsgbmF2Q29udHJvbGxlci5uYXZpZ2F0ZShTa2lsbHNSb3V0ZSkgfSwKICAgICAgICAgICAgICAgICAgICB1c2FnZSA9IHsgbmF2Q29udHJvbGxlci5uYXZpZ2F0ZShVc2FnZVJvdXRlKSB9LAogICAgICAgICAgICAgICAgICAgIGJhY2t1cCA9IHsgbmF2Q29udHJvbGxlci5uYXZpZ2F0ZShCYWNrdXBSb3V0ZSkgfSwKICAgICAgICAgICAgICAgICAgICBtb2RlID0geyBuYXZDb250cm9sbGVyLm5hdmlnYXRlKE1vZGVSb3V0ZSkgfSwKICAgICAgICAgICAgICAgICAgICBlZGl0QWdlbnQgPSB7IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoQWdlbnRFZGl0b3JSb3V0ZShpdCkpIH0sCiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIHNjcmVlbjxDaGF0Q29sbGVjdGlvblJvdXRlPihiYWNrTW90aW9uKSB7IGVudHJ5IC0+CiAgICAgICAgICAgIHZhbCByb3V0ZSA9IGVudHJ5LnRvUm91dGU8Q2hhdENvbGxlY3Rpb25Sb3V0ZT4oKQogICAgICAgICAgICBIb21lU2NyZWVuKAogICAgICAgICAgICAgICAgb25PcGVuQ2hhdCA9IHsgbmF2Q29udHJvbGxlci5uYXZpZ2F0ZShDaGF0Um91dGUoaXQpKSB9LAogICAgICAgICAgICAgICAgb25PcGVuTWVzc2FnZSA9IHsgY2hhdElkLCBtZXNzYWdlSWQgLT4gbmF2Q29udHJvbGxlci5uYXZpZ2F0ZShDaGF0Um91dGUoY2hhdElkLCBmb2N1c01lc3NhZ2VJZCA9IG1lc3NhZ2VJZCkpIH0sCiAgICAgICAgICAgICAgICBvbk9wZW5TZXR0aW5ncyA9IG5hdkNvbnRyb2xsZXI6OnBvcEJhY2tTdGFjaywKICAgICAgICAgICAgICAgIGNvbGxlY3Rpb24gPSB3aGVuIChyb3V0ZS5raW5kKSB7CiAgICAgICAgICAgICAgICAgICAgQ29sbGVjdGlvbktpbmQuRk9MREVSIC0+IENoYXRGaWx0ZXIuRm9sZGVyKHJvdXRlLmZvbGRlcklkLm9yRW1wdHkoKSkKICAgICAgICAgICAgICAgICAgICBDb2xsZWN0aW9uS2luZC5BUkNISVZFIC0+IENoYXRGaWx0ZXIuQXJjaGl2ZQogICAgICAgICAgICAgICAgICAgIENvbGxlY3Rpb25LaW5kLlRSQVNIIC0+IENoYXRGaWx0ZXIuVHJhc2gKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICBvbkJhY2sgPSBuYXZDb250cm9sbGVyOjpwb3BCYWNrU3RhY2ssCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgc2NyZWVuPENoYXRSb3V0ZT4oYmFja01vdGlvbikgeyBlbnRyeSAtPgogICAgICAgICAgICB2YWwgcm91dGUgPSBlbnRyeS50b1JvdXRlPENoYXRSb3V0ZT4oKQogICAgICAgICAgICBDaGF0U2NyZWVuKAogICAgICAgICAgICAgICAgY2hhdElkID0gcm91dGUuY2hhdElkLAogICAgICAgICAgICAgICAgZm9jdXNNZXNzYWdlSWQgPSByb3V0ZS5mb2N1c01lc3NhZ2VJZCwKICAgICAgICAgICAgICAgIG9uQmFjayA9IG5hdkNvbnRyb2xsZXI6OnBvcEJhY2tTdGFjaywKICAgICAgICAgICAgICAgIG9uT3BlbkNoYXQgPSB7IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoQ2hhdFJvdXRlKGl0KSkgfSwKICAgICAgICAgICAgICAgIG9uT3BlbkZvbGRlciA9IHsgbmF2Q29udHJvbGxlci5uYXZpZ2F0ZShpdC50b1JvdXRlKCkpIH0sCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgc2NyZWVuPFByb3ZpZGVyRWRpdG9yUm91dGU+KGJhY2tNb3Rpb24pIHsgZW50cnkgLT4KICAgICAgICAgICAgUHJvdmlkZXJFZGl0b3JTY3JlZW4ocHJvdmlkZXJJZCA9IGVudHJ5LnRvUm91dGU8UHJvdmlkZXJFZGl0b3JSb3V0ZT4oKS5wcm92aWRlcklkLCBvbkRvbmUgPSBuYXZDb250cm9sbGVyOjpwb3BCYWNrU3RhY2spCiAgICAgICAgfQogICAgICAgIHNjcmVlbjxBZ2VudHNSb3V0ZT4oYmFja01vdGlvbikgewogICAgICAgICAgICBBZ2VudHNTY3JlZW4ob25CYWNrID0gbmF2Q29udHJvbGxlcjo6cG9wQmFja1N0YWNrLCBvbkVkaXRBZ2VudCA9IHsgbmF2Q29udHJvbGxlci5uYXZpZ2F0ZShBZ2VudEVkaXRvclJvdXRlKGl0KSkgfSkKICAgICAgICB9CiAgICAgICAgc2NyZWVuPEFnZW50RWRpdG9yUm91dGU+KGJhY2tNb3Rpb24pIHsgZW50cnkgLT4KICAgICAgICAgICAgQWdlbnRFZGl0b3JTY3JlZW4oCiAgICAgICAgICAgICAgICBhZ2VudElkID0gZW50cnkudG9Sb3V0ZTxBZ2VudEVkaXRvclJvdXRlPigpLmFnZW50SWQsCiAgICAgICAgICAgICAgICBvbk9wZW5QYWdlID0geyBuYXZDb250cm9sbGVyLm5hdmlnYXRlKEFnZW50UGFnZVJvdXRlKGl0KSkgfSwKICAgICAgICAgICAgICAgIG9uRG9uZSA9IG5hdkNvbnRyb2xsZXI6OnBvcEJhY2tTdGFjaywKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICBzY3JlZW48QWdlbnRQYWdlUm91dGU+KGJhY2tNb3Rpb24pIHsgZW50cnkgLT4KICAgICAgICAgICAgdmFsIGVkaXRvciA9IHJlbWVtYmVyKGVudHJ5KSB7IG5hdkNvbnRyb2xsZXIuZ2V0QmFja1N0YWNrRW50cnk8QWdlbnRFZGl0b3JSb3V0ZT4oKSB9CiAgICAgICAgICAgIEFnZW50UGFnZVNjcmVlbigKICAgICAgICAgICAgICAgIHBhZ2UgPSBlbnRyeS50b1JvdXRlPEFnZW50UGFnZVJvdXRlPigpLnBhZ2UsCiAgICAgICAgICAgICAgICBvd25lciA9IGVkaXRvciwKICAgICAgICAgICAgICAgIG9uQmFjayA9IG5hdkNvbnRyb2xsZXI6OnBvcEJhY2tTdGFjaywKICAgICAgICAgICAgICAgIG9uRG9uZSA9IHsgbmF2Q29udHJvbGxlci5wb3BCYWNrU3RhY2s8QWdlbnRFZGl0b3JSb3V0ZT4oaW5jbHVzaXZlID0gdHJ1ZSkgfSwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICBzY3JlZW48TW9kZVJvdXRlPihiYWNrTW90aW9uKSB7CiAgICAgICAgICAgIE1vZGVTY3JlZW4oCiAgICAgICAgICAgICAgICBvbkJhY2sgPSBuYXZDb250cm9sbGVyOjpwb3BCYWNrU3RhY2ssCiAgICAgICAgICAgICAgICBvblJldGFrZVN1cnZleSA9IHsgbmF2Q29udHJvbGxlci5uYXZpZ2F0ZShPbmJvYXJkaW5nUm91dGUocmV0YWtlID0gdHJ1ZSkpIH0sCiAgICAgICAgICAgICAgICBvblJldGFrZU9uYm9hcmRpbmcgPSB7IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoT25ib2FyZGluZ1JvdXRlKHJlcGxheSA9IHRydWUpKSB9LAogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIHNjcmVlbjxPbmJvYXJkaW5nUm91dGU+KGJhY2tNb3Rpb24pIHsgZW50cnkgLT4KICAgICAgICAgICAgdmFsIHJvdXRlID0gZW50cnkudG9Sb3V0ZTxPbmJvYXJkaW5nUm91dGU+KCkKICAgICAgICAgICAgT25ib2FyZGluZ1NjcmVlbigKICAgICAgICAgICAgICAgIHJldGFrZSA9IHJvdXRlLnJldGFrZSwKICAgICAgICAgICAgICAgIG9uQ3VzdG9tUHJvdmlkZXIgPSB7IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoUHJvdmlkZXJFZGl0b3JSb3V0ZSgpKSB9LAogICAgICAgICAgICAgICAgb25GaW5pc2hlZCA9IHsgb3BlbkNoYXQgLT4KICAgICAgICAgICAgICAgICAgICBpZiAocm91dGUucmV0YWtlIHx8IHJvdXRlLnJlcGxheSkgewogICAgICAgICAgICAgICAgICAgICAgICBuYXZDb250cm9sbGVyLnBvcEJhY2tTdGFjaygpCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgbmF2Q29udHJvbGxlci5uYXZpZ2F0ZShIb21lUm91dGUpIHsgcG9wVXBUbzxPbmJvYXJkaW5nUm91dGU+IHsgaW5jbHVzaXZlID0gdHJ1ZSB9IH0KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKG9wZW5DaGF0KSBzY29wZS5sYXVuY2ggeyBpZiAoY29udGFpbmVyLnNldHRpbmdzLmN1cnJlbnQoKS5wcm92aWRlcnMuaXNOb3RFbXB0eSgpKSBuYXZDb250cm9sbGVyLm5hdmlnYXRlKENoYXRSb3V0ZSgpKSB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICBzY3JlZW48TWVtb3J5U2V0dGluZ3NSb3V0ZT4oYmFja01vdGlvbikgewogICAgICAgICAgICBNZW1vcnlTZXR0aW5nc1NjcmVlbihvbkJhY2sgPSBuYXZDb250cm9sbGVyOjpwb3BCYWNrU3RhY2ssIG9uT3BlblBhZ2UgPSB7IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoTWVtb3J5UGFnZVJvdXRlKGl0KSkgfSkKICAgICAgICB9CiAgICAgICAgc2NyZWVuPE1lbW9yeVBhZ2VSb3V0ZT4oYmFja01vdGlvbikgeyBlbnRyeSAtPgogICAgICAgICAgICB2YWwgbWVtb3J5ID0gcmVtZW1iZXIoZW50cnkpIHsgbmF2Q29udHJvbGxlci5nZXRCYWNrU3RhY2tFbnRyeTxNZW1vcnlTZXR0aW5nc1JvdXRlPigpIH0KICAgICAgICAgICAgTWVtb3J5UGFnZVNjcmVlbigKICAgICAgICAgICAgICAgIHBhZ2UgPSBlbnRyeS50b1JvdXRlPE1lbW9yeVBhZ2VSb3V0ZT4oKS5wYWdlLAogICAgICAgICAgICAgICAgb3duZXIgPSBtZW1vcnksCiAgICAgICAgICAgICAgICBvbkJhY2sgPSBuYXZDb250cm9sbGVyOjpwb3BCYWNrU3RhY2ssCiAgICAgICAgICAgICAgICBvbkRvbmUgPSB7IG5hdkNvbnRyb2xsZXIucG9wQmFja1N0YWNrPE1lbW9yeVNldHRpbmdzUm91dGU+KGluY2x1c2l2ZSA9IHRydWUpIH0sCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgc2NyZWVuPE5ldHdvcmtTZXR0aW5nc1JvdXRlPihiYWNrTW90aW9uKSB7IE5ldHdvcmtTZXR0aW5nc1NjcmVlbihvbkJhY2sgPSBuYXZDb250cm9sbGVyOjpwb3BCYWNrU3RhY2spIH0KICAgICAgICBzY3JlZW48VG9vbFNldHRpbmdzUm91dGU+KGJhY2tNb3Rpb24pIHsgVG9vbFNldHRpbmdzU2NyZWVuKG9uQmFjayA9IG5hdkNvbnRyb2xsZXI6OnBvcEJhY2tTdGFjaykgfQogICAgICAgIHNjcmVlbjxTa2lsbHNSb3V0ZT4oYmFja01vdGlvbikgeyBTa2lsbHNTY3JlZW4ob25CYWNrID0gbmF2Q29udHJvbGxlcjo6cG9wQmFja1N0YWNrKSB9CiAgICAgICAgc2NyZWVuPFVzYWdlUm91dGU+KGJhY2tNb3Rpb24pIHsgVXNhZ2VTY3JlZW4ob25CYWNrID0gbmF2Q29udHJvbGxlcjo6cG9wQmFja1N0YWNrKSB9CiAgICAgICAgc2NyZWVuPEJhY2t1cFJvdXRlPihiYWNrTW90aW9uKSB7IEJhY2t1cFNjcmVlbihvbkJhY2sgPSBuYXZDb250cm9sbGVyOjpwb3BCYWNrU3RhY2spIH0KICAgICAgICBzY3JlZW48UmVtaW5kZXJzUm91dGU+KGJhY2tNb3Rpb24pIHsgUmVtaW5kZXJzU2NyZWVuKG9uQmFjayA9IG5hdkNvbnRyb2xsZXI6OnBvcEJhY2tTdGFjaykgfQogICAgICAgIHNjcmVlbjxEZXZpY2VBY2Nlc3NSb3V0ZT4oYmFja01vdGlvbikgeyBEZXZpY2VBY2Nlc3NTY3JlZW4ob25CYWNrID0gbmF2Q29udHJvbGxlcjo6cG9wQmFja1N0YWNrKSB9CiAgICAgICAgc2NyZWVuPE5vdGlmaWNhdGlvblNldHRpbmdzUm91dGU+KGJhY2tNb3Rpb24pIHsgTm90aWZpY2F0aW9uU2V0dGluZ3NTY3JlZW4ob25CYWNrID0gbmF2Q29udHJvbGxlcjo6cG9wQmFja1N0YWNrKSB9CiAgICAgICAgc2NyZWVuPEFzc2lzdGFudEludm9rZVJvdXRlPihiYWNrTW90aW9uKSB7IEFzc2lzdGFudEludm9rZVNldHRpbmdzU2NyZWVuKG9uQmFjayA9IG5hdkNvbnRyb2xsZXI6OnBvcEJhY2tTdGFjaykgfQogICAgICAgIHNjcmVlbjxQaG9uZVVzZVJvdXRlPihiYWNrTW90aW9uKSB7CiAgICAgICAgICAgIFBob25lVXNlU2V0dGluZ3NTY3JlZW4ob25CYWNrID0gbmF2Q29udHJvbGxlcjo6cG9wQmFja1N0YWNrLCBvbk9wZW5QYWdlID0geyBuYXZDb250cm9sbGVyLm5hdmlnYXRlKFBob25lVXNlUGFnZVJvdXRlKGl0KSkgfSkKICAgICAgICB9CiAgICAgICAgc2NyZWVuPFBob25lVXNlUGFnZVJvdXRlPihiYWNrTW90aW9uKSB7IGVudHJ5IC0+CiAgICAgICAgICAgIHZhbCBwaG9uZVVzZSA9IHJlbWVtYmVyKGVudHJ5KSB7IG5hdkNvbnRyb2xsZXIuZ2V0QmFja1N0YWNrRW50cnk8UGhvbmVVc2VSb3V0ZT4oKSB9CiAgICAgICAgICAgIFBob25lVXNlUGFnZVNjcmVlbigKICAgICAgICAgICAgICAgIHBhZ2UgPSBlbnRyeS50b1JvdXRlPFBob25lVXNlUGFnZVJvdXRlPigpLnBhZ2UsCiAgICAgICAgICAgICAgICBvd25lciA9IHBob25lVXNlLAogICAgICAgICAgICAgICAgb25CYWNrID0gbmF2Q29udHJvbGxlcjo6cG9wQmFja1N0YWNrLAogICAgICAgICAgICAgICAgb25Eb25lID0geyBuYXZDb250cm9sbGVyLnBvcEJhY2tTdGFjazxQaG9uZVVzZVJvdXRlPihpbmNsdXNpdmUgPSB0cnVlKSB9LAogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIHNjcmVlbjxBcHBlYXJhbmNlUm91dGU+KGJhY2tNb3Rpb24pIHsgQXBwZWFyYW5jZVNjcmVlbihvbkJhY2sgPSBuYXZDb250cm9sbGVyOjpwb3BCYWNrU3RhY2spIH0KICAgICAgICBzY3JlZW48Q2hhdFNldHRpbmdzUm91dGU+KGJhY2tNb3Rpb24pIHsgQ2hhdFNldHRpbmdzU2NyZWVuKG9uQmFjayA9IG5hdkNvbnRyb2xsZXI6OnBvcEJhY2tTdGFjaykgfQogICAgICAgIHNjcmVlbjxBYm91dFJvdXRlPihiYWNrTW90aW9uKSB7CiAgICAgICAgICAgIEFib3V0U2NyZWVuKAogICAgICAgICAgICAgICAgb25CYWNrID0gbmF2Q29udHJvbGxlcjo6cG9wQmFja1N0YWNrLAogICAgICAgICAgICAgICAgb25TZWNyZXQgPSB7IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoUGxheWdyb3VuZFJvdXRlKSB9LAogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIHNjcmVlbjxQbGF5Z3JvdW5kUm91dGU+KGJhY2tNb3Rpb24pIHsgUGxheWdyb3VuZFNjcmVlbigpIH0KICAgICAgICBzY3JlZW48TWVkaWFSb3V0ZT4oYmFja01vdGlvbikgeyBNZWRpYVNjcmVlbihvbkJhY2sgPSBuYXZDb250cm9sbGVyOjpwb3BCYWNrU3RhY2spIH0KICAgICAgICBzY3JlZW48Rm9sZGVyUm91dGU+KGJhY2tNb3Rpb24pIHsgZW50cnkgLT4KICAgICAgICAgICAgdmFsIHJvdXRlID0gZW50cnkudG9Sb3V0ZTxGb2xkZXJSb3V0ZT4oKQogICAgICAgICAgICBGb2xkZXJTY3JlZW4oCiAgICAgICAgICAgICAgICBsb2NhdGlvbiA9IHJvdXRlLnRvTG9jYXRpb24oKSwKICAgICAgICAgICAgICAgIG9uT3BlbiA9IHsgbmF2Q29udHJvbGxlci5uYXZpZ2F0ZShpdC50b1JvdXRlKCkpIH0sCiAgICAgICAgICAgICAgICBvbkJhY2sgPSBuYXZDb250cm9sbGVyOjpwb3BCYWNrU3RhY2ssCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgc2NyZWVuPE1vZGVsc1JvdXRlPihiYWNrTW90aW9uKSB7CiAgICAgICAgICAgIE1vZGVsc1NjcmVlbigKICAgICAgICAgICAgICAgIG9uQmFjayA9IG5hdkNvbnRyb2xsZXI6OnBvcEJhY2tTdGFjaywKICAgICAgICAgICAgICAgIG9uRWRpdFByb3ZpZGVyID0geyBuYXZDb250cm9sbGVyLm5hdmlnYXRlKFByb3ZpZGVyRWRpdG9yUm91dGUoaXQpKSB9LAogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIHNjcmVlbjxWb2ljZVNldHRpbmdzUm91dGU+KGJhY2tNb3Rpb24pIHsKICAgICAgICAgICAgVm9pY2VTZXR0aW5nc1NjcmVlbihvbkJhY2sgPSBuYXZDb250cm9sbGVyOjpwb3BCYWNrU3RhY2ssIG9uT3BlblBhZ2UgPSB7IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoVm9pY2VQYWdlUm91dGUoaXQpKSB9KQogICAgICAgIH0KICAgICAgICBzY3JlZW48Vm9pY2VQYWdlUm91dGU+KGJhY2tNb3Rpb24pIHsgZW50cnkgLT4KICAgICAgICAgICAgVm9pY2VQYWdlU2NyZWVuKAogICAgICAgICAgICAgICAgcGFnZSA9IGVudHJ5LnRvUm91dGU8Vm9pY2VQYWdlUm91dGU+KCkucGFnZSwKICAgICAgICAgICAgICAgIG9uQmFjayA9IG5hdkNvbnRyb2xsZXI6OnBvcEJhY2tTdGFjaywKICAgICAgICAgICAgICAgIG9uRWRpdFByb3ZpZGVyID0geyBpZCwgcHVycG9zZSAtPiBuYXZDb250cm9sbGVyLm5hdmlnYXRlKFZvaWNlUHJvdmlkZXJFZGl0b3JSb3V0ZShpZCwgc3BlZWNoID0gcHVycG9zZSA9PSBWb2ljZVB1cnBvc2UuU1BFRUNIKSkgfSwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICBzY3JlZW48TWNwU2VydmVyc1JvdXRlPihiYWNrTW90aW9uKSB7CiAgICAgICAgICAgIE1jcFNlcnZlcnNTY3JlZW4oCiAgICAgICAgICAgICAgICBvbkJhY2sgPSBuYXZDb250cm9sbGVyOjpwb3BCYWNrU3RhY2ssCiAgICAgICAgICAgICAgICBvbkVkaXRTZXJ2ZXIgPSB7IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoTWNwU2VydmVyRWRpdG9yUm91dGUoaXQpKSB9LAogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIHNjcmVlbjxNY3BTZXJ2ZXJFZGl0b3JSb3V0ZT4oYmFja01vdGlvbikgeyBlbnRyeSAtPgogICAgICAgICAgICBNY3BTZXJ2ZXJFZGl0b3JTY3JlZW4oc2VydmVySWQgPSBlbnRyeS50b1JvdXRlPE1jcFNlcnZlckVkaXRvclJvdXRlPigpLnNlcnZlcklkLCBvbkRvbmUgPSBuYXZDb250cm9sbGVyOjpwb3BCYWNrU3RhY2spCiAgICAgICAgfQogICAgICAgIHNjcmVlbjxWb2ljZVByb3ZpZGVyRWRpdG9yUm91dGU+KGJhY2tNb3Rpb24pIHsgZW50cnkgLT4KICAgICAgICAgICAgdmFsIHJvdXRlID0gZW50cnkudG9Sb3V0ZTxWb2ljZVByb3ZpZGVyRWRpdG9yUm91dGU+KCkKICAgICAgICAgICAgVm9pY2VQcm92aWRlckVkaXRvclNjcmVlbihwcm92aWRlcklkID0gcm91dGUucHJvdmlkZXJJZCwgcHVycG9zZSA9IGlmIChyb3V0ZS5zcGVlY2gpIFZvaWNlUHVycG9zZS5TUEVFQ0ggZWxzZSBWb2ljZVB1cnBvc2UuUkVDT0dOSVRJT04sIG9uRG9uZSA9IG5hdkNvbnRyb2xsZXI6OnBvcEJhY2tTdGFjaykKICAgICAgICB9CiAgICB9CiAgICB9Cn0KCnByaXZhdGUgZnVuIEZvbGRlclJvdXRlLnRvTG9jYXRpb24oKSA9IExpYnJhcnlMb2NhdGlvbigKICAgIHJvb3QgPSBMaWJyYXJ5Um9vdC52YWx1ZU9mKHJvb3QpLAogICAgc2VnbWVudHMgPSBwYXRoLnNwbGl0KFBBVEhfU0VQQVJBVE9SKS5maWx0ZXIgeyBpdC5pc05vdEVtcHR5KCkgfSwKICAgIGZyb21DaGF0cyA9IGZyb21DaGF0cywKKQoKcHJpdmF0ZSBmdW4gTGlicmFyeUxvY2F0aW9uLnRvUm91dGUoKSA9IEZvbGRlclJvdXRlKHJvb3QubmFtZSwgc2VnbWVudHMuam9pblRvU3RyaW5nKFBBVEhfU0VQQVJBVE9SKSwgZnJvbUNoYXRzKQoKcHJpdmF0ZSBjb25zdCB2YWwgUEFUSF9TRVBBUkFUT1IgPSAiLyIKCnByaXZhdGUgaW5saW5lIGZ1biA8cmVpZmllZCBUIDogQW55PiBOYXZHcmFwaEJ1aWxkZXIuc2NyZWVuKAogICAgbW90aW9uOiBCYWNrTW90aW9uLAogICAgY3Jvc3NpbmxpbmUgY29udGVudDogQENvbXBvc2FibGUgKE5hdkJhY2tTdGFja0VudHJ5KSAtPiBVbml0LAopID0gY29tcG9zYWJsZTxUPiB7IGVudHJ5IC0+IEJhY2tTY3JlZW4oZW50cnksIG1vdGlvbikgeyBjb250ZW50KGVudHJ5KSB9IH0K
+package dev.huecoder.md3agent.ui.navigation
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.platform.LocalContext
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import dev.huecoder.md3agent.App
+import dev.huecoder.md3agent.feature.onboarding.OnboardingScreen
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.launch
+import androidx.navigation.NavBackStackEntry
+import androidx.navigation.NavGraphBuilder
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.rememberNavController
+import androidx.navigation.toRoute
+import dev.huecoder.md3agent.feature.chat.ChatScreen
+import dev.huecoder.md3agent.feature.main.MainScreen
+import dev.huecoder.md3agent.feature.mode.ModeScreen
+import dev.huecoder.md3agent.data.settings.VoicePurpose
+import dev.huecoder.md3agent.feature.settings.AgentEditorScreen
+import dev.huecoder.md3agent.feature.settings.VoicePageScreen
+import dev.huecoder.md3agent.feature.settings.MemoryPageScreen
+import dev.huecoder.md3agent.feature.settings.AgentPageScreen
+import dev.huecoder.md3agent.feature.settings.AssistantInvokeSettingsScreen
+import dev.huecoder.md3agent.feature.settings.AgentsScreen
+import dev.huecoder.md3agent.data.files.LibraryLocation
+import dev.huecoder.md3agent.data.files.LibraryRoot
+import dev.huecoder.md3agent.feature.files.FolderScreen
+import dev.huecoder.md3agent.feature.files.MediaScreen
+import dev.huecoder.md3agent.feature.playground.PlaygroundScreen
+import dev.huecoder.md3agent.feature.settings.AboutScreen
+import dev.huecoder.md3agent.feature.settings.AppearanceScreen
+import dev.huecoder.md3agent.feature.settings.ChatSettingsScreen
+import dev.huecoder.md3agent.feature.settings.ModelsScreen
+import dev.huecoder.md3agent.feature.settings.RemindersScreen
+import dev.huecoder.md3agent.feature.settings.DeviceAccessScreen
+import dev.huecoder.md3agent.feature.settings.PhoneUsePageScreen
+import dev.huecoder.md3agent.feature.settings.PhoneUseSettingsScreen
+import dev.huecoder.md3agent.feature.settings.MemorySettingsScreen
+import dev.huecoder.md3agent.feature.settings.SkillsScreen
+import dev.huecoder.md3agent.feature.settings.UsageScreen
+import dev.huecoder.md3agent.feature.main.UpdateDownloadDialog
+import dev.huecoder.md3agent.feature.settings.BackupScreen
+import dev.huecoder.md3agent.feature.settings.NetworkSettingsScreen
+import dev.huecoder.md3agent.feature.settings.NotificationSettingsScreen
+import dev.huecoder.md3agent.feature.settings.ProviderEditorScreen
+import dev.huecoder.md3agent.feature.settings.SettingsDestinations
+import dev.huecoder.md3agent.feature.settings.ToolSettingsScreen
+import dev.huecoder.md3agent.feature.settings.McpServerEditorScreen
+import dev.huecoder.md3agent.feature.settings.McpServersScreen
+import dev.huecoder.md3agent.feature.settings.VoiceProviderEditorScreen
+import dev.huecoder.md3agent.feature.settings.VoiceSettingsScreen
+import dev.huecoder.md3agent.ui.haptics.clickHaptics
+import androidx.compose.ui.Modifier
+import dev.huecoder.md3agent.feature.home.ChatFilter
+import dev.huecoder.md3agent.feature.home.HomeScreen
+import dev.huecoder.md3agent.feature.chat.lightbox.LocalShowInChat
+import androidx.compose.runtime.CompositionLocalProvider
+
+@Composable
+fun AppNavHost(chatToOpen: String?, onChatOpened: () -> Unit, target: LaunchTarget?, onTargetHandled: () -> Unit) {
+    val container = (LocalContext.current.applicationContext as App).container
+    val onboarded by remember(container) { container.settings.settings.map { it.mode.onboarded }.distinctUntilChanged() }
+        .collectAsStateWithLifecycle(initialValue = null)
+    val start = remember(onboarded != null) { onboarded?.let { if (it) HomeRoute else OnboardingRoute() } }
+    if (start == null) {
+        Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.surface))
+        return
+    }
+    AppNavGraph(start, chatToOpen, onChatOpened, target, onTargetHandled)
+}
+
+@Composable
+private fun AppNavGraph(start: Any, chatToOpen: String?, onChatOpened: () -> Unit, target: LaunchTarget?, onTargetHandled: () -> Unit) {
+    val container = (LocalContext.current.applicationContext as App).container
+    val scope = rememberCoroutineScope()
+    val navController = rememberNavController()
+    val backMotion = rememberBackMotion(navController)
+    var homeRequest by remember { mutableStateOf<LaunchTarget?>(null) }
+    UpdateDownloadDialog(container.updateDownloader)
+    LaunchedEffect(chatToOpen) {
+        val chatId = chatToOpen ?: return@LaunchedEffect
+        navController.navigate(ChatRoute(chatId)) { popUpTo(HomeRoute) }
+        onChatOpened()
+    }
+    LaunchedEffect(target) {
+        val requested = target ?: return@LaunchedEffect
+        navController.popBackStack(HomeRoute, inclusive = false)
+        homeRequest = requested
+        onTargetHandled()
+    }
+    CompositionLocalProvider(LocalShowInChat provides { origin -> navController.navigate(ChatRoute(origin.chatId, focusMessageId = origin.messageId)) }) {
+    NavHost(
+        navController = navController,
+        startDestination = start,
+        modifier = Modifier.backStage(backMotion).clickHaptics(),
+        enterTransition = NavTransitions.enter,
+        exitTransition = NavTransitions.exit,
+        popEnterTransition = NavTransitions.popEnter,
+        popExitTransition = NavTransitions.popExit,
+        predictivePopEnterTransition = NavTransitions.predictivePopEnter,
+        predictivePopExitTransition = NavTransitions.predictivePopExit,
+    ) {
+        screen<HomeRoute>(backMotion) {
+            MainScreen(
+                request = homeRequest,
+                onRequestHandled = { homeRequest = null },
+                onOpenChat = { navController.navigate(ChatRoute(it)) },
+                onOpenMessage = { chatId, messageId -> navController.navigate(ChatRoute(chatId, focusMessageId = messageId)) },
+                onOpenFolder = { root -> navController.navigate(FolderRoute(root.name)) },
+                onOpenMedia = { navController.navigate(MediaRoute) },
+                onOpenCollection = { filter ->
+                    when (filter) {
+                        is ChatFilter.Folder -> navController.navigate(ChatCollectionRoute(CollectionKind.FOLDER, filter.id))
+                        ChatFilter.Archive -> navController.navigate(ChatCollectionRoute(CollectionKind.ARCHIVE))
+                        ChatFilter.Trash -> navController.navigate(ChatCollectionRoute(CollectionKind.TRASH))
+                        ChatFilter.All -> Unit
+                    }
+                },
+                settingsDestinations = SettingsDestinations(
+                    models = { navController.navigate(ModelsRoute) },
+                    appearance = { navController.navigate(AppearanceRoute) },
+                    chat = { navController.navigate(ChatSettingsRoute) },
+                    about = { navController.navigate(AboutRoute) },
+                    agent = { navController.navigate(AgentsRoute) },
+                    memory = { navController.navigate(MemorySettingsRoute) },
+                    network = { navController.navigate(NetworkSettingsRoute) },
+                    tools = { navController.navigate(ToolSettingsRoute) },
+                    reminders = { navController.navigate(RemindersRoute) },
+                    voice = { navController.navigate(VoiceSettingsRoute) },
+                    access = { navController.navigate(DeviceAccessRoute) },
+                    notifications = { navController.navigate(NotificationSettingsRoute) },
+                    assistantInvoke = { navController.navigate(AssistantInvokeRoute) },
+                    phoneUse = { navController.navigate(PhoneUseRoute) },
+                    mcp = { navController.navigate(McpServersRoute) },
+                    skills = { navController.navigate(SkillsRoute) },
+                    usage = { navController.navigate(UsageRoute) },
+                    backup = { navController.navigate(BackupRoute) },
+                    mode = { navController.navigate(ModeRoute) },
+                    editAgent = { navController.navigate(AgentEditorRoute(it)) },
+                ),
+            )
+        }
+        screen<ChatCollectionRoute>(backMotion) { entry ->
+            val route = entry.toRoute<ChatCollectionRoute>()
+            HomeScreen(
+                onOpenChat = { navController.navigate(ChatRoute(it)) },
+                onOpenMessage = { chatId, messageId -> navController.navigate(ChatRoute(chatId, focusMessageId = messageId)) },
+                onOpenSettings = navController::popBackStack,
+                collection = when (route.kind) {
+                    CollectionKind.FOLDER -> ChatFilter.Folder(route.folderId.orEmpty())
+                    CollectionKind.ARCHIVE -> ChatFilter.Archive
+                    CollectionKind.TRASH -> ChatFilter.Trash
+                },
+                onBack = navController::popBackStack,
+            )
+        }
+        screen<ChatRoute>(backMotion) { entry ->
+            val route = entry.toRoute<ChatRoute>()
+            ChatScreen(
+                chatId = route.chatId,
+                focusMessageId = route.focusMessageId,
+                onBack = navController::popBackStack,
+                onOpenChat = { navController.navigate(ChatRoute(it)) },
+                onOpenFolder = { navController.navigate(it.toRoute()) },
+            )
+        }
+        screen<ProviderEditorRoute>(backMotion) { entry ->
+            ProviderEditorScreen(providerId = entry.toRoute<ProviderEditorRoute>().providerId, onDone = navController::popBackStack)
+        }
+        screen<AgentsRoute>(backMotion) {
+            AgentsScreen(onBack = navController::popBackStack, onEditAgent = { navController.navigate(AgentEditorRoute(it)) })
+        }
+        screen<AgentEditorRoute>(backMotion) { entry ->
+            AgentEditorScreen(
+                agentId = entry.toRoute<AgentEditorRoute>().agentId,
+                onOpenPage = { navController.navigate(AgentPageRoute(it)) },
+                onDone = navController::popBackStack,
+            )
+        }
+        screen<AgentPageRoute>(backMotion) { entry ->
+            val editor = remember(entry) { navController.getBackStackEntry<AgentEditorRoute>() }
+            AgentPageScreen(
+                page = entry.toRoute<AgentPageRoute>().page,
+                owner = editor,
+                onBack = navController::popBackStack,
+                onDone = { navController.popBackStack<AgentEditorRoute>(inclusive = true) },
+            )
+        }
+        screen<ModeRoute>(backMotion) {
+            ModeScreen(
+                onBack = navController::popBackStack,
+                onRetakeSurvey = { navController.navigate(OnboardingRoute(retake = true)) },
+                onRetakeOnboarding = { navController.navigate(OnboardingRoute(replay = true)) },
+            )
+        }
+        screen<OnboardingRoute>(backMotion) { entry ->
+            val route = entry.toRoute<OnboardingRoute>()
+            OnboardingScreen(
+                retake = route.retake,
+                onCustomProvider = { navController.navigate(ProviderEditorRoute()) },
+                onFinished = { openChat ->
+                    if (route.retake || route.replay) {
+                        navController.popBackStack()
+                    } else {
+                        navController.navigate(HomeRoute) { popUpTo<OnboardingRoute> { inclusive = true } }
+                        if (openChat) scope.launch { if (container.settings.current().providers.isNotEmpty()) navController.navigate(ChatRoute()) }
+                    }
+                },
+            )
+        }
+        screen<MemorySettingsRoute>(backMotion) {
+            MemorySettingsScreen(onBack = navController::popBackStack, onOpenPage = { navController.navigate(MemoryPageRoute(it)) })
+        }
+        screen<MemoryPageRoute>(backMotion) { entry ->
+            val memory = remember(entry) { navController.getBackStackEntry<MemorySettingsRoute>() }
+            MemoryPageScreen(
+                page = entry.toRoute<MemoryPageRoute>().page,
+                owner = memory,
+                onBack = navController::popBackStack,
+                onDone = { navController.popBackStack<MemorySettingsRoute>(inclusive = true) },
+            )
+        }
+        screen<NetworkSettingsRoute>(backMotion) { NetworkSettingsScreen(onBack = navController::popBackStack) }
+        screen<ToolSettingsRoute>(backMotion) { ToolSettingsScreen(onBack = navController::popBackStack) }
+        screen<SkillsRoute>(backMotion) { SkillsScreen(onBack = navController::popBackStack) }
+        screen<UsageRoute>(backMotion) { UsageScreen(onBack = navController::popBackStack) }
+        screen<BackupRoute>(backMotion) { BackupScreen(onBack = navController::popBackStack) }
+        screen<RemindersRoute>(backMotion) { RemindersScreen(onBack = navController::popBackStack) }
+        screen<DeviceAccessRoute>(backMotion) { DeviceAccessScreen(onBack = navController::popBackStack) }
+        screen<NotificationSettingsRoute>(backMotion) { NotificationSettingsScreen(onBack = navController::popBackStack) }
+        screen<AssistantInvokeRoute>(backMotion) { AssistantInvokeSettingsScreen(onBack = navController::popBackStack) }
+        screen<PhoneUseRoute>(backMotion) {
+            PhoneUseSettingsScreen(onBack = navController::popBackStack, onOpenPage = { navController.navigate(PhoneUsePageRoute(it)) })
+        }
+        screen<PhoneUsePageRoute>(backMotion) { entry ->
+            val phoneUse = remember(entry) { navController.getBackStackEntry<PhoneUseRoute>() }
+            PhoneUsePageScreen(
+                page = entry.toRoute<PhoneUsePageRoute>().page,
+                owner = phoneUse,
+                onBack = navController::popBackStack,
+                onDone = { navController.popBackStack<PhoneUseRoute>(inclusive = true) },
+            )
+        }
+        screen<AppearanceRoute>(backMotion) { AppearanceScreen(onBack = navController::popBackStack) }
+        screen<ChatSettingsRoute>(backMotion) { ChatSettingsScreen(onBack = navController::popBackStack) }
+        screen<AboutRoute>(backMotion) {
+            AboutScreen(
+                onBack = navController::popBackStack,
+                onSecret = { navController.navigate(PlaygroundRoute) },
+            )
+        }
+        screen<PlaygroundRoute>(backMotion) { PlaygroundScreen() }
+        screen<MediaRoute>(backMotion) { MediaScreen(onBack = navController::popBackStack) }
+        screen<FolderRoute>(backMotion) { entry ->
+            val route = entry.toRoute<FolderRoute>()
+            FolderScreen(
+                location = route.toLocation(),
+                onOpen = { navController.navigate(it.toRoute()) },
+                onBack = navController::popBackStack,
+            )
+        }
+        screen<ModelsRoute>(backMotion) {
+            ModelsScreen(
+                onBack = navController::popBackStack,
+                onEditProvider = { navController.navigate(ProviderEditorRoute(it)) },
+            )
+        }
+        screen<VoiceSettingsRoute>(backMotion) {
+            VoiceSettingsScreen(onBack = navController::popBackStack, onOpenPage = { navController.navigate(VoicePageRoute(it)) })
+        }
+        screen<VoicePageRoute>(backMotion) { entry ->
+            VoicePageScreen(
+                page = entry.toRoute<VoicePageRoute>().page,
+                onBack = navController::popBackStack,
+                onEditProvider = { id, purpose -> navController.navigate(VoiceProviderEditorRoute(id, speech = purpose == VoicePurpose.SPEECH)) },
+            )
+        }
+        screen<McpServersRoute>(backMotion) {
+            McpServersScreen(
+                onBack = navController::popBackStack,
+                onEditServer = { navController.navigate(McpServerEditorRoute(it)) },
+            )
+        }
+        screen<McpServerEditorRoute>(backMotion) { entry ->
+            McpServerEditorScreen(serverId = entry.toRoute<McpServerEditorRoute>().serverId, onDone = navController::popBackStack)
+        }
+        screen<VoiceProviderEditorRoute>(backMotion) { entry ->
+            val route = entry.toRoute<VoiceProviderEditorRoute>()
+            VoiceProviderEditorScreen(providerId = route.providerId, purpose = if (route.speech) VoicePurpose.SPEECH else VoicePurpose.RECOGNITION, onDone = navController::popBackStack)
+        }
+    }
+    }
+}
+
+private fun FolderRoute.toLocation() = LibraryLocation(
+    root = LibraryRoot.valueOf(root),
+    segments = path.split(PATH_SEPARATOR).filter { it.isNotEmpty() },
+    fromChats = fromChats,
+)
+
+private fun LibraryLocation.toRoute() = FolderRoute(root.name, segments.joinToString(PATH_SEPARATOR), fromChats)
+
+private const val PATH_SEPARATOR = "/"
+
+private inline fun <reified T : Any> NavGraphBuilder.screen(
+    motion: BackMotion,
+    crossinline content: @Composable (NavBackStackEntry) -> Unit,
+) = composable<T> { entry -> BackScreen(entry, motion) { content(entry) } }

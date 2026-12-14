@@ -1,1 +1,173 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5tb2RlbHMKCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuVmlld01vZGVsCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUudmlld01vZGVsU2NvcGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLm1vZGVscy5Nb2RlbENhdGFsb2cKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkFnZW50UHJvZmlsZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuTW9kZWxTZWxlY3Rpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlByb3ZpZGVyUHJvZmlsZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuU2V0dGluZ3NSZXBvc2l0b3J5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlByb3ZpZGVyRXhjZXB0aW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLm1vZGVscy5Nb2RlbEZhbWlseQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5tb2RlbHMuTW9kZWxJbmZvCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLm1vZGVscy5Nb2RlbFRyYWl0cwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5tb2RlbHMuTW9kZWxWZW5kb3IKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS50ZXh0LlVpVGV4dAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRXhwZXJpbWVudGFsQ29yb3V0aW5lc0FwaQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuTXV0YWJsZVN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuU2hhcmluZ1N0YXJ0ZWQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LlN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuYXNTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmNvbWJpbmUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmRpc3RpbmN0VW50aWxDaGFuZ2VkCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5maWx0ZXJOb3ROdWxsCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5mbGF0TWFwTGF0ZXN0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5mbG93T24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lm1hcAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuc3RhdGVJbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cudXBkYXRlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCgplbnVtIGNsYXNzIENhcGFiaWxpdHlGaWx0ZXIgeyBWSVNJT04sIFJFQVNPTklORywgSU1BR0VTIH0KCmRhdGEgY2xhc3MgTW9kZWxSb3codmFsIGluZm86IE1vZGVsSW5mbywgdmFsIGZhbWlseTogTW9kZWxGYW1pbHk/LCB2YWwgdHJhaXRzOiBNb2RlbFRyYWl0cykKCmRhdGEgY2xhc3MgTW9kZWxQaWNrZXJTdGF0ZSgKICAgIHZhbCBwcm92aWRlcnM6IExpc3Q8UHJvdmlkZXJQcm9maWxlPiA9IGVtcHR5TGlzdCgpLAogICAgdmFsIHByb3ZpZGVySWQ6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIHJvd3M6IExpc3Q8TW9kZWxSb3c+ID0gZW1wdHlMaXN0KCksCiAgICB2YWwgdmVuZG9yczogTGlzdDxNb2RlbFZlbmRvcj4gPSBlbXB0eUxpc3QoKSwKICAgIHZhbCB0b3RhbENvdW50OiBJbnQgPSAwLAogICAgdmFsIHJlbWVtYmVyZWQ6IE1vZGVsU2VsZWN0aW9uPyA9IG51bGwsCiAgICB2YWwgaXNSZWZyZXNoaW5nOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgZXJyb3I6IFVpVGV4dD8gPSBudWxsLAopCgpAT3B0SW4oRXhwZXJpbWVudGFsQ29yb3V0aW5lc0FwaTo6Y2xhc3MpCmNsYXNzIE1vZGVsUGlja2VyVmlld01vZGVsKAogICAgaW5pdGlhbFByb3ZpZGVySWQ6IFN0cmluZz8sCiAgICBwcml2YXRlIHZhbCBzZXR0aW5nczogU2V0dGluZ3NSZXBvc2l0b3J5LAogICAgcHJpdmF0ZSB2YWwgY2F0YWxvZzogTW9kZWxDYXRhbG9nLAopIDogVmlld01vZGVsKCkgewogICAgcHJpdmF0ZSB2YWwgcHJvdmlkZXJJZCA9IE11dGFibGVTdGF0ZUZsb3coaW5pdGlhbFByb3ZpZGVySWQpCiAgICBwcml2YXRlIHZhbCBxdWVyeSA9IE11dGFibGVTdGF0ZUZsb3coIiIpCiAgICBwcml2YXRlIHZhbCBjYXBhYmlsaXRpZXMgPSBNdXRhYmxlU3RhdGVGbG93KGVtcHR5U2V0PENhcGFiaWxpdHlGaWx0ZXI+KCkpCiAgICBwcml2YXRlIHZhbCB2ZW5kb3IgPSBNdXRhYmxlU3RhdGVGbG93PE1vZGVsVmVuZG9yPz4obnVsbCkKICAgIHByaXZhdGUgdmFsIHJlZnJlc2hpbmcgPSBNdXRhYmxlU3RhdGVGbG93KGZhbHNlKQogICAgcHJpdmF0ZSB2YWwgZXJyb3IgPSBNdXRhYmxlU3RhdGVGbG93PFVpVGV4dD8+KG51bGwpCgogICAgdmFsIHF1ZXJ5VGV4dDogU3RhdGVGbG93PFN0cmluZz4gPSBxdWVyeS5hc1N0YXRlRmxvdygpCiAgICB2YWwgYWN0aXZlQ2FwYWJpbGl0aWVzOiBTdGF0ZUZsb3c8U2V0PENhcGFiaWxpdHlGaWx0ZXI+PiA9IGNhcGFiaWxpdGllcy5hc1N0YXRlRmxvdygpCiAgICB2YWwgYWN0aXZlVmVuZG9yOiBTdGF0ZUZsb3c8TW9kZWxWZW5kb3I/PiA9IHZlbmRvci5hc1N0YXRlRmxvdygpCgogICAgdmFsIGFnZW50czogU3RhdGVGbG93PExpc3Q8QWdlbnRQcm9maWxlPj4gPSBzZXR0aW5ncy5zZXR0aW5ncwogICAgICAgIC5tYXAgeyBpdC5hZ2VudHMuYWdlbnRzIH0KICAgICAgICAuZGlzdGluY3RVbnRpbENoYW5nZWQoKQogICAgICAgIC5zdGF0ZUluKHZpZXdNb2RlbFNjb3BlLCBTaGFyaW5nU3RhcnRlZC5XaGlsZVN1YnNjcmliZWQoU1RPUF9USU1FT1VUX01TKSwgZW1wdHlMaXN0KCkpCgogICAgdmFsIHNob3dzQWdlbnRzOiBTdGF0ZUZsb3c8Qm9vbGVhbj4gPSBzZXR0aW5ncy5zZXR0aW5ncwogICAgICAgIC5tYXAgeyBpdC5tb2RlLm11bHRpcGxlQWdlbnRzIH0KICAgICAgICAuZGlzdGluY3RVbnRpbENoYW5nZWQoKQogICAgICAgIC5zdGF0ZUluKHZpZXdNb2RlbFNjb3BlLCBTaGFyaW5nU3RhcnRlZC5XaGlsZVN1YnNjcmliZWQoU1RPUF9USU1FT1VUX01TKSwgdHJ1ZSkKCiAgICBwcml2YXRlIHZhbCBwcm92aWRlcnMgPSBzZXR0aW5ncy5zZXR0aW5ncy5tYXAgeyBpdC5wcm92aWRlcnMgfQoKICAgIHByaXZhdGUgdmFsIHByb3ZpZGVyID0gY29tYmluZShwcm92aWRlcnMsIHByb3ZpZGVySWQpIHsgbGlzdCwgaWQgLT4gbGlzdC5maXJzdE9yTnVsbCB7IGl0LmlkID09IGlkIH0gPzogbGlzdC5maXJzdE9yTnVsbCgpIH0KCiAgICBwcml2YXRlIHZhbCBhbGxSb3dzID0gcHJvdmlkZXIuZmlsdGVyTm90TnVsbCgpLmZsYXRNYXBMYXRlc3QgeyBwcm9maWxlIC0+CiAgICAgICAgY2F0YWxvZy5vYnNlcnZlKHByb2ZpbGUuaWQpLm1hcCB7IGNhY2hlZCAtPgogICAgICAgICAgICBjYWNoZWQ/Lm1vZGVscy5vckVtcHR5KCkubWFwIHsgTW9kZWxSb3coaXQsIGl0LmZhbWlseSwgaXQudHJhaXRzKSB9CiAgICAgICAgfQogICAgfS5mbG93T24oRGlzcGF0Y2hlcnMuRGVmYXVsdCkKCiAgICBwcml2YXRlIHZhbCBmaWx0ZXJzID0gY29tYmluZShxdWVyeSwgY2FwYWJpbGl0aWVzLCB2ZW5kb3IpIHsgdGV4dCwgY2FwcywgY2hvc2VuVmVuZG9yIC0+IEZpbHRlcnModGV4dC50cmltKCksIGNhcHMsIGNob3NlblZlbmRvcikgfQoKICAgIHByaXZhdGUgdmFsIGxpc3RpbmcgPSBjb21iaW5lKGFsbFJvd3MsIGZpbHRlcnMpIHsgcm93cywgYWN0aXZlIC0+IHJvd3MgdG8gYWN0aXZlLmFwcGx5KHJvd3MpIH0uZmxvd09uKERpc3BhdGNoZXJzLkRlZmF1bHQpCgogICAgcHJpdmF0ZSB2YWwgc3RhdHVzID0gY29tYmluZShyZWZyZXNoaW5nLCBlcnJvcikgeyBpc1JlZnJlc2hpbmcsIGZhaWx1cmUgLT4gaXNSZWZyZXNoaW5nIHRvIGZhaWx1cmUgfQoKICAgIHByaXZhdGUgdmFsIHJlbWVtYmVyZWQgPSBzZXR0aW5ncy5zZXR0aW5ncy5tYXAgeyBpdC5yZW1lbWJlcmVkTW9kZWxzIH0uZGlzdGluY3RVbnRpbENoYW5nZWQoKQoKICAgIHZhbCBzdGF0ZTogU3RhdGVGbG93PE1vZGVsUGlja2VyU3RhdGU+ID0gY29tYmluZShwcm92aWRlcnMsIHByb3ZpZGVyLCBsaXN0aW5nLCBzdGF0dXMsIHJlbWVtYmVyZWQpIHsgbGlzdCwgY3VycmVudCwgKHJvd3MsIGZpbHRlcmVkKSwgKGlzUmVmcmVzaGluZywgZmFpbHVyZSksIGxhc3RNb2RlbHMgLT4KICAgICAgICBNb2RlbFBpY2tlclN0YXRlKAogICAgICAgICAgICBwcm92aWRlcnMgPSBsaXN0LAogICAgICAgICAgICBwcm92aWRlcklkID0gY3VycmVudD8uaWQsCiAgICAgICAgICAgIHJvd3MgPSBmaWx0ZXJlZCwKICAgICAgICAgICAgdmVuZG9ycyA9IHJvd3MubWFwTm90TnVsbCB7IGl0LmZhbWlseT8udmVuZG9yIH0uZ3JvdXBpbmdCeSB7IGl0IH0uZWFjaENvdW50KCkuZW50cmllcy5zb3J0ZWRCeURlc2NlbmRpbmcgeyBpdC52YWx1ZSB9Lm1hcCB7IGl0LmtleSB9LAogICAgICAgICAgICB0b3RhbENvdW50ID0gcm93cy5zaXplLAogICAgICAgICAgICByZW1lbWJlcmVkID0gY3VycmVudD8ubGV0IHsgbGFzdE1vZGVsc1tpdC5pZF0/LnNlbGVjdGlvbkluKGl0LmlkKSB9LAogICAgICAgICAgICBpc1JlZnJlc2hpbmcgPSBpc1JlZnJlc2hpbmcsCiAgICAgICAgICAgIGVycm9yID0gZmFpbHVyZSwKICAgICAgICApCiAgICB9LnN0YXRlSW4odmlld01vZGVsU2NvcGUsIFNoYXJpbmdTdGFydGVkLldoaWxlU3Vic2NyaWJlZChTVE9QX1RJTUVPVVRfTVMpLCBNb2RlbFBpY2tlclN0YXRlKCkpCgogICAgaW5pdCB7CiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgcHJvdmlkZXIuZmlsdGVyTm90TnVsbCgpLm1hcCB7IGl0LmlkIH0uY29sbGVjdCB7IGlkIC0+CiAgICAgICAgICAgICAgICBzZXR0aW5ncy5jdXJyZW50KCkucHJvdmlkZXIoaWQpPy5sZXQgeyBjYXRhbG9nLnJlZnJlc2hJZlN0YWxlKGl0KSB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIHNlbGVjdFByb3ZpZGVyKGlkOiBTdHJpbmcpIHsKICAgICAgICBwcm92aWRlcklkLnZhbHVlID0gaWQKICAgICAgICB2ZW5kb3IudmFsdWUgPSBudWxsCiAgICB9CgogICAgZnVuIHNlYXJjaCh0ZXh0OiBTdHJpbmcpIHsKICAgICAgICBxdWVyeS52YWx1ZSA9IHRleHQKICAgIH0KCiAgICBmdW4gdG9nZ2xlKGZpbHRlcjogQ2FwYWJpbGl0eUZpbHRlcikgPSBjYXBhYmlsaXRpZXMudXBkYXRlIHsgaWYgKGZpbHRlciBpbiBpdCkgaXQgLSBmaWx0ZXIgZWxzZSBpdCArIGZpbHRlciB9CgogICAgZnVuIHRvZ2dsZShzZWxlY3RlZDogTW9kZWxWZW5kb3IpID0gdmVuZG9yLnVwZGF0ZSB7IGlmIChpdCA9PSBzZWxlY3RlZCkgbnVsbCBlbHNlIHNlbGVjdGVkIH0KCiAgICBmdW4gcmVmcmVzaCgpIHsKICAgICAgICB2YWwgaWQgPSBzdGF0ZS52YWx1ZS5wcm92aWRlcklkID86IHJldHVybgogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHZhbCBwcm9maWxlID0gc2V0dGluZ3MuY3VycmVudCgpLnByb3ZpZGVyKGlkKSA/OiByZXR1cm5AbGF1bmNoCiAgICAgICAgICAgIHJlZnJlc2hpbmcudmFsdWUgPSB0cnVlCiAgICAgICAgICAgIGVycm9yLnZhbHVlID0gbnVsbAogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgY2F0YWxvZy5yZWZyZXNoKHByb2ZpbGUpCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IFByb3ZpZGVyRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBlcnJvci52YWx1ZSA9IGUubWVzc2FnZT8ubGV0KFVpVGV4dDo6UmF3KQogICAgICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICAgICAgcmVmcmVzaGluZy52YWx1ZSA9IGZhbHNlCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIHRyYWl0c09mKHNlbGVjdGlvbjogTW9kZWxTZWxlY3Rpb24pOiBNb2RlbFRyYWl0cyA9IGNhdGFsb2cuaW5mbyhzZWxlY3Rpb24ucHJvdmlkZXJJZCwgc2VsZWN0aW9uLm1vZGVsSWQpLnRyYWl0cwoKICAgIGZ1biBzZWxlY3Rpb24ocm93OiBNb2RlbFJvdywgY3VycmVudDogTW9kZWxTZWxlY3Rpb24/KTogTW9kZWxTZWxlY3Rpb24gewogICAgICAgIHZhbCBwcm92aWRlcktleSA9IHN0YXRlLnZhbHVlLnByb3ZpZGVySWQgPzogY3VycmVudD8ucHJvdmlkZXJJZC5vckVtcHR5KCkKICAgICAgICB2YWwga2VwdEVmZm9ydCA9IGN1cnJlbnQ/LnJlYXNvbmluZ0VmZm9ydD8udGFrZUlmIHsgaXQgaW4gcm93LnRyYWl0cy5yZWFzb25pbmdFZmZvcnRzIH0KICAgICAgICByZXR1cm4gTW9kZWxTZWxlY3Rpb24ocHJvdmlkZXJLZXksIHJvdy5pbmZvLmlkLCBrZXB0RWZmb3J0KQogICAgfQoKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBGaWx0ZXJzKHZhbCB0ZXh0OiBTdHJpbmcsIHZhbCBjYXBhYmlsaXRpZXM6IFNldDxDYXBhYmlsaXR5RmlsdGVyPiwgdmFsIHZlbmRvcjogTW9kZWxWZW5kb3I/KSB7CiAgICAgICAgZnVuIGFwcGx5KHJvd3M6IExpc3Q8TW9kZWxSb3c+KTogTGlzdDxNb2RlbFJvdz4gPSByb3dzLmZpbHRlciB7IHJvdyAtPgogICAgICAgICAgICAodmVuZG9yID09IG51bGwgfHwgcm93LmZhbWlseT8udmVuZG9yID09IHZlbmRvcikgJiYKICAgICAgICAgICAgICAgIGNhcGFiaWxpdGllcy5hbGwgeyByb3cudHJhaXRzLm1hdGNoZXMoaXQpIH0gJiYKICAgICAgICAgICAgICAgICh0ZXh0LmlzRW1wdHkoKSB8fCByb3cubWF0Y2hlcyh0ZXh0KSkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIE1vZGVsUm93Lm1hdGNoZXModGV4dDogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgICAgIHZhbCB3b3JkcyA9IHRleHQuc3BsaXQoJyAnKS5maWx0ZXIgeyBpdC5pc05vdEJsYW5rKCkgfQogICAgICAgICAgICB2YWwgaGF5c3RhY2sgPSBsaXN0T2ZOb3ROdWxsKGluZm8uaWQsIGluZm8ubmFtZSwgZmFtaWx5Py5kaXNwbGF5TmFtZSwgZmFtaWx5Py52ZW5kb3I/LmRpc3BsYXlOYW1lKS5qb2luVG9TdHJpbmcoIiAiKQogICAgICAgICAgICByZXR1cm4gd29yZHMuYWxsIHsgaGF5c3RhY2suY29udGFpbnMoaXQsIGlnbm9yZUNhc2UgPSB0cnVlKSB9CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBNb2RlbFRyYWl0cy5tYXRjaGVzKGZpbHRlcjogQ2FwYWJpbGl0eUZpbHRlcikgPSB3aGVuIChmaWx0ZXIpIHsKICAgICAgICAgICAgQ2FwYWJpbGl0eUZpbHRlci5WSVNJT04gLT4gdmlzaW9uCiAgICAgICAgICAgIENhcGFiaWxpdHlGaWx0ZXIuUkVBU09OSU5HIC0+IHJlYXNvbmluZwogICAgICAgICAgICBDYXBhYmlsaXR5RmlsdGVyLklNQUdFUyAtPiBnZW5lcmF0ZXNJbWFnZXMKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgU1RPUF9USU1FT1VUX01TID0gNV8wMDBMCiAgICB9Cn0K
+package dev.huecoder.md3agent.feature.models
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import dev.huecoder.md3agent.data.models.ModelCatalog
+import dev.huecoder.md3agent.data.settings.AgentProfile
+import dev.huecoder.md3agent.data.settings.ModelSelection
+import dev.huecoder.md3agent.data.settings.ProviderProfile
+import dev.huecoder.md3agent.data.settings.SettingsRepository
+import dev.huecoder.md3agent.llm.ProviderException
+import dev.huecoder.md3agent.llm.models.ModelFamily
+import dev.huecoder.md3agent.llm.models.ModelInfo
+import dev.huecoder.md3agent.llm.models.ModelTraits
+import dev.huecoder.md3agent.llm.models.ModelVendor
+import dev.huecoder.md3agent.ui.text.UiText
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.filterNotNull
+import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
+
+enum class CapabilityFilter { VISION, REASONING, IMAGES }
+
+data class ModelRow(val info: ModelInfo, val family: ModelFamily?, val traits: ModelTraits)
+
+data class ModelPickerState(
+    val providers: List<ProviderProfile> = emptyList(),
+    val providerId: String? = null,
+    val rows: List<ModelRow> = emptyList(),
+    val vendors: List<ModelVendor> = emptyList(),
+    val totalCount: Int = 0,
+    val remembered: ModelSelection? = null,
+    val isRefreshing: Boolean = false,
+    val error: UiText? = null,
+)
+
+@OptIn(ExperimentalCoroutinesApi::class)
+class ModelPickerViewModel(
+    initialProviderId: String?,
+    private val settings: SettingsRepository,
+    private val catalog: ModelCatalog,
+) : ViewModel() {
+    private val providerId = MutableStateFlow(initialProviderId)
+    private val query = MutableStateFlow("")
+    private val capabilities = MutableStateFlow(emptySet<CapabilityFilter>())
+    private val vendor = MutableStateFlow<ModelVendor?>(null)
+    private val refreshing = MutableStateFlow(false)
+    private val error = MutableStateFlow<UiText?>(null)
+
+    val queryText: StateFlow<String> = query.asStateFlow()
+    val activeCapabilities: StateFlow<Set<CapabilityFilter>> = capabilities.asStateFlow()
+    val activeVendor: StateFlow<ModelVendor?> = vendor.asStateFlow()
+
+    val agents: StateFlow<List<AgentProfile>> = settings.settings
+        .map { it.agents.agents }
+        .distinctUntilChanged()
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MS), emptyList())
+
+    val showsAgents: StateFlow<Boolean> = settings.settings
+        .map { it.mode.multipleAgents }
+        .distinctUntilChanged()
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MS), true)
+
+    private val providers = settings.settings.map { it.providers }
+
+    private val provider = combine(providers, providerId) { list, id -> list.firstOrNull { it.id == id } ?: list.firstOrNull() }
+
+    private val allRows = provider.filterNotNull().flatMapLatest { profile ->
+        catalog.observe(profile.id).map { cached ->
+            cached?.models.orEmpty().map { ModelRow(it, it.family, it.traits) }
+        }
+    }.flowOn(Dispatchers.Default)
+
+    private val filters = combine(query, capabilities, vendor) { text, caps, chosenVendor -> Filters(text.trim(), caps, chosenVendor) }
+
+    private val listing = combine(allRows, filters) { rows, active -> rows to active.apply(rows) }.flowOn(Dispatchers.Default)
+
+    private val status = combine(refreshing, error) { isRefreshing, failure -> isRefreshing to failure }
+
+    private val remembered = settings.settings.map { it.rememberedModels }.distinctUntilChanged()
+
+    val state: StateFlow<ModelPickerState> = combine(providers, provider, listing, status, remembered) { list, current, (rows, filtered), (isRefreshing, failure), lastModels ->
+        ModelPickerState(
+            providers = list,
+            providerId = current?.id,
+            rows = filtered,
+            vendors = rows.mapNotNull { it.family?.vendor }.groupingBy { it }.eachCount().entries.sortedByDescending { it.value }.map { it.key },
+            totalCount = rows.size,
+            remembered = current?.let { lastModels[it.id]?.selectionIn(it.id) },
+            isRefreshing = isRefreshing,
+            error = failure,
+        )
+    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MS), ModelPickerState())
+
+    init {
+        viewModelScope.launch {
+            provider.filterNotNull().map { it.id }.collect { id ->
+                settings.current().provider(id)?.let { catalog.refreshIfStale(it) }
+            }
+        }
+    }
+
+    fun selectProvider(id: String) {
+        providerId.value = id
+        vendor.value = null
+    }
+
+    fun search(text: String) {
+        query.value = text
+    }
+
+    fun toggle(filter: CapabilityFilter) = capabilities.update { if (filter in it) it - filter else it + filter }
+
+    fun toggle(selected: ModelVendor) = vendor.update { if (it == selected) null else selected }
+
+    fun refresh() {
+        val id = state.value.providerId ?: return
+        viewModelScope.launch {
+            val profile = settings.current().provider(id) ?: return@launch
+            refreshing.value = true
+            error.value = null
+            try {
+                catalog.refresh(profile)
+            } catch (e: ProviderException) {
+                error.value = e.message?.let(UiText::Raw)
+            } finally {
+                refreshing.value = false
+            }
+        }
+    }
+
+    fun traitsOf(selection: ModelSelection): ModelTraits = catalog.info(selection.providerId, selection.modelId).traits
+
+    fun selection(row: ModelRow, current: ModelSelection?): ModelSelection {
+        val providerKey = state.value.providerId ?: current?.providerId.orEmpty()
+        val keptEffort = current?.reasoningEffort?.takeIf { it in row.traits.reasoningEfforts }
+        return ModelSelection(providerKey, row.info.id, keptEffort)
+    }
+
+    private data class Filters(val text: String, val capabilities: Set<CapabilityFilter>, val vendor: ModelVendor?) {
+        fun apply(rows: List<ModelRow>): List<ModelRow> = rows.filter { row ->
+            (vendor == null || row.family?.vendor == vendor) &&
+                capabilities.all { row.traits.matches(it) } &&
+                (text.isEmpty() || row.matches(text))
+        }
+
+        private fun ModelRow.matches(text: String): Boolean {
+            val words = text.split(' ').filter { it.isNotBlank() }
+            val haystack = listOfNotNull(info.id, info.name, family?.displayName, family?.vendor?.displayName).joinToString(" ")
+            return words.all { haystack.contains(it, ignoreCase = true) }
+        }
+
+        private fun ModelTraits.matches(filter: CapabilityFilter) = when (filter) {
+            CapabilityFilter.VISION -> vision
+            CapabilityFilter.REASONING -> reasoning
+            CapabilityFilter.IMAGES -> generatesImages
+        }
+    }
+
+    private companion object {
+        const val STOP_TIMEOUT_MS = 5_000L
+    }
+}

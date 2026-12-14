@@ -1,1 +1,63 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDxzdHJpbmctYXJyYXkgbmFtZT0iZ3JlZXRpbmdzX2FueSI+CiAgICAgICAgPGl0ZW0+TmFzxLFsIHlhcmTEsW1jxLEgb2xhYmlsaXJpbT88L2l0ZW0+CiAgICAgICAgPGl0ZW0+QWtsxLFuZGEgbmUgdmFyPzwvaXRlbT4KICAgICAgICA8aXRlbT5OZSDDvHplcmluZGUgw6dhbMSxxZ9hbMSxbT88L2l0ZW0+CiAgICAgICAgPGl0ZW0+QmFuYSBpc3RlZGnEn2luaSBzb3I8L2l0ZW0+CiAgICAgICAgPGl0ZW0+TmVyZWRlbiBiYcWfbGF5YWzEsW0/PC9pdGVtPgogICAgICAgIDxpdGVtPk5leWUgaWh0aXlhY8SxbiB2YXI/PC9pdGVtPgogICAgICAgIDxpdGVtPlNlbiBoYXrEsXIgb2x1bmNhIGhhesSxcsSxbTwvaXRlbT4KICAgICAgICA8aXRlbT5OZSB5YXDEsXlvcnV6PzwvaXRlbT4KICAgICAgICA8aXRlbT5CaXIgc29ydW4gbXUgdmFyPzwvaXRlbT4KICAgICAgICA8aXRlbT5IYWRpIGJpciDFn2V5bGVyaSBoYWxsZWRlbGltPC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CiAgICA8c3RyaW5nLWFycmF5IG5hbWU9ImdyZWV0aW5nc19tb3JuaW5nIj4KICAgICAgICA8aXRlbT5Hw7xuYXlkxLFuISBOYXPEsWwgeWFyZMSxbWPEsSBvbGFiaWxpcmltPzwvaXRlbT4KICAgICAgICA8aXRlbT5Hw7xuYXlkxLFuISBCdWfDvG7DvG4gcGxhbsSxIG5lPzwvaXRlbT4KICAgICAgICA8aXRlbT5ZZW5pIGfDvG4sIHllbmkgZmlraXJsZXI/PC9pdGVtPgogICAgICAgIDxpdGVtPsOWbmNlIGthaHZlLCBzb25yYSBzb3J1bGFyIG3EsT88L2l0ZW0+CiAgICAgICAgPGl0ZW0+R8O8bmF5ZMSxbiEgTmVyZWRlbiBiYcWfbGF5YWzEsW0/PC9pdGVtPgogICAgICAgIDxpdGVtPkthbGsgYmFrYWzEsW0hIE5lIHZhciBuZSB5b2s/PC9pdGVtPgogICAgICAgIDxpdGVtPlllbmkgYmlyIGfDvG4uIE5lIHlhcGFsxLFtPzwvaXRlbT4KICAgICAgICA8aXRlbT5Hw7xuYXlkxLFuISBTZW4gaGF6xLFyIG9sdW5jYSBoYXrEsXLEsW08L2l0ZW0+CiAgICAgICAgPGl0ZW0+R8O8bmF5ZMSxbiEgQnVnw7xuIGnDp2luIGJpciBwbGFuxLFuIHZhciBtxLE/PC9pdGVtPgogICAgICAgIDxpdGVtPkVya2VuZGVuIGJhxZ9sYWTEsW4hIE5leWUgaWh0aXlhY8SxbiB2YXI/PC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CiAgICA8c3RyaW5nLWFycmF5IG5hbWU9ImdyZWV0aW5nc19kYXkiPgogICAgICAgIDxpdGVtPlTDvG5heWTEsW4hIE5hc8SxbCB5YXJkxLFtY8SxIG9sYWJpbGlyaW0/PC9pdGVtPgogICAgICAgIDxpdGVtPlNlbGFtISBHw7xuIG5hc8SxbCBnZcOnaXlvcj88L2l0ZW0+CiAgICAgICAgPGl0ZW0+QnUgw7bEn2xlZGVuIHNvbnJhIG5lIHZhcj88L2l0ZW0+CiAgICAgICAgPGl0ZW0+w5bEn2xlIGFyYXPEsS4gTmUgdmFyIG5lIHlvaz88L2l0ZW0+CiAgICAgICAgPGl0ZW0+xLB5aSBnw7xubGVyISBOZXlpIGhhbGxlZGVsaW0/PC9pdGVtPgogICAgICAgIDxpdGVtPllvxJ91biBiaXIgZ8O8biBtw7w/IFlhcmTEsW0gZWRleWltPC9pdGVtPgogICAgICAgIDxpdGVtPsOWxJ9sZSBhcmFzxLFuZGEgYWtsxLFuYSB0YWvEsWxhbiBiaXIgxZ9leSB2YXIgbcSxPzwvaXRlbT4KICAgICAgICA8aXRlbT7EsHlpIGfDvG5sZXIhIE5lIHZhciBuZSB5b2s/PC9pdGVtPgogICAgICAgIDxpdGVtPsOWxJ9sZWRlbiBzb25yYXnEsSB2ZXJpbWxpIGdlw6dpcmVsaW08L2l0ZW0+CiAgICAgICAgPGl0ZW0+U2VuaW4gw7x6ZXJpbmRlbiBuZXlpIGFsYWJpbGlyaW0/PC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CiAgICA8c3RyaW5nLWFycmF5IG5hbWU9ImdyZWV0aW5nc19ldmVuaW5nIj4KICAgICAgICA8aXRlbT7EsHlpIGFrxZ9hbWxhciEgTmFzxLFsIHlhcmTEsW1jxLEgb2xhYmlsaXJpbT88L2l0ZW0+CiAgICAgICAgPGl0ZW0+xLB5aSBha8WfYW1sYXIhIEFrbMSxbmRhIG5lIHZhcj88L2l0ZW0+CiAgICAgICAgPGl0ZW0+R8O8bsO8biBuYXPEsWwgZ2XDp3RpPzwvaXRlbT4KICAgICAgICA8aXRlbT5ZYXZhxZ9sxLF5b3IgbXVzdW4sIHlva3NhIHllbmkgbWkgYmHFn2zEsXlvcnN1bj88L2l0ZW0+CiAgICAgICAgPGl0ZW0+xLB5aSBha8WfYW1sYXIhIE5lIHlhcGFsxLFtPzwvaXRlbT4KICAgICAgICA8aXRlbT5Ba8WfYW0gcGxhbsSxbiB2YXIgbcSxPyBLb251xZ9hbMSxbTwvaXRlbT4KICAgICAgICA8aXRlbT5Iw6Jsw6IgYXlha3RhIG3EsXPEsW4/IE5leWUgaWh0aXlhY8SxbiB2YXI/PC9pdGVtPgogICAgICAgIDxpdGVtPkRpbmxlbm1lIHphbWFuxLEgbcSxLCDDvHJldG1lIHphbWFuxLEgbcSxPzwvaXRlbT4KICAgICAgICA8aXRlbT5TZWxhbSwgaXlpIGFrxZ9hbWxhciEgTmUgdmFyIG5lIHlvaz88L2l0ZW0+CiAgICAgICAgPGl0ZW0+QnUgYWvFn2FtIG5leWkgw6fDtnrDvHlvcnV6PzwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJncmVldGluZ3NfbmlnaHQiPgogICAgICAgIDxpdGVtPkjDomzDoiB1eWFuxLFrIG3EsXPEsW4/IEFrbMSxbmRhIG5lIHZhcj88L2l0ZW0+CiAgICAgICAgPGl0ZW0+R2VjZSBkw7zFn8O8bmNlbGVyaSBtaT88L2l0ZW0+CiAgICAgICAgPGl0ZW0+VXl1eWFtxLF5b3IgbXVzdW4/IEtvbnXFn2FsxLFtPC9pdGVtPgogICAgICAgIDxpdGVtPkdlY2Uga3XFn3UgbW9kdTogbmFzxLFsIHlhcmTEsW1jxLEgb2xhYmlsaXJpbT88L2l0ZW0+CiAgICAgICAgPGl0ZW0+R2VjZSBkYWhhIGdlbsOnLiBOZSB2YXIgbmUgeW9rPzwvaXRlbT4KICAgICAgICA8aXRlbT5HZWNlIHlhcsSxc8SxIG1lc2Fpc2kgbWk/PC9pdGVtPgogICAgICAgIDxpdGVtPlNlc3NpeiBzYWF0bGVyLiBBa2zEsW5kYSBuZSB2YXI/PC9pdGVtPgogICAgICAgIDxpdGVtPkdlw6cgb2xkdS4gUGxhbiBuZT88L2l0ZW0+CiAgICAgICAgPGl0ZW0+R2VjZSB5YXLEsXPEsSBmaWtpcmxlcmluZSBob8WfIGdlbGRpbjwvaXRlbT4KICAgICAgICA8aXRlbT5Hw7Z6w7xuIGHDp8SxayBtxLE/IE5lIHlhcMSxeW9ydXo/PC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CjwvcmVzb3VyY2VzPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="greetings_any">
+        <item>Nasıl yardımcı olabilirim?</item>
+        <item>Aklında ne var?</item>
+        <item>Ne üzerinde çalışalım?</item>
+        <item>Bana istediğini sor</item>
+        <item>Nereden başlayalım?</item>
+        <item>Neye ihtiyacın var?</item>
+        <item>Sen hazır olunca hazırım</item>
+        <item>Ne yapıyoruz?</item>
+        <item>Bir sorun mu var?</item>
+        <item>Hadi bir şeyleri halledelim</item>
+    </string-array>
+    <string-array name="greetings_morning">
+        <item>Günaydın! Nasıl yardımcı olabilirim?</item>
+        <item>Günaydın! Bugünün planı ne?</item>
+        <item>Yeni gün, yeni fikirler?</item>
+        <item>Önce kahve, sonra sorular mı?</item>
+        <item>Günaydın! Nereden başlayalım?</item>
+        <item>Kalk bakalım! Ne var ne yok?</item>
+        <item>Yeni bir gün. Ne yapalım?</item>
+        <item>Günaydın! Sen hazır olunca hazırım</item>
+        <item>Günaydın! Bugün için bir planın var mı?</item>
+        <item>Erkenden başladın! Neye ihtiyacın var?</item>
+    </string-array>
+    <string-array name="greetings_day">
+        <item>Tünaydın! Nasıl yardımcı olabilirim?</item>
+        <item>Selam! Gün nasıl geçiyor?</item>
+        <item>Bu öğleden sonra ne var?</item>
+        <item>Öğle arası. Ne var ne yok?</item>
+        <item>İyi günler! Neyi halledelim?</item>
+        <item>Yoğun bir gün mü? Yardım edeyim</item>
+        <item>Öğle arasında aklına takılan bir şey var mı?</item>
+        <item>İyi günler! Ne var ne yok?</item>
+        <item>Öğleden sonrayı verimli geçirelim</item>
+        <item>Senin üzerinden neyi alabilirim?</item>
+    </string-array>
+    <string-array name="greetings_evening">
+        <item>İyi akşamlar! Nasıl yardımcı olabilirim?</item>
+        <item>İyi akşamlar! Aklında ne var?</item>
+        <item>Günün nasıl geçti?</item>
+        <item>Yavaşlıyor musun, yoksa yeni mi başlıyorsun?</item>
+        <item>İyi akşamlar! Ne yapalım?</item>
+        <item>Akşam planın var mı? Konuşalım</item>
+        <item>Hâlâ ayakta mısın? Neye ihtiyacın var?</item>
+        <item>Dinlenme zamanı mı, üretme zamanı mı?</item>
+        <item>Selam, iyi akşamlar! Ne var ne yok?</item>
+        <item>Bu akşam neyi çözüyoruz?</item>
+    </string-array>
+    <string-array name="greetings_night">
+        <item>Hâlâ uyanık mısın? Aklında ne var?</item>
+        <item>Gece düşünceleri mi?</item>
+        <item>Uyuyamıyor musun? Konuşalım</item>
+        <item>Gece kuşu modu: nasıl yardımcı olabilirim?</item>
+        <item>Gece daha genç. Ne var ne yok?</item>
+        <item>Gece yarısı mesaisi mi?</item>
+        <item>Sessiz saatler. Aklında ne var?</item>
+        <item>Geç oldu. Plan ne?</item>
+        <item>Gece yarısı fikirlerine hoş geldin</item>
+        <item>Gözün açık mı? Ne yapıyoruz?</item>
+    </string-array>
+</resources>

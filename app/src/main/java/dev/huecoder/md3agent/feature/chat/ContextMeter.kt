@@ -1,1 +1,21 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZUVudGl0eQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZVJvbGUKCmRhdGEgY2xhc3MgQ29udGV4dE1ldGVyKHZhbCB1c2VkOiBJbnQsIHZhbCBsaW1pdDogSW50LCB2YWwgY3VzdG9tOiBJbnQ/ID0gbnVsbCkgewogICAgdmFsIGZyYWN0aW9uOiBGbG9hdCBnZXQoKSA9ICh1c2VkLnRvRmxvYXQoKSAvIGxpbWl0KS5jb2VyY2VJbigwZiwgMWYpCgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIERFRkFVTFRfTElNSVQgPSAxMjhfMDAwCgogICAgICAgIGZ1biBsaW1pdEZvcihjb250ZXh0TGVuZ3RoOiBJbnQ/KTogSW50ID0gY29udGV4dExlbmd0aD8udGFrZUlmIHsgaXQgPiAwIH0gPzogREVGQVVMVF9MSU1JVAoKICAgICAgICBmdW4gdXNlZEJ5KG1lc3NhZ2VzOiBMaXN0PE1lc3NhZ2VFbnRpdHk+KTogSW50PyB7CiAgICAgICAgICAgIHZhbCByZXBseSA9IG1lc3NhZ2VzLmFzUmV2ZXJzZWQoKS50YWtlV2hpbGUgeyBpdC5yb2xlICE9IE1lc3NhZ2VSb2xlLkNPTVBBQ1RJT04gfS5maXJzdE5vdE51bGxPZk9yTnVsbCB7IHJvdyAtPgogICAgICAgICAgICAgICAgcm93LnByb21wdFRva2Vucz8udGFrZUlmIHsgcm93LnJvbGUgPT0gTWVzc2FnZVJvbGUuQVNTSVNUQU5UIH0/LmxldCB7IGl0ICsgKHJvdy5jb21wbGV0aW9uVG9rZW5zID86IDApIH0KICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gcmVwbHkgPzogbWVzc2FnZXMubGFzdE9yTnVsbCB7IGl0LnJvbGUgPT0gTWVzc2FnZVJvbGUuQ09NUEFDVElPTiB9Py5jb21wbGV0aW9uVG9rZW5zCiAgICAgICAgfQogICAgfQp9Cg==
+package dev.huecoder.md3agent.feature.chat
+
+import dev.huecoder.md3agent.data.db.MessageEntity
+import dev.huecoder.md3agent.data.db.MessageRole
+
+data class ContextMeter(val used: Int, val limit: Int, val custom: Int? = null) {
+    val fraction: Float get() = (used.toFloat() / limit).coerceIn(0f, 1f)
+
+    companion object {
+        const val DEFAULT_LIMIT = 128_000
+
+        fun limitFor(contextLength: Int?): Int = contextLength?.takeIf { it > 0 } ?: DEFAULT_LIMIT
+
+        fun usedBy(messages: List<MessageEntity>): Int? {
+            val reply = messages.asReversed().takeWhile { it.role != MessageRole.COMPACTION }.firstNotNullOfOrNull { row ->
+                row.promptTokens?.takeIf { row.role == MessageRole.ASSISTANT }?.let { it + (row.completionTokens ?: 0) }
+            }
+            return reply ?: messages.lastOrNull { it.role == MessageRole.COMPACTION }?.completionTokens
+        }
+    }
+}

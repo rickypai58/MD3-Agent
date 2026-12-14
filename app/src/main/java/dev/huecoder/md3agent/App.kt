@@ -1,1 +1,27 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQKCmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbgppbXBvcnQgY29pbDMuSW1hZ2VMb2FkZXIKaW1wb3J0IGNvaWwzLlBsYXRmb3JtQ29udGV4dAppbXBvcnQgY29pbDMuU2luZ2xldG9uSW1hZ2VMb2FkZXIKaW1wb3J0IGNvaWwzLmdpZi5BbmltYXRlZEltYWdlRGVjb2RlcgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5ub3RpZmljYXRpb25zLkFwcE5vdGlmaWNhdGlvbnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKCmNsYXNzIEFwcCA6IEFwcGxpY2F0aW9uKCksIFNpbmdsZXRvbkltYWdlTG9hZGVyLkZhY3RvcnkgewogICAgbGF0ZWluaXQgdmFyIGNvbnRhaW5lcjogQXBwQ29udGFpbmVyCiAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICBvdmVycmlkZSBmdW4gb25DcmVhdGUoKSB7CiAgICAgICAgc3VwZXIub25DcmVhdGUoKQogICAgICAgIGNvbnRhaW5lciA9IEFwcENvbnRhaW5lcih0aGlzKQogICAgICAgIHJlZ2lzdGVyQWN0aXZpdHlMaWZlY3ljbGVDYWxsYmFja3MoY29udGFpbmVyLnZpc2liaWxpdHkpCiAgICAgICAgQXBwTm90aWZpY2F0aW9ucy5yZWdpc3RlckNoYW5uZWxzKHRoaXMpCiAgICAgICAgY29udGFpbmVyLmFwcGxpY2F0aW9uU2NvcGUubGF1bmNoIHsgY29udGFpbmVyLmNoYXRzLnB1cmdlRXhwaXJlZFRyYXNoKCkgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBuZXdJbWFnZUxvYWRlcihjb250ZXh0OiBQbGF0Zm9ybUNvbnRleHQpOiBJbWFnZUxvYWRlciA9CiAgICAgICAgSW1hZ2VMb2FkZXIuQnVpbGRlcihjb250ZXh0KQogICAgICAgICAgICAuY29tcG9uZW50cyB7IGFkZChBbmltYXRlZEltYWdlRGVjb2Rlci5GYWN0b3J5KCkpIH0KICAgICAgICAgICAgLmJ1aWxkKCkKfQo=
+package dev.huecoder.md3agent
+
+import android.app.Application
+import coil3.ImageLoader
+import coil3.PlatformContext
+import coil3.SingletonImageLoader
+import coil3.gif.AnimatedImageDecoder
+import dev.huecoder.md3agent.system.notifications.AppNotifications
+import kotlinx.coroutines.launch
+
+class App : Application(), SingletonImageLoader.Factory {
+    lateinit var container: AppContainer
+        private set
+
+    override fun onCreate() {
+        super.onCreate()
+        container = AppContainer(this)
+        registerActivityLifecycleCallbacks(container.visibility)
+        AppNotifications.registerChannels(this)
+        container.applicationScope.launch { container.chats.purgeExpiredTrash() }
+    }
+
+    override fun newImageLoader(context: PlatformContext): ImageLoader =
+        ImageLoader.Builder(context)
+            .components { add(AnimatedImageDecoder.Factory()) }
+            .build()
+}

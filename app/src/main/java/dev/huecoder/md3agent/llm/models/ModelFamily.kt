@@ -1,1 +1,94 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLm1vZGVscwoKZW51bSBjbGFzcyBNb2RlbFZlbmRvcih2YWwgZGlzcGxheU5hbWU6IFN0cmluZykgewogICAgQU5USFJPUElDKCJBbnRocm9waWMiKSwKICAgIE9QRU5BSSgiT3BlbkFJIiksCiAgICBHT09HTEUoIkdvb2dsZSIpLAogICAgTUVUQSgiTWV0YSIpLAogICAgTUlTVFJBTCgiTWlzdHJhbCIpLAogICAgREVFUFNFRUsoIkRlZXBTZWVrIiksCiAgICBBTElCQUJBKCJBbGliYWJhIiksCiAgICBNT09OU0hPVCgiTW9vbnNob3QgQUkiKSwKICAgIFpBSSgiWi5haSIpLAogICAgWEFJKCJ4QUkiKSwKICAgIFBFUlBMRVhJVFkoIlBlcnBsZXhpdHkiKSwKICAgIE1JTklNQVgoIk1pbmlNYXgiKSwKICAgIEJZVEVEQU5DRSgiQnl0ZURhbmNlIiksCiAgICBYSUFPTUkoIlhpYW9taSIpLAogICAgU1RFUEZVTigiU3RlcEZ1biIpLAogICAgTlZJRElBKCJOdmlkaWEiKSwKICAgIENPSEVSRSgiQ29oZXJlIiksCiAgICBNSUNST1NPRlQoIk1pY3Jvc29mdCIpLAp9CgplbnVtIGNsYXNzIE1vZGVsRmFtaWx5KHZhbCB2ZW5kb3I6IE1vZGVsVmVuZG9yLCB2YWwgZGlzcGxheU5hbWU6IFN0cmluZywgcGF0dGVybjogU3RyaW5nKSB7CiAgICBORU1PVFJPTihNb2RlbFZlbmRvci5OVklESUEsICJOZW1vdHJvbiIsICJuZW1vdHJvbnxudmlkaWEiKSwKICAgIERFRVBTRUVLKE1vZGVsVmVuZG9yLkRFRVBTRUVLLCAiRGVlcFNlZWsiLCAiZGVlcHNlZWsiKSwKICAgIFNPTkFSKE1vZGVsVmVuZG9yLlBFUlBMRVhJVFksICJTb25hciIsICJzb25hcnxwZXJwbGV4aXR5fHIxLTE3NzYiKSwKICAgIENMQVVERShNb2RlbFZlbmRvci5BTlRIUk9QSUMsICJDbGF1ZGUiLCAiY2xhdWRlfGFudGhyb3BpYyIpLAogICAgR0VNTUEoTW9kZWxWZW5kb3IuR09PR0xFLCAiR2VtbWEiLCAiZ2VtbWEiKSwKICAgIEdFTUlOSShNb2RlbFZlbmRvci5HT09HTEUsICJHZW1pbmkiLCAiZ2VtaW5pfG5hbm8tYmFuYW5hfGltYWdlbnx2ZW98bGVhcm5sbXxnb29nbGUiKSwKICAgIE1VU0UoTW9kZWxWZW5kb3IuTUVUQSwgIk11c2UiLCAibXVzZSIpLAogICAgTExBTUEoTW9kZWxWZW5kb3IuTUVUQSwgIkxsYW1hIiwgImxsYW1hfG1ldGEtbGxhbWEiKSwKICAgIE1JU1RSQUwoTW9kZWxWZW5kb3IuTUlTVFJBTCwgIk1pc3RyYWwiLCAibWlzdHJhbHxtaXh0cmFsfGNvZGVzdHJhbHxwaXh0cmFsfG1hZ2lzdHJhbHxkZXZzdHJhbHxtaW5pc3RyYWx8dm94dHJhbCIpLAogICAgS0lNSShNb2RlbFZlbmRvci5NT09OU0hPVCwgIktpbWkiLCAia2ltaXxtb29uc2hvdCIpLAogICAgR0xNKE1vZGVsVmVuZG9yLlpBSSwgIkdMTSIsICJnbG18Y2hhdGdsbXx6LWFpfHphaXx6aGlwdXxjb2d2aWV3IiksCiAgICBHUk9LKE1vZGVsVmVuZG9yLlhBSSwgIkdyb2siLCAiZ3Jva3x4LWFpfHhhaSIpLAogICAgTUlOSU1BWChNb2RlbFZlbmRvci5NSU5JTUFYLCAiTWluaU1heCIsICJtaW5pbWF4fGFiYWJ8aGFpbHVvIiksCiAgICBTRUVEKE1vZGVsVmVuZG9yLkJZVEVEQU5DRSwgIlNlZWQiLCAiZG91YmFvfHNlZWR8c2VlZHJlYW18c2VlZGFuY2V8Ynl0ZWRhbmNlfHVpLXRhcnMiKSwKICAgIE1JTU8oTW9kZWxWZW5kb3IuWElBT01JLCAiTWlNbyIsICJtaW1vfHhpYW9taSIpLAogICAgU1RFUChNb2RlbFZlbmRvci5TVEVQRlVOLCAiU3RlcCIsICJzdGVwLT9bMC05XXxzdGVwZnVuIiksCiAgICBDT01NQU5EKE1vZGVsVmVuZG9yLkNPSEVSRSwgIkNvbW1hbmQiLCAiY29tbWFuZHxjb2hlcmV8YXlhIiksCiAgICBQSEkoTW9kZWxWZW5kb3IuTUlDUk9TT0ZULCAiUGhpIiwgInBoaS0/WzAtOV18bWljcm9zb2Z0fHdpemFyZGxtIiksCiAgICBRV0VOKE1vZGVsVmVuZG9yLkFMSUJBQkEsICJRd2VuIiwgInF3ZW58cXdxfHF2cXx3YW5bMC05XXxhbGliYWJhIiksCiAgICBHUFQoTW9kZWxWZW5kb3IuT1BFTkFJLCAiR1BUIiwgImNoYXRncHR8Z3B0fG9bMS05XXxjb2RleHxkYWxsLWV8c29yYXxvcGVuYWl8d2hpc3Blcnx0dHMtMSIpLAogICAgOwoKICAgIHByaXZhdGUgdmFsIHJlZ2V4ID0gUmVnZXgoIig/PCFbYS16MC05XSkoPzokcGF0dGVybikiKQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGZ1biBkZXRlY3QobW9kZWxJZDogU3RyaW5nKTogTW9kZWxGYW1pbHk/IHsKICAgICAgICAgICAgdmFsIG5vcm1hbGl6ZWQgPSBtb2RlbElkLmxvd2VyY2FzZSgpCiAgICAgICAgICAgIHJldHVybiBsZWZ0bW9zdEluKG5vcm1hbGl6ZWQuc3Vic3RyaW5nQWZ0ZXJMYXN0KCcvJykpID86IGxlZnRtb3N0SW4obm9ybWFsaXplZCkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGxlZnRtb3N0SW4odGV4dDogU3RyaW5nKTogTW9kZWxGYW1pbHk/ID0KICAgICAgICAgICAgZW50cmllcy5tYXBOb3ROdWxsIHsgZmFtaWx5IC0+IGZhbWlseS5yZWdleC5maW5kKHRleHQpPy5sZXQgeyBmYW1pbHkgdG8gaXQucmFuZ2UuZmlyc3QgfSB9Lm1pbkJ5T3JOdWxsIHsgaXQuc2Vjb25kIH0/LmZpcnN0CiAgICB9Cn0KCmludGVybmFsIGRhdGEgY2xhc3MgSGV1cmlzdGljVHJhaXRzKHZhbCB2aXNpb246IEJvb2xlYW4sIHZhbCByZWFzb25pbmc6IEJvb2xlYW4sIHZhbCBvdXRwdXQ6IE1vZGVsT3V0cHV0KQoKaW50ZXJuYWwgb2JqZWN0IE1vZGVsSGV1cmlzdGljcyB7CiAgICBwcml2YXRlIHZhbCBOQVRJVkVfSU1BR0VfQ0hBVCA9IFJlZ2V4KAogICAgICAgICJuYW5vLWJhbmFuYXxnZW1pbmktWzAtOS5dKy0oZmxhc2h8cHJvKS1pbWFnZXxncHQtaW1hZ2V8Z3B0LVswLTkuXSstaW1hZ2V8bXVzZS1pbWFnZXxncm9rLVswLTkuXSotP2ltYWdlfHF3ZW4taW1hZ2UtZWRpdCIsCiAgICApCiAgICBwcml2YXRlIHZhbCBJTUFHRV9PTkxZID0gUmVnZXgoCiAgICAgICAgImRhbGwtZXxpbWFnZW58KD88IVthLXpdKWZsdXh8c2VlZHJlYW18c3RhYmxlLWRpZmZ1c2lvbnxzZHhsfHNkM3xtaWRqb3VybmV5fHJlY3JhZnR8aWRlb2dyYW18Y29ndmlld3xoaWRyZWFtfHF3ZW4taW1hZ2V8aHVueXVhbi1pbWFnZXxrb2xvcnN8cGxheWdyb3VuZC12IiwKICAgICkKICAgIHByaXZhdGUgdmFsIFJFQVNPTklORyA9IFJlZ2V4KAogICAgICAgICIoPzwhW2EtejAtOV0pb1sxLTldKD8hWzAtOV0pfGdwdC01fGdwdC1vc3N8dGhpbmtpbmd8cmVhc29ufCg/PCFbYS16MC05XSlyMSg/IVswLTldKXxxd3F8cXZxfG1hZ2lzdHJhbHwiICsKICAgICAgICAgICAgImNsYXVkZS0oM1suLV03fG9wdXMtNHxzb25uZXQtNHxoYWlrdS00fChvcHVzfHNvbm5ldHxoYWlrdSktWzUtOV18WzQtOV0pfGdlbWluaS0oMlsuXTV8WzMtOV0pfGdyb2stKDMtbWluaXxbNC05XSl8IiArCiAgICAgICAgICAgICJraW1pLWsyWy4tXT8oNXx0aGlua2luZyl8Z2xtLSg0Wy5dWzUtOV18WzUtOV0pfHF3ZW4zfHF3ZW4tP1s0LTldfGRlZXBzZWVrLSh2M1suXVsxLTldfHZbNC05XSl8bWluaW1heC1tfCIgKwogICAgICAgICAgICAibmVtb3Ryb24uKihzdXBlcnx1bHRyYXxuYW5vKXxtaW1vfHN0ZXAtPzN8c2VlZC0/WzEtOV18bXVzZS1zcGFya3xwaGktNC0obWluaS0pP3JlYXNvbmluZyIsCiAgICApCiAgICBwcml2YXRlIHZhbCBWSVNJT04gPSBSZWdleCgKICAgICAgICAiZ3B0LTRvfGdwdC00Wy5dMXxncHQtNC10dXJib3xncHQtNXwoPzwhW2EtejAtOV0pb1szNF0oPyFbMC05XSl8Y2xhdWRlLSgzfHNvbm5ldHxvcHVzfGhhaWt1fFs0LTldKXxnZW1pbml8Z2VtbWEtP1szLTldfCIgKwogICAgICAgICAgICAibGxhbWEtPzR8bGxhbWEtM1suXTItLip2aXNpb258cGl4dHJhbHxtaXN0cmFsLShzbWFsbHxtZWRpdW0pLTN8KD88IVthLXpdKXZsKD8hW2Etel0pfHZpc2lvbnxxdnF8b21uaXxraW1pLWsyWy5dNXwiICsKICAgICAgICAgICAgImdyb2stWzQtOV18Z2xtLVswLTkuXSt2fG11c2V8c3RlcC0/M3xzZWVkLT8xWy5dWzUtOV18bm92YS0obGl0ZXxwcm98cHJlbWllcil8cGhpLTQtbXVsdGltb2RhbHxtaW5pbWF4LShtMlsuXTV8dmwpIiwKICAgICkKCiAgICBmdW4gZ3Vlc3MobW9kZWxJZDogU3RyaW5nKTogSGV1cmlzdGljVHJhaXRzIHsKICAgICAgICB2YWwgaWQgPSBtb2RlbElkLmxvd2VyY2FzZSgpCiAgICAgICAgdmFsIG91dHB1dCA9IHdoZW4gewogICAgICAgICAgICBOQVRJVkVfSU1BR0VfQ0hBVC5jb250YWluc01hdGNoSW4oaWQpIC0+IE1vZGVsT3V0cHV0LlRFWFRfQU5EX0lNQUdFCiAgICAgICAgICAgIElNQUdFX09OTFkuY29udGFpbnNNYXRjaEluKGlkKSAtPiBNb2RlbE91dHB1dC5JTUFHRQogICAgICAgICAgICBlbHNlIC0+IE1vZGVsT3V0cHV0LlRFWFQKICAgICAgICB9CiAgICAgICAgcmV0dXJuIEhldXJpc3RpY1RyYWl0cygKICAgICAgICAgICAgdmlzaW9uID0gVklTSU9OLmNvbnRhaW5zTWF0Y2hJbihpZCksCiAgICAgICAgICAgIHJlYXNvbmluZyA9IG91dHB1dCAhPSBNb2RlbE91dHB1dC5JTUFHRSAmJiBSRUFTT05JTkcuY29udGFpbnNNYXRjaEluKGlkKSwKICAgICAgICAgICAgb3V0cHV0ID0gb3V0cHV0LAogICAgICAgICkKICAgIH0KfQo=
+package dev.huecoder.md3agent.llm.models
+
+enum class ModelVendor(val displayName: String) {
+    ANTHROPIC("Anthropic"),
+    OPENAI("OpenAI"),
+    GOOGLE("Google"),
+    META("Meta"),
+    MISTRAL("Mistral"),
+    DEEPSEEK("DeepSeek"),
+    ALIBABA("Alibaba"),
+    MOONSHOT("Moonshot AI"),
+    ZAI("Z.ai"),
+    XAI("xAI"),
+    PERPLEXITY("Perplexity"),
+    MINIMAX("MiniMax"),
+    BYTEDANCE("ByteDance"),
+    XIAOMI("Xiaomi"),
+    STEPFUN("StepFun"),
+    NVIDIA("Nvidia"),
+    COHERE("Cohere"),
+    MICROSOFT("Microsoft"),
+}
+
+enum class ModelFamily(val vendor: ModelVendor, val displayName: String, pattern: String) {
+    NEMOTRON(ModelVendor.NVIDIA, "Nemotron", "nemotron|nvidia"),
+    DEEPSEEK(ModelVendor.DEEPSEEK, "DeepSeek", "deepseek"),
+    SONAR(ModelVendor.PERPLEXITY, "Sonar", "sonar|perplexity|r1-1776"),
+    CLAUDE(ModelVendor.ANTHROPIC, "Claude", "claude|anthropic"),
+    GEMMA(ModelVendor.GOOGLE, "Gemma", "gemma"),
+    GEMINI(ModelVendor.GOOGLE, "Gemini", "gemini|nano-banana|imagen|veo|learnlm|google"),
+    MUSE(ModelVendor.META, "Muse", "muse"),
+    LLAMA(ModelVendor.META, "Llama", "llama|meta-llama"),
+    MISTRAL(ModelVendor.MISTRAL, "Mistral", "mistral|mixtral|codestral|pixtral|magistral|devstral|ministral|voxtral"),
+    KIMI(ModelVendor.MOONSHOT, "Kimi", "kimi|moonshot"),
+    GLM(ModelVendor.ZAI, "GLM", "glm|chatglm|z-ai|zai|zhipu|cogview"),
+    GROK(ModelVendor.XAI, "Grok", "grok|x-ai|xai"),
+    MINIMAX(ModelVendor.MINIMAX, "MiniMax", "minimax|abab|hailuo"),
+    SEED(ModelVendor.BYTEDANCE, "Seed", "doubao|seed|seedream|seedance|bytedance|ui-tars"),
+    MIMO(ModelVendor.XIAOMI, "MiMo", "mimo|xiaomi"),
+    STEP(ModelVendor.STEPFUN, "Step", "step-?[0-9]|stepfun"),
+    COMMAND(ModelVendor.COHERE, "Command", "command|cohere|aya"),
+    PHI(ModelVendor.MICROSOFT, "Phi", "phi-?[0-9]|microsoft|wizardlm"),
+    QWEN(ModelVendor.ALIBABA, "Qwen", "qwen|qwq|qvq|wan[0-9]|alibaba"),
+    GPT(ModelVendor.OPENAI, "GPT", "chatgpt|gpt|o[1-9]|codex|dall-e|sora|openai|whisper|tts-1"),
+    ;
+
+    private val regex = Regex("(?<![a-z0-9])(?:$pattern)")
+
+    companion object {
+        fun detect(modelId: String): ModelFamily? {
+            val normalized = modelId.lowercase()
+            return leftmostIn(normalized.substringAfterLast('/')) ?: leftmostIn(normalized)
+        }
+
+        private fun leftmostIn(text: String): ModelFamily? =
+            entries.mapNotNull { family -> family.regex.find(text)?.let { family to it.range.first } }.minByOrNull { it.second }?.first
+    }
+}
+
+internal data class HeuristicTraits(val vision: Boolean, val reasoning: Boolean, val output: ModelOutput)
+
+internal object ModelHeuristics {
+    private val NATIVE_IMAGE_CHAT = Regex(
+        "nano-banana|gemini-[0-9.]+-(flash|pro)-image|gpt-image|gpt-[0-9.]+-image|muse-image|grok-[0-9.]*-?image|qwen-image-edit",
+    )
+    private val IMAGE_ONLY = Regex(
+        "dall-e|imagen|(?<![a-z])flux|seedream|stable-diffusion|sdxl|sd3|midjourney|recraft|ideogram|cogview|hidream|qwen-image|hunyuan-image|kolors|playground-v",
+    )
+    private val REASONING = Regex(
+        "(?<![a-z0-9])o[1-9](?![0-9])|gpt-5|gpt-oss|thinking|reason|(?<![a-z0-9])r1(?![0-9])|qwq|qvq|magistral|" +
+            "claude-(3[.-]7|opus-4|sonnet-4|haiku-4|(opus|sonnet|haiku)-[5-9]|[4-9])|gemini-(2[.]5|[3-9])|grok-(3-mini|[4-9])|" +
+            "kimi-k2[.-]?(5|thinking)|glm-(4[.][5-9]|[5-9])|qwen3|qwen-?[4-9]|deepseek-(v3[.][1-9]|v[4-9])|minimax-m|" +
+            "nemotron.*(super|ultra|nano)|mimo|step-?3|seed-?[1-9]|muse-spark|phi-4-(mini-)?reasoning",
+    )
+    private val VISION = Regex(
+        "gpt-4o|gpt-4[.]1|gpt-4-turbo|gpt-5|(?<![a-z0-9])o[34](?![0-9])|claude-(3|sonnet|opus|haiku|[4-9])|gemini|gemma-?[3-9]|" +
+            "llama-?4|llama-3[.]2-.*vision|pixtral|mistral-(small|medium)-3|(?<![a-z])vl(?![a-z])|vision|qvq|omni|kimi-k2[.]5|" +
+            "grok-[4-9]|glm-[0-9.]+v|muse|step-?3|seed-?1[.][5-9]|nova-(lite|pro|premier)|phi-4-multimodal|minimax-(m2[.]5|vl)",
+    )
+
+    fun guess(modelId: String): HeuristicTraits {
+        val id = modelId.lowercase()
+        val output = when {
+            NATIVE_IMAGE_CHAT.containsMatchIn(id) -> ModelOutput.TEXT_AND_IMAGE
+            IMAGE_ONLY.containsMatchIn(id) -> ModelOutput.IMAGE
+            else -> ModelOutput.TEXT
+        }
+        return HeuristicTraits(
+            vision = VISION.containsMatchIn(id),
+            reasoning = output != ModelOutput.IMAGE && REASONING.containsMatchIn(id),
+            output = output,
+        )
+    }
+}

@@ -1,1 +1,41 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmxpZmVjeWNsZQoKaW1wb3J0IGFuZHJvaWQuYXBwLkFjdGl2aXR5CmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbgppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lk11dGFibGVTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LlN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuYXNTdGF0ZUZsb3cKCmNsYXNzIEFwcFZpc2liaWxpdHkgOiBBcHBsaWNhdGlvbi5BY3Rpdml0eUxpZmVjeWNsZUNhbGxiYWNrcyB7CiAgICBwcml2YXRlIHZhciBzdGFydGVkQWN0aXZpdGllcyA9IDAKICAgIHByaXZhdGUgdmFyIG92ZXJsYXlTaG93biA9IGZhbHNlCiAgICBwcml2YXRlIHZhbCB2aXNpYmxlID0gTXV0YWJsZVN0YXRlRmxvdyhmYWxzZSkKCiAgICB2YWwgaXNWaXNpYmxlOiBTdGF0ZUZsb3c8Qm9vbGVhbj4gPSB2aXNpYmxlLmFzU3RhdGVGbG93KCkKCiAgICBmdW4gb25PdmVybGF5U2hvd24oc2hvd246IEJvb2xlYW4pIHsKICAgICAgICBvdmVybGF5U2hvd24gPSBzaG93bgogICAgICAgIHB1Ymxpc2goKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkFjdGl2aXR5U3RhcnRlZChhY3Rpdml0eTogQWN0aXZpdHkpIHsKICAgICAgICBzdGFydGVkQWN0aXZpdGllcyArPSAxCiAgICAgICAgcHVibGlzaCgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQWN0aXZpdHlTdG9wcGVkKGFjdGl2aXR5OiBBY3Rpdml0eSkgewogICAgICAgIHN0YXJ0ZWRBY3Rpdml0aWVzID0gKHN0YXJ0ZWRBY3Rpdml0aWVzIC0gMSkuY29lcmNlQXRMZWFzdCgwKQogICAgICAgIHB1Ymxpc2goKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHB1Ymxpc2goKSB7CiAgICAgICAgdmlzaWJsZS52YWx1ZSA9IHN0YXJ0ZWRBY3Rpdml0aWVzID4gMCB8fCBvdmVybGF5U2hvd24KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25BY3Rpdml0eUNyZWF0ZWQoYWN0aXZpdHk6IEFjdGl2aXR5LCBzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pID0gVW5pdAogICAgb3ZlcnJpZGUgZnVuIG9uQWN0aXZpdHlSZXN1bWVkKGFjdGl2aXR5OiBBY3Rpdml0eSkgPSBVbml0CiAgICBvdmVycmlkZSBmdW4gb25BY3Rpdml0eVBhdXNlZChhY3Rpdml0eTogQWN0aXZpdHkpID0gVW5pdAogICAgb3ZlcnJpZGUgZnVuIG9uQWN0aXZpdHlTYXZlSW5zdGFuY2VTdGF0ZShhY3Rpdml0eTogQWN0aXZpdHksIG91dFN0YXRlOiBCdW5kbGUpID0gVW5pdAogICAgb3ZlcnJpZGUgZnVuIG9uQWN0aXZpdHlEZXN0cm95ZWQoYWN0aXZpdHk6IEFjdGl2aXR5KSA9IFVuaXQKfQo=
+package dev.huecoder.md3agent.system.lifecycle
+
+import android.app.Activity
+import android.app.Application
+import android.os.Bundle
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+
+class AppVisibility : Application.ActivityLifecycleCallbacks {
+    private var startedActivities = 0
+    private var overlayShown = false
+    private val visible = MutableStateFlow(false)
+
+    val isVisible: StateFlow<Boolean> = visible.asStateFlow()
+
+    fun onOverlayShown(shown: Boolean) {
+        overlayShown = shown
+        publish()
+    }
+
+    override fun onActivityStarted(activity: Activity) {
+        startedActivities += 1
+        publish()
+    }
+
+    override fun onActivityStopped(activity: Activity) {
+        startedActivities = (startedActivities - 1).coerceAtLeast(0)
+        publish()
+    }
+
+    private fun publish() {
+        visible.value = startedActivities > 0 || overlayShown
+    }
+
+    override fun onActivityCreated(activity: Activity, savedInstanceState: Bundle?) = Unit
+    override fun onActivityResumed(activity: Activity) = Unit
+    override fun onActivityPaused(activity: Activity) = Unit
+    override fun onActivitySaveInstanceState(activity: Activity, outState: Bundle) = Unit
+    override fun onActivityDestroyed(activity: Activity) = Unit
+}

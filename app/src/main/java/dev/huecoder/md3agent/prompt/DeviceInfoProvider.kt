@@ -1,1 +1,27 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQucHJvbXB0CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQub3MuQmF0dGVyeU1hbmFnZXIKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQKCmNsYXNzIERldmljZUluZm9Qcm92aWRlcihwcml2YXRlIHZhbCBjb250ZXh0OiBDb250ZXh0KSB7CgogICAgZnVuIGRldmljZU5hbWUoKTogU3RyaW5nIHsKICAgICAgICB2YWwgbWFudWZhY3R1cmVyID0gQnVpbGQuTUFOVUZBQ1RVUkVSLnJlcGxhY2VGaXJzdENoYXIgeyBpdC51cHBlcmNhc2UoKSB9CiAgICAgICAgdmFsIG1vZGVsID0gQnVpbGQuTU9ERUwKICAgICAgICByZXR1cm4gaWYgKG1vZGVsLnN0YXJ0c1dpdGgobWFudWZhY3R1cmVyLCBpZ25vcmVDYXNlID0gdHJ1ZSkpIG1vZGVsIGVsc2UgIiRtYW51ZmFjdHVyZXIgJG1vZGVsIgogICAgfQoKICAgIGZ1biBhbmRyb2lkVmVyc2lvbigpOiBTdHJpbmcgPSAiJHtCdWlsZC5WRVJTSU9OLlJFTEVBU0V9IChBUEkgJHtCdWlsZC5WRVJTSU9OLlNES19JTlR9KSIKCiAgICBmdW4gYmF0dGVyeURlc2NyaXB0aW9uKCk6IFN0cmluZyB7CiAgICAgICAgdmFsIGJhdHRlcnkgPSBjb250ZXh0LmdldFN5c3RlbVNlcnZpY2UoQmF0dGVyeU1hbmFnZXI6OmNsYXNzLmphdmEpID86IHJldHVybiBVTktOT1dOCiAgICAgICAgdmFsIGxldmVsID0gYmF0dGVyeS5nZXRJbnRQcm9wZXJ0eShCYXR0ZXJ5TWFuYWdlci5CQVRURVJZX1BST1BFUlRZX0NBUEFDSVRZKQogICAgICAgIGlmIChsZXZlbCAhaW4gMC4uMTAwKSByZXR1cm4gVU5LTk9XTgogICAgICAgIHJldHVybiBpZiAoYmF0dGVyeS5pc0NoYXJnaW5nKSAiJGxldmVsJSwgY2hhcmdpbmciIGVsc2UgIiRsZXZlbCUiCiAgICB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgVU5LTk9XTiA9ICJ1bmtub3duIgogICAgfQp9Cg==
+package dev.huecoder.md3agent.prompt
+
+import android.content.Context
+import android.os.BatteryManager
+import android.os.Build
+
+class DeviceInfoProvider(private val context: Context) {
+
+    fun deviceName(): String {
+        val manufacturer = Build.MANUFACTURER.replaceFirstChar { it.uppercase() }
+        val model = Build.MODEL
+        return if (model.startsWith(manufacturer, ignoreCase = true)) model else "$manufacturer $model"
+    }
+
+    fun androidVersion(): String = "${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT})"
+
+    fun batteryDescription(): String {
+        val battery = context.getSystemService(BatteryManager::class.java) ?: return UNKNOWN
+        val level = battery.getIntProperty(BatteryManager.BATTERY_PROPERTY_CAPACITY)
+        if (level !in 0..100) return UNKNOWN
+        return if (battery.isCharging) "$level%, charging" else "$level%"
+    }
+
+    private companion object {
+        const val UNKNOWN = "unknown"
+    }
+}

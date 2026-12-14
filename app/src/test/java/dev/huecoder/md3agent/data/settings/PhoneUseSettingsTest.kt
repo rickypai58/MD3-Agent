@@ -1,1 +1,60 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncwoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb24KaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgUGhvbmVVc2VTZXR0aW5nc1Rlc3QgewogICAgcHJpdmF0ZSB2YWwganNvbiA9IEpzb24geyBpZ25vcmVVbmtub3duS2V5cyA9IHRydWUgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRvb2wgc2V0dGluZ3Mgc2F2ZWQgYmVmb3JlIHBob25lIHVzZSBleGlzdGVkIHN0aWxsIGxvYWQgd2l0aCBkZWZhdWx0c2AoKSB7CiAgICAgICAgdmFsIGxvYWRlZCA9IGpzb24uZGVjb2RlRnJvbVN0cmluZyhUb29sU2V0dGluZ3Muc2VyaWFsaXplcigpLCAiIiJ7InBlcm1pc3Npb25zIjp7InBob25lX2FjdGlvbiI6IkFTSyJ9fSIiIikKICAgICAgICBhc3NlcnRFcXVhbHMoUGhvbmVVc2VTZXR0aW5ncygpLCBsb2FkZWQucGhvbmVVc2UpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcGhvbmUgdXNlIHNldHRpbmdzIHN1cnZpdmUgYSByb3VuZCB0cmlwYCgpIHsKICAgICAgICB2YWwgY2hhbmdlZCA9IFBob25lVXNlU2V0dGluZ3ModG91Y2hHdWFyZCA9IFRvdWNoR3VhcmQuT0JTRVJWRSwgdGFwU291bmQgPSBUYXBTb3VuZC5NT1VTRSwgYWdlbnRQbGFjZW1lbnQgPSBBZ2VudFBsYWNlbWVudC5ISURERU4sIGN1cnNvclRyYWlsID0gdHJ1ZSkKICAgICAgICB2YWwgcmF3ID0ganNvbi5lbmNvZGVUb1N0cmluZyhUb29sU2V0dGluZ3Muc2VyaWFsaXplcigpLCBUb29sU2V0dGluZ3MocGhvbmVVc2UgPSBjaGFuZ2VkKSkKICAgICAgICBhc3NlcnRFcXVhbHMoY2hhbmdlZCwganNvbi5kZWNvZGVGcm9tU3RyaW5nKFRvb2xTZXR0aW5ncy5zZXJpYWxpemVyKCksIHJhdykucGhvbmVVc2UpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcGFuZWwgdmFsdWVzIG5vYm9keSBjaGFuZ2VkIHNpbmNlIHRoZSBmaXJzdCBidWlsZCBtb3ZlIHRvIHRoZSBuZXcgZGVmYXVsdHNgKCkgewogICAgICAgIHZhbCBzdG9yZWQgPSAiIiJ7InBob25lVXNlIjp7InBhbmVsT3BhY2l0eSI6MC44MiwicGFuZWxXaWR0aCI6MC45NCwicGFuZWxIZWlnaHQiOjAuMywiY3Vyc29yU2l6ZSI6MS40fX0iIiIKCiAgICAgICAgdmFsIGxvYWRlZCA9IGpzb24uZGVjb2RlRnJvbVN0cmluZyhUb29sU2V0dGluZ3Muc2VyaWFsaXplcigpLCBzdG9yZWQpLm1pZ3JhdGVkKCkucGhvbmVVc2UKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDFmLCBsb2FkZWQucGFuZWxPcGFjaXR5KQogICAgICAgIGFzc2VydEVxdWFscygwLjc1ZiwgbG9hZGVkLnBhbmVsV2lkdGgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEuNGYsIGxvYWRlZC5jdXJzb3JTaXplKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHBhbmVsIHZhbHVlcyB0aGUgdXNlciBjaG9zZSBhcmUga2VwdGAoKSB7CiAgICAgICAgdmFsIHN0b3JlZCA9ICIiInsicGhvbmVVc2UiOnsicGFuZWxPcGFjaXR5IjowLjYsInBhbmVsV2lkdGgiOjAuOTR9fSIiIgoKICAgICAgICB2YWwgbG9hZGVkID0ganNvbi5kZWNvZGVGcm9tU3RyaW5nKFRvb2xTZXR0aW5ncy5zZXJpYWxpemVyKCksIHN0b3JlZCkubWlncmF0ZWQoKS5waG9uZVVzZQoKICAgICAgICBhc3NlcnRFcXVhbHMoMC42ZiwgbG9hZGVkLnBhbmVsT3BhY2l0eSkKICAgICAgICBhc3NlcnRFcXVhbHMoMC45NGYsIGxvYWRlZC5wYW5lbFdpZHRoKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHNhdmVkIHBhbmVsIHBvc2l0aW9uIGZyb20gdGhlIGZpcnN0IGJ1aWxkIGlzIGlnbm9yZWRgKCkgewogICAgICAgIHZhbCBzdG9yZWQgPSAiIiJ7InBob25lVXNlIjp7InBhbmVsQ29sbGFwc2VkIjp0cnVlLCJwYW5lbE9mZnNldFgiOjQwLCJwYW5lbE9mZnNldFkiOjMwMH19IiIiCgogICAgICAgIGFzc2VydEVxdWFscyhQaG9uZVVzZVNldHRpbmdzKCksIGpzb24uZGVjb2RlRnJvbVN0cmluZyhUb29sU2V0dGluZ3Muc2VyaWFsaXplcigpLCBzdG9yZWQpLnBob25lVXNlKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHB5dGhvbiBzdGF5cyBhd2F5IGZyb20gdGhlIHBob25lIHVudGlsIHRoZSB1c2VyIGFsbG93cyBpdGAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKGZhbHNlLCBQaG9uZVVzZVNldHRpbmdzKCkucHl0aG9uQ29udHJvbCkKICAgICAgICBhc3NlcnRFcXVhbHMoZmFsc2UsIGpzb24uZGVjb2RlRnJvbVN0cmluZyhUb29sU2V0dGluZ3Muc2VyaWFsaXplcigpLCAiIiJ7InBob25lVXNlIjp7ImN1cnNvclRyYWlsIjp0cnVlfX0iIiIpLnBob25lVXNlLnB5dGhvbkNvbnRyb2wpCgogICAgICAgIHZhbCBhbGxvd2VkID0ganNvbi5lbmNvZGVUb1N0cmluZyhUb29sU2V0dGluZ3Muc2VyaWFsaXplcigpLCBUb29sU2V0dGluZ3MocGhvbmVVc2UgPSBQaG9uZVVzZVNldHRpbmdzKHB5dGhvbkNvbnRyb2wgPSB0cnVlKSkpCgogICAgICAgIGFzc2VydEVxdWFscyh0cnVlLCBqc29uLmRlY29kZUZyb21TdHJpbmcoVG9vbFNldHRpbmdzLnNlcmlhbGl6ZXIoKSwgYWxsb3dlZCkucGhvbmVVc2UucHl0aG9uQ29udHJvbCkKICAgIH0KfQo=
+package dev.huecoder.md3agent.data.settings
+
+import kotlinx.serialization.json.Json
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class PhoneUseSettingsTest {
+    private val json = Json { ignoreUnknownKeys = true }
+
+    @Test
+    fun `tool settings saved before phone use existed still load with defaults`() {
+        val loaded = json.decodeFromString(ToolSettings.serializer(), """{"permissions":{"phone_action":"ASK"}}""")
+        assertEquals(PhoneUseSettings(), loaded.phoneUse)
+    }
+
+    @Test
+    fun `phone use settings survive a round trip`() {
+        val changed = PhoneUseSettings(touchGuard = TouchGuard.OBSERVE, tapSound = TapSound.MOUSE, agentPlacement = AgentPlacement.HIDDEN, cursorTrail = true)
+        val raw = json.encodeToString(ToolSettings.serializer(), ToolSettings(phoneUse = changed))
+        assertEquals(changed, json.decodeFromString(ToolSettings.serializer(), raw).phoneUse)
+    }
+
+    @Test
+    fun `panel values nobody changed since the first build move to the new defaults`() {
+        val stored = """{"phoneUse":{"panelOpacity":0.82,"panelWidth":0.94,"panelHeight":0.3,"cursorSize":1.4}}"""
+
+        val loaded = json.decodeFromString(ToolSettings.serializer(), stored).migrated().phoneUse
+
+        assertEquals(1f, loaded.panelOpacity)
+        assertEquals(0.75f, loaded.panelWidth)
+        assertEquals(1.4f, loaded.cursorSize)
+    }
+
+    @Test
+    fun `panel values the user chose are kept`() {
+        val stored = """{"phoneUse":{"panelOpacity":0.6,"panelWidth":0.94}}"""
+
+        val loaded = json.decodeFromString(ToolSettings.serializer(), stored).migrated().phoneUse
+
+        assertEquals(0.6f, loaded.panelOpacity)
+        assertEquals(0.94f, loaded.panelWidth)
+    }
+
+    @Test
+    fun `saved panel position from the first build is ignored`() {
+        val stored = """{"phoneUse":{"panelCollapsed":true,"panelOffsetX":40,"panelOffsetY":300}}"""
+
+        assertEquals(PhoneUseSettings(), json.decodeFromString(ToolSettings.serializer(), stored).phoneUse)
+    }
+
+    @Test
+    fun `python stays away from the phone until the user allows it`() {
+        assertEquals(false, PhoneUseSettings().pythonControl)
+        assertEquals(false, json.decodeFromString(ToolSettings.serializer(), """{"phoneUse":{"cursorTrail":true}}""").phoneUse.pythonControl)
+
+        val allowed = json.encodeToString(ToolSettings.serializer(), ToolSettings(phoneUse = PhoneUseSettings(pythonControl = true)))
+
+        assertEquals(true, json.decodeFromString(ToolSettings.serializer(), allowed).phoneUse.pythonControl)
+    }
+}

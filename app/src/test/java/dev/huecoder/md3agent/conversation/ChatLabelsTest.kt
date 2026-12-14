@@ -1,1 +1,31 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuY2hhdC5DaGF0R2x5cGgKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmNoYXQuQ2hhdFNoYXBlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0LkNoYXRUaW50CmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgQ2hhdExhYmVsc1Rlc3QgewogICAgQFRlc3QKICAgIGZ1biBganNvbiB3cmFwcGVkIGluIHByb3NlIGFuZCBmZW5jZXMgc3RpbGwgcGFyc2VzYCgpIHsKICAgICAgICB2YWwgcmVwbHkgPSAiU3VyZSFcbmBgYGpzb25cbntcInRpdGxlXCI6IFwiwqvQoNC10YbQtdC/0YIg0LHQvtGA0YnQsMK7LlwiLCBcImljb25cIjogXCJDb29raW5nXCIsIFwiY29sb3JcIjogXCJyZWRcIiwgXCJzaGFwZVwiOiBcImZsb3dlclwifVxuYGBgIgogICAgICAgIHZhbCAodGl0bGUsIGxvb2spID0gQ2hhdExhYmVscy5wYXJzZShyZXBseSkhIQogICAgICAgIGFzc2VydEVxdWFscygi0KDQtdGG0LXQv9GCINCx0L7RgNGJ0LAiLCB0aXRsZSkKICAgICAgICBhc3NlcnRFcXVhbHMoQ2hhdEdseXBoLkNPT0tJTkcsIGxvb2suZ2x5cGgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKENoYXRUaW50LlJFRCwgbG9vay50aW50KQogICAgICAgIGFzc2VydEVxdWFscyhDaGF0U2hhcGUuRkxPV0VSLCBsb29rLnNoYXBlKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHVua25vd24gaWNvbiBmYWxscyBiYWNrIHRvIHRoZSBkZWZhdWx0IGdseXBoYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoQ2hhdEdseXBoLkRlZmF1bHQsIENoYXRMYWJlbHMucGFyc2UoIntcInRpdGxlXCI6IFwiVHJpcFwiLCBcImljb25cIjogXCJzcGFjZXNoaXBcIn0iKSEhLnNlY29uZC5nbHlwaCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBibGFuayB0aXRsZSBvciBtaXNzaW5nIGpzb24gaXMgcmVqZWN0ZWRgKCkgewogICAgICAgIGFzc2VydE51bGwoQ2hhdExhYmVscy5wYXJzZSgie1widGl0bGVcIjogXCIgIFwifSIpKQogICAgICAgIGFzc2VydE51bGwoQ2hhdExhYmVscy5wYXJzZSgibm8ganNvbiBoZXJlIikpCiAgICB9Cn0K
+package dev.huecoder.md3agent.conversation
+
+import dev.huecoder.md3agent.data.chat.ChatGlyph
+import dev.huecoder.md3agent.data.chat.ChatShape
+import dev.huecoder.md3agent.data.chat.ChatTint
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class ChatLabelsTest {
+    @Test
+    fun `json wrapped in prose and fences still parses`() {
+        val reply = "Sure!\n```json\n{\"title\": \"«Рецепт борща».\", \"icon\": \"Cooking\", \"color\": \"red\", \"shape\": \"flower\"}\n```"
+        val (title, look) = ChatLabels.parse(reply)!!
+        assertEquals("Рецепт борща", title)
+        assertEquals(ChatGlyph.COOKING, look.glyph)
+        assertEquals(ChatTint.RED, look.tint)
+        assertEquals(ChatShape.FLOWER, look.shape)
+    }
+
+    @Test
+    fun `unknown icon falls back to the default glyph`() {
+        assertEquals(ChatGlyph.Default, ChatLabels.parse("{\"title\": \"Trip\", \"icon\": \"spaceship\"}")!!.second.glyph)
+    }
+
+    @Test
+    fun `blank title or missing json is rejected`() {
+        assertNull(ChatLabels.parse("{\"title\": \"  \"}"))
+        assertNull(ChatLabels.parse("no json here"))
+    }
+}

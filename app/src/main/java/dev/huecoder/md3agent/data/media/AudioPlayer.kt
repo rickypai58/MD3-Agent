@@ -1,1 +1,178 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5tZWRpYQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLm1lZGlhLkF1ZGlvQXR0cmlidXRlcwppbXBvcnQgYW5kcm9pZC5tZWRpYS5BdWRpb0ZvY3VzUmVxdWVzdAppbXBvcnQgYW5kcm9pZC5tZWRpYS5BdWRpb01hbmFnZXIKaW1wb3J0IGFuZHJvaWQubWVkaWEuTWVkaWFQbGF5ZXIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5zeXN0ZW0ubGlmZWN5Y2xlLkFwcFZpc2liaWxpdHkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkpvYgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmRlbGF5CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5NdXRhYmxlU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmFzU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuaXNBY3RpdmUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KCmVudW0gY2xhc3MgQXVkaW9QaGFzZSB7IElETEUsIExPQURJTkcsIFBMQVlJTkcsIFBBVVNFRCwgRkFJTEVEIH0KCmRhdGEgY2xhc3MgQXVkaW9TdGF0ZSgKICAgIHZhbCBsb2NhdGlvbjogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgcGhhc2U6IEF1ZGlvUGhhc2UgPSBBdWRpb1BoYXNlLklETEUsCiAgICB2YWwgcG9zaXRpb25NczogTG9uZyA9IDAsCiAgICB2YWwgZHVyYXRpb25NczogTG9uZyA9IDAsCikKCmNsYXNzIEF1ZGlvUGxheWVyKGNvbnRleHQ6IENvbnRleHQsIHZpc2liaWxpdHk6IEFwcFZpc2liaWxpdHksIHByaXZhdGUgdmFsIHNjb3BlOiBDb3JvdXRpbmVTY29wZSkgewogICAgcHJpdmF0ZSB2YWwgYXVkaW9NYW5hZ2VyID0gY29udGV4dC5nZXRTeXN0ZW1TZXJ2aWNlKEF1ZGlvTWFuYWdlcjo6Y2xhc3MuamF2YSkKICAgIHByaXZhdGUgdmFsIGF0dHJpYnV0ZXMgPSBBdWRpb0F0dHJpYnV0ZXMuQnVpbGRlcigpCiAgICAgICAgLnNldFVzYWdlKEF1ZGlvQXR0cmlidXRlcy5VU0FHRV9NRURJQSkKICAgICAgICAuc2V0Q29udGVudFR5cGUoQXVkaW9BdHRyaWJ1dGVzLkNPTlRFTlRfVFlQRV9NVVNJQykKICAgICAgICAuYnVpbGQoKQogICAgcHJpdmF0ZSB2YWwgX3N0YXRlID0gTXV0YWJsZVN0YXRlRmxvdyhBdWRpb1N0YXRlKCkpCiAgICB2YWwgc3RhdGU6IFN0YXRlRmxvdzxBdWRpb1N0YXRlPiA9IF9zdGF0ZS5hc1N0YXRlRmxvdygpCiAgICBwcml2YXRlIHZhciBwbGF5ZXI6IE1lZGlhUGxheWVyPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIHRpY2tlcjogSm9iPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGZvY3VzOiBBdWRpb0ZvY3VzUmVxdWVzdD8gPSBudWxsCgogICAgaW5pdCB7CiAgICAgICAgc2NvcGUubGF1bmNoIHsgdmlzaWJpbGl0eS5pc1Zpc2libGUuY29sbGVjdCB7IHZpc2libGUgLT4gaWYgKCF2aXNpYmxlKSBwYXVzZSgpIH0gfQogICAgfQoKICAgIGZ1biB0b2dnbGUoc291cmNlOiBNZWRpYVNvdXJjZSkgewogICAgICAgIHZhbCBjdXJyZW50ID0gX3N0YXRlLnZhbHVlCiAgICAgICAgdmFsIHNhbWVTb3VyY2UgPSBjdXJyZW50LmxvY2F0aW9uID09IHNvdXJjZS5sb2NhdGlvbgogICAgICAgIHdoZW4gewogICAgICAgICAgICBzYW1lU291cmNlICYmIGN1cnJlbnQucGhhc2UgPT0gQXVkaW9QaGFzZS5QTEFZSU5HIC0+IHBhdXNlKCkKICAgICAgICAgICAgc2FtZVNvdXJjZSAmJiBjdXJyZW50LnBoYXNlID09IEF1ZGlvUGhhc2UuUEFVU0VEIC0+IHJlc3VtZSgpCiAgICAgICAgICAgIHNhbWVTb3VyY2UgJiYgY3VycmVudC5waGFzZSA9PSBBdWRpb1BoYXNlLkxPQURJTkcgLT4gc3RvcCgpCiAgICAgICAgICAgIGVsc2UgLT4gYmVnaW4oc291cmNlLCBzdGFydEF0TXMgPSAwKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2Vlayhzb3VyY2U6IE1lZGlhU291cmNlLCBwb3NpdGlvbk1zOiBMb25nKSB7CiAgICAgICAgdmFsIGFjdGl2ZSA9IHBsYXllcgogICAgICAgIGlmIChfc3RhdGUudmFsdWUubG9jYXRpb24gPT0gc291cmNlLmxvY2F0aW9uICYmIGFjdGl2ZSAhPSBudWxsICYmIF9zdGF0ZS52YWx1ZS5waGFzZSBpbiBTRUVLQUJMRSkgewogICAgICAgICAgICBhY3RpdmUuc2Vla1RvKHBvc2l0aW9uTXMudG9JbnQoKSkKICAgICAgICAgICAgX3N0YXRlLnZhbHVlID0gX3N0YXRlLnZhbHVlLmNvcHkocG9zaXRpb25NcyA9IHBvc2l0aW9uTXMpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgYmVnaW4oc291cmNlLCBzdGFydEF0TXMgPSBwb3NpdGlvbk1zKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc3RvcCgpIHsKICAgICAgICByZWxlYXNlKCkKICAgICAgICBfc3RhdGUudmFsdWUgPSBBdWRpb1N0YXRlKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBiZWdpbihzb3VyY2U6IE1lZGlhU291cmNlLCBzdGFydEF0TXM6IExvbmcpIHsKICAgICAgICByZWxlYXNlKCkKICAgICAgICBpZiAoIXNvdXJjZS5pc1BsYXlhYmxlKSB7CiAgICAgICAgICAgIF9zdGF0ZS52YWx1ZSA9IEF1ZGlvU3RhdGUoc291cmNlLmxvY2F0aW9uLCBBdWRpb1BoYXNlLkZBSUxFRCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIF9zdGF0ZS52YWx1ZSA9IEF1ZGlvU3RhdGUoc291cmNlLmxvY2F0aW9uLCBBdWRpb1BoYXNlLkxPQURJTkcsIHN0YXJ0QXRNcykKICAgICAgICB2YWwgY3JlYXRlZCA9IE1lZGlhUGxheWVyKCkKICAgICAgICBwbGF5ZXIgPSBjcmVhdGVkCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgY3JlYXRlZC5zZXRBdWRpb0F0dHJpYnV0ZXMoYXR0cmlidXRlcykKICAgICAgICAgICAgc291cmNlLmZpbGU/LmxldCB7IGNyZWF0ZWQuc2V0RGF0YVNvdXJjZShpdC5wYXRoKSB9ID86IGNyZWF0ZWQuc2V0RGF0YVNvdXJjZShzb3VyY2UubG9jYXRpb24pCiAgICAgICAgICAgIGNyZWF0ZWQuc2V0T25QcmVwYXJlZExpc3RlbmVyIHsgcHJlcGFyZWQgLT4KICAgICAgICAgICAgICAgIGlmICghcmVxdWVzdEZvY3VzKCkpIHJldHVybkBzZXRPblByZXBhcmVkTGlzdGVuZXIgZmFpbChzb3VyY2UubG9jYXRpb24pCiAgICAgICAgICAgICAgICBpZiAoc3RhcnRBdE1zID4gMCkgcHJlcGFyZWQuc2Vla1RvKHN0YXJ0QXRNcy50b0ludCgpKQogICAgICAgICAgICAgICAgcHJlcGFyZWQuc3RhcnQoKQogICAgICAgICAgICAgICAgX3N0YXRlLnZhbHVlID0gQXVkaW9TdGF0ZShzb3VyY2UubG9jYXRpb24sIEF1ZGlvUGhhc2UuUExBWUlORywgc3RhcnRBdE1zLCBwcmVwYXJlZC5kdXJhdGlvbi50b0xvbmcoKSkKICAgICAgICAgICAgICAgIHN0YXJ0VGlja2VyKCkKICAgICAgICAgICAgfQogICAgICAgICAgICBjcmVhdGVkLnNldE9uQ29tcGxldGlvbkxpc3RlbmVyIHsgZmluaXNoKHNvdXJjZS5sb2NhdGlvbiwgaXQuZHVyYXRpb24udG9Mb25nKCkpIH0KICAgICAgICAgICAgY3JlYXRlZC5zZXRPbkVycm9yTGlzdGVuZXIgeyBfLCBfLCBfIC0+CiAgICAgICAgICAgICAgICBmYWlsKHNvdXJjZS5sb2NhdGlvbikKICAgICAgICAgICAgICAgIHRydWUKICAgICAgICAgICAgfQogICAgICAgICAgICBjcmVhdGVkLnByZXBhcmVBc3luYygpCiAgICAgICAgfSBjYXRjaCAoZTogSU9FeGNlcHRpb24pIHsKICAgICAgICAgICAgZmFpbChzb3VyY2UubG9jYXRpb24pCiAgICAgICAgfSBjYXRjaCAoZTogSWxsZWdhbFN0YXRlRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGZhaWwoc291cmNlLmxvY2F0aW9uKQogICAgICAgIH0gY2F0Y2ggKGU6IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbikgewogICAgICAgICAgICBmYWlsKHNvdXJjZS5sb2NhdGlvbikKICAgICAgICB9IGNhdGNoIChlOiBTZWN1cml0eUV4Y2VwdGlvbikgewogICAgICAgICAgICBmYWlsKHNvdXJjZS5sb2NhdGlvbikKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcGF1c2UoKSB7CiAgICAgICAgdmFsIGFjdGl2ZSA9IHBsYXllciA/OiByZXR1cm4KICAgICAgICBpZiAoX3N0YXRlLnZhbHVlLnBoYXNlICE9IEF1ZGlvUGhhc2UuUExBWUlORykgcmV0dXJuCiAgICAgICAgYWN0aXZlLnBhdXNlKCkKICAgICAgICBzdG9wVGlja2VyKCkKICAgICAgICBhYmFuZG9uRm9jdXMoKQogICAgICAgIF9zdGF0ZS52YWx1ZSA9IF9zdGF0ZS52YWx1ZS5jb3B5KHBoYXNlID0gQXVkaW9QaGFzZS5QQVVTRUQsIHBvc2l0aW9uTXMgPSBhY3RpdmUuY3VycmVudFBvc2l0aW9uLnRvTG9uZygpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlc3VtZSgpIHsKICAgICAgICB2YWwgYWN0aXZlID0gcGxheWVyID86IHJldHVybgogICAgICAgIGlmICghcmVxdWVzdEZvY3VzKCkpIHJldHVybgogICAgICAgIGFjdGl2ZS5zdGFydCgpCiAgICAgICAgX3N0YXRlLnZhbHVlID0gX3N0YXRlLnZhbHVlLmNvcHkocGhhc2UgPSBBdWRpb1BoYXNlLlBMQVlJTkcpCiAgICAgICAgc3RhcnRUaWNrZXIoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGZpbmlzaChsb2NhdGlvbjogU3RyaW5nLCBkdXJhdGlvbk1zOiBMb25nKSB7CiAgICAgICAgcmVsZWFzZSgpCiAgICAgICAgX3N0YXRlLnZhbHVlID0gQXVkaW9TdGF0ZShsb2NhdGlvbiwgQXVkaW9QaGFzZS5JRExFLCAwLCBkdXJhdGlvbk1zKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGZhaWwobG9jYXRpb246IFN0cmluZykgewogICAgICAgIHJlbGVhc2UoKQogICAgICAgIF9zdGF0ZS52YWx1ZSA9IEF1ZGlvU3RhdGUobG9jYXRpb24sIEF1ZGlvUGhhc2UuRkFJTEVEKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlbGVhc2UoKSB7CiAgICAgICAgc3RvcFRpY2tlcigpCiAgICAgICAgYWJhbmRvbkZvY3VzKCkKICAgICAgICBwbGF5ZXI/LnJlbGVhc2UoKQogICAgICAgIHBsYXllciA9IG51bGwKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzdGFydFRpY2tlcigpIHsKICAgICAgICBzdG9wVGlja2VyKCkKICAgICAgICB0aWNrZXIgPSBzY29wZS5sYXVuY2ggewogICAgICAgICAgICB3aGlsZSAoaXNBY3RpdmUpIHsKICAgICAgICAgICAgICAgIHZhbCBhY3RpdmUgPSBwbGF5ZXIKICAgICAgICAgICAgICAgIGlmIChhY3RpdmUgIT0gbnVsbCAmJiBfc3RhdGUudmFsdWUucGhhc2UgPT0gQXVkaW9QaGFzZS5QTEFZSU5HKSB7CiAgICAgICAgICAgICAgICAgICAgX3N0YXRlLnZhbHVlID0gX3N0YXRlLnZhbHVlLmNvcHkocG9zaXRpb25NcyA9IGFjdGl2ZS5jdXJyZW50UG9zaXRpb24udG9Mb25nKCkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBkZWxheShUSUNLX01TKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHN0b3BUaWNrZXIoKSB7CiAgICAgICAgdGlja2VyPy5jYW5jZWwoKQogICAgICAgIHRpY2tlciA9IG51bGwKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZXF1ZXN0Rm9jdXMoKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKGZvY3VzICE9IG51bGwpIHJldHVybiB0cnVlCiAgICAgICAgdmFsIHJlcXVlc3QgPSBBdWRpb0ZvY3VzUmVxdWVzdC5CdWlsZGVyKEF1ZGlvTWFuYWdlci5BVURJT0ZPQ1VTX0dBSU4pCiAgICAgICAgICAgIC5zZXRBdWRpb0F0dHJpYnV0ZXMoYXR0cmlidXRlcykKICAgICAgICAgICAgLnNldE9uQXVkaW9Gb2N1c0NoYW5nZUxpc3RlbmVyIHsgY2hhbmdlIC0+IGlmIChjaGFuZ2UgPCAwKSBwYXVzZSgpIH0KICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICB2YWwgZ3JhbnRlZCA9IGF1ZGlvTWFuYWdlci5yZXF1ZXN0QXVkaW9Gb2N1cyhyZXF1ZXN0KSA9PSBBdWRpb01hbmFnZXIuQVVESU9GT0NVU19SRVFVRVNUX0dSQU5URUQKICAgICAgICBpZiAoZ3JhbnRlZCkgZm9jdXMgPSByZXF1ZXN0CiAgICAgICAgcmV0dXJuIGdyYW50ZWQKICAgIH0KCiAgICBwcml2YXRlIGZ1biBhYmFuZG9uRm9jdXMoKSB7CiAgICAgICAgZm9jdXM/LmxldChhdWRpb01hbmFnZXI6OmFiYW5kb25BdWRpb0ZvY3VzUmVxdWVzdCkKICAgICAgICBmb2N1cyA9IG51bGwKICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBUSUNLX01TID0gMjUwTAogICAgICAgIHZhbCBTRUVLQUJMRSA9IHNldE9mKEF1ZGlvUGhhc2UuUExBWUlORywgQXVkaW9QaGFzZS5QQVVTRUQpCiAgICB9Cn0K
+package dev.huecoder.md3agent.data.media
+
+import android.content.Context
+import android.media.AudioAttributes
+import android.media.AudioFocusRequest
+import android.media.AudioManager
+import android.media.MediaPlayer
+import dev.huecoder.md3agent.system.lifecycle.AppVisibility
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.isActive
+import kotlinx.coroutines.launch
+import java.io.IOException
+
+enum class AudioPhase { IDLE, LOADING, PLAYING, PAUSED, FAILED }
+
+data class AudioState(
+    val location: String? = null,
+    val phase: AudioPhase = AudioPhase.IDLE,
+    val positionMs: Long = 0,
+    val durationMs: Long = 0,
+)
+
+class AudioPlayer(context: Context, visibility: AppVisibility, private val scope: CoroutineScope) {
+    private val audioManager = context.getSystemService(AudioManager::class.java)
+    private val attributes = AudioAttributes.Builder()
+        .setUsage(AudioAttributes.USAGE_MEDIA)
+        .setContentType(AudioAttributes.CONTENT_TYPE_MUSIC)
+        .build()
+    private val _state = MutableStateFlow(AudioState())
+    val state: StateFlow<AudioState> = _state.asStateFlow()
+    private var player: MediaPlayer? = null
+    private var ticker: Job? = null
+    private var focus: AudioFocusRequest? = null
+
+    init {
+        scope.launch { visibility.isVisible.collect { visible -> if (!visible) pause() } }
+    }
+
+    fun toggle(source: MediaSource) {
+        val current = _state.value
+        val sameSource = current.location == source.location
+        when {
+            sameSource && current.phase == AudioPhase.PLAYING -> pause()
+            sameSource && current.phase == AudioPhase.PAUSED -> resume()
+            sameSource && current.phase == AudioPhase.LOADING -> stop()
+            else -> begin(source, startAtMs = 0)
+        }
+    }
+
+    fun seek(source: MediaSource, positionMs: Long) {
+        val active = player
+        if (_state.value.location == source.location && active != null && _state.value.phase in SEEKABLE) {
+            active.seekTo(positionMs.toInt())
+            _state.value = _state.value.copy(positionMs = positionMs)
+        } else {
+            begin(source, startAtMs = positionMs)
+        }
+    }
+
+    fun stop() {
+        release()
+        _state.value = AudioState()
+    }
+
+    private fun begin(source: MediaSource, startAtMs: Long) {
+        release()
+        if (!source.isPlayable) {
+            _state.value = AudioState(source.location, AudioPhase.FAILED)
+            return
+        }
+        _state.value = AudioState(source.location, AudioPhase.LOADING, startAtMs)
+        val created = MediaPlayer()
+        player = created
+        try {
+            created.setAudioAttributes(attributes)
+            source.file?.let { created.setDataSource(it.path) } ?: created.setDataSource(source.location)
+            created.setOnPreparedListener { prepared ->
+                if (!requestFocus()) return@setOnPreparedListener fail(source.location)
+                if (startAtMs > 0) prepared.seekTo(startAtMs.toInt())
+                prepared.start()
+                _state.value = AudioState(source.location, AudioPhase.PLAYING, startAtMs, prepared.duration.toLong())
+                startTicker()
+            }
+            created.setOnCompletionListener { finish(source.location, it.duration.toLong()) }
+            created.setOnErrorListener { _, _, _ ->
+                fail(source.location)
+                true
+            }
+            created.prepareAsync()
+        } catch (e: IOException) {
+            fail(source.location)
+        } catch (e: IllegalStateException) {
+            fail(source.location)
+        } catch (e: IllegalArgumentException) {
+            fail(source.location)
+        } catch (e: SecurityException) {
+            fail(source.location)
+        }
+    }
+
+    private fun pause() {
+        val active = player ?: return
+        if (_state.value.phase != AudioPhase.PLAYING) return
+        active.pause()
+        stopTicker()
+        abandonFocus()
+        _state.value = _state.value.copy(phase = AudioPhase.PAUSED, positionMs = active.currentPosition.toLong())
+    }
+
+    private fun resume() {
+        val active = player ?: return
+        if (!requestFocus()) return
+        active.start()
+        _state.value = _state.value.copy(phase = AudioPhase.PLAYING)
+        startTicker()
+    }
+
+    private fun finish(location: String, durationMs: Long) {
+        release()
+        _state.value = AudioState(location, AudioPhase.IDLE, 0, durationMs)
+    }
+
+    private fun fail(location: String) {
+        release()
+        _state.value = AudioState(location, AudioPhase.FAILED)
+    }
+
+    private fun release() {
+        stopTicker()
+        abandonFocus()
+        player?.release()
+        player = null
+    }
+
+    private fun startTicker() {
+        stopTicker()
+        ticker = scope.launch {
+            while (isActive) {
+                val active = player
+                if (active != null && _state.value.phase == AudioPhase.PLAYING) {
+                    _state.value = _state.value.copy(positionMs = active.currentPosition.toLong())
+                }
+                delay(TICK_MS)
+            }
+        }
+    }
+
+    private fun stopTicker() {
+        ticker?.cancel()
+        ticker = null
+    }
+
+    private fun requestFocus(): Boolean {
+        if (focus != null) return true
+        val request = AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN)
+            .setAudioAttributes(attributes)
+            .setOnAudioFocusChangeListener { change -> if (change < 0) pause() }
+            .build()
+        val granted = audioManager.requestAudioFocus(request) == AudioManager.AUDIOFOCUS_REQUEST_GRANTED
+        if (granted) focus = request
+        return granted
+    }
+
+    private fun abandonFocus() {
+        focus?.let(audioManager::abandonAudioFocusRequest)
+        focus = null
+    }
+
+    private companion object {
+        const val TICK_MS = 250L
+        val SEEKABLE = setOf(AudioPhase.PLAYING, AudioPhase.PAUSED)
+    }
+}

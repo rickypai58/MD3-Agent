@@ -1,1 +1,35 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmNvcmUuY29udGVudC5lZGl0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5NdXRhYmxlU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmFzU3RhdGVGbG93CgpjbGFzcyBTZWFyY2hIaXN0b3J5KGNvbnRleHQ6IENvbnRleHQpIHsKICAgIHByaXZhdGUgdmFsIHByZWZzID0gY29udGV4dC5nZXRTaGFyZWRQcmVmZXJlbmNlcyhGSUxFLCBDb250ZXh0Lk1PREVfUFJJVkFURSkKICAgIHByaXZhdGUgdmFsIF9lbnRyaWVzID0gTXV0YWJsZVN0YXRlRmxvdyhyZWFkKCkpCiAgICB2YWwgZW50cmllczogU3RhdGVGbG93PExpc3Q8U3RyaW5nPj4gPSBfZW50cmllcy5hc1N0YXRlRmxvdygpCgogICAgZnVuIGFkZChxdWVyeTogU3RyaW5nKSB7CiAgICAgICAgdmFsIGNsZWFuID0gcXVlcnkudHJpbSgpLnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9ID86IHJldHVybgogICAgICAgIHVwZGF0ZShsaXN0T2YoY2xlYW4pICsgX2VudHJpZXMudmFsdWUuZmlsdGVyTm90IHsgaXQuZXF1YWxzKGNsZWFuLCBpZ25vcmVDYXNlID0gdHJ1ZSkgfSkKICAgIH0KCiAgICBmdW4gcmVtb3ZlKHF1ZXJ5OiBTdHJpbmcpID0gdXBkYXRlKF9lbnRyaWVzLnZhbHVlIC0gcXVlcnkpCgogICAgcHJpdmF0ZSBmdW4gdXBkYXRlKGVudHJpZXM6IExpc3Q8U3RyaW5nPikgewogICAgICAgIHZhbCBrZXB0ID0gZW50cmllcy50YWtlKExJTUlUKQogICAgICAgIF9lbnRyaWVzLnZhbHVlID0ga2VwdAogICAgICAgIHByZWZzLmVkaXQgeyBwdXRTdHJpbmcoS0VZLCBrZXB0LmpvaW5Ub1N0cmluZyhTRVBBUkFUT1IpKSB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhZCgpOiBMaXN0PFN0cmluZz4gPSBwcmVmcy5nZXRTdHJpbmcoS0VZLCBudWxsKT8uc3BsaXQoU0VQQVJBVE9SKT8uZmlsdGVyIHsgaXQuaXNOb3RCbGFuaygpIH0ub3JFbXB0eSgpCgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgRklMRSA9ICJzZWFyY2hfaGlzdG9yeSIKICAgICAgICBjb25zdCB2YWwgS0VZID0gInF1ZXJpZXMiCiAgICAgICAgY29uc3QgdmFsIFNFUEFSQVRPUiA9ICJcbiIKICAgICAgICBjb25zdCB2YWwgTElNSVQgPSA4CiAgICB9Cn0K
+package dev.huecoder.md3agent.data.chat
+
+import android.content.Context
+import androidx.core.content.edit
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+
+class SearchHistory(context: Context) {
+    private val prefs = context.getSharedPreferences(FILE, Context.MODE_PRIVATE)
+    private val _entries = MutableStateFlow(read())
+    val entries: StateFlow<List<String>> = _entries.asStateFlow()
+
+    fun add(query: String) {
+        val clean = query.trim().takeIf { it.isNotEmpty() } ?: return
+        update(listOf(clean) + _entries.value.filterNot { it.equals(clean, ignoreCase = true) })
+    }
+
+    fun remove(query: String) = update(_entries.value - query)
+
+    private fun update(entries: List<String>) {
+        val kept = entries.take(LIMIT)
+        _entries.value = kept
+        prefs.edit { putString(KEY, kept.joinToString(SEPARATOR)) }
+    }
+
+    private fun read(): List<String> = prefs.getString(KEY, null)?.split(SEPARATOR)?.filter { it.isNotBlank() }.orEmpty()
+
+    private companion object {
+        const val FILE = "search_history"
+        const val KEY = "queries"
+        const val SEPARATOR = "\n"
+        const val LIMIT = 8
+    }
+}

@@ -1,1 +1,100 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nLnNjZW5lCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5nZW9tZXRyeS5PZmZzZXQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkFnZW50U2hhcGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5waHlzaWNzLlBoeXNpY3NXb3JsZAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLnBoeXNpY3MuU2hhcGVQYXJ0cwppbXBvcnQga290bGluLm1hdGguUEkKCmNsYXNzIEJhY2tkcm9wUGh5c2ljcyhwcml2YXRlIHZhbCBzdGFnZTogU2NlbmVTdGFnZSwgdG9wU2hhcGU6IEFnZW50U2hhcGUsIGJvdHRvbVNoYXBlOiBBZ2VudFNoYXBlKSB7CiAgICBjbGFzcyBIaXQodmFsIHBvaW50OiBPZmZzZXQsIHZhbCBtZXRlcnNQZXJTZWNvbmQ6IEZsb2F0LCB2YWwgdG9wQ2VudGVyOiBPZmZzZXQsIHZhbCBib3R0b21BbmdsZTogRmxvYXQpCgogICAgcHJpdmF0ZSBlbnVtIGNsYXNzIFBoYXNlIHsgV0FJVElORywgRElWSU5HLCBSRVRVUk5JTkcgfQoKICAgIHByaXZhdGUgdmFsIHBpeGVsc1Blck1ldGVyID0gc3RhZ2UuYmFzZSAvIFNjZW5lTW90aW9uLk1FVEVSU19BQ1JPU1NfQkFTRQogICAgcHJpdmF0ZSB2YWwgd29ybGQgPSBQaHlzaWNzV29ybGQocGl4ZWxzUGVyTWV0ZXIsIGdyYXZpdHkgPSBTY2VuZU1vdGlvbi5HUkFWSVRZLCBzdGVwU2Vjb25kcyA9IFNjZW5lTW90aW9uLlNURVBfU0VDT05EUykKICAgIHByaXZhdGUgdmFsIHJhaWwgPSBzdGFnZS5ib3R0b21DZW50ZXIgLSBzdGFnZS5ob21lCiAgICBwcml2YXRlIHZhbCByYWlsTGVuZ3RoID0gcmFpbC5nZXREaXN0YW5jZSgpCiAgICBwcml2YXRlIHZhbCBmYWxsID0gcmFpbCAvIHJhaWxMZW5ndGgKICAgIHByaXZhdGUgdmFsIHRvcCA9IHdvcmxkLmFkZE91dGxpbmUoc3RhZ2UuaG9tZSwgU2hhcGVQYXJ0cy5vZih0b3BTaGFwZSksIHN0YWdlLnRvcFNpemUsIFNjZW5lTW90aW9uLlN0cmlrZU1hdGVyaWFsLCBpc0J1bGxldCA9IHRydWUsIGxvY2tSb3RhdGlvbiA9IHRydWUpCiAgICBwcml2YXRlIHZhbCBib3R0b20gPSB3b3JsZC5hZGRPdXRsaW5lKHN0YWdlLmJvdHRvbUNlbnRlciwgU2hhcGVQYXJ0cy5vZihib3R0b21TaGFwZSksIHN0YWdlLmJvdHRvbVNpemUsIFNjZW5lTW90aW9uLlN0cmlrZU1hdGVyaWFsLCBpc1N0YXRpYyA9IHRydWUpCiAgICBwcml2YXRlIHZhciBwaGFzZSA9IFBoYXNlLldBSVRJTkcKICAgIHByaXZhdGUgdmFyIHdhaXRMZWZ0ID0gU2NlbmVNb3Rpb24uRklSU1RfUkVTVF9TRUNPTkRTCiAgICBwcml2YXRlIHZhciByZXR1cm5TZWNvbmRzID0gMGYKICAgIHByaXZhdGUgdmFyIHJldHVyblJlYWNoID0gMGYKICAgIHByaXZhdGUgdmFyIHN0cmlrZTogSGl0PyA9IG51bGwKCiAgICB2YXIgYm90dG9tQW5nbGUgPSAwZgogICAgICAgIHByaXZhdGUgc2V0CgogICAgdmFsIHRvcENlbnRlcjogT2Zmc2V0IGdldCgpID0gd29ybGQub3JpZ2luKHRvcCkKCiAgICBpbml0IHsKICAgICAgICB3b3JsZC5wb2ludEdyYXZpdHkoZmFsbCkKICAgICAgICB3b3JsZC5vbkltcGFjdCB7IGltcGFjdCAtPgogICAgICAgICAgICBpZiAocGhhc2UgPT0gUGhhc2UuRElWSU5HICYmIHN0cmlrZSA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICBzdHJpa2UgPSBIaXQoaW1wYWN0LnBvaW50LCBpbXBhY3Quc3BlZWQgLyBwaXhlbHNQZXJNZXRlciwgd29ybGQub3JpZ2luKHRvcCksIGJvdHRvbUFuZ2xlKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzdGVwKHNlY29uZHM6IEZsb2F0LCBvbkhpdDogKEhpdCkgLT4gVW5pdCkgewogICAgICAgIHR1cm5Cb3R0b20oc2Vjb25kcykKICAgICAgICB3aGVuIChwaGFzZSkgewogICAgICAgICAgICBQaGFzZS5XQUlUSU5HIC0+IHdhaXQoc2Vjb25kcykKICAgICAgICAgICAgUGhhc2UuRElWSU5HIC0+IGRpdmUoc2Vjb25kcywgb25IaXQpCiAgICAgICAgICAgIFBoYXNlLlJFVFVSTklORyAtPiBjb21lQmFjayhzZWNvbmRzKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcmVzaGFwZUJvdHRvbShzaGFwZTogQWdlbnRTaGFwZSkgewogICAgICAgIHdvcmxkLnJlcGxhY2VPdXRsaW5lKGJvdHRvbSwgU2hhcGVQYXJ0cy5vZihzaGFwZSksIHN0YWdlLmJvdHRvbVNpemUsIFNjZW5lTW90aW9uLlN0cmlrZU1hdGVyaWFsKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHR1cm5Cb3R0b20oc2Vjb25kczogRmxvYXQpIHsKICAgICAgICBib3R0b21BbmdsZSA9IChib3R0b21BbmdsZSArIFNjZW5lTW90aW9uLkJPVFRPTV9UVVJOX1JBRElBTlNfUEVSX1NFQ09ORCAqIHNlY29uZHMpICUgRlVMTF9UVVJOCiAgICAgICAgd29ybGQucGxhY2UoYm90dG9tLCBzdGFnZS5ib3R0b21DZW50ZXIsIGJvdHRvbUFuZ2xlLnRvRG91YmxlKCkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gd2FpdChzZWNvbmRzOiBGbG9hdCkgewogICAgICAgIHdhaXRMZWZ0IC09IHNlY29uZHMKICAgICAgICBpZiAod2FpdExlZnQgPD0gMGYpIGxhdW5jaCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbGF1bmNoKCkgewogICAgICAgIHN0cmlrZSA9IG51bGwKICAgICAgICBwaGFzZSA9IFBoYXNlLkRJVklORwogICAgICAgIHdvcmxkLnNldFZlbG9jaXR5KHRvcCwgZmFsbCAqIChTY2VuZU1vdGlvbi5MQVVOQ0hfTUVURVJTX1BFUl9TRUNPTkQgKiBwaXhlbHNQZXJNZXRlcikpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGl2ZShzZWNvbmRzOiBGbG9hdCwgb25IaXQ6IChIaXQpIC0+IFVuaXQpIHsKICAgICAgICB3b3JsZC5zdGVwKHNlY29uZHMpCiAgICAgICAgd29ybGQua2VlcE9uTGluZSh0b3AsIHN0YWdlLmhvbWUsIGZhbGwpCiAgICAgICAgaWYgKHN0cmlrZSAhPSBudWxsIHx8IHJlYWNoKCkgPiByYWlsTGVuZ3RoKSBzdGFydFJldHVybihvbkhpdCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzdGFydFJldHVybihvbkhpdDogKEhpdCkgLT4gVW5pdCkgewogICAgICAgIHJldHVyblJlYWNoID0gcmVhY2goKS5jb2VyY2VJbigwZiwgcmFpbExlbmd0aCkKICAgICAgICByZXR1cm5TZWNvbmRzID0gMGYKICAgICAgICBwaGFzZSA9IFBoYXNlLlJFVFVSTklORwogICAgICAgIHN0cmlrZT8ubGV0KG9uSGl0KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvbWVCYWNrKHNlY29uZHM6IEZsb2F0KSB7CiAgICAgICAgcmV0dXJuU2Vjb25kcyArPSBzZWNvbmRzCiAgICAgICAgdmFsIGxlZnQgPSAxZiAtIHJldHVyblNlY29uZHMgLyBTY2VuZU1vdGlvbi5SRVRVUk5fU0VDT05EUwogICAgICAgIGlmIChsZWZ0ID4gMGYpIHdvcmxkLnBsYWNlKHRvcCwgc3RhZ2UuaG9tZSArIGZhbGwgKiAocmV0dXJuUmVhY2ggKiBsZWZ0ICogbGVmdCksIDAuMCkgZWxzZSBzZXR0bGVIb21lKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzZXR0bGVIb21lKCkgewogICAgICAgIHdvcmxkLnBsYWNlKHRvcCwgc3RhZ2UuaG9tZSwgMC4wKQogICAgICAgIHdhaXRMZWZ0ID0gU2NlbmVNb3Rpb24uUkVTVF9TRUNPTkRTCiAgICAgICAgcGhhc2UgPSBQaGFzZS5XQUlUSU5HCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhY2goKTogRmxvYXQgPSAod29ybGQub3JpZ2luKHRvcCkgLSBzdGFnZS5ob21lKS5sZXQgeyBpdC54ICogZmFsbC54ICsgaXQueSAqIGZhbGwueSB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgRlVMTF9UVVJOID0gKDIgKiBQSSkudG9GbG9hdCgpCiAgICB9Cn0K
+package dev.huecoder.md3agent.feature.onboarding.scene
+
+import androidx.compose.ui.geometry.Offset
+import dev.huecoder.md3agent.data.settings.AgentShape
+import dev.huecoder.md3agent.ui.physics.PhysicsWorld
+import dev.huecoder.md3agent.ui.physics.ShapeParts
+import kotlin.math.PI
+
+class BackdropPhysics(private val stage: SceneStage, topShape: AgentShape, bottomShape: AgentShape) {
+    class Hit(val point: Offset, val metersPerSecond: Float, val topCenter: Offset, val bottomAngle: Float)
+
+    private enum class Phase { WAITING, DIVING, RETURNING }
+
+    private val pixelsPerMeter = stage.base / SceneMotion.METERS_ACROSS_BASE
+    private val world = PhysicsWorld(pixelsPerMeter, gravity = SceneMotion.GRAVITY, stepSeconds = SceneMotion.STEP_SECONDS)
+    private val rail = stage.bottomCenter - stage.home
+    private val railLength = rail.getDistance()
+    private val fall = rail / railLength
+    private val top = world.addOutline(stage.home, ShapeParts.of(topShape), stage.topSize, SceneMotion.StrikeMaterial, isBullet = true, lockRotation = true)
+    private val bottom = world.addOutline(stage.bottomCenter, ShapeParts.of(bottomShape), stage.bottomSize, SceneMotion.StrikeMaterial, isStatic = true)
+    private var phase = Phase.WAITING
+    private var waitLeft = SceneMotion.FIRST_REST_SECONDS
+    private var returnSeconds = 0f
+    private var returnReach = 0f
+    private var strike: Hit? = null
+
+    var bottomAngle = 0f
+        private set
+
+    val topCenter: Offset get() = world.origin(top)
+
+    init {
+        world.pointGravity(fall)
+        world.onImpact { impact ->
+            if (phase == Phase.DIVING && strike == null) {
+                strike = Hit(impact.point, impact.speed / pixelsPerMeter, world.origin(top), bottomAngle)
+            }
+        }
+    }
+
+    fun step(seconds: Float, onHit: (Hit) -> Unit) {
+        turnBottom(seconds)
+        when (phase) {
+            Phase.WAITING -> wait(seconds)
+            Phase.DIVING -> dive(seconds, onHit)
+            Phase.RETURNING -> comeBack(seconds)
+        }
+    }
+
+    fun reshapeBottom(shape: AgentShape) {
+        world.replaceOutline(bottom, ShapeParts.of(shape), stage.bottomSize, SceneMotion.StrikeMaterial)
+    }
+
+    private fun turnBottom(seconds: Float) {
+        bottomAngle = (bottomAngle + SceneMotion.BOTTOM_TURN_RADIANS_PER_SECOND * seconds) % FULL_TURN
+        world.place(bottom, stage.bottomCenter, bottomAngle.toDouble())
+    }
+
+    private fun wait(seconds: Float) {
+        waitLeft -= seconds
+        if (waitLeft <= 0f) launch()
+    }
+
+    private fun launch() {
+        strike = null
+        phase = Phase.DIVING
+        world.setVelocity(top, fall * (SceneMotion.LAUNCH_METERS_PER_SECOND * pixelsPerMeter))
+    }
+
+    private fun dive(seconds: Float, onHit: (Hit) -> Unit) {
+        world.step(seconds)
+        world.keepOnLine(top, stage.home, fall)
+        if (strike != null || reach() > railLength) startReturn(onHit)
+    }
+
+    private fun startReturn(onHit: (Hit) -> Unit) {
+        returnReach = reach().coerceIn(0f, railLength)
+        returnSeconds = 0f
+        phase = Phase.RETURNING
+        strike?.let(onHit)
+    }
+
+    private fun comeBack(seconds: Float) {
+        returnSeconds += seconds
+        val left = 1f - returnSeconds / SceneMotion.RETURN_SECONDS
+        if (left > 0f) world.place(top, stage.home + fall * (returnReach * left * left), 0.0) else settleHome()
+    }
+
+    private fun settleHome() {
+        world.place(top, stage.home, 0.0)
+        waitLeft = SceneMotion.REST_SECONDS
+        phase = Phase.WAITING
+    }
+
+    private fun reach(): Float = (world.origin(top) - stage.home).let { it.x * fall.x + it.y * fall.y }
+
+    private companion object {
+        const val FULL_TURN = (2 * PI).toFloat()
+    }
+}

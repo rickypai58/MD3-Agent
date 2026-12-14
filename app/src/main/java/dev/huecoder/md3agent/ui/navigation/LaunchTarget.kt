@@ -1,1 +1,11 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkubmF2aWdhdGlvbgoKZW51bSBjbGFzcyBMYXVuY2hUYXJnZXQgewogICAgTkVXX0NIQVQsCiAgICBGSUxFUywKICAgIFNFVFRJTkdTOwoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGZ1biBwYXJzZShuYW1lOiBTdHJpbmc/KTogTGF1bmNoVGFyZ2V0PyA9IGVudHJpZXMuZmlyc3RPck51bGwgeyBpdC5uYW1lID09IG5hbWUgfQogICAgfQp9Cg==
+package dev.huecoder.md3agent.ui.navigation
+
+enum class LaunchTarget {
+    NEW_CHAT,
+    FILES,
+    SETTINGS;
+
+    companion object {
+        fun parse(name: String?): LaunchTarget? = entries.firstOrNull { it.name == name }
+    }
+}

@@ -1,1 +1,79 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5ob21lCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuQXBwQm90dG9tU2hlZXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQm94CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5QYWRkaW5nVmFsdWVzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5pbWVQYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0Lm5hdmlnYXRpb25CYXJzUGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ucmVtZW1iZXJTY3JvbGxTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnRleHQuS2V5Ym9hcmRPcHRpb25zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udmVydGljYWxTY3JvbGwKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuT3V0bGluZWRUZXh0RmllbGQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdSZXNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmlucHV0LkltZUFjdGlvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuY2hhdC5Gb2xkZXJMb29rCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0Lmxvb2sKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmRiLkZvbGRlckVudGl0eQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuRm9sZGVyQmFkZ2UKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLkdseXBoR3JpZAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuU2VjdGlvbkhlYWRlcgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuVGludEdyaWQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLmljb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5oYXB0aWNzLmNsaWNrSGFwdGljcwoKQENvbXBvc2FibGUKZnVuIEZvbGRlckVkaXRvclNoZWV0KGZvbGRlcjogRm9sZGVyRW50aXR5Pywgb25TYXZlOiAobmFtZTogU3RyaW5nLCBsb29rOiBGb2xkZXJMb29rKSAtPiBVbml0LCBvbkRpc21pc3M6ICgpIC0+IFVuaXQpIHsKICAgIHZhciBuYW1lIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoZm9sZGVyPy5uYW1lLm9yRW1wdHkoKSkgfQogICAgdmFyIGxvb2sgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihmb2xkZXI/Lmxvb2sgPzogRm9sZGVyTG9vay5EZWZhdWx0KSB9CiAgICB2YWwgc2F2ZSA9IHsgaWYgKG5hbWUuaXNOb3RCbGFuaygpKSBvblNhdmUobmFtZS50cmltKCksIGxvb2spIH0KICAgIEFwcEJvdHRvbVNoZWV0KAogICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSBvbkRpc21pc3MsCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5jbGlja0hhcHRpY3MoKSwKICAgICkgewogICAgICAgIENvbHVtbihNb2RpZmllci5maWxsTWF4V2lkdGgoKS52ZXJ0aWNhbFNjcm9sbChyZW1lbWJlclNjcm9sbFN0YXRlKCkpLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDIwLmRwKS5uYXZpZ2F0aW9uQmFyc1BhZGRpbmcoKS5pbWVQYWRkaW5nKCkpIHsKICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgIHN0cmluZ1Jlc291cmNlKGlmIChmb2xkZXIgPT0gbnVsbCkgUi5zdHJpbmcuaG9tZV9mb2xkZXJfbmV3IGVsc2UgUi5zdHJpbmcuaG9tZV9mb2xkZXJfZWRpdCksCiAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZUxhcmdlRW1waGFzaXplZCwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyhob3Jpem9udGFsID0gNC5kcCwgdmVydGljYWwgPSA4LmRwKSwKICAgICAgICAgICAgKQogICAgICAgICAgICBCb3goTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkucGFkZGluZyh2ZXJ0aWNhbCA9IDguZHApLCBjb250ZW50QWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlcikgeyBGb2xkZXJCYWRnZShsb29rLCBzaXplID0gUFJFVklFV19TSVpFKSB9CiAgICAgICAgICAgIE91dGxpbmVkVGV4dEZpZWxkKAogICAgICAgICAgICAgICAgdmFsdWUgPSBuYW1lLAogICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgbmFtZSA9IGl0IH0sCiAgICAgICAgICAgICAgICBsYWJlbCA9IHsgVGV4dChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5ob21lX2ZvbGRlcl9uYW1lKSkgfSwKICAgICAgICAgICAgICAgIHNpbmdsZUxpbmUgPSB0cnVlLAogICAgICAgICAgICAgICAgc2hhcGUgPSBNYXRlcmlhbFRoZW1lLnNoYXBlcy5tZWRpdW0sCiAgICAgICAgICAgICAgICBrZXlib2FyZE9wdGlvbnMgPSBLZXlib2FyZE9wdGlvbnMoaW1lQWN0aW9uID0gSW1lQWN0aW9uLkRvbmUpLAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICAgICAgKQogICAgICAgICAgICBTZWN0aW9uSGVhZGVyKHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmNoYXRfbG9va19pY29uKSkKICAgICAgICAgICAgR2x5cGhHcmlkKGxvb2suZ2x5cGgpIHsgbG9vayA9IGxvb2suY29weShnbHlwaCA9IGl0KSB9CiAgICAgICAgICAgIFNlY3Rpb25IZWFkZXIoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuY2hhdF9sb29rX2NvbG9yKSkKICAgICAgICAgICAgVGludEdyaWQobG9vay50aW50LCBsb29rLmljb24pIHsgbG9vayA9IGxvb2suY29weSh0aW50ID0gaXQpIH0KICAgICAgICAgICAgQnV0dG9uKAogICAgICAgICAgICAgICAgb25DbGljayA9IHNhdmUsCiAgICAgICAgICAgICAgICBlbmFibGVkID0gbmFtZS5pc05vdEJsYW5rKCksCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnBhZGRpbmcodG9wID0gMjQuZHAsIGJvdHRvbSA9IDI0LmRwKSwKICAgICAgICAgICAgICAgIHNoYXBlID0gTWF0ZXJpYWxUaGVtZS5zaGFwZXMuZXh0cmFMYXJnZSwKICAgICAgICAgICAgICAgIGNvbnRlbnRQYWRkaW5nID0gUGFkZGluZ1ZhbHVlcyh2ZXJ0aWNhbCA9IDE2LmRwKSwKICAgICAgICAgICAgKSB7IFRleHQoc3RyaW5nUmVzb3VyY2UoaWYgKGZvbGRlciA9PSBudWxsKSBSLnN0cmluZy5ob21lX2ZvbGRlcl9jcmVhdGUgZWxzZSBSLnN0cmluZy5zZXR0aW5nc19zYXZlKSkgfQogICAgICAgIH0KICAgIH0KfQoKcHJpdmF0ZSB2YWwgUFJFVklFV19TSVpFID0gNzIuZHAK
+package dev.huecoder.md3agent.feature.home
+
+import dev.huecoder.md3agent.ui.components.AppBottomSheet
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.unit.dp
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.chat.FolderLook
+import dev.huecoder.md3agent.data.chat.look
+import dev.huecoder.md3agent.data.db.FolderEntity
+import dev.huecoder.md3agent.ui.components.FolderBadge
+import dev.huecoder.md3agent.ui.components.GlyphGrid
+import dev.huecoder.md3agent.ui.components.SectionHeader
+import dev.huecoder.md3agent.ui.components.TintGrid
+import dev.huecoder.md3agent.ui.components.icon
+import dev.huecoder.md3agent.ui.haptics.clickHaptics
+
+@Composable
+fun FolderEditorSheet(folder: FolderEntity?, onSave: (name: String, look: FolderLook) -> Unit, onDismiss: () -> Unit) {
+    var name by remember { mutableStateOf(folder?.name.orEmpty()) }
+    var look by remember { mutableStateOf(folder?.look ?: FolderLook.Default) }
+    val save = { if (name.isNotBlank()) onSave(name.trim(), look) }
+    AppBottomSheet(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.clickHaptics(),
+    ) {
+        Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp).navigationBarsPadding().imePadding()) {
+            Text(
+                stringResource(if (folder == null) R.string.home_folder_new else R.string.home_folder_edit),
+                style = MaterialTheme.typography.titleLargeEmphasized,
+                modifier = Modifier.padding(horizontal = 4.dp, vertical = 8.dp),
+            )
+            Box(Modifier.fillMaxWidth().padding(vertical = 8.dp), contentAlignment = Alignment.Center) { FolderBadge(look, size = PREVIEW_SIZE) }
+            OutlinedTextField(
+                value = name,
+                onValueChange = { name = it },
+                label = { Text(stringResource(R.string.home_folder_name)) },
+                singleLine = true,
+                shape = MaterialTheme.shapes.medium,
+                keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
+                modifier = Modifier.fillMaxWidth(),
+            )
+            SectionHeader(stringResource(R.string.chat_look_icon))
+            GlyphGrid(look.glyph) { look = look.copy(glyph = it) }
+            SectionHeader(stringResource(R.string.chat_look_color))
+            TintGrid(look.tint, look.icon) { look = look.copy(tint = it) }
+            Button(
+                onClick = save,
+                enabled = name.isNotBlank(),
+                modifier = Modifier.fillMaxWidth().padding(top = 24.dp, bottom = 24.dp),
+                shape = MaterialTheme.shapes.extraLarge,
+                contentPadding = PaddingValues(vertical = 16.dp),
+            ) { Text(stringResource(if (folder == null) R.string.home_folder_create else R.string.settings_save)) }
+        }
+    }
+}
+
+private val PREVIEW_SIZE = 72.dp

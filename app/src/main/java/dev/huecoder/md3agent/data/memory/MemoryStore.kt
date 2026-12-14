@@ -1,1 +1,128 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5tZW1vcnkKCmltcG9ydCBhbmRyb2lkLnV0aWwuTG9nCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5kYi5NZW1vcnlEYW8KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmRiLk1lbW9yeUVudGl0eQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVtb3J5VGllcgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuTWVtb3J5U2V0dGluZ3MKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0uRW1iZWRkaW5nQ2xpZW50CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLkVtYmVkZGluZ1B1cnBvc2UKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5DYW5jZWxsYXRpb25FeGNlcHRpb24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LkZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZpcnN0CmltcG9ydCBrb3RsaW4ucmFuZG9tLlJhbmRvbQoKZGF0YSBjbGFzcyBNZW1vcnlTZWFyY2hSZXN1bHQodmFsIG1hdGNoZXM6IExpc3Q8UmFua2VkTWVtb3J5PE1lbW9yeUVudGl0eT4+LCB2YWwgc2VtYW50aWM6IEJvb2xlYW4sIHZhbCB3YXJuaW5nOiBTdHJpbmc/KQoKY2xhc3MgTWVtb3J5U3RvcmUoCiAgICBwcml2YXRlIHZhbCBkYW86IE1lbW9yeURhbywKICAgIHByaXZhdGUgdmFsIGVtYmVkZGluZ3M6IEVtYmVkZGluZ0NsaWVudCwKICAgIHByaXZhdGUgdmFsIG1lbW9yeVNldHRpbmdzOiBGbG93PE1lbW9yeVNldHRpbmdzPiwKICAgIHByaXZhdGUgdmFsIGNsb2NrOiAoKSAtPiBMb25nID0gU3lzdGVtOjpjdXJyZW50VGltZU1pbGxpcywKKSB7CiAgICB2YWwgYWxsOiBGbG93PExpc3Q8TWVtb3J5RW50aXR5Pj4gPSBkYW8ub2JzZXJ2ZUFsbCgpCgogICAgc3VzcGVuZCBmdW4gaW5zdGFudCgpOiBMaXN0PE1lbW9yeUVudGl0eT4gPSBkYW8ubGlzdFRpZXIoTWVtb3J5VGllci5JTlNUQU5UKQoKICAgIHN1c3BlbmQgZnVuIGdldChpZDogU3RyaW5nKTogTWVtb3J5RW50aXR5PyA9IGRhby5nZXQoaWQudHJpbSgpLmxvd2VyY2FzZSgpKQoKICAgIHN1c3BlbmQgZnVuIHNhdmUodGllcjogTWVtb3J5VGllciwgdGl0bGU6IFN0cmluZywgY29udGVudDogU3RyaW5nKTogTWVtb3J5RW50aXR5IHsKICAgICAgICB2YWwgbm93ID0gY2xvY2soKQogICAgICAgIHZhbCBtZW1vcnkgPSB2YWxpZGF0ZWQoTWVtb3J5RW50aXR5KG5ld0lkKCksIHRpZXIsIHRpdGxlLnRyaW0oKSwgY29udGVudC50cmltKCksIG5vdywgbm93KSkKICAgICAgICBpZiAodGllciA9PSBNZW1vcnlUaWVyLklOU1RBTlQpIGNoZWNrSW5zdGFudFJvb20oKQogICAgICAgIGRhby51cHNlcnQobWVtb3J5KQogICAgICAgIHJldHVybiBtZW1vcnkKICAgIH0KCiAgICBzdXNwZW5kIGZ1biB1cGRhdGUoaWQ6IFN0cmluZywgdGl0bGU6IFN0cmluZz8gPSBudWxsLCBjb250ZW50OiBTdHJpbmc/ID0gbnVsbCwgdGllcjogTWVtb3J5VGllcj8gPSBudWxsKTogTWVtb3J5RW50aXR5PyB7CiAgICAgICAgdmFsIGV4aXN0aW5nID0gZ2V0KGlkKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBjaGFuZ2VkID0gdmFsaWRhdGVkKAogICAgICAgICAgICBleGlzdGluZy5jb3B5KAogICAgICAgICAgICAgICAgdGl0bGUgPSB0aXRsZT8udHJpbSgpID86IGV4aXN0aW5nLnRpdGxlLAogICAgICAgICAgICAgICAgY29udGVudCA9IGNvbnRlbnQ/LnRyaW0oKSA/OiBleGlzdGluZy5jb250ZW50LAogICAgICAgICAgICAgICAgdGllciA9IHRpZXIgPzogZXhpc3RpbmcudGllciwKICAgICAgICAgICAgICAgIHVwZGF0ZWRBdCA9IGNsb2NrKCksCiAgICAgICAgICAgICksCiAgICAgICAgKQogICAgICAgIGlmIChjaGFuZ2VkLnRpZXIgPT0gTWVtb3J5VGllci5JTlNUQU5UICYmIGV4aXN0aW5nLnRpZXIgIT0gTWVtb3J5VGllci5JTlNUQU5UKSBjaGVja0luc3RhbnRSb29tKCkKICAgICAgICB2YWwgdGV4dENoYW5nZWQgPSBjaGFuZ2VkLnRpdGxlICE9IGV4aXN0aW5nLnRpdGxlIHx8IGNoYW5nZWQuY29udGVudCAhPSBleGlzdGluZy5jb250ZW50CiAgICAgICAgZGFvLnVwc2VydChpZiAodGV4dENoYW5nZWQpIGNoYW5nZWQuY29weShlbWJlZGRpbmcgPSBudWxsLCBlbWJlZGRpbmdNb2RlbCA9IG51bGwpIGVsc2UgY2hhbmdlZCkKICAgICAgICByZXR1cm4gY2hhbmdlZAogICAgfQoKICAgIHN1c3BlbmQgZnVuIGRlbGV0ZShpZDogU3RyaW5nKTogQm9vbGVhbiA9IGRhby5kZWxldGUoaWQudHJpbSgpLmxvd2VyY2FzZSgpKSA+IDAKCiAgICBzdXNwZW5kIGZ1biBwcm9iZUVtYmVkZGluZ3Moc2V0dGluZ3M6IE1lbW9yeVNldHRpbmdzKTogSW50ID0KICAgICAgICBlbWJlZGRpbmdzLmVtYmVkKGxpc3RPZihQUk9CRV9URVhUKSwgRW1iZWRkaW5nUHVycG9zZS5RVUVSWSwgc2V0dGluZ3MpLnNpbmdsZSgpLnNpemUKCiAgICBzdXNwZW5kIGZ1biBzZWFyY2gocXVlcnk6IFN0cmluZywgbGltaXQ6IEludCwgdGllcnM6IFNldDxNZW1vcnlUaWVyPiA9IHNldE9mKE1lbW9yeVRpZXIuTE9OR19URVJNKSk6IE1lbW9yeVNlYXJjaFJlc3VsdCB7CiAgICAgICAgdmFsIGNhbmRpZGF0ZXMgPSB0aWVycy5mbGF0TWFwIHsgZGFvLmxpc3RUaWVyKGl0KSB9CiAgICAgICAgaWYgKGNhbmRpZGF0ZXMuaXNFbXB0eSgpKSByZXR1cm4gTWVtb3J5U2VhcmNoUmVzdWx0KGVtcHR5TGlzdCgpLCBzZW1hbnRpYyA9IGZhbHNlLCB3YXJuaW5nID0gbnVsbCkKICAgICAgICB2YWwgc2V0dGluZ3MgPSBtZW1vcnlTZXR0aW5ncy5maXJzdCgpCiAgICAgICAgdmFsIGxleGljYWwgPSB7IG1lbW9yeTogTWVtb3J5RW50aXR5IC0+IE1lbW9yeVJhbmtpbmcubGV4aWNhbChxdWVyeSwgbWVtb3J5LnRpdGxlLCBtZW1vcnkuY29udGVudCkgfQogICAgICAgIGlmICghc2V0dGluZ3MuZW1iZWRkaW5nc1JlYWR5KSB7CiAgICAgICAgICAgIHJldHVybiBNZW1vcnlTZWFyY2hSZXN1bHQoTWVtb3J5UmFua2luZy5yYW5rKGNhbmRpZGF0ZXMsIGxpbWl0LCBsZXhpY2FsKSwgc2VtYW50aWMgPSBmYWxzZSwgd2FybmluZyA9IG51bGwpCiAgICAgICAgfQogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICB2YWwgZW1iZWRkZWQgPSB3aXRoRW1iZWRkaW5ncyhjYW5kaWRhdGVzLCBzZXR0aW5ncykKICAgICAgICAgICAgdmFsIHF1ZXJ5VmVjdG9yID0gZW1iZWRkaW5ncy5lbWJlZChsaXN0T2YocXVlcnkpLCBFbWJlZGRpbmdQdXJwb3NlLlFVRVJZLCBzZXR0aW5ncykuc2luZ2xlKCkKICAgICAgICAgICAgdmFsIHZlY3RvcnMgPSBlbWJlZGRlZC5hc3NvY2lhdGUgeyBpdC5pZCB0byBpdC5lbWJlZGRpbmc/LmxldChWZWN0b3JDb2RlYzo6ZGVjb2RlKSB9CiAgICAgICAgICAgIHZhbCBzZW1hbnRpYyA9IHsgbWVtb3J5OiBNZW1vcnlFbnRpdHkgLT4gdmVjdG9yc1ttZW1vcnkuaWRdPy5sZXQgeyBNZW1vcnlSYW5raW5nLmNvc2luZShxdWVyeVZlY3RvciwgaXQpIH0gfQogICAgICAgICAgICBNZW1vcnlTZWFyY2hSZXN1bHQoTWVtb3J5UmFua2luZy5yYW5rKGVtYmVkZGVkLCBsaW1pdCwgbGV4aWNhbCwgc2VtYW50aWMpLCBzZW1hbnRpYyA9IHRydWUsIHdhcm5pbmcgPSBudWxsKQogICAgICAgIH0gY2F0Y2ggKGU6IENhbmNlbGxhdGlvbkV4Y2VwdGlvbikgewogICAgICAgICAgICB0aHJvdyBlCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIExvZy53KFRBRywgIlNlbWFudGljIG1lbW9yeSBzZWFyY2ggZmFpbGVkLCBmYWxsaW5nIGJhY2sgdG8ga2V5d29yZHMiLCBlKQogICAgICAgICAgICB2YWwgd2FybmluZyA9ICJTZW1hbnRpYyBzZWFyY2ggaXMgdW5hdmFpbGFibGUgKCR7ZS5tZXNzYWdlID86IGUuamF2YUNsYXNzLnNpbXBsZU5hbWV9KSwgbWF0Y2hlZCBieSBrZXl3b3JkcyBpbnN0ZWFkLiIKICAgICAgICAgICAgTWVtb3J5U2VhcmNoUmVzdWx0KE1lbW9yeVJhbmtpbmcucmFuayhjYW5kaWRhdGVzLCBsaW1pdCwgbGV4aWNhbCksIHNlbWFudGljID0gZmFsc2UsIHdhcm5pbmcgPSB3YXJuaW5nKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIHdpdGhFbWJlZGRpbmdzKG1lbW9yaWVzOiBMaXN0PE1lbW9yeUVudGl0eT4sIHNldHRpbmdzOiBNZW1vcnlTZXR0aW5ncyk6IExpc3Q8TWVtb3J5RW50aXR5PiB7CiAgICAgICAgdmFsIHN0YWxlID0gbWVtb3JpZXMuZmlsdGVyIHsgaXQuZW1iZWRkaW5nID09IG51bGwgfHwgaXQuZW1iZWRkaW5nTW9kZWwgIT0gc2V0dGluZ3MuZW1iZWRkaW5nU2lnbmF0dXJlIH0KICAgICAgICBpZiAoc3RhbGUuaXNFbXB0eSgpKSByZXR1cm4gbWVtb3JpZXMKICAgICAgICB2YWwgdmVjdG9ycyA9IGVtYmVkZGluZ3MuZW1iZWQoc3RhbGUubWFwKDo6ZW1iZWRkaW5nVGV4dCksIEVtYmVkZGluZ1B1cnBvc2UuRE9DVU1FTlQsIHNldHRpbmdzKQogICAgICAgIHZhbCByZWZyZXNoZWQgPSBzdGFsZS56aXAodmVjdG9ycykuYXNzb2NpYXRlIHsgKG1lbW9yeSwgdmVjdG9yKSAtPgogICAgICAgICAgICBtZW1vcnkuaWQgdG8gbWVtb3J5LmNvcHkoZW1iZWRkaW5nID0gVmVjdG9yQ29kZWMuZW5jb2RlKHZlY3RvciksIGVtYmVkZGluZ01vZGVsID0gc2V0dGluZ3MuZW1iZWRkaW5nU2lnbmF0dXJlKQogICAgICAgIH0KICAgICAgICByZWZyZXNoZWQudmFsdWVzLmZvckVhY2ggeyBkYW8udXBzZXJ0KGl0KSB9CiAgICAgICAgcmV0dXJuIG1lbW9yaWVzLm1hcCB7IHJlZnJlc2hlZFtpdC5pZF0gPzogaXQgfQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gY2hlY2tJbnN0YW50Um9vbSgpIHsKICAgICAgICBjaGVjayhkYW8ubGlzdFRpZXIoTWVtb3J5VGllci5JTlNUQU5UKS5zaXplIDwgTUFYX0lOU1RBTlQpIHsKICAgICAgICAgICAgIkluc3RhbnQgbWVtb3J5IGlzIGZ1bGwgKCRNQVhfSU5TVEFOVCBlbnRyaWVzKS4gTWVyZ2Ugb3IgZGVsZXRlIGVudHJpZXMsIG9yIHNhdmUgdGhpcyBvbmUgYXMgbG9uZy10ZXJtLiIKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdmFsaWRhdGVkKG1lbW9yeTogTWVtb3J5RW50aXR5KTogTWVtb3J5RW50aXR5IHsKICAgICAgICByZXF1aXJlKG1lbW9yeS50aXRsZS5pc05vdEVtcHR5KCkpIHsgIk1lbW9yeSB0aXRsZSBtdXN0IG5vdCBiZSBlbXB0eSIgfQogICAgICAgIHJlcXVpcmUobWVtb3J5LmNvbnRlbnQuaXNOb3RFbXB0eSgpKSB7ICJNZW1vcnkgY29udGVudCBtdXN0IG5vdCBiZSBlbXB0eSIgfQogICAgICAgIHJlcXVpcmUobWVtb3J5LnRpdGxlLmxlbmd0aCA8PSBNQVhfVElUTEUpIHsgIk1lbW9yeSB0aXRsZSBpcyBsb25nZXIgdGhhbiAkTUFYX1RJVExFIGNoYXJhY3RlcnMiIH0KICAgICAgICB2YWwgbWF4Q29udGVudCA9IGlmIChtZW1vcnkudGllciA9PSBNZW1vcnlUaWVyLklOU1RBTlQpIE1BWF9JTlNUQU5UX0NPTlRFTlQgZWxzZSBNQVhfQ09OVEVOVAogICAgICAgIHJlcXVpcmUobWVtb3J5LmNvbnRlbnQubGVuZ3RoIDw9IG1heENvbnRlbnQpIHsgIk1lbW9yeSBjb250ZW50IGlzIGxvbmdlciB0aGFuICRtYXhDb250ZW50IGNoYXJhY3RlcnMgZm9yIHRoaXMgdGllciIgfQogICAgICAgIHJldHVybiBtZW1vcnkKICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIG5ld0lkKCk6IFN0cmluZyB7CiAgICAgICAgcmVwZWF0KElEX0FUVEVNUFRTKSB7CiAgICAgICAgICAgIHZhbCBpZCA9ICgxLi5JRF9MRU5HVEgpLm1hcCB7IElEX0FMUEhBQkVUW1JhbmRvbS5uZXh0SW50KElEX0FMUEhBQkVULmxlbmd0aCldIH0uam9pblRvU3RyaW5nKCIiKQogICAgICAgICAgICBpZiAoZGFvLmdldChpZCkgPT0gbnVsbCkgcmV0dXJuIGlkCiAgICAgICAgfQogICAgICAgIGVycm9yKCJDb3VsZCBub3QgYWxsb2NhdGUgYSBtZW1vcnkgaWQiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGVtYmVkZGluZ1RleHQobWVtb3J5OiBNZW1vcnlFbnRpdHkpID0gIiR7bWVtb3J5LnRpdGxlfVxuJHttZW1vcnkuY29udGVudH0iCgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIE1BWF9JTlNUQU5UID0gNjAKICAgICAgICBjb25zdCB2YWwgTUFYX1RJVExFID0gMTIwCiAgICAgICAgY29uc3QgdmFsIE1BWF9JTlNUQU5UX0NPTlRFTlQgPSA2MDAKICAgICAgICBjb25zdCB2YWwgTUFYX0NPTlRFTlQgPSA0XzAwMAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFRBRyA9ICJNZW1vcnlTdG9yZSIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBQUk9CRV9URVhUID0gInBpbmciCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgSURfTEVOR1RIID0gNQogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIElEX0FUVEVNUFRTID0gMjAKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBJRF9BTFBIQUJFVCA9ICJhYmNkZWZnaGlqa21ucHFyc3R1dnd4eXoyMzQ1Njc4OSIKICAgIH0KfQo=
+package dev.huecoder.md3agent.data.memory
+
+import android.util.Log
+import dev.huecoder.md3agent.data.db.MemoryDao
+import dev.huecoder.md3agent.data.db.MemoryEntity
+import dev.huecoder.md3agent.data.db.MemoryTier
+import dev.huecoder.md3agent.data.settings.MemorySettings
+import dev.huecoder.md3agent.llm.EmbeddingClient
+import dev.huecoder.md3agent.llm.EmbeddingPurpose
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.first
+import kotlin.random.Random
+
+data class MemorySearchResult(val matches: List<RankedMemory<MemoryEntity>>, val semantic: Boolean, val warning: String?)
+
+class MemoryStore(
+    private val dao: MemoryDao,
+    private val embeddings: EmbeddingClient,
+    private val memorySettings: Flow<MemorySettings>,
+    private val clock: () -> Long = System::currentTimeMillis,
+) {
+    val all: Flow<List<MemoryEntity>> = dao.observeAll()
+
+    suspend fun instant(): List<MemoryEntity> = dao.listTier(MemoryTier.INSTANT)
+
+    suspend fun get(id: String): MemoryEntity? = dao.get(id.trim().lowercase())
+
+    suspend fun save(tier: MemoryTier, title: String, content: String): MemoryEntity {
+        val now = clock()
+        val memory = validated(MemoryEntity(newId(), tier, title.trim(), content.trim(), now, now))
+        if (tier == MemoryTier.INSTANT) checkInstantRoom()
+        dao.upsert(memory)
+        return memory
+    }
+
+    suspend fun update(id: String, title: String? = null, content: String? = null, tier: MemoryTier? = null): MemoryEntity? {
+        val existing = get(id) ?: return null
+        val changed = validated(
+            existing.copy(
+                title = title?.trim() ?: existing.title,
+                content = content?.trim() ?: existing.content,
+                tier = tier ?: existing.tier,
+                updatedAt = clock(),
+            ),
+        )
+        if (changed.tier == MemoryTier.INSTANT && existing.tier != MemoryTier.INSTANT) checkInstantRoom()
+        val textChanged = changed.title != existing.title || changed.content != existing.content
+        dao.upsert(if (textChanged) changed.copy(embedding = null, embeddingModel = null) else changed)
+        return changed
+    }
+
+    suspend fun delete(id: String): Boolean = dao.delete(id.trim().lowercase()) > 0
+
+    suspend fun probeEmbeddings(settings: MemorySettings): Int =
+        embeddings.embed(listOf(PROBE_TEXT), EmbeddingPurpose.QUERY, settings).single().size
+
+    suspend fun search(query: String, limit: Int, tiers: Set<MemoryTier> = setOf(MemoryTier.LONG_TERM)): MemorySearchResult {
+        val candidates = tiers.flatMap { dao.listTier(it) }
+        if (candidates.isEmpty()) return MemorySearchResult(emptyList(), semantic = false, warning = null)
+        val settings = memorySettings.first()
+        val lexical = { memory: MemoryEntity -> MemoryRanking.lexical(query, memory.title, memory.content) }
+        if (!settings.embeddingsReady) {
+            return MemorySearchResult(MemoryRanking.rank(candidates, limit, lexical), semantic = false, warning = null)
+        }
+        return try {
+            val embedded = withEmbeddings(candidates, settings)
+            val queryVector = embeddings.embed(listOf(query), EmbeddingPurpose.QUERY, settings).single()
+            val vectors = embedded.associate { it.id to it.embedding?.let(VectorCodec::decode) }
+            val semantic = { memory: MemoryEntity -> vectors[memory.id]?.let { MemoryRanking.cosine(queryVector, it) } }
+            MemorySearchResult(MemoryRanking.rank(embedded, limit, lexical, semantic), semantic = true, warning = null)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            Log.w(TAG, "Semantic memory search failed, falling back to keywords", e)
+            val warning = "Semantic search is unavailable (${e.message ?: e.javaClass.simpleName}), matched by keywords instead."
+            MemorySearchResult(MemoryRanking.rank(candidates, limit, lexical), semantic = false, warning = warning)
+        }
+    }
+
+    private suspend fun withEmbeddings(memories: List<MemoryEntity>, settings: MemorySettings): List<MemoryEntity> {
+        val stale = memories.filter { it.embedding == null || it.embeddingModel != settings.embeddingSignature }
+        if (stale.isEmpty()) return memories
+        val vectors = embeddings.embed(stale.map(::embeddingText), EmbeddingPurpose.DOCUMENT, settings)
+        val refreshed = stale.zip(vectors).associate { (memory, vector) ->
+            memory.id to memory.copy(embedding = VectorCodec.encode(vector), embeddingModel = settings.embeddingSignature)
+        }
+        refreshed.values.forEach { dao.upsert(it) }
+        return memories.map { refreshed[it.id] ?: it }
+    }
+
+    private suspend fun checkInstantRoom() {
+        check(dao.listTier(MemoryTier.INSTANT).size < MAX_INSTANT) {
+            "Instant memory is full ($MAX_INSTANT entries). Merge or delete entries, or save this one as long-term."
+        }
+    }
+
+    private fun validated(memory: MemoryEntity): MemoryEntity {
+        require(memory.title.isNotEmpty()) { "Memory title must not be empty" }
+        require(memory.content.isNotEmpty()) { "Memory content must not be empty" }
+        require(memory.title.length <= MAX_TITLE) { "Memory title is longer than $MAX_TITLE characters" }
+        val maxContent = if (memory.tier == MemoryTier.INSTANT) MAX_INSTANT_CONTENT else MAX_CONTENT
+        require(memory.content.length <= maxContent) { "Memory content is longer than $maxContent characters for this tier" }
+        return memory
+    }
+
+    private suspend fun newId(): String {
+        repeat(ID_ATTEMPTS) {
+            val id = (1..ID_LENGTH).map { ID_ALPHABET[Random.nextInt(ID_ALPHABET.length)] }.joinToString("")
+            if (dao.get(id) == null) return id
+        }
+        error("Could not allocate a memory id")
+    }
+
+    private fun embeddingText(memory: MemoryEntity) = "${memory.title}\n${memory.content}"
+
+    companion object {
+        const val MAX_INSTANT = 60
+        const val MAX_TITLE = 120
+        const val MAX_INSTANT_CONTENT = 600
+        const val MAX_CONTENT = 4_000
+        private const val TAG = "MemoryStore"
+        private const val PROBE_TEXT = "ping"
+        private const val ID_LENGTH = 5
+        private const val ID_ATTEMPTS = 20
+        private const val ID_ALPHABET = "abcdefghijkmnpqrstuvwxyz23456789"
+    }
+}

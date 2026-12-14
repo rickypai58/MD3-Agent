@@ -1,1 +1,8 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHZvaWNlLWludGVyYWN0aW9uLXNlcnZpY2UgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIgogICAgYW5kcm9pZDpyZWNvZ25pdGlvblNlcnZpY2U9ImRldi5odWVjb2Rlci5tZDNhZ2VudC5hc3Npc3RhbnQuQXNzaXN0YW50UmVjb2duaXRpb25TZXJ2aWNlIgogICAgYW5kcm9pZDpzZXNzaW9uU2VydmljZT0iZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmFzc2lzdGFudC5Bc3Npc3RhbnRTZXNzaW9uU2VydmljZSIKICAgIGFuZHJvaWQ6c2V0dGluZ3NBY3Rpdml0eT0iZGV2Lmh1ZWNvZGVyLm1kM2FnZW50Lk1haW5BY3Rpdml0eSIKICAgIGFuZHJvaWQ6c3VwcG9ydHNBc3Npc3Q9InRydWUiCiAgICBhbmRyb2lkOnN1cHBvcnRzTGF1bmNoVm9pY2VBc3Npc3RGcm9tS2V5Z3VhcmQ9ImZhbHNlIgogICAgYW5kcm9pZDpzdXBwb3J0c0xvY2FsSW50ZXJhY3Rpb249ImZhbHNlIiAvPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<voice-interaction-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:recognitionService="dev.huecoder.md3agent.assistant.AssistantRecognitionService"
+    android:sessionService="dev.huecoder.md3agent.assistant.AssistantSessionService"
+    android:settingsActivity="dev.huecoder.md3agent.MainActivity"
+    android:supportsAssist="true"
+    android:supportsLaunchVoiceAssistFromKeyguard="false"
+    android:supportsLocalInteraction="false" />

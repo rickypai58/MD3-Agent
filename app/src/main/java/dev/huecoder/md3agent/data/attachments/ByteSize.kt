@@ -1,1 +1,18 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5hdHRhY2htZW50cwoKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKCm9iamVjdCBCeXRlU2l6ZSB7CiAgICBwcml2YXRlIHZhbCB1bml0cyA9IGxpc3RPZigiQiIsICJLQiIsICJNQiIsICJHQiIpCiAgICBwcml2YXRlIGNvbnN0IHZhbCBTVEVQID0gMTAyNC4wCgogICAgZnVuIGRlc2NyaWJlKGJ5dGVzOiBMb25nKTogU3RyaW5nIHsKICAgICAgICB2YXIgdmFsdWUgPSBieXRlcy50b0RvdWJsZSgpCiAgICAgICAgdmFyIHVuaXQgPSAwCiAgICAgICAgd2hpbGUgKHZhbHVlID49IFNURVAgJiYgdW5pdCA8IHVuaXRzLmxhc3RJbmRleCkgewogICAgICAgICAgICB2YWx1ZSAvPSBTVEVQCiAgICAgICAgICAgIHVuaXQrKwogICAgICAgIH0KICAgICAgICByZXR1cm4gaWYgKHVuaXQgPT0gMCkgIiRieXRlcyBCIiBlbHNlIFN0cmluZy5mb3JtYXQoTG9jYWxlLlJPT1QsICIlLjFmICVzIiwgdmFsdWUsIHVuaXRzW3VuaXRdKQogICAgfQp9Cg==
+package dev.huecoder.md3agent.data.attachments
+
+import java.util.Locale
+
+object ByteSize {
+    private val units = listOf("B", "KB", "MB", "GB")
+    private const val STEP = 1024.0
+
+    fun describe(bytes: Long): String {
+        var value = bytes.toDouble()
+        var unit = 0
+        while (value >= STEP && unit < units.lastIndex) {
+            value /= STEP
+            unit++
+        }
+        return if (unit == 0) "$bytes B" else String.format(Locale.ROOT, "%.1f %s", value, units[unit])
+    }
+}

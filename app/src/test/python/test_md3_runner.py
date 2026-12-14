@@ -1,1 +1,141 @@
-aW1wb3J0IG9zCmltcG9ydCBzeXMKaW1wb3J0IHRlbXBmaWxlCmltcG9ydCB0aHJlYWRpbmcKaW1wb3J0IHRpbWUKaW1wb3J0IHVuaXR0ZXN0CgpzeXMucGF0aC5pbnNlcnQoMCwgb3MuZW52aXJvblsiTUQzX1JVTk5FUl9ESVIiXSkKCmltcG9ydCBtZDNfcnVubmVyCgoKZGVmIHJ1bl9pbl9iYWNrZ3JvdW5kKGNvZGUsIHRpbWVvdXQpOgogICAgc2NyaXB0ID0gbWQzX3J1bm5lci5zdGFydChjb2RlLCB0ZW1wZmlsZS5nZXR0ZW1wZGlyKCkpCiAgICByZXN1bHQgPSB7fQoKICAgIGRlZiB3YWl0KCk6CiAgICAgICAgcmVzdWx0WyJ2YWx1ZSJdID0gc2NyaXB0LndhaXQodGltZW91dCkKICAgICAgICByZXN1bHRbImF0Il0gPSB0aW1lLm1vbm90b25pYygpCgogICAgd2FpdGVyID0gdGhyZWFkaW5nLlRocmVhZCh0YXJnZXQ9d2FpdCkKICAgIHdhaXRlci5zdGFydCgpCiAgICByZXR1cm4gc2NyaXB0LCB3YWl0ZXIsIHJlc3VsdAoKCmNsYXNzIFNjcmlwdFRlc3QodW5pdHRlc3QuVGVzdENhc2UpOgogICAgZGVmIHRlc3RfcmV0dXJuc193aGF0X3RoZV9zY3JpcHRfcHJpbnRlZChzZWxmKToKICAgICAgICBzY3JpcHQgPSBtZDNfcnVubmVyLnN0YXJ0KCJwcmludCgnaGVsbG8nKVxuaW1wb3J0IHN5c1xucHJpbnQoJ3dhcm4nLCBmaWxlPXN5cy5zdGRlcnIpIiwgdGVtcGZpbGUuZ2V0dGVtcGRpcigpKQoKICAgICAgICBvdXRwdXQsIGZhaWxlZCwgdGltZWRfb3V0ID0gc2NyaXB0LndhaXQoNSkKCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCgiaGVsbG9cbndhcm5cbiIsIG91dHB1dCkKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKGZhaWxlZCkKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKHRpbWVkX291dCkKCiAgICBkZWYgdGVzdF9yZXBvcnRzX2FuX2V4Y2VwdGlvbl9hc19hX2ZhaWx1cmUoc2VsZik6CiAgICAgICAgc2NyaXB0ID0gbWQzX3J1bm5lci5zdGFydCgicmFpc2UgVmFsdWVFcnJvcignYm9vbScpIiwgdGVtcGZpbGUuZ2V0dGVtcGRpcigpKQoKICAgICAgICBvdXRwdXQsIGZhaWxlZCwgdGltZWRfb3V0ID0gc2NyaXB0LndhaXQoNSkKCiAgICAgICAgc2VsZi5hc3NlcnRJbigiVmFsdWVFcnJvcjogYm9vbSIsIG91dHB1dCkKICAgICAgICBzZWxmLmFzc2VydFRydWUoZmFpbGVkKQogICAgICAgIHNlbGYuYXNzZXJ0RmFsc2UodGltZWRfb3V0KQoKICAgIGRlZiB0ZXN0X2Ffbm9uemVyb19leGl0X2lzX2FfZmFpbHVyZShzZWxmKToKICAgICAgICBzY3JpcHQgPSBtZDNfcnVubmVyLnN0YXJ0KCJpbXBvcnQgc3lzXG5zeXMuZXhpdCgzKSIsIHRlbXBmaWxlLmdldHRlbXBkaXIoKSkKCiAgICAgICAgb3V0cHV0LCBmYWlsZWQsIF8gPSBzY3JpcHQud2FpdCg1KQoKICAgICAgICBzZWxmLmFzc2VydEluKCJFeGl0ZWQgd2l0aCBjb2RlIDMiLCBvdXRwdXQpCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKGZhaWxlZCkKCiAgICBkZWYgdGVzdF9ydW5zX2luX3RoZV9naXZlbl9kaXJlY3Rvcnkoc2VsZik6CiAgICAgICAgd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyBmb2xkZXI6CiAgICAgICAgICAgIHNjcmlwdCA9IG1kM19ydW5uZXIuc3RhcnQoImltcG9ydCBvc1xucHJpbnQob3MuZ2V0Y3dkKCkpIiwgZm9sZGVyKQoKICAgICAgICAgICAgb3V0cHV0LCBfLCBfID0gc2NyaXB0LndhaXQoNSkKCiAgICAgICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwob3MucGF0aC5yZWFscGF0aChmb2xkZXIpLCBvcy5wYXRoLnJlYWxwYXRoKG91dHB1dC5zdHJpcCgpKSkKCiAgICBkZWYgdGVzdF9hX3NjcmlwdF90aGF0X3J1bnNfdG9vX2xvbmdfaXNfc3RvcHBlZChzZWxmKToKICAgICAgICBzY3JpcHQgPSBtZDNfcnVubmVyLnN0YXJ0KCJpbXBvcnQgdGltZVxud2hpbGUgVHJ1ZTpcbiAgICB0aW1lLnNsZWVwKDAuMDEpIiwgdGVtcGZpbGUuZ2V0dGVtcGRpcigpKQogICAgICAgIHN0YXJ0ZWQgPSB0aW1lLm1vbm90b25pYygpCgogICAgICAgIF8sIF8sIHRpbWVkX291dCA9IHNjcmlwdC53YWl0KDAuMykKCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKHRpbWVkX291dCkKICAgICAgICBzZWxmLmFzc2VydExlc3ModGltZS5tb25vdG9uaWMoKSAtIHN0YXJ0ZWQsIDMpCiAgICAgICAgc2NyaXB0Lndvcmtlci5qb2luKDMpCiAgICAgICAgc2VsZi5hc3NlcnRGYWxzZShzY3JpcHQud29ya2VyLmlzX2FsaXZlKCkpCgoKY2xhc3MgQ2FuY2VsVGVzdCh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF9jYW5jZWxfcmV0dXJuc190aGVfd2FpdGVyX2F0X29uY2VfZXZlbl9pbl9hX2xvbmdfc2xlZXAoc2VsZik6CiAgICAgICAgc2NyaXB0LCB3YWl0ZXIsIHJlc3VsdCA9IHJ1bl9pbl9iYWNrZ3JvdW5kKCJpbXBvcnQgdGltZVxudGltZS5zbGVlcCg2MClcbnByaW50KCdhZnRlcicpIiwgdGltZW91dD0xMjApCiAgICAgICAgdGltZS5zbGVlcCgwLjMpCiAgICAgICAgY2FuY2VsbGVkX2F0ID0gdGltZS5tb25vdG9uaWMoKQoKICAgICAgICBzY3JpcHQuY2FuY2VsKCkKICAgICAgICB3YWl0ZXIuam9pbigyKQoKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKHdhaXRlci5pc19hbGl2ZSgpLCAid2FpdCgpIGRpZCBub3QgcmV0dXJuIGFmdGVyIGNhbmNlbCIpCiAgICAgICAgc2VsZi5hc3NlcnRMZXNzKHJlc3VsdFsiYXQiXSAtIGNhbmNlbGxlZF9hdCwgMSkKICAgICAgICBzZWxmLmFzc2VydE5vdEluKCJhZnRlciIsIHJlc3VsdFsidmFsdWUiXVswXSkKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKHJlc3VsdFsidmFsdWUiXVsyXSkKCiAgICBkZWYgdGVzdF9hX2NhbmNlbGxlZF9zY3JpcHRfc3RvcHNfcnVubmluZ19vbmNlX2l0c19zbGVlcF9lbmRzKHNlbGYpOgogICAgICAgIHNjcmlwdCwgd2FpdGVyLCByZXN1bHQgPSBydW5faW5fYmFja2dyb3VuZCgiaW1wb3J0IHRpbWVcbnRpbWUuc2xlZXAoMSlcbnByaW50KCdhZnRlcicpIiwgdGltZW91dD0xMjApCiAgICAgICAgdGltZS5zbGVlcCgwLjIpCgogICAgICAgIHNjcmlwdC5jYW5jZWwoKQogICAgICAgIHdhaXRlci5qb2luKDIpCiAgICAgICAgc2NyaXB0Lndvcmtlci5qb2luKDQpCgogICAgICAgIHNlbGYuYXNzZXJ0RmFsc2Uoc2NyaXB0Lndvcmtlci5pc19hbGl2ZSgpKQogICAgICAgIHNlbGYuYXNzZXJ0Tm90SW4oImFmdGVyIiwgc2NyaXB0Lm91dHB1dC5nZXR2YWx1ZSgpKQoKICAgIGRlZiB0ZXN0X2FfYnVzeV9sb29wX2lzX2NhbmNlbGxlZChzZWxmKToKICAgICAgICBzY3JpcHQsIHdhaXRlciwgXyA9IHJ1bl9pbl9iYWNrZ3JvdW5kKCJ3aGlsZSBUcnVlOlxuICAgIHBhc3MiLCB0aW1lb3V0PTEyMCkKICAgICAgICB0aW1lLnNsZWVwKDAuMikKCiAgICAgICAgc2NyaXB0LmNhbmNlbCgpCiAgICAgICAgd2FpdGVyLmpvaW4oMikKICAgICAgICBzY3JpcHQud29ya2VyLmpvaW4oMykKCiAgICAgICAgc2VsZi5hc3NlcnRGYWxzZSh3YWl0ZXIuaXNfYWxpdmUoKSkKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKHNjcmlwdC53b3JrZXIuaXNfYWxpdmUoKSkKCiAgICBkZWYgdGVzdF9jYW5jZWxsaW5nX2JlZm9yZV93YWl0aW5nX3JldHVybnNfaW1tZWRpYXRlbHkoc2VsZik6CiAgICAgICAgc2NyaXB0ID0gbWQzX3J1bm5lci5zdGFydCgiaW1wb3J0IHRpbWVcbnRpbWUuc2xlZXAoMzApIiwgdGVtcGZpbGUuZ2V0dGVtcGRpcigpKQogICAgICAgIHNjcmlwdC5jYW5jZWwoKQogICAgICAgIHN0YXJ0ZWQgPSB0aW1lLm1vbm90b25pYygpCgogICAgICAgIHNjcmlwdC53YWl0KDEyMCkKCiAgICAgICAgc2VsZi5hc3NlcnRMZXNzKHRpbWUubW9ub3RvbmljKCkgLSBzdGFydGVkLCAxKQoKICAgIGRlZiB0ZXN0X2FfbGluZ2VyaW5nX2NhbmNlbGxlZF9zY3JpcHRfZG9lc19ub3RfdGFrZV9vdmVyX3RoZV9uZXh0X29uZXNfb3V0cHV0KHNlbGYpOgogICAgICAgIGZpcnN0LCBmaXJzdF93YWl0ZXIsIF8gPSBydW5faW5fYmFja2dyb3VuZCgiaW1wb3J0IHRpbWVcbnRpbWUuc2xlZXAoMSlcbnByaW50KCdmaXJzdCwgdG9vIGxhdGUnKSIsIHRpbWVvdXQ9MTIwKQogICAgICAgIHRpbWUuc2xlZXAoMC4yKQogICAgICAgIGZpcnN0LmNhbmNlbCgpCiAgICAgICAgZmlyc3Rfd2FpdGVyLmpvaW4oMikKCiAgICAgICAgc2Vjb25kID0gbWQzX3J1bm5lci5zdGFydCgiaW1wb3J0IHRpbWVcbnByaW50KCdvbmUnKVxudGltZS5zbGVlcCgyKVxucHJpbnQoJ3R3bycpIiwgdGVtcGZpbGUuZ2V0dGVtcGRpcigpKQogICAgICAgIG91dHB1dCwgZmFpbGVkLCBfID0gc2Vjb25kLndhaXQoMTApCgogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoIm9uZVxudHdvXG4iLCBvdXRwdXQpCiAgICAgICAgc2VsZi5hc3NlcnRGYWxzZShmYWlsZWQpCiAgICAgICAgc2VsZi5hc3NlcnROb3RJbigiZmlyc3QiLCBvdXRwdXQpCgogICAgZGVmIHRlc3Rfb3V0cHV0X2Zyb21fdGhyZWFkc190aGVfc2NyaXB0X3N0YXJ0ZWRfaXNfa2VwdChzZWxmKToKICAgICAgICBjb2RlID0gImltcG9ydCB0aHJlYWRpbmdcbnRocmVhZCA9IHRocmVhZGluZy5UaHJlYWQodGFyZ2V0PWxhbWJkYTogcHJpbnQoJ2Zyb20gdGhyZWFkJykpXG50aHJlYWQuc3RhcnQoKVxudGhyZWFkLmpvaW4oKSIKICAgICAgICBzY3JpcHQgPSBtZDNfcnVubmVyLnN0YXJ0KGNvZGUsIHRlbXBmaWxlLmdldHRlbXBkaXIoKSkKCiAgICAgICAgb3V0cHV0LCBfLCBfID0gc2NyaXB0LndhaXQoNSkKCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCgiZnJvbSB0aHJlYWRcbiIsIG91dHB1dCkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgdW5pdHRlc3QubWFpbigpCg==
+import os
+import sys
+import tempfile
+import threading
+import time
+import unittest
+
+sys.path.insert(0, os.environ["MD3_RUNNER_DIR"])
+
+import md3_runner
+
+
+def run_in_background(code, timeout):
+    script = md3_runner.start(code, tempfile.gettempdir())
+    result = {}
+
+    def wait():
+        result["value"] = script.wait(timeout)
+        result["at"] = time.monotonic()
+
+    waiter = threading.Thread(target=wait)
+    waiter.start()
+    return script, waiter, result
+
+
+class ScriptTest(unittest.TestCase):
+    def test_returns_what_the_script_printed(self):
+        script = md3_runner.start("print('hello')\nimport sys\nprint('warn', file=sys.stderr)", tempfile.gettempdir())
+
+        output, failed, timed_out = script.wait(5)
+
+        self.assertEqual("hello\nwarn\n", output)
+        self.assertFalse(failed)
+        self.assertFalse(timed_out)
+
+    def test_reports_an_exception_as_a_failure(self):
+        script = md3_runner.start("raise ValueError('boom')", tempfile.gettempdir())
+
+        output, failed, timed_out = script.wait(5)
+
+        self.assertIn("ValueError: boom", output)
+        self.assertTrue(failed)
+        self.assertFalse(timed_out)
+
+    def test_a_nonzero_exit_is_a_failure(self):
+        script = md3_runner.start("import sys\nsys.exit(3)", tempfile.gettempdir())
+
+        output, failed, _ = script.wait(5)
+
+        self.assertIn("Exited with code 3", output)
+        self.assertTrue(failed)
+
+    def test_runs_in_the_given_directory(self):
+        with tempfile.TemporaryDirectory() as folder:
+            script = md3_runner.start("import os\nprint(os.getcwd())", folder)
+
+            output, _, _ = script.wait(5)
+
+            self.assertEqual(os.path.realpath(folder), os.path.realpath(output.strip()))
+
+    def test_a_script_that_runs_too_long_is_stopped(self):
+        script = md3_runner.start("import time\nwhile True:\n    time.sleep(0.01)", tempfile.gettempdir())
+        started = time.monotonic()
+
+        _, _, timed_out = script.wait(0.3)
+
+        self.assertTrue(timed_out)
+        self.assertLess(time.monotonic() - started, 3)
+        script.worker.join(3)
+        self.assertFalse(script.worker.is_alive())
+
+
+class CancelTest(unittest.TestCase):
+    def test_cancel_returns_the_waiter_at_once_even_in_a_long_sleep(self):
+        script, waiter, result = run_in_background("import time\ntime.sleep(60)\nprint('after')", timeout=120)
+        time.sleep(0.3)
+        cancelled_at = time.monotonic()
+
+        script.cancel()
+        waiter.join(2)
+
+        self.assertFalse(waiter.is_alive(), "wait() did not return after cancel")
+        self.assertLess(result["at"] - cancelled_at, 1)
+        self.assertNotIn("after", result["value"][0])
+        self.assertFalse(result["value"][2])
+
+    def test_a_cancelled_script_stops_running_once_its_sleep_ends(self):
+        script, waiter, result = run_in_background("import time\ntime.sleep(1)\nprint('after')", timeout=120)
+        time.sleep(0.2)
+
+        script.cancel()
+        waiter.join(2)
+        script.worker.join(4)
+
+        self.assertFalse(script.worker.is_alive())
+        self.assertNotIn("after", script.output.getvalue())
+
+    def test_a_busy_loop_is_cancelled(self):
+        script, waiter, _ = run_in_background("while True:\n    pass", timeout=120)
+        time.sleep(0.2)
+
+        script.cancel()
+        waiter.join(2)
+        script.worker.join(3)
+
+        self.assertFalse(waiter.is_alive())
+        self.assertFalse(script.worker.is_alive())
+
+    def test_cancelling_before_waiting_returns_immediately(self):
+        script = md3_runner.start("import time\ntime.sleep(30)", tempfile.gettempdir())
+        script.cancel()
+        started = time.monotonic()
+
+        script.wait(120)
+
+        self.assertLess(time.monotonic() - started, 1)
+
+    def test_a_lingering_cancelled_script_does_not_take_over_the_next_ones_output(self):
+        first, first_waiter, _ = run_in_background("import time\ntime.sleep(1)\nprint('first, too late')", timeout=120)
+        time.sleep(0.2)
+        first.cancel()
+        first_waiter.join(2)
+
+        second = md3_runner.start("import time\nprint('one')\ntime.sleep(2)\nprint('two')", tempfile.gettempdir())
+        output, failed, _ = second.wait(10)
+
+        self.assertEqual("one\ntwo\n", output)
+        self.assertFalse(failed)
+        self.assertNotIn("first", output)
+
+    def test_output_from_threads_the_script_started_is_kept(self):
+        code = "import threading\nthread = threading.Thread(target=lambda: print('from thread'))\nthread.start()\nthread.join()"
+        script = md3_runner.start(code, tempfile.gettempdir())
+
+        output, _, _ = script.wait(5)
+
+        self.assertEqual("from thread\n", output)
+
+
+if __name__ == "__main__":
+    unittest.main()

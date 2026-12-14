@@ -1,1 +1,39 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5wbGF5Z3JvdW5kCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMudG9QYXRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdlb21ldHJ5Lk9mZnNldAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5QYXRoCmltcG9ydCBhbmRyb2lkeC5ncmFwaGljcy5zaGFwZXMuTW9ycGgKaW1wb3J0IGFuZHJvaWR4LmdyYXBoaWNzLnNoYXBlcy5Sb3VuZGVkUG9seWdvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuQWdlbnRTaGFwZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmF2YXRhci5Cb3RHZW9tZXRyeQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmF2YXRhci5wb2x5Z29uCgpjbGFzcyBQbGF5U2hhcGUgcHJpdmF0ZSBjb25zdHJ1Y3Rvcihwb2x5Z29uOiBSb3VuZGVkUG9seWdvbikgewogICAgdmFsIG91dGxpbmU6IFBhdGggPSBNb3JwaChwb2x5Z29uLCBwb2x5Z29uKS50b1BhdGgoMGYpLmFwcGx5IHsgdHJhbnNsYXRlKC1DRU5URVJfT0ZGU0VUKSB9CiAgICB2YWwgaHVsbDogTGlzdDxPZmZzZXQ+ID0gc2FtcGxlT3V0bGluZShwb2x5Z29uKQogICAgdmFsIGV5ZVJhZGl1czogRmxvYXQ/ID0gKEJvdEdlb21ldHJ5LmlubmVyUmFkaXVzKHBvbHlnb24uY3ViaWNzKSAqIEVZRV9TQUZFVFkpLnRha2VJZiB7IGl0ID49IE1JTl9GQUNFX1JBRElVUyB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgU0FNUExFU19QRVJfQ1VCSUMgPSA2CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgRVlFX1NBRkVUWSA9IDAuOTRmCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUlOX0ZBQ0VfUkFESVVTID0gMC4zZgogICAgICAgIHByaXZhdGUgdmFsIENFTlRFUl9PRkZTRVQgPSBPZmZzZXQoQm90R2VvbWV0cnkuQ0VOVEVSLCBCb3RHZW9tZXRyeS5DRU5URVIpCgogICAgICAgIHZhbCBhbGw6IExpc3Q8UGxheVNoYXBlPiBieSBsYXp5IHsKICAgICAgICAgICAgQWdlbnRTaGFwZS5lbnRyaWVzLmZpbHRlciB7IGl0ICE9IEFnZW50U2hhcGUuSEVYQUdPTiB9Lm1hcCB7IFBsYXlTaGFwZShpdC5wb2x5Z29uKSB9CiAgICAgICAgfQoKICAgICAgICB2YWwgZmFjZXM6IExpc3Q8UGxheVNoYXBlPiBieSBsYXp5IHsgYWxsLmZpbHRlciB7IGl0LmV5ZVJhZGl1cyAhPSBudWxsIH0gfQoKICAgICAgICBwcml2YXRlIGZ1biBzYW1wbGVPdXRsaW5lKHBvbHlnb246IFJvdW5kZWRQb2x5Z29uKTogTGlzdDxPZmZzZXQ+ID0gcG9seWdvbi5jdWJpY3MuZmxhdE1hcCB7IGN1YmljIC0+CiAgICAgICAgICAgICgwIHVudGlsIFNBTVBMRVNfUEVSX0NVQklDKS5tYXAgeyBzdGVwIC0+CiAgICAgICAgICAgICAgICB2YWwgdCA9IHN0ZXAgLyBTQU1QTEVTX1BFUl9DVUJJQy50b0Zsb2F0KCkKICAgICAgICAgICAgICAgIHZhbCB1ID0gMWYgLSB0CiAgICAgICAgICAgICAgICB2YWwgeCA9IHUgKiB1ICogdSAqIGN1YmljLmFuY2hvcjBYICsgMyAqIHUgKiB1ICogdCAqIGN1YmljLmNvbnRyb2wwWCArIDMgKiB1ICogdCAqIHQgKiBjdWJpYy5jb250cm9sMVggKyB0ICogdCAqIHQgKiBjdWJpYy5hbmNob3IxWAogICAgICAgICAgICAgICAgdmFsIHkgPSB1ICogdSAqIHUgKiBjdWJpYy5hbmNob3IwWSArIDMgKiB1ICogdSAqIHQgKiBjdWJpYy5jb250cm9sMFkgKyAzICogdSAqIHQgKiB0ICogY3ViaWMuY29udHJvbDFZICsgdCAqIHQgKiB0ICogY3ViaWMuYW5jaG9yMVkKICAgICAgICAgICAgICAgIE9mZnNldCh4LCB5KSAtIENFTlRFUl9PRkZTRVQKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.playground
+
+import androidx.compose.material3.toPath
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Path
+import androidx.graphics.shapes.Morph
+import androidx.graphics.shapes.RoundedPolygon
+import dev.huecoder.md3agent.data.settings.AgentShape
+import dev.huecoder.md3agent.ui.avatar.BotGeometry
+import dev.huecoder.md3agent.ui.avatar.polygon
+
+class PlayShape private constructor(polygon: RoundedPolygon) {
+    val outline: Path = Morph(polygon, polygon).toPath(0f).apply { translate(-CENTER_OFFSET) }
+    val hull: List<Offset> = sampleOutline(polygon)
+    val eyeRadius: Float? = (BotGeometry.innerRadius(polygon.cubics) * EYE_SAFETY).takeIf { it >= MIN_FACE_RADIUS }
+
+    companion object {
+        private const val SAMPLES_PER_CUBIC = 6
+        private const val EYE_SAFETY = 0.94f
+        private const val MIN_FACE_RADIUS = 0.3f
+        private val CENTER_OFFSET = Offset(BotGeometry.CENTER, BotGeometry.CENTER)
+
+        val all: List<PlayShape> by lazy {
+            AgentShape.entries.filter { it != AgentShape.HEXAGON }.map { PlayShape(it.polygon) }
+        }
+
+        val faces: List<PlayShape> by lazy { all.filter { it.eyeRadius != null } }
+
+        private fun sampleOutline(polygon: RoundedPolygon): List<Offset> = polygon.cubics.flatMap { cubic ->
+            (0 until SAMPLES_PER_CUBIC).map { step ->
+                val t = step / SAMPLES_PER_CUBIC.toFloat()
+                val u = 1f - t
+                val x = u * u * u * cubic.anchor0X + 3 * u * u * t * cubic.control0X + 3 * u * t * t * cubic.control1X + t * t * t * cubic.anchor1X
+                val y = u * u * u * cubic.anchor0Y + 3 * u * u * t * cubic.control0Y + 3 * u * t * t * cubic.control1Y + t * t * t * cubic.anchor1Y
+                Offset(x, y) - CENTER_OFFSET
+            }
+        }
+    }
+}

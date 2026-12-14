@@ -1,1 +1,85 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uLlByb21wdEFuc3dlcgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmNvbnZlcnNhdGlvbi5RdWVzdGlvbk9wdGlvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmNvbnZlcnNhdGlvbi5Vc2VyUXVlc3Rpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5jb252ZXJzYXRpb24uVXNlclByb21wdHMKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlRvb2xTZXR0aW5ncwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5Ub29sU3BlYwppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbk9iamVjdAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvblByaW1pdGl2ZQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24ucHV0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5wdXRKc29uQXJyYXkKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLnB1dEpzb25PYmplY3QKCmNsYXNzIEFza1VzZXJUb29sKHByaXZhdGUgdmFsIHByb21wdHM6IFVzZXJQcm9tcHRzKSA6IENvbnRleHR1YWxUb29sIHsKICAgIG92ZXJyaWRlIHZhbCBzcGVjID0gVG9vbFNwZWMoCiAgICAgICAgbmFtZSA9IE5BTUUsCiAgICAgICAgZGVzY3JpcHRpb24gPSAiQXNrcyB0aGUgdXNlciBhIG11bHRpcGxlIGNob2ljZSBxdWVzdGlvbiBhbmQgd2FpdHMgZm9yIHRoZSBhbnN3ZXIuIFVzZSBpdCB3aGVuIHlvdSBuZWVkIGEgZGVjaXNpb24gb3IgYSAiICsKICAgICAgICAgICAgInByZWZlcmVuY2UgYmVmb3JlIGdvaW5nIG9uIGFuZCB0aGUgY2hvaWNlcyBhcmUgY2xlYXIuIFRoZSB1c2VyIGNhbiBhbHNvIHR5cGUgdGhlaXIgb3duIGFuc3dlciBvciBza2lwLiIsCiAgICAgICAgcGFyYW1ldGVycyA9IG9iamVjdFNjaGVtYShyZXF1aXJlZCA9IGxpc3RPZigicXVlc3Rpb24iLCAib3B0aW9ucyIpKSB7CiAgICAgICAgICAgIHN0cmluZ1Byb3BlcnR5KCJxdWVzdGlvbiIsICJUaGUgcXVlc3Rpb24sIGVuZGluZyB3aXRoIGEgcXVlc3Rpb24gbWFyayIpCiAgICAgICAgICAgIHN0cmluZ1Byb3BlcnR5KCJoZWFkZXIiLCAiVmVyeSBzaG9ydCB0b3BpYyBsYWJlbCwgdXAgdG8gMyB3b3JkcyIpCiAgICAgICAgICAgIHB1dEpzb25PYmplY3QoIm9wdGlvbnMiKSB7CiAgICAgICAgICAgICAgICBwdXQoInR5cGUiLCAiYXJyYXkiKQogICAgICAgICAgICAgICAgcHV0KCJkZXNjcmlwdGlvbiIsICIyIHRvICRNQVhfT1BUSU9OUyBkaXN0aW5jdCBjaG9pY2VzIikKICAgICAgICAgICAgICAgIHB1dEpzb25PYmplY3QoIml0ZW1zIikgewogICAgICAgICAgICAgICAgICAgIHB1dCgidHlwZSIsICJvYmplY3QiKQogICAgICAgICAgICAgICAgICAgIHB1dEpzb25PYmplY3QoInByb3BlcnRpZXMiKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHN0cmluZ1Byb3BlcnR5KCJsYWJlbCIsICJTaG9ydCBjaG9pY2UgdGV4dCIpCiAgICAgICAgICAgICAgICAgICAgICAgIHN0cmluZ1Byb3BlcnR5KCJkZXNjcmlwdGlvbiIsICJPcHRpb25hbCBvbmUgbGluZSBleHBsYW5hdGlvbiIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHB1dEpzb25BcnJheSgicmVxdWlyZWQiKSB7IGFkZChKc29uUHJpbWl0aXZlKCJsYWJlbCIpKSB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgYm9vbGVhblByb3BlcnR5KCJtdWx0aV9zZWxlY3QiLCAiTGV0IHRoZSB1c2VyIHBpY2sgc2V2ZXJhbCBvcHRpb25zIikKICAgICAgICAgICAgYm9vbGVhblByb3BlcnR5KCJhbGxvd19jdXN0b20iLCAiTGV0IHRoZSB1c2VyIHR5cGUgdGhlaXIgb3duIGFuc3dlciwgdHJ1ZSBieSBkZWZhdWx0IikKICAgICAgICB9LAogICAgKQoKICAgIG92ZXJyaWRlIHZhbCB0aW1lb3V0TXM6IExvbmcgPSBXQUlUX0ZPUl9BTlNXRVJfTVMKCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biBleGVjdXRlKGFyZ3VtZW50czogSnNvbk9iamVjdCwgc2V0dGluZ3M6IFRvb2xTZXR0aW5ncywgY29udGV4dDogVG9vbENvbnRleHQpOiBUb29sT3V0Y29tZSB7CiAgICAgICAgdmFsIHF1ZXN0aW9uID0gcGFyc2UoYXJndW1lbnRzKQogICAgICAgIHJldHVybiB3aGVuICh2YWwgYW5zd2VyID0gcHJvbXB0cy5hc2soY29udGV4dC5jaGF0SWQsIHF1ZXN0aW9uKSkgewogICAgICAgICAgICBpcyBQcm9tcHRBbnN3ZXIuQ2hvc2VuIC0+IFRvb2xPdXRjb21lKGRlc2NyaWJlKGFuc3dlcikpCiAgICAgICAgICAgIFByb21wdEFuc3dlci5Ta2lwcGVkLCBpcyBQcm9tcHRBbnN3ZXIuU3VibWl0dGVkIC0+IFRvb2xPdXRjb21lKFNLSVBQRUQpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhcnNlKGFyZ3VtZW50czogSnNvbk9iamVjdCk6IFVzZXJRdWVzdGlvbiB7CiAgICAgICAgdmFsIG9wdGlvbnMgPSBhcmd1bWVudHMub3B0aW9uYWxBcnJheSgib3B0aW9ucyIpLm1hcE5vdE51bGwgeyBlbGVtZW50IC0+CiAgICAgICAgICAgIHZhbCBvcHRpb24gPSBlbGVtZW50IGFzPyBKc29uT2JqZWN0CiAgICAgICAgICAgIHZhbCBsYWJlbCA9IG9wdGlvbj8ub3B0aW9uYWxTdHJpbmcoImxhYmVsIik/LnRha2UoTUFYX0xBQkVMX0NIQVJTKSA/OiAoZWxlbWVudCBhcz8gSnNvblByaW1pdGl2ZSk/LmNvbnRlbnQ/LnRyaW0oKQogICAgICAgICAgICBsYWJlbD8udGFrZUlmIHsgaXQuaXNOb3RFbXB0eSgpIH0/LmxldCB7IFF1ZXN0aW9uT3B0aW9uKGl0LCBvcHRpb24/Lm9wdGlvbmFsU3RyaW5nKCJkZXNjcmlwdGlvbiIpPy50YWtlKE1BWF9ERVNDUklQVElPTl9DSEFSUykpIH0KICAgICAgICB9LmRpc3RpbmN0QnkgeyBpdC5sYWJlbCB9LnRha2UoTUFYX09QVElPTlMpCiAgICAgICAgaWYgKG9wdGlvbnMuc2l6ZSA8IE1JTl9PUFRJT05TKSB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oIkdpdmUgYXQgbGVhc3QgJE1JTl9PUFRJT05TIG9wdGlvbnMiKQogICAgICAgIHJldHVybiBVc2VyUXVlc3Rpb24oCiAgICAgICAgICAgIHF1ZXN0aW9uID0gYXJndW1lbnRzLnJlcXVpcmVTdHJpbmcoInF1ZXN0aW9uIikudGFrZShNQVhfUVVFU1RJT05fQ0hBUlMpLAogICAgICAgICAgICBoZWFkZXIgPSBhcmd1bWVudHMub3B0aW9uYWxTdHJpbmcoImhlYWRlciIpPy50YWtlKE1BWF9IRUFERVJfQ0hBUlMpLAogICAgICAgICAgICBvcHRpb25zID0gb3B0aW9ucywKICAgICAgICAgICAgbXVsdGlTZWxlY3QgPSBhcmd1bWVudHMub3B0aW9uYWxCb29sZWFuKCJtdWx0aV9zZWxlY3QiKSA/OiBmYWxzZSwKICAgICAgICAgICAgYWxsb3dDdXN0b20gPSBhcmd1bWVudHMub3B0aW9uYWxCb29sZWFuKCJhbGxvd19jdXN0b20iKSA/OiB0cnVlLAogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZXNjcmliZShhbnN3ZXI6IFByb21wdEFuc3dlci5DaG9zZW4pOiBTdHJpbmcgPSBidWlsZFN0cmluZyB7CiAgICAgICAgaWYgKGFuc3dlci5jaG9zZW4uaXNOb3RFbXB0eSgpKSBhcHBlbmQoIlRoZSB1c2VyIGNob3NlOiAiKS5hcHBlbmQoYW5zd2VyLmNob3Nlbi5qb2luVG9TdHJpbmcoIjsgIikpCiAgICAgICAgYW5zd2VyLmN1c3RvbT8ubGV0IHsKICAgICAgICAgICAgaWYgKGlzTm90RW1wdHkoKSkgYXBwZW5kKCIuICIpCiAgICAgICAgICAgIGFwcGVuZCgiVGhlIHVzZXIgd3JvdGU6ICIpLmFwcGVuZChpdCkKICAgICAgICB9CiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIE5BTUUgPSAiYXNrX3VzZXIiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgU0tJUFBFRCA9ICJUaGUgdXNlciBza2lwcGVkIHRoZSBxdWVzdGlvbi4gQ29udGludWUgd2l0aCB5b3VyIGJlc3QganVkZ2VtZW50IG9yIGFzayBpbiBwbGFpbiB0ZXh0LiIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNSU5fT1BUSU9OUyA9IDIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfT1BUSU9OUyA9IDYKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfTEFCRUxfQ0hBUlMgPSA4MAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9ERVNDUklQVElPTl9DSEFSUyA9IDIwMAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9RVUVTVElPTl9DSEFSUyA9IDUwMAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9IRUFERVJfQ0hBUlMgPSAyNAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFdBSVRfRk9SX0FOU1dFUl9NUyA9IDI0ICogNjAgKiA2MCAqIDEwMDBMCiAgICB9Cn0K
+package dev.huecoder.md3agent.tools
+
+import dev.huecoder.md3agent.conversation.PromptAnswer
+import dev.huecoder.md3agent.conversation.QuestionOption
+import dev.huecoder.md3agent.conversation.UserQuestion
+import dev.huecoder.md3agent.conversation.UserPrompts
+import dev.huecoder.md3agent.data.settings.ToolSettings
+import dev.huecoder.md3agent.llm.ToolSpec
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.put
+import kotlinx.serialization.json.putJsonArray
+import kotlinx.serialization.json.putJsonObject
+
+class AskUserTool(private val prompts: UserPrompts) : ContextualTool {
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Asks the user a multiple choice question and waits for the answer. Use it when you need a decision or a " +
+            "preference before going on and the choices are clear. The user can also type their own answer or skip.",
+        parameters = objectSchema(required = listOf("question", "options")) {
+            stringProperty("question", "The question, ending with a question mark")
+            stringProperty("header", "Very short topic label, up to 3 words")
+            putJsonObject("options") {
+                put("type", "array")
+                put("description", "2 to $MAX_OPTIONS distinct choices")
+                putJsonObject("items") {
+                    put("type", "object")
+                    putJsonObject("properties") {
+                        stringProperty("label", "Short choice text")
+                        stringProperty("description", "Optional one line explanation")
+                    }
+                    putJsonArray("required") { add(JsonPrimitive("label")) }
+                }
+            }
+            booleanProperty("multi_select", "Let the user pick several options")
+            booleanProperty("allow_custom", "Let the user type their own answer, true by default")
+        },
+    )
+
+    override val timeoutMs: Long = WAIT_FOR_ANSWER_MS
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings, context: ToolContext): ToolOutcome {
+        val question = parse(arguments)
+        return when (val answer = prompts.ask(context.chatId, question)) {
+            is PromptAnswer.Chosen -> ToolOutcome(describe(answer))
+            PromptAnswer.Skipped, is PromptAnswer.Submitted -> ToolOutcome(SKIPPED)
+        }
+    }
+
+    private fun parse(arguments: JsonObject): UserQuestion {
+        val options = arguments.optionalArray("options").mapNotNull { element ->
+            val option = element as? JsonObject
+            val label = option?.optionalString("label")?.take(MAX_LABEL_CHARS) ?: (element as? JsonPrimitive)?.content?.trim()
+            label?.takeIf { it.isNotEmpty() }?.let { QuestionOption(it, option?.optionalString("description")?.take(MAX_DESCRIPTION_CHARS)) }
+        }.distinctBy { it.label }.take(MAX_OPTIONS)
+        if (options.size < MIN_OPTIONS) throw ToolArgumentException("Give at least $MIN_OPTIONS options")
+        return UserQuestion(
+            question = arguments.requireString("question").take(MAX_QUESTION_CHARS),
+            header = arguments.optionalString("header")?.take(MAX_HEADER_CHARS),
+            options = options,
+            multiSelect = arguments.optionalBoolean("multi_select") ?: false,
+            allowCustom = arguments.optionalBoolean("allow_custom") ?: true,
+        )
+    }
+
+    private fun describe(answer: PromptAnswer.Chosen): String = buildString {
+        if (answer.chosen.isNotEmpty()) append("The user chose: ").append(answer.chosen.joinToString("; "))
+        answer.custom?.let {
+            if (isNotEmpty()) append(". ")
+            append("The user wrote: ").append(it)
+        }
+    }
+
+    companion object {
+        const val NAME = "ask_user"
+        private const val SKIPPED = "The user skipped the question. Continue with your best judgement or ask in plain text."
+        private const val MIN_OPTIONS = 2
+        private const val MAX_OPTIONS = 6
+        private const val MAX_LABEL_CHARS = 80
+        private const val MAX_DESCRIPTION_CHARS = 200
+        private const val MAX_QUESTION_CHARS = 500
+        private const val MAX_HEADER_CHARS = 24
+        private const val WAIT_FOR_ANSWER_MS = 24 * 60 * 60 * 1000L
+    }
+}

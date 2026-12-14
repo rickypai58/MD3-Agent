@@ -1,1 +1,98 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnNoZWxsCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnJ1bkludGVycnVwdGlibGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLm5ldC5IdHRwVVJMQ29ubmVjdGlvbgppbXBvcnQgamF2YS5uZXQuVVJMCmltcG9ydCBqYXZhLnNlY3VyaXR5LkRpZ2VzdElucHV0U3RyZWFtCmltcG9ydCBqYXZhLnNlY3VyaXR5Lk1lc3NhZ2VEaWdlc3QKCmNsYXNzIExpbnV4U2hlbGwocHJpdmF0ZSB2YWwgY29udGV4dDogQ29udGV4dCwgcHJpdmF0ZSB2YWwgd29ya3NwYWNlOiBGaWxlKSA6IFNoZWxsIHsKICAgIHByaXZhdGUgdmFsIGJhc2UgPSBGaWxlKGNvbnRleHQuZmlsZXNEaXIsICJsaW51eCIpCiAgICBwcml2YXRlIHZhbCByb290ZnMgPSBGaWxlKGJhc2UsICJyb290ZnMiKQogICAgcHJpdmF0ZSB2YWwgaW5zdGFsbGVkTWFya2VyID0gRmlsZShiYXNlLCAiLmluc3RhbGxlZCIpCiAgICBwcml2YXRlIHZhbCB0ZW1wRGlyID0gRmlsZShjb250ZXh0LmNhY2hlRGlyLCAicHJvb3QiKQoKICAgIGZ1biBzdGF0dXMoKTogQWNjZXNzU3RhdHVzID0gaWYgKGluc3RhbGxlZE1hcmtlci5leGlzdHMoKSkgQWNjZXNzU3RhdHVzLlJFQURZIGVsc2UgQWNjZXNzU3RhdHVzLk5PVF9JTlNUQUxMRUQKCiAgICBzdXNwZW5kIGZ1biBpbnN0YWxsKCkgPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgIGJhc2UubWtkaXJzKCkKICAgICAgICByb290ZnMuZGVsZXRlUmVjdXJzaXZlbHkoKQogICAgICAgIHJvb3Rmcy5ta2RpcnMoKQogICAgICAgIHZhbCBhcmNoaXZlID0gRmlsZShjb250ZXh0LmNhY2hlRGlyLCBBUkNISVZFX05BTUUpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgZG93bmxvYWQoYXJjaGl2ZSkKICAgICAgICAgICAgdmFsIGV4dHJhY3RlZCA9IFByb2Nlc3NSdW5uZXIucnVuKGxpc3RPZihUQVIsICIteHpmIiwgYXJjaGl2ZS5wYXRoLCAiLUMiLCByb290ZnMucGF0aCksIEVYVFJBQ1RfVElNRU9VVF9NUykKICAgICAgICAgICAgY2hlY2soZXh0cmFjdGVkLmV4aXRDb2RlID09IDApIHsgIlVucGFja2luZyBmYWlsZWQ6ICR7ZXh0cmFjdGVkLnN0ZGVyci5pZkJsYW5rIHsgZXh0cmFjdGVkLnN0ZG91dCB9LnRha2UoMzAwKX0iIH0KICAgICAgICAgICAgRmlsZShyb290ZnMsICJldGMvcmVzb2x2LmNvbmYiKS53cml0ZVRleHQoIm5hbWVzZXJ2ZXIgMS4xLjEuMVxubmFtZXNlcnZlciA4LjguOC44XG4iKQogICAgICAgICAgICBpbnN0YWxsZWRNYXJrZXIud3JpdGVUZXh0KFJPT1RGU19WRVJTSU9OKQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICByb290ZnMuZGVsZXRlUmVjdXJzaXZlbHkoKQogICAgICAgICAgICB0aHJvdyBlCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgYXJjaGl2ZS5kZWxldGUoKQogICAgICAgIH0KICAgIH0KCiAgICBzdXNwZW5kIGZ1biByZW1vdmUoKSA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgaW5zdGFsbGVkTWFya2VyLmRlbGV0ZSgpCiAgICAgICAgYmFzZS5kZWxldGVSZWN1cnNpdmVseSgpCiAgICB9CgogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gcnVuKGNvbW1hbmQ6IFN0cmluZywgdGltZW91dE1zOiBMb25nKTogU2hlbGxSZXN1bHQgewogICAgICAgIGNoZWNrKHN0YXR1cygpID09IEFjY2Vzc1N0YXR1cy5SRUFEWSkgeyAiTGludXggZW52aXJvbm1lbnQgaXMgbm90IGluc3RhbGxlZC4gSW5zdGFsbCBpdCBpbiBEZXZpY2UgYWNjZXNzIHNldHRpbmdzIiB9CiAgICAgICAgcmV0dXJuIHJ1bkludGVycnVwdGlibGUoRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICAgICAgd29ya3NwYWNlLm1rZGlycygpCiAgICAgICAgICAgIHRlbXBEaXIubWtkaXJzKCkKICAgICAgICAgICAgdmFsIGxpYnMgPSBjb250ZXh0LmFwcGxpY2F0aW9uSW5mby5uYXRpdmVMaWJyYXJ5RGlyCiAgICAgICAgICAgIFByb2Nlc3NSdW5uZXIucnVuKAogICAgICAgICAgICAgICAgbGlzdE9mKAogICAgICAgICAgICAgICAgICAgICIkbGlicy9saWJwcm9vdC5zbyIsICItLWtpbGwtb24tZXhpdCIsICItLWxpbmsyc3ltbGluayIsICItMCIsCiAgICAgICAgICAgICAgICAgICAgIi1yIiwgcm9vdGZzLnBhdGgsCiAgICAgICAgICAgICAgICAgICAgIi1iIiwgIi9kZXYiLCAiLWIiLCAiL3Byb2MiLCAiLWIiLCAiL3N5cyIsCiAgICAgICAgICAgICAgICAgICAgIi1iIiwgIiR7d29ya3NwYWNlLnBhdGh9OiRHVUVTVF9XT1JLU1BBQ0UiLAogICAgICAgICAgICAgICAgICAgICItdyIsIEdVRVNUX1dPUktTUEFDRSwKICAgICAgICAgICAgICAgICAgICAiL3Vzci9iaW4vZW52IiwgIi1pIiwKICAgICAgICAgICAgICAgICAgICAiSE9NRT0vcm9vdCIsICJURVJNPXh0ZXJtLTI1NmNvbG9yIiwgIkxBTkc9Qy5VVEYtOCIsICJUTVBESVI9L3RtcCIsCiAgICAgICAgICAgICAgICAgICAgIlBBVEg9L3Vzci9sb2NhbC9zYmluOi91c3IvbG9jYWwvYmluOi91c3Ivc2JpbjovdXNyL2Jpbjovc2JpbjovYmluIiwKICAgICAgICAgICAgICAgICAgICAiL2Jpbi9zaCIsICItYyIsIGNvbW1hbmQsCiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgdGltZW91dE1zLAogICAgICAgICAgICAgICAgZW52aXJvbm1lbnQgPSBtYXBPZigKICAgICAgICAgICAgICAgICAgICAiUFJPT1RfTE9BREVSIiB0byAiJGxpYnMvbGlicHJvb3QtbG9hZGVyLnNvIiwKICAgICAgICAgICAgICAgICAgICAiUFJPT1RfVE1QX0RJUiIgdG8gdGVtcERpci5wYXRoLAogICAgICAgICAgICAgICAgICAgICJMRF9MSUJSQVJZX1BBVEgiIHRvIGxpYnMsCiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRvd25sb2FkKHRhcmdldDogRmlsZSkgewogICAgICAgIHZhbCBjb25uZWN0aW9uID0gVVJMKFJPT1RGU19VUkwpLm9wZW5Db25uZWN0aW9uKCkgYXMgSHR0cFVSTENvbm5lY3Rpb24KICAgICAgICBjb25uZWN0aW9uLmNvbm5lY3RUaW1lb3V0ID0gTkVUV09SS19USU1FT1VUX01TCiAgICAgICAgY29ubmVjdGlvbi5yZWFkVGltZW91dCA9IE5FVFdPUktfVElNRU9VVF9NUwogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGNoZWNrKGNvbm5lY3Rpb24ucmVzcG9uc2VDb2RlID09IEh0dHBVUkxDb25uZWN0aW9uLkhUVFBfT0spIHsgIkRvd25sb2FkIGZhaWxlZDogSFRUUCAke2Nvbm5lY3Rpb24ucmVzcG9uc2VDb2RlfSIgfQogICAgICAgICAgICB2YWwgZGlnZXN0ID0gTWVzc2FnZURpZ2VzdC5nZXRJbnN0YW5jZSgiU0hBLTI1NiIpCiAgICAgICAgICAgIERpZ2VzdElucHV0U3RyZWFtKGNvbm5lY3Rpb24uaW5wdXRTdHJlYW0sIGRpZ2VzdCkudXNlIHsgaW5wdXQgLT4gdGFyZ2V0Lm91dHB1dFN0cmVhbSgpLnVzZSB7IGlucHV0LmNvcHlUbyhpdCkgfSB9CiAgICAgICAgICAgIHZhbCBoYXNoID0gZGlnZXN0LmRpZ2VzdCgpLmpvaW5Ub1N0cmluZygiIikgeyAiJTAyeCIuZm9ybWF0KGl0KSB9CiAgICAgICAgICAgIGNoZWNrKGhhc2ggPT0gUk9PVEZTX1NIQTI1NikgeyAiRG93bmxvYWRlZCBmaWxlIGlzIGNvcnJ1cHRlZCIgfQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIGNvbm5lY3Rpb24uZGlzY29ubmVjdCgpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIEdVRVNUX1dPUktTUEFDRSA9ICIvd29ya3NwYWNlIgogICAgICAgIGNvbnN0IHZhbCBUQVIgPSAiL3N5c3RlbS9iaW4vdGFyIgogICAgICAgIGNvbnN0IHZhbCBST09URlNfVkVSU0lPTiA9ICIzLjI1LjAiCiAgICAgICAgY29uc3QgdmFsIEFSQ0hJVkVfTkFNRSA9ICJhbHBpbmUtbWluaXJvb3Rmcy0kUk9PVEZTX1ZFUlNJT04tYWFyY2g2NC50YXIuZ3oiCiAgICAgICAgY29uc3QgdmFsIFJPT1RGU19VUkwgPSAiaHR0cHM6Ly9kbC1jZG4uYWxwaW5lbGludXgub3JnL2FscGluZS92My4yNS9yZWxlYXNlcy9hYXJjaDY0LyRBUkNISVZFX05BTUUiCiAgICAgICAgY29uc3QgdmFsIFJPT1RGU19TSEEyNTYgPSAiZDViODY0NTBiMjZmN2MyOGZkM2E5Mzg0NjE1ZTViNzA1NGQxZmIxNmFkZGNhYmQ4NDQ0NDc4NTk4ZGZiNzY3MiIKICAgICAgICBjb25zdCB2YWwgTkVUV09SS19USU1FT1VUX01TID0gMzBfMDAwCiAgICAgICAgY29uc3QgdmFsIEVYVFJBQ1RfVElNRU9VVF9NUyA9IDE4MF8wMDBMCiAgICB9Cn0K
+package dev.huecoder.md3agent.system.shell
+
+import android.content.Context
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.runInterruptible
+import kotlinx.coroutines.withContext
+import java.io.File
+import java.net.HttpURLConnection
+import java.net.URL
+import java.security.DigestInputStream
+import java.security.MessageDigest
+
+class LinuxShell(private val context: Context, private val workspace: File) : Shell {
+    private val base = File(context.filesDir, "linux")
+    private val rootfs = File(base, "rootfs")
+    private val installedMarker = File(base, ".installed")
+    private val tempDir = File(context.cacheDir, "proot")
+
+    fun status(): AccessStatus = if (installedMarker.exists()) AccessStatus.READY else AccessStatus.NOT_INSTALLED
+
+    suspend fun install() = withContext(Dispatchers.IO) {
+        base.mkdirs()
+        rootfs.deleteRecursively()
+        rootfs.mkdirs()
+        val archive = File(context.cacheDir, ARCHIVE_NAME)
+        try {
+            download(archive)
+            val extracted = ProcessRunner.run(listOf(TAR, "-xzf", archive.path, "-C", rootfs.path), EXTRACT_TIMEOUT_MS)
+            check(extracted.exitCode == 0) { "Unpacking failed: ${extracted.stderr.ifBlank { extracted.stdout }.take(300)}" }
+            File(rootfs, "etc/resolv.conf").writeText("nameserver 1.1.1.1\nnameserver 8.8.8.8\n")
+            installedMarker.writeText(ROOTFS_VERSION)
+        } catch (e: Exception) {
+            rootfs.deleteRecursively()
+            throw e
+        } finally {
+            archive.delete()
+        }
+    }
+
+    suspend fun remove() = withContext(Dispatchers.IO) {
+        installedMarker.delete()
+        base.deleteRecursively()
+    }
+
+    override suspend fun run(command: String, timeoutMs: Long): ShellResult {
+        check(status() == AccessStatus.READY) { "Linux environment is not installed. Install it in Device access settings" }
+        return runInterruptible(Dispatchers.IO) {
+            workspace.mkdirs()
+            tempDir.mkdirs()
+            val libs = context.applicationInfo.nativeLibraryDir
+            ProcessRunner.run(
+                listOf(
+                    "$libs/libproot.so", "--kill-on-exit", "--link2symlink", "-0",
+                    "-r", rootfs.path,
+                    "-b", "/dev", "-b", "/proc", "-b", "/sys",
+                    "-b", "${workspace.path}:$GUEST_WORKSPACE",
+                    "-w", GUEST_WORKSPACE,
+                    "/usr/bin/env", "-i",
+                    "HOME=/root", "TERM=xterm-256color", "LANG=C.UTF-8", "TMPDIR=/tmp",
+                    "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                    "/bin/sh", "-c", command,
+                ),
+                timeoutMs,
+                environment = mapOf(
+                    "PROOT_LOADER" to "$libs/libproot-loader.so",
+                    "PROOT_TMP_DIR" to tempDir.path,
+                    "LD_LIBRARY_PATH" to libs,
+                ),
+            )
+        }
+    }
+
+    private fun download(target: File) {
+        val connection = URL(ROOTFS_URL).openConnection() as HttpURLConnection
+        connection.connectTimeout = NETWORK_TIMEOUT_MS
+        connection.readTimeout = NETWORK_TIMEOUT_MS
+        try {
+            check(connection.responseCode == HttpURLConnection.HTTP_OK) { "Download failed: HTTP ${connection.responseCode}" }
+            val digest = MessageDigest.getInstance("SHA-256")
+            DigestInputStream(connection.inputStream, digest).use { input -> target.outputStream().use { input.copyTo(it) } }
+            val hash = digest.digest().joinToString("") { "%02x".format(it) }
+            check(hash == ROOTFS_SHA256) { "Downloaded file is corrupted" }
+        } finally {
+            connection.disconnect()
+        }
+    }
+
+    private companion object {
+        const val GUEST_WORKSPACE = "/workspace"
+        const val TAR = "/system/bin/tar"
+        const val ROOTFS_VERSION = "3.25.0"
+        const val ARCHIVE_NAME = "alpine-minirootfs-$ROOTFS_VERSION-aarch64.tar.gz"
+        const val ROOTFS_URL = "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/$ARCHIVE_NAME"
+        const val ROOTFS_SHA256 = "d5b86450b26f7c28fd3a9384615e5b7054d1fb16addcabd8444478598dfb7672"
+        const val NETWORK_TIMEOUT_MS = 30_000
+        const val EXTRACT_TIMEOUT_MS = 180_000L
+    }
+}

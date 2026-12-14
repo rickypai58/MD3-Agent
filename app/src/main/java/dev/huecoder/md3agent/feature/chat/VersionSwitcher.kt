@@ -1,1 +1,34 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMuTWF0ZXJpYWxTeW1ib2xzCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuQ2hldnJvbl9sZWZ0CmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuQ2hldnJvbl9yaWdodAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LlIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmNoYXQuTWVzc2FnZVZlcnNpb25zCgpAQ29tcG9zYWJsZQpmdW4gVmVyc2lvblN3aXRjaGVyKHZlcnNpb25zOiBNZXNzYWdlVmVyc2lvbnMsIG9uU2VsZWN0OiAoKFN0cmluZykgLT4gVW5pdCk/KSB7CiAgICBSb3codmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSkgewogICAgICAgIEFjdGlvbkljb24oCiAgICAgICAgICAgIE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLkNoZXZyb25fbGVmdCwKICAgICAgICAgICAgc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuY2hhdF92ZXJzaW9uX3ByZXZpb3VzKSwKICAgICAgICAgICAgZW5hYmxlZCA9IG9uU2VsZWN0ICE9IG51bGwgJiYgdmVyc2lvbnMucHJldmlvdXNJZCAhPSBudWxsLAogICAgICAgICkgeyB2ZXJzaW9ucy5wcmV2aW91c0lkPy5sZXQgeyBvblNlbGVjdD8uaW52b2tlKGl0KSB9IH0KICAgICAgICBUZXh0KAogICAgICAgICAgICBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5jaGF0X3ZlcnNpb25fcG9zaXRpb24sIHZlcnNpb25zLnBvc2l0aW9uLCB2ZXJzaW9ucy5jb3VudCksCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsTWVkaXVtLAogICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICApCiAgICAgICAgQWN0aW9uSWNvbigKICAgICAgICAgICAgTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuQ2hldnJvbl9yaWdodCwKICAgICAgICAgICAgc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuY2hhdF92ZXJzaW9uX25leHQpLAogICAgICAgICAgICBlbmFibGVkID0gb25TZWxlY3QgIT0gbnVsbCAmJiB2ZXJzaW9ucy5uZXh0SWQgIT0gbnVsbCwKICAgICAgICApIHsgdmVyc2lvbnMubmV4dElkPy5sZXQgeyBvblNlbGVjdD8uaW52b2tlKGl0KSB9IH0KICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.chat
+
+import androidx.compose.foundation.layout.Row
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.res.stringResource
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Chevron_left
+import com.composables.icons.materialsymbols.rounded.Chevron_right
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.chat.MessageVersions
+
+@Composable
+fun VersionSwitcher(versions: MessageVersions, onSelect: ((String) -> Unit)?) {
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        ActionIcon(
+            MaterialSymbols.Rounded.Chevron_left,
+            stringResource(R.string.chat_version_previous),
+            enabled = onSelect != null && versions.previousId != null,
+        ) { versions.previousId?.let { onSelect?.invoke(it) } }
+        Text(
+            stringResource(R.string.chat_version_position, versions.position, versions.count),
+            style = MaterialTheme.typography.labelMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        ActionIcon(
+            MaterialSymbols.Rounded.Chevron_right,
+            stringResource(R.string.chat_version_next),
+            enabled = onSelect != null && versions.nextId != null,
+        ) { versions.nextId?.let { onSelect?.invoke(it) } }
+    }
+}

@@ -1,1 +1,57 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncwoKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0ubW9kZWxzLlJlYXNvbmluZ0VmZm9ydAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLlNlcmlhbGl6YWJsZQoKQFNlcmlhbGl6YWJsZQpkYXRhIGNsYXNzIFByb3ZpZGVyUHJvZmlsZSgKICAgIHZhbCBpZDogU3RyaW5nLAogICAgdmFsIG5hbWU6IFN0cmluZywKICAgIHZhbCBiYXNlVXJsOiBTdHJpbmcsCiAgICB2YWwgYXBpS2V5OiBTdHJpbmcgPSAiIiwKICAgIHZhbCBleHRyYUhlYWRlcnM6IExpc3Q8SGVhZGVyRW50cnk+ID0gZW1wdHlMaXN0KCksCiAgICB2YWwgZm9ybWF0OiBBcGlGb3JtYXQgPSBBcGlGb3JtYXQuT1BFTkFJLAogICAgdmFsIGNoYXRHcHRBdXRoOiBDaGF0R3B0QXV0aD8gPSBudWxsLAopCgpAU2VyaWFsaXphYmxlCmRhdGEgY2xhc3MgSGVhZGVyRW50cnkodmFsIG5hbWU6IFN0cmluZywgdmFsIHZhbHVlOiBTdHJpbmcpCgpAU2VyaWFsaXphYmxlCmRhdGEgY2xhc3MgTmV0d29ya1NldHRpbmdzKAogICAgdmFsIGRvaEVuYWJsZWQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBkb2hVcmw6IFN0cmluZyA9ICIiLAopCgpkYXRhIGNsYXNzIE1vZGVsU2VsZWN0aW9uKHZhbCBwcm92aWRlcklkOiBTdHJpbmcsIHZhbCBtb2RlbElkOiBTdHJpbmcsIHZhbCByZWFzb25pbmdFZmZvcnQ6IFJlYXNvbmluZ0VmZm9ydD8gPSBudWxsKQoKQFNlcmlhbGl6YWJsZQpkYXRhIGNsYXNzIFJlbWVtYmVyZWRNb2RlbCh2YWwgbW9kZWxJZDogU3RyaW5nLCB2YWwgcmVhc29uaW5nRWZmb3J0OiBTdHJpbmc/ID0gbnVsbCkgewogICAgZnVuIHNlbGVjdGlvbkluKHByb3ZpZGVySWQ6IFN0cmluZyk6IE1vZGVsU2VsZWN0aW9uID0KICAgICAgICBNb2RlbFNlbGVjdGlvbihwcm92aWRlcklkLCBtb2RlbElkLCByZWFzb25pbmdFZmZvcnQ/LmxldChSZWFzb25pbmdFZmZvcnQ6OmZyb21XaXJlKSkKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBmdW4gb2Yoc2VsZWN0aW9uOiBNb2RlbFNlbGVjdGlvbikgPSBSZW1lbWJlcmVkTW9kZWwoc2VsZWN0aW9uLm1vZGVsSWQsIHNlbGVjdGlvbi5yZWFzb25pbmdFZmZvcnQ/LndpcmVOYW1lKQogICAgfQp9CgpkYXRhIGNsYXNzIEFwcFNldHRpbmdzKAogICAgdmFsIHByb3ZpZGVyczogTGlzdDxQcm92aWRlclByb2ZpbGU+LAogICAgdmFsIGFjdGl2ZVNlbGVjdGlvbjogTW9kZWxTZWxlY3Rpb24/LAogICAgdmFsIHJlbWVtYmVyZWRNb2RlbHM6IE1hcDxTdHJpbmcsIFJlbWVtYmVyZWRNb2RlbD4gPSBlbXB0eU1hcCgpLAogICAgdmFsIGFnZW50czogQWdlbnRTZXR0aW5ncywKICAgIHZhbCBuZXR3b3JrOiBOZXR3b3JrU2V0dGluZ3MsCiAgICB2YWwgdG9vbHM6IFRvb2xTZXR0aW5ncywKICAgIHZhbCBjaGF0OiBDaGF0U2V0dGluZ3MsCiAgICB2YWwgdm9pY2U6IFZvaWNlU2V0dGluZ3MsCiAgICB2YWwgdWk6IEludGVyZmFjZVNldHRpbmdzLAogICAgdmFsIG5vdGlmaWNhdGlvbnM6IE5vdGlmaWNhdGlvblNldHRpbmdzID0gTm90aWZpY2F0aW9uU2V0dGluZ3MoKSwKICAgIHZhbCBhc3Npc3RhbnQ6IEFzc2lzdGFudFNldHRpbmdzID0gQXNzaXN0YW50U2V0dGluZ3MoKSwKICAgIHZhbCBtb2RlOiBNb2RlU2V0dGluZ3MgPSBNb2RlU2V0dGluZ3MoKSwKKSB7CiAgICBmdW4gcHJvdmlkZXIoaWQ6IFN0cmluZz8pOiBQcm92aWRlclByb2ZpbGU/ID0gcHJvdmlkZXJzLmZpcnN0T3JOdWxsIHsgaXQuaWQgPT0gaWQgfQoKICAgIGZ1biByZW1lbWJlcmVkSW4ocHJvdmlkZXJJZDogU3RyaW5nPyk6IE1vZGVsU2VsZWN0aW9uPyA9IHJlbWVtYmVyZWRNb2RlbHNbcHJvdmlkZXJJZF0/LnNlbGVjdGlvbkluKHByb3ZpZGVySWQub3JFbXB0eSgpKQoKICAgIGZ1biBhZ2VudChpZDogU3RyaW5nPyk6IEFnZW50UHJvZmlsZSA9IGFnZW50cy5yZXNvbHZlKGlkKQp9Cg==
+package dev.huecoder.md3agent.data.settings
+
+import dev.huecoder.md3agent.llm.models.ReasoningEffort
+import kotlinx.serialization.Serializable
+
+@Serializable
+data class ProviderProfile(
+    val id: String,
+    val name: String,
+    val baseUrl: String,
+    val apiKey: String = "",
+    val extraHeaders: List<HeaderEntry> = emptyList(),
+    val format: ApiFormat = ApiFormat.OPENAI,
+    val chatGptAuth: ChatGptAuth? = null,
+)
+
+@Serializable
+data class HeaderEntry(val name: String, val value: String)
+
+@Serializable
+data class NetworkSettings(
+    val dohEnabled: Boolean = false,
+    val dohUrl: String = "",
+)
+
+data class ModelSelection(val providerId: String, val modelId: String, val reasoningEffort: ReasoningEffort? = null)
+
+@Serializable
+data class RememberedModel(val modelId: String, val reasoningEffort: String? = null) {
+    fun selectionIn(providerId: String): ModelSelection =
+        ModelSelection(providerId, modelId, reasoningEffort?.let(ReasoningEffort::fromWire))
+
+    companion object {
+        fun of(selection: ModelSelection) = RememberedModel(selection.modelId, selection.reasoningEffort?.wireName)
+    }
+}
+
+data class AppSettings(
+    val providers: List<ProviderProfile>,
+    val activeSelection: ModelSelection?,
+    val rememberedModels: Map<String, RememberedModel> = emptyMap(),
+    val agents: AgentSettings,
+    val network: NetworkSettings,
+    val tools: ToolSettings,
+    val chat: ChatSettings,
+    val voice: VoiceSettings,
+    val ui: InterfaceSettings,
+    val notifications: NotificationSettings = NotificationSettings(),
+    val assistant: AssistantSettings = AssistantSettings(),
+    val mode: ModeSettings = ModeSettings(),
+) {
+    fun provider(id: String?): ProviderProfile? = providers.firstOrNull { it.id == id }
+
+    fun rememberedIn(providerId: String?): ModelSelection? = rememberedModels[providerId]?.selectionIn(providerId.orEmpty())
+
+    fun agent(id: String?): AgentProfile = agents.resolve(id)
+}

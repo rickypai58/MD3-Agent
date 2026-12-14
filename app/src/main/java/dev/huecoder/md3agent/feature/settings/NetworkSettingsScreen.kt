@@ -1,1 +1,88 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkxhdW5jaGVkRWZmZWN0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXJDb3JvdXRpbmVTY29wZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsQ29udGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5NYXRlcmlhbFN5bWJvbHMKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5EbnMKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5BcHAKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5SCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5OZXR3b3JrU2V0dGluZ3MKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5uZXQuRG9oVXJsCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5Gb3JtRmllbGQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLlNhdmVBY3Rpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLlNldHRpbmdzU2NhZmZvbGQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKCkBDb21wb3NhYmxlCmZ1biBOZXR3b3JrU2V0dGluZ3NTY3JlZW4ob25CYWNrOiAoKSAtPiBVbml0KSB7CiAgICB2YWwgY29udGFpbmVyID0gKExvY2FsQ29udGV4dC5jdXJyZW50LmFwcGxpY2F0aW9uQ29udGV4dCBhcyBBcHApLmNvbnRhaW5lcgogICAgdmFsIHNjb3BlID0gcmVtZW1iZXJDb3JvdXRpbmVTY29wZSgpCiAgICB2YXIgbmV0d29yayBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mPE5ldHdvcmtTZXR0aW5ncz8+KG51bGwpIH0KICAgIHZhciBzYXZlZCBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mPE5ldHdvcmtTZXR0aW5ncz8+KG51bGwpIH0KCiAgICBMYXVuY2hlZEVmZmVjdChVbml0KSB7IGNvbnRhaW5lci5zZXR0aW5ncy5jdXJyZW50KCkubmV0d29yay5sZXQgeyBzYXZlZCA9IGl0OyBuZXR3b3JrID0gaXQgfSB9CgogICAgdmFsIHNhdmUgPSBuZXR3b3JrPy5sZXQgeyBjdXJyZW50IC0+CiAgICAgICAgdmFsIGRyYWZ0ID0gY3VycmVudC5jb3B5KGRvaFVybCA9IGN1cnJlbnQuZG9oVXJsLnRyaW0oKSkKICAgICAgICBTYXZlQWN0aW9uKGlzRGlydHkgPSBkcmFmdCAhPSBzYXZlZCwgY2FuU2F2ZSA9ICFjdXJyZW50LmRvaEVuYWJsZWQgfHwgRG9oVXJsLnBhcnNlKGN1cnJlbnQuZG9oVXJsKSAhPSBudWxsKSB7CiAgICAgICAgICAgIHNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgICAgICBjb250YWluZXIuc2V0dGluZ3MudXBkYXRlTmV0d29yayhkcmFmdCkKICAgICAgICAgICAgICAgIHNhdmVkID0gZHJhZnQKICAgICAgICAgICAgICAgIG9uQmFjaygpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgU2V0dGluZ3NTY2FmZm9sZChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc19uZXR3b3JrKSwgb25CYWNrLCBzYXZlID0gc2F2ZSkgeyBwYWRkaW5nIC0+CiAgICAgICAgdmFsIGN1cnJlbnQgPSBuZXR3b3JrID86IHJldHVybkBTZXR0aW5nc1NjYWZmb2xkCiAgICAgICAgdmFsIHJlc29sdmVkVXJsID0gRG9oVXJsLnBhcnNlKGN1cnJlbnQuZG9oVXJsKQogICAgICAgIHZhbCB1cmxFcnJvciA9IGN1cnJlbnQuZG9oRW5hYmxlZCAmJiBjdXJyZW50LmRvaFVybC5pc05vdEJsYW5rKCkgJiYgcmVzb2x2ZWRVcmwgPT0gbnVsbAogICAgICAgIENvbHVtbihNb2RpZmllci5zZXR0aW5nc1BhZ2UocGFkZGluZykpIHsKICAgICAgICAgICAgQ2FyZEdyb3VwIHsKICAgICAgICAgICAgICAgIGNhcmQgeyBzaGFwZSAtPgogICAgICAgICAgICAgICAgICAgIFN3aXRjaENhcmQoCiAgICAgICAgICAgICAgICAgICAgICAgIGljb24gPSBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5EbnMsCiAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcubmV0d29ya19kb2hfdGl0bGUpLAogICAgICAgICAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcubmV0d29ya19kb2hfc3VtbWFyeSksCiAgICAgICAgICAgICAgICAgICAgICAgIGNoZWNrZWQgPSBjdXJyZW50LmRvaEVuYWJsZWQsCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2hlY2tlZENoYW5nZSA9IHsgbmV0d29yayA9IGN1cnJlbnQuY29weShkb2hFbmFibGVkID0gaXQpIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIHNoYXBlID0gc2hhcGUsCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgY2FyZCB7IHNoYXBlIC0+CiAgICAgICAgICAgICAgICAgICAgRmllbGRzQ2FyZChzaGFwZSkgewogICAgICAgICAgICAgICAgICAgICAgICBGb3JtRmllbGQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWx1ZSA9IGN1cnJlbnQuZG9oVXJsLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgbmV0d29yayA9IGN1cnJlbnQuY29weShkb2hVcmwgPSBpdCkgfSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxhYmVsID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcubmV0d29ya19kb2hfc2VydmVyKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBsYWNlaG9sZGVyID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcubmV0d29ya19kb2hfc2VydmVyX3BsYWNlaG9sZGVyKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVuYWJsZWQgPSBjdXJyZW50LmRvaEVuYWJsZWQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpc0Vycm9yID0gdXJsRXJyb3IsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdXBwb3J0aW5nVGV4dCA9IHdoZW4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVybEVycm9yIC0+IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLm5ldHdvcmtfZG9oX2h0dHBzX3JlcXVpcmVkKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlc29sdmVkVXJsICE9IG51bGwgLT4gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcubmV0d29ya19kb2hfcmVzb2x2ZWQsIHJlc29sdmVkVXJsKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgICAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgU2VjdGlvbkNhcHRpb24oc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcubmV0d29ya19kb2hfYm9vdHN0cmFwX25vdGUpLCBNb2RpZmllci5wYWRkaW5nKHRvcCA9IENBUFRJT05fVE9QKSkKICAgICAgICB9CiAgICB9Cn0KCnByaXZhdGUgdmFsIENBUFRJT05fVE9QID0gMTIuZHAK
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Dns
+import dev.huecoder.md3agent.App
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.settings.NetworkSettings
+import dev.huecoder.md3agent.net.DohUrl
+import dev.huecoder.md3agent.ui.components.FormField
+import dev.huecoder.md3agent.ui.components.SaveAction
+import dev.huecoder.md3agent.ui.components.SettingsScaffold
+import kotlinx.coroutines.launch
+
+@Composable
+fun NetworkSettingsScreen(onBack: () -> Unit) {
+    val container = (LocalContext.current.applicationContext as App).container
+    val scope = rememberCoroutineScope()
+    var network by remember { mutableStateOf<NetworkSettings?>(null) }
+    var saved by remember { mutableStateOf<NetworkSettings?>(null) }
+
+    LaunchedEffect(Unit) { container.settings.current().network.let { saved = it; network = it } }
+
+    val save = network?.let { current ->
+        val draft = current.copy(dohUrl = current.dohUrl.trim())
+        SaveAction(isDirty = draft != saved, canSave = !current.dohEnabled || DohUrl.parse(current.dohUrl) != null) {
+            scope.launch {
+                container.settings.updateNetwork(draft)
+                saved = draft
+                onBack()
+            }
+        }
+    }
+
+    SettingsScaffold(stringResource(R.string.settings_network), onBack, save = save) { padding ->
+        val current = network ?: return@SettingsScaffold
+        val resolvedUrl = DohUrl.parse(current.dohUrl)
+        val urlError = current.dohEnabled && current.dohUrl.isNotBlank() && resolvedUrl == null
+        Column(Modifier.settingsPage(padding)) {
+            CardGroup {
+                card { shape ->
+                    SwitchCard(
+                        icon = MaterialSymbols.Rounded.Dns,
+                        title = stringResource(R.string.network_doh_title),
+                        summary = stringResource(R.string.network_doh_summary),
+                        checked = current.dohEnabled,
+                        onCheckedChange = { network = current.copy(dohEnabled = it) },
+                        shape = shape,
+                    )
+                }
+                card { shape ->
+                    FieldsCard(shape) {
+                        FormField(
+                            value = current.dohUrl,
+                            onValueChange = { network = current.copy(dohUrl = it) },
+                            label = stringResource(R.string.network_doh_server),
+                            placeholder = stringResource(R.string.network_doh_server_placeholder),
+                            enabled = current.dohEnabled,
+                            isError = urlError,
+                            supportingText = when {
+                                urlError -> stringResource(R.string.network_doh_https_required)
+                                resolvedUrl != null -> stringResource(R.string.network_doh_resolved, resolvedUrl)
+                                else -> null
+                            },
+                            modifier = Modifier.fillMaxWidth(),
+                        )
+                    }
+                }
+            }
+            SectionCaption(stringResource(R.string.network_doh_bootstrap_note), Modifier.padding(top = CAPTION_TOP))
+        }
+    }
+}
+
+private val CAPTION_TOP = 12.dp

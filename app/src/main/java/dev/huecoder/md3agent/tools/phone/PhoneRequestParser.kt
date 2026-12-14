@@ -1,1 +1,153 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMucGhvbmUKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wuRWxlbWVudFNlbGVjdG9yCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wuR2xvYmFsS2V5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wuT2JzZXJ2ZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5jb250cm9sLlBob25lQWN0aW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wuUGhvbmVSZXF1ZXN0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wuUGhvbmVTYXkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5zeXN0ZW0uY29udHJvbC5QaG9uZVN0ZXAKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5zeXN0ZW0uY29udHJvbC5TY3JlZW5Qb2ludAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5jb250cm9sLlN3aXBlRGlyZWN0aW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wuU3dpcGVTcGVjCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wuVGFyZ2V0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wuV2FpdENvbmRpdGlvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5jb250cm9sLldhaXRlcgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2xBcmd1bWVudEV4Y2VwdGlvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLm9wdGlvbmFsQm9vbGVhbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLm9wdGlvbmFsSW50CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMub3B0aW9uYWxTdHJpbmcKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5yZXF1aXJlU3RyaW5nCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uQXJyYXkKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25PYmplY3QKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25QcmltaXRpdmUKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLmRvdWJsZU9yTnVsbAoKb2JqZWN0IFBob25lUmVxdWVzdFBhcnNlciB7CiAgICBjb25zdCB2YWwgQUNUSU9OUyA9ICJ0YXAsIGxvbmdfcHJlc3MsIGRvdWJsZV90YXAsIHRhcF9hdCwgdHlwZSwgc2Nyb2xsLCBzY3JvbGxfdG8sIHN3aXBlLCBkcmFnLCBwcmVzcywgb3Blbl9hcHAsIHdhaXQsIHdhaXRfZm9yIgogICAgdmFsIEFDVElPTl9OQU1FUzogTGlzdDxTdHJpbmc+ID0gQUNUSU9OUy5zcGxpdCgiLCAiKQogICAgY29uc3QgdmFsIE1BWF9TVEVQUyA9IDEwCiAgICBjb25zdCB2YWwgTUFYX1BBVEhfUE9JTlRTID0gMTYKICAgIGNvbnN0IHZhbCBNSU5fV0FJVF9NUyA9IDEwMAogICAgY29uc3QgdmFsIE1BWF9XQUlUX01TID0gMTBfMDAwCiAgICBjb25zdCB2YWwgREVGQVVMVF9XQUlUX01TID0gMV81MDAKICAgIGNvbnN0IHZhbCBERUZBVUxUX01BWF9TV0lQRVMgPSAxMgogICAgY29uc3QgdmFsIE1BWF9TV0lQRVMgPSAzMAogICAgY29uc3QgdmFsIE1JTl9EVVJBVElPTl9NUyA9IDgwCiAgICBjb25zdCB2YWwgTUFYX0RVUkFUSU9OX01TID0gM18wMDAKICAgIGNvbnN0IHZhbCBNSU5fRElTVEFOQ0UgPSAwLjFmCiAgICBjb25zdCB2YWwgTUFYX0RJU1RBTkNFID0gMC45NWYKICAgIGNvbnN0IHZhbCBNQVhfQ09PUkRJTkFURSA9IDEwXzAwMAogICAgcHJpdmF0ZSBjb25zdCB2YWwgVEFSR0VUID0gInRhcmdldCIKCiAgICBmdW4gcGFyc2UoYXJndW1lbnRzOiBKc29uT2JqZWN0KTogUGhvbmVSZXF1ZXN0IHsKICAgICAgICB2YWwgb2JzZXJ2ZSA9IGFyZ3VtZW50cy5vcHRpb25hbFN0cmluZygib2JzZXJ2ZSIpPy5sZXQgeyBPYnNlcnZlLm9mKGl0KSA/OiB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oIm9ic2VydmUgbXVzdCBiZSBzY3JlZW4sIGNoYW5nZXMgb3Igbm9uZSIpIH0gPzogT2JzZXJ2ZS5DSEFOR0VTCiAgICAgICAgdmFsIHN0b3BPbkVycm9yID0gd2hlbiAoYXJndW1lbnRzLm9wdGlvbmFsU3RyaW5nKCJvbl9lcnJvciIpKSB7CiAgICAgICAgICAgIG51bGwsICJzdG9wIiAtPiB0cnVlCiAgICAgICAgICAgICJjb250aW51ZSIgLT4gZmFsc2UKICAgICAgICAgICAgZWxzZSAtPiB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oIm9uX2Vycm9yIG11c3QgYmUgc3RvcCBvciBjb250aW51ZSIpCiAgICAgICAgfQogICAgICAgIHZhbCBzdGVwcyA9IGFyZ3VtZW50c1sic3RlcHMiXSBhcz8gSnNvbkFycmF5CiAgICAgICAgaWYgKHN0ZXBzICE9IG51bGwpIHsKICAgICAgICAgICAgaWYgKHN0ZXBzLmlzRW1wdHkoKSB8fCBzdGVwcy5zaXplID4gTUFYX1NURVBTKSB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oInN0ZXBzIHRha2VzIDEgdG8gJE1BWF9TVEVQUyBzdGVwcyIpCiAgICAgICAgICAgIHJldHVybiBQaG9uZVJlcXVlc3Qoc3RlcHMubWFwSW5kZXhlZCB7IGluZGV4LCBpdGVtIC0+IHN0ZXAoaXRlbSBhcz8gSnNvbk9iamVjdCA/OiB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oIlN0ZXAgJHtpbmRleCArIDF9IG11c3QgYmUgYW4gb2JqZWN0IikpIH0sIG9ic2VydmUsIHN0b3BPbkVycm9yKQogICAgICAgIH0KICAgICAgICBpZiAoYXJndW1lbnRzLm9wdGlvbmFsU3RyaW5nKCJhY3Rpb24iKSA9PSBudWxsKSB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oIlBhc3MgJ2FjdGlvbicgb3IgJ3N0ZXBzJyIpCiAgICAgICAgcmV0dXJuIFBob25lUmVxdWVzdChsaXN0T2Yoc3RlcChhcmd1bWVudHMpKSwgb2JzZXJ2ZSwgc3RvcE9uRXJyb3IpCiAgICB9CgogICAgZnVuIHN0ZXAoYXJndW1lbnRzOiBKc29uT2JqZWN0KTogUGhvbmVTdGVwIHsKICAgICAgICBpZiAoYXJndW1lbnRzLmNvbnRhaW5zS2V5KCJzdGVwcyIpKSB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oIkEgc3RlcCBjYW5ub3QgY29udGFpbiBzdGVwcyIpCiAgICAgICAgcmV0dXJuIFBob25lU3RlcChhY3Rpb24oYXJndW1lbnRzKSwgUGhvbmVTYXkuY2xlYW4oYXJndW1lbnRzLm9wdGlvbmFsU3RyaW5nKCJzYXkiKSkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYWN0aW9uKGFyZ3VtZW50czogSnNvbk9iamVjdCk6IFBob25lQWN0aW9uID0gd2hlbiAodmFsIG5hbWUgPSBhcmd1bWVudHMucmVxdWlyZVN0cmluZygiYWN0aW9uIikpIHsKICAgICAgICAidGFwIiAtPiBQaG9uZUFjdGlvbi5UYXAodGFyZ2V0KGFyZ3VtZW50cywgbmFtZSkpCiAgICAgICAgImxvbmdfcHJlc3MiIC0+IFBob25lQWN0aW9uLkxvbmdQcmVzcyh0YXJnZXQoYXJndW1lbnRzLCBuYW1lKSkKICAgICAgICAiZG91YmxlX3RhcCIgLT4gUGhvbmVBY3Rpb24uRG91YmxlVGFwKHRhcmdldChhcmd1bWVudHMsIG5hbWUpKQogICAgICAgICJ0YXBfYXQiIC0+IFBob25lQWN0aW9uLlRhcEF0KGNvb3JkaW5hdGUoYXJndW1lbnRzLCAieCIpLCBjb29yZGluYXRlKGFyZ3VtZW50cywgInkiKSkKICAgICAgICAidHlwZSIgLT4gUGhvbmVBY3Rpb24uVHlwZShvcHRpb25hbFRhcmdldChhcmd1bWVudHMpLCBhcmd1bWVudHMucmVxdWlyZVN0cmluZygidGV4dCIpLCBhcmd1bWVudHMub3B0aW9uYWxCb29sZWFuKCJzdWJtaXQiKSA/OiBmYWxzZSkKICAgICAgICAic2Nyb2xsIiAtPiBQaG9uZUFjdGlvbi5TY3JvbGwob3B0aW9uYWxUYXJnZXQoYXJndW1lbnRzKSwgc2Nyb2xsRGlyZWN0aW9uKGFyZ3VtZW50cykpCiAgICAgICAgInNjcm9sbF90byIgLT4gUGhvbmVBY3Rpb24uU2Nyb2xsVG8oCiAgICAgICAgICAgIHNlbGVjdG9yKGFyZ3VtZW50cykgPzogdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJzY3JvbGxfdG8gbmVlZHMgYSAndGFyZ2V0JyB3aXRoIHRleHQsIGlkIG9yIHJvbGUiKSwKICAgICAgICAgICAgYXJndW1lbnRzLm9wdGlvbmFsU3RyaW5nKCJkaXJlY3Rpb24iKT8ubGV0IHsgU3dpcGVEaXJlY3Rpb24ub2YoaXQpPy50YWtlVW5sZXNzKFN3aXBlRGlyZWN0aW9uOjppc0RpYWdvbmFsKSA/OiB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oInNjcm9sbF90byBkaXJlY3Rpb24gaXMgdXAsIGRvd24sIGxlZnQgb3IgcmlnaHQiKSB9LAogICAgICAgICAgICAoYXJndW1lbnRzLm9wdGlvbmFsSW50KCJtYXhfc3dpcGVzIikgPzogREVGQVVMVF9NQVhfU1dJUEVTKS5jb2VyY2VJbigxLCBNQVhfU1dJUEVTKSwKICAgICAgICApCiAgICAgICAgInN3aXBlIiAtPiBQaG9uZUFjdGlvbi5Td2lwZShzd2lwZVNwZWMoYXJndW1lbnRzKSkKICAgICAgICAiZHJhZyIgLT4gUGhvbmVBY3Rpb24uRHJhZyhwYXRoKGFyZ3VtZW50cyksIGR1cmF0aW9uKGFyZ3VtZW50cykpCiAgICAgICAgInByZXNzIiAtPiBQaG9uZUFjdGlvbi5QcmVzcyhHbG9iYWxLZXkub2YoYXJndW1lbnRzLm9wdGlvbmFsU3RyaW5nKCJrZXkiKSkgPzogbWlzc2luZygia2V5IikpCiAgICAgICAgIm9wZW5fYXBwIiAtPiBQaG9uZUFjdGlvbi5PcGVuQXBwKGFyZ3VtZW50cy5yZXF1aXJlU3RyaW5nKCJhcHAiKSkKICAgICAgICAid2FpdCIgLT4gUGhvbmVBY3Rpb24uV2FpdCgoYXJndW1lbnRzLm9wdGlvbmFsSW50KCJtcyIpID86IERFRkFVTFRfV0FJVF9NUykuY29lcmNlSW4oTUlOX1dBSVRfTVMsIE1BWF9XQUlUX01TKS50b0xvbmcoKSkKICAgICAgICAid2FpdF9mb3IiIC0+IHdhaXRGb3IoYXJndW1lbnRzKQogICAgICAgIGVsc2UgLT4gdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJVbmtub3duIGFjdGlvbiAnJG5hbWUnLCB1c2Ugb25lIG9mICRBQ1RJT05TIikKICAgIH0KCiAgICBwcml2YXRlIGZ1biB3YWl0Rm9yKGFyZ3VtZW50czogSnNvbk9iamVjdCk6IFBob25lQWN0aW9uIHsKICAgICAgICB2YWwgdGltZW91dCA9IGFyZ3VtZW50cy5vcHRpb25hbEludCgidGltZW91dF9tcyIpCiAgICAgICAgaWYgKHRpbWVvdXQgPT0gbnVsbCB8fCB0aW1lb3V0ICFpbiBXYWl0ZXIuTUlOX1RJTUVPVVRfTVMuLldhaXRlci5NQVhfVElNRU9VVF9NUykgewogICAgICAgICAgICB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oIndhaXRfZm9yIG5lZWRzIHRpbWVvdXRfbXMgYmV0d2VlbiAke1dhaXRlci5NSU5fVElNRU9VVF9NU30gYW5kICR7V2FpdGVyLk1BWF9USU1FT1VUX01TfSIpCiAgICAgICAgfQogICAgICAgIHZhbCBjb25kaXRpb24gPSB3aGVuICh2YWwgbmFtZSA9IGFyZ3VtZW50cy5yZXF1aXJlU3RyaW5nKCJjb25kaXRpb24iKSkgewogICAgICAgICAgICAidGV4dF92aXNpYmxlIiAtPiBXYWl0Q29uZGl0aW9uLlRleHRWaXNpYmxlKGFyZ3VtZW50cy5yZXF1aXJlU3RyaW5nKCJ0ZXh0IikpCiAgICAgICAgICAgICJ0ZXh0X2dvbmUiIC0+IFdhaXRDb25kaXRpb24uVGV4dEdvbmUoYXJndW1lbnRzLnJlcXVpcmVTdHJpbmcoInRleHQiKSkKICAgICAgICAgICAgImFwcCIgLT4gV2FpdENvbmRpdGlvbi5BcHBJbkZyb250KGFyZ3VtZW50cy5yZXF1aXJlU3RyaW5nKCJhcHAiKSkKICAgICAgICAgICAgImlkbGUiIC0+IFdhaXRDb25kaXRpb24uSWRsZSgpCiAgICAgICAgICAgICJzY3JlZW5fY2hhbmdlZCIgLT4gV2FpdENvbmRpdGlvbi5TY3JlZW5DaGFuZ2VkCiAgICAgICAgICAgIGVsc2UgLT4gdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJVbmtub3duIGNvbmRpdGlvbiAnJG5hbWUnLCB1c2UgdGV4dF92aXNpYmxlLCB0ZXh0X2dvbmUsIGFwcCwgaWRsZSBvciBzY3JlZW5fY2hhbmdlZCIpCiAgICAgICAgfQogICAgICAgIHJldHVybiBQaG9uZUFjdGlvbi5XYWl0Rm9yKGNvbmRpdGlvbiwgdGltZW91dC50b0xvbmcoKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB0YXJnZXQoYXJndW1lbnRzOiBKc29uT2JqZWN0LCBhY3Rpb246IFN0cmluZyk6IFRhcmdldCA9CiAgICAgICAgb3B0aW9uYWxUYXJnZXQoYXJndW1lbnRzKSA/OiB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oIiRhY3Rpb24gbmVlZHMgJ2VsZW1lbnQnIChhIG51bWJlciBmcm9tIHRoZSBzY3JlZW4pIG9yICd0YXJnZXQnIHdpdGggdGV4dCwgaWQgb3Igcm9sZSIpCgogICAgcHJpdmF0ZSBmdW4gb3B0aW9uYWxUYXJnZXQoYXJndW1lbnRzOiBKc29uT2JqZWN0KTogVGFyZ2V0PyA9CiAgICAgICAgYXJndW1lbnRzLm9wdGlvbmFsSW50KCJlbGVtZW50Iik/LmxldChUYXJnZXQ6Ok51bWJlcmVkKSA/OiBzZWxlY3Rvcihhcmd1bWVudHMpPy5sZXQoVGFyZ2V0OjpTZWxlY3RlZCkKCiAgICBmdW4gc2VsZWN0b3IoYXJndW1lbnRzOiBKc29uT2JqZWN0LCBrZXk6IFN0cmluZyA9IFRBUkdFVCk6IEVsZW1lbnRTZWxlY3Rvcj8gewogICAgICAgIHZhbCB0YXJnZXQgPSBhcmd1bWVudHNba2V5XSBhcz8gSnNvbk9iamVjdCA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBzZWxlY3RvciA9IEVsZW1lbnRTZWxlY3RvcigKICAgICAgICAgICAgdGV4dCA9IHRhcmdldC5vcHRpb25hbFN0cmluZygidGV4dCIpLAogICAgICAgICAgICBpZCA9IHRhcmdldC5vcHRpb25hbFN0cmluZygiaWQiKSwKICAgICAgICAgICAgcm9sZSA9IHRhcmdldC5vcHRpb25hbFN0cmluZygicm9sZSIpLAogICAgICAgICAgICBleGFjdCA9IHRhcmdldC5vcHRpb25hbEJvb2xlYW4oImV4YWN0IikgPzogZmFsc2UsCiAgICAgICAgICAgIGluZGV4ID0gdGFyZ2V0Lm9wdGlvbmFsSW50KCJpbmRleCIpPy5hbHNvIHsgaWYgKGl0IDwgMSkgdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJpbmRleCBjb3VudHMgZnJvbSAxIikgfSwKICAgICAgICApCiAgICAgICAgaWYgKHNlbGVjdG9yLmlzQmxhbmspIHRocm93IFRvb2xBcmd1bWVudEV4Y2VwdGlvbigiJGtleSBuZWVkcyB0ZXh0LCBpZCBvciByb2xlIikKICAgICAgICByZXR1cm4gc2VsZWN0b3IKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzY3JvbGxEaXJlY3Rpb24oYXJndW1lbnRzOiBKc29uT2JqZWN0KTogU3dpcGVEaXJlY3Rpb24gPQogICAgICAgIFN3aXBlRGlyZWN0aW9uLm9mKGFyZ3VtZW50cy5vcHRpb25hbFN0cmluZygiZGlyZWN0aW9uIikpPy50YWtlVW5sZXNzKFN3aXBlRGlyZWN0aW9uOjppc0RpYWdvbmFsKQogICAgICAgICAgICA/OiB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oInNjcm9sbCBuZWVkcyBkaXJlY3Rpb24gdXAsIGRvd24sIGxlZnQgb3IgcmlnaHQiKQoKICAgIHByaXZhdGUgZnVuIHN3aXBlU3BlYyhhcmd1bWVudHM6IEpzb25PYmplY3QpOiBTd2lwZVNwZWMgewogICAgICAgIHZhbCBmcm9tID0gcG9pbnQoYXJndW1lbnRzWyJmcm9tIl0pCiAgICAgICAgdmFsIHRvID0gcG9pbnQoYXJndW1lbnRzWyJ0byJdKQogICAgICAgIHZhbCBkaXJlY3Rpb24gPSBhcmd1bWVudHMub3B0aW9uYWxTdHJpbmcoImRpcmVjdGlvbiIpPy5sZXQgeyBTd2lwZURpcmVjdGlvbi5vZihpdCkgPzogdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJVbmtub3duIHN3aXBlIGRpcmVjdGlvbiAnJGl0JyIpIH0KICAgICAgICBpZiAoKGZyb20gPT0gbnVsbCkgIT0gKHRvID09IG51bGwpKSB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oInN3aXBlIG5lZWRzIGJvdGggJ2Zyb20nIGFuZCAndG8nLCBvciBhIGRpcmVjdGlvbiIpCiAgICAgICAgaWYgKGZyb20gPT0gbnVsbCAmJiBkaXJlY3Rpb24gPT0gbnVsbCkgdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJzd2lwZSBuZWVkcyBhIGRpcmVjdGlvbiwgb3IgJ2Zyb20nIGFuZCAndG8nIikKICAgICAgICByZXR1cm4gU3dpcGVTcGVjKGRpcmVjdGlvbiwgZnJvbSwgdG8sIGRpc3RhbmNlKGFyZ3VtZW50cyksIGR1cmF0aW9uKGFyZ3VtZW50cykpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcGF0aChhcmd1bWVudHM6IEpzb25PYmplY3QpOiBMaXN0PFNjcmVlblBvaW50PiB7CiAgICAgICAgdmFsIHBvaW50cyA9IChhcmd1bWVudHNbInBhdGgiXSBhcz8gSnNvbkFycmF5KT8ubWFwTm90TnVsbCB7IHBvaW50KGl0KSB9Lm9yRW1wdHkoKQogICAgICAgIGlmIChwb2ludHMuc2l6ZSA8IDIgfHwgcG9pbnRzLnNpemUgPiBNQVhfUEFUSF9QT0lOVFMpIHRocm93IFRvb2xBcmd1bWVudEV4Y2VwdGlvbigiZHJhZyBuZWVkcyBhIHBhdGggb2YgMiB0byAkTUFYX1BBVEhfUE9JTlRTIHBvaW50cyBsaWtlIFt7XCJ4XCI6MTAwLFwieVwiOjIwMH0se1wieFwiOjMwMCxcInlcIjo0MDB9XSIpCiAgICAgICAgcmV0dXJuIHBvaW50cwogICAgfQoKICAgIHByaXZhdGUgZnVuIHBvaW50KGVsZW1lbnQ6IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25FbGVtZW50Pyk6IFNjcmVlblBvaW50PyB7CiAgICAgICAgdmFsIG9iaiA9IGVsZW1lbnQgYXM/IEpzb25PYmplY3QgPzogcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gU2NyZWVuUG9pbnQoY29vcmRpbmF0ZShvYmosICJ4IiksIGNvb3JkaW5hdGUob2JqLCAieSIpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvb3JkaW5hdGUoYXJndW1lbnRzOiBKc29uT2JqZWN0LCBuYW1lOiBTdHJpbmcpOiBJbnQgPQogICAgICAgIChhcmd1bWVudHMub3B0aW9uYWxJbnQobmFtZSkgPzogbWlzc2luZyhuYW1lKSkuYWxzbyB7IGlmIChpdCAhaW4gMC4uTUFYX0NPT1JESU5BVEUpIHRocm93IFRvb2xBcmd1bWVudEV4Y2VwdGlvbigiJyRuYW1lJyBtdXN0IGJlIGJldHdlZW4gMCBhbmQgJE1BWF9DT09SRElOQVRFIikgfQoKICAgIHByaXZhdGUgZnVuIGRpc3RhbmNlKGFyZ3VtZW50czogSnNvbk9iamVjdCk6IEZsb2F0PyA9CiAgICAgICAgKGFyZ3VtZW50c1siZGlzdGFuY2UiXSBhcz8gSnNvblByaW1pdGl2ZSk/LmRvdWJsZU9yTnVsbD8udG9GbG9hdCgpPy5jb2VyY2VJbihNSU5fRElTVEFOQ0UsIE1BWF9ESVNUQU5DRSkKCiAgICBwcml2YXRlIGZ1biBkdXJhdGlvbihhcmd1bWVudHM6IEpzb25PYmplY3QpOiBMb25nPyA9IGFyZ3VtZW50cy5vcHRpb25hbEludCgiZHVyYXRpb25fbXMiKT8uY29lcmNlSW4oTUlOX0RVUkFUSU9OX01TLCBNQVhfRFVSQVRJT05fTVMpPy50b0xvbmcoKQoKICAgIHByaXZhdGUgZnVuIG1pc3NpbmcobmFtZTogU3RyaW5nKTogTm90aGluZyA9IHRocm93IFRvb2xBcmd1bWVudEV4Y2VwdGlvbigiVGhpcyBhY3Rpb24gbmVlZHMgJyRuYW1lJyIpCn0K
+package dev.huecoder.md3agent.tools.phone
+
+import dev.huecoder.md3agent.system.control.ElementSelector
+import dev.huecoder.md3agent.system.control.GlobalKey
+import dev.huecoder.md3agent.system.control.Observe
+import dev.huecoder.md3agent.system.control.PhoneAction
+import dev.huecoder.md3agent.system.control.PhoneRequest
+import dev.huecoder.md3agent.system.control.PhoneSay
+import dev.huecoder.md3agent.system.control.PhoneStep
+import dev.huecoder.md3agent.system.control.ScreenPoint
+import dev.huecoder.md3agent.system.control.SwipeDirection
+import dev.huecoder.md3agent.system.control.SwipeSpec
+import dev.huecoder.md3agent.system.control.Target
+import dev.huecoder.md3agent.system.control.WaitCondition
+import dev.huecoder.md3agent.system.control.Waiter
+import dev.huecoder.md3agent.tools.ToolArgumentException
+import dev.huecoder.md3agent.tools.optionalBoolean
+import dev.huecoder.md3agent.tools.optionalInt
+import dev.huecoder.md3agent.tools.optionalString
+import dev.huecoder.md3agent.tools.requireString
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.doubleOrNull
+
+object PhoneRequestParser {
+    const val ACTIONS = "tap, long_press, double_tap, tap_at, type, scroll, scroll_to, swipe, drag, press, open_app, wait, wait_for"
+    val ACTION_NAMES: List<String> = ACTIONS.split(", ")
+    const val MAX_STEPS = 10
+    const val MAX_PATH_POINTS = 16
+    const val MIN_WAIT_MS = 100
+    const val MAX_WAIT_MS = 10_000
+    const val DEFAULT_WAIT_MS = 1_500
+    const val DEFAULT_MAX_SWIPES = 12
+    const val MAX_SWIPES = 30
+    const val MIN_DURATION_MS = 80
+    const val MAX_DURATION_MS = 3_000
+    const val MIN_DISTANCE = 0.1f
+    const val MAX_DISTANCE = 0.95f
+    const val MAX_COORDINATE = 10_000
+    private const val TARGET = "target"
+
+    fun parse(arguments: JsonObject): PhoneRequest {
+        val observe = arguments.optionalString("observe")?.let { Observe.of(it) ?: throw ToolArgumentException("observe must be screen, changes or none") } ?: Observe.CHANGES
+        val stopOnError = when (arguments.optionalString("on_error")) {
+            null, "stop" -> true
+            "continue" -> false
+            else -> throw ToolArgumentException("on_error must be stop or continue")
+        }
+        val steps = arguments["steps"] as? JsonArray
+        if (steps != null) {
+            if (steps.isEmpty() || steps.size > MAX_STEPS) throw ToolArgumentException("steps takes 1 to $MAX_STEPS steps")
+            return PhoneRequest(steps.mapIndexed { index, item -> step(item as? JsonObject ?: throw ToolArgumentException("Step ${index + 1} must be an object")) }, observe, stopOnError)
+        }
+        if (arguments.optionalString("action") == null) throw ToolArgumentException("Pass 'action' or 'steps'")
+        return PhoneRequest(listOf(step(arguments)), observe, stopOnError)
+    }
+
+    fun step(arguments: JsonObject): PhoneStep {
+        if (arguments.containsKey("steps")) throw ToolArgumentException("A step cannot contain steps")
+        return PhoneStep(action(arguments), PhoneSay.clean(arguments.optionalString("say")))
+    }
+
+    private fun action(arguments: JsonObject): PhoneAction = when (val name = arguments.requireString("action")) {
+        "tap" -> PhoneAction.Tap(target(arguments, name))
+        "long_press" -> PhoneAction.LongPress(target(arguments, name))
+        "double_tap" -> PhoneAction.DoubleTap(target(arguments, name))
+        "tap_at" -> PhoneAction.TapAt(coordinate(arguments, "x"), coordinate(arguments, "y"))
+        "type" -> PhoneAction.Type(optionalTarget(arguments), arguments.requireString("text"), arguments.optionalBoolean("submit") ?: false)
+        "scroll" -> PhoneAction.Scroll(optionalTarget(arguments), scrollDirection(arguments))
+        "scroll_to" -> PhoneAction.ScrollTo(
+            selector(arguments) ?: throw ToolArgumentException("scroll_to needs a 'target' with text, id or role"),
+            arguments.optionalString("direction")?.let { SwipeDirection.of(it)?.takeUnless(SwipeDirection::isDiagonal) ?: throw ToolArgumentException("scroll_to direction is up, down, left or right") },
+            (arguments.optionalInt("max_swipes") ?: DEFAULT_MAX_SWIPES).coerceIn(1, MAX_SWIPES),
+        )
+        "swipe" -> PhoneAction.Swipe(swipeSpec(arguments))
+        "drag" -> PhoneAction.Drag(path(arguments), duration(arguments))
+        "press" -> PhoneAction.Press(GlobalKey.of(arguments.optionalString("key")) ?: missing("key"))
+        "open_app" -> PhoneAction.OpenApp(arguments.requireString("app"))
+        "wait" -> PhoneAction.Wait((arguments.optionalInt("ms") ?: DEFAULT_WAIT_MS).coerceIn(MIN_WAIT_MS, MAX_WAIT_MS).toLong())
+        "wait_for" -> waitFor(arguments)
+        else -> throw ToolArgumentException("Unknown action '$name', use one of $ACTIONS")
+    }
+
+    private fun waitFor(arguments: JsonObject): PhoneAction {
+        val timeout = arguments.optionalInt("timeout_ms")
+        if (timeout == null || timeout !in Waiter.MIN_TIMEOUT_MS..Waiter.MAX_TIMEOUT_MS) {
+            throw ToolArgumentException("wait_for needs timeout_ms between ${Waiter.MIN_TIMEOUT_MS} and ${Waiter.MAX_TIMEOUT_MS}")
+        }
+        val condition = when (val name = arguments.requireString("condition")) {
+            "text_visible" -> WaitCondition.TextVisible(arguments.requireString("text"))
+            "text_gone" -> WaitCondition.TextGone(arguments.requireString("text"))
+            "app" -> WaitCondition.AppInFront(arguments.requireString("app"))
+            "idle" -> WaitCondition.Idle()
+            "screen_changed" -> WaitCondition.ScreenChanged
+            else -> throw ToolArgumentException("Unknown condition '$name', use text_visible, text_gone, app, idle or screen_changed")
+        }
+        return PhoneAction.WaitFor(condition, timeout.toLong())
+    }
+
+    private fun target(arguments: JsonObject, action: String): Target =
+        optionalTarget(arguments) ?: throw ToolArgumentException("$action needs 'element' (a number from the screen) or 'target' with text, id or role")
+
+    private fun optionalTarget(arguments: JsonObject): Target? =
+        arguments.optionalInt("element")?.let(Target::Numbered) ?: selector(arguments)?.let(Target::Selected)
+
+    fun selector(arguments: JsonObject, key: String = TARGET): ElementSelector? {
+        val target = arguments[key] as? JsonObject ?: return null
+        val selector = ElementSelector(
+            text = target.optionalString("text"),
+            id = target.optionalString("id"),
+            role = target.optionalString("role"),
+            exact = target.optionalBoolean("exact") ?: false,
+            index = target.optionalInt("index")?.also { if (it < 1) throw ToolArgumentException("index counts from 1") },
+        )
+        if (selector.isBlank) throw ToolArgumentException("$key needs text, id or role")
+        return selector
+    }
+
+    private fun scrollDirection(arguments: JsonObject): SwipeDirection =
+        SwipeDirection.of(arguments.optionalString("direction"))?.takeUnless(SwipeDirection::isDiagonal)
+            ?: throw ToolArgumentException("scroll needs direction up, down, left or right")
+
+    private fun swipeSpec(arguments: JsonObject): SwipeSpec {
+        val from = point(arguments["from"])
+        val to = point(arguments["to"])
+        val direction = arguments.optionalString("direction")?.let { SwipeDirection.of(it) ?: throw ToolArgumentException("Unknown swipe direction '$it'") }
+        if ((from == null) != (to == null)) throw ToolArgumentException("swipe needs both 'from' and 'to', or a direction")
+        if (from == null && direction == null) throw ToolArgumentException("swipe needs a direction, or 'from' and 'to'")
+        return SwipeSpec(direction, from, to, distance(arguments), duration(arguments))
+    }
+
+    private fun path(arguments: JsonObject): List<ScreenPoint> {
+        val points = (arguments["path"] as? JsonArray)?.mapNotNull { point(it) }.orEmpty()
+        if (points.size < 2 || points.size > MAX_PATH_POINTS) throw ToolArgumentException("drag needs a path of 2 to $MAX_PATH_POINTS points like [{\"x\":100,\"y\":200},{\"x\":300,\"y\":400}]")
+        return points
+    }
+
+    private fun point(element: kotlinx.serialization.json.JsonElement?): ScreenPoint? {
+        val obj = element as? JsonObject ?: return null
+        return ScreenPoint(coordinate(obj, "x"), coordinate(obj, "y"))
+    }
+
+    private fun coordinate(arguments: JsonObject, name: String): Int =
+        (arguments.optionalInt(name) ?: missing(name)).also { if (it !in 0..MAX_COORDINATE) throw ToolArgumentException("'$name' must be between 0 and $MAX_COORDINATE") }
+
+    private fun distance(arguments: JsonObject): Float? =
+        (arguments["distance"] as? JsonPrimitive)?.doubleOrNull?.toFloat()?.coerceIn(MIN_DISTANCE, MAX_DISTANCE)
+
+    private fun duration(arguments: JsonObject): Long? = arguments.optionalInt("duration_ms")?.coerceIn(MIN_DURATION_MS, MAX_DURATION_MS)?.toLong()
+
+    private fun missing(name: String): Nothing = throw ToolArgumentException("This action needs '$name'")
+}

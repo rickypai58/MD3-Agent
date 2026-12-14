@@ -1,1 +1,105 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuYXZhdGFyCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5BbmltYXRhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLkN1YmljQmV6aWVyRWFzaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLnNwcmluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS50d2VlbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLlN0YWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNuYXBzaG90RmxvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5nZW9tZXRyeS5PZmZzZXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuUmVjdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5nZW9tZXRyeS5sZXJwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkdyYXBoaWNzTGF5ZXJTY29wZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5ncmFwaGljc0xheWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmxheW91dC5ib3VuZHNJblJvb3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkubGF5b3V0Lm9uR2xvYmFsbHlQb3NpdGlvbmVkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnV0aWwubGVycAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZmlsdGVyTm90TnVsbAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZmlyc3QKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoVGltZW91dE9yTnVsbAoKQFN0YWJsZQpjbGFzcyBBdmF0YXJIYW5kb2ZmIHsKICAgIGVudW0gY2xhc3MgUGhhc2UgeyBJRExFLCBGQURJTkcsIFdBSVRJTkcsIEpVTVBJTkcsIExBTkRFRCB9CgogICAgcHJpdmF0ZSB2YWwgZ3JlZXRpbmcgPSBBbmltYXRhYmxlKDFmKQogICAgcHJpdmF0ZSB2YWwgcHJvZ3Jlc3MgPSBBbmltYXRhYmxlKDBmKQogICAgcHJpdmF0ZSB2YWwgc3F1YXNoID0gQW5pbWF0YWJsZSgwZikKICAgIHByaXZhdGUgdmFyIHN0YXJ0OiBSZWN0PyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGhvbWVCb3VuZHM6IFJlY3Q/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgdGFyZ2V0OiBSZWN0PyBieSBtdXRhYmxlU3RhdGVPZihudWxsKQoKICAgIHZhciBwaGFzZTogUGhhc2UgYnkgbXV0YWJsZVN0YXRlT2YoUGhhc2UuSURMRSkKICAgICAgICBwcml2YXRlIHNldAoKICAgIHZhbCBpc0FjdGl2ZTogQm9vbGVhbiBnZXQoKSA9IHBoYXNlICE9IFBoYXNlLklETEUKICAgIHZhbCBncmVldGluZ0FscGhhOiBGbG9hdCBnZXQoKSA9IGdyZWV0aW5nLnZhbHVlCgogICAgc3VzcGVuZCBmdW4gcGxheSgpIHsKICAgICAgICB2YWwgZnJvbSA9IGhvbWVCb3VuZHMgPzogcmV0dXJuCiAgICAgICAgc3RhcnQgPSBmcm9tCiAgICAgICAgZ3JlZXRpbmcuc25hcFRvKDFmKQogICAgICAgIHByb2dyZXNzLnNuYXBUbygwZikKICAgICAgICBzcXVhc2guc25hcFRvKDBmKQogICAgICAgIHBoYXNlID0gUGhhc2UuRkFESU5HCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgZ3JlZXRpbmcuYW5pbWF0ZVRvKDBmLCB0d2VlbihGQURFX01TKSkKICAgICAgICAgICAgcGhhc2UgPSBQaGFzZS5XQUlUSU5HCiAgICAgICAgICAgIHNxdWFzaC5hbmltYXRlVG8oQ1JPVUNILCB0d2VlbihDUk9VQ0hfTVMpKQogICAgICAgICAgICB2YWwgbGFuZGluZyA9IHdpdGhUaW1lb3V0T3JOdWxsKFRBUkdFVF9USU1FT1VUX01TKSB7IHNuYXBzaG90RmxvdyB7IHRhcmdldCB9LmZpbHRlck5vdE51bGwoKS5maXJzdCgpIH0gPzogcmV0dXJuCiAgICAgICAgICAgIGlmIChsYW5kaW5nLndpZHRoIDw9IDBmKSByZXR1cm4KICAgICAgICAgICAgcGhhc2UgPSBQaGFzZS5KVU1QSU5HCiAgICAgICAgICAgIHNxdWFzaC5hbmltYXRlVG8oMGYsIHR3ZWVuKENST1VDSF9NUykpCiAgICAgICAgICAgIHByb2dyZXNzLmFuaW1hdGVUbygxZiwgdHdlZW4oSlVNUF9NUywgZWFzaW5nID0gSnVtcEVhc2luZykpCiAgICAgICAgICAgIHBoYXNlID0gUGhhc2UuTEFOREVECiAgICAgICAgICAgIHNxdWFzaC5hbmltYXRlVG8oMGYsIExBTkRJTkdfU1BFQywgaW5pdGlhbFZlbG9jaXR5ID0gTEFORElOR19LSUNLKQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIHJlc2V0KCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGF2YXRhck1vZGlmaWVyKCk6IE1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAub25HbG9iYWxseVBvc2l0aW9uZWQgeyBob21lQm91bmRzID0gaXQuYm91bmRzSW5Sb290KCkgfQogICAgICAgIC5ncmFwaGljc0xheWVyIHsgYXBwbHlGbGlnaHQoKSB9CgogICAgZnVuIHRhcmdldE1vZGlmaWVyKCk6IE1vZGlmaWVyID0gTW9kaWZpZXIub25HbG9iYWxseVBvc2l0aW9uZWQgeyB0YXJnZXQgPSBpdC5ib3VuZHNJblJvb3QoKSB9CgogICAgcHJpdmF0ZSBmdW4gR3JhcGhpY3NMYXllclNjb3BlLmFwcGx5RmxpZ2h0KCkgewogICAgICAgIHZhbCBmcm9tID0gc3RhcnQgPzogcmV0dXJuCiAgICAgICAgdmFsIHRvID0gdGFyZ2V0CiAgICAgICAgdmFsIHRyYXZlbCA9IHByb2dyZXNzLnZhbHVlCiAgICAgICAgaWYgKHRvICE9IG51bGwgJiYgdHJhdmVsID4gMGYpIHsKICAgICAgICAgICAgdmFsIGFyYyA9IGZyb20uaGVpZ2h0ICogQVJDX0hFSUdIVFMgKiA0ZiAqIHRyYXZlbCAqICgxZiAtIHRyYXZlbCkKICAgICAgICAgICAgdmFsIGNlbnRlciA9IGxlcnAoZnJvbS5jZW50ZXIsIHRvLmNlbnRlciwgdHJhdmVsKSAtIE9mZnNldCgwZiwgYXJjKQogICAgICAgICAgICB0cmFuc2xhdGlvblggPSBjZW50ZXIueCAtIGZyb20uY2VudGVyLngKICAgICAgICAgICAgdHJhbnNsYXRpb25ZID0gY2VudGVyLnkgLSBmcm9tLmNlbnRlci55CiAgICAgICAgfQogICAgICAgIHZhbCBzaHJpbmsgPSBpZiAodG8gPT0gbnVsbCkgMWYgZWxzZSBsZXJwKDFmLCB0by53aWR0aCAvIGZyb20ud2lkdGgsIHRyYXZlbCkKICAgICAgICB2YWwgc3F1ZWV6ZSA9IHNxdWFzaC52YWx1ZQogICAgICAgIHNjYWxlWCA9IHNocmluayAqICgxZiArIHNxdWVlemUgKiBTUVVBU0hfU1BSRUFEKQogICAgICAgIHNjYWxlWSA9IHNocmluayAqICgxZiAtIHNxdWVlemUpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVzZXQoKSB7CiAgICAgICAgcGhhc2UgPSBQaGFzZS5JRExFCiAgICAgICAgdGFyZ2V0ID0gbnVsbAogICAgICAgIHN0YXJ0ID0gbnVsbAogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIEZBREVfTVMgPSAyMDAKICAgICAgICBjb25zdCB2YWwgQ1JPVUNIX01TID0gMTEwCiAgICAgICAgY29uc3QgdmFsIEpVTVBfTVMgPSA1NjAKICAgICAgICBjb25zdCB2YWwgVEFSR0VUX1RJTUVPVVRfTVMgPSAyXzUwMEwKICAgICAgICBjb25zdCB2YWwgQ1JPVUNIID0gMC4xNGYKICAgICAgICBjb25zdCB2YWwgU1FVQVNIX1NQUkVBRCA9IDAuNmYKICAgICAgICBjb25zdCB2YWwgQVJDX0hFSUdIVFMgPSAwLjlmCiAgICAgICAgY29uc3QgdmFsIExBTkRJTkdfS0lDSyA9IDMuMmYKICAgICAgICB2YWwgSnVtcEVhc2luZyA9IEN1YmljQmV6aWVyRWFzaW5nKDAuM2YsIDBmLCAwLjJmLCAxZikKICAgICAgICB2YWwgTEFORElOR19TUEVDID0gc3ByaW5nPEZsb2F0PihkYW1waW5nUmF0aW8gPSAwLjM1Ziwgc3RpZmZuZXNzID0gNjUwZikKICAgIH0KfQo=
+package dev.huecoder.md3agent.ui.avatar
+
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.CubicBezierEasing
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
+import androidx.compose.runtime.Stable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshotFlow
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Rect
+import androidx.compose.ui.geometry.lerp
+import androidx.compose.ui.graphics.GraphicsLayerScope
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.layout.boundsInRoot
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.util.lerp
+import kotlinx.coroutines.flow.filterNotNull
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.withTimeoutOrNull
+
+@Stable
+class AvatarHandoff {
+    enum class Phase { IDLE, FADING, WAITING, JUMPING, LANDED }
+
+    private val greeting = Animatable(1f)
+    private val progress = Animatable(0f)
+    private val squash = Animatable(0f)
+    private var start: Rect? = null
+    private var homeBounds: Rect? = null
+    private var target: Rect? by mutableStateOf(null)
+
+    var phase: Phase by mutableStateOf(Phase.IDLE)
+        private set
+
+    val isActive: Boolean get() = phase != Phase.IDLE
+    val greetingAlpha: Float get() = greeting.value
+
+    suspend fun play() {
+        val from = homeBounds ?: return
+        start = from
+        greeting.snapTo(1f)
+        progress.snapTo(0f)
+        squash.snapTo(0f)
+        phase = Phase.FADING
+        try {
+            greeting.animateTo(0f, tween(FADE_MS))
+            phase = Phase.WAITING
+            squash.animateTo(CROUCH, tween(CROUCH_MS))
+            val landing = withTimeoutOrNull(TARGET_TIMEOUT_MS) { snapshotFlow { target }.filterNotNull().first() } ?: return
+            if (landing.width <= 0f) return
+            phase = Phase.JUMPING
+            squash.animateTo(0f, tween(CROUCH_MS))
+            progress.animateTo(1f, tween(JUMP_MS, easing = JumpEasing))
+            phase = Phase.LANDED
+            squash.animateTo(0f, LANDING_SPEC, initialVelocity = LANDING_KICK)
+        } finally {
+            reset()
+        }
+    }
+
+    fun avatarModifier(): Modifier = Modifier
+        .onGloballyPositioned { homeBounds = it.boundsInRoot() }
+        .graphicsLayer { applyFlight() }
+
+    fun targetModifier(): Modifier = Modifier.onGloballyPositioned { target = it.boundsInRoot() }
+
+    private fun GraphicsLayerScope.applyFlight() {
+        val from = start ?: return
+        val to = target
+        val travel = progress.value
+        if (to != null && travel > 0f) {
+            val arc = from.height * ARC_HEIGHTS * 4f * travel * (1f - travel)
+            val center = lerp(from.center, to.center, travel) - Offset(0f, arc)
+            translationX = center.x - from.center.x
+            translationY = center.y - from.center.y
+        }
+        val shrink = if (to == null) 1f else lerp(1f, to.width / from.width, travel)
+        val squeeze = squash.value
+        scaleX = shrink * (1f + squeeze * SQUASH_SPREAD)
+        scaleY = shrink * (1f - squeeze)
+    }
+
+    private fun reset() {
+        phase = Phase.IDLE
+        target = null
+        start = null
+    }
+
+    private companion object {
+        const val FADE_MS = 200
+        const val CROUCH_MS = 110
+        const val JUMP_MS = 560
+        const val TARGET_TIMEOUT_MS = 2_500L
+        const val CROUCH = 0.14f
+        const val SQUASH_SPREAD = 0.6f
+        const val ARC_HEIGHTS = 0.9f
+        const val LANDING_KICK = 3.2f
+        val JumpEasing = CubicBezierEasing(0.3f, 0f, 0.2f, 1f)
+        val LANDING_SPEC = spring<Float>(dampingRatio = 0.35f, stiffness = 650f)
+    }
+}

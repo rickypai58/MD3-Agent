@@ -1,1 +1,53 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Ub29sU2V0dGluZ3MKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0uVG9vbFNwZWMKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5za2lsbHMuU2tpbGxTdG9yZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25PYmplY3QKCmNsYXNzIFVzZVNraWxsVG9vbChwcml2YXRlIHZhbCBzdG9yZTogU2tpbGxTdG9yZSkgOiBUb29sIHsKICAgIG92ZXJyaWRlIHZhbCBzcGVjID0gVG9vbFNwZWMoCiAgICAgICAgbmFtZSA9IE5BTUUsCiAgICAgICAgZGVzY3JpcHRpb24gPSAiTG9hZHMgdGhlIGZ1bGwgaW5zdHJ1Y3Rpb25zIG9mIG9uZSBvZiB5b3VyIHNraWxscywgbGlzdGVkIGluIHRoZSBzeXN0ZW0gcHJvbXB0LiAiICsKICAgICAgICAgICAgIkNhbGwgaXQgYmVmb3JlIHN0YXJ0aW5nIGEgdGFzayB0aGF0IG1hdGNoZXMgYSBza2lsbCdzIGRlc2NyaXB0aW9uLCB0aGVuIGZvbGxvdyB0aGUgaW5zdHJ1Y3Rpb25zLiAiICsKICAgICAgICAgICAgIlBhc3MgZmlsZSB0byByZWFkIGEgZmlsZSB0aGF0IHNoaXBzIHdpdGggdGhlIHNraWxsLCB1c2luZyBhIHBhdGggbmFtZWQgaW4gaXRzIGluc3RydWN0aW9ucy4iLAogICAgICAgIHBhcmFtZXRlcnMgPSBvYmplY3RTY2hlbWEocmVxdWlyZWQgPSBsaXN0T2YoIm5hbWUiKSkgewogICAgICAgICAgICBzdHJpbmdQcm9wZXJ0eSgibmFtZSIsICJTa2lsbCBuYW1lIGV4YWN0bHkgYXMgbGlzdGVkIikKICAgICAgICAgICAgc3RyaW5nUHJvcGVydHkoImZpbGUiLCAiUGF0aCBvZiBhIGZpbGUgaW5zaWRlIHRoZSBza2lsbCwgb3B0aW9uYWwiKQogICAgICAgIH0sCiAgICApCgogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gZXhlY3V0ZShhcmd1bWVudHM6IEpzb25PYmplY3QsIHNldHRpbmdzOiBUb29sU2V0dGluZ3MpOiBUb29sT3V0Y29tZSA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgdmFsIG5hbWUgPSBhcmd1bWVudHMucmVxdWlyZVN0cmluZygibmFtZSIpCiAgICAgICAgdmFsIHNraWxsID0gc3RvcmUuZmluZChuYW1lKSA/OiByZXR1cm5Ad2l0aENvbnRleHQgVG9vbE91dGNvbWUuZXJyb3IodW5rbm93blNraWxsKG5hbWUpKQogICAgICAgIHZhbCBmaWxlID0gYXJndW1lbnRzLm9wdGlvbmFsU3RyaW5nKCJmaWxlIikKICAgICAgICBpZiAoZmlsZSAhPSBudWxsKSByZXR1cm5Ad2l0aENvbnRleHQgcmVhZEJ1bmRsZWRGaWxlKHNraWxsLm5hbWUsIGZpbGUpCiAgICAgICAgdmFsIGluc3RydWN0aW9ucyA9IHN0b3JlLmluc3RydWN0aW9ucyhza2lsbC5uYW1lKSA/OiByZXR1cm5Ad2l0aENvbnRleHQgVG9vbE91dGNvbWUuZXJyb3IodW5rbm93blNraWxsKG5hbWUpKQogICAgICAgIFRvb2xPdXRjb21lKAogICAgICAgICAgICBidWlsZFN0cmluZyB7CiAgICAgICAgICAgICAgICBhcHBlbmQoaW5zdHJ1Y3Rpb25zLmJvZHkudGFrZShNQVhfQ0hBUlMpKQogICAgICAgICAgICAgICAgaWYgKGluc3RydWN0aW9ucy5maWxlcy5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgICAgICAgICBhcHBlbmQoIlxuXG5GaWxlcyBpbiB0aGlzIHNraWxsLCByZWFkIG9uZSB3aXRoIHVzZV9za2lsbCBhbmQgZmlsZTpcbiIpCiAgICAgICAgICAgICAgICAgICAgaW5zdHJ1Y3Rpb25zLmZpbGVzLmZvckVhY2ggeyBhcHBlbmQoIi0gIikuYXBwZW5kKGl0KS5hcHBlbmQoJ1xuJykgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9LAogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWFkQnVuZGxlZEZpbGUoc2tpbGw6IFN0cmluZywgcGF0aDogU3RyaW5nKTogVG9vbE91dGNvbWUgewogICAgICAgIHZhbCB0ZXh0ID0gc3RvcmUucmVhZEZpbGUoc2tpbGwsIHBhdGgpID86IHJldHVybiBUb29sT3V0Y29tZS5lcnJvcigiRmlsZSBcIiRwYXRoXCIgaXMgbm90IGluIHNraWxsIFwiJHNraWxsXCIgb3IgaXMgbm90IHJlYWRhYmxlIHRleHQiKQogICAgICAgIHJldHVybiBUb29sT3V0Y29tZSh0ZXh0LnRha2UoTUFYX0NIQVJTKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB1bmtub3duU2tpbGwobmFtZTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgYXZhaWxhYmxlID0gc3RvcmUuZW5hYmxlZCgpLmpvaW5Ub1N0cmluZyB7IGl0Lm5hbWUgfQogICAgICAgIHJldHVybiAiTm8gc2tpbGwgbmFtZWQgXCIkbmFtZVwiLiBBdmFpbGFibGU6ICR7YXZhaWxhYmxlLmlmRW1wdHkgeyAibm9uZSIgfX0iCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIE5BTUUgPSAidXNlX3NraWxsIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9DSEFSUyA9IDYwXzAwMAogICAgfQp9Cg==
+package dev.huecoder.md3agent.tools
+
+import dev.huecoder.md3agent.data.settings.ToolSettings
+import dev.huecoder.md3agent.llm.ToolSpec
+import dev.huecoder.md3agent.skills.SkillStore
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import kotlinx.serialization.json.JsonObject
+
+class UseSkillTool(private val store: SkillStore) : Tool {
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Loads the full instructions of one of your skills, listed in the system prompt. " +
+            "Call it before starting a task that matches a skill's description, then follow the instructions. " +
+            "Pass file to read a file that ships with the skill, using a path named in its instructions.",
+        parameters = objectSchema(required = listOf("name")) {
+            stringProperty("name", "Skill name exactly as listed")
+            stringProperty("file", "Path of a file inside the skill, optional")
+        },
+    )
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings): ToolOutcome = withContext(Dispatchers.IO) {
+        val name = arguments.requireString("name")
+        val skill = store.find(name) ?: return@withContext ToolOutcome.error(unknownSkill(name))
+        val file = arguments.optionalString("file")
+        if (file != null) return@withContext readBundledFile(skill.name, file)
+        val instructions = store.instructions(skill.name) ?: return@withContext ToolOutcome.error(unknownSkill(name))
+        ToolOutcome(
+            buildString {
+                append(instructions.body.take(MAX_CHARS))
+                if (instructions.files.isNotEmpty()) {
+                    append("\n\nFiles in this skill, read one with use_skill and file:\n")
+                    instructions.files.forEach { append("- ").append(it).append('\n') }
+                }
+            },
+        )
+    }
+
+    private fun readBundledFile(skill: String, path: String): ToolOutcome {
+        val text = store.readFile(skill, path) ?: return ToolOutcome.error("File \"$path\" is not in skill \"$skill\" or is not readable text")
+        return ToolOutcome(text.take(MAX_CHARS))
+    }
+
+    private fun unknownSkill(name: String): String {
+        val available = store.enabled().joinToString { it.name }
+        return "No skill named \"$name\". Available: ${available.ifEmpty { "none" }}"
+    }
+
+    companion object {
+        const val NAME = "use_skill"
+        private const val MAX_CHARS = 60_000
+    }
+}

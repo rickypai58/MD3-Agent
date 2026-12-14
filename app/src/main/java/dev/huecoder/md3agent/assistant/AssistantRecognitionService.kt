@@ -1,1 +1,15 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuYXNzaXN0YW50CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5zcGVlY2guUmVjb2duaXRpb25TZXJ2aWNlCmltcG9ydCBhbmRyb2lkLnNwZWVjaC5TcGVlY2hSZWNvZ25pemVyCgpjbGFzcyBBc3Npc3RhbnRSZWNvZ25pdGlvblNlcnZpY2UgOiBSZWNvZ25pdGlvblNlcnZpY2UoKSB7CiAgICBvdmVycmlkZSBmdW4gb25TdGFydExpc3RlbmluZyhyZWNvZ25pemVySW50ZW50OiBJbnRlbnQ/LCBsaXN0ZW5lcjogQ2FsbGJhY2s/KSB7CiAgICAgICAgbGlzdGVuZXI/LmVycm9yKFNwZWVjaFJlY29nbml6ZXIuRVJST1JfUkVDT0dOSVpFUl9CVVNZKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblN0b3BMaXN0ZW5pbmcobGlzdGVuZXI6IENhbGxiYWNrPykgPSBVbml0CgogICAgb3ZlcnJpZGUgZnVuIG9uQ2FuY2VsKGxpc3RlbmVyOiBDYWxsYmFjaz8pID0gVW5pdAp9Cg==
+package dev.huecoder.md3agent.assistant
+
+import android.content.Intent
+import android.speech.RecognitionService
+import android.speech.SpeechRecognizer
+
+class AssistantRecognitionService : RecognitionService() {
+    override fun onStartListening(recognizerIntent: Intent?, listener: Callback?) {
+        listener?.error(SpeechRecognizer.ERROR_RECOGNIZER_BUSY)
+    }
+
+    override fun onStopListening(listener: Callback?) = Unit
+
+    override fun onCancel(listener: Callback?) = Unit
+}

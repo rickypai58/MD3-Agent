@@ -1,1 +1,85 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQm94CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5sYXlvdXQuTGF5b3V0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmxheW91dC5NZWFzdXJhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmxheW91dC5NZWFzdXJlUG9saWN5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmxheW91dC5NZWFzdXJlUmVzdWx0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmxheW91dC5NZWFzdXJlU2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkubGF5b3V0LlBsYWNlYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5sYXlvdXQubGF5b3V0SWQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5Db25zdHJhaW50cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBrb3RsaW4ubWF0aC5tYXgKCnByaXZhdGUgZW51bSBjbGFzcyBTbG90IHsgSUNPTiwgVElUTEUsIFNVTU1BUlksIE1PREUsIFRPR0dMRSB9CgpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gVG9vbENhcmRMYXlvdXQoCiAgICBpY29uOiBAQ29tcG9zYWJsZSAoKSAtPiBVbml0LAogICAgdGl0bGU6IEBDb21wb3NhYmxlICgpIC0+IFVuaXQsCiAgICBtb2RlOiBAQ29tcG9zYWJsZSAoKSAtPiBVbml0LAogICAgdG9nZ2xlOiBAQ29tcG9zYWJsZSAoKSAtPiBVbml0LAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsCiAgICBzdW1tYXJ5OiAoQENvbXBvc2FibGUgKCkgLT4gVW5pdCk/ID0gbnVsbCwKKSB7CiAgICBMYXlvdXQoCiAgICAgICAgY29udGVudCA9IHsKICAgICAgICAgICAgQm94KE1vZGlmaWVyLmxheW91dElkKFNsb3QuSUNPTikpIHsgaWNvbigpIH0KICAgICAgICAgICAgQm94KE1vZGlmaWVyLmxheW91dElkKFNsb3QuVElUTEUpKSB7IHRpdGxlKCkgfQogICAgICAgICAgICBzdW1tYXJ5Py5sZXQgeyBCb3goTW9kaWZpZXIubGF5b3V0SWQoU2xvdC5TVU1NQVJZKSkgeyBpdCgpIH0gfQogICAgICAgICAgICBCb3goTW9kaWZpZXIubGF5b3V0SWQoU2xvdC5NT0RFKSkgeyBtb2RlKCkgfQogICAgICAgICAgICBCb3goTW9kaWZpZXIubGF5b3V0SWQoU2xvdC5UT0dHTEUpKSB7IHRvZ2dsZSgpIH0KICAgICAgICB9LAogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIsCiAgICAgICAgbWVhc3VyZVBvbGljeSA9IFRvb2xDYXJkUG9saWN5LAogICAgKQp9Cgpwcml2YXRlIG9iamVjdCBUb29sQ2FyZFBvbGljeSA6IE1lYXN1cmVQb2xpY3kgewogICAgb3ZlcnJpZGUgZnVuIE1lYXN1cmVTY29wZS5tZWFzdXJlKG1lYXN1cmFibGVzOiBMaXN0PE1lYXN1cmFibGU+LCBjb25zdHJhaW50czogQ29uc3RyYWludHMpOiBNZWFzdXJlUmVzdWx0IHsKICAgICAgICB2YWwgZ2FwID0gR0FQLnJvdW5kVG9QeCgpCiAgICAgICAgdmFsIHN1bW1hcnlHYXAgPSBTVU1NQVJZX0dBUC5yb3VuZFRvUHgoKQogICAgICAgIHZhbCBtb2RlR2FwID0gTU9ERV9HQVAucm91bmRUb1B4KCkKICAgICAgICB2YWwgbG9vc2UgPSBjb25zdHJhaW50cy5jb3B5KG1pbldpZHRoID0gMCwgbWluSGVpZ2h0ID0gMCkKICAgICAgICBmdW4gbWVhc3VyZWQoc2xvdDogU2xvdCk6IFBsYWNlYWJsZT8gPSBtZWFzdXJhYmxlcy5maXJzdE9yTnVsbCB7IGl0LmxheW91dElkID09IHNsb3QgfT8ubWVhc3VyZShsb29zZSkKCiAgICAgICAgdmFsIGljb24gPSBjaGVja05vdE51bGwobWVhc3VyZWQoU2xvdC5JQ09OKSkKICAgICAgICB2YWwgbW9kZSA9IGNoZWNrTm90TnVsbChtZWFzdXJlZChTbG90Lk1PREUpKQogICAgICAgIHZhbCB0b2dnbGUgPSBjaGVja05vdE51bGwobWVhc3VyZWQoU2xvdC5UT0dHTEUpKQogICAgICAgIHZhbCB3aWR0aCA9IGNvbnN0cmFpbnRzLm1heFdpZHRoCiAgICAgICAgdmFsIGlubGluZVRpdGxlV2lkdGggPSB3aWR0aCAtIGljb24ud2lkdGggLSBtb2RlLndpZHRoIC0gdG9nZ2xlLndpZHRoIC0gMyAqIGdhcAogICAgICAgIHZhbCBpbmxpbmUgPSBpbmxpbmVUaXRsZVdpZHRoID49IE1JTl9USVRMRV9XSURUSC5yb3VuZFRvUHgoKQogICAgICAgIHZhbCB0aXRsZVdpZHRoID0gaWYgKGlubGluZSkgaW5saW5lVGl0bGVXaWR0aCBlbHNlIHdpZHRoIC0gaWNvbi53aWR0aCAtIHRvZ2dsZS53aWR0aCAtIDIgKiBnYXAKICAgICAgICB2YWwgdGl0bGUgPSBjaGVja05vdE51bGwobWVhc3VyYWJsZXMuZmlyc3RPck51bGwgeyBpdC5sYXlvdXRJZCA9PSBTbG90LlRJVExFIH0pLm1lYXN1cmUoQ29uc3RyYWludHMobWF4V2lkdGggPSB0aXRsZVdpZHRoLmNvZXJjZUF0TGVhc3QoMCkpKQogICAgICAgIHZhbCB0ZXh0U3RhcnQgPSBpY29uLndpZHRoICsgZ2FwCiAgICAgICAgdmFsIHN1bW1hcnkgPSBtZWFzdXJhYmxlcy5maXJzdE9yTnVsbCB7IGl0LmxheW91dElkID09IFNsb3QuU1VNTUFSWSB9CiAgICAgICAgICAgID8ubWVhc3VyZShDb25zdHJhaW50cyhtYXhXaWR0aCA9ICh3aWR0aCAtIHRleHRTdGFydCkuY29lcmNlQXRMZWFzdCgwKSkpCgogICAgICAgIHZhbCBoZWFkZXJIZWlnaHQgPSBsaXN0T2YoaWNvbi5oZWlnaHQsIHRpdGxlLmhlaWdodCwgdG9nZ2xlLmhlaWdodCwgaWYgKGlubGluZSkgbW9kZS5oZWlnaHQgZWxzZSAwKS5tYXgoKQogICAgICAgIHZhbCBzdW1tYXJ5VG9wID0gaGVhZGVySGVpZ2h0ICsgaWYgKHN1bW1hcnkgIT0gbnVsbCkgc3VtbWFyeUdhcCBlbHNlIDAKICAgICAgICB2YWwgc3VtbWFyeUJvdHRvbSA9IHN1bW1hcnlUb3AgKyAoc3VtbWFyeT8uaGVpZ2h0ID86IDApCiAgICAgICAgdmFsIGhlaWdodCA9IGlmIChpbmxpbmUpIHN1bW1hcnlCb3R0b20gZWxzZSBzdW1tYXJ5Qm90dG9tICsgbW9kZUdhcCArIG1vZGUuaGVpZ2h0CgogICAgICAgIHJldHVybiBsYXlvdXQod2lkdGgsIGhlaWdodCkgewogICAgICAgICAgICBpY29uLnBsYWNlUmVsYXRpdmUoMCwgY2VudGVyZWQoaGVhZGVySGVpZ2h0LCBpY29uLmhlaWdodCkpCiAgICAgICAgICAgIHRpdGxlLnBsYWNlUmVsYXRpdmUodGV4dFN0YXJ0LCBjZW50ZXJlZChoZWFkZXJIZWlnaHQsIHRpdGxlLmhlaWdodCkpCiAgICAgICAgICAgIHRvZ2dsZS5wbGFjZVJlbGF0aXZlKHdpZHRoIC0gdG9nZ2xlLndpZHRoLCBjZW50ZXJlZChoZWFkZXJIZWlnaHQsIHRvZ2dsZS5oZWlnaHQpKQogICAgICAgICAgICBzdW1tYXJ5Py5wbGFjZVJlbGF0aXZlKHRleHRTdGFydCwgc3VtbWFyeVRvcCkKICAgICAgICAgICAgaWYgKGlubGluZSkgewogICAgICAgICAgICAgICAgbW9kZS5wbGFjZVJlbGF0aXZlKHdpZHRoIC0gdG9nZ2xlLndpZHRoIC0gZ2FwIC0gbW9kZS53aWR0aCwgY2VudGVyZWQoaGVhZGVySGVpZ2h0LCBtb2RlLmhlaWdodCkpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBtb2RlLnBsYWNlUmVsYXRpdmUodGV4dFN0YXJ0LCBzdW1tYXJ5Qm90dG9tICsgbW9kZUdhcCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjZW50ZXJlZChzcGFjZTogSW50LCBzaXplOiBJbnQpID0gbWF4KDAsIChzcGFjZSAtIHNpemUpIC8gMikKfQoKcHJpdmF0ZSB2YWwgR0FQID0gMTIuZHAKcHJpdmF0ZSB2YWwgU1VNTUFSWV9HQVAgPSA0LmRwCnByaXZhdGUgdmFsIE1PREVfR0FQID0gOC5kcApwcml2YXRlIHZhbCBNSU5fVElUTEVfV0lEVEggPSAxMjAuZHAK
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.compose.foundation.layout.Box
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.layout.Layout
+import androidx.compose.ui.layout.Measurable
+import androidx.compose.ui.layout.MeasurePolicy
+import androidx.compose.ui.layout.MeasureResult
+import androidx.compose.ui.layout.MeasureScope
+import androidx.compose.ui.layout.Placeable
+import androidx.compose.ui.layout.layoutId
+import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.unit.dp
+import kotlin.math.max
+
+private enum class Slot { ICON, TITLE, SUMMARY, MODE, TOGGLE }
+
+@Composable
+internal fun ToolCardLayout(
+    icon: @Composable () -> Unit,
+    title: @Composable () -> Unit,
+    mode: @Composable () -> Unit,
+    toggle: @Composable () -> Unit,
+    modifier: Modifier = Modifier,
+    summary: (@Composable () -> Unit)? = null,
+) {
+    Layout(
+        content = {
+            Box(Modifier.layoutId(Slot.ICON)) { icon() }
+            Box(Modifier.layoutId(Slot.TITLE)) { title() }
+            summary?.let { Box(Modifier.layoutId(Slot.SUMMARY)) { it() } }
+            Box(Modifier.layoutId(Slot.MODE)) { mode() }
+            Box(Modifier.layoutId(Slot.TOGGLE)) { toggle() }
+        },
+        modifier = modifier,
+        measurePolicy = ToolCardPolicy,
+    )
+}
+
+private object ToolCardPolicy : MeasurePolicy {
+    override fun MeasureScope.measure(measurables: List<Measurable>, constraints: Constraints): MeasureResult {
+        val gap = GAP.roundToPx()
+        val summaryGap = SUMMARY_GAP.roundToPx()
+        val modeGap = MODE_GAP.roundToPx()
+        val loose = constraints.copy(minWidth = 0, minHeight = 0)
+        fun measured(slot: Slot): Placeable? = measurables.firstOrNull { it.layoutId == slot }?.measure(loose)
+
+        val icon = checkNotNull(measured(Slot.ICON))
+        val mode = checkNotNull(measured(Slot.MODE))
+        val toggle = checkNotNull(measured(Slot.TOGGLE))
+        val width = constraints.maxWidth
+        val inlineTitleWidth = width - icon.width - mode.width - toggle.width - 3 * gap
+        val inline = inlineTitleWidth >= MIN_TITLE_WIDTH.roundToPx()
+        val titleWidth = if (inline) inlineTitleWidth else width - icon.width - toggle.width - 2 * gap
+        val title = checkNotNull(measurables.firstOrNull { it.layoutId == Slot.TITLE }).measure(Constraints(maxWidth = titleWidth.coerceAtLeast(0)))
+        val textStart = icon.width + gap
+        val summary = measurables.firstOrNull { it.layoutId == Slot.SUMMARY }
+            ?.measure(Constraints(maxWidth = (width - textStart).coerceAtLeast(0)))
+
+        val headerHeight = listOf(icon.height, title.height, toggle.height, if (inline) mode.height else 0).max()
+        val summaryTop = headerHeight + if (summary != null) summaryGap else 0
+        val summaryBottom = summaryTop + (summary?.height ?: 0)
+        val height = if (inline) summaryBottom else summaryBottom + modeGap + mode.height
+
+        return layout(width, height) {
+            icon.placeRelative(0, centered(headerHeight, icon.height))
+            title.placeRelative(textStart, centered(headerHeight, title.height))
+            toggle.placeRelative(width - toggle.width, centered(headerHeight, toggle.height))
+            summary?.placeRelative(textStart, summaryTop)
+            if (inline) {
+                mode.placeRelative(width - toggle.width - gap - mode.width, centered(headerHeight, mode.height))
+            } else {
+                mode.placeRelative(textStart, summaryBottom + modeGap)
+            }
+        }
+    }
+
+    private fun centered(space: Int, size: Int) = max(0, (space - size) / 2)
+}
+
+private val GAP = 12.dp
+private val SUMMARY_GAP = 4.dp
+private val MODE_GAP = 8.dp
+private val MIN_TITLE_WIDTH = 120.dp

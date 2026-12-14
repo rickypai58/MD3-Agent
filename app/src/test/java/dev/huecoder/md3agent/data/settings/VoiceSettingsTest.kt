@@ -1,1 +1,49 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncwoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb24KaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE51bGwKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBWb2ljZVNldHRpbmdzVGVzdCB7CiAgICBwcml2YXRlIHZhbCBvcGVuQWkgPSBWb2ljZVByb3ZpZGVyKGlkID0gIm9wZW5haSIsIG5hbWUgPSAiT3BlbkFJIiwgYmFzZVVybCA9ICJodHRwczovL2EiLCBzcGVlY2hWb2ljZSA9ICJhbGxveSIpCiAgICBwcml2YXRlIHZhbCBlbGV2ZW4gPSBWb2ljZVByb3ZpZGVyKGlkID0gImVsZXZlbiIsIG5hbWUgPSAiRWxldmVuTGFicyIsIGJhc2VVcmwgPSAiaHR0cHM6Ly9iIiwgc3BlZWNoVm9pY2UgPSAicmFjaGVsLWlkIiwgZm9ybWF0ID0gQXBpRm9ybWF0LkVMRVZFTkxBQlMpCgogICAgcHJpdmF0ZSBmdW4gc2V0dGluZ3Mob3V0cHV0OiBTcGVlY2hPdXRwdXQsIHNwZWVjaFByb3ZpZGVySWQ6IFN0cmluZz8gPSAib3BlbmFpIikgPQogICAgICAgIFZvaWNlU2V0dGluZ3Moc3BlZWNoUHJvdmlkZXJzID0gbGlzdE9mKG9wZW5BaSwgZWxldmVuKSwgYWN0aXZlUHJvdmlkZXJJZCA9ICJvcGVuYWkiLCBzcGVlY2hQcm92aWRlcklkID0gc3BlZWNoUHJvdmlkZXJJZCwgc3BlZWNoT3V0cHV0ID0gb3V0cHV0KQoKICAgIEBUZXN0CiAgICBmdW4gYGFuIGFnZW50IHdpdGhvdXQgYSB2b2ljZSBmb2xsb3dzIHRoZSBzcGVlY2ggZW5naW5lIGZyb20gc2V0dGluZ3NgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhvcGVuQWksIHNldHRpbmdzKFNwZWVjaE91dHB1dC5QUk9WSURFUikuc3BlZWNoUHJvdmlkZXJGb3IoQWdlbnRWb2ljZSgpKSkKICAgICAgICBhc3NlcnROdWxsKHNldHRpbmdzKFNwZWVjaE91dHB1dC5TWVNURU0pLnNwZWVjaFByb3ZpZGVyRm9yKEFnZW50Vm9pY2UoKSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYW4gYWdlbnQgdGhhdCBuYW1lcyBhIHByb3ZpZGVyIHVzZXMgaXQgZXZlbiB3aGlsZSB0aGUgZW5naW5lIGlzIHRoZSBzeXN0ZW0gb25lYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoZWxldmVuLCBzZXR0aW5ncyhTcGVlY2hPdXRwdXQuU1lTVEVNKS5zcGVlY2hQcm92aWRlckZvcihBZ2VudFZvaWNlKHByb3ZpZGVySWQgPSAiZWxldmVuIikpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGFuIGFnZW50IHZvaWNlIHJlcGxhY2VzIG9ubHkgdGhlIHZvaWNlIG9mIHRoZSBwcm92aWRlcmAoKSB7CiAgICAgICAgdmFsIHByb3ZpZGVyID0gc2V0dGluZ3MoU3BlZWNoT3V0cHV0LlBST1ZJREVSKS5zcGVlY2hQcm92aWRlckZvcihBZ2VudFZvaWNlKHByb3ZpZGVySWQgPSAiZWxldmVuIiwgdm9pY2VJZCA9ICJhZGFtLWlkIiwgdm9pY2VOYW1lID0gIkFkYW0iKSkKICAgICAgICBhc3NlcnRFcXVhbHMoZWxldmVuLmNvcHkoc3BlZWNoVm9pY2UgPSAiYWRhbS1pZCIsIHNwZWVjaFZvaWNlTmFtZSA9ICJBZGFtIiksIHByb3ZpZGVyKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgdm9pY2Ugd2l0aG91dCBhIHByb3ZpZGVyIHJpZGVzIG9uIHRoZSBkZWZhdWx0IHNwZWVjaCBwcm92aWRlcmAoKSB7CiAgICAgICAgdmFsIHByb3ZpZGVyID0gc2V0dGluZ3MoU3BlZWNoT3V0cHV0LlBST1ZJREVSKS5zcGVlY2hQcm92aWRlckZvcihBZ2VudFZvaWNlKHZvaWNlSWQgPSAibm92YSIpKQogICAgICAgIGFzc2VydEVxdWFscyhvcGVuQWkuY29weShzcGVlY2hWb2ljZSA9ICJub3ZhIiksIHByb3ZpZGVyKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgZGVsZXRlZCBwcm92aWRlciBmYWxscyBiYWNrIHRvIHRoZSBkZWZhdWx0IHNwZWVjaCBlbmdpbmVgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhvcGVuQWksIHNldHRpbmdzKFNwZWVjaE91dHB1dC5QUk9WSURFUikuc3BlZWNoUHJvdmlkZXJGb3IoQWdlbnRWb2ljZShwcm92aWRlcklkID0gImdvbmUiKSkpCiAgICAgICAgYXNzZXJ0TnVsbChzZXR0aW5ncyhTcGVlY2hPdXRwdXQuU1lTVEVNKS5zcGVlY2hQcm92aWRlckZvcihBZ2VudFZvaWNlKHByb3ZpZGVySWQgPSAiZ29uZSIsIHZvaWNlSWQgPSAibm92YSIpKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhZ2VudHMgc2F2ZWQgYmVmb3JlIHZvaWNlcyBleGlzdGVkIGRlY29kZSB3aXRoIHRoZSBkZWZhdWx0IHZvaWNlYCgpIHsKICAgICAgICB2YWwgYWdlbnQgPSBKc29uIHsgaWdub3JlVW5rbm93bktleXMgPSB0cnVlIH0uZGVjb2RlRnJvbVN0cmluZyhBZ2VudFByb2ZpbGUuc2VyaWFsaXplcigpLCAiIiJ7ImlkIjoibWFpbiIsIm5hbWUiOiJBc3Npc3RhbnQifSIiIikKICAgICAgICBhc3NlcnRFcXVhbHMoQWdlbnRWb2ljZSgpLCBhZ2VudC52b2ljZSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.data.settings
+
+import kotlinx.serialization.json.Json
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class VoiceSettingsTest {
+    private val openAi = VoiceProvider(id = "openai", name = "OpenAI", baseUrl = "https://a", speechVoice = "alloy")
+    private val eleven = VoiceProvider(id = "eleven", name = "ElevenLabs", baseUrl = "https://b", speechVoice = "rachel-id", format = ApiFormat.ELEVENLABS)
+
+    private fun settings(output: SpeechOutput, speechProviderId: String? = "openai") =
+        VoiceSettings(speechProviders = listOf(openAi, eleven), activeProviderId = "openai", speechProviderId = speechProviderId, speechOutput = output)
+
+    @Test
+    fun `an agent without a voice follows the speech engine from settings`() {
+        assertEquals(openAi, settings(SpeechOutput.PROVIDER).speechProviderFor(AgentVoice()))
+        assertNull(settings(SpeechOutput.SYSTEM).speechProviderFor(AgentVoice()))
+    }
+
+    @Test
+    fun `an agent that names a provider uses it even while the engine is the system one`() {
+        assertEquals(eleven, settings(SpeechOutput.SYSTEM).speechProviderFor(AgentVoice(providerId = "eleven")))
+    }
+
+    @Test
+    fun `an agent voice replaces only the voice of the provider`() {
+        val provider = settings(SpeechOutput.PROVIDER).speechProviderFor(AgentVoice(providerId = "eleven", voiceId = "adam-id", voiceName = "Adam"))
+        assertEquals(eleven.copy(speechVoice = "adam-id", speechVoiceName = "Adam"), provider)
+    }
+
+    @Test
+    fun `a voice without a provider rides on the default speech provider`() {
+        val provider = settings(SpeechOutput.PROVIDER).speechProviderFor(AgentVoice(voiceId = "nova"))
+        assertEquals(openAi.copy(speechVoice = "nova"), provider)
+    }
+
+    @Test
+    fun `a deleted provider falls back to the default speech engine`() {
+        assertEquals(openAi, settings(SpeechOutput.PROVIDER).speechProviderFor(AgentVoice(providerId = "gone")))
+        assertNull(settings(SpeechOutput.SYSTEM).speechProviderFor(AgentVoice(providerId = "gone", voiceId = "nova")))
+    }
+
+    @Test
+    fun `agents saved before voices existed decode with the default voice`() {
+        val agent = Json { ignoreUnknownKeys = true }.decodeFromString(AgentProfile.serializer(), """{"id":"main","name":"Assistant"}""")
+        assertEquals(AgentVoice(), agent.voice)
+    }
+}

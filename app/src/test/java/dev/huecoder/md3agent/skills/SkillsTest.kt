@@ -1,1 +1,113 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc2tpbGxzCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuUnVsZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IG9yZy5qdW5pdC5ydWxlcy5UZW1wb3JhcnlGb2xkZXIKaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5T3V0cHV0U3RyZWFtCmltcG9ydCBqYXZhLnV0aWwuemlwLlppcEVudHJ5CmltcG9ydCBqYXZhLnV0aWwuemlwLlppcE91dHB1dFN0cmVhbQoKY2xhc3MgU2tpbGxzVGVzdCB7CiAgICBAZ2V0OlJ1bGUKICAgIHZhbCBmb2xkZXIgPSBUZW1wb3JhcnlGb2xkZXIoKQoKICAgIHByaXZhdGUgZnVuIHNraWxsVGV4dChuYW1lOiBTdHJpbmcsIGRlc2NyaXB0aW9uOiBTdHJpbmcgPSAiRG9lcyAkbmFtZSB0aGluZ3MiKSA9CiAgICAgICAgIi0tLVxubmFtZTogJG5hbWVcbmRlc2NyaXB0aW9uOiAkZGVzY3JpcHRpb25cbi0tLVxuXG4jICRuYW1lXG5cblN0ZXBzIGhlcmUuXG4iCgogICAgcHJpdmF0ZSBmdW4gemlwT2YodmFyYXJnIGZpbGVzOiBQYWlyPFN0cmluZywgU3RyaW5nPik6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIG91dCA9IEJ5dGVBcnJheU91dHB1dFN0cmVhbSgpCiAgICAgICAgWmlwT3V0cHV0U3RyZWFtKG91dCkudXNlIHsgemlwIC0+CiAgICAgICAgICAgIGZpbGVzLmZvckVhY2ggeyAocGF0aCwgdGV4dCkgLT4KICAgICAgICAgICAgICAgIHppcC5wdXROZXh0RW50cnkoWmlwRW50cnkocGF0aCkpCiAgICAgICAgICAgICAgICB6aXAud3JpdGUodGV4dC50b0J5dGVBcnJheSgpKQogICAgICAgICAgICAgICAgemlwLmNsb3NlRW50cnkoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBvdXQudG9CeXRlQXJyYXkoKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGZyb250bWF0dGVyIHJlYWRzIGlubGluZSBmb2xkZWQgYW5kIHF1b3RlZCBkZXNjcmlwdGlvbnNgKCkgewogICAgICAgIGFzc2VydEVxdWFscygiRG9lcyB4IHRoaW5ncyIsIFNraWxsRnJvbnRtYXR0ZXIucGFyc2Uoc2tpbGxUZXh0KCJ4IikpPy5kZXNjcmlwdGlvbikKICAgICAgICB2YWwgZm9sZGVkID0gIi0tLVxubmFtZTogcGRmLXRvb2xzXG5kZXNjcmlwdGlvbjogPlxuICBVc2UgdGhpcyBmb3IgUERGcy5cbiAgQWxzbyBmb3Jtcy5cbmxpY2Vuc2U6IE1JVFxubWV0YWRhdGE6XG4gIGF1dGhvcjogbWVcbi0tLVxuQm9keSIKICAgICAgICBhc3NlcnRFcXVhbHMoIlVzZSB0aGlzIGZvciBQREZzLiBBbHNvIGZvcm1zLiIsIFNraWxsRnJvbnRtYXR0ZXIucGFyc2UoZm9sZGVkKT8uZGVzY3JpcHRpb24pCiAgICAgICAgdmFsIHF1b3RlZCA9ICItLS1cbm5hbWU6IHFcbmRlc2NyaXB0aW9uOiBcIlNheTogaGVsbG9cIlxuLS0tXG5Cb2R5IgogICAgICAgIGFzc2VydEVxdWFscygiU2F5OiBoZWxsbyIsIFNraWxsRnJvbnRtYXR0ZXIucGFyc2UocXVvdGVkKT8uZGVzY3JpcHRpb24pCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJCb2R5IiwgU2tpbGxGcm9udG1hdHRlci5wYXJzZShxdW90ZWQpPy5ib2R5KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGZyb250bWF0dGVyIHJlamVjdHMgYmFkIG5hbWVzIGFuZCBtaXNzaW5nIHBhcnRzYCgpIHsKICAgICAgICBhc3NlcnROdWxsKFNraWxsRnJvbnRtYXR0ZXIucGFyc2UoIiMgbm8gZnJvbnRtYXR0ZXIiKSkKICAgICAgICBhc3NlcnROdWxsKFNraWxsRnJvbnRtYXR0ZXIucGFyc2UoIi0tLVxubmFtZTogQmFkIE5hbWVcbmRlc2NyaXB0aW9uOiBkXG4tLS1cbmIiKSkKICAgICAgICBhc3NlcnROdWxsKFNraWxsRnJvbnRtYXR0ZXIucGFyc2UoIi0tLVxubmFtZTogb2tcbi0tLVxuYiIpKQogICAgICAgIGFzc2VydE51bGwoU2tpbGxGcm9udG1hdHRlci5wYXJzZSgiLS0tXG5uYW1lOiBva1xuZGVzY3JpcHRpb246IGRcbmIiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBsaW5rcyByZXNvbHZlIHRvIHRoZSByaWdodCBzb3VyY2VgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhTa2lsbFNvdXJjZS5HaXRIdWJSZXBvKCJhbnRocm9waWNzIiwgInNraWxscyIsIG51bGwsIG51bGwpLCBTa2lsbFNvdXJjZS5wYXJzZSgiYW50aHJvcGljcy9za2lsbHMiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoU2tpbGxTb3VyY2UuR2l0SHViUmVwbygiYSIsICJiIiwgbnVsbCwgbnVsbCksIFNraWxsU291cmNlLnBhcnNlKCJodHRwczovL2dpdGh1Yi5jb20vYS9iLmdpdCIpKQogICAgICAgIGFzc2VydEVxdWFscyhTa2lsbFNvdXJjZS5HaXRIdWJSZXBvKCJhIiwgImIiLCAibWFpbiIsICJza2lsbHMvcGRmIiksIFNraWxsU291cmNlLnBhcnNlKCJodHRwczovL2dpdGh1Yi5jb20vYS9iL3RyZWUvbWFpbi9za2lsbHMvcGRmIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBTa2lsbFNvdXJjZS5TaW5nbGVGaWxlKCJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYS9iL21haW4vc2tpbGxzL3gvU0tJTEwubWQiKSwKICAgICAgICAgICAgU2tpbGxTb3VyY2UucGFyc2UoImh0dHBzOi8vZ2l0aHViLmNvbS9hL2IvYmxvYi9tYWluL3NraWxscy94L1NLSUxMLm1kIiksCiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscyhTa2lsbFNvdXJjZS5BcmNoaXZlKCJodHRwczovL2V4YW1wbGUuY29tL3guemlwIiksIFNraWxsU291cmNlLnBhcnNlKCJodHRwczovL2V4YW1wbGUuY29tL3guemlwIikpCiAgICAgICAgYXNzZXJ0TnVsbChTa2lsbFNvdXJjZS5wYXJzZSgiaHR0cDovL2V4YW1wbGUuY29tL3giKSkKICAgICAgICBhc3NlcnRFcXVhbHMoImh0dHBzOi8vYXBpLmdpdGh1Yi5jb20vcmVwb3MvYS9iL3ppcGJhbGwvZGV2IiwgU2tpbGxTb3VyY2UuR2l0SHViUmVwbygiYSIsICJiIiwgImRldiIsIG51bGwpLnppcFVybCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhcmNoaXZlIGZpbmRzIGV2ZXJ5IHNraWxsLCBrZWVwcyBpdHMgZmlsZXMgYW5kIHJlZnVzZXMgcGF0aCBlc2NhcGVzYCgpIHsKICAgICAgICB2YWwgemlwID0gemlwT2YoCiAgICAgICAgICAgICJyZXBvLWFiYy9za2lsbHMvcGRmL1NLSUxMLm1kIiB0byBza2lsbFRleHQoInBkZiIpLAogICAgICAgICAgICAicmVwby1hYmMvc2tpbGxzL3BkZi9SRUZFUkVOQ0UubWQiIHRvICJyZWYiLAogICAgICAgICAgICAicmVwby1hYmMvc2tpbGxzL2RvY3gvU0tJTEwubWQiIHRvIHNraWxsVGV4dCgiZG9jeCIpLAogICAgICAgICAgICAicmVwby1hYmMvc2tpbGxzL2RvY3gvLi4vLi4vZXZpbC50eHQiIHRvICJiYWQiLAogICAgICAgICAgICAicmVwby1hYmMvUkVBRE1FLm1kIiB0byAicmVhZG1lIiwKICAgICAgICApCgogICAgICAgIHZhbCBidW5kbGVzID0gU2tpbGxBcmNoaXZlLmJ1bmRsZXMoemlwLCBzdHJpcFJvb3QgPSB0cnVlKS5zb3J0ZWRCeSB7IGl0Lm5hbWUgfQoKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJkb2N4IiwgInBkZiIpLCBidW5kbGVzLm1hcCB7IGl0Lm5hbWUgfSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJSRUZFUkVOQ0UubWQiLCAiU0tJTEwubWQiKSwgYnVuZGxlcy5sYXN0KCkuZmlsZXMua2V5cy50b0xpc3QoKSkKICAgICAgICBhc3NlcnRFcXVhbHMoInNraWxscy9wZGYiLCBidW5kbGVzLmxhc3QoKS5wYXRoKQogICAgICAgIGFzc2VydFRydWUoYnVuZGxlcy5ub25lIHsgYnVuZGxlIC0+IGJ1bmRsZS5maWxlcy5rZXlzLmFueSB7IGl0LmNvbnRhaW5zKCJldmlsIikgfSB9KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHN0b3JlIGluc3RhbGxzIGxpc3RzIHRvZ2dsZXMgcmVhZHMgYW5kIGRlbGV0ZXNgKCkgewogICAgICAgIHZhbCBzdG9yZSA9IFNraWxsU3RvcmUoZm9sZGVyLm5ld0ZvbGRlcigic2tpbGxzIikpCiAgICAgICAgdmFsIGJ1bmRsZSA9IFNraWxsQXJjaGl2ZS5idW5kbGVzKHppcE9mKCJwZGYvU0tJTEwubWQiIHRvIHNraWxsVGV4dCgicGRmIiksICJwZGYvbm90ZXMvYS5tZCIgdG8gImFscGhhIiksIHN0cmlwUm9vdCA9IGZhbHNlKS5zaW5nbGUoKQoKICAgICAgICBzdG9yZS5pbnN0YWxsKGJ1bmRsZSkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigicGRmIiksIHN0b3JlLmVuYWJsZWQoKS5tYXAgeyBpdC5uYW1lIH0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigibm90ZXMvYS5tZCIpLCBzdG9yZS5pbnN0cnVjdGlvbnMoInBkZiIpPy5maWxlcykKICAgICAgICBhc3NlcnRFcXVhbHMoImFscGhhIiwgc3RvcmUucmVhZEZpbGUoInBkZiIsICJub3Rlcy9hLm1kIikpCiAgICAgICAgYXNzZXJ0TnVsbChzdG9yZS5yZWFkRmlsZSgicGRmIiwgIi4uL291dHNpZGUiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoInBkZiIsIHN0b3JlLmludm9rZWQoIi9wZGYgc3VtbWFyaXplIHRoaXMiKT8ubmFtZSkKICAgICAgICBhc3NlcnROdWxsKHN0b3JlLmludm9rZWQoInBsZWFzZSAvcGRmIikpCgogICAgICAgIHN0b3JlLnNldEVuYWJsZWQoInBkZiIsIGZhbHNlKQogICAgICAgIGFzc2VydFRydWUoc3RvcmUuZW5hYmxlZCgpLmlzRW1wdHkoKSkKICAgICAgICBhc3NlcnROdWxsKHN0b3JlLmludm9rZWQoIi9wZGYiKSkKCiAgICAgICAgc3RvcmUuZGVsZXRlKCJwZGYiKQogICAgICAgIGFzc2VydFRydWUoc3RvcmUuc2tpbGxzLnZhbHVlLmlzRW1wdHkoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzbGFzaCBzdWdnZXN0aW9ucyBmb2xsb3cgd2hhdCBpcyB0eXBlZGAoKSB7CiAgICAgICAgdmFsIHNraWxscyA9IGxpc3RPZihTa2lsbCgicGRmIiwgImQiLCB0cnVlKSwgU2tpbGwoInBsYW4iLCAiZCIsIHRydWUpLCBTa2lsbCgiZG9jeCIsICJkIiwgdHJ1ZSkpCiAgICAgICAgICAgIC5tYXAgeyBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0LlNsYXNoRW50cnkoaXQubmFtZSwgaXQuZGVzY3JpcHRpb24pIH0KICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJwZGYiLCAicGxhbiIpLCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0LlNsYXNoQ29tbWFuZHMubWF0Y2hlcygiL3AiLCBza2lsbHMpLm1hcCB7IGl0Lm5hbWUgfSkKICAgICAgICBhc3NlcnRFcXVhbHMoMywgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUuY2hhdC5TbGFzaENvbW1hbmRzLm1hdGNoZXMoIi8iLCBza2lsbHMpLnNpemUpCiAgICAgICAgYXNzZXJ0VHJ1ZShkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0LlNsYXNoQ29tbWFuZHMubWF0Y2hlcygiL3BkZiBub3ciLCBza2lsbHMpLmlzRW1wdHkoKSkKICAgICAgICBhc3NlcnRUcnVlKGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLmNoYXQuU2xhc2hDb21tYW5kcy5tYXRjaGVzKCJwZGYiLCBza2lsbHMpLmlzRW1wdHkoKSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.skills
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+import java.io.ByteArrayOutputStream
+import java.util.zip.ZipEntry
+import java.util.zip.ZipOutputStream
+
+class SkillsTest {
+    @get:Rule
+    val folder = TemporaryFolder()
+
+    private fun skillText(name: String, description: String = "Does $name things") =
+        "---\nname: $name\ndescription: $description\n---\n\n# $name\n\nSteps here.\n"
+
+    private fun zipOf(vararg files: Pair<String, String>): ByteArray {
+        val out = ByteArrayOutputStream()
+        ZipOutputStream(out).use { zip ->
+            files.forEach { (path, text) ->
+                zip.putNextEntry(ZipEntry(path))
+                zip.write(text.toByteArray())
+                zip.closeEntry()
+            }
+        }
+        return out.toByteArray()
+    }
+
+    @Test
+    fun `frontmatter reads inline folded and quoted descriptions`() {
+        assertEquals("Does x things", SkillFrontmatter.parse(skillText("x"))?.description)
+        val folded = "---\nname: pdf-tools\ndescription: >\n  Use this for PDFs.\n  Also forms.\nlicense: MIT\nmetadata:\n  author: me\n---\nBody"
+        assertEquals("Use this for PDFs. Also forms.", SkillFrontmatter.parse(folded)?.description)
+        val quoted = "---\nname: q\ndescription: \"Say: hello\"\n---\nBody"
+        assertEquals("Say: hello", SkillFrontmatter.parse(quoted)?.description)
+        assertEquals("Body", SkillFrontmatter.parse(quoted)?.body)
+    }
+
+    @Test
+    fun `frontmatter rejects bad names and missing parts`() {
+        assertNull(SkillFrontmatter.parse("# no frontmatter"))
+        assertNull(SkillFrontmatter.parse("---\nname: Bad Name\ndescription: d\n---\nb"))
+        assertNull(SkillFrontmatter.parse("---\nname: ok\n---\nb"))
+        assertNull(SkillFrontmatter.parse("---\nname: ok\ndescription: d\nb"))
+    }
+
+    @Test
+    fun `links resolve to the right source`() {
+        assertEquals(SkillSource.GitHubRepo("anthropics", "skills", null, null), SkillSource.parse("anthropics/skills"))
+        assertEquals(SkillSource.GitHubRepo("a", "b", null, null), SkillSource.parse("https://github.com/a/b.git"))
+        assertEquals(SkillSource.GitHubRepo("a", "b", "main", "skills/pdf"), SkillSource.parse("https://github.com/a/b/tree/main/skills/pdf"))
+        assertEquals(
+            SkillSource.SingleFile("https://raw.githubusercontent.com/a/b/main/skills/x/SKILL.md"),
+            SkillSource.parse("https://github.com/a/b/blob/main/skills/x/SKILL.md"),
+        )
+        assertEquals(SkillSource.Archive("https://example.com/x.zip"), SkillSource.parse("https://example.com/x.zip"))
+        assertNull(SkillSource.parse("http://example.com/x"))
+        assertEquals("https://api.github.com/repos/a/b/zipball/dev", SkillSource.GitHubRepo("a", "b", "dev", null).zipUrl)
+    }
+
+    @Test
+    fun `archive finds every skill, keeps its files and refuses path escapes`() {
+        val zip = zipOf(
+            "repo-abc/skills/pdf/SKILL.md" to skillText("pdf"),
+            "repo-abc/skills/pdf/REFERENCE.md" to "ref",
+            "repo-abc/skills/docx/SKILL.md" to skillText("docx"),
+            "repo-abc/skills/docx/../../evil.txt" to "bad",
+            "repo-abc/README.md" to "readme",
+        )
+
+        val bundles = SkillArchive.bundles(zip, stripRoot = true).sortedBy { it.name }
+
+        assertEquals(listOf("docx", "pdf"), bundles.map { it.name })
+        assertEquals(listOf("REFERENCE.md", "SKILL.md"), bundles.last().files.keys.toList())
+        assertEquals("skills/pdf", bundles.last().path)
+        assertTrue(bundles.none { bundle -> bundle.files.keys.any { it.contains("evil") } })
+    }
+
+    @Test
+    fun `store installs lists toggles reads and deletes`() {
+        val store = SkillStore(folder.newFolder("skills"))
+        val bundle = SkillArchive.bundles(zipOf("pdf/SKILL.md" to skillText("pdf"), "pdf/notes/a.md" to "alpha"), stripRoot = false).single()
+
+        store.install(bundle)
+
+        assertEquals(listOf("pdf"), store.enabled().map { it.name })
+        assertEquals(listOf("notes/a.md"), store.instructions("pdf")?.files)
+        assertEquals("alpha", store.readFile("pdf", "notes/a.md"))
+        assertNull(store.readFile("pdf", "../outside"))
+        assertEquals("pdf", store.invoked("/pdf summarize this")?.name)
+        assertNull(store.invoked("please /pdf"))
+
+        store.setEnabled("pdf", false)
+        assertTrue(store.enabled().isEmpty())
+        assertNull(store.invoked("/pdf"))
+
+        store.delete("pdf")
+        assertTrue(store.skills.value.isEmpty())
+    }
+
+    @Test
+    fun `slash suggestions follow what is typed`() {
+        val skills = listOf(Skill("pdf", "d", true), Skill("plan", "d", true), Skill("docx", "d", true))
+            .map { dev.huecoder.md3agent.feature.chat.SlashEntry(it.name, it.description) }
+        assertEquals(listOf("pdf", "plan"), dev.huecoder.md3agent.feature.chat.SlashCommands.matches("/p", skills).map { it.name })
+        assertEquals(3, dev.huecoder.md3agent.feature.chat.SlashCommands.matches("/", skills).size)
+        assertTrue(dev.huecoder.md3agent.feature.chat.SlashCommands.matches("/pdf now", skills).isEmpty())
+        assertTrue(dev.huecoder.md3agent.feature.chat.SlashCommands.matches("pdf", skills).isEmpty())
+    }
+}

@@ -1,1 +1,104 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LkNvbXBvbmVudEFjdGl2aXR5CmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5jb21wb3NlLnNldENvbnRlbnQKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LmVuYWJsZUVkZ2VUb0VkZ2UKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlRvYXN0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5saWZlY3ljbGVTY29wZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUubWFpbi5JbmNvbWluZ1NoYXJlCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuY29tcG9zZS5jb2xsZWN0QXNTdGF0ZVdpdGhMaWZlY3ljbGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5hdmF0YXIuUHJvdmlkZUFnZW50TG9vawppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmhhcHRpY3MuUHJvdmlkZUhhcHRpY3MKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5rZXlib2FyZC5LZXlib2FyZEd1YXJkCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkubG9jYWxlLkFwcExvY2FsZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLm5hdmlnYXRpb24uQXBwTmF2SG9zdAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLm5hdmlnYXRpb24uTGF1bmNoVGFyZ2V0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkudGhlbWUuQXNzaXN0YW50VGhlbWUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lk11dGFibGVTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKCmNsYXNzIE1haW5BY3Rpdml0eSA6IENvbXBvbmVudEFjdGl2aXR5KCkgewogICAgcHJpdmF0ZSB2YWwgcGVuZGluZ0NoYXRJZCA9IE11dGFibGVTdGF0ZUZsb3c8U3RyaW5nPz4obnVsbCkKICAgIHByaXZhdGUgdmFsIHBlbmRpbmdUYXJnZXQgPSBNdXRhYmxlU3RhdGVGbG93PExhdW5jaFRhcmdldD8+KG51bGwpCgogICAgb3ZlcnJpZGUgZnVuIGF0dGFjaEJhc2VDb250ZXh0KG5ld0Jhc2U6IENvbnRleHQpIHsKICAgICAgICBzdXBlci5hdHRhY2hCYXNlQ29udGV4dChBcHBMb2NhbGUud3JhcChuZXdCYXNlKSkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25DcmVhdGUoc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KSB7CiAgICAgICAgZW5hYmxlRWRnZVRvRWRnZSgpCiAgICAgICAgc3VwZXIub25DcmVhdGUoc2F2ZWRJbnN0YW5jZVN0YXRlKQogICAgICAgIGlmIChzYXZlZEluc3RhbmNlU3RhdGUgPT0gbnVsbCkgY29uc3VtZShpbnRlbnQpCiAgICAgICAgc2V0Q29udGVudCB7CiAgICAgICAgICAgIHZhbCBjaGF0VG9PcGVuIGJ5IHBlbmRpbmdDaGF0SWQuY29sbGVjdEFzU3RhdGVXaXRoTGlmZWN5Y2xlKCkKICAgICAgICAgICAgdmFsIHRhcmdldCBieSBwZW5kaW5nVGFyZ2V0LmNvbGxlY3RBc1N0YXRlV2l0aExpZmVjeWNsZSgpCiAgICAgICAgICAgIEFzc2lzdGFudFRoZW1lIHsKICAgICAgICAgICAgICAgIFByb3ZpZGVBZ2VudExvb2sgewogICAgICAgICAgICAgICAgICAgIFByb3ZpZGVIYXB0aWNzIHsKICAgICAgICAgICAgICAgICAgICAgICAgS2V5Ym9hcmRHdWFyZCgpCiAgICAgICAgICAgICAgICAgICAgICAgIEFwcE5hdkhvc3QoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjaGF0VG9PcGVuID0gY2hhdFRvT3BlbiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2hhdE9wZW5lZCA9IHsgcGVuZGluZ0NoYXRJZC52YWx1ZSA9IG51bGwgfSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRhcmdldCA9IHRhcmdldCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uVGFyZ2V0SGFuZGxlZCA9IHsgcGVuZGluZ1RhcmdldC52YWx1ZSA9IG51bGwgfSwKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25OZXdJbnRlbnQoaW50ZW50OiBJbnRlbnQpIHsKICAgICAgICBzdXBlci5vbk5ld0ludGVudChpbnRlbnQpCiAgICAgICAgY29uc3VtZShpbnRlbnQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY29uc3VtZShpbnRlbnQ6IEludGVudD8pIHsKICAgICAgICBpbnRlbnQ/LmdldFN0cmluZ0V4dHJhKEVYVFJBX0NIQVRfSUQpPy5sZXQgeyBwZW5kaW5nQ2hhdElkLnZhbHVlID0gaXQgfQogICAgICAgIExhdW5jaFRhcmdldC5wYXJzZShpbnRlbnQ/LmdldFN0cmluZ0V4dHJhKEVYVFJBX1RBUkdFVCkpPy5sZXQgeyBwZW5kaW5nVGFyZ2V0LnZhbHVlID0gaXQgfQogICAgICAgIHZhbCBjb250YWluZXIgPSAoYXBwbGljYXRpb24gYXMgQXBwKS5jb250YWluZXIKICAgICAgICBpbnRlbnQ/LmRhdGE/LnRha2VJZihjb250YWluZXIubWNwU2lnbkluOjppc0NhbGxiYWNrKT8ubGV0IHsgY2FsbGJhY2sgLT4KICAgICAgICAgICAgY29udGFpbmVyLmFwcGxpY2F0aW9uU2NvcGUubGF1bmNoIHsgY29udGFpbmVyLm1jcFNpZ25Jbi5jb21wbGV0ZShjYWxsYmFjaykgfQogICAgICAgIH0KICAgICAgICBJbmNvbWluZ1NoYXJlLmZyb20oaW50ZW50KT8ubGV0KDo6b3BlblNoYXJlSW5OZXdDaGF0KQogICAgfQoKICAgIHByaXZhdGUgZnVuIG9wZW5TaGFyZUluTmV3Q2hhdChzaGFyZTogSW5jb21pbmdTaGFyZSkgewogICAgICAgIHZhbCBjb250YWluZXIgPSAoYXBwbGljYXRpb24gYXMgQXBwKS5jb250YWluZXIKICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2ggewogICAgICAgICAgICB2YWwgaW1wb3J0ZWQgPSBzaGFyZS5maWxlcy5tYXBOb3ROdWxsIHsgdXJpIC0+CiAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgIGNvbnRhaW5lci5hdHRhY2htZW50cy5pbXBvcnQodXJpKQogICAgICAgICAgICAgICAgfSBjYXRjaCAoZTogSU9FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICBudWxsCiAgICAgICAgICAgICAgICB9IGNhdGNoIChlOiBTZWN1cml0eUV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgIG51bGwKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoaW1wb3J0ZWQuc2l6ZSA8IHNoYXJlLmZpbGVzLnNpemUpIFRvYXN0Lm1ha2VUZXh0KHRoaXNATWFpbkFjdGl2aXR5LCBSLnN0cmluZy5zaGFyZV9zb21lX2ZpbGVzX2ZhaWxlZCwgVG9hc3QuTEVOR1RIX1NIT1JUKS5zaG93KCkKICAgICAgICAgICAgdmFsIGRyYWZ0ID0gY29udGFpbmVyLmNoYXRzLmRyYWZ0KG51bGwpCiAgICAgICAgICAgIGNvbnRhaW5lci5jaGF0cy5zYXZlRHJhZnQobnVsbCwgSW5jb21pbmdTaGFyZS5tZXJnZWQoZHJhZnQudGV4dCwgc2hhcmUudGV4dCksIGRyYWZ0LmF0dGFjaG1lbnRzICsgaW1wb3J0ZWQpCiAgICAgICAgICAgIHBlbmRpbmdUYXJnZXQudmFsdWUgPSBMYXVuY2hUYXJnZXQuTkVXX0NIQVQKICAgICAgICB9CiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIEVYVFJBX0NIQVRfSUQgPSAiZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmV4dHJhLkNIQVRfSUQiCiAgICAgICAgY29uc3QgdmFsIEVYVFJBX1RBUkdFVCA9ICJkZXYuaHVlY29kZXIubWQzYWdlbnQuZXh0cmEuVEFSR0VUIgoKICAgICAgICBmdW4gdGFyZ2V0SW50ZW50KGNvbnRleHQ6IENvbnRleHQsIHRhcmdldDogTGF1bmNoVGFyZ2V0KTogSW50ZW50ID0KICAgICAgICAgICAgSW50ZW50KGNvbnRleHQsIE1haW5BY3Rpdml0eTo6Y2xhc3MuamF2YSkKICAgICAgICAgICAgICAgIC5hZGRGbGFncyhJbnRlbnQuRkxBR19BQ1RJVklUWV9ORVdfVEFTSyBvciBJbnRlbnQuRkxBR19BQ1RJVklUWV9DTEVBUl9UT1ApCiAgICAgICAgICAgICAgICAucHV0RXh0cmEoRVhUUkFfVEFSR0VULCB0YXJnZXQubmFtZSkKCiAgICAgICAgZnVuIGNoYXRJbnRlbnQoY29udGV4dDogQ29udGV4dCwgY2hhdElkOiBTdHJpbmc/KTogSW50ZW50ID0KICAgICAgICAgICAgSW50ZW50KGNvbnRleHQsIE1haW5BY3Rpdml0eTo6Y2xhc3MuamF2YSkKICAgICAgICAgICAgICAgIC5hZGRGbGFncyhJbnRlbnQuRkxBR19BQ1RJVklUWV9ORVdfVEFTSyBvciBJbnRlbnQuRkxBR19BQ1RJVklUWV9DTEVBUl9UT1ApCiAgICAgICAgICAgICAgICAuYXBwbHkgeyBjaGF0SWQ/LmxldCB7IHB1dEV4dHJhKEVYVFJBX0NIQVRfSUQsIGl0KSB9IH0KICAgIH0KfQo=
+package dev.huecoder.md3agent
+
+import android.content.Context
+import android.content.Intent
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import android.widget.Toast
+import androidx.compose.runtime.getValue
+import androidx.lifecycle.lifecycleScope
+import dev.huecoder.md3agent.feature.main.IncomingShare
+import java.io.IOException
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import dev.huecoder.md3agent.ui.avatar.ProvideAgentLook
+import dev.huecoder.md3agent.ui.haptics.ProvideHaptics
+import dev.huecoder.md3agent.ui.keyboard.KeyboardGuard
+import dev.huecoder.md3agent.ui.locale.AppLocale
+import dev.huecoder.md3agent.ui.navigation.AppNavHost
+import dev.huecoder.md3agent.ui.navigation.LaunchTarget
+import dev.huecoder.md3agent.ui.theme.AssistantTheme
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.launch
+
+class MainActivity : ComponentActivity() {
+    private val pendingChatId = MutableStateFlow<String?>(null)
+    private val pendingTarget = MutableStateFlow<LaunchTarget?>(null)
+
+    override fun attachBaseContext(newBase: Context) {
+        super.attachBaseContext(AppLocale.wrap(newBase))
+    }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        enableEdgeToEdge()
+        super.onCreate(savedInstanceState)
+        if (savedInstanceState == null) consume(intent)
+        setContent {
+            val chatToOpen by pendingChatId.collectAsStateWithLifecycle()
+            val target by pendingTarget.collectAsStateWithLifecycle()
+            AssistantTheme {
+                ProvideAgentLook {
+                    ProvideHaptics {
+                        KeyboardGuard()
+                        AppNavHost(
+                            chatToOpen = chatToOpen,
+                            onChatOpened = { pendingChatId.value = null },
+                            target = target,
+                            onTargetHandled = { pendingTarget.value = null },
+                        )
+                    }
+                }
+            }
+        }
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        consume(intent)
+    }
+
+    private fun consume(intent: Intent?) {
+        intent?.getStringExtra(EXTRA_CHAT_ID)?.let { pendingChatId.value = it }
+        LaunchTarget.parse(intent?.getStringExtra(EXTRA_TARGET))?.let { pendingTarget.value = it }
+        val container = (application as App).container
+        intent?.data?.takeIf(container.mcpSignIn::isCallback)?.let { callback ->
+            container.applicationScope.launch { container.mcpSignIn.complete(callback) }
+        }
+        IncomingShare.from(intent)?.let(::openShareInNewChat)
+    }
+
+    private fun openShareInNewChat(share: IncomingShare) {
+        val container = (application as App).container
+        lifecycleScope.launch {
+            val imported = share.files.mapNotNull { uri ->
+                try {
+                    container.attachments.import(uri)
+                } catch (e: IOException) {
+                    null
+                } catch (e: SecurityException) {
+                    null
+                }
+            }
+            if (imported.size < share.files.size) Toast.makeText(this@MainActivity, R.string.share_some_files_failed, Toast.LENGTH_SHORT).show()
+            val draft = container.chats.draft(null)
+            container.chats.saveDraft(null, IncomingShare.merged(draft.text, share.text), draft.attachments + imported)
+            pendingTarget.value = LaunchTarget.NEW_CHAT
+        }
+    }
+
+    companion object {
+        const val EXTRA_CHAT_ID = "dev.huecoder.md3agent.extra.CHAT_ID"
+        const val EXTRA_TARGET = "dev.huecoder.md3agent.extra.TARGET"
+
+        fun targetIntent(context: Context, target: LaunchTarget): Intent =
+            Intent(context, MainActivity::class.java)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+                .putExtra(EXTRA_TARGET, target.name)
+
+        fun chatIntent(context: Context, chatId: String?): Intent =
+            Intent(context, MainActivity::class.java)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+                .apply { chatId?.let { putExtra(EXTRA_CHAT_ID, it) } }
+    }
+}

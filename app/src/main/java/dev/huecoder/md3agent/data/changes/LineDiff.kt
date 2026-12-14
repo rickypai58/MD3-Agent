@@ -1,1 +1,151 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGFuZ2VzCgppbXBvcnQga290bGluLm1hdGgubWluCgplbnVtIGNsYXNzIERpZmZLaW5kIHsgU0FNRSwgQURERUQsIFJFTU9WRUQgfQoKZGF0YSBjbGFzcyBEaWZmTGluZSh2YWwga2luZDogRGlmZktpbmQsIHZhbCB0ZXh0OiBTdHJpbmcsIHZhbCBvbGROdW1iZXI6IEludD8sIHZhbCBuZXdOdW1iZXI6IEludD8pCgpzZWFsZWQgaW50ZXJmYWNlIERpZmZSb3cgewogICAgZGF0YSBjbGFzcyBMaW5lKHZhbCBsaW5lOiBEaWZmTGluZSkgOiBEaWZmUm93CgogICAgZGF0YSBjbGFzcyBDb2xsYXBzZWQodmFsIGZyb206IEludCwgdmFsIGNvdW50OiBJbnQpIDogRGlmZlJvdwp9CgpkYXRhIGNsYXNzIERpZmZDb3VudHModmFsIGFkZGVkOiBJbnQsIHZhbCByZW1vdmVkOiBJbnQpIHsKICAgIHZhbCBpc0VtcHR5OiBCb29sZWFuIGdldCgpID0gYWRkZWQgPT0gMCAmJiByZW1vdmVkID09IDAKfQoKb2JqZWN0IExpbmVEaWZmIHsKICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9FRElUUyA9IDJfMDAwCgogICAgZnVuIHNwbGl0TGluZXModGV4dDogU3RyaW5nKTogTGlzdDxTdHJpbmc+IHsKICAgICAgICBpZiAodGV4dC5pc0VtcHR5KCkpIHJldHVybiBlbXB0eUxpc3QoKQogICAgICAgIHZhbCBsaW5lcyA9IHRleHQuc3BsaXQoJ1xuJykubWFwIHsgaXQucmVtb3ZlU3VmZml4KCJcciIpIH0KICAgICAgICByZXR1cm4gaWYgKHRleHQuZW5kc1dpdGgoJ1xuJykpIGxpbmVzLmRyb3BMYXN0KDEpIGVsc2UgbGluZXMKICAgIH0KCiAgICBmdW4gY29tcHV0ZShvbGQ6IExpc3Q8U3RyaW5nPiwgbmV3OiBMaXN0PFN0cmluZz4pOiBMaXN0PERpZmZMaW5lPiB7CiAgICAgICAgdmFsIHByZWZpeCA9IGNvbW1vblByZWZpeChvbGQsIG5ldykKICAgICAgICB2YWwgc3VmZml4ID0gY29tbW9uU3VmZml4KG9sZCwgbmV3LCBwcmVmaXgpCiAgICAgICAgdmFsIG9sZE1pZGRsZSA9IG9sZC5zdWJMaXN0KHByZWZpeCwgb2xkLnNpemUgLSBzdWZmaXgpCiAgICAgICAgdmFsIG5ld01pZGRsZSA9IG5ldy5zdWJMaXN0KHByZWZpeCwgbmV3LnNpemUgLSBzdWZmaXgpCiAgICAgICAgdmFsIGVkaXRzID0gaWYgKG9sZE1pZGRsZS5pc0VtcHR5KCkgfHwgbmV3TWlkZGxlLmlzRW1wdHkoKSkgd2hvbGVzYWxlKG9sZE1pZGRsZSwgbmV3TWlkZGxlKSBlbHNlIG15ZXJzKG9sZE1pZGRsZSwgbmV3TWlkZGxlKSA/OiB3aG9sZXNhbGUob2xkTWlkZGxlLCBuZXdNaWRkbGUpCiAgICAgICAgcmV0dXJuIG51bWJlcmVkKG9sZC5zdWJMaXN0KDAsIHByZWZpeCksIGVkaXRzLCBvbGQuc3ViTGlzdChvbGQuc2l6ZSAtIHN1ZmZpeCwgb2xkLnNpemUpKQogICAgfQoKICAgIGZ1biBjb3VudHMobGluZXM6IExpc3Q8RGlmZkxpbmU+KSA9IERpZmZDb3VudHMobGluZXMuY291bnQgeyBpdC5raW5kID09IERpZmZLaW5kLkFEREVEIH0sIGxpbmVzLmNvdW50IHsgaXQua2luZCA9PSBEaWZmS2luZC5SRU1PVkVEIH0pCgogICAgZnVuIHJvd3MobGluZXM6IExpc3Q8RGlmZkxpbmU+LCBjb250ZXh0OiBJbnQ/LCBleHBhbmRlZDogU2V0PEludD4gPSBlbXB0eVNldCgpKTogTGlzdDxEaWZmUm93PiB7CiAgICAgICAgaWYgKGNvbnRleHQgPT0gbnVsbCkgcmV0dXJuIGxpbmVzLm1hcChEaWZmUm93OjpMaW5lKQogICAgICAgIHZhbCB2aXNpYmxlID0gQm9vbGVhbkFycmF5KGxpbmVzLnNpemUpCiAgICAgICAgbGluZXMuZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgbGluZSAtPgogICAgICAgICAgICBpZiAobGluZS5raW5kICE9IERpZmZLaW5kLlNBTUUpIHsKICAgICAgICAgICAgICAgIGZvciAobmVhciBpbiBtYXhPZigwLCBpbmRleCAtIGNvbnRleHQpLi5taW4obGluZXMubGFzdEluZGV4LCBpbmRleCArIGNvbnRleHQpKSB2aXNpYmxlW25lYXJdID0gdHJ1ZQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHZhbCByb3dzID0gbXV0YWJsZUxpc3RPZjxEaWZmUm93PigpCiAgICAgICAgdmFyIGluZGV4ID0gMAogICAgICAgIHdoaWxlIChpbmRleCA8IGxpbmVzLnNpemUpIHsKICAgICAgICAgICAgaWYgKHZpc2libGVbaW5kZXhdKSB7CiAgICAgICAgICAgICAgICByb3dzICs9IERpZmZSb3cuTGluZShsaW5lc1tpbmRleF0pCiAgICAgICAgICAgICAgICBpbmRleCsrCiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBzdGFydCA9IGluZGV4CiAgICAgICAgICAgIHdoaWxlIChpbmRleCA8IGxpbmVzLnNpemUgJiYgIXZpc2libGVbaW5kZXhdKSBpbmRleCsrCiAgICAgICAgICAgIGlmIChzdGFydCBpbiBleHBhbmRlZCkgewogICAgICAgICAgICAgICAgZm9yIChoaWRkZW4gaW4gc3RhcnQgdW50aWwgaW5kZXgpIHJvd3MgKz0gRGlmZlJvdy5MaW5lKGxpbmVzW2hpZGRlbl0pCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICByb3dzICs9IERpZmZSb3cuQ29sbGFwc2VkKHN0YXJ0LCBpbmRleCAtIHN0YXJ0KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiByb3dzCiAgICB9CgogICAgcHJpdmF0ZSBzZWFsZWQgaW50ZXJmYWNlIEVkaXQgewogICAgICAgIGRhdGEgY2xhc3MgS2VlcCh2YWwgdGV4dDogU3RyaW5nKSA6IEVkaXQKCiAgICAgICAgZGF0YSBjbGFzcyBBZGQodmFsIHRleHQ6IFN0cmluZykgOiBFZGl0CgogICAgICAgIGRhdGEgY2xhc3MgUmVtb3ZlKHZhbCB0ZXh0OiBTdHJpbmcpIDogRWRpdAogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvbW1vblByZWZpeChvbGQ6IExpc3Q8U3RyaW5nPiwgbmV3OiBMaXN0PFN0cmluZz4pOiBJbnQgewogICAgICAgIHZhciBsZW5ndGggPSAwCiAgICAgICAgd2hpbGUgKGxlbmd0aCA8IG9sZC5zaXplICYmIGxlbmd0aCA8IG5ldy5zaXplICYmIG9sZFtsZW5ndGhdID09IG5ld1tsZW5ndGhdKSBsZW5ndGgrKwogICAgICAgIHJldHVybiBsZW5ndGgKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjb21tb25TdWZmaXgob2xkOiBMaXN0PFN0cmluZz4sIG5ldzogTGlzdDxTdHJpbmc+LCBwcmVmaXg6IEludCk6IEludCB7CiAgICAgICAgdmFyIGxlbmd0aCA9IDAKICAgICAgICB3aGlsZSAobGVuZ3RoIDwgb2xkLnNpemUgLSBwcmVmaXggJiYgbGVuZ3RoIDwgbmV3LnNpemUgLSBwcmVmaXggJiYgb2xkW29sZC5zaXplIC0gMSAtIGxlbmd0aF0gPT0gbmV3W25ldy5zaXplIC0gMSAtIGxlbmd0aF0pIGxlbmd0aCsrCiAgICAgICAgcmV0dXJuIGxlbmd0aAogICAgfQoKICAgIHByaXZhdGUgZnVuIHdob2xlc2FsZShvbGQ6IExpc3Q8U3RyaW5nPiwgbmV3OiBMaXN0PFN0cmluZz4pOiBMaXN0PEVkaXQ+ID0gb2xkLm1hcChFZGl0OjpSZW1vdmUpICsgbmV3Lm1hcChFZGl0OjpBZGQpCgogICAgcHJpdmF0ZSBmdW4gbnVtYmVyZWQoaGVhZDogTGlzdDxTdHJpbmc+LCBlZGl0czogTGlzdDxFZGl0PiwgdGFpbDogTGlzdDxTdHJpbmc+KTogTGlzdDxEaWZmTGluZT4gewogICAgICAgIHZhbCBsaW5lcyA9IEFycmF5TGlzdDxEaWZmTGluZT4oaGVhZC5zaXplICsgZWRpdHMuc2l6ZSArIHRhaWwuc2l6ZSkKICAgICAgICB2YXIgb2xkTnVtYmVyID0gMQogICAgICAgIHZhciBuZXdOdW1iZXIgPSAxCiAgICAgICAgaGVhZC5mb3JFYWNoIHsgbGluZXMgKz0gRGlmZkxpbmUoRGlmZktpbmQuU0FNRSwgaXQsIG9sZE51bWJlcisrLCBuZXdOdW1iZXIrKykgfQogICAgICAgIGVkaXRzLmZvckVhY2ggeyBlZGl0IC0+CiAgICAgICAgICAgIGxpbmVzICs9IHdoZW4gKGVkaXQpIHsKICAgICAgICAgICAgICAgIGlzIEVkaXQuS2VlcCAtPiBEaWZmTGluZShEaWZmS2luZC5TQU1FLCBlZGl0LnRleHQsIG9sZE51bWJlcisrLCBuZXdOdW1iZXIrKykKICAgICAgICAgICAgICAgIGlzIEVkaXQuQWRkIC0+IERpZmZMaW5lKERpZmZLaW5kLkFEREVELCBlZGl0LnRleHQsIG51bGwsIG5ld051bWJlcisrKQogICAgICAgICAgICAgICAgaXMgRWRpdC5SZW1vdmUgLT4gRGlmZkxpbmUoRGlmZktpbmQuUkVNT1ZFRCwgZWRpdC50ZXh0LCBvbGROdW1iZXIrKywgbnVsbCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICB0YWlsLmZvckVhY2ggeyBsaW5lcyArPSBEaWZmTGluZShEaWZmS2luZC5TQU1FLCBpdCwgb2xkTnVtYmVyKyssIG5ld051bWJlcisrKSB9CiAgICAgICAgcmV0dXJuIGxpbmVzCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbXllcnMoYTogTGlzdDxTdHJpbmc+LCBiOiBMaXN0PFN0cmluZz4pOiBMaXN0PEVkaXQ+PyB7CiAgICAgICAgdmFsIG4gPSBhLnNpemUKICAgICAgICB2YWwgbSA9IGIuc2l6ZQogICAgICAgIHZhbCBsaW1pdCA9IG1pbihuICsgbSwgTUFYX0VESVRTKQogICAgICAgIHZhbCBvZmZzZXQgPSBsaW1pdCArIDEKICAgICAgICB2YWwgdiA9IEludEFycmF5KDIgKiBsaW1pdCArIDMpCiAgICAgICAgdmFsIHRyYWNlID0gQXJyYXlMaXN0PEludEFycmF5PigpCiAgICAgICAgZm9yIChkIGluIDAuLmxpbWl0KSB7CiAgICAgICAgICAgIHRyYWNlICs9IHYuY29weU9mKCkKICAgICAgICAgICAgZm9yIChrIGluIC1kLi5kIHN0ZXAgMikgewogICAgICAgICAgICAgICAgdmFyIHggPSBpZiAoayA9PSAtZCB8fCAoayAhPSBkICYmIHZbb2Zmc2V0ICsgayAtIDFdIDwgdltvZmZzZXQgKyBrICsgMV0pKSB2W29mZnNldCArIGsgKyAxXSBlbHNlIHZbb2Zmc2V0ICsgayAtIDFdICsgMQogICAgICAgICAgICAgICAgdmFyIHkgPSB4IC0gawogICAgICAgICAgICAgICAgd2hpbGUgKHggPCBuICYmIHkgPCBtICYmIGFbeF0gPT0gYlt5XSkgewogICAgICAgICAgICAgICAgICAgIHgrKwogICAgICAgICAgICAgICAgICAgIHkrKwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdltvZmZzZXQgKyBrXSA9IHgKICAgICAgICAgICAgICAgIGlmICh4ID49IG4gJiYgeSA+PSBtKSByZXR1cm4gYmFja3RyYWNrKHRyYWNlLCBhLCBiLCBvZmZzZXQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KCiAgICBwcml2YXRlIGZ1biBiYWNrdHJhY2sodHJhY2U6IExpc3Q8SW50QXJyYXk+LCBhOiBMaXN0PFN0cmluZz4sIGI6IExpc3Q8U3RyaW5nPiwgb2Zmc2V0OiBJbnQpOiBMaXN0PEVkaXQ+IHsKICAgICAgICB2YWwgZWRpdHMgPSBBcnJheUxpc3Q8RWRpdD4oKQogICAgICAgIHZhciB4ID0gYS5zaXplCiAgICAgICAgdmFyIHkgPSBiLnNpemUKICAgICAgICBmb3IgKGQgaW4gdHJhY2UubGFzdEluZGV4IGRvd25UbyAwKSB7CiAgICAgICAgICAgIHZhbCB2ID0gdHJhY2VbZF0KICAgICAgICAgICAgdmFsIGsgPSB4IC0geQogICAgICAgICAgICB2YWwgcHJldmlvdXNLID0gaWYgKGsgPT0gLWQgfHwgKGsgIT0gZCAmJiB2W29mZnNldCArIGsgLSAxXSA8IHZbb2Zmc2V0ICsgayArIDFdKSkgayArIDEgZWxzZSBrIC0gMQogICAgICAgICAgICB2YWwgcHJldmlvdXNYID0gdltvZmZzZXQgKyBwcmV2aW91c0tdCiAgICAgICAgICAgIHZhbCBwcmV2aW91c1kgPSBwcmV2aW91c1ggLSBwcmV2aW91c0sKICAgICAgICAgICAgd2hpbGUgKHggPiBwcmV2aW91c1ggJiYgeSA+IHByZXZpb3VzWSkgewogICAgICAgICAgICAgICAgZWRpdHMgKz0gRWRpdC5LZWVwKGFbeCAtIDFdKQogICAgICAgICAgICAgICAgeC0tCiAgICAgICAgICAgICAgICB5LS0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoZCA+IDApIHsKICAgICAgICAgICAgICAgIGlmICh4ID09IHByZXZpb3VzWCkgZWRpdHMgKz0gRWRpdC5BZGQoYlt5IC0gMV0pIGVsc2UgZWRpdHMgKz0gRWRpdC5SZW1vdmUoYVt4IC0gMV0pCiAgICAgICAgICAgIH0KICAgICAgICAgICAgeCA9IHByZXZpb3VzWAogICAgICAgICAgICB5ID0gcHJldmlvdXNZCiAgICAgICAgfQogICAgICAgIGVkaXRzLnJldmVyc2UoKQogICAgICAgIHJldHVybiBlZGl0cwogICAgfQp9Cg==
+package dev.huecoder.md3agent.data.changes
+
+import kotlin.math.min
+
+enum class DiffKind { SAME, ADDED, REMOVED }
+
+data class DiffLine(val kind: DiffKind, val text: String, val oldNumber: Int?, val newNumber: Int?)
+
+sealed interface DiffRow {
+    data class Line(val line: DiffLine) : DiffRow
+
+    data class Collapsed(val from: Int, val count: Int) : DiffRow
+}
+
+data class DiffCounts(val added: Int, val removed: Int) {
+    val isEmpty: Boolean get() = added == 0 && removed == 0
+}
+
+object LineDiff {
+    private const val MAX_EDITS = 2_000
+
+    fun splitLines(text: String): List<String> {
+        if (text.isEmpty()) return emptyList()
+        val lines = text.split('\n').map { it.removeSuffix("\r") }
+        return if (text.endsWith('\n')) lines.dropLast(1) else lines
+    }
+
+    fun compute(old: List<String>, new: List<String>): List<DiffLine> {
+        val prefix = commonPrefix(old, new)
+        val suffix = commonSuffix(old, new, prefix)
+        val oldMiddle = old.subList(prefix, old.size - suffix)
+        val newMiddle = new.subList(prefix, new.size - suffix)
+        val edits = if (oldMiddle.isEmpty() || newMiddle.isEmpty()) wholesale(oldMiddle, newMiddle) else myers(oldMiddle, newMiddle) ?: wholesale(oldMiddle, newMiddle)
+        return numbered(old.subList(0, prefix), edits, old.subList(old.size - suffix, old.size))
+    }
+
+    fun counts(lines: List<DiffLine>) = DiffCounts(lines.count { it.kind == DiffKind.ADDED }, lines.count { it.kind == DiffKind.REMOVED })
+
+    fun rows(lines: List<DiffLine>, context: Int?, expanded: Set<Int> = emptySet()): List<DiffRow> {
+        if (context == null) return lines.map(DiffRow::Line)
+        val visible = BooleanArray(lines.size)
+        lines.forEachIndexed { index, line ->
+            if (line.kind != DiffKind.SAME) {
+                for (near in maxOf(0, index - context)..min(lines.lastIndex, index + context)) visible[near] = true
+            }
+        }
+        val rows = mutableListOf<DiffRow>()
+        var index = 0
+        while (index < lines.size) {
+            if (visible[index]) {
+                rows += DiffRow.Line(lines[index])
+                index++
+                continue
+            }
+            val start = index
+            while (index < lines.size && !visible[index]) index++
+            if (start in expanded) {
+                for (hidden in start until index) rows += DiffRow.Line(lines[hidden])
+            } else {
+                rows += DiffRow.Collapsed(start, index - start)
+            }
+        }
+        return rows
+    }
+
+    private sealed interface Edit {
+        data class Keep(val text: String) : Edit
+
+        data class Add(val text: String) : Edit
+
+        data class Remove(val text: String) : Edit
+    }
+
+    private fun commonPrefix(old: List<String>, new: List<String>): Int {
+        var length = 0
+        while (length < old.size && length < new.size && old[length] == new[length]) length++
+        return length
+    }
+
+    private fun commonSuffix(old: List<String>, new: List<String>, prefix: Int): Int {
+        var length = 0
+        while (length < old.size - prefix && length < new.size - prefix && old[old.size - 1 - length] == new[new.size - 1 - length]) length++
+        return length
+    }
+
+    private fun wholesale(old: List<String>, new: List<String>): List<Edit> = old.map(Edit::Remove) + new.map(Edit::Add)
+
+    private fun numbered(head: List<String>, edits: List<Edit>, tail: List<String>): List<DiffLine> {
+        val lines = ArrayList<DiffLine>(head.size + edits.size + tail.size)
+        var oldNumber = 1
+        var newNumber = 1
+        head.forEach { lines += DiffLine(DiffKind.SAME, it, oldNumber++, newNumber++) }
+        edits.forEach { edit ->
+            lines += when (edit) {
+                is Edit.Keep -> DiffLine(DiffKind.SAME, edit.text, oldNumber++, newNumber++)
+                is Edit.Add -> DiffLine(DiffKind.ADDED, edit.text, null, newNumber++)
+                is Edit.Remove -> DiffLine(DiffKind.REMOVED, edit.text, oldNumber++, null)
+            }
+        }
+        tail.forEach { lines += DiffLine(DiffKind.SAME, it, oldNumber++, newNumber++) }
+        return lines
+    }
+
+    private fun myers(a: List<String>, b: List<String>): List<Edit>? {
+        val n = a.size
+        val m = b.size
+        val limit = min(n + m, MAX_EDITS)
+        val offset = limit + 1
+        val v = IntArray(2 * limit + 3)
+        val trace = ArrayList<IntArray>()
+        for (d in 0..limit) {
+            trace += v.copyOf()
+            for (k in -d..d step 2) {
+                var x = if (k == -d || (k != d && v[offset + k - 1] < v[offset + k + 1])) v[offset + k + 1] else v[offset + k - 1] + 1
+                var y = x - k
+                while (x < n && y < m && a[x] == b[y]) {
+                    x++
+                    y++
+                }
+                v[offset + k] = x
+                if (x >= n && y >= m) return backtrack(trace, a, b, offset)
+            }
+        }
+        return null
+    }
+
+    private fun backtrack(trace: List<IntArray>, a: List<String>, b: List<String>, offset: Int): List<Edit> {
+        val edits = ArrayList<Edit>()
+        var x = a.size
+        var y = b.size
+        for (d in trace.lastIndex downTo 0) {
+            val v = trace[d]
+            val k = x - y
+            val previousK = if (k == -d || (k != d && v[offset + k - 1] < v[offset + k + 1])) k + 1 else k - 1
+            val previousX = v[offset + previousK]
+            val previousY = previousX - previousK
+            while (x > previousX && y > previousY) {
+                edits += Edit.Keep(a[x - 1])
+                x--
+                y--
+            }
+            if (d > 0) {
+                if (x == previousX) edits += Edit.Add(b[y - 1]) else edits += Edit.Remove(a[x - 1])
+            }
+            x = previousX
+            y = previousY
+        }
+        edits.reverse()
+        return edits
+    }
+}

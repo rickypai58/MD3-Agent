@@ -1,1 +1,10 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5tZWRpYQoKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmZpbGVzLlJlbW90ZUltYWdlcwppbXBvcnQgamF2YS5pby5GaWxlCgpkYXRhIGNsYXNzIE1lZGlhU291cmNlKHZhbCBsb2NhdGlvbjogU3RyaW5nKSB7CiAgICB2YWwgZmlsZTogRmlsZT8gPSBSZW1vdGVJbWFnZXMubG9jYWxGaWxlKGxvY2F0aW9uKQoKICAgIHZhbCBpc1BsYXlhYmxlOiBCb29sZWFuID0gZmlsZSAhPSBudWxsIHx8IGxvY2F0aW9uLnN0YXJ0c1dpdGgoImh0dHA6Ly8iKSB8fCBsb2NhdGlvbi5zdGFydHNXaXRoKCJodHRwczovLyIpCn0K
+package dev.huecoder.md3agent.data.media
+
+import dev.huecoder.md3agent.data.files.RemoteImages
+import java.io.File
+
+data class MediaSource(val location: String) {
+    val file: File? = RemoteImages.localFile(location)
+
+    val isPlayable: Boolean = file != null || location.startsWith("http://") || location.startsWith("https://")
+}

@@ -1,1 +1,19 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkFsZXJ0RGlhbG9nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0QnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5SCgpAQ29tcG9zYWJsZQpmdW4gRGVsZXRlQ29uZmlybURpYWxvZyh0aXRsZTogU3RyaW5nLCBjb25maXJtTGFiZWw6IFN0cmluZywgb25Db25maXJtOiAoKSAtPiBVbml0LCBvbkRpc21pc3M6ICgpIC0+IFVuaXQpIHsKICAgIEFsZXJ0RGlhbG9nKAogICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSBvbkRpc21pc3MsCiAgICAgICAgdGl0bGUgPSB7IFRleHQodGl0bGUpIH0sCiAgICAgICAgY29uZmlybUJ1dHRvbiA9IHsgVGV4dEJ1dHRvbihvbkNsaWNrID0gb25Db25maXJtKSB7IFRleHQoY29uZmlybUxhYmVsLCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuZXJyb3IpIH0gfSwKICAgICAgICBkaXNtaXNzQnV0dG9uID0geyBUZXh0QnV0dG9uKG9uQ2xpY2sgPSBvbkRpc21pc3MpIHsgVGV4dChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5ob21lX2RlbGV0ZV9jaGF0X2NhbmNlbCkpIH0gfSwKICAgICkKfQo=
+package dev.huecoder.md3agent.ui.components
+
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.res.stringResource
+import dev.huecoder.md3agent.R
+
+@Composable
+fun DeleteConfirmDialog(title: String, confirmLabel: String, onConfirm: () -> Unit, onDismiss: () -> Unit) {
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(title) },
+        confirmButton = { TextButton(onClick = onConfirm) { Text(confirmLabel, color = MaterialTheme.colorScheme.error) } },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.home_delete_chat_cancel)) } },
+    )
+}

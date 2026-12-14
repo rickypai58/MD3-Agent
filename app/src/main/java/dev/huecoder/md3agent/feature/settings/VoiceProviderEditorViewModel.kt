@@ -1,1 +1,163 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5WaWV3TW9kZWwKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS52aWV3TW9kZWxTY29wZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LlIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkFwaUZvcm1hdAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuSGVhZGVyRW50cnkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlByb3ZpZGVyUHJvZmlsZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuU2V0dGluZ3NSZXBvc2l0b3J5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Wb2ljZVByb3ZpZGVyCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Wb2ljZVB1cnBvc2UKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0uTW9kZWxDYXRhbG9nQ2xpZW50CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlNwZWVjaFZvaWNlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlZvaWNlTGlzdENsaWVudAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5tb2RlbHMuTW9kZWxJbmZvCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkudGV4dC5VaVRleHQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lk11dGFibGVTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmFzU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IG9raHR0cDMuSHR0cFVybC5Db21wYW5pb24udG9IdHRwVXJsT3JOdWxsCgpkYXRhIGNsYXNzIFZvaWNlUHJvdmlkZXJGb3JtKAogICAgdmFsIGlkOiBTdHJpbmcsCiAgICB2YWwgaXNOZXc6IEJvb2xlYW4sCiAgICB2YWwgcHVycG9zZTogVm9pY2VQdXJwb3NlID0gVm9pY2VQdXJwb3NlLlJFQ09HTklUSU9OLAogICAgdmFsIG5hbWU6IFN0cmluZyA9ICIiLAogICAgdmFsIGJhc2VVcmw6IFN0cmluZyA9ICIiLAogICAgdmFsIGFwaUtleTogU3RyaW5nID0gIiIsCiAgICB2YWwgaGVhZGVyczogTGlzdDxIZWFkZXJFbnRyeT4gPSBlbXB0eUxpc3QoKSwKICAgIHZhbCB0cmFuc2NyaXB0aW9uTW9kZWw6IFN0cmluZyA9IFZvaWNlUHJvdmlkZXIuREVGQVVMVF9UUkFOU0NSSVBUSU9OX01PREVMLAogICAgdmFsIHNwZWVjaE1vZGVsOiBTdHJpbmcgPSBWb2ljZVByb3ZpZGVyLkRFRkFVTFRfU1BFRUNIX01PREVMLAogICAgdmFsIHNwZWVjaFZvaWNlOiBTdHJpbmcgPSBWb2ljZVByb3ZpZGVyLkRFRkFVTFRfU1BFRUNIX1ZPSUNFLAogICAgdmFsIHNwZWVjaFZvaWNlTmFtZTogU3RyaW5nID0gIiIsCiAgICB2YWwgZm9ybWF0OiBBcGlGb3JtYXQgPSBBcGlGb3JtYXQuT1BFTkFJLAopIHsKICAgIGZ1biB3aXRoRm9ybWF0KG5leHQ6IEFwaUZvcm1hdCk6IFZvaWNlUHJvdmlkZXJGb3JtIHsKICAgICAgICB2YWwgdm9pY2UgPSBzcGVlY2hWb2ljZS5hZG9wdChWb2ljZVByb3ZpZGVyLmRlZmF1bHRTcGVlY2hWb2ljZShmb3JtYXQpLCBWb2ljZVByb3ZpZGVyLmRlZmF1bHRTcGVlY2hWb2ljZShuZXh0KSkKICAgICAgICByZXR1cm4gY29weSgKICAgICAgICAgICAgZm9ybWF0ID0gbmV4dCwKICAgICAgICAgICAgYmFzZVVybCA9IG5leHQuYWRvcHRCYXNlVXJsKGJhc2VVcmwpLAogICAgICAgICAgICB0cmFuc2NyaXB0aW9uTW9kZWwgPSB0cmFuc2NyaXB0aW9uTW9kZWwuYWRvcHQoVm9pY2VQcm92aWRlci5kZWZhdWx0VHJhbnNjcmlwdGlvbk1vZGVsKGZvcm1hdCksIFZvaWNlUHJvdmlkZXIuZGVmYXVsdFRyYW5zY3JpcHRpb25Nb2RlbChuZXh0KSksCiAgICAgICAgICAgIHNwZWVjaE1vZGVsID0gc3BlZWNoTW9kZWwuYWRvcHQoVm9pY2VQcm92aWRlci5kZWZhdWx0U3BlZWNoTW9kZWwoZm9ybWF0KSwgVm9pY2VQcm92aWRlci5kZWZhdWx0U3BlZWNoTW9kZWwobmV4dCkpLAogICAgICAgICAgICBzcGVlY2hWb2ljZSA9IHZvaWNlLAogICAgICAgICAgICBzcGVlY2hWb2ljZU5hbWUgPSBzcGVlY2hWb2ljZU5hbWUudGFrZUlmIHsgdm9pY2UgPT0gc3BlZWNoVm9pY2UgfS5vckVtcHR5KCksCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIFN0cmluZy5hZG9wdChvbGREZWZhdWx0OiBTdHJpbmcsIG5ld0RlZmF1bHQ6IFN0cmluZykgPSBpZiAoaXNCbGFuaygpIHx8IHRoaXMgPT0gb2xkRGVmYXVsdCkgbmV3RGVmYXVsdCBlbHNlIHRoaXMKCiAgICB2YWwgYmFzZVVybEVycm9yOiBVaVRleHQ/CiAgICAgICAgZ2V0KCkgPSBpZiAoYmFzZVVybC5pc0JsYW5rKCkgfHwgYmFzZVVybC50cmltKCkudG9IdHRwVXJsT3JOdWxsKCkgIT0gbnVsbCkgbnVsbCBlbHNlIFVpVGV4dC5SZXNvdXJjZShSLnN0cmluZy5wcm92aWRlcl9iYXNlX3VybF9pbnZhbGlkKQoKICAgIHZhbCBjYW5TYXZlOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSBuYW1lLmlzTm90QmxhbmsoKSAmJiBiYXNlVXJsLmlzTm90QmxhbmsoKSAmJiBiYXNlVXJsRXJyb3IgPT0gbnVsbCAmJgogICAgICAgICAgICAocHVycG9zZSA9PSBWb2ljZVB1cnBvc2UuU1BFRUNIIHx8ICFmb3JtYXQuaGFzVm9pY2VNb2RlbHMgfHwgdHJhbnNjcmlwdGlvbk1vZGVsLmlzTm90QmxhbmsoKSkKCiAgICBmdW4gY29weUVuZHBvaW50KHNvdXJjZTogUHJvdmlkZXJQcm9maWxlKSA9IChpZiAoc291cmNlLmZvcm1hdC5oYXNWb2ljZSkgd2l0aEZvcm1hdChzb3VyY2UuZm9ybWF0KSBlbHNlIHRoaXMpLmNvcHkoCiAgICAgICAgbmFtZSA9IG5hbWUuaWZCbGFuayB7IHNvdXJjZS5uYW1lIH0sCiAgICAgICAgYmFzZVVybCA9IHNvdXJjZS5iYXNlVXJsLAogICAgICAgIGFwaUtleSA9IHNvdXJjZS5hcGlLZXksCiAgICAgICAgaGVhZGVycyA9IHNvdXJjZS5leHRyYUhlYWRlcnMsCiAgICApCgogICAgZnVuIHRvUHJvdmlkZXIoKSA9IFZvaWNlUHJvdmlkZXIoCiAgICAgICAgaWQgPSBpZCwKICAgICAgICBuYW1lID0gbmFtZS50cmltKCksCiAgICAgICAgYmFzZVVybCA9IGJhc2VVcmwudHJpbSgpLAogICAgICAgIGFwaUtleSA9IGFwaUtleS50cmltKCksCiAgICAgICAgZXh0cmFIZWFkZXJzID0gaGVhZGVycy5maWx0ZXIgeyBpdC5uYW1lLmlzTm90QmxhbmsoKSB9LAogICAgICAgIHRyYW5zY3JpcHRpb25Nb2RlbCA9IHRyYW5zY3JpcHRpb25Nb2RlbC50cmltKCksCiAgICAgICAgc3BlZWNoTW9kZWwgPSBzcGVlY2hNb2RlbC50cmltKCkuaWZCbGFuayB7IFZvaWNlUHJvdmlkZXIuZGVmYXVsdFNwZWVjaE1vZGVsKGZvcm1hdCkgfSwKICAgICAgICBzcGVlY2hWb2ljZSA9IHNwZWVjaFZvaWNlLnRyaW0oKS5pZkJsYW5rIHsgVm9pY2VQcm92aWRlci5kZWZhdWx0U3BlZWNoVm9pY2UoZm9ybWF0KSB9LAogICAgICAgIHNwZWVjaFZvaWNlTmFtZSA9IHNwZWVjaFZvaWNlTmFtZS50cmltKCksCiAgICAgICAgZm9ybWF0ID0gZm9ybWF0LAogICAgKQp9CgpjbGFzcyBWb2ljZVByb3ZpZGVyRWRpdG9yVmlld01vZGVsKAogICAgcHJpdmF0ZSB2YWwgcHJvdmlkZXJJZDogU3RyaW5nPywKICAgIHByaXZhdGUgdmFsIHB1cnBvc2U6IFZvaWNlUHVycG9zZSwKICAgIHByaXZhdGUgdmFsIHNldHRpbmdzOiBTZXR0aW5nc1JlcG9zaXRvcnksCiAgICBwcml2YXRlIHZhbCBjYXRhbG9nOiBNb2RlbENhdGFsb2dDbGllbnQsCiAgICBwcml2YXRlIHZhbCB2b2ljZUxpc3Q6IFZvaWNlTGlzdENsaWVudCwKKSA6IFZpZXdNb2RlbCgpIHsKICAgIHByaXZhdGUgdmFsIGRyYWZ0ID0gRm9ybURyYWZ0PFZvaWNlUHJvdmlkZXJGb3JtPih2aWV3TW9kZWxTY29wZSkKICAgIHZhbCBmb3JtOiBTdGF0ZUZsb3c8Vm9pY2VQcm92aWRlckZvcm0/PiA9IGRyYWZ0LnZhbHVlCgogICAgdmFsIGlzRGlydHk6IFN0YXRlRmxvdzxCb29sZWFuPiA9IGRyYWZ0LmlzRGlydHkKCiAgICBwcml2YXRlIHZhbCBfY2hhdFByb3ZpZGVycyA9IE11dGFibGVTdGF0ZUZsb3c8TGlzdDxQcm92aWRlclByb2ZpbGU+PihlbXB0eUxpc3QoKSkKICAgIHZhbCBjaGF0UHJvdmlkZXJzOiBTdGF0ZUZsb3c8TGlzdDxQcm92aWRlclByb2ZpbGU+PiA9IF9jaGF0UHJvdmlkZXJzLmFzU3RhdGVGbG93KCkKCiAgICBwcml2YXRlIHZhbCBtb2RlbExvYWRlciA9IENhdGFsb2dMb2FkZXIodmlld01vZGVsU2NvcGUsIFIuc3RyaW5nLnByb3ZpZGVyX21vZGVsc19mZXRjaF9mYWlsZWQpIHsgY2F0YWxvZy5saXN0TW9kZWxJbmZvKGl0LCB3aXRoRGV0YWlscyA9IHRydWUpIH0KICAgIHByaXZhdGUgdmFsIHZvaWNlTG9hZGVyID0gQ2F0YWxvZ0xvYWRlcih2aWV3TW9kZWxTY29wZSwgUi5zdHJpbmcucHJvdmlkZXJfdm9pY2VzX2ZldGNoX2ZhaWxlZCkgeyB2b2ljZUxpc3QubGlzdChpdCkgfQoKICAgIHZhbCBtb2RlbHM6IFN0YXRlRmxvdzxMb2FkZWQ8TW9kZWxJbmZvPj4gPSBtb2RlbExvYWRlci5zdGF0ZQogICAgdmFsIHZvaWNlczogU3RhdGVGbG93PExvYWRlZDxTcGVlY2hWb2ljZT4+ID0gdm9pY2VMb2FkZXIuc3RhdGUKCiAgICBpbml0IHsKICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggewogICAgICAgICAgICB2YWwgY3VycmVudCA9IHNldHRpbmdzLmN1cnJlbnQoKQogICAgICAgICAgICB2YWwgb3RoZXIgPSBpZiAocHVycG9zZSA9PSBWb2ljZVB1cnBvc2UuU1BFRUNIKSBWb2ljZVB1cnBvc2UuUkVDT0dOSVRJT04gZWxzZSBWb2ljZVB1cnBvc2UuU1BFRUNICiAgICAgICAgICAgIF9jaGF0UHJvdmlkZXJzLnZhbHVlID0gY3VycmVudC5wcm92aWRlcnMgKyBjdXJyZW50LnZvaWNlLnByb3ZpZGVyc0ZvcihvdGhlcikubWFwIHsgaXQuYXNFbmRwb2ludFByb2ZpbGUoKSB9CiAgICAgICAgICAgIHZhbCBleGlzdGluZyA9IGN1cnJlbnQudm9pY2UucHJvdmlkZXJzRm9yKHB1cnBvc2UpLmZpcnN0T3JOdWxsIHsgaXQuaWQgPT0gcHJvdmlkZXJJZCB9CiAgICAgICAgICAgIGRyYWZ0LmxvYWQoZXhpc3Rpbmc/LmxldCB7CiAgICAgICAgICAgICAgICBWb2ljZVByb3ZpZGVyRm9ybSgKICAgICAgICAgICAgICAgICAgICBpZCA9IGl0LmlkLAogICAgICAgICAgICAgICAgICAgIGlzTmV3ID0gZmFsc2UsCiAgICAgICAgICAgICAgICAgICAgcHVycG9zZSA9IHB1cnBvc2UsCiAgICAgICAgICAgICAgICAgICAgbmFtZSA9IGl0Lm5hbWUsCiAgICAgICAgICAgICAgICAgICAgYmFzZVVybCA9IGl0LmJhc2VVcmwsCiAgICAgICAgICAgICAgICAgICAgYXBpS2V5ID0gaXQuYXBpS2V5LAogICAgICAgICAgICAgICAgICAgIGhlYWRlcnMgPSBpdC5leHRyYUhlYWRlcnMsCiAgICAgICAgICAgICAgICAgICAgdHJhbnNjcmlwdGlvbk1vZGVsID0gaXQudHJhbnNjcmlwdGlvbk1vZGVsLAogICAgICAgICAgICAgICAgICAgIHNwZWVjaE1vZGVsID0gaXQuc3BlZWNoTW9kZWwsCiAgICAgICAgICAgICAgICAgICAgc3BlZWNoVm9pY2UgPSBpdC5zcGVlY2hWb2ljZSwKICAgICAgICAgICAgICAgICAgICBzcGVlY2hWb2ljZU5hbWUgPSBpdC5zcGVlY2hWb2ljZU5hbWUsCiAgICAgICAgICAgICAgICAgICAgZm9ybWF0ID0gaXQuZm9ybWF0LAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9ID86IFZvaWNlUHJvdmlkZXJGb3JtKGlkID0gc2V0dGluZ3MubmV3UHJvdmlkZXJJZCgpLCBpc05ldyA9IHRydWUsIHB1cnBvc2UgPSBwdXJwb3NlKSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGVkaXQodHJhbnNmb3JtOiAoVm9pY2VQcm92aWRlckZvcm0pIC0+IFZvaWNlUHJvdmlkZXJGb3JtKSA9IGRyYWZ0LmVkaXQodHJhbnNmb3JtKQoKICAgIGZ1biBsb2FkQ2F0YWxvZyhmb3JjZTogQm9vbGVhbiA9IGZhbHNlKSB7CiAgICAgICAgdmFsIGN1cnJlbnQgPSBkcmFmdC5jdXJyZW50Py50YWtlSWYgeyBpdC5iYXNlVXJsLmlzTm90QmxhbmsoKSAmJiBpdC5iYXNlVXJsRXJyb3IgPT0gbnVsbCB9ID86IHJldHVybgogICAgICAgIHZhbCBlbmRwb2ludCA9IGN1cnJlbnQudG9Qcm92aWRlcigpLmFzRW5kcG9pbnRQcm9maWxlKCkKICAgICAgICBpZiAoY3VycmVudC5mb3JtYXQuaGFzVm9pY2VNb2RlbHMpIG1vZGVsTG9hZGVyLmxvYWQoZW5kcG9pbnQsIGZvcmNlKQogICAgICAgIGlmIChjdXJyZW50LnB1cnBvc2UgPT0gVm9pY2VQdXJwb3NlLlNQRUVDSCkgdm9pY2VMb2FkZXIubG9hZChlbmRwb2ludCwgZm9yY2UpCiAgICB9CgogICAgZnVuIHNhdmUob25TYXZlZDogKCkgLT4gVW5pdCkgewogICAgICAgIHZhbCBjdXJyZW50ID0gZHJhZnQuY3VycmVudD8udGFrZUlmIHsgaXQuY2FuU2F2ZSB9ID86IHJldHVybgogICAgICAgIHZhbCBwcm92aWRlciA9IGN1cnJlbnQudG9Qcm92aWRlcigpCiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgc2V0dGluZ3MudXBkYXRlVm9pY2UgeyB2b2ljZSAtPgogICAgICAgICAgICAgICAgdmFsIGxpc3QgPSB2b2ljZS5wcm92aWRlcnNGb3IocHVycG9zZSkKICAgICAgICAgICAgICAgIHZhbCBleGlzdHMgPSBsaXN0LmFueSB7IGl0LmlkID09IHByb3ZpZGVyLmlkIH0KICAgICAgICAgICAgICAgIHZvaWNlLndpdGhQcm92aWRlcnMocHVycG9zZSwgaWYgKGV4aXN0cykgbGlzdC5tYXAgeyBpZiAoaXQuaWQgPT0gcHJvdmlkZXIuaWQpIHByb3ZpZGVyIGVsc2UgaXQgfSBlbHNlIGxpc3QgKyBwcm92aWRlcikKICAgICAgICAgICAgfQogICAgICAgICAgICBkcmFmdC5tYXJrU2F2ZWQoKQogICAgICAgICAgICBvblNhdmVkKCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGRlbGV0ZShvbkRlbGV0ZWQ6ICgpIC0+IFVuaXQpIHsKICAgICAgICB2YWwgaWQgPSBwcm92aWRlcklkID86IHJldHVybiBvbkRlbGV0ZWQoKQogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHNldHRpbmdzLnVwZGF0ZVZvaWNlIHsgdm9pY2UgLT4KICAgICAgICAgICAgICAgIHZhbCByZW1haW5pbmcgPSB2b2ljZS5wcm92aWRlcnNGb3IocHVycG9zZSkuZmlsdGVyTm90IHsgaXQuaWQgPT0gaWQgfQogICAgICAgICAgICAgICAgdmFsIGNsZWFuZWQgPSBpZiAocHVycG9zZSA9PSBWb2ljZVB1cnBvc2UuU1BFRUNIKSB7CiAgICAgICAgICAgICAgICAgICAgdm9pY2UuY29weShzcGVlY2hQcm92aWRlcklkID0gdm9pY2Uuc3BlZWNoUHJvdmlkZXJJZC50YWtlVW5sZXNzIHsgaXQgPT0gaWQgfSkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgdm9pY2UuY29weShhY3RpdmVQcm92aWRlcklkID0gdm9pY2UuYWN0aXZlUHJvdmlkZXJJZC50YWtlVW5sZXNzIHsgaXQgPT0gaWQgfSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGNsZWFuZWQud2l0aFByb3ZpZGVycyhwdXJwb3NlLCByZW1haW5pbmcpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgb25EZWxldGVkKCkKICAgICAgICB9CiAgICB9Cn0K
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.settings.ApiFormat
+import dev.huecoder.md3agent.data.settings.HeaderEntry
+import dev.huecoder.md3agent.data.settings.ProviderProfile
+import dev.huecoder.md3agent.data.settings.SettingsRepository
+import dev.huecoder.md3agent.data.settings.VoiceProvider
+import dev.huecoder.md3agent.data.settings.VoicePurpose
+import dev.huecoder.md3agent.llm.ModelCatalogClient
+import dev.huecoder.md3agent.llm.SpeechVoice
+import dev.huecoder.md3agent.llm.VoiceListClient
+import dev.huecoder.md3agent.llm.models.ModelInfo
+import dev.huecoder.md3agent.ui.text.UiText
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.launch
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+
+data class VoiceProviderForm(
+    val id: String,
+    val isNew: Boolean,
+    val purpose: VoicePurpose = VoicePurpose.RECOGNITION,
+    val name: String = "",
+    val baseUrl: String = "",
+    val apiKey: String = "",
+    val headers: List<HeaderEntry> = emptyList(),
+    val transcriptionModel: String = VoiceProvider.DEFAULT_TRANSCRIPTION_MODEL,
+    val speechModel: String = VoiceProvider.DEFAULT_SPEECH_MODEL,
+    val speechVoice: String = VoiceProvider.DEFAULT_SPEECH_VOICE,
+    val speechVoiceName: String = "",
+    val format: ApiFormat = ApiFormat.OPENAI,
+) {
+    fun withFormat(next: ApiFormat): VoiceProviderForm {
+        val voice = speechVoice.adopt(VoiceProvider.defaultSpeechVoice(format), VoiceProvider.defaultSpeechVoice(next))
+        return copy(
+            format = next,
+            baseUrl = next.adoptBaseUrl(baseUrl),
+            transcriptionModel = transcriptionModel.adopt(VoiceProvider.defaultTranscriptionModel(format), VoiceProvider.defaultTranscriptionModel(next)),
+            speechModel = speechModel.adopt(VoiceProvider.defaultSpeechModel(format), VoiceProvider.defaultSpeechModel(next)),
+            speechVoice = voice,
+            speechVoiceName = speechVoiceName.takeIf { voice == speechVoice }.orEmpty(),
+        )
+    }
+
+    private fun String.adopt(oldDefault: String, newDefault: String) = if (isBlank() || this == oldDefault) newDefault else this
+
+    val baseUrlError: UiText?
+        get() = if (baseUrl.isBlank() || baseUrl.trim().toHttpUrlOrNull() != null) null else UiText.Resource(R.string.provider_base_url_invalid)
+
+    val canSave: Boolean
+        get() = name.isNotBlank() && baseUrl.isNotBlank() && baseUrlError == null &&
+            (purpose == VoicePurpose.SPEECH || !format.hasVoiceModels || transcriptionModel.isNotBlank())
+
+    fun copyEndpoint(source: ProviderProfile) = (if (source.format.hasVoice) withFormat(source.format) else this).copy(
+        name = name.ifBlank { source.name },
+        baseUrl = source.baseUrl,
+        apiKey = source.apiKey,
+        headers = source.extraHeaders,
+    )
+
+    fun toProvider() = VoiceProvider(
+        id = id,
+        name = name.trim(),
+        baseUrl = baseUrl.trim(),
+        apiKey = apiKey.trim(),
+        extraHeaders = headers.filter { it.name.isNotBlank() },
+        transcriptionModel = transcriptionModel.trim(),
+        speechModel = speechModel.trim().ifBlank { VoiceProvider.defaultSpeechModel(format) },
+        speechVoice = speechVoice.trim().ifBlank { VoiceProvider.defaultSpeechVoice(format) },
+        speechVoiceName = speechVoiceName.trim(),
+        format = format,
+    )
+}
+
+class VoiceProviderEditorViewModel(
+    private val providerId: String?,
+    private val purpose: VoicePurpose,
+    private val settings: SettingsRepository,
+    private val catalog: ModelCatalogClient,
+    private val voiceList: VoiceListClient,
+) : ViewModel() {
+    private val draft = FormDraft<VoiceProviderForm>(viewModelScope)
+    val form: StateFlow<VoiceProviderForm?> = draft.value
+
+    val isDirty: StateFlow<Boolean> = draft.isDirty
+
+    private val _chatProviders = MutableStateFlow<List<ProviderProfile>>(emptyList())
+    val chatProviders: StateFlow<List<ProviderProfile>> = _chatProviders.asStateFlow()
+
+    private val modelLoader = CatalogLoader(viewModelScope, R.string.provider_models_fetch_failed) { catalog.listModelInfo(it, withDetails = true) }
+    private val voiceLoader = CatalogLoader(viewModelScope, R.string.provider_voices_fetch_failed) { voiceList.list(it) }
+
+    val models: StateFlow<Loaded<ModelInfo>> = modelLoader.state
+    val voices: StateFlow<Loaded<SpeechVoice>> = voiceLoader.state
+
+    init {
+        viewModelScope.launch {
+            val current = settings.current()
+            val other = if (purpose == VoicePurpose.SPEECH) VoicePurpose.RECOGNITION else VoicePurpose.SPEECH
+            _chatProviders.value = current.providers + current.voice.providersFor(other).map { it.asEndpointProfile() }
+            val existing = current.voice.providersFor(purpose).firstOrNull { it.id == providerId }
+            draft.load(existing?.let {
+                VoiceProviderForm(
+                    id = it.id,
+                    isNew = false,
+                    purpose = purpose,
+                    name = it.name,
+                    baseUrl = it.baseUrl,
+                    apiKey = it.apiKey,
+                    headers = it.extraHeaders,
+                    transcriptionModel = it.transcriptionModel,
+                    speechModel = it.speechModel,
+                    speechVoice = it.speechVoice,
+                    speechVoiceName = it.speechVoiceName,
+                    format = it.format,
+                )
+            } ?: VoiceProviderForm(id = settings.newProviderId(), isNew = true, purpose = purpose))
+        }
+    }
+
+    fun edit(transform: (VoiceProviderForm) -> VoiceProviderForm) = draft.edit(transform)
+
+    fun loadCatalog(force: Boolean = false) {
+        val current = draft.current?.takeIf { it.baseUrl.isNotBlank() && it.baseUrlError == null } ?: return
+        val endpoint = current.toProvider().asEndpointProfile()
+        if (current.format.hasVoiceModels) modelLoader.load(endpoint, force)
+        if (current.purpose == VoicePurpose.SPEECH) voiceLoader.load(endpoint, force)
+    }
+
+    fun save(onSaved: () -> Unit) {
+        val current = draft.current?.takeIf { it.canSave } ?: return
+        val provider = current.toProvider()
+        viewModelScope.launch {
+            settings.updateVoice { voice ->
+                val list = voice.providersFor(purpose)
+                val exists = list.any { it.id == provider.id }
+                voice.withProviders(purpose, if (exists) list.map { if (it.id == provider.id) provider else it } else list + provider)
+            }
+            draft.markSaved()
+            onSaved()
+        }
+    }
+
+    fun delete(onDeleted: () -> Unit) {
+        val id = providerId ?: return onDeleted()
+        viewModelScope.launch {
+            settings.updateVoice { voice ->
+                val remaining = voice.providersFor(purpose).filterNot { it.id == id }
+                val cleaned = if (purpose == VoicePurpose.SPEECH) {
+                    voice.copy(speechProviderId = voice.speechProviderId.takeUnless { it == id })
+                } else {
+                    voice.copy(activeProviderId = voice.activeProviderId.takeUnless { it == id })
+                }
+                cleaned.withProviders(purpose, remaining)
+            }
+            onDeleted()
+        }
+    }
+}

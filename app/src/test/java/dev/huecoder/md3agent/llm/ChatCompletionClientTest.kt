@@ -1,1 +1,233 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuSGVhZGVyRW50cnkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLk5ldHdvcmtTZXR0aW5ncwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuUHJvdmlkZXJQcm9maWxlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubmV0Lkh0dHBDbGllbnRQcm92aWRlcgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuY2FuY2VsQW5kSm9pbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmRlbGF5CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5jb2xsZWN0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5mbG93T2YKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LnRvTGlzdAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnJ1bkJsb2NraW5nCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMudGVzdC5UZXN0U2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy50ZXN0LnJ1blRlc3QKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoVGltZW91dAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbgppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbk51bGwKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLmpzb25BcnJheQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uanNvbk9iamVjdAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uanNvblByaW1pdGl2ZQppbXBvcnQgbW9ja3dlYnNlcnZlcjMuTW9ja1Jlc3BvbnNlCmltcG9ydCBtb2Nrd2Vic2VydmVyMy5Nb2NrV2ViU2VydmVyCmltcG9ydCBtb2Nrd2Vic2VydmVyMy5Tb2NrZXRFZmZlY3QKaW1wb3J0IG9yZy5qdW5pdC5BZnRlcgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5mYWlsCmltcG9ydCBvcmcuanVuaXQuQmVmb3JlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgQ2hhdENvbXBsZXRpb25DbGllbnRUZXN0IHsKICAgIHByaXZhdGUgdmFsIHNlcnZlciA9IE1vY2tXZWJTZXJ2ZXIoKQogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgY2xpZW50OiBDaGF0Q29tcGxldGlvbkNsaWVudAoKICAgIEBCZWZvcmUKICAgIGZ1biBzZXRVcCgpIHsKICAgICAgICBzZXJ2ZXIuc3RhcnQoKQogICAgICAgIGNsaWVudCA9IENoYXRDb21wbGV0aW9uQ2xpZW50KEh0dHBDbGllbnRQcm92aWRlcihmbG93T2YoTmV0d29ya1NldHRpbmdzKCkpLCBUZXN0U2NvcGUoKSkpCiAgICB9CgogICAgQEFmdGVyCiAgICBmdW4gdGVhckRvd24oKSA9IHNlcnZlci5jbG9zZSgpCgogICAgcHJpdmF0ZSBmdW4gcHJvdmlkZXIoYmFzZVVybDogU3RyaW5nID0gc2VydmVyLnVybCgiL3YxIikudG9TdHJpbmcoKSkgPSBQcm92aWRlclByb2ZpbGUoCiAgICAgICAgaWQgPSAicCIsCiAgICAgICAgbmFtZSA9ICJUZXN0IiwKICAgICAgICBiYXNlVXJsID0gYmFzZVVybCwKICAgICAgICBhcGlLZXkgPSAic2stdGVzdCIsCiAgICAgICAgZXh0cmFIZWFkZXJzID0gbGlzdE9mKEhlYWRlckVudHJ5KCJYLU9yZyIsICJvcmctMSIpKSwKICAgICkKCiAgICBwcml2YXRlIGZ1biBzc2UodmFyYXJnIGV2ZW50czogU3RyaW5nKSA9IE1vY2tSZXNwb25zZS5CdWlsZGVyKCkKICAgICAgICAuYWRkSGVhZGVyKCJDb250ZW50LVR5cGUiLCAidGV4dC9ldmVudC1zdHJlYW0iKQogICAgICAgIC5ib2R5KGV2ZW50cy5qb2luVG9TdHJpbmcoIiIpIHsgImRhdGE6ICRpdFxuXG4iIH0pCiAgICAgICAgLmJ1aWxkKCkKCiAgICBwcml2YXRlIHZhbCB0dXJucyA9IGxpc3RPZihDaGF0VHVybihDaGF0VHVybi5Sb2xlLlNZU1RFTSwgInN5cyIpLCBDaGF0VHVybihDaGF0VHVybi5Sb2xlLlVTRVIsICJoaSIpKQoKICAgIEBUZXN0CiAgICBmdW4gYHN0cmVhbXMgY29udGVudCBhbmQgcmVhc29uaW5nIGRlbHRhcyB1bnRpbCBET05FYCgpID0gcnVuVGVzdCB7CiAgICAgICAgc2VydmVyLmVucXVldWUoCiAgICAgICAgICAgIHNzZSgKICAgICAgICAgICAgICAgICIiInsiY2hvaWNlcyI6W3siZGVsdGEiOnsicmVhc29uaW5nX2NvbnRlbnQiOiJobW0ifX1dfSIiIiwKICAgICAgICAgICAgICAgICIiInsiY2hvaWNlcyI6W3siZGVsdGEiOnsiY29udGVudCI6ItCf0YDQuCJ9fV19IiIiLAogICAgICAgICAgICAgICAgIiIieyJjaG9pY2VzIjpbeyJkZWx0YSI6eyJjb250ZW50Ijoi0LLQtdGCIn0sImZpbmlzaF9yZWFzb24iOiJzdG9wIn1dfSIiIiwKICAgICAgICAgICAgICAgICJbRE9ORV0iLAogICAgICAgICAgICApLAogICAgICAgICkKCiAgICAgICAgdmFsIGV2ZW50cyA9IGNsaWVudC5zdHJlYW0ocHJvdmlkZXIoKSwgIm0tMSIsIHR1cm5zKS50b0xpc3QoKQoKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgIGxpc3RPZigKICAgICAgICAgICAgICAgIENvbXBsZXRpb25FdmVudC5SZWFzb25pbmdEZWx0YSgiaG1tIiksCiAgICAgICAgICAgICAgICBDb21wbGV0aW9uRXZlbnQuQ29udGVudERlbHRhKCLQn9GA0LgiKSwKICAgICAgICAgICAgICAgIENvbXBsZXRpb25FdmVudC5Db250ZW50RGVsdGEoItCy0LXRgiIpLAogICAgICAgICAgICAgICAgQ29tcGxldGlvbkV2ZW50LkZpbmlzaGVkKCJzdG9wIiksCiAgICAgICAgICAgICksCiAgICAgICAgICAgIGV2ZW50cywKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcmVhZHMgdGhlIHVzYWdlIGNodW5rIHRoYXQgdHJhaWxzIHRoZSBmaW5pc2ggcmVhc29uYCgpID0gcnVuVGVzdCB7CiAgICAgICAgc2VydmVyLmVucXVldWUoCiAgICAgICAgICAgIHNzZSgKICAgICAgICAgICAgICAgICIiInsiY2hvaWNlcyI6W3siZGVsdGEiOnsiY29udGVudCI6Im9rIn0sImZpbmlzaF9yZWFzb24iOiJzdG9wIn1dfSIiIiwKICAgICAgICAgICAgICAgICIiInsiY2hvaWNlcyI6W10sInVzYWdlIjp7InByb21wdF90b2tlbnMiOjEyMDAsImNvbXBsZXRpb25fdG9rZW5zIjozNCwidG90YWxfdG9rZW5zIjoxMjM0fX0iIiIsCiAgICAgICAgICAgICAgICAiW0RPTkVdIiwKICAgICAgICAgICAgKSwKICAgICAgICApCgogICAgICAgIHZhbCBldmVudHMgPSBjbGllbnQuc3RyZWFtKHByb3ZpZGVyKCksICJtLTEiLCB0dXJucykudG9MaXN0KCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKENvbXBsZXRpb25FdmVudC5Vc2FnZShUb2tlblVzYWdlKDEyMDAsIDM0KSksIGV2ZW50cy5sYXN0KCkpCiAgICAgICAgdmFsIGJvZHkgPSBKc29uLnBhcnNlVG9Kc29uRWxlbWVudChzZXJ2ZXIudGFrZVJlcXVlc3QoKS5ib2R5ISEudXRmOCgpKS5qc29uT2JqZWN0CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJ0cnVlIiwgYm9keVsic3RyZWFtX29wdGlvbnMiXSEhLmpzb25PYmplY3RbImluY2x1ZGVfdXNhZ2UiXSEhLmpzb25QcmltaXRpdmUuY29udGVudCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzZW5kcyBtb2RlbCwgbWVzc2FnZXMsIGJlYXJlciBrZXkgYW5kIGN1c3RvbSBoZWFkZXJzIHRvIGNoYXQgY29tcGxldGlvbnNgKCkgPSBydW5UZXN0IHsKICAgICAgICBzZXJ2ZXIuZW5xdWV1ZShzc2UoIltET05FXSIpKQoKICAgICAgICBjbGllbnQuc3RyZWFtKHByb3ZpZGVyKCksICJtLTEiLCB0dXJucykudG9MaXN0KCkKCiAgICAgICAgdmFsIHJlcXVlc3QgPSBzZXJ2ZXIudGFrZVJlcXVlc3QoKQogICAgICAgIGFzc2VydEVxdWFscygiL3YxL2NoYXQvY29tcGxldGlvbnMiLCByZXF1ZXN0LnVybC5lbmNvZGVkUGF0aCkKICAgICAgICBhc3NlcnRFcXVhbHMoIkJlYXJlciBzay10ZXN0IiwgcmVxdWVzdC5oZWFkZXJzWyJBdXRob3JpemF0aW9uIl0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJvcmctMSIsIHJlcXVlc3QuaGVhZGVyc1siWC1PcmciXSkKICAgICAgICB2YWwgYm9keSA9IEpzb24ucGFyc2VUb0pzb25FbGVtZW50KHJlcXVlc3QuYm9keSEhLnV0ZjgoKSkuanNvbk9iamVjdAogICAgICAgIGFzc2VydEVxdWFscygibS0xIiwgYm9keVsibW9kZWwiXSEhLmpzb25QcmltaXRpdmUuY29udGVudCkKICAgICAgICBhc3NlcnRFcXVhbHModHJ1ZSwgYm9keVsic3RyZWFtIl0hIS5qc29uUHJpbWl0aXZlLmNvbnRlbnQudG9Cb29sZWFuKCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigic3lzdGVtIiwgInVzZXIiKSwgYm9keVsibWVzc2FnZXMiXSEhLmpzb25BcnJheS5tYXAgeyBpdC5qc29uT2JqZWN0WyJyb2xlIl0hIS5qc29uUHJpbWl0aXZlLmNvbnRlbnQgfSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhY2NlcHRzIGEgYmFzZSB1cmwgdGhhdCBhbHJlYWR5IGVuZHMgd2l0aCB0aGUgZW5kcG9pbnQgcGF0aGAoKSA9IHJ1blRlc3QgewogICAgICAgIHNlcnZlci5lbnF1ZXVlKHNzZSgiW0RPTkVdIikpCgogICAgICAgIGNsaWVudC5zdHJlYW0ocHJvdmlkZXIoc2VydmVyLnVybCgiL3YxL2NoYXQvY29tcGxldGlvbnMiKS50b1N0cmluZygpKSwgIm0iLCB0dXJucykudG9MaXN0KCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIvdjEvY2hhdC9jb21wbGV0aW9ucyIsIHNlcnZlci50YWtlUmVxdWVzdCgpLnVybC5lbmNvZGVkUGF0aCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzdHJlYW0gd2l0aG91dCBmaW5pc2ggcmVhc29uIHN0aWxsIGVuZHMgd2l0aCBGaW5pc2hlZGAoKSA9IHJ1blRlc3QgewogICAgICAgIHNlcnZlci5lbnF1ZXVlKHNzZSgiIiJ7ImNob2ljZXMiOlt7ImRlbHRhIjp7ImNvbnRlbnQiOiJhIn19XX0iIiIpKQoKICAgICAgICB2YWwgZXZlbnRzID0gY2xpZW50LnN0cmVhbShwcm92aWRlcigpLCAibSIsIHR1cm5zKS50b0xpc3QoKQoKICAgICAgICBhc3NlcnRFcXVhbHMoQ29tcGxldGlvbkV2ZW50LkZpbmlzaGVkKG51bGwpLCBldmVudHMubGFzdCgpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGh0dHAgZXJyb3Igc3VyZmFjZXMgdGhlIHByb3ZpZGVyIGVycm9yIG1lc3NhZ2VgKCkgPSBydW5UZXN0IHsKICAgICAgICBzZXJ2ZXIuZW5xdWV1ZShNb2NrUmVzcG9uc2UuQnVpbGRlcigpLmNvZGUoNDAxKS5ib2R5KCIiInsiZXJyb3IiOnsibWVzc2FnZSI6ImJhZCBrZXkifX0iIiIpLmJ1aWxkKCkpCgogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGNsaWVudC5zdHJlYW0ocHJvdmlkZXIoKSwgIm0iLCB0dXJucykudG9MaXN0KCkKICAgICAgICAgICAgZmFpbCgiZXhwZWN0ZWQgUHJvdmlkZXJFeGNlcHRpb24uSHR0cCIpCiAgICAgICAgfSBjYXRjaCAoZTogUHJvdmlkZXJFeGNlcHRpb24uSHR0cCkgewogICAgICAgICAgICBhc3NlcnRFcXVhbHMoNDAxLCBlLmNvZGUpCiAgICAgICAgICAgIGFzc2VydFRydWUoZS5tZXNzYWdlISEuY29udGFpbnMoImJhZCBrZXkiKSkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZXJyb3IgZXZlbnQgaW5zaWRlIHRoZSBzdHJlYW0gZmFpbHMgdGhlIGZsb3dgKCkgPSBydW5UZXN0IHsKICAgICAgICBzZXJ2ZXIuZW5xdWV1ZShzc2UoIiIieyJlcnJvciI6eyJtZXNzYWdlIjoib3ZlcmxvYWRlZCJ9fSIiIikpCgogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGNsaWVudC5zdHJlYW0ocHJvdmlkZXIoKSwgIm0iLCB0dXJucykudG9MaXN0KCkKICAgICAgICAgICAgZmFpbCgiZXhwZWN0ZWQgUHJvdmlkZXJFeGNlcHRpb24uSHR0cCIpCiAgICAgICAgfSBjYXRjaCAoZTogUHJvdmlkZXJFeGNlcHRpb24uSHR0cCkgewogICAgICAgICAgICBhc3NlcnRUcnVlKGUubWVzc2FnZSEhLmNvbnRhaW5zKCJvdmVybG9hZGVkIikpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0KGV4cGVjdGVkID0gUHJvdmlkZXJFeGNlcHRpb24uSW52YWxpZENvbmZpZ3VyYXRpb246OmNsYXNzKQogICAgZnVuIGBpbnZhbGlkIGJhc2UgdXJsIGlzIHJlamVjdGVkIGJlZm9yZSBhbnkgcmVxdWVzdGAoKSA9IHJ1blRlc3QgewogICAgICAgIGNsaWVudC5zdHJlYW0ocHJvdmlkZXIoIm5vdCBhIHVybCIpLCAibSIsIHR1cm5zKS50b0xpc3QoKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHN0cmVhbWVkIHRvb2wgY2FsbCBmcmFnbWVudHMgYXJlIGVtaXR0ZWQgYW5kIHJlYXNzZW1ibGUgaW50byBvbmUgY2FsbGAoKSA9IHJ1blRlc3QgewogICAgICAgIHNlcnZlci5lbnF1ZXVlKAogICAgICAgICAgICBzc2UoCiAgICAgICAgICAgICAgICAiIiJ7ImNob2ljZXMiOlt7ImRlbHRhIjp7InRvb2xfY2FsbHMiOlt7ImluZGV4IjowLCJpZCI6ImNhbGxfMSIsInR5cGUiOiJmdW5jdGlvbiIsImZ1bmN0aW9uIjp7Im5hbWUiOiJnZXRfd2VhdGhlciIsImFyZ3VtZW50cyI6IiJ9fV19fV19IiIiLAogICAgICAgICAgICAgICAgIiIieyJjaG9pY2VzIjpbeyJkZWx0YSI6eyJ0b29sX2NhbGxzIjpbeyJpbmRleCI6MCwiZnVuY3Rpb24iOnsiYXJndW1lbnRzIjoie1wibG9jYXRpb25cIjoifX1dfX1dfSIiIiwKICAgICAgICAgICAgICAgICIiInsiY2hvaWNlcyI6W3siZGVsdGEiOnsidG9vbF9jYWxscyI6W3siaW5kZXgiOjAsImZ1bmN0aW9uIjp7ImFyZ3VtZW50cyI6Ilwi0JzQvtGB0LrQstCwXCJ9In19XX0sImZpbmlzaF9yZWFzb24iOiJ0b29sX2NhbGxzIn1dfSIiIiwKICAgICAgICAgICAgICAgICJbRE9ORV0iLAogICAgICAgICAgICApLAogICAgICAgICkKCiAgICAgICAgdmFsIGFjY3VtdWxhdG9yID0gVG9vbENhbGxBY2N1bXVsYXRvcigpCiAgICAgICAgY2xpZW50LnN0cmVhbShwcm92aWRlcigpLCAibSIsIHR1cm5zKS50b0xpc3QoKS5maWx0ZXJJc0luc3RhbmNlPENvbXBsZXRpb25FdmVudC5Ub29sQ2FsbERlbHRhPigpLmZvckVhY2goYWNjdW11bGF0b3I6OmFkZCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihUb29sQ2FsbCgiY2FsbF8xIiwgImdldF93ZWF0aGVyIiwgIiIieyJsb2NhdGlvbiI6ItCc0L7RgdC60LLQsCJ9IiIiKSksIGFjY3VtdWxhdG9yLmNhbGxzKCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdG9vbHMsIHRvb2wgY2FsbCBoaXN0b3J5IGFuZCBpbWFnZXMgYXJlIHNlcmlhbGl6ZWQgaW4gT3BlbkFJIGZvcm1hdGAoKSA9IHJ1blRlc3QgewogICAgICAgIHNlcnZlci5lbnF1ZXVlKHNzZSgiW0RPTkVdIikpCiAgICAgICAgdmFsIGhpc3RvcnkgPSBsaXN0T2YoCiAgICAgICAgICAgIENoYXRUdXJuKENoYXRUdXJuLlJvbGUuVVNFUiwgItGH0YLQviDRgtGD0YI/IiwgaW1hZ2VVcmxzID0gbGlzdE9mKCJkYXRhOmltYWdlL2pwZWc7YmFzZTY0LEFBQSIpKSwKICAgICAgICAgICAgQ2hhdFR1cm4oQ2hhdFR1cm4uUm9sZS5BU1NJU1RBTlQsICIiLCB0b29sQ2FsbHMgPSBsaXN0T2YoVG9vbENhbGwoImMxIiwgInJlYWRfc2NyZWVuIiwgInt9IikpKSwKICAgICAgICAgICAgQ2hhdFR1cm4oQ2hhdFR1cm4uUm9sZS5UT09MLCAi0YLQtdC60YHRgiDRjdC60YDQsNC90LAiLCB0b29sQ2FsbElkID0gImMxIiksCiAgICAgICAgKQogICAgICAgIHZhbCB0b29sID0gVG9vbFNwZWMoInJlYWRfc2NyZWVuIiwgItCn0LjRgtCw0LXRgiDRjdC60YDQsNC9IiwgSnNvbi5wYXJzZVRvSnNvbkVsZW1lbnQoIiIieyJ0eXBlIjoib2JqZWN0IiwicHJvcGVydGllcyI6e319IiIiKS5qc29uT2JqZWN0KQoKICAgICAgICBjbGllbnQuc3RyZWFtKHByb3ZpZGVyKCksICJtIiwgaGlzdG9yeSwgbGlzdE9mKHRvb2wpKS50b0xpc3QoKQoKICAgICAgICB2YWwgYm9keSA9IEpzb24ucGFyc2VUb0pzb25FbGVtZW50KHNlcnZlci50YWtlUmVxdWVzdCgpLmJvZHkhIS51dGY4KCkpLmpzb25PYmplY3QKICAgICAgICB2YWwgbWVzc2FnZXMgPSBib2R5WyJtZXNzYWdlcyJdISEuanNvbkFycmF5Lm1hcCB7IGl0Lmpzb25PYmplY3QgfQogICAgICAgIHZhbCB1c2VyUGFydHMgPSBtZXNzYWdlc1swXVsiY29udGVudCJdISEuanNvbkFycmF5Lm1hcCB7IGl0Lmpzb25PYmplY3RbInR5cGUiXSEhLmpzb25QcmltaXRpdmUuY29udGVudCB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigidGV4dCIsICJpbWFnZV91cmwiKSwgdXNlclBhcnRzKQogICAgICAgIGFzc2VydEVxdWFscyhKc29uTnVsbCwgbWVzc2FnZXNbMV1bImNvbnRlbnQiXSkKICAgICAgICBhc3NlcnRFcXVhbHMoImMxIiwgbWVzc2FnZXNbMV1bInRvb2xfY2FsbHMiXSEhLmpzb25BcnJheVswXS5qc29uT2JqZWN0WyJpZCJdISEuanNvblByaW1pdGl2ZS5jb250ZW50KQogICAgICAgIGFzc2VydEVxdWFscygiYzEiLCBtZXNzYWdlc1syXVsidG9vbF9jYWxsX2lkIl0hIS5qc29uUHJpbWl0aXZlLmNvbnRlbnQpCiAgICAgICAgdmFsIGZ1bmN0aW9uID0gYm9keVsidG9vbHMiXSEhLmpzb25BcnJheVswXS5qc29uT2JqZWN0WyJmdW5jdGlvbiJdISEuanNvbk9iamVjdAogICAgICAgIGFzc2VydEVxdWFscygicmVhZF9zY3JlZW4iLCBmdW5jdGlvblsibmFtZSJdISEuanNvblByaW1pdGl2ZS5jb250ZW50KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHByb3ZpZGVycyB0aGF0IHNraXAgdGhlIGluZGV4IGFuZCBzZW5kIG9iamVjdCBhcmd1bWVudHMgc3RpbGwgcGFyc2VgKCkgPSBydW5UZXN0IHsKICAgICAgICBzZXJ2ZXIuZW5xdWV1ZShzc2UoIiIieyJjaG9pY2VzIjpbeyJkZWx0YSI6eyJ0b29sX2NhbGxzIjpbeyJpZCI6ImEiLCJmdW5jdGlvbiI6eyJuYW1lIjoieCIsImFyZ3VtZW50cyI6eyJrIjoxfX19XX0sImZpbmlzaF9yZWFzb24iOiJ0b29sX2NhbGxzIn1dfSIiIikpCgogICAgICAgIHZhbCBkZWx0YSA9IGNsaWVudC5zdHJlYW0ocHJvdmlkZXIoKSwgIm0iLCB0dXJucykudG9MaXN0KCkuZmlsdGVySXNJbnN0YW5jZTxDb21wbGV0aW9uRXZlbnQuVG9vbENhbGxEZWx0YT4oKS5zaW5nbGUoKQoKICAgICAgICBhc3NlcnRFcXVhbHMoQ29tcGxldGlvbkV2ZW50LlRvb2xDYWxsRGVsdGEoaW5kZXggPSAwLCBpZCA9ICJhIiwgbmFtZSA9ICJ4IiwgYXJndW1lbnRzID0gIiIieyJrIjoxfSIiIiksIGRlbHRhKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGNhbmNlbGxpbmcgdGhlIGNvbGxlY3RvciBhYm9ydHMgYSByZXF1ZXN0IHRoZSBzZXJ2ZXIgbmV2ZXIgYW5zd2Vyc2AoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICBzZXJ2ZXIuZW5xdWV1ZShNb2NrUmVzcG9uc2UuQnVpbGRlcigpLm9uUmVzcG9uc2VTdGFydChTb2NrZXRFZmZlY3QuU3RhbGwpLmJ1aWxkKCkpCiAgICAgICAgdmFsIGh0dHBDbGllbnRzID0gSHR0cENsaWVudFByb3ZpZGVyKGZsb3dPZihOZXR3b3JrU2V0dGluZ3MoKSksIFRlc3RTY29wZSgpKQogICAgICAgIHZhbCBjb2xsZWN0aW5nID0gbGF1bmNoKERpc3BhdGNoZXJzLkRlZmF1bHQpIHsgQ2hhdENvbXBsZXRpb25DbGllbnQoaHR0cENsaWVudHMpLnN0cmVhbShwcm92aWRlcigpLCAibSIsIHR1cm5zKS5jb2xsZWN0KCkgfQogICAgICAgIHNlcnZlci50YWtlUmVxdWVzdCgpCiAgICAgICAgdmFsIGRpc3BhdGNoZXIgPSBodHRwQ2xpZW50cy5jdXJyZW50KCkuZGlzcGF0Y2hlcgogICAgICAgIGFzc2VydEVxdWFscygxLCBkaXNwYXRjaGVyLnJ1bm5pbmdDYWxsc0NvdW50KCkpCgogICAgICAgIGNvbGxlY3RpbmcuY2FuY2VsQW5kSm9pbigpCgogICAgICAgIHdpdGhUaW1lb3V0KEFCT1JUX1RJTUVPVVRfTVMpIHsgd2hpbGUgKGRpc3BhdGNoZXIucnVubmluZ0NhbGxzQ291bnQoKSA+IDApIGRlbGF5KFBPTExfTVMpIH0KICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBBQk9SVF9USU1FT1VUX01TID0gMl8wMDBMCiAgICAgICAgY29uc3QgdmFsIFBPTExfTVMgPSAxMEwKICAgIH0KfQo=
+package dev.huecoder.md3agent.llm
+
+import dev.huecoder.md3agent.data.settings.HeaderEntry
+import dev.huecoder.md3agent.data.settings.NetworkSettings
+import dev.huecoder.md3agent.data.settings.ProviderProfile
+import dev.huecoder.md3agent.net.HttpClientProvider
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.cancelAndJoin
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.collect
+import kotlinx.coroutines.flow.flowOf
+import kotlinx.coroutines.flow.toList
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.test.TestScope
+import kotlinx.coroutines.test.runTest
+import kotlinx.coroutines.withTimeout
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonNull
+import kotlinx.serialization.json.jsonArray
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
+import mockwebserver3.MockResponse
+import mockwebserver3.MockWebServer
+import mockwebserver3.SocketEffect
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Assert.fail
+import org.junit.Before
+import org.junit.Test
+
+class ChatCompletionClientTest {
+    private val server = MockWebServer()
+    private lateinit var client: ChatCompletionClient
+
+    @Before
+    fun setUp() {
+        server.start()
+        client = ChatCompletionClient(HttpClientProvider(flowOf(NetworkSettings()), TestScope()))
+    }
+
+    @After
+    fun tearDown() = server.close()
+
+    private fun provider(baseUrl: String = server.url("/v1").toString()) = ProviderProfile(
+        id = "p",
+        name = "Test",
+        baseUrl = baseUrl,
+        apiKey = "sk-test",
+        extraHeaders = listOf(HeaderEntry("X-Org", "org-1")),
+    )
+
+    private fun sse(vararg events: String) = MockResponse.Builder()
+        .addHeader("Content-Type", "text/event-stream")
+        .body(events.joinToString("") { "data: $it\n\n" })
+        .build()
+
+    private val turns = listOf(ChatTurn(ChatTurn.Role.SYSTEM, "sys"), ChatTurn(ChatTurn.Role.USER, "hi"))
+
+    @Test
+    fun `streams content and reasoning deltas until DONE`() = runTest {
+        server.enqueue(
+            sse(
+                """{"choices":[{"delta":{"reasoning_content":"hmm"}}]}""",
+                """{"choices":[{"delta":{"content":"При"}}]}""",
+                """{"choices":[{"delta":{"content":"вет"},"finish_reason":"stop"}]}""",
+                "[DONE]",
+            ),
+        )
+
+        val events = client.stream(provider(), "m-1", turns).toList()
+
+        assertEquals(
+            listOf(
+                CompletionEvent.ReasoningDelta("hmm"),
+                CompletionEvent.ContentDelta("При"),
+                CompletionEvent.ContentDelta("вет"),
+                CompletionEvent.Finished("stop"),
+            ),
+            events,
+        )
+    }
+
+    @Test
+    fun `reads the usage chunk that trails the finish reason`() = runTest {
+        server.enqueue(
+            sse(
+                """{"choices":[{"delta":{"content":"ok"},"finish_reason":"stop"}]}""",
+                """{"choices":[],"usage":{"prompt_tokens":1200,"completion_tokens":34,"total_tokens":1234}}""",
+                "[DONE]",
+            ),
+        )
+
+        val events = client.stream(provider(), "m-1", turns).toList()
+
+        assertEquals(CompletionEvent.Usage(TokenUsage(1200, 34)), events.last())
+        val body = Json.parseToJsonElement(server.takeRequest().body!!.utf8()).jsonObject
+        assertEquals("true", body["stream_options"]!!.jsonObject["include_usage"]!!.jsonPrimitive.content)
+    }
+
+    @Test
+    fun `sends model, messages, bearer key and custom headers to chat completions`() = runTest {
+        server.enqueue(sse("[DONE]"))
+
+        client.stream(provider(), "m-1", turns).toList()
+
+        val request = server.takeRequest()
+        assertEquals("/v1/chat/completions", request.url.encodedPath)
+        assertEquals("Bearer sk-test", request.headers["Authorization"])
+        assertEquals("org-1", request.headers["X-Org"])
+        val body = Json.parseToJsonElement(request.body!!.utf8()).jsonObject
+        assertEquals("m-1", body["model"]!!.jsonPrimitive.content)
+        assertEquals(true, body["stream"]!!.jsonPrimitive.content.toBoolean())
+        assertEquals(listOf("system", "user"), body["messages"]!!.jsonArray.map { it.jsonObject["role"]!!.jsonPrimitive.content })
+    }
+
+    @Test
+    fun `accepts a base url that already ends with the endpoint path`() = runTest {
+        server.enqueue(sse("[DONE]"))
+
+        client.stream(provider(server.url("/v1/chat/completions").toString()), "m", turns).toList()
+
+        assertEquals("/v1/chat/completions", server.takeRequest().url.encodedPath)
+    }
+
+    @Test
+    fun `stream without finish reason still ends with Finished`() = runTest {
+        server.enqueue(sse("""{"choices":[{"delta":{"content":"a"}}]}"""))
+
+        val events = client.stream(provider(), "m", turns).toList()
+
+        assertEquals(CompletionEvent.Finished(null), events.last())
+    }
+
+    @Test
+    fun `http error surfaces the provider error message`() = runTest {
+        server.enqueue(MockResponse.Builder().code(401).body("""{"error":{"message":"bad key"}}""").build())
+
+        try {
+            client.stream(provider(), "m", turns).toList()
+            fail("expected ProviderException.Http")
+        } catch (e: ProviderException.Http) {
+            assertEquals(401, e.code)
+            assertTrue(e.message!!.contains("bad key"))
+        }
+    }
+
+    @Test
+    fun `error event inside the stream fails the flow`() = runTest {
+        server.enqueue(sse("""{"error":{"message":"overloaded"}}"""))
+
+        try {
+            client.stream(provider(), "m", turns).toList()
+            fail("expected ProviderException.Http")
+        } catch (e: ProviderException.Http) {
+            assertTrue(e.message!!.contains("overloaded"))
+        }
+    }
+
+    @Test(expected = ProviderException.InvalidConfiguration::class)
+    fun `invalid base url is rejected before any request`() = runTest {
+        client.stream(provider("not a url"), "m", turns).toList()
+    }
+
+    @Test
+    fun `streamed tool call fragments are emitted and reassemble into one call`() = runTest {
+        server.enqueue(
+            sse(
+                """{"choices":[{"delta":{"tool_calls":[{"index":0,"id":"call_1","type":"function","function":{"name":"get_weather","arguments":""}}]}}]}""",
+                """{"choices":[{"delta":{"tool_calls":[{"index":0,"function":{"arguments":"{\"location\":"}}]}}]}""",
+                """{"choices":[{"delta":{"tool_calls":[{"index":0,"function":{"arguments":"\"Москва\"}"}}]},"finish_reason":"tool_calls"}]}""",
+                "[DONE]",
+            ),
+        )
+
+        val accumulator = ToolCallAccumulator()
+        client.stream(provider(), "m", turns).toList().filterIsInstance<CompletionEvent.ToolCallDelta>().forEach(accumulator::add)
+
+        assertEquals(listOf(ToolCall("call_1", "get_weather", """{"location":"Москва"}""")), accumulator.calls())
+    }
+
+    @Test
+    fun `tools, tool call history and images are serialized in OpenAI format`() = runTest {
+        server.enqueue(sse("[DONE]"))
+        val history = listOf(
+            ChatTurn(ChatTurn.Role.USER, "что тут?", imageUrls = listOf("data:image/jpeg;base64,AAA")),
+            ChatTurn(ChatTurn.Role.ASSISTANT, "", toolCalls = listOf(ToolCall("c1", "read_screen", "{}"))),
+            ChatTurn(ChatTurn.Role.TOOL, "текст экрана", toolCallId = "c1"),
+        )
+        val tool = ToolSpec("read_screen", "Читает экран", Json.parseToJsonElement("""{"type":"object","properties":{}}""").jsonObject)
+
+        client.stream(provider(), "m", history, listOf(tool)).toList()
+
+        val body = Json.parseToJsonElement(server.takeRequest().body!!.utf8()).jsonObject
+        val messages = body["messages"]!!.jsonArray.map { it.jsonObject }
+        val userParts = messages[0]["content"]!!.jsonArray.map { it.jsonObject["type"]!!.jsonPrimitive.content }
+        assertEquals(listOf("text", "image_url"), userParts)
+        assertEquals(JsonNull, messages[1]["content"])
+        assertEquals("c1", messages[1]["tool_calls"]!!.jsonArray[0].jsonObject["id"]!!.jsonPrimitive.content)
+        assertEquals("c1", messages[2]["tool_call_id"]!!.jsonPrimitive.content)
+        val function = body["tools"]!!.jsonArray[0].jsonObject["function"]!!.jsonObject
+        assertEquals("read_screen", function["name"]!!.jsonPrimitive.content)
+    }
+
+    @Test
+    fun `providers that skip the index and send object arguments still parse`() = runTest {
+        server.enqueue(sse("""{"choices":[{"delta":{"tool_calls":[{"id":"a","function":{"name":"x","arguments":{"k":1}}}]},"finish_reason":"tool_calls"}]}"""))
+
+        val delta = client.stream(provider(), "m", turns).toList().filterIsInstance<CompletionEvent.ToolCallDelta>().single()
+
+        assertEquals(CompletionEvent.ToolCallDelta(index = 0, id = "a", name = "x", arguments = """{"k":1}"""), delta)
+    }
+
+    @Test
+    fun `cancelling the collector aborts a request the server never answers`() = runBlocking {
+        server.enqueue(MockResponse.Builder().onResponseStart(SocketEffect.Stall).build())
+        val httpClients = HttpClientProvider(flowOf(NetworkSettings()), TestScope())
+        val collecting = launch(Dispatchers.Default) { ChatCompletionClient(httpClients).stream(provider(), "m", turns).collect() }
+        server.takeRequest()
+        val dispatcher = httpClients.current().dispatcher
+        assertEquals(1, dispatcher.runningCallsCount())
+
+        collecting.cancelAndJoin()
+
+        withTimeout(ABORT_TIMEOUT_MS) { while (dispatcher.runningCallsCount() > 0) delay(POLL_MS) }
+    }
+
+    private companion object {
+        const val ABORT_TIMEOUT_MS = 2_000L
+        const val POLL_MS = 10L
+    }
+}

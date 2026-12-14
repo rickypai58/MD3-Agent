@@ -1,1 +1,81 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLm5vdGlmaWNhdGlvbnMKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucmVzLlJlc291cmNlcwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LlIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkNoaXBDb250ZW50CgpkYXRhIGNsYXNzIENoaXBVbml0cygKICAgIHZhbCBzZWNvbmQ6IFN0cmluZywKICAgIHZhbCBtaW51dGU6IFN0cmluZywKICAgIHZhbCBob3VyOiBTdHJpbmcsCiAgICB2YWwgdGhvdXNhbmQ6IFN0cmluZywKICAgIHZhbCBtaWxsaW9uOiBTdHJpbmcsCiAgICB2YWwgZGVjaW1hbDogQ2hhciwKKSB7CiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBmdW4gb2YocmVzb3VyY2VzOiBSZXNvdXJjZXMpID0gQ2hpcFVuaXRzKAogICAgICAgICAgICBzZWNvbmQgPSByZXNvdXJjZXMuZ2V0U3RyaW5nKFIuc3RyaW5nLmNoaXBfdW5pdF9zZWNvbmQpLAogICAgICAgICAgICBtaW51dGUgPSByZXNvdXJjZXMuZ2V0U3RyaW5nKFIuc3RyaW5nLmNoaXBfdW5pdF9taW51dGUpLAogICAgICAgICAgICBob3VyID0gcmVzb3VyY2VzLmdldFN0cmluZyhSLnN0cmluZy5jaGlwX3VuaXRfaG91ciksCiAgICAgICAgICAgIHRob3VzYW5kID0gcmVzb3VyY2VzLmdldFN0cmluZyhSLnN0cmluZy5jaGlwX3VuaXRfdGhvdXNhbmQpLAogICAgICAgICAgICBtaWxsaW9uID0gcmVzb3VyY2VzLmdldFN0cmluZyhSLnN0cmluZy5jaGlwX3VuaXRfbWlsbGlvbiksCiAgICAgICAgICAgIGRlY2ltYWwgPSByZXNvdXJjZXMuZ2V0U3RyaW5nKFIuc3RyaW5nLmNoaXBfZGVjaW1hbCkuZmlyc3QoKSwKICAgICAgICApCiAgICB9Cn0KCm9iamVjdCBDaGlwVGV4dCB7CiAgICBjb25zdCB2YWwgTUFYX0NIQVJTID0gNwogICAgcHJpdmF0ZSBjb25zdCB2YWwgU0VQQVJBVE9SID0gInwiCiAgICBwcml2YXRlIGNvbnN0IHZhbCBTRUNPTkRTX1BFUl9NSU5VVEUgPSA2MAogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUlOVVRFU19QRVJfSE9VUiA9IDYwCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNSUxMSVNfUEVSX1NFQ09ORCA9IDFfMDAwCiAgICBwcml2YXRlIGNvbnN0IHZhbCBFWEFDVF9CRUxPVyA9IDEwMAogICAgcHJpdmF0ZSBjb25zdCB2YWwgVEVOU19CRUxPVyA9IDFfMDAwCiAgICBwcml2YXRlIGNvbnN0IHZhbCBERUNJTUFMX1RIT1VTQU5EU19CRUxPVyA9IDEwXzAwMAogICAgcHJpdmF0ZSBjb25zdCB2YWwgVEhPVVNBTkQgPSAxXzAwMAogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUlMTElPTiA9IDFfMDAwXzAwMAogICAgcHJpdmF0ZSBjb25zdCB2YWwgREVDSU1BTF9NSUxMSU9OU19CRUxPVyA9IDEwXzAwMF8wMDAKCiAgICBmdW4gd29ya2luZyhjb250ZW50OiBDaGlwQ29udGVudCwgZWxhcHNlZE1zOiBMb25nLCB0b2tlbnM6IEludCwgdW5pdHM6IENoaXBVbml0cyk6IFN0cmluZyA9IHdoZW4gKGNvbnRlbnQpIHsKICAgICAgICBDaGlwQ29udGVudC5USU1FIC0+IGR1cmF0aW9uKGVsYXBzZWRNcywgdW5pdHMsIGNvbXBhY3QgPSBmYWxzZSkKICAgICAgICBDaGlwQ29udGVudC5UT0tFTlMgLT4gdG9rZW5zKHRva2VucywgdW5pdHMpCiAgICAgICAgQ2hpcENvbnRlbnQuVElNRV9BTkRfVE9LRU5TIC0+IGNvbWJpbmVkKGVsYXBzZWRNcywgdG9rZW5zLCB1bml0cykKICAgIH0KCiAgICBmdW4gZHVyYXRpb24oZWxhcHNlZE1zOiBMb25nLCB1bml0czogQ2hpcFVuaXRzLCBjb21wYWN0OiBCb29sZWFuKTogU3RyaW5nIHsKICAgICAgICB2YWwgc2Vjb25kcyA9IChlbGFwc2VkTXMgLyBNSUxMSVNfUEVSX1NFQ09ORCkuY29lcmNlQXRMZWFzdCgwKQogICAgICAgIHZhbCBtaW51dGVzID0gc2Vjb25kcyAvIFNFQ09ORFNfUEVSX01JTlVURQogICAgICAgIHZhbCBob3VycyA9IG1pbnV0ZXMgLyBNSU5VVEVTX1BFUl9IT1VSCiAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICBzZWNvbmRzIDwgU0VDT05EU19QRVJfTUlOVVRFIC0+ICIkc2Vjb25kcyR7dW5pdHMuc2Vjb25kfSIKICAgICAgICAgICAgbWludXRlcyA8IE1JTlVURVNfUEVSX0hPVVIgLT4KICAgICAgICAgICAgICAgIGlmIChjb21wYWN0KSAiJG1pbnV0ZXMke3VuaXRzLm1pbnV0ZX0iIGVsc2UgIiRtaW51dGVzJHt1bml0cy5taW51dGV9JHt0d29EaWdpdHMoc2Vjb25kcyAlIFNFQ09ORFNfUEVSX01JTlVURSl9JHt1bml0cy5zZWNvbmR9IgogICAgICAgICAgICBlbHNlIC0+IGlmIChjb21wYWN0KSAiJGhvdXJzJHt1bml0cy5ob3VyfSIgZWxzZSAiJGhvdXJzJHt1bml0cy5ob3VyfSR7dHdvRGlnaXRzKG1pbnV0ZXMgJSBNSU5VVEVTX1BFUl9IT1VSKX0ke3VuaXRzLm1pbnV0ZX0iCiAgICAgICAgfQogICAgfQoKICAgIGZ1biB0b2tlbnMoY291bnQ6IEludCwgdW5pdHM6IENoaXBVbml0cywgd2l0aERlY2ltYWw6IEJvb2xlYW4gPSB0cnVlKTogU3RyaW5nID0gd2hlbiB7CiAgICAgICAgY291bnQgPCBFWEFDVF9CRUxPVyAtPiAiJHtjb3VudC5jb2VyY2VBdExlYXN0KDApfSIKICAgICAgICBjb3VudCA8IFRFTlNfQkVMT1cgLT4gIiR7Y291bnQgLyAxMCAqIDEwfSIKICAgICAgICBjb3VudCA8IERFQ0lNQUxfVEhPVVNBTkRTX0JFTE9XIC0+IHNjYWxlZChjb3VudCwgVEhPVVNBTkQsIHVuaXRzLnRob3VzYW5kLCB1bml0cy5kZWNpbWFsLCB3aXRoRGVjaW1hbCkKICAgICAgICBjb3VudCA8IE1JTExJT04gLT4gIiR7Y291bnQgLyBUSE9VU0FORH0ke3VuaXRzLnRob3VzYW5kfSIKICAgICAgICBjb3VudCA8IERFQ0lNQUxfTUlMTElPTlNfQkVMT1cgLT4gc2NhbGVkKGNvdW50LCBNSUxMSU9OLCB1bml0cy5taWxsaW9uLCB1bml0cy5kZWNpbWFsLCB3aXRoRGVjaW1hbCkKICAgICAgICBlbHNlIC0+ICIke2NvdW50IC8gTUlMTElPTn0ke3VuaXRzLm1pbGxpb259IgogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvbWJpbmVkKGVsYXBzZWRNczogTG9uZywgdG9rZW5zOiBJbnQsIHVuaXRzOiBDaGlwVW5pdHMpOiBTdHJpbmcgewogICAgICAgIHZhbCB0aW1lID0gZHVyYXRpb24oZWxhcHNlZE1zLCB1bml0cywgY29tcGFjdCA9IHRydWUpCiAgICAgICAgaWYgKHRva2VucyA8PSAwKSByZXR1cm4gdGltZQogICAgICAgIHZhbCBmdWxsID0gIiR0aW1lJFNFUEFSQVRPUiR7dG9rZW5zKHRva2VucywgdW5pdHMpfSIKICAgICAgICByZXR1cm4gaWYgKGZ1bGwubGVuZ3RoIDw9IE1BWF9DSEFSUykgZnVsbCBlbHNlICIkdGltZSRTRVBBUkFUT1Ike3Rva2Vucyh0b2tlbnMsIHVuaXRzLCB3aXRoRGVjaW1hbCA9IGZhbHNlKX0iCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2NhbGVkKGNvdW50OiBJbnQsIHVuaXQ6IEludCwgc3VmZml4OiBTdHJpbmcsIGRlY2ltYWw6IENoYXIsIHdpdGhEZWNpbWFsOiBCb29sZWFuKTogU3RyaW5nIHsKICAgICAgICB2YWwgd2hvbGUgPSBjb3VudCAvIHVuaXQKICAgICAgICB2YWwgdGVudGggPSBjb3VudCAlIHVuaXQgKiAxMCAvIHVuaXQKICAgICAgICByZXR1cm4gaWYgKHdpdGhEZWNpbWFsICYmIHRlbnRoID4gMCkgIiR3aG9sZSRkZWNpbWFsJHRlbnRoJHN1ZmZpeCIgZWxzZSAiJHdob2xlJHN1ZmZpeCIKICAgIH0KCiAgICBwcml2YXRlIGZ1biB0d29EaWdpdHModmFsdWU6IExvbmcpOiBTdHJpbmcgPSB2YWx1ZS50b1N0cmluZygpLnBhZFN0YXJ0KDIsICcwJykKfQo=
+package dev.huecoder.md3agent.system.notifications
+
+import android.content.res.Resources
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.settings.ChipContent
+
+data class ChipUnits(
+    val second: String,
+    val minute: String,
+    val hour: String,
+    val thousand: String,
+    val million: String,
+    val decimal: Char,
+) {
+    companion object {
+        fun of(resources: Resources) = ChipUnits(
+            second = resources.getString(R.string.chip_unit_second),
+            minute = resources.getString(R.string.chip_unit_minute),
+            hour = resources.getString(R.string.chip_unit_hour),
+            thousand = resources.getString(R.string.chip_unit_thousand),
+            million = resources.getString(R.string.chip_unit_million),
+            decimal = resources.getString(R.string.chip_decimal).first(),
+        )
+    }
+}
+
+object ChipText {
+    const val MAX_CHARS = 7
+    private const val SEPARATOR = "|"
+    private const val SECONDS_PER_MINUTE = 60
+    private const val MINUTES_PER_HOUR = 60
+    private const val MILLIS_PER_SECOND = 1_000
+    private const val EXACT_BELOW = 100
+    private const val TENS_BELOW = 1_000
+    private const val DECIMAL_THOUSANDS_BELOW = 10_000
+    private const val THOUSAND = 1_000
+    private const val MILLION = 1_000_000
+    private const val DECIMAL_MILLIONS_BELOW = 10_000_000
+
+    fun working(content: ChipContent, elapsedMs: Long, tokens: Int, units: ChipUnits): String = when (content) {
+        ChipContent.TIME -> duration(elapsedMs, units, compact = false)
+        ChipContent.TOKENS -> tokens(tokens, units)
+        ChipContent.TIME_AND_TOKENS -> combined(elapsedMs, tokens, units)
+    }
+
+    fun duration(elapsedMs: Long, units: ChipUnits, compact: Boolean): String {
+        val seconds = (elapsedMs / MILLIS_PER_SECOND).coerceAtLeast(0)
+        val minutes = seconds / SECONDS_PER_MINUTE
+        val hours = minutes / MINUTES_PER_HOUR
+        return when {
+            seconds < SECONDS_PER_MINUTE -> "$seconds${units.second}"
+            minutes < MINUTES_PER_HOUR ->
+                if (compact) "$minutes${units.minute}" else "$minutes${units.minute}${twoDigits(seconds % SECONDS_PER_MINUTE)}${units.second}"
+            else -> if (compact) "$hours${units.hour}" else "$hours${units.hour}${twoDigits(minutes % MINUTES_PER_HOUR)}${units.minute}"
+        }
+    }
+
+    fun tokens(count: Int, units: ChipUnits, withDecimal: Boolean = true): String = when {
+        count < EXACT_BELOW -> "${count.coerceAtLeast(0)}"
+        count < TENS_BELOW -> "${count / 10 * 10}"
+        count < DECIMAL_THOUSANDS_BELOW -> scaled(count, THOUSAND, units.thousand, units.decimal, withDecimal)
+        count < MILLION -> "${count / THOUSAND}${units.thousand}"
+        count < DECIMAL_MILLIONS_BELOW -> scaled(count, MILLION, units.million, units.decimal, withDecimal)
+        else -> "${count / MILLION}${units.million}"
+    }
+
+    private fun combined(elapsedMs: Long, tokens: Int, units: ChipUnits): String {
+        val time = duration(elapsedMs, units, compact = true)
+        if (tokens <= 0) return time
+        val full = "$time$SEPARATOR${tokens(tokens, units)}"
+        return if (full.length <= MAX_CHARS) full else "$time$SEPARATOR${tokens(tokens, units, withDecimal = false)}"
+    }
+
+    private fun scaled(count: Int, unit: Int, suffix: String, decimal: Char, withDecimal: Boolean): String {
+        val whole = count / unit
+        val tenth = count % unit * 10 / unit
+        return if (withDecimal && tenth > 0) "$whole$decimal$tenth$suffix" else "$whole$suffix"
+    }
+
+    private fun twoDigits(value: Long): String = value.toString().padStart(2, '0')
+}

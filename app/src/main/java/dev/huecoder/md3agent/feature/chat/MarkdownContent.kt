@@ -1,1 +1,227 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQ2hlY2tib3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zaXRpb25Mb2NhbFByb3ZpZGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUua2V5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsRGVuc2l0eQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5zZW1hbnRpY3MuUm9sZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5zZW1hbnRpY3Mucm9sZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5zZW1hbnRpY3Muc2VtYW50aWNzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy50b2dnbGVhYmxlU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuc3RhdGUuVG9nZ2xlYWJsZVN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuU3BhblN0eWxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuVGV4dExpbmtTdHlsZXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0RGVjb3JhdGlvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuc3AKaW1wb3J0IGNvbS5taWtlcGVuei5tYXJrZG93bi5jb2lsMy5Db2lsM0ltYWdlVHJhbnNmb3JtZXJJbXBsCmltcG9ydCBjb20ubWlrZXBlbnoubWFya2Rvd24uY29tcG9zZS5jb21wb25lbnRzLk1hcmtkb3duQ29tcG9uZW50TW9kZWwKaW1wb3J0IGNvbS5taWtlcGVuei5tYXJrZG93bi5jb21wb3NlLmNvbXBvbmVudHMuTWFya2Rvd25Db21wb25lbnRzCmltcG9ydCBjb20ubWlrZXBlbnoubWFya2Rvd24uY29tcG9zZS5jb21wb25lbnRzLm1hcmtkb3duQ29tcG9uZW50cwppbXBvcnQgY29tLm1pa2VwZW56Lm1hcmtkb3duLmNvbXBvc2UuZWxlbWVudHMuaGlnaGxpZ2h0ZWRDb2RlQmxvY2sKaW1wb3J0IGNvbS5taWtlcGVuei5tYXJrZG93bi5jb21wb3NlLmVsZW1lbnRzLk1hcmtkb3duSW1hZ2UKaW1wb3J0IGNvbS5taWtlcGVuei5tYXJrZG93bi5jb21wb3NlLmVsZW1lbnRzLk1hcmtkb3duUGFyYWdyYXBoCmltcG9ydCBjb20ubWlrZXBlbnoubWFya2Rvd24uY29tcG9zZS5leHRlbmRlZHNwYW5zLkV4dGVuZGVkU3BhbnMKaW1wb3J0IGNvbS5taWtlcGVuei5tYXJrZG93bi5jb21wb3NlLmV4dGVuZGVkc3BhbnMuUm91bmRlZENvcm5lclNwYW5QYWludGVyCmltcG9ydCBjb20ubWlrZXBlbnoubWFya2Rvd24uY29tcG9zZS5lbGVtZW50cy5oaWdobGlnaHRlZENvZGVGZW5jZQppbXBvcnQgY29tLm1pa2VwZW56Lm1hcmtkb3duLm0zLk1hcmtkb3duCmltcG9ydCBjb20ubWlrZXBlbnoubWFya2Rvd24ubTMubWFya2Rvd25Db2xvcgppbXBvcnQgY29tLm1pa2VwZW56Lm1hcmtkb3duLm0zLm1hcmtkb3duVHlwb2dyYXBoeQppbXBvcnQgY29tLm1pa2VwZW56Lm1hcmtkb3duLm1vZGVsLk1hcmtkb3duQW5ub3RhdG9yCmltcG9ydCBjb20ubWlrZXBlbnoubWFya2Rvd24ubW9kZWwuTWFya2Rvd25Db2xvcnMKaW1wb3J0IGNvbS5taWtlcGVuei5tYXJrZG93bi5tb2RlbC5NYXJrZG93bkRpbWVucwppbXBvcnQgY29tLm1pa2VwZW56Lm1hcmtkb3duLm1vZGVsLk1hcmtkb3duVHlwb2dyYXBoeQppbXBvcnQgY29tLm1pa2VwZW56Lm1hcmtkb3duLm1vZGVsLm1hcmtkb3duQW5ub3RhdG9yCmltcG9ydCBjb20ubWlrZXBlbnoubWFya2Rvd24ubW9kZWwubWFya2Rvd25EaW1lbnMKaW1wb3J0IGNvbS5taWtlcGVuei5tYXJrZG93bi5tb2RlbC5tYXJrZG93bkV4dGVuZGVkU3BhbnMKaW1wb3J0IGNvbS5taWtlcGVuei5tYXJrZG93bi5tb2RlbC5TdGF0ZQppbXBvcnQgY29tLm1pa2VwZW56Lm1hcmtkb3duLm1vZGVsLnJlbWVtYmVyTWFya2Rvd25TdGF0ZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLm1hcmtkb3duLk1hcmtkb3duQmxvY2sKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5tYXJrZG93bi5NYXJrZG93bkJsb2NrcwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLm1hdGguTG9jYWxNYXRoQ29udGVudAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLnBpY3R1cmVzLlBpY3R1cmVTeW50YXgKaW1wb3J0IG9yZy5pbnRlbGxpai5tYXJrZG93bi5hc3QuZ2V0VGV4dEluTm9kZQoKQENvbXBvc2FibGUKZnVuIE1hcmtkb3duQ29udGVudCh0ZXh0OiBTdHJpbmcsIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyKSB7CiAgICB2YWwgcmVwbHkgPSByZW1lbWJlclJlcGx5TWFya2Rvd24odGV4dCkKICAgIHZhbCBibG9ja3MgPSByZW1lbWJlcihyZXBseS5tYXJrZG93bikgeyBNYXJrZG93bkJsb2Nrcy5zcGxpdChyZXBseS5tYXJrZG93bikgfQogICAgTWFya2Rvd25CbG9ja3NDb250ZW50KGJsb2NrcywgcmVwbHksIG1vZGlmaWVyKSB7IGJsb2NrIC0+CiAgICAgICAgTWFya2Rvd24oCiAgICAgICAgICAgIG1hcmtkb3duU3RhdGUgPSByZW1lbWJlck1hcmtkb3duU3RhdGUoYmxvY2subWFya2Rvd24sIHJldGFpblN0YXRlID0gdHJ1ZSksCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICAgICAgICAgIGNvbG9ycyA9IGFwcE1hcmtkb3duQ29sb3JzKCksCiAgICAgICAgICAgIHR5cG9ncmFwaHkgPSBhcHBNYXJrZG93blR5cG9ncmFwaHkoKSwKICAgICAgICAgICAgZGltZW5zID0gYXBwTWFya2Rvd25EaW1lbnMoKSwKICAgICAgICAgICAgZXh0ZW5kZWRTcGFucyA9IG1hcmtkb3duRXh0ZW5kZWRTcGFucyhyb3VuZGVkU3BhbnMpLAogICAgICAgICAgICBhbm5vdGF0b3IgPSByZXBseS5hbm5vdGF0b3IoUGxhaW5Bbm5vdGF0b3IpLAogICAgICAgICAgICBpbmxpbmVDb250ZW50ID0gcmVwbHkuaW5saW5lQ29udGVudCwKICAgICAgICAgICAgY29tcG9uZW50cyA9IGFwcE1hcmtkb3duQ29tcG9uZW50cywKICAgICAgICAgICAgaW1hZ2VUcmFuc2Zvcm1lciA9IENvaWwzSW1hZ2VUcmFuc2Zvcm1lckltcGwsCiAgICAgICAgKQogICAgfQp9CgpAQ29tcG9zYWJsZQpmdW4gTWFya2Rvd25CbG9ja3NDb250ZW50KAogICAgYmxvY2tzOiBMaXN0PE1hcmtkb3duQmxvY2s+LAogICAgcmVwbHk6IFJlcGx5TWFya2Rvd24sCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwKICAgIHRleHQ6IEBDb21wb3NhYmxlIChNYXJrZG93bkJsb2NrLlRleHQpIC0+IFVuaXQsCikgewogICAgQ29tcG9zaXRpb25Mb2NhbFByb3ZpZGVyKExvY2FsTWF0aENvbnRlbnQgcHJvdmlkZXMgcmVwbHkubWF0aCkgewogICAgICAgIENvbHVtbihtb2RpZmllci5maWxsTWF4V2lkdGgoKS50aGVuKHJlcGx5Lm1hdGgubWVhc3VyZSksIHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeShCTE9DS19HQVApKSB7CiAgICAgICAgICAgIEJsb2NrcyhibG9ja3MsIHRleHQpCiAgICAgICAgICAgIGlmIChyZXBseS5mb290bm90ZXMuaXNOb3RFbXB0eSgpKSBGb290bm90ZXNWaWV3KHJlcGx5KQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gQmxvY2tzKGJsb2NrczogTGlzdDxNYXJrZG93bkJsb2NrPiwgdGV4dDogQENvbXBvc2FibGUgKE1hcmtkb3duQmxvY2suVGV4dCkgLT4gVW5pdCkgewogICAgYmxvY2tzLmZvckVhY2hJbmRleGVkIHsgaW5kZXgsIGJsb2NrIC0+CiAgICAgICAga2V5KGluZGV4KSB7CiAgICAgICAgICAgIHdoZW4gKGJsb2NrKSB7CiAgICAgICAgICAgICAgICBpcyBNYXJrZG93bkJsb2NrLlRleHQgLT4gdGV4dChibG9jaykKICAgICAgICAgICAgICAgIGlzIE1hcmtkb3duQmxvY2suUGljdHVyZXMgLT4gUGljdHVyZUdyb3VwVmlldyhibG9jaykKICAgICAgICAgICAgICAgIGlzIE1hcmtkb3duQmxvY2suTWVkaWEgLT4gTWVkaWFWaWV3KGJsb2NrLml0ZW0pCiAgICAgICAgICAgICAgICBpcyBNYXJrZG93bkJsb2NrLkNhbGxvdXQgLT4gQ2FsbG91dFZpZXcoYmxvY2spIHsgYm9keSAtPiBOZXN0ZWRCbG9ja3MoYm9keSwgdGV4dCkgfQogICAgICAgICAgICAgICAgaXMgTWFya2Rvd25CbG9jay5EZXRhaWxzIC0+IERldGFpbHNWaWV3KGJsb2NrKSB7IGJvZHkgLT4gTmVzdGVkQmxvY2tzKGJvZHksIHRleHQpIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gTmVzdGVkQmxvY2tzKGJsb2NrczogTGlzdDxNYXJrZG93bkJsb2NrPiwgdGV4dDogQENvbXBvc2FibGUgKE1hcmtkb3duQmxvY2suVGV4dCkgLT4gVW5pdCkgewogICAgQ29sdW1uKE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLCB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoQkxPQ0tfR0FQKSkgeyBCbG9ja3MoYmxvY2tzLCB0ZXh0KSB9Cn0KCkBDb21wb3NhYmxlCmZ1biBNYXJrZG93bkNvbnRlbnQocGFyc2VkOiBTdGF0ZSwgYW5ub3RhdG9yOiBNYXJrZG93bkFubm90YXRvciwgcmVwbHk6IFJlcGx5TWFya2Rvd24sIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLCBjb21wYWN0OiBCb29sZWFuID0gZmFsc2UpIHsKICAgIE1hcmtkb3duKAogICAgICAgIHN0YXRlID0gcGFyc2VkLAogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICAgICAgY29sb3JzID0gYXBwTWFya2Rvd25Db2xvcnMoY29tcGFjdCksCiAgICAgICAgdHlwb2dyYXBoeSA9IGFwcE1hcmtkb3duVHlwb2dyYXBoeShjb21wYWN0KSwKICAgICAgICBkaW1lbnMgPSBhcHBNYXJrZG93bkRpbWVucygpLAogICAgICAgIGV4dGVuZGVkU3BhbnMgPSBtYXJrZG93bkV4dGVuZGVkU3BhbnMocm91bmRlZFNwYW5zKSwKICAgICAgICBhbm5vdGF0b3IgPSByZXBseS5hbm5vdGF0b3IoYW5ub3RhdG9yKSwKICAgICAgICBpbmxpbmVDb250ZW50ID0gcmVwbHkuaW5saW5lQ29udGVudCwKICAgICAgICBjb21wb25lbnRzID0gYXBwTWFya2Rvd25Db21wb25lbnRzLAogICAgICAgIGltYWdlVHJhbnNmb3JtZXIgPSBDb2lsM0ltYWdlVHJhbnNmb3JtZXJJbXBsLAogICAgKQp9Cgp2YWwgUGxhaW5Bbm5vdGF0b3I6IE1hcmtkb3duQW5ub3RhdG9yID0gbWFya2Rvd25Bbm5vdGF0b3IoKQoKcHJpdmF0ZSB2YWwgcm91bmRlZFNwYW5zOiBAQ29tcG9zYWJsZSAoKSAtPiBFeHRlbmRlZFNwYW5zID0gewogICAgcmVtZW1iZXIgewogICAgICAgIEV4dGVuZGVkU3BhbnMoCiAgICAgICAgICAgIFJvdW5kZWRDb3JuZXJTcGFuUGFpbnRlcigKICAgICAgICAgICAgICAgIGNvcm5lclJhZGl1cyA9IElOTElORV9DT1JORVIsCiAgICAgICAgICAgICAgICBwYWRkaW5nID0gUm91bmRlZENvcm5lclNwYW5QYWludGVyLlRleHRQYWRkaW5nVmFsdWVzKGhvcml6b250YWwgPSBJTkxJTkVfUEFERElORywgdmVydGljYWwgPSBJTkxJTkVfUEFERElORyksCiAgICAgICAgICAgICksCiAgICAgICAgKQogICAgfQp9Cgpwcml2YXRlIHZhbCBhcHBNYXJrZG93bkNvbXBvbmVudHM6IE1hcmtkb3duQ29tcG9uZW50cyA9IG1hcmtkb3duQ29tcG9uZW50cygKICAgIGNvZGVGZW5jZSA9IGhpZ2hsaWdodGVkQ29kZUZlbmNlLAogICAgY29kZUJsb2NrID0gaGlnaGxpZ2h0ZWRDb2RlQmxvY2ssCiAgICBpbWFnZSA9IHsgbW9kZWwgLT4gSW5UZXh0UGljdHVyZShtb2RlbCkgfSwKICAgIHBhcmFncmFwaCA9IHsgbW9kZWwgLT4gRm9ybXVsYVBhcmFncmFwaChtb2RlbCkgfSwKICAgIHRhYmxlID0geyBtb2RlbCAtPiBDaGF0VGFibGUobW9kZWwpIH0sCiAgICBjaGVja2JveCA9IHsgbW9kZWwgLT4gVGFza0NoZWNrYm94KG1vZGVsKSB9LAogICAgYmxvY2tRdW90ZSA9IHsgbW9kZWwgLT4gUXVvdGVCbG9jayhtb2RlbCkgfSwKICAgIGhvcml6b250YWxSdWxlID0geyBSb3VuZGVkUnVsZSgpIH0sCikKCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIFRhc2tDaGVja2JveChtb2RlbDogTWFya2Rvd25Db21wb25lbnRNb2RlbCkgewogICAgdmFsIGNoZWNrZWQgPSBtb2RlbC5ub2RlLmdldFRleHRJbk5vZGUobW9kZWwuY29udGVudCkuY29udGFpbnMoQ0hFQ0tFRF9NQVJLLCBpZ25vcmVDYXNlID0gdHJ1ZSkKICAgIHZhbCBsaW5lSGVpZ2h0ID0gbW9kZWwudHlwb2dyYXBoeS50ZXh0LmxpbmVIZWlnaHQKICAgIHZhbCBsaW5lTW9kaWZpZXIgPSBpZiAobGluZUhlaWdodC5pc1NwKSBNb2RpZmllci5oZWlnaHQod2l0aChMb2NhbERlbnNpdHkuY3VycmVudCkgeyBsaW5lSGVpZ2h0LnRvRHAoKSB9KSBlbHNlIE1vZGlmaWVyCiAgICBCb3gobGluZU1vZGlmaWVyLCBjb250ZW50QWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclN0YXJ0KSB7CiAgICAgICAgQ2hlY2tib3goCiAgICAgICAgICAgIGNoZWNrZWQgPSBjaGVja2VkLAogICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSBudWxsLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAucGFkZGluZyhlbmQgPSBDSEVDS0JPWF9HQVApCiAgICAgICAgICAgICAgICAuc2VtYW50aWNzIHsKICAgICAgICAgICAgICAgICAgICByb2xlID0gUm9sZS5DaGVja2JveAogICAgICAgICAgICAgICAgICAgIHRvZ2dsZWFibGVTdGF0ZSA9IFRvZ2dsZWFibGVTdGF0ZShjaGVja2VkKQogICAgICAgICAgICAgICAgfSwKICAgICAgICApCiAgICB9Cn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIEZvcm11bGFQYXJhZ3JhcGgobW9kZWw6IE1hcmtkb3duQ29tcG9uZW50TW9kZWwpIHsKICAgIHZhbCBzdHlsZSA9IG1vZGVsLnR5cG9ncmFwaHkucGFyYWdyYXBoCiAgICB2YWwgbWF0aCA9IExvY2FsTWF0aENvbnRlbnQuY3VycmVudAogICAgdmFsIHBhcmFncmFwaCA9IG1vZGVsLmNvbnRlbnQuc3Vic3RyaW5nKG1vZGVsLm5vZGUuc3RhcnRPZmZzZXQsIG1vZGVsLm5vZGUuZW5kT2Zmc2V0KQogICAgdmFsIGZpdHRlZCA9IGlmIChtYXRoID09IG51bGwpIHN0eWxlIGVsc2Ugc3R5bGUuY29weShsaW5lSGVpZ2h0ID0gbWF0aC5saW5lSGVpZ2h0Rm9yKHBhcmFncmFwaCwgc3R5bGUubGluZUhlaWdodCkpCiAgICBNYXJrZG93blBhcmFncmFwaChtb2RlbC5jb250ZW50LCBtb2RlbC5ub2RlLCBzdHlsZSA9IGZpdHRlZCkKfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gSW5UZXh0UGljdHVyZShtb2RlbDogTWFya2Rvd25Db21wb25lbnRNb2RlbCkgewogICAgdmFsIHBpY3R1cmUgPSBQaWN0dXJlU3ludGF4LnNpbmdsZShtb2RlbC5jb250ZW50LnN1YnN0cmluZyhtb2RlbC5ub2RlLnN0YXJ0T2Zmc2V0LCBtb2RlbC5ub2RlLmVuZE9mZnNldCkpCiAgICBpZiAocGljdHVyZSAhPSBudWxsKSBTaW5nbGVQaWN0dXJlVmlldyhwaWN0dXJlKSBlbHNlIE1hcmtkb3duSW1hZ2UobW9kZWwuY29udGVudCwgbW9kZWwubm9kZSkKfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gYXBwTWFya2Rvd25Db2xvcnMoY29tcGFjdDogQm9vbGVhbiA9IGZhbHNlKTogTWFya2Rvd25Db2xvcnMgewogICAgdmFsIGNvbG9ycyA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUKICAgIHJldHVybiBtYXJrZG93bkNvbG9yKAogICAgICAgIHRleHQgPSBpZiAoY29tcGFjdCkgY29sb3JzLm9uU3VyZmFjZVZhcmlhbnQgZWxzZSBjb2xvcnMub25TdXJmYWNlLAogICAgICAgIGNvZGVCYWNrZ3JvdW5kID0gY29sb3JzLnN1cmZhY2VDb250YWluZXJIaWdoZXN0LAogICAgICAgIGlubGluZUNvZGVCYWNrZ3JvdW5kID0gY29sb3JzLm9uU3VyZmFjZS5jb3B5KGFscGhhID0gSU5MSU5FX0NPREVfQUxQSEEpLAogICAgKQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBhcHBNYXJrZG93bkRpbWVucygpOiBNYXJrZG93bkRpbWVucyA9IG1hcmtkb3duRGltZW5zKGNvZGVCYWNrZ3JvdW5kQ29ybmVyU2l6ZSA9IE1BUktET1dOX0JMT0NLX0NPUk5FUikKCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIGFwcE1hcmtkb3duVHlwb2dyYXBoeShjb21wYWN0OiBCb29sZWFuID0gZmFsc2UpOiBNYXJrZG93blR5cG9ncmFwaHkgewogICAgdmFsIHR5cG9ncmFwaHkgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkKICAgIHZhbCBib2R5ID0gaWYgKGNvbXBhY3QpIHR5cG9ncmFwaHkuYm9keU1lZGl1bSBlbHNlIHR5cG9ncmFwaHkuYm9keUxhcmdlCiAgICByZXR1cm4gbWFya2Rvd25UeXBvZ3JhcGh5KAogICAgICAgIGgxID0gdHlwb2dyYXBoeS5oZWFkbGluZVNtYWxsLAogICAgICAgIGgyID0gdHlwb2dyYXBoeS50aXRsZUxhcmdlLAogICAgICAgIGgzID0gdHlwb2dyYXBoeS50aXRsZU1lZGl1bSwKICAgICAgICBoNCA9IHR5cG9ncmFwaHkudGl0bGVTbWFsbCwKICAgICAgICBoNSA9IHR5cG9ncmFwaHkubGFiZWxMYXJnZSwKICAgICAgICBoNiA9IHR5cG9ncmFwaHkubGFiZWxNZWRpdW0sCiAgICAgICAgdGV4dCA9IGJvZHksCiAgICAgICAgcGFyYWdyYXBoID0gYm9keSwKICAgICAgICBidWxsZXQgPSBib2R5LAogICAgICAgIGxpc3QgPSBib2R5LAogICAgICAgIG9yZGVyZWQgPSBib2R5LAogICAgICAgIHF1b3RlID0gYm9keS5jb3B5KGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50KSwKICAgICAgICB0YWJsZSA9IHR5cG9ncmFwaHkuYm9keU1lZGl1bSwKICAgICAgICB0ZXh0TGluayA9IFRleHRMaW5rU3R5bGVzKAogICAgICAgICAgICBTcGFuU3R5bGUoY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnksIHRleHREZWNvcmF0aW9uID0gVGV4dERlY29yYXRpb24uVW5kZXJsaW5lKSwKICAgICAgICApLAogICAgKQp9Cgpwcml2YXRlIGNvbnN0IHZhbCBDSEVDS0VEX01BUksgPSAiW3hdIgpwcml2YXRlIGNvbnN0IHZhbCBJTkxJTkVfQ09ERV9BTFBIQSA9IDAuMTJmCnByaXZhdGUgdmFsIElOTElORV9DT1JORVIgPSA4LnNwCnByaXZhdGUgdmFsIElOTElORV9QQURESU5HID0gMS5zcApwcml2YXRlIHZhbCBCTE9DS19HQVAgPSA4LmRwCnByaXZhdGUgdmFsIENIRUNLQk9YX0dBUCA9IDQuZHAK
+package dev.huecoder.md3agent.feature.chat
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Checkbox
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.key
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.toggleableState
+import androidx.compose.ui.state.ToggleableState
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.TextLinkStyles
+import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.mikepenz.markdown.coil3.Coil3ImageTransformerImpl
+import com.mikepenz.markdown.compose.components.MarkdownComponentModel
+import com.mikepenz.markdown.compose.components.MarkdownComponents
+import com.mikepenz.markdown.compose.components.markdownComponents
+import com.mikepenz.markdown.compose.elements.highlightedCodeBlock
+import com.mikepenz.markdown.compose.elements.MarkdownImage
+import com.mikepenz.markdown.compose.elements.MarkdownParagraph
+import com.mikepenz.markdown.compose.extendedspans.ExtendedSpans
+import com.mikepenz.markdown.compose.extendedspans.RoundedCornerSpanPainter
+import com.mikepenz.markdown.compose.elements.highlightedCodeFence
+import com.mikepenz.markdown.m3.Markdown
+import com.mikepenz.markdown.m3.markdownColor
+import com.mikepenz.markdown.m3.markdownTypography
+import com.mikepenz.markdown.model.MarkdownAnnotator
+import com.mikepenz.markdown.model.MarkdownColors
+import com.mikepenz.markdown.model.MarkdownDimens
+import com.mikepenz.markdown.model.MarkdownTypography
+import com.mikepenz.markdown.model.markdownAnnotator
+import com.mikepenz.markdown.model.markdownDimens
+import com.mikepenz.markdown.model.markdownExtendedSpans
+import com.mikepenz.markdown.model.State
+import com.mikepenz.markdown.model.rememberMarkdownState
+import dev.huecoder.md3agent.ui.markdown.MarkdownBlock
+import dev.huecoder.md3agent.ui.markdown.MarkdownBlocks
+import dev.huecoder.md3agent.ui.math.LocalMathContent
+import dev.huecoder.md3agent.ui.pictures.PictureSyntax
+import org.intellij.markdown.ast.getTextInNode
+
+@Composable
+fun MarkdownContent(text: String, modifier: Modifier = Modifier) {
+    val reply = rememberReplyMarkdown(text)
+    val blocks = remember(reply.markdown) { MarkdownBlocks.split(reply.markdown) }
+    MarkdownBlocksContent(blocks, reply, modifier) { block ->
+        Markdown(
+            markdownState = rememberMarkdownState(block.markdown, retainState = true),
+            modifier = Modifier.fillMaxWidth(),
+            colors = appMarkdownColors(),
+            typography = appMarkdownTypography(),
+            dimens = appMarkdownDimens(),
+            extendedSpans = markdownExtendedSpans(roundedSpans),
+            annotator = reply.annotator(PlainAnnotator),
+            inlineContent = reply.inlineContent,
+            components = appMarkdownComponents,
+            imageTransformer = Coil3ImageTransformerImpl,
+        )
+    }
+}
+
+@Composable
+fun MarkdownBlocksContent(
+    blocks: List<MarkdownBlock>,
+    reply: ReplyMarkdown,
+    modifier: Modifier = Modifier,
+    text: @Composable (MarkdownBlock.Text) -> Unit,
+) {
+    CompositionLocalProvider(LocalMathContent provides reply.math) {
+        Column(modifier.fillMaxWidth().then(reply.math.measure), verticalArrangement = Arrangement.spacedBy(BLOCK_GAP)) {
+            Blocks(blocks, text)
+            if (reply.footnotes.isNotEmpty()) FootnotesView(reply)
+        }
+    }
+}
+
+@Composable
+private fun Blocks(blocks: List<MarkdownBlock>, text: @Composable (MarkdownBlock.Text) -> Unit) {
+    blocks.forEachIndexed { index, block ->
+        key(index) {
+            when (block) {
+                is MarkdownBlock.Text -> text(block)
+                is MarkdownBlock.Pictures -> PictureGroupView(block)
+                is MarkdownBlock.Media -> MediaView(block.item)
+                is MarkdownBlock.Callout -> CalloutView(block) { body -> NestedBlocks(body, text) }
+                is MarkdownBlock.Details -> DetailsView(block) { body -> NestedBlocks(body, text) }
+            }
+        }
+    }
+}
+
+@Composable
+private fun NestedBlocks(blocks: List<MarkdownBlock>, text: @Composable (MarkdownBlock.Text) -> Unit) {
+    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(BLOCK_GAP)) { Blocks(blocks, text) }
+}
+
+@Composable
+fun MarkdownContent(parsed: State, annotator: MarkdownAnnotator, reply: ReplyMarkdown, modifier: Modifier = Modifier, compact: Boolean = false) {
+    Markdown(
+        state = parsed,
+        modifier = modifier.fillMaxWidth(),
+        colors = appMarkdownColors(compact),
+        typography = appMarkdownTypography(compact),
+        dimens = appMarkdownDimens(),
+        extendedSpans = markdownExtendedSpans(roundedSpans),
+        annotator = reply.annotator(annotator),
+        inlineContent = reply.inlineContent,
+        components = appMarkdownComponents,
+        imageTransformer = Coil3ImageTransformerImpl,
+    )
+}
+
+val PlainAnnotator: MarkdownAnnotator = markdownAnnotator()
+
+private val roundedSpans: @Composable () -> ExtendedSpans = {
+    remember {
+        ExtendedSpans(
+            RoundedCornerSpanPainter(
+                cornerRadius = INLINE_CORNER,
+                padding = RoundedCornerSpanPainter.TextPaddingValues(horizontal = INLINE_PADDING, vertical = INLINE_PADDING),
+            ),
+        )
+    }
+}
+
+private val appMarkdownComponents: MarkdownComponents = markdownComponents(
+    codeFence = highlightedCodeFence,
+    codeBlock = highlightedCodeBlock,
+    image = { model -> InTextPicture(model) },
+    paragraph = { model -> FormulaParagraph(model) },
+    table = { model -> ChatTable(model) },
+    checkbox = { model -> TaskCheckbox(model) },
+    blockQuote = { model -> QuoteBlock(model) },
+    horizontalRule = { RoundedRule() },
+)
+
+@Composable
+private fun TaskCheckbox(model: MarkdownComponentModel) {
+    val checked = model.node.getTextInNode(model.content).contains(CHECKED_MARK, ignoreCase = true)
+    val lineHeight = model.typography.text.lineHeight
+    val lineModifier = if (lineHeight.isSp) Modifier.height(with(LocalDensity.current) { lineHeight.toDp() }) else Modifier
+    Box(lineModifier, contentAlignment = Alignment.CenterStart) {
+        Checkbox(
+            checked = checked,
+            onCheckedChange = null,
+            modifier = Modifier
+                .padding(end = CHECKBOX_GAP)
+                .semantics {
+                    role = Role.Checkbox
+                    toggleableState = ToggleableState(checked)
+                },
+        )
+    }
+}
+
+@Composable
+private fun FormulaParagraph(model: MarkdownComponentModel) {
+    val style = model.typography.paragraph
+    val math = LocalMathContent.current
+    val paragraph = model.content.substring(model.node.startOffset, model.node.endOffset)
+    val fitted = if (math == null) style else style.copy(lineHeight = math.lineHeightFor(paragraph, style.lineHeight))
+    MarkdownParagraph(model.content, model.node, style = fitted)
+}
+
+@Composable
+private fun InTextPicture(model: MarkdownComponentModel) {
+    val picture = PictureSyntax.single(model.content.substring(model.node.startOffset, model.node.endOffset))
+    if (picture != null) SinglePictureView(picture) else MarkdownImage(model.content, model.node)
+}
+
+@Composable
+private fun appMarkdownColors(compact: Boolean = false): MarkdownColors {
+    val colors = MaterialTheme.colorScheme
+    return markdownColor(
+        text = if (compact) colors.onSurfaceVariant else colors.onSurface,
+        codeBackground = colors.surfaceContainerHighest,
+        inlineCodeBackground = colors.onSurface.copy(alpha = INLINE_CODE_ALPHA),
+    )
+}
+
+@Composable
+private fun appMarkdownDimens(): MarkdownDimens = markdownDimens(codeBackgroundCornerSize = MARKDOWN_BLOCK_CORNER)
+
+@Composable
+private fun appMarkdownTypography(compact: Boolean = false): MarkdownTypography {
+    val typography = MaterialTheme.typography
+    val body = if (compact) typography.bodyMedium else typography.bodyLarge
+    return markdownTypography(
+        h1 = typography.headlineSmall,
+        h2 = typography.titleLarge,
+        h3 = typography.titleMedium,
+        h4 = typography.titleSmall,
+        h5 = typography.labelLarge,
+        h6 = typography.labelMedium,
+        text = body,
+        paragraph = body,
+        bullet = body,
+        list = body,
+        ordered = body,
+        quote = body.copy(color = MaterialTheme.colorScheme.onSurfaceVariant),
+        table = typography.bodyMedium,
+        textLink = TextLinkStyles(
+            SpanStyle(color = MaterialTheme.colorScheme.primary, textDecoration = TextDecoration.Underline),
+        ),
+    )
+}
+
+private const val CHECKED_MARK = "[x]"
+private const val INLINE_CODE_ALPHA = 0.12f
+private val INLINE_CORNER = 8.sp
+private val INLINE_PADDING = 1.sp
+private val BLOCK_GAP = 8.dp
+private val CHECKBOX_GAP = 4.dp

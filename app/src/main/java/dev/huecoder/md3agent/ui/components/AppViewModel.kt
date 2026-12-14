@@ -1,1 +1,32 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxDb250ZXh0CmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuVmlld01vZGVsCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuVmlld01vZGVsUHJvdmlkZXIKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5WaWV3TW9kZWxTdG9yZU93bmVyCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUudmlld21vZGVsLmNvbXBvc2Uudmlld01vZGVsCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUudmlld21vZGVsLmluaXRpYWxpemVyCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUudmlld21vZGVsLnZpZXdNb2RlbEZhY3RvcnkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5BcHAKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5BcHBDb250YWluZXIKCkBDb21wb3NhYmxlCmlubGluZSBmdW4gPHJlaWZpZWQgVk0gOiBWaWV3TW9kZWw+IGFwcFZpZXdNb2RlbCgKICAgIGtleTogU3RyaW5nPyA9IG51bGwsCiAgICBjcm9zc2lubGluZSBjcmVhdGU6IChBcHBDb250YWluZXIpIC0+IFZNLAopOiBWTSB7CiAgICB2YWwgY29udGFpbmVyID0gKExvY2FsQ29udGV4dC5jdXJyZW50LmFwcGxpY2F0aW9uQ29udGV4dCBhcyBBcHApLmNvbnRhaW5lcgogICAgcmV0dXJuIHZpZXdNb2RlbChrZXkgPSBrZXksIGZhY3RvcnkgPSB2aWV3TW9kZWxGYWN0b3J5IHsgaW5pdGlhbGl6ZXIgeyBjcmVhdGUoY29udGFpbmVyKSB9IH0pCn0KCkBDb21wb3NhYmxlCmlubGluZSBmdW4gPHJlaWZpZWQgVk0gOiBWaWV3TW9kZWw+IHBhcmVudFZpZXdNb2RlbCgKICAgIG93bmVyOiBWaWV3TW9kZWxTdG9yZU93bmVyLAogICAga2V5OiBTdHJpbmcsCiAgICBjcm9zc2lubGluZSBjcmVhdGU6IChBcHBDb250YWluZXIpIC0+IFZNLAopOiBWTSB7CiAgICB2YWwgY29udGFpbmVyID0gKExvY2FsQ29udGV4dC5jdXJyZW50LmFwcGxpY2F0aW9uQ29udGV4dCBhcyBBcHApLmNvbnRhaW5lcgogICAgcmV0dXJuIHJlbWVtYmVyKG93bmVyKSB7IFZpZXdNb2RlbFByb3ZpZGVyKG93bmVyLCB2aWV3TW9kZWxGYWN0b3J5IHsgaW5pdGlhbGl6ZXIgeyBjcmVhdGUoY29udGFpbmVyKSB9IH0pW2tleSwgVk06OmNsYXNzLmphdmFdIH0KfQo=
+package dev.huecoder.md3agent.ui.components
+
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.platform.LocalContext
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.ViewModelProvider
+import androidx.lifecycle.ViewModelStoreOwner
+import androidx.lifecycle.viewmodel.compose.viewModel
+import androidx.lifecycle.viewmodel.initializer
+import androidx.lifecycle.viewmodel.viewModelFactory
+import dev.huecoder.md3agent.App
+import dev.huecoder.md3agent.AppContainer
+
+@Composable
+inline fun <reified VM : ViewModel> appViewModel(
+    key: String? = null,
+    crossinline create: (AppContainer) -> VM,
+): VM {
+    val container = (LocalContext.current.applicationContext as App).container
+    return viewModel(key = key, factory = viewModelFactory { initializer { create(container) } })
+}
+
+@Composable
+inline fun <reified VM : ViewModel> parentViewModel(
+    owner: ViewModelStoreOwner,
+    key: String,
+    crossinline create: (AppContainer) -> VM,
+): VM {
+    val container = (LocalContext.current.applicationContext as App).container
+    return remember(owner) { ViewModelProvider(owner, viewModelFactory { initializer { create(container) } })[key, VM::class.java] }
+}

@@ -1,1 +1,240 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncwoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxOYW1lCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uU2VyaWFsaXphYmxlCgpAU2VyaWFsaXphYmxlCmVudW0gY2xhc3MgVG9vbFBlcm1pc3Npb24geyBPRkYsIEFTSywgQVVUTyB9CgpAU2VyaWFsaXphYmxlCmRhdGEgY2xhc3MgVG9vbFNldHRpbmdzKAogICAgQFNlcmlhbE5hbWUoImRpc2FibGVkVG9vbHMiKSBwcml2YXRlIHZhbCBsZWdhY3lEaXNhYmxlZDogU2V0PFN0cmluZz4gPSBlbXB0eVNldCgpLAogICAgdmFsIHBlcm1pc3Npb25zOiBNYXA8U3RyaW5nLCBUb29sUGVybWlzc2lvbj4gPSBlbXB0eU1hcCgpLAogICAgdmFsIHdlYXRoZXI6IFdlYXRoZXJTZXR0aW5ncyA9IFdlYXRoZXJTZXR0aW5ncygpLAogICAgdmFsIHNlYXJjaDogU2VhcmNoU2V0dGluZ3MgPSBTZWFyY2hTZXR0aW5ncygpLAogICAgdmFsIGZldGNoOiBGZXRjaFNldHRpbmdzID0gRmV0Y2hTZXR0aW5ncygpLAogICAgdmFsIGFjY2VzczogQWNjZXNzU2V0dGluZ3MgPSBBY2Nlc3NTZXR0aW5ncygpLAogICAgdmFsIG1jcFNlcnZlcnM6IExpc3Q8TWNwU2VydmVyPiA9IGVtcHR5TGlzdCgpLAogICAgdmFsIG1lbW9yeTogTWVtb3J5U2V0dGluZ3MgPSBNZW1vcnlTZXR0aW5ncygpLAogICAgdmFsIHBob25lVXNlOiBQaG9uZVVzZVNldHRpbmdzID0gUGhvbmVVc2VTZXR0aW5ncygpLAopIHsKICAgIGZ1biBwZXJtaXNzaW9uKHRvb2xOYW1lOiBTdHJpbmcsIGRlZmF1bHQ6IFRvb2xQZXJtaXNzaW9uKTogVG9vbFBlcm1pc3Npb24gPSBwZXJtaXNzaW9uc1t0b29sTmFtZV0gPzogZGVmYXVsdAoKICAgIGZ1biB3aXRoUGVybWlzc2lvbih0b29sTmFtZTogU3RyaW5nLCBwZXJtaXNzaW9uOiBUb29sUGVybWlzc2lvbikgPSBjb3B5KHBlcm1pc3Npb25zID0gcGVybWlzc2lvbnMgKyAodG9vbE5hbWUgdG8gcGVybWlzc2lvbikpCgogICAgZnVuIG1pZ3JhdGVkKCk6IFRvb2xTZXR0aW5ncyB7CiAgICAgICAgdmFsIHdpdGhQZXJtaXNzaW9ucyA9CiAgICAgICAgICAgIGlmIChsZWdhY3lEaXNhYmxlZC5pc0VtcHR5KCkpIHRoaXMgZWxzZSBjb3B5KGxlZ2FjeURpc2FibGVkID0gZW1wdHlTZXQoKSwgcGVybWlzc2lvbnMgPSBsZWdhY3lEaXNhYmxlZC5hc3NvY2lhdGVXaXRoIHsgVG9vbFBlcm1pc3Npb24uT0ZGIH0gKyBwZXJtaXNzaW9ucykKICAgICAgICByZXR1cm4gd2l0aFBlcm1pc3Npb25zLmNvcHkocGhvbmVVc2UgPSB3aXRoUGVybWlzc2lvbnMucGhvbmVVc2Uud2l0aEN1cnJlbnRQYW5lbERlZmF1bHRzKCkpCiAgICB9Cn0KCkBTZXJpYWxpemFibGUKZGF0YSBjbGFzcyBXZWF0aGVyU2V0dGluZ3MoCiAgICB2YWwgZm9yZWNhc3RVcmw6IFN0cmluZyA9IERFRkFVTFRfRk9SRUNBU1RfVVJMLAogICAgdmFsIGdlb2NvZGluZ1VybDogU3RyaW5nID0gREVGQVVMVF9HRU9DT0RJTkdfVVJMLAopIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBERUZBVUxUX0ZPUkVDQVNUX1VSTCA9ICJodHRwczovL2FwaS5vcGVuLW1ldGVvLmNvbS92MS9mb3JlY2FzdCIKICAgICAgICBjb25zdCB2YWwgREVGQVVMVF9HRU9DT0RJTkdfVVJMID0gImh0dHBzOi8vZ2VvY29kaW5nLWFwaS5vcGVuLW1ldGVvLmNvbS92MS9zZWFyY2giCiAgICB9Cn0KCkBTZXJpYWxpemFibGUKZW51bSBjbGFzcyBTZWFyY2hCYWNrZW5kIHsgSFRNTF9TQ1JBUEUsIFNFQVJYTkcsIEJSQVZFX0FQSSwgQ1VTVE9NIH0KCkBTZXJpYWxpemFibGUKZGF0YSBjbGFzcyBTZWFyY2hTZXR0aW5ncygKICAgIHZhbCBiYWNrZW5kOiBTZWFyY2hCYWNrZW5kID0gU2VhcmNoQmFja2VuZC5IVE1MX1NDUkFQRSwKICAgIHZhbCBzZWFyeG5nVXJsOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBhcGlLZXk6IFN0cmluZyA9ICIiLAogICAgdmFsIGN1c3RvbTogQ3VzdG9tU2VhcmNoID0gQ3VzdG9tU2VhcmNoKCksCikKCkBTZXJpYWxpemFibGUKZW51bSBjbGFzcyBTZWFyY2hNZXRob2QgeyBHRVQsIFBPU1QgfQoKQFNlcmlhbGl6YWJsZQpkYXRhIGNsYXNzIEN1c3RvbVNlYXJjaCgKICAgIHZhbCB1cmw6IFN0cmluZyA9ICIiLAogICAgdmFsIG1ldGhvZDogU2VhcmNoTWV0aG9kID0gU2VhcmNoTWV0aG9kLlBPU1QsCiAgICB2YWwgYXBpS2V5OiBTdHJpbmcgPSAiIiwKICAgIHZhbCBoZWFkZXJzOiBMaXN0PEhlYWRlckVudHJ5PiA9IGVtcHR5TGlzdCgpLAogICAgdmFsIGJvZHk6IFN0cmluZyA9ICIiLAogICAgdmFsIHJlc3VsdHNQYXRoOiBTdHJpbmcgPSBERUZBVUxUX1JFU1VMVFNfUEFUSCwKICAgIHZhbCB0aXRsZUZpZWxkOiBTdHJpbmcgPSBERUZBVUxUX1RJVExFX0ZJRUxELAogICAgdmFsIGxpbmtGaWVsZDogU3RyaW5nID0gREVGQVVMVF9MSU5LX0ZJRUxELAogICAgdmFsIHNuaXBwZXRGaWVsZHM6IFN0cmluZyA9IERFRkFVTFRfU05JUFBFVF9GSUVMRFMsCikgewogICAgdmFsIG5lZWRzS2V5OiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSBsaXN0T2YodXJsLCBib2R5KS5wbHVzKGhlYWRlcnMubWFwIHsgaXQudmFsdWUgfSkuYW55IHsgS0VZX1BMQUNFSE9MREVSIGluIGl0IH0KCiAgICB2YWwgaXNDb21wbGV0ZTogQm9vbGVhbgogICAgICAgIGdldCgpID0gdXJsLmlzTm90QmxhbmsoKSAmJiAobWV0aG9kID09IFNlYXJjaE1ldGhvZC5HRVQgfHwgYm9keS5pc05vdEJsYW5rKCkpICYmICghbmVlZHNLZXkgfHwgYXBpS2V5LmlzTm90QmxhbmsoKSkKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgUVVFUllfUExBQ0VIT0xERVIgPSAie3F1ZXJ5fSIKICAgICAgICBjb25zdCB2YWwgQ09VTlRfUExBQ0VIT0xERVIgPSAie2NvdW50fSIKICAgICAgICBjb25zdCB2YWwgS0VZX1BMQUNFSE9MREVSID0gIntrZXl9IgogICAgICAgIGNvbnN0IHZhbCBERUZBVUxUX1JFU1VMVFNfUEFUSCA9ICJyZXN1bHRzIgogICAgICAgIGNvbnN0IHZhbCBERUZBVUxUX1RJVExFX0ZJRUxEID0gInRpdGxlIgogICAgICAgIGNvbnN0IHZhbCBERUZBVUxUX0xJTktfRklFTEQgPSAidXJsIgogICAgICAgIGNvbnN0IHZhbCBERUZBVUxUX1NOSVBQRVRfRklFTERTID0gInNuaXBwZXQsY29udGVudCxkZXNjcmlwdGlvbix0ZXh0LGhpZ2hsaWdodHMiCiAgICB9Cn0KCkBTZXJpYWxpemFibGUKZW51bSBjbGFzcyBGZXRjaEJhY2tlbmQgeyBESVJFQ1QsIEpJTkFfUkVBREVSLCBDVVNUT00gfQoKQFNlcmlhbGl6YWJsZQpkYXRhIGNsYXNzIEZldGNoU2V0dGluZ3MoCiAgICB2YWwgYmFja2VuZDogRmV0Y2hCYWNrZW5kID0gRmV0Y2hCYWNrZW5kLkpJTkFfUkVBREVSLAogICAgdmFsIGppbmFBcGlLZXk6IFN0cmluZyA9ICIiLAogICAgdmFsIGN1c3RvbVVybDogU3RyaW5nID0gIiIsCiAgICB2YWwgY3VzdG9tQXBpS2V5OiBTdHJpbmcgPSAiIiwKKSB7CiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgVVJMX1BMQUNFSE9MREVSID0gInt1cmx9IgogICAgICAgIGNvbnN0IHZhbCBKSU5BX1JFQURFUl9VUkwgPSAiaHR0cHM6Ly9yLmppbmEuYWkvJFVSTF9QTEFDRUhPTERFUiIKICAgIH0KfQoKQFNlcmlhbGl6YWJsZQplbnVtIGNsYXNzIFNoZWxsTW9kZSB7IFNBTkRCT1gsIExJTlVYLCBURVJNVVgsIFNISVpVS1UsIFJPT1QgfQoKQFNlcmlhbGl6YWJsZQplbnVtIGNsYXNzIEZpbGVTY29wZSB7IEFQUCwgU0hBUkVEX1NUT1JBR0UsIFJPT1QgfQoKQFNlcmlhbGl6YWJsZQpkYXRhIGNsYXNzIEFjY2Vzc1NldHRpbmdzKHZhbCBzaGVsbDogU2hlbGxNb2RlID0gU2hlbGxNb2RlLlNBTkRCT1gsIHZhbCBmaWxlczogRmlsZVNjb3BlID0gRmlsZVNjb3BlLkFQUCkgewogICAgdmFsIHVzZXNSb290OiBCb29sZWFuIGdldCgpID0gc2hlbGwgPT0gU2hlbGxNb2RlLlJPT1QgfHwgZmlsZXMgPT0gRmlsZVNjb3BlLlJPT1QKfQoKQFNlcmlhbGl6YWJsZQpkYXRhIGNsYXNzIE1jcFNlcnZlcigKICAgIHZhbCBpZDogU3RyaW5nLAogICAgdmFsIG5hbWU6IFN0cmluZywKICAgIHZhbCB1cmw6IFN0cmluZywKICAgIHZhbCBhcGlLZXk6IFN0cmluZyA9ICIiLAogICAgdmFsIGhlYWRlcnM6IExpc3Q8SGVhZGVyRW50cnk+ID0gZW1wdHlMaXN0KCksCiAgICB2YWwgZW5hYmxlZDogQm9vbGVhbiA9IHRydWUsCiAgICB2YWwgb2F1dGg6IE1jcE9BdXRoU2Vzc2lvbj8gPSBudWxsLAogICAgdmFsIGljb25LZXk6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIGNvbG9yS2V5OiBTdHJpbmc/ID0gbnVsbCwKKSB7CiAgICBmdW4gcmVxdWVzdEhlYWRlcnMoKTogTGlzdDxIZWFkZXJFbnRyeT4gPQogICAgICAgIGhlYWRlcnMuZmlsdGVyIHsgaXQubmFtZS5pc05vdEJsYW5rKCkgfSArIGxpc3RPZk5vdE51bGwoYXBpS2V5LnRyaW0oKS50YWtlSWYgeyBpdC5pc05vdEVtcHR5KCkgfT8ubGV0IHsgSGVhZGVyRW50cnkoQVVUSE9SSVpBVElPTiwgIkJlYXJlciAkaXQiKSB9KQoKICAgIGZ1biB3aXRob3V0VG9rZW5WYWx1ZXMoKTogTWNwU2VydmVyID0gY29weShvYXV0aCA9IG9hdXRoPy5jb3B5KGFjY2Vzc1Rva2VuID0gIiIsIHJlZnJlc2hUb2tlbiA9IG51bGwsIGV4cGlyZXNBdCA9IG51bGwpKQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIEFVVEhPUklaQVRJT04gPSAiQXV0aG9yaXphdGlvbiIKICAgIH0KfQoKQFNlcmlhbGl6YWJsZQpkYXRhIGNsYXNzIE1jcE9BdXRoU2Vzc2lvbigKICAgIHZhbCBjbGllbnRJZDogU3RyaW5nLAogICAgdmFsIGNsaWVudFNlY3JldDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgdG9rZW5FbmRwb2ludDogU3RyaW5nLAogICAgdmFsIGFjY2Vzc1Rva2VuOiBTdHJpbmcsCiAgICB2YWwgcmVmcmVzaFRva2VuOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBleHBpcmVzQXQ6IExvbmc/ID0gbnVsbCwKKQoKQFNlcmlhbGl6YWJsZQplbnVtIGNsYXNzIEVtYmVkZGluZ0tpbmQgeyBPRkYsIEdFTUlOSSwgT1BFTkFJIH0KCkBTZXJpYWxpemFibGUKZGF0YSBjbGFzcyBNZW1vcnlTZXR0aW5ncygKICAgIHZhbCBlbWJlZGRpbmdLaW5kOiBFbWJlZGRpbmdLaW5kID0gRW1iZWRkaW5nS2luZC5PRkYsCiAgICB2YWwgZW1iZWRkaW5nQmFzZVVybDogU3RyaW5nID0gIiIsCiAgICB2YWwgZW1iZWRkaW5nQXBpS2V5OiBTdHJpbmcgPSAiIiwKICAgIHZhbCBlbWJlZGRpbmdNb2RlbDogU3RyaW5nID0gIiIsCikgewogICAgdmFsIGNhbkxpc3RNb2RlbHM6IEJvb2xlYW4KICAgICAgICBnZXQoKSA9IGVtYmVkZGluZ0tpbmQgIT0gRW1iZWRkaW5nS2luZC5PRkYgJiYgZW1iZWRkaW5nQXBpS2V5LmlzTm90QmxhbmsoKSAmJiBiYXNlVXJsLmlzTm90QmxhbmsoKQoKICAgIHZhbCBlbWJlZGRpbmdzUmVhZHk6IEJvb2xlYW4KICAgICAgICBnZXQoKSA9IGNhbkxpc3RNb2RlbHMgJiYgbW9kZWwuaXNOb3RCbGFuaygpCgogICAgdmFsIG1vZGVsOiBTdHJpbmcKICAgICAgICBnZXQoKSA9IGVtYmVkZGluZ01vZGVsLnRyaW0oKS5pZkVtcHR5IHsgaWYgKGVtYmVkZGluZ0tpbmQgPT0gRW1iZWRkaW5nS2luZC5HRU1JTkkpIEdFTUlOSV9NT0RFTCBlbHNlICIiIH0KCiAgICB2YWwgZW1iZWRkaW5nU2lnbmF0dXJlOiBTdHJpbmcKICAgICAgICBnZXQoKSA9ICIkZW1iZWRkaW5nS2luZDokbW9kZWwiCgogICAgdmFsIGJhc2VVcmw6IFN0cmluZwogICAgICAgIGdldCgpID0gZW1iZWRkaW5nQmFzZVVybC50cmltKCkuaWZFbXB0eSB7IGlmIChlbWJlZGRpbmdLaW5kID09IEVtYmVkZGluZ0tpbmQuR0VNSU5JKSBHRU1JTklfQkFTRV9VUkwgZWxzZSAiIiB9CgogICAgZnVuIGFzRW5kcG9pbnRQcm9maWxlKCkgPSBQcm92aWRlclByb2ZpbGUoCiAgICAgICAgaWQgPSBFTkRQT0lOVF9JRCwKICAgICAgICBuYW1lID0gRU5EUE9JTlRfSUQsCiAgICAgICAgYmFzZVVybCA9IGJhc2VVcmwucmVtb3ZlU3VmZml4KCIvIikucmVtb3ZlU3VmZml4KCIvZW1iZWRkaW5ncyIpLAogICAgICAgIGFwaUtleSA9IGVtYmVkZGluZ0FwaUtleSwKICAgICAgICBmb3JtYXQgPSBpZiAoZW1iZWRkaW5nS2luZCA9PSBFbWJlZGRpbmdLaW5kLkdFTUlOSSkgQXBpRm9ybWF0LkdFTUlOSSBlbHNlIEFwaUZvcm1hdC5PUEVOQUksCiAgICApCgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgRU5EUE9JTlRfSUQgPSAiZW1iZWRkaW5ncyIKICAgICAgICBjb25zdCB2YWwgR0VNSU5JX01PREVMID0gImdlbWluaS1lbWJlZGRpbmctMiIKICAgICAgICBjb25zdCB2YWwgR0VNSU5JX0JBU0VfVVJMID0gImh0dHBzOi8vZ2VuZXJhdGl2ZWxhbmd1YWdlLmdvb2dsZWFwaXMuY29tL3YxYmV0YSIKICAgICAgICBjb25zdCB2YWwgR0VNSU5JX0tFWV9VUkwgPSAiaHR0cHM6Ly9haXN0dWRpby5nb29nbGUuY29tL2FwaWtleSIKICAgIH0KfQoKQFNlcmlhbGl6YWJsZQplbnVtIGNsYXNzIFRvdWNoR3VhcmQgeyBCTE9DSywgT0JTRVJWRSB9CgpAU2VyaWFsaXphYmxlCmVudW0gY2xhc3MgVGFwU291bmQgeyBPRkYsIFNPRlRfQSwgU09GVF9CLCBNT1VTRSB9CgpAU2VyaWFsaXphYmxlCmVudW0gY2xhc3MgQWdlbnRQbGFjZW1lbnQgeyBCRVNJREVfQ1VSU09SLCBPTl9DVVJTT1IsIEhJRERFTiB9CgpAU2VyaWFsaXphYmxlCmVudW0gY2xhc3MgQ3Vyc29yU2hhcGUgeyBCSUJBVEFfTU9ERVJOLCBCSUJBVEFfT1JJR0lOQUwsIFJPVU5ERUQgfQoKQFNlcmlhbGl6YWJsZQpkYXRhIGNsYXNzIFBob25lVXNlU2V0dGluZ3MoCiAgICB2YWwgb3ZlcmxheTogQm9vbGVhbiA9IHRydWUsCiAgICB2YWwgc3RhcnRHbG93OiBCb29sZWFuID0gdHJ1ZSwKICAgIHZhbCBoZWxwU291bmQ6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIHRvdWNoR3VhcmQ6IFRvdWNoR3VhcmQgPSBUb3VjaEd1YXJkLkJMT0NLLAogICAgdmFsIGtlZXBBd2FrZTogQm9vbGVhbiA9IHRydWUsCiAgICB2YWwgZGltU2NyZWVuOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgcGFuZWxPcGFjaXR5OiBGbG9hdCA9IERFRkFVTFRfUEFORUxfT1BBQ0lUWSwKICAgIHZhbCBwYW5lbFdpZHRoOiBGbG9hdCA9IERFRkFVTFRfUEFORUxfV0lEVEgsCiAgICB2YWwgcGFuZWxIZWlnaHQ6IEZsb2F0ID0gREVGQVVMVF9QQU5FTF9IRUlHSFQsCiAgICB2YWwgY3Vyc29yU2l6ZTogRmxvYXQgPSBERUZBVUxUX0NVUlNPUl9TSVpFLAogICAgdmFsIGN1cnNvclNoYXBlOiBDdXJzb3JTaGFwZSA9IEN1cnNvclNoYXBlLkJJQkFUQV9NT0RFUk4sCiAgICB2YWwgY3Vyc29yQ2FwdGlvbjogQm9vbGVhbiA9IHRydWUsCiAgICB2YWwgY3Vyc29yVHJhaWw6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBhZ2VudFBsYWNlbWVudDogQWdlbnRQbGFjZW1lbnQgPSBBZ2VudFBsYWNlbWVudC5CRVNJREVfQ1VSU09SLAogICAgdmFsIHRhcFNvdW5kOiBUYXBTb3VuZCA9IFRhcFNvdW5kLlNPRlRfQSwKICAgIHZhbCBzb3VuZFZvbHVtZTogRmxvYXQgPSBERUZBVUxUX1NPVU5EX1ZPTFVNRSwKICAgIHZhbCBweXRob25Db250cm9sOiBCb29sZWFuID0gZmFsc2UsCikgewogICAgZnVuIHdpdGhDdXJyZW50UGFuZWxEZWZhdWx0cygpOiBQaG9uZVVzZVNldHRpbmdzID0KICAgICAgICBpZiAocGFuZWxPcGFjaXR5ID09IEZJUlNUX0JVSUxEX1BBTkVMX09QQUNJVFkgJiYgcGFuZWxXaWR0aCA9PSBGSVJTVF9CVUlMRF9QQU5FTF9XSURUSCkgewogICAgICAgICAgICBjb3B5KHBhbmVsT3BhY2l0eSA9IERFRkFVTFRfUEFORUxfT1BBQ0lUWSwgcGFuZWxXaWR0aCA9IERFRkFVTFRfUEFORUxfV0lEVEgpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdGhpcwogICAgICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgRklSU1RfQlVJTERfUEFORUxfT1BBQ0lUWSA9IDAuODJmCiAgICAgICAgY29uc3QgdmFsIEZJUlNUX0JVSUxEX1BBTkVMX1dJRFRIID0gMC45NGYKICAgICAgICBjb25zdCB2YWwgTUlOX1BBTkVMX09QQUNJVFkgPSAwLjNmCiAgICAgICAgY29uc3QgdmFsIERFRkFVTFRfUEFORUxfT1BBQ0lUWSA9IDFmCiAgICAgICAgY29uc3QgdmFsIE1JTl9QQU5FTF9XSURUSCA9IDAuNmYKICAgICAgICBjb25zdCB2YWwgREVGQVVMVF9QQU5FTF9XSURUSCA9IDAuNzVmCiAgICAgICAgY29uc3QgdmFsIE1JTl9QQU5FTF9IRUlHSFQgPSAwLjE1ZgogICAgICAgIGNvbnN0IHZhbCBNQVhfUEFORUxfSEVJR0hUID0gMC41ZgogICAgICAgIGNvbnN0IHZhbCBERUZBVUxUX1BBTkVMX0hFSUdIVCA9IDAuM2YKICAgICAgICBjb25zdCB2YWwgTUlOX0NVUlNPUl9TSVpFID0gMC43ZgogICAgICAgIGNvbnN0IHZhbCBNQVhfQ1VSU09SX1NJWkUgPSAxLjhmCiAgICAgICAgY29uc3QgdmFsIERFRkFVTFRfQ1VSU09SX1NJWkUgPSAxZgogICAgICAgIGNvbnN0IHZhbCBERUZBVUxUX1NPVU5EX1ZPTFVNRSA9IDAuNmYKICAgIH0KfQo=
+package dev.huecoder.md3agent.data.settings
+
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+
+@Serializable
+enum class ToolPermission { OFF, ASK, AUTO }
+
+@Serializable
+data class ToolSettings(
+    @SerialName("disabledTools") private val legacyDisabled: Set<String> = emptySet(),
+    val permissions: Map<String, ToolPermission> = emptyMap(),
+    val weather: WeatherSettings = WeatherSettings(),
+    val search: SearchSettings = SearchSettings(),
+    val fetch: FetchSettings = FetchSettings(),
+    val access: AccessSettings = AccessSettings(),
+    val mcpServers: List<McpServer> = emptyList(),
+    val memory: MemorySettings = MemorySettings(),
+    val phoneUse: PhoneUseSettings = PhoneUseSettings(),
+) {
+    fun permission(toolName: String, default: ToolPermission): ToolPermission = permissions[toolName] ?: default
+
+    fun withPermission(toolName: String, permission: ToolPermission) = copy(permissions = permissions + (toolName to permission))
+
+    fun migrated(): ToolSettings {
+        val withPermissions =
+            if (legacyDisabled.isEmpty()) this else copy(legacyDisabled = emptySet(), permissions = legacyDisabled.associateWith { ToolPermission.OFF } + permissions)
+        return withPermissions.copy(phoneUse = withPermissions.phoneUse.withCurrentPanelDefaults())
+    }
+}
+
+@Serializable
+data class WeatherSettings(
+    val forecastUrl: String = DEFAULT_FORECAST_URL,
+    val geocodingUrl: String = DEFAULT_GEOCODING_URL,
+) {
+    companion object {
+        const val DEFAULT_FORECAST_URL = "https://api.open-meteo.com/v1/forecast"
+        const val DEFAULT_GEOCODING_URL = "https://geocoding-api.open-meteo.com/v1/search"
+    }
+}
+
+@Serializable
+enum class SearchBackend { HTML_SCRAPE, SEARXNG, BRAVE_API, CUSTOM }
+
+@Serializable
+data class SearchSettings(
+    val backend: SearchBackend = SearchBackend.HTML_SCRAPE,
+    val searxngUrl: String = "",
+    val apiKey: String = "",
+    val custom: CustomSearch = CustomSearch(),
+)
+
+@Serializable
+enum class SearchMethod { GET, POST }
+
+@Serializable
+data class CustomSearch(
+    val url: String = "",
+    val method: SearchMethod = SearchMethod.POST,
+    val apiKey: String = "",
+    val headers: List<HeaderEntry> = emptyList(),
+    val body: String = "",
+    val resultsPath: String = DEFAULT_RESULTS_PATH,
+    val titleField: String = DEFAULT_TITLE_FIELD,
+    val linkField: String = DEFAULT_LINK_FIELD,
+    val snippetFields: String = DEFAULT_SNIPPET_FIELDS,
+) {
+    val needsKey: Boolean
+        get() = listOf(url, body).plus(headers.map { it.value }).any { KEY_PLACEHOLDER in it }
+
+    val isComplete: Boolean
+        get() = url.isNotBlank() && (method == SearchMethod.GET || body.isNotBlank()) && (!needsKey || apiKey.isNotBlank())
+
+    companion object {
+        const val QUERY_PLACEHOLDER = "{query}"
+        const val COUNT_PLACEHOLDER = "{count}"
+        const val KEY_PLACEHOLDER = "{key}"
+        const val DEFAULT_RESULTS_PATH = "results"
+        const val DEFAULT_TITLE_FIELD = "title"
+        const val DEFAULT_LINK_FIELD = "url"
+        const val DEFAULT_SNIPPET_FIELDS = "snippet,content,description,text,highlights"
+    }
+}
+
+@Serializable
+enum class FetchBackend { DIRECT, JINA_READER, CUSTOM }
+
+@Serializable
+data class FetchSettings(
+    val backend: FetchBackend = FetchBackend.JINA_READER,
+    val jinaApiKey: String = "",
+    val customUrl: String = "",
+    val customApiKey: String = "",
+) {
+    companion object {
+        const val URL_PLACEHOLDER = "{url}"
+        const val JINA_READER_URL = "https://r.jina.ai/$URL_PLACEHOLDER"
+    }
+}
+
+@Serializable
+enum class ShellMode { SANDBOX, LINUX, TERMUX, SHIZUKU, ROOT }
+
+@Serializable
+enum class FileScope { APP, SHARED_STORAGE, ROOT }
+
+@Serializable
+data class AccessSettings(val shell: ShellMode = ShellMode.SANDBOX, val files: FileScope = FileScope.APP) {
+    val usesRoot: Boolean get() = shell == ShellMode.ROOT || files == FileScope.ROOT
+}
+
+@Serializable
+data class McpServer(
+    val id: String,
+    val name: String,
+    val url: String,
+    val apiKey: String = "",
+    val headers: List<HeaderEntry> = emptyList(),
+    val enabled: Boolean = true,
+    val oauth: McpOAuthSession? = null,
+    val iconKey: String? = null,
+    val colorKey: String? = null,
+) {
+    fun requestHeaders(): List<HeaderEntry> =
+        headers.filter { it.name.isNotBlank() } + listOfNotNull(apiKey.trim().takeIf { it.isNotEmpty() }?.let { HeaderEntry(AUTHORIZATION, "Bearer $it") })
+
+    fun withoutTokenValues(): McpServer = copy(oauth = oauth?.copy(accessToken = "", refreshToken = null, expiresAt = null))
+
+    private companion object {
+        const val AUTHORIZATION = "Authorization"
+    }
+}
+
+@Serializable
+data class McpOAuthSession(
+    val clientId: String,
+    val clientSecret: String? = null,
+    val tokenEndpoint: String,
+    val accessToken: String,
+    val refreshToken: String? = null,
+    val expiresAt: Long? = null,
+)
+
+@Serializable
+enum class EmbeddingKind { OFF, GEMINI, OPENAI }
+
+@Serializable
+data class MemorySettings(
+    val embeddingKind: EmbeddingKind = EmbeddingKind.OFF,
+    val embeddingBaseUrl: String = "",
+    val embeddingApiKey: String = "",
+    val embeddingModel: String = "",
+) {
+    val canListModels: Boolean
+        get() = embeddingKind != EmbeddingKind.OFF && embeddingApiKey.isNotBlank() && baseUrl.isNotBlank()
+
+    val embeddingsReady: Boolean
+        get() = canListModels && model.isNotBlank()
+
+    val model: String
+        get() = embeddingModel.trim().ifEmpty { if (embeddingKind == EmbeddingKind.GEMINI) GEMINI_MODEL else "" }
+
+    val embeddingSignature: String
+        get() = "$embeddingKind:$model"
+
+    val baseUrl: String
+        get() = embeddingBaseUrl.trim().ifEmpty { if (embeddingKind == EmbeddingKind.GEMINI) GEMINI_BASE_URL else "" }
+
+    fun asEndpointProfile() = ProviderProfile(
+        id = ENDPOINT_ID,
+        name = ENDPOINT_ID,
+        baseUrl = baseUrl.removeSuffix("/").removeSuffix("/embeddings"),
+        apiKey = embeddingApiKey,
+        format = if (embeddingKind == EmbeddingKind.GEMINI) ApiFormat.GEMINI else ApiFormat.OPENAI,
+    )
+
+    companion object {
+        private const val ENDPOINT_ID = "embeddings"
+        const val GEMINI_MODEL = "gemini-embedding-2"
+        const val GEMINI_BASE_URL = "https://generativelanguage.googleapis.com/v1beta"
+        const val GEMINI_KEY_URL = "https://aistudio.google.com/apikey"
+    }
+}
+
+@Serializable
+enum class TouchGuard { BLOCK, OBSERVE }
+
+@Serializable
+enum class TapSound { OFF, SOFT_A, SOFT_B, MOUSE }
+
+@Serializable
+enum class AgentPlacement { BESIDE_CURSOR, ON_CURSOR, HIDDEN }
+
+@Serializable
+enum class CursorShape { BIBATA_MODERN, BIBATA_ORIGINAL, ROUNDED }
+
+@Serializable
+data class PhoneUseSettings(
+    val overlay: Boolean = true,
+    val startGlow: Boolean = true,
+    val helpSound: Boolean = true,
+    val touchGuard: TouchGuard = TouchGuard.BLOCK,
+    val keepAwake: Boolean = true,
+    val dimScreen: Boolean = false,
+    val panelOpacity: Float = DEFAULT_PANEL_OPACITY,
+    val panelWidth: Float = DEFAULT_PANEL_WIDTH,
+    val panelHeight: Float = DEFAULT_PANEL_HEIGHT,
+    val cursorSize: Float = DEFAULT_CURSOR_SIZE,
+    val cursorShape: CursorShape = CursorShape.BIBATA_MODERN,
+    val cursorCaption: Boolean = true,
+    val cursorTrail: Boolean = false,
+    val agentPlacement: AgentPlacement = AgentPlacement.BESIDE_CURSOR,
+    val tapSound: TapSound = TapSound.SOFT_A,
+    val soundVolume: Float = DEFAULT_SOUND_VOLUME,
+    val pythonControl: Boolean = false,
+) {
+    fun withCurrentPanelDefaults(): PhoneUseSettings =
+        if (panelOpacity == FIRST_BUILD_PANEL_OPACITY && panelWidth == FIRST_BUILD_PANEL_WIDTH) {
+            copy(panelOpacity = DEFAULT_PANEL_OPACITY, panelWidth = DEFAULT_PANEL_WIDTH)
+        } else {
+            this
+        }
+
+    companion object {
+        const val FIRST_BUILD_PANEL_OPACITY = 0.82f
+        const val FIRST_BUILD_PANEL_WIDTH = 0.94f
+        const val MIN_PANEL_OPACITY = 0.3f
+        const val DEFAULT_PANEL_OPACITY = 1f
+        const val MIN_PANEL_WIDTH = 0.6f
+        const val DEFAULT_PANEL_WIDTH = 0.75f
+        const val MIN_PANEL_HEIGHT = 0.15f
+        const val MAX_PANEL_HEIGHT = 0.5f
+        const val DEFAULT_PANEL_HEIGHT = 0.3f
+        const val MIN_CURSOR_SIZE = 0.7f
+        const val MAX_CURSOR_SIZE = 1.8f
+        const val DEFAULT_CURSOR_SIZE = 1f
+        const val DEFAULT_SOUND_VOLUME = 0.6f
+    }
+}

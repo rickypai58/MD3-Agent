@@ -1,1 +1,116 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5iYWNrZ3JvdW5kCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uY2xpY2thYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuSW50cmluc2ljU2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heEhlaWdodAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLkNpcmNsZVNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zYXZlYWJsZS5yZW1lbWJlclNhdmVhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmRyYXcuY2xpcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5ncmFwaGljc0xheWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdSZXNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LnN0eWxlLlRleHRPdmVyZmxvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLk1hdGVyaWFsU3ltYm9scwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkV4cGFuZF9tb3JlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmhhcHRpY3MucmVtZW1iZXJIYXB0aWNzCgpAQ29tcG9zYWJsZQpmdW4gRXhwYW5kYWJsZUJsb2NrKAogICAgdGl0bGU6IFN0cmluZywKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAogICAgbGVhZGluZzogKEBDb21wb3NhYmxlICgpIC0+IFVuaXQpPyA9IG51bGwsCiAgICBpbml0aWFsbHlFeHBhbmRlZDogQm9vbGVhbiA9IGZhbHNlLAogICAgdHJhaWxpbmc6IChAQ29tcG9zYWJsZSAoKSAtPiBVbml0KT8gPSBudWxsLAogICAgY29udGVudDogQENvbXBvc2FibGUgKCkgLT4gVW5pdCwKKSB7CiAgICB2YXIgZXhwYW5kZWQgYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKGluaXRpYWxseUV4cGFuZGVkKSB9CiAgICB2YWwgaGFwdGljcyA9IHJlbWVtYmVySGFwdGljcygpCiAgICB2YWwgcmV2ZWFsID0gYW5pbWF0ZVJldmVhbChleHBhbmRlZCkKICAgIHZhbCB0aW50ID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50CgogICAgQ29sdW1uKG1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKSB7CiAgICAgICAgdmFsIGhlYWRlcjogQENvbXBvc2FibGUgKE1vZGlmaWVyKSAtPiBVbml0ID0geyBoZWFkZXJNb2RpZmllciAtPgogICAgICAgICAgICBSb3coCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IGhlYWRlck1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgLmNsaXAoTWF0ZXJpYWxUaGVtZS5zaGFwZXMuc21hbGwpCiAgICAgICAgICAgICAgICAgICAgLmNsaWNrYWJsZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGhhcHRpY3MudGljaygpCiAgICAgICAgICAgICAgICAgICAgICAgIGV4cGFuZGVkID0gIWV4cGFuZGVkCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKHZlcnRpY2FsID0gSEVBREVSX1ZFUlRJQ0FMX1BBRERJTkcpLAogICAgICAgICAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCksCiAgICAgICAgICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5LAogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIGxlYWRpbmc/Lmludm9rZSgpCiAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgIHRpdGxlLAogICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsTGFyZ2UsCiAgICAgICAgICAgICAgICAgICAgY29sb3IgPSB0aW50LAogICAgICAgICAgICAgICAgICAgIG1heExpbmVzID0gMSwKICAgICAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcywKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZiwgZmlsbCA9IGZhbHNlKSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIEljb24oCiAgICAgICAgICAgICAgICAgICAgTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuRXhwYW5kX21vcmUsCiAgICAgICAgICAgICAgICAgICAgY29udGVudERlc2NyaXB0aW9uID0gc3RyaW5nUmVzb3VyY2UoaWYgKGV4cGFuZGVkKSBSLnN0cmluZy5jb21tb25fY29sbGFwc2UgZWxzZSBSLnN0cmluZy5jb21tb25fZXhwYW5kKSwKICAgICAgICAgICAgICAgICAgICB0aW50ID0gdGludCwKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnNpemUoQ0hFVlJPTl9TSVpFKS5ncmFwaGljc0xheWVyIHsgcm90YXRpb25aID0gSEFMRl9UVVJOICogcmV2ZWFsLnZhbHVlIH0sCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgKHRyYWlsaW5nID09IG51bGwpIHsKICAgICAgICAgICAgaGVhZGVyKE1vZGlmaWVyKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIFJvdyhNb2RpZmllci5maWxsTWF4V2lkdGgoKSwgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSkgewogICAgICAgICAgICAgICAgaGVhZGVyKE1vZGlmaWVyLndlaWdodCgxZikpCiAgICAgICAgICAgICAgICB0cmFpbGluZygpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgQ29sbGFwc2libGUocmV2ZWFsKSB7CiAgICAgICAgICAgIFF1b3RlUmFpbChNb2RpZmllci5wYWRkaW5nKHRvcCA9IDQuZHAsIGJvdHRvbSA9IDQuZHApKSB7IGNvbnRlbnQoKSB9CiAgICAgICAgfQogICAgfQp9CgpAQ29tcG9zYWJsZQpmdW4gUXVvdGVSYWlsKG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLCBjb2xvcjogQ29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm91dGxpbmVWYXJpYW50LCBjb250ZW50OiBAQ29tcG9zYWJsZSAoKSAtPiBVbml0KSB7CiAgICBSb3cobW9kaWZpZXIuaGVpZ2h0KEludHJpbnNpY1NpemUuTWluKSkgewogICAgICAgIEJveCgKICAgICAgICAgICAgTW9kaWZpZXIKICAgICAgICAgICAgICAgIC5wYWRkaW5nKHN0YXJ0ID0gUkFJTF9JTlNFVCkKICAgICAgICAgICAgICAgIC53aWR0aChSQUlMX1dJRFRIKQogICAgICAgICAgICAgICAgLmZpbGxNYXhIZWlnaHQoKQogICAgICAgICAgICAgICAgLmNsaXAoQ2lyY2xlU2hhcGUpCiAgICAgICAgICAgICAgICAuYmFja2dyb3VuZChjb2xvciksCiAgICAgICAgKQogICAgICAgIEJveChNb2RpZmllci5wYWRkaW5nKHN0YXJ0ID0gUkFJTF9HQVApLndlaWdodCgxZikpIHsgY29udGVudCgpIH0KICAgIH0KfQoKcHJpdmF0ZSBjb25zdCB2YWwgSEFMRl9UVVJOID0gMTgwZgpwcml2YXRlIHZhbCBIRUFERVJfVkVSVElDQUxfUEFERElORyA9IDYuZHAKcHJpdmF0ZSB2YWwgQ0hFVlJPTl9TSVpFID0gMTguZHAKcHJpdmF0ZSB2YWwgUkFJTF9JTlNFVCA9IDcuZHAKcHJpdmF0ZSB2YWwgUkFJTF9XSURUSCA9IDIuZHAKcHJpdmF0ZSB2YWwgUkFJTF9HQVAgPSAxNC5kcAo=
+package dev.huecoder.md3agent.ui.components
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Expand_more
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.ui.haptics.rememberHaptics
+
+@Composable
+fun ExpandableBlock(
+    title: String,
+    modifier: Modifier = Modifier,
+    leading: (@Composable () -> Unit)? = null,
+    initiallyExpanded: Boolean = false,
+    trailing: (@Composable () -> Unit)? = null,
+    content: @Composable () -> Unit,
+) {
+    var expanded by rememberSaveable { mutableStateOf(initiallyExpanded) }
+    val haptics = rememberHaptics()
+    val reveal = animateReveal(expanded)
+    val tint = MaterialTheme.colorScheme.onSurfaceVariant
+
+    Column(modifier.fillMaxWidth()) {
+        val header: @Composable (Modifier) -> Unit = { headerModifier ->
+            Row(
+                modifier = headerModifier
+                    .clip(MaterialTheme.shapes.small)
+                    .clickable {
+                        haptics.tick()
+                        expanded = !expanded
+                    }
+                    .padding(vertical = HEADER_VERTICAL_PADDING),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                leading?.invoke()
+                Text(
+                    title,
+                    style = MaterialTheme.typography.labelLarge,
+                    color = tint,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.weight(1f, fill = false),
+                )
+                Icon(
+                    MaterialSymbols.Rounded.Expand_more,
+                    contentDescription = stringResource(if (expanded) R.string.common_collapse else R.string.common_expand),
+                    tint = tint,
+                    modifier = Modifier.size(CHEVRON_SIZE).graphicsLayer { rotationZ = HALF_TURN * reveal.value },
+                )
+            }
+        }
+        if (trailing == null) {
+            header(Modifier)
+        } else {
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                header(Modifier.weight(1f))
+                trailing()
+            }
+        }
+        Collapsible(reveal) {
+            QuoteRail(Modifier.padding(top = 4.dp, bottom = 4.dp)) { content() }
+        }
+    }
+}
+
+@Composable
+fun QuoteRail(modifier: Modifier = Modifier, color: Color = MaterialTheme.colorScheme.outlineVariant, content: @Composable () -> Unit) {
+    Row(modifier.height(IntrinsicSize.Min)) {
+        Box(
+            Modifier
+                .padding(start = RAIL_INSET)
+                .width(RAIL_WIDTH)
+                .fillMaxHeight()
+                .clip(CircleShape)
+                .background(color),
+        )
+        Box(Modifier.padding(start = RAIL_GAP).weight(1f)) { content() }
+    }
+}
+
+private const val HALF_TURN = 180f
+private val HEADER_VERTICAL_PADDING = 6.dp
+private val CHEVRON_SIZE = 18.dp
+private val RAIL_INSET = 7.dp
+private val RAIL_WIDTH = 2.dp
+private val RAIL_GAP = 14.dp

@@ -1,1 +1,277 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5ob21lCgppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLlZpZXdNb2RlbAppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLnZpZXdNb2RlbFNjb3BlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uLkNoYXRBY3Rpdml0eQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmNvbnZlcnNhdGlvbi5Db252ZXJzYXRpb25SdW5uZXIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmNoYXQuQ2hhdERyYWZ0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0LkNoYXRSZXBvc2l0b3J5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0LkZvbGRlckxvb2sKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmRiLkNoYXRTdW1tYXJ5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5BZ2VudFNldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5kYi5Gb2xkZXJFbnRpdHkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmZpbGVzLlZpZXdhYmxlRmlsZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuTW9kZWxTZWxlY3Rpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlNldHRpbmdzUmVwb3NpdG9yeQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuU3dpcGVBY3Rpb24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmNoYW5uZWxzLkNoYW5uZWwKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LkZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lk11dGFibGVTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LnJlY2VpdmVBc0Zsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LlNoYXJpbmdTdGFydGVkCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmNvbWJpbmUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lm1hcAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuc3RhdGVJbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cudXBkYXRlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbQppbXBvcnQgamF2YS50aW1lLkluc3RhbnQKaW1wb3J0IGphdmEudGltZS5Mb2NhbERhdGUKaW1wb3J0IGphdmEudGltZS5ab25lSWQKCmVudW0gY2xhc3MgQ2hhdEFnZSB7IFRPREFZLCBZRVNURVJEQVksIFRISVNfV0VFSywgRUFSTElFUiB9CgpkYXRhIGNsYXNzIENoYXRFbnRyeSh2YWwgY2hhdDogQ2hhdFN1bW1hcnksIHZhbCBkcmFmdDogQ2hhdERyYWZ0PykgewogICAgdmFsIGlkOiBTdHJpbmcgZ2V0KCkgPSBjaGF0LmlkCiAgICB2YWwgc29ydGVkQXQ6IExvbmcgZ2V0KCkgPSBtYXhPZihjaGF0LnVwZGF0ZWRBdCwgZHJhZnQ/LnNhdmVkQXQgPzogMEwpCn0KCmRhdGEgY2xhc3MgQ2hhdEdyb3VwKHZhbCBhZ2U6IENoYXRBZ2UsIHZhbCBjaGF0czogTGlzdDxDaGF0RW50cnk+KQoKc2VhbGVkIGludGVyZmFjZSBDaGF0RmlsdGVyIHsKICAgIGRhdGEgb2JqZWN0IEFsbCA6IENoYXRGaWx0ZXIKICAgIGRhdGEgY2xhc3MgRm9sZGVyKHZhbCBpZDogU3RyaW5nKSA6IENoYXRGaWx0ZXIKICAgIGRhdGEgb2JqZWN0IEFyY2hpdmUgOiBDaGF0RmlsdGVyCiAgICBkYXRhIG9iamVjdCBUcmFzaCA6IENoYXRGaWx0ZXIKfQoKc2VhbGVkIGludGVyZmFjZSBIb21lTm90aWNlIHsKICAgIHZhbCBjaGF0SWRzOiBTZXQ8U3RyaW5nPgoKICAgIGRhdGEgY2xhc3MgVHJhc2hlZChvdmVycmlkZSB2YWwgY2hhdElkczogU2V0PFN0cmluZz4pIDogSG9tZU5vdGljZQogICAgZGF0YSBjbGFzcyBBcmNoaXZlZChvdmVycmlkZSB2YWwgY2hhdElkczogU2V0PFN0cmluZz4pIDogSG9tZU5vdGljZQogICAgZGF0YSBjbGFzcyBJbXBvcnRlZChvdmVycmlkZSB2YWwgY2hhdElkczogU2V0PFN0cmluZz4pIDogSG9tZU5vdGljZQogICAgZGF0YSBvYmplY3QgVHJhbnNmZXJGYWlsZWQgOiBIb21lTm90aWNlIHsKICAgICAgICBvdmVycmlkZSB2YWwgY2hhdElkczogU2V0PFN0cmluZz4gPSBlbXB0eVNldCgpCiAgICB9Cn0KCmRhdGEgY2xhc3MgSG9tZVVpU3RhdGUoCiAgICB2YWwgZ3JvdXBzOiBMaXN0PENoYXRHcm91cD4gPSBlbXB0eUxpc3QoKSwKICAgIHZhbCBmb2xkZXJzOiBMaXN0PEZvbGRlckVudGl0eT4gPSBlbXB0eUxpc3QoKSwKICAgIHZhbCBmaWx0ZXI6IENoYXRGaWx0ZXIgPSBDaGF0RmlsdGVyLkFsbCwKICAgIHZhbCBzd2lwZVJpZ2h0OiBTd2lwZUFjdGlvbiA9IFN3aXBlQWN0aW9uLlRSQVNILAogICAgdmFsIHN3aXBlTGVmdDogU3dpcGVBY3Rpb24gPSBTd2lwZUFjdGlvbi5BUkNISVZFLAogICAgdmFsIHNlbGVjdGlvbjogU2V0PFN0cmluZz4gPSBlbXB0eVNldCgpLAogICAgdmFsIGhhc0NoYXRzOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgaGFzUHJvdmlkZXI6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIGlzTG9hZGVkOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgYWN0aXZpdHk6IE1hcDxTdHJpbmcsIENoYXRBY3Rpdml0eT4gPSBlbXB0eU1hcCgpLAogICAgdmFsIGFnZW50czogQWdlbnRTZXR0aW5ncyA9IEFnZW50U2V0dGluZ3MoKSwKICAgIHZhbCBkZWZhdWx0U2VsZWN0aW9uOiBNb2RlbFNlbGVjdGlvbj8gPSBudWxsLAopIHsKICAgIHZhbCBpc1NlbGVjdGluZzogQm9vbGVhbiBnZXQoKSA9IHNlbGVjdGlvbi5pc05vdEVtcHR5KCkKICAgIHZhbCB2aXNpYmxlSWRzOiBMaXN0PFN0cmluZz4gZ2V0KCkgPSBncm91cHMuZmxhdE1hcCB7IGdyb3VwIC0+IGdyb3VwLmNoYXRzLm1hcCB7IGl0LmlkIH0gfQp9Cgpwcml2YXRlIGRhdGEgY2xhc3MgRmlsdGVycyh2YWwgZmlsdGVyOiBDaGF0RmlsdGVyLCB2YWwgc2VsZWN0aW9uOiBTZXQ8U3RyaW5nPikKCmNsYXNzIEhvbWVWaWV3TW9kZWwoCiAgICBwcml2YXRlIHZhbCBjaGF0czogQ2hhdFJlcG9zaXRvcnksCiAgICBwcml2YXRlIHZhbCBzZXR0aW5nczogU2V0dGluZ3NSZXBvc2l0b3J5LAogICAgcnVubmVyOiBDb252ZXJzYXRpb25SdW5uZXIsCiAgICBpbml0aWFsRmlsdGVyOiBDaGF0RmlsdGVyID0gQ2hhdEZpbHRlci5BbGwsCiAgICBwcml2YXRlIHZhbCB6b25lOiAoKSAtPiBab25lSWQgPSBab25lSWQ6OnN5c3RlbURlZmF1bHQsCikgOiBWaWV3TW9kZWwoKSB7CiAgICBwcml2YXRlIHZhbCBmaWx0ZXIgPSBNdXRhYmxlU3RhdGVGbG93KGluaXRpYWxGaWx0ZXIpCiAgICBwcml2YXRlIHZhbCBfbm90aWNlcyA9IENoYW5uZWw8SG9tZU5vdGljZT4oQ2hhbm5lbC5CVUZGRVJFRCkKICAgIHByaXZhdGUgdmFyIHJhbmdlQmFzZTogU2V0PFN0cmluZz4/ID0gbnVsbAoKICAgIHZhbCBub3RpY2VzOiBGbG93PEhvbWVOb3RpY2U+ID0gX25vdGljZXMucmVjZWl2ZUFzRmxvdygpCiAgICBwcml2YXRlIHZhbCBzZWxlY3Rpb24gPSBNdXRhYmxlU3RhdGVGbG93PFNldDxTdHJpbmc+PihlbXB0eVNldCgpKQogICAgcHJpdmF0ZSB2YWwgZW50cmllcyA9IGNvbWJpbmUoY2hhdHMub2JzZXJ2ZVN1bW1hcmllcygpLCBjaGF0cy5vYnNlcnZlRHJhZnRzKCkpIHsgc3VtbWFyaWVzLCBkcmFmdHMgLT4KICAgICAgICBzdW1tYXJpZXMubWFwIHsgQ2hhdEVudHJ5KGl0LCBkcmFmdHNbaXQuaWRdKSB9LnNvcnRlZEJ5RGVzY2VuZGluZyhDaGF0RW50cnk6OnNvcnRlZEF0KQogICAgfQoKICAgIHByaXZhdGUgdmFsIGZpbHRlcnMgPSBjb21iaW5lKGZpbHRlciwgc2VsZWN0aW9uLCA6OkZpbHRlcnMpCgogICAgaW5pdCB7CiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsgY2hhdHMudHJhc2hFdmVudHMuY29sbGVjdCB7IF9ub3RpY2VzLnNlbmQoSG9tZU5vdGljZS5UcmFzaGVkKGl0KSkgfSB9CiAgICB9CgogICAgZnVuIHNlbGVjdERlZmF1bHRNb2RlbChzZWxlY3Rpb246IE1vZGVsU2VsZWN0aW9uKSB7CiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsgc2V0dGluZ3Muc2V0QWN0aXZlU2VsZWN0aW9uKHNlbGVjdGlvbikgfQogICAgfQoKICAgIGZ1biBzZWxlY3REZWZhdWx0QWdlbnQoYWdlbnRJZDogU3RyaW5nKSB7CiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsgc2V0dGluZ3MudXBkYXRlQWdlbnRzIHsgaXQuYWN0aXZhdGUoYWdlbnRJZCkgfSB9CiAgICB9CgogICAgdmFsIHN0YXRlOiBTdGF0ZUZsb3c8SG9tZVVpU3RhdGU+ID0gY29tYmluZSgKICAgICAgICBlbnRyaWVzLAogICAgICAgIGNoYXRzLm9ic2VydmVGb2xkZXJzKCksCiAgICAgICAgZmlsdGVycywKICAgICAgICBzZXR0aW5ncy5zZXR0aW5ncywKICAgICAgICBydW5uZXIuYWN0aXZpdHksCiAgICApIHsgYWxsLCBmb2xkZXJzLCBmaWx0ZXJzLCBjdXJyZW50LCBhY3Rpdml0eSAtPgogICAgICAgIHZhbCBzaG93biA9IGZpbHRlcnMuZmlsdGVyLnRha2VVbmxlc3MgeyBpdCBpcyBDaGF0RmlsdGVyLkZvbGRlciAmJiBmb2xkZXJzLm5vbmUgeyBmb2xkZXIgLT4gZm9sZGVyLmlkID09IGl0LmlkIH0gfSA/OiBDaGF0RmlsdGVyLkFsbAogICAgICAgIHZhbCB2aXNpYmxlID0gYWxsLmZpbHRlciB7IGVudHJ5IC0+IGVudHJ5LmNoYXQuYmVsb25nc1RvKHNob3duKSB9CiAgICAgICAgSG9tZVVpU3RhdGUoCiAgICAgICAgICAgIGdyb3VwcyA9IGdyb3VwKHZpc2libGUpLAogICAgICAgICAgICBmb2xkZXJzID0gZm9sZGVycywKICAgICAgICAgICAgZmlsdGVyID0gc2hvd24sCiAgICAgICAgICAgIHN3aXBlUmlnaHQgPSBjdXJyZW50LnVpLnN3aXBlUmlnaHQsCiAgICAgICAgICAgIHN3aXBlTGVmdCA9IGN1cnJlbnQudWkuc3dpcGVMZWZ0LAogICAgICAgICAgICBzZWxlY3Rpb24gPSBmaWx0ZXJzLnNlbGVjdGlvbi5pbnRlcnNlY3QodmlzaWJsZS5tYXAgeyBpdC5pZCB9LnRvU2V0KCkpLAogICAgICAgICAgICBoYXNDaGF0cyA9IGFsbC5pc05vdEVtcHR5KCksCiAgICAgICAgICAgIGhhc1Byb3ZpZGVyID0gY3VycmVudC5wcm92aWRlcnMuaXNOb3RFbXB0eSgpLAogICAgICAgICAgICBpc0xvYWRlZCA9IHRydWUsCiAgICAgICAgICAgIGFjdGl2aXR5ID0gYWN0aXZpdHksCiAgICAgICAgICAgIGFnZW50cyA9IGN1cnJlbnQuYWdlbnRzLAogICAgICAgICAgICBkZWZhdWx0U2VsZWN0aW9uID0gY3VycmVudC5hY3RpdmVTZWxlY3Rpb24sCiAgICAgICAgKQogICAgfS5zdGF0ZUluKHZpZXdNb2RlbFNjb3BlLCBTaGFyaW5nU3RhcnRlZC5XaGlsZVN1YnNjcmliZWQoU1RPUF9USU1FT1VUX01TKSwgSG9tZVVpU3RhdGUoKSkKCiAgICBmdW4gc2V0RmlsdGVyKHRhcmdldDogQ2hhdEZpbHRlcikgewogICAgICAgIHNlbGVjdGlvbi51cGRhdGUgeyBlbXB0eVNldCgpIH0KICAgICAgICBmaWx0ZXIudXBkYXRlIHsgY3VycmVudCAtPiBpZiAoY3VycmVudCA9PSB0YXJnZXQpIENoYXRGaWx0ZXIuQWxsIGVsc2UgdGFyZ2V0IH0KICAgIH0KCiAgICBmdW4gdG9nZ2xlU2VsZWN0aW9uKGNoYXRJZDogU3RyaW5nKSA9IHNlbGVjdGlvbi51cGRhdGUgeyBpZiAoY2hhdElkIGluIGl0KSBpdCAtIGNoYXRJZCBlbHNlIGl0ICsgY2hhdElkIH0KCiAgICBmdW4gc2VsZWN0QWxsKCkgPSBzZWxlY3Rpb24udXBkYXRlIHsgc3RhdGUudmFsdWUudmlzaWJsZUlkcy50b1NldCgpIH0KCiAgICBmdW4gY2xlYXJTZWxlY3Rpb24oKSA9IHNlbGVjdGlvbi51cGRhdGUgeyBlbXB0eVNldCgpIH0KCiAgICBmdW4gcmVuYW1lKGNoYXRJZDogU3RyaW5nLCB0aXRsZTogU3RyaW5nKSB7CiAgICAgICAgaWYgKHRpdGxlLmlzQmxhbmsoKSkgcmV0dXJuCiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsgY2hhdHMucmVuYW1lQnlVc2VyKGNoYXRJZCwgdGl0bGUpIH0KICAgIH0KCiAgICBmdW4gc2VsZWN0UmFuZ2UoYW5jaG9yOiBTdHJpbmcsIGN1cnJlbnQ6IFN0cmluZykgewogICAgICAgIHZhbCBpZHMgPSBzdGF0ZS52YWx1ZS52aXNpYmxlSWRzCiAgICAgICAgdmFsIGZyb20gPSBpZHMuaW5kZXhPZihhbmNob3IpCiAgICAgICAgdmFsIHRvID0gaWRzLmluZGV4T2YoY3VycmVudCkKICAgICAgICBpZiAoZnJvbSA8IDAgfHwgdG8gPCAwKSByZXR1cm4KICAgICAgICB2YWwgYmFzZSA9IHJhbmdlQmFzZSA/OiBzZWxlY3Rpb24udmFsdWUuYWxzbyB7IHJhbmdlQmFzZSA9IGl0IH0KICAgICAgICBzZWxlY3Rpb24udmFsdWUgPSBiYXNlICsgaWRzLnN1Ykxpc3QobWluT2YoZnJvbSwgdG8pLCBtYXhPZihmcm9tLCB0bykgKyAxKQogICAgfQoKICAgIGZ1biBlbmRSYW5nZSgpIHsKICAgICAgICByYW5nZUJhc2UgPSBudWxsCiAgICB9CgogICAgZnVuIHRyYXNoKGNoYXRJZHM6IFNldDxTdHJpbmc+KSA9IHVwZGF0ZShjaGF0SWRzKSB7IGNoYXRzLnRyYXNoKGl0KSB9CgogICAgZnVuIHJlc3RvcmUoY2hhdElkczogU2V0PFN0cmluZz4pID0gdXBkYXRlKGNoYXRJZHMpIHsgY2hhdHMucmVzdG9yZShpdCkgfQoKICAgIGZ1biBhcmNoaXZlKGNoYXRJZHM6IFNldDxTdHJpbmc+KSA9IHVwZGF0ZShjaGF0SWRzKSB7CiAgICAgICAgY2hhdHMuYXJjaGl2ZShpdCkKICAgICAgICBfbm90aWNlcy5zZW5kKEhvbWVOb3RpY2UuQXJjaGl2ZWQoaXQpKQogICAgfQoKICAgIGZ1biB1bmFyY2hpdmUoY2hhdElkczogU2V0PFN0cmluZz4pID0gdXBkYXRlKGNoYXRJZHMpIHsgY2hhdHMudW5hcmNoaXZlKGl0KSB9CgogICAgZnVuIGRlbGV0ZUZvcmV2ZXIoY2hhdElkczogU2V0PFN0cmluZz4pID0gdXBkYXRlKGNoYXRJZHMpIHsgY2hhdHMuZGVsZXRlRm9yZXZlcihpdCkgfQoKICAgIGZ1biBlbXB0eVRyYXNoKCkgewogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7IGNoYXRzLmVtcHR5VHJhc2goKSB9CiAgICB9CgogICAgZnVuIHVuZG8obm90aWNlOiBIb21lTm90aWNlKSA9IHdoZW4gKG5vdGljZSkgewogICAgICAgIGlzIEhvbWVOb3RpY2UuVHJhc2hlZCAtPiByZXN0b3JlKG5vdGljZS5jaGF0SWRzKQogICAgICAgIGlzIEhvbWVOb3RpY2UuQXJjaGl2ZWQgLT4gdW5hcmNoaXZlKG5vdGljZS5jaGF0SWRzKQogICAgICAgIGlzIEhvbWVOb3RpY2UuSW1wb3J0ZWQgLT4gZGVsZXRlRm9yZXZlcihub3RpY2UuY2hhdElkcykKICAgICAgICBIb21lTm90aWNlLlRyYW5zZmVyRmFpbGVkIC0+IFVuaXQKICAgIH0KCiAgICBmdW4gZXhwb3J0KGNoYXRJZHM6IFNldDxTdHJpbmc+LCBkaXJlY3Rvcnk6IEZpbGUsIG9uUmVhZHk6IChWaWV3YWJsZUZpbGUpIC0+IFVuaXQpIHsKICAgICAgICB2YWwgdGl0bGVzID0gc3RhdGUudmFsdWUuZ3JvdXBzLmZsYXRNYXAgeyBpdC5jaGF0cyB9LmZpbHRlciB7IGl0LmlkIGluIGNoYXRJZHMgfS5tYXAgeyBpdC5jaGF0LnRpdGxlIH0KICAgICAgICB2YWwgbmFtZSA9ICh0aXRsZXMuc2luZ2xlT3JOdWxsKCk/LnJlcGxhY2UoVU5TQUZFX0ZJTEVfQ0hBUlMsICJfIik/LnRyaW0oKT8udGFrZShNQVhfRklMRV9OQU1FKS5vckVtcHR5KCkuaWZFbXB0eSB7ICJtZDMtY2hhdHMiIH0pICsgIi56aXAiCiAgICAgICAgc2VsZWN0aW9uLnVwZGF0ZSB7IGVtcHR5U2V0KCkgfQogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgICAgICAgICAgICAgZGlyZWN0b3J5LmRlbGV0ZVJlY3Vyc2l2ZWx5KCkKICAgICAgICAgICAgICAgICAgICBkaXJlY3RvcnkubWtkaXJzKCkKICAgICAgICAgICAgICAgICAgICBGaWxlKGRpcmVjdG9yeSwgbmFtZSkuYWxzbyB7IGZpbGUgLT4gZmlsZS5vdXRwdXRTdHJlYW0oKS51c2UgeyBjaGF0cy5leHBvcnRUbyhjaGF0SWRzLCBpdCkgfSB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0ub25TdWNjZXNzIHsgb25SZWFkeShWaWV3YWJsZUZpbGUoaXQsIG5hbWUsICJhcHBsaWNhdGlvbi96aXAiKSkgfQogICAgICAgICAgICAgICAgLm9uRmFpbHVyZSB7IF9ub3RpY2VzLnNlbmQoSG9tZU5vdGljZS5UcmFuc2ZlckZhaWxlZCkgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gaW1wb3J0KG9wZW46ICgpIC0+IElucHV0U3RyZWFtPykgewogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHZhbCBpZHMgPSBydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgeyAob3BlbigpID86IGVycm9yKCJDb3VsZCBub3Qgb3BlbiB0aGUgZmlsZSIpKS51c2UgeyBjaGF0cy5pbXBvcnRGcm9tKGl0KSB9IH0KICAgICAgICAgICAgfS5nZXRPck51bGwoKQogICAgICAgICAgICBfbm90aWNlcy5zZW5kKGlmIChpZHMuaXNOdWxsT3JFbXB0eSgpKSBIb21lTm90aWNlLlRyYW5zZmVyRmFpbGVkIGVsc2UgSG9tZU5vdGljZS5JbXBvcnRlZChpZHMudG9TZXQoKSkpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHVwZGF0ZShjaGF0SWRzOiBTZXQ8U3RyaW5nPiwgY2hhbmdlOiBzdXNwZW5kIChTZXQ8U3RyaW5nPikgLT4gVW5pdCkgewogICAgICAgIHNlbGVjdGlvbi51cGRhdGUgeyBpdCAtIGNoYXRJZHMgfQogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7IGNoYW5nZShjaGF0SWRzKSB9CiAgICB9CgogICAgZnVuIG1vdmUoY2hhdElkczogU2V0PFN0cmluZz4sIGZvbGRlcklkOiBTdHJpbmc/KSB7CiAgICAgICAgc2VsZWN0aW9uLnVwZGF0ZSB7IGVtcHR5U2V0KCkgfQogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7IGNoYXRzLm1vdmVUb0ZvbGRlcihjaGF0SWRzLCBmb2xkZXJJZCkgfQogICAgfQoKICAgIGZ1biBjcmVhdGVGb2xkZXIobmFtZTogU3RyaW5nLCBsb29rOiBGb2xkZXJMb29rLCBtb3Zpbmc6IFNldDxTdHJpbmc+ID0gZW1wdHlTZXQoKSkgewogICAgICAgIGlmIChuYW1lLmlzQmxhbmsoKSkgcmV0dXJuCiAgICAgICAgc2VsZWN0aW9uLnVwZGF0ZSB7IGVtcHR5U2V0KCkgfQogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHZhbCBmb2xkZXIgPSBjaGF0cy5jcmVhdGVGb2xkZXIobmFtZSwgbG9vaykKICAgICAgICAgICAgaWYgKG1vdmluZy5pc05vdEVtcHR5KCkpIGNoYXRzLm1vdmVUb0ZvbGRlcihtb3ZpbmcsIGZvbGRlci5pZCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwZGF0ZUZvbGRlcihmb2xkZXJJZDogU3RyaW5nLCBuYW1lOiBTdHJpbmcsIGxvb2s6IEZvbGRlckxvb2spIHsKICAgICAgICBpZiAobmFtZS5pc0JsYW5rKCkpIHJldHVybgogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7IGNoYXRzLnVwZGF0ZUZvbGRlcihmb2xkZXJJZCwgbmFtZSwgbG9vaykgfQogICAgfQoKICAgIGZ1biBkZWxldGVGb2xkZXIoZm9sZGVySWQ6IFN0cmluZykgewogICAgICAgIGZpbHRlci51cGRhdGUgeyBpZiAoaXQgPT0gQ2hhdEZpbHRlci5Gb2xkZXIoZm9sZGVySWQpKSBDaGF0RmlsdGVyLkFsbCBlbHNlIGl0IH0KICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggeyBjaGF0cy5kZWxldGVGb2xkZXIoZm9sZGVySWQpIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBDaGF0U3VtbWFyeS5iZWxvbmdzVG8oZmlsdGVyOiBDaGF0RmlsdGVyKTogQm9vbGVhbiA9IHdoZW4gKGZpbHRlcikgewogICAgICAgIENoYXRGaWx0ZXIuQWxsIC0+IHRyYXNoZWRBdCA9PSBudWxsICYmIGFyY2hpdmVkQXQgPT0gbnVsbAogICAgICAgIGlzIENoYXRGaWx0ZXIuRm9sZGVyIC0+IHRyYXNoZWRBdCA9PSBudWxsICYmIGFyY2hpdmVkQXQgPT0gbnVsbCAmJiBmb2xkZXJJZCA9PSBmaWx0ZXIuaWQKICAgICAgICBDaGF0RmlsdGVyLkFyY2hpdmUgLT4gdHJhc2hlZEF0ID09IG51bGwgJiYgYXJjaGl2ZWRBdCAhPSBudWxsCiAgICAgICAgQ2hhdEZpbHRlci5UcmFzaCAtPiB0cmFzaGVkQXQgIT0gbnVsbAogICAgfQoKICAgIHByaXZhdGUgZnVuIGdyb3VwKGVudHJpZXM6IExpc3Q8Q2hhdEVudHJ5Pik6IExpc3Q8Q2hhdEdyb3VwPiB7CiAgICAgICAgdmFsIHRvZGF5ID0gTG9jYWxEYXRlLm5vdyh6b25lKCkpCiAgICAgICAgcmV0dXJuIGVudHJpZXMKICAgICAgICAgICAgLmdyb3VwQnkgeyBhZ2VPZihpdC5zb3J0ZWRBdCwgdG9kYXkpIH0KICAgICAgICAgICAgLnRvU29ydGVkTWFwKCkKICAgICAgICAgICAgLm1hcCB7IChhZ2UsIGl0ZW1zKSAtPiBDaGF0R3JvdXAoYWdlLCBpdGVtcykgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGFnZU9mKGVwb2NoTWlsbGlzOiBMb25nLCB0b2RheTogTG9jYWxEYXRlKTogQ2hhdEFnZSB7CiAgICAgICAgdmFsIGRhdGUgPSBJbnN0YW50Lm9mRXBvY2hNaWxsaShlcG9jaE1pbGxpcykuYXRab25lKHpvbmUoKSkudG9Mb2NhbERhdGUoKQogICAgICAgIHJldHVybiB3aGVuIHsKICAgICAgICAgICAgIWRhdGUuaXNCZWZvcmUodG9kYXkpIC0+IENoYXRBZ2UuVE9EQVkKICAgICAgICAgICAgZGF0ZSA9PSB0b2RheS5taW51c0RheXMoMSkgLT4gQ2hhdEFnZS5ZRVNURVJEQVkKICAgICAgICAgICAgZGF0ZS5pc0FmdGVyKHRvZGF5Lm1pbnVzRGF5cyhEQVlTX0lOX1dFRUspKSAtPiBDaGF0QWdlLlRISVNfV0VFSwogICAgICAgICAgICBlbHNlIC0+IENoYXRBZ2UuRUFSTElFUgogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBTVE9QX1RJTUVPVVRfTVMgPSA1XzAwMEwKICAgICAgICBjb25zdCB2YWwgREFZU19JTl9XRUVLID0gN0wKICAgICAgICBjb25zdCB2YWwgTUFYX0ZJTEVfTkFNRSA9IDYwCiAgICAgICAgdmFsIFVOU0FGRV9GSUxFX0NIQVJTID0gUmVnZXgoIltcXFxcLzoqP1wiPD58XFxuXFxyXSIpCiAgICB9Cn0K
+package dev.huecoder.md3agent.feature.home
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import dev.huecoder.md3agent.conversation.ChatActivity
+import dev.huecoder.md3agent.conversation.ConversationRunner
+import dev.huecoder.md3agent.data.chat.ChatDraft
+import dev.huecoder.md3agent.data.chat.ChatRepository
+import dev.huecoder.md3agent.data.chat.FolderLook
+import dev.huecoder.md3agent.data.db.ChatSummary
+import dev.huecoder.md3agent.data.settings.AgentSettings
+import dev.huecoder.md3agent.data.db.FolderEntity
+import dev.huecoder.md3agent.data.files.ViewableFile
+import dev.huecoder.md3agent.data.settings.ModelSelection
+import dev.huecoder.md3agent.data.settings.SettingsRepository
+import dev.huecoder.md3agent.data.settings.SwipeAction
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.channels.Channel
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.receiveAsFlow
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.io.File
+import java.io.InputStream
+import java.time.Instant
+import java.time.LocalDate
+import java.time.ZoneId
+
+enum class ChatAge { TODAY, YESTERDAY, THIS_WEEK, EARLIER }
+
+data class ChatEntry(val chat: ChatSummary, val draft: ChatDraft?) {
+    val id: String get() = chat.id
+    val sortedAt: Long get() = maxOf(chat.updatedAt, draft?.savedAt ?: 0L)
+}
+
+data class ChatGroup(val age: ChatAge, val chats: List<ChatEntry>)
+
+sealed interface ChatFilter {
+    data object All : ChatFilter
+    data class Folder(val id: String) : ChatFilter
+    data object Archive : ChatFilter
+    data object Trash : ChatFilter
+}
+
+sealed interface HomeNotice {
+    val chatIds: Set<String>
+
+    data class Trashed(override val chatIds: Set<String>) : HomeNotice
+    data class Archived(override val chatIds: Set<String>) : HomeNotice
+    data class Imported(override val chatIds: Set<String>) : HomeNotice
+    data object TransferFailed : HomeNotice {
+        override val chatIds: Set<String> = emptySet()
+    }
+}
+
+data class HomeUiState(
+    val groups: List<ChatGroup> = emptyList(),
+    val folders: List<FolderEntity> = emptyList(),
+    val filter: ChatFilter = ChatFilter.All,
+    val swipeRight: SwipeAction = SwipeAction.TRASH,
+    val swipeLeft: SwipeAction = SwipeAction.ARCHIVE,
+    val selection: Set<String> = emptySet(),
+    val hasChats: Boolean = false,
+    val hasProvider: Boolean = true,
+    val isLoaded: Boolean = false,
+    val activity: Map<String, ChatActivity> = emptyMap(),
+    val agents: AgentSettings = AgentSettings(),
+    val defaultSelection: ModelSelection? = null,
+) {
+    val isSelecting: Boolean get() = selection.isNotEmpty()
+    val visibleIds: List<String> get() = groups.flatMap { group -> group.chats.map { it.id } }
+}
+
+private data class Filters(val filter: ChatFilter, val selection: Set<String>)
+
+class HomeViewModel(
+    private val chats: ChatRepository,
+    private val settings: SettingsRepository,
+    runner: ConversationRunner,
+    initialFilter: ChatFilter = ChatFilter.All,
+    private val zone: () -> ZoneId = ZoneId::systemDefault,
+) : ViewModel() {
+    private val filter = MutableStateFlow(initialFilter)
+    private val _notices = Channel<HomeNotice>(Channel.BUFFERED)
+    private var rangeBase: Set<String>? = null
+
+    val notices: Flow<HomeNotice> = _notices.receiveAsFlow()
+    private val selection = MutableStateFlow<Set<String>>(emptySet())
+    private val entries = combine(chats.observeSummaries(), chats.observeDrafts()) { summaries, drafts ->
+        summaries.map { ChatEntry(it, drafts[it.id]) }.sortedByDescending(ChatEntry::sortedAt)
+    }
+
+    private val filters = combine(filter, selection, ::Filters)
+
+    init {
+        viewModelScope.launch { chats.trashEvents.collect { _notices.send(HomeNotice.Trashed(it)) } }
+    }
+
+    fun selectDefaultModel(selection: ModelSelection) {
+        viewModelScope.launch { settings.setActiveSelection(selection) }
+    }
+
+    fun selectDefaultAgent(agentId: String) {
+        viewModelScope.launch { settings.updateAgents { it.activate(agentId) } }
+    }
+
+    val state: StateFlow<HomeUiState> = combine(
+        entries,
+        chats.observeFolders(),
+        filters,
+        settings.settings,
+        runner.activity,
+    ) { all, folders, filters, current, activity ->
+        val shown = filters.filter.takeUnless { it is ChatFilter.Folder && folders.none { folder -> folder.id == it.id } } ?: ChatFilter.All
+        val visible = all.filter { entry -> entry.chat.belongsTo(shown) }
+        HomeUiState(
+            groups = group(visible),
+            folders = folders,
+            filter = shown,
+            swipeRight = current.ui.swipeRight,
+            swipeLeft = current.ui.swipeLeft,
+            selection = filters.selection.intersect(visible.map { it.id }.toSet()),
+            hasChats = all.isNotEmpty(),
+            hasProvider = current.providers.isNotEmpty(),
+            isLoaded = true,
+            activity = activity,
+            agents = current.agents,
+            defaultSelection = current.activeSelection,
+        )
+    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MS), HomeUiState())
+
+    fun setFilter(target: ChatFilter) {
+        selection.update { emptySet() }
+        filter.update { current -> if (current == target) ChatFilter.All else target }
+    }
+
+    fun toggleSelection(chatId: String) = selection.update { if (chatId in it) it - chatId else it + chatId }
+
+    fun selectAll() = selection.update { state.value.visibleIds.toSet() }
+
+    fun clearSelection() = selection.update { emptySet() }
+
+    fun rename(chatId: String, title: String) {
+        if (title.isBlank()) return
+        viewModelScope.launch { chats.renameByUser(chatId, title) }
+    }
+
+    fun selectRange(anchor: String, current: String) {
+        val ids = state.value.visibleIds
+        val from = ids.indexOf(anchor)
+        val to = ids.indexOf(current)
+        if (from < 0 || to < 0) return
+        val base = rangeBase ?: selection.value.also { rangeBase = it }
+        selection.value = base + ids.subList(minOf(from, to), maxOf(from, to) + 1)
+    }
+
+    fun endRange() {
+        rangeBase = null
+    }
+
+    fun trash(chatIds: Set<String>) = update(chatIds) { chats.trash(it) }
+
+    fun restore(chatIds: Set<String>) = update(chatIds) { chats.restore(it) }
+
+    fun archive(chatIds: Set<String>) = update(chatIds) {
+        chats.archive(it)
+        _notices.send(HomeNotice.Archived(it))
+    }
+
+    fun unarchive(chatIds: Set<String>) = update(chatIds) { chats.unarchive(it) }
+
+    fun deleteForever(chatIds: Set<String>) = update(chatIds) { chats.deleteForever(it) }
+
+    fun emptyTrash() {
+        viewModelScope.launch { chats.emptyTrash() }
+    }
+
+    fun undo(notice: HomeNotice) = when (notice) {
+        is HomeNotice.Trashed -> restore(notice.chatIds)
+        is HomeNotice.Archived -> unarchive(notice.chatIds)
+        is HomeNotice.Imported -> deleteForever(notice.chatIds)
+        HomeNotice.TransferFailed -> Unit
+    }
+
+    fun export(chatIds: Set<String>, directory: File, onReady: (ViewableFile) -> Unit) {
+        val titles = state.value.groups.flatMap { it.chats }.filter { it.id in chatIds }.map { it.chat.title }
+        val name = (titles.singleOrNull()?.replace(UNSAFE_FILE_CHARS, "_")?.trim()?.take(MAX_FILE_NAME).orEmpty().ifEmpty { "md3-chats" }) + ".zip"
+        selection.update { emptySet() }
+        viewModelScope.launch {
+            runCatching {
+                withContext(Dispatchers.IO) {
+                    directory.deleteRecursively()
+                    directory.mkdirs()
+                    File(directory, name).also { file -> file.outputStream().use { chats.exportTo(chatIds, it) } }
+                }
+            }.onSuccess { onReady(ViewableFile(it, name, "application/zip")) }
+                .onFailure { _notices.send(HomeNotice.TransferFailed) }
+        }
+    }
+
+    fun import(open: () -> InputStream?) {
+        viewModelScope.launch {
+            val ids = runCatching {
+                withContext(Dispatchers.IO) { (open() ?: error("Could not open the file")).use { chats.importFrom(it) } }
+            }.getOrNull()
+            _notices.send(if (ids.isNullOrEmpty()) HomeNotice.TransferFailed else HomeNotice.Imported(ids.toSet()))
+        }
+    }
+
+    private fun update(chatIds: Set<String>, change: suspend (Set<String>) -> Unit) {
+        selection.update { it - chatIds }
+        viewModelScope.launch { change(chatIds) }
+    }
+
+    fun move(chatIds: Set<String>, folderId: String?) {
+        selection.update { emptySet() }
+        viewModelScope.launch { chats.moveToFolder(chatIds, folderId) }
+    }
+
+    fun createFolder(name: String, look: FolderLook, moving: Set<String> = emptySet()) {
+        if (name.isBlank()) return
+        selection.update { emptySet() }
+        viewModelScope.launch {
+            val folder = chats.createFolder(name, look)
+            if (moving.isNotEmpty()) chats.moveToFolder(moving, folder.id)
+        }
+    }
+
+    fun updateFolder(folderId: String, name: String, look: FolderLook) {
+        if (name.isBlank()) return
+        viewModelScope.launch { chats.updateFolder(folderId, name, look) }
+    }
+
+    fun deleteFolder(folderId: String) {
+        filter.update { if (it == ChatFilter.Folder(folderId)) ChatFilter.All else it }
+        viewModelScope.launch { chats.deleteFolder(folderId) }
+    }
+
+    private fun ChatSummary.belongsTo(filter: ChatFilter): Boolean = when (filter) {
+        ChatFilter.All -> trashedAt == null && archivedAt == null
+        is ChatFilter.Folder -> trashedAt == null && archivedAt == null && folderId == filter.id
+        ChatFilter.Archive -> trashedAt == null && archivedAt != null
+        ChatFilter.Trash -> trashedAt != null
+    }
+
+    private fun group(entries: List<ChatEntry>): List<ChatGroup> {
+        val today = LocalDate.now(zone())
+        return entries
+            .groupBy { ageOf(it.sortedAt, today) }
+            .toSortedMap()
+            .map { (age, items) -> ChatGroup(age, items) }
+    }
+
+    private fun ageOf(epochMillis: Long, today: LocalDate): ChatAge {
+        val date = Instant.ofEpochMilli(epochMillis).atZone(zone()).toLocalDate()
+        return when {
+            !date.isBefore(today) -> ChatAge.TODAY
+            date == today.minusDays(1) -> ChatAge.YESTERDAY
+            date.isAfter(today.minusDays(DAYS_IN_WEEK)) -> ChatAge.THIS_WEEK
+            else -> ChatAge.EARLIER
+        }
+    }
+
+    private companion object {
+        const val STOP_TIMEOUT_MS = 5_000L
+        const val DAYS_IN_WEEK = 7L
+        const val MAX_FILE_NAME = 60
+        val UNSAFE_FILE_CHARS = Regex("[\\\\/:*?\"<>|\\n\\r]")
+    }
+}

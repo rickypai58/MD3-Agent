@@ -1,1 +1,75 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLndpcmUKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5BcGlGb3JtYXQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlByb3ZpZGVyUHJvZmlsZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5DaGF0VHVybgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5Db21wbGV0aW9uRXZlbnQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0uUHJvdmlkZXJFbmRwb2ludAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5Qcm92aWRlckV4Y2VwdGlvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5Ub2tlblVzYWdlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLmlzT2ZmaWNpYWxPcGVuQWkKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25BcnJheQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbk9iamVjdAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uYnVpbGRKc29uT2JqZWN0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5wdXQKaW1wb3J0IG9raHR0cDMuTWVkaWFUeXBlLkNvbXBhbmlvbi50b01lZGlhVHlwZQppbXBvcnQgb2todHRwMy5NdWx0aXBhcnRCb2R5CmltcG9ydCBva2h0dHAzLlJlcXVlc3QKaW1wb3J0IG9raHR0cDMuUmVxdWVzdEJvZHkuQ29tcGFuaW9uLnRvUmVxdWVzdEJvZHkKaW1wb3J0IG9raW8uQnl0ZVN0cmluZy5Db21wYW5pb24uZGVjb2RlQmFzZTY0CgpvYmplY3QgT3BlbkFpSW1hZ2VzV2lyZSB7CiAgICBwcml2YXRlIGNvbnN0IHZhbCBHRU5FUkFUSU9OU19QQVRIID0gImltYWdlcy9nZW5lcmF0aW9ucyIKICAgIHByaXZhdGUgY29uc3QgdmFsIEVESVRTX1BBVEggPSAiaW1hZ2VzL2VkaXRzIgogICAgcHJpdmF0ZSBjb25zdCB2YWwgSU1BR0VfRklFTEQgPSAiaW1hZ2VbXSIKICAgIHByaXZhdGUgY29uc3QgdmFsIEdFTkVSQVRFRF9NSU1FX1RZUEUgPSAiaW1hZ2UvcG5nIgogICAgcHJpdmF0ZSBjb25zdCB2YWwgRklOSVNIX1NUT1AgPSAic3RvcCIKICAgIHByaXZhdGUgdmFsIElNQUdFX01PREVMID0gUmVnZXgoIl5ncHQtaW1hZ2UiKQoKICAgIGZ1biBoYW5kbGVzKHByb3ZpZGVyOiBQcm92aWRlclByb2ZpbGUsIG1vZGVsOiBTdHJpbmcpOiBCb29sZWFuID0KICAgICAgICBwcm92aWRlci5mb3JtYXQgPT0gQXBpRm9ybWF0Lk9QRU5BSSAmJiBwcm92aWRlci5pc09mZmljaWFsT3BlbkFpICYmIElNQUdFX01PREVMLmNvbnRhaW5zTWF0Y2hJbihtb2RlbC5sb3dlcmNhc2UoKSkKCiAgICBmdW4gcmVxdWVzdChlbmRwb2ludDogUHJvdmlkZXJFbmRwb2ludCwgY2hhdDogQ2hhdFJlcXVlc3QpOiBSZXF1ZXN0IHsKICAgICAgICB2YWwgdHVybiA9IGNoYXQudHVybnMubGFzdE9yTnVsbCB7IGl0LnJvbGUgPT0gQ2hhdFR1cm4uUm9sZS5VU0VSIH0KICAgICAgICAgICAgPzogdGhyb3cgUHJvdmlkZXJFeGNlcHRpb24uSW52YWxpZENvbmZpZ3VyYXRpb24oIk5vdGhpbmcgdG8gZHJhdzogdGhlIGNoYXQgaGFzIG5vIHVzZXIgbWVzc2FnZSIpCiAgICAgICAgdmFsIHNvdXJjZXMgPSB0dXJuLmltYWdlVXJscy5tYXBOb3ROdWxsKElubGluZURhdGE6OnBhcnNlKQogICAgICAgIHJldHVybiBpZiAoc291cmNlcy5pc0VtcHR5KCkpIGdlbmVyYXRpb24oZW5kcG9pbnQsIGNoYXQubW9kZWwsIHR1cm4uY29udGVudCkgZWxzZSBlZGl0KGVuZHBvaW50LCBjaGF0Lm1vZGVsLCB0dXJuLmNvbnRlbnQsIHNvdXJjZXMpCiAgICB9CgogICAgZnVuIGV2ZW50cyhyYXc6IFN0cmluZyk6IExpc3Q8Q29tcGxldGlvbkV2ZW50PiB7CiAgICAgICAgdmFsIHJlc3BvbnNlID0gcnVuQ2F0Y2hpbmcgeyB3aXJlSnNvbi5wYXJzZVRvSnNvbkVsZW1lbnQocmF3KSBhcz8gSnNvbk9iamVjdCB9LmdldE9yTnVsbCgpCiAgICAgICAgICAgID86IHRocm93IFByb3ZpZGVyRXhjZXB0aW9uLk1hbGZvcm1lZFJlc3BvbnNlKCJUaGUgaW1hZ2UgQVBJIHJldHVybmVkIG5vbi1KU09OIikKICAgICAgICB2YWwgaW1hZ2VzID0gKHJlc3BvbnNlWyJkYXRhIl0gYXM/IEpzb25BcnJheSkub3JFbXB0eSgpLm1hcE5vdE51bGwgeyBpdGVtIC0+CiAgICAgICAgICAgIHZhbCBwaWN0dXJlID0gaXRlbSBhcz8gSnNvbk9iamVjdAogICAgICAgICAgICBwaWN0dXJlPy50ZXh0KCJiNjRfanNvbiIpPy5sZXQgeyBJbmxpbmVEYXRhLnVybChHRU5FUkFURURfTUlNRV9UWVBFLCBpdCkgfSA/OiBwaWN0dXJlPy50ZXh0KCJ1cmwiKQogICAgICAgIH0KICAgICAgICBpZiAoaW1hZ2VzLmlzRW1wdHkoKSkgdGhyb3cgUHJvdmlkZXJFeGNlcHRpb24uTWFsZm9ybWVkUmVzcG9uc2UoIlRoZSBpbWFnZSBBUEkgcmV0dXJuZWQgbm8gcGljdHVyZXMiKQogICAgICAgIHJldHVybiBpbWFnZXMubWFwKENvbXBsZXRpb25FdmVudDo6SW1hZ2VPdXRwdXQpICsgbGlzdE9mTm90TnVsbChyZXNwb25zZS5vYmooInVzYWdlIik/LmxldCg6OnVzYWdlT2YpKSArIENvbXBsZXRpb25FdmVudC5GaW5pc2hlZChGSU5JU0hfU1RPUCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBnZW5lcmF0aW9uKGVuZHBvaW50OiBQcm92aWRlckVuZHBvaW50LCBtb2RlbDogU3RyaW5nLCBwcm9tcHQ6IFN0cmluZyk6IFJlcXVlc3QgewogICAgICAgIHZhbCBib2R5ID0gYnVpbGRKc29uT2JqZWN0IHsKICAgICAgICAgICAgcHV0KCJtb2RlbCIsIG1vZGVsKQogICAgICAgICAgICBwdXQoInByb21wdCIsIHByb21wdCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGVuZHBvaW50LmF1dGhvcml6ZWRSZXF1ZXN0KEdFTkVSQVRJT05TX1BBVEgpLnBvc3QoYm9keS50b1N0cmluZygpLnRvUmVxdWVzdEJvZHkoSlNPTl9NRURJQV9UWVBFKSkuYnVpbGQoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGVkaXQoZW5kcG9pbnQ6IFByb3ZpZGVyRW5kcG9pbnQsIG1vZGVsOiBTdHJpbmcsIHByb21wdDogU3RyaW5nLCBzb3VyY2VzOiBMaXN0PElubGluZURhdGE+KTogUmVxdWVzdCB7CiAgICAgICAgdmFsIGZvcm0gPSBNdWx0aXBhcnRCb2R5LkJ1aWxkZXIoKS5zZXRUeXBlKE11bHRpcGFydEJvZHkuRk9STSkKICAgICAgICAgICAgLmFkZEZvcm1EYXRhUGFydCgibW9kZWwiLCBtb2RlbCkKICAgICAgICAgICAgLmFkZEZvcm1EYXRhUGFydCgicHJvbXB0IiwgcHJvbXB0KQogICAgICAgIHNvdXJjZXMuZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgc291cmNlIC0+CiAgICAgICAgICAgIHZhbCBieXRlcyA9IHNvdXJjZS5iYXNlNjQuZGVjb2RlQmFzZTY0KCk/LnRvQnl0ZUFycmF5KCkKICAgICAgICAgICAgICAgID86IHRocm93IFByb3ZpZGVyRXhjZXB0aW9uLkludmFsaWRDb25maWd1cmF0aW9uKCJBbiBhdHRhY2hlZCBwaWN0dXJlIGlzIG5vdCB2YWxpZCBiYXNlNjQiKQogICAgICAgICAgICBmb3JtLmFkZEZvcm1EYXRhUGFydChJTUFHRV9GSUVMRCwgImltYWdlLSRpbmRleC4ke3NvdXJjZS5taW1lVHlwZS5zdWJzdHJpbmdBZnRlcignLycpfSIsIGJ5dGVzLnRvUmVxdWVzdEJvZHkoc291cmNlLm1pbWVUeXBlLnRvTWVkaWFUeXBlKCkpKQogICAgICAgIH0KICAgICAgICByZXR1cm4gZW5kcG9pbnQuYXV0aG9yaXplZFJlcXVlc3QoRURJVFNfUEFUSCkucG9zdChmb3JtLmJ1aWxkKCkpLmJ1aWxkKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB1c2FnZU9mKHVzYWdlOiBKc29uT2JqZWN0KTogQ29tcGxldGlvbkV2ZW50LlVzYWdlPyB7CiAgICAgICAgdmFsIGlucHV0ID0gdXNhZ2UuaW50KCJpbnB1dF90b2tlbnMiKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBvdXRwdXQgPSB1c2FnZS5pbnQoIm91dHB1dF90b2tlbnMiKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiBDb21wbGV0aW9uRXZlbnQuVXNhZ2UoVG9rZW5Vc2FnZShpbnB1dCwgb3V0cHV0KSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.llm.wire
+
+import dev.huecoder.md3agent.data.settings.ApiFormat
+import dev.huecoder.md3agent.data.settings.ProviderProfile
+import dev.huecoder.md3agent.llm.ChatTurn
+import dev.huecoder.md3agent.llm.CompletionEvent
+import dev.huecoder.md3agent.llm.ProviderEndpoint
+import dev.huecoder.md3agent.llm.ProviderException
+import dev.huecoder.md3agent.llm.TokenUsage
+import dev.huecoder.md3agent.llm.isOfficialOpenAi
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.put
+import okhttp3.MediaType.Companion.toMediaType
+import okhttp3.MultipartBody
+import okhttp3.Request
+import okhttp3.RequestBody.Companion.toRequestBody
+import okio.ByteString.Companion.decodeBase64
+
+object OpenAiImagesWire {
+    private const val GENERATIONS_PATH = "images/generations"
+    private const val EDITS_PATH = "images/edits"
+    private const val IMAGE_FIELD = "image[]"
+    private const val GENERATED_MIME_TYPE = "image/png"
+    private const val FINISH_STOP = "stop"
+    private val IMAGE_MODEL = Regex("^gpt-image")
+
+    fun handles(provider: ProviderProfile, model: String): Boolean =
+        provider.format == ApiFormat.OPENAI && provider.isOfficialOpenAi && IMAGE_MODEL.containsMatchIn(model.lowercase())
+
+    fun request(endpoint: ProviderEndpoint, chat: ChatRequest): Request {
+        val turn = chat.turns.lastOrNull { it.role == ChatTurn.Role.USER }
+            ?: throw ProviderException.InvalidConfiguration("Nothing to draw: the chat has no user message")
+        val sources = turn.imageUrls.mapNotNull(InlineData::parse)
+        return if (sources.isEmpty()) generation(endpoint, chat.model, turn.content) else edit(endpoint, chat.model, turn.content, sources)
+    }
+
+    fun events(raw: String): List<CompletionEvent> {
+        val response = runCatching { wireJson.parseToJsonElement(raw) as? JsonObject }.getOrNull()
+            ?: throw ProviderException.MalformedResponse("The image API returned non-JSON")
+        val images = (response["data"] as? JsonArray).orEmpty().mapNotNull { item ->
+            val picture = item as? JsonObject
+            picture?.text("b64_json")?.let { InlineData.url(GENERATED_MIME_TYPE, it) } ?: picture?.text("url")
+        }
+        if (images.isEmpty()) throw ProviderException.MalformedResponse("The image API returned no pictures")
+        return images.map(CompletionEvent::ImageOutput) + listOfNotNull(response.obj("usage")?.let(::usageOf)) + CompletionEvent.Finished(FINISH_STOP)
+    }
+
+    private fun generation(endpoint: ProviderEndpoint, model: String, prompt: String): Request {
+        val body = buildJsonObject {
+            put("model", model)
+            put("prompt", prompt)
+        }
+        return endpoint.authorizedRequest(GENERATIONS_PATH).post(body.toString().toRequestBody(JSON_MEDIA_TYPE)).build()
+    }
+
+    private fun edit(endpoint: ProviderEndpoint, model: String, prompt: String, sources: List<InlineData>): Request {
+        val form = MultipartBody.Builder().setType(MultipartBody.FORM)
+            .addFormDataPart("model", model)
+            .addFormDataPart("prompt", prompt)
+        sources.forEachIndexed { index, source ->
+            val bytes = source.base64.decodeBase64()?.toByteArray()
+                ?: throw ProviderException.InvalidConfiguration("An attached picture is not valid base64")
+            form.addFormDataPart(IMAGE_FIELD, "image-$index.${source.mimeType.substringAfter('/')}", bytes.toRequestBody(source.mimeType.toMediaType()))
+        }
+        return endpoint.authorizedRequest(EDITS_PATH).post(form.build()).build()
+    }
+
+    private fun usageOf(usage: JsonObject): CompletionEvent.Usage? {
+        val input = usage.int("input_tokens") ?: return null
+        val output = usage.int("output_tokens") ?: return null
+        return CompletionEvent.Usage(TokenUsage(input, output))
+    }
+}

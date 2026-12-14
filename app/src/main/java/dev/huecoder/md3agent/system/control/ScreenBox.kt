@@ -1,1 +1,20 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wKCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3QKCmRhdGEgY2xhc3MgU2NyZWVuQm94KHZhbCBsZWZ0OiBJbnQsIHZhbCB0b3A6IEludCwgdmFsIHJpZ2h0OiBJbnQsIHZhbCBib3R0b206IEludCkgewogICAgdmFsIHdpZHRoOiBJbnQgZ2V0KCkgPSByaWdodCAtIGxlZnQKICAgIHZhbCBoZWlnaHQ6IEludCBnZXQoKSA9IGJvdHRvbSAtIHRvcAogICAgdmFsIGNlbnRlclg6IEludCBnZXQoKSA9IChsZWZ0ICsgcmlnaHQpIC8gMgogICAgdmFsIGNlbnRlclk6IEludCBnZXQoKSA9ICh0b3AgKyBib3R0b20pIC8gMgogICAgdmFsIGlzRW1wdHk6IEJvb2xlYW4gZ2V0KCkgPSB3aWR0aCA8PSAwIHx8IGhlaWdodCA8PSAwCgogICAgZnVuIGludGVyc2VjdHMob3RoZXI6IFNjcmVlbkJveCk6IEJvb2xlYW4gPQogICAgICAgIGxlZnQgPCBvdGhlci5yaWdodCAmJiBvdGhlci5sZWZ0IDwgcmlnaHQgJiYgdG9wIDwgb3RoZXIuYm90dG9tICYmIG90aGVyLnRvcCA8IGJvdHRvbQoKICAgIGZ1biB0b1JlY3QoKTogUmVjdCA9IFJlY3QobGVmdCwgdG9wLCByaWdodCwgYm90dG9tKQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGZ1biBvZihyZWN0OiBSZWN0KSA9IFNjcmVlbkJveChyZWN0LmxlZnQsIHJlY3QudG9wLCByZWN0LnJpZ2h0LCByZWN0LmJvdHRvbSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.system.control
+
+import android.graphics.Rect
+
+data class ScreenBox(val left: Int, val top: Int, val right: Int, val bottom: Int) {
+    val width: Int get() = right - left
+    val height: Int get() = bottom - top
+    val centerX: Int get() = (left + right) / 2
+    val centerY: Int get() = (top + bottom) / 2
+    val isEmpty: Boolean get() = width <= 0 || height <= 0
+
+    fun intersects(other: ScreenBox): Boolean =
+        left < other.right && other.left < right && top < other.bottom && other.top < bottom
+
+    fun toRect(): Rect = Rect(left, top, right, bottom)
+
+    companion object {
+        fun of(rect: Rect) = ScreenBox(rect.left, rect.top, rect.right, rect.bottom)
+    }
+}

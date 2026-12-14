@@ -1,1 +1,134 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubWNwCgppbXBvcnQgYW5kcm9pZC51dGlsLkxvZwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuYXR0YWNobWVudHMuQXR0YWNobWVudFN0b3JlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uLlVzZXJQcm9tcHRzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5NY3BPQXV0aFNlc3Npb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLk1jcFNlcnZlcgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50Lm1jcC5hdXRoLk1jcE9BdXRoCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuc3luYy5NdXRleAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN5bmMud2l0aExvY2sKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkNvbmN1cnJlbnRIYXNoTWFwCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubmV0Lkh0dHBDbGllbnRQcm92aWRlcgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2wKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5Ub29sU291cmNlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ2FuY2VsbGF0aW9uRXhjZXB0aW9uCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Kb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lk11dGFibGVTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LlN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuYXNTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZpcnN0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy51cGRhdGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoVGltZW91dE9yTnVsbAoKc2VhbGVkIGludGVyZmFjZSBNY3BTZXJ2ZXJTdGF0ZSB7CiAgICBkYXRhIG9iamVjdCBMb2FkaW5nIDogTWNwU2VydmVyU3RhdGUKCiAgICBkYXRhIGNsYXNzIFJlYWR5KHZhbCB0b29sczogTGlzdDxNY3BUb29sPikgOiBNY3BTZXJ2ZXJTdGF0ZQoKICAgIGRhdGEgY2xhc3MgRmFpbGVkKHZhbCBtZXNzYWdlOiBTdHJpbmcpIDogTWNwU2VydmVyU3RhdGUKCiAgICBkYXRhIGNsYXNzIE5lZWRzU2lnbkluKHZhbCByZXNvdXJjZU1ldGFkYXRhVXJsOiBTdHJpbmc/KSA6IE1jcFNlcnZlclN0YXRlCn0KCmNsYXNzIE1jcFRvb2xib3goCiAgICBwcml2YXRlIHZhbCBodHRwQ2xpZW50czogSHR0cENsaWVudFByb3ZpZGVyLAogICAgcHJpdmF0ZSB2YWwgYXR0YWNobWVudHM6IEF0dGFjaG1lbnRTdG9yZSwKICAgIHByaXZhdGUgdmFsIHByb21wdHM6IFVzZXJQcm9tcHRzLAogICAgcHJpdmF0ZSB2YWwgb2F1dGg6IE1jcE9BdXRoLAogICAgcHJpdmF0ZSB2YWwgc2F2ZVNlc3Npb246IHN1c3BlbmQgKHNlcnZlcklkOiBTdHJpbmcsIHNlc3Npb246IE1jcE9BdXRoU2Vzc2lvbikgLT4gVW5pdCwKICAgIHByaXZhdGUgdmFsIHNjb3BlOiBDb3JvdXRpbmVTY29wZSwKKSA6IFRvb2xTb3VyY2UgewogICAgcHJpdmF0ZSB2YWwgc2Vzc2lvbnMgPSBDb25jdXJyZW50SGFzaE1hcDxTdHJpbmcsIE1jcE9BdXRoU2Vzc2lvbj4oKQogICAgcHJpdmF0ZSB2YWwgX3N0YXRlcyA9IE11dGFibGVTdGF0ZUZsb3c8TWFwPFN0cmluZywgTWNwU2VydmVyU3RhdGU+PihlbXB0eU1hcCgpKQogICAgcHJpdmF0ZSB2YWwgbG9hZGVkID0gbXV0YWJsZU1hcE9mPFN0cmluZywgTWNwU2VydmVyPigpCiAgICBwcml2YXRlIHZhbCBqb2JzID0gbXV0YWJsZU1hcE9mPFN0cmluZywgSm9iPigpCgogICAgdmFsIHN0YXRlczogU3RhdGVGbG93PE1hcDxTdHJpbmcsIE1jcFNlcnZlclN0YXRlPj4gPSBfc3RhdGVzLmFzU3RhdGVGbG93KCkKCiAgICBvdmVycmlkZSBmdW4gdG9vbHMoKTogTGlzdDxUb29sPiB7CiAgICAgICAgdmFsIHNlZW4gPSBtdXRhYmxlU2V0T2Y8U3RyaW5nPigpCiAgICAgICAgcmV0dXJuIF9zdGF0ZXMudmFsdWUudmFsdWVzLmZpbHRlcklzSW5zdGFuY2U8TWNwU2VydmVyU3RhdGUuUmVhZHk+KCkuZmxhdE1hcCB7IGl0LnRvb2xzIH0uZmlsdGVyIHsgc2Vlbi5hZGQoaXQuc3BlYy5uYW1lKSB9CiAgICB9CgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIHN5bmMoc2VydmVyczogTGlzdDxNY3BTZXJ2ZXI+KSB7CiAgICAgICAgdmFsIHdhbnRlZCA9IHNlcnZlcnMuZmlsdGVyIHsgaXQuZW5hYmxlZCAmJiBpdC51cmwuaXNOb3RCbGFuaygpIH0uYXNzb2NpYXRlQnkgeyBpdC5pZCB9CiAgICAgICAgd2FudGVkLnZhbHVlcy5mb3JFYWNoIHsgc2VydmVyIC0+IHNlcnZlci5vYXV0aD8ubGV0IHsgc2Vzc2lvbnNbc2VydmVyLmlkXSA9IGl0IH0gPzogc2Vzc2lvbnMucmVtb3ZlKHNlcnZlci5pZCkgfQogICAgICAgIChsb2FkZWQua2V5cyAtIHdhbnRlZC5rZXlzKS5mb3JFYWNoKDo6Zm9yZ2V0KQogICAgICAgIHdhbnRlZC52YWx1ZXMuZmlsdGVyIHsgbG9hZGVkW2l0LmlkXT8ud2l0aG91dFRva2VuVmFsdWVzKCkgIT0gaXQud2l0aG91dFRva2VuVmFsdWVzKCkgfS5mb3JFYWNoKDo6bG9hZCkKICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gcmVsb2FkKHNlcnZlcklkOiBTdHJpbmcpIHsKICAgICAgICBsb2FkZWRbc2VydmVySWRdPy5sZXQoOjpsb2FkKQogICAgfQoKICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIGF3YWl0UmVhZHkoKSB7CiAgICAgICAgd2l0aFRpbWVvdXRPck51bGwoU0VUVExFX1RJTUVPVVRfTVMpIHsgX3N0YXRlcy5maXJzdCB7IHN0YXRlcyAtPiBzdGF0ZXMudmFsdWVzLm5vbmUgeyBpdCBpcyBNY3BTZXJ2ZXJTdGF0ZS5Mb2FkaW5nIH0gfSB9CiAgICB9CgogICAgc3VzcGVuZCBmdW4gcHJvYmUoc2VydmVyOiBNY3BTZXJ2ZXIpOiBMaXN0PE1jcFJlbW90ZVRvb2w+ID0gTWNwQ2xpZW50KHNlcnZlciwgYXV0aG9yaXplckZvcihzZXJ2ZXIpLCBodHRwQ2xpZW50czo6Y3VycmVudCkubGlzdFRvb2xzKCkKCiAgICBwcml2YXRlIGZ1biBhdXRob3JpemVyRm9yKHNlcnZlcjogTWNwU2VydmVyKTogTWNwQXV0aG9yaXplciA9IFNlc3Npb25BdXRob3JpemVyKHNlcnZlcikKCiAgICBwcml2YXRlIGZ1biBsb2FkKHNlcnZlcjogTWNwU2VydmVyKSB7CiAgICAgICAgam9icy5yZW1vdmUoc2VydmVyLmlkKT8uY2FuY2VsKCkKICAgICAgICBsb2FkZWRbc2VydmVyLmlkXSA9IHNlcnZlcgogICAgICAgIF9zdGF0ZXMudXBkYXRlIHsgaXQgKyAoc2VydmVyLmlkIHRvIE1jcFNlcnZlclN0YXRlLkxvYWRpbmcpIH0KICAgICAgICBqb2JzW3NlcnZlci5pZF0gPSBzY29wZS5sYXVuY2ggewogICAgICAgICAgICB2YWwgc3RhdGUgPSB0cnkgewogICAgICAgICAgICAgICAgdmFsIGNsaWVudCA9IE1jcENsaWVudChzZXJ2ZXIsIGF1dGhvcml6ZXJGb3Ioc2VydmVyKSwgaHR0cENsaWVudHM6OmN1cnJlbnQpCiAgICAgICAgICAgICAgICBNY3BTZXJ2ZXJTdGF0ZS5SZWFkeShjbGllbnQubGlzdFRvb2xzKCkubWFwIHsgTWNwVG9vbChzZXJ2ZXIubmFtZSwgaXQsIGNsaWVudCwgYXR0YWNobWVudHMsIHByb21wdHMpIH0pCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IENhbmNlbGxhdGlvbkV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgdGhyb3cgZQogICAgICAgICAgICB9IGNhdGNoIChlOiBNY3BVbmF1dGhvcml6ZWRFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIE1jcFNlcnZlclN0YXRlLk5lZWRzU2lnbkluKGUucmVzb3VyY2VNZXRhZGF0YVVybCkKICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBMb2cudyhUQUcsICJNQ1Agc2VydmVyICR7c2VydmVyLm5hbWV9IGZhaWxlZCB0byBsb2FkIiwgZSkKICAgICAgICAgICAgICAgIE1jcFNlcnZlclN0YXRlLkZhaWxlZChlLm1lc3NhZ2UgPzogZS5qYXZhQ2xhc3Muc2ltcGxlTmFtZSkKICAgICAgICAgICAgfQogICAgICAgICAgICBfc3RhdGVzLnVwZGF0ZSB7IGlmIChpdC5jb250YWluc0tleShzZXJ2ZXIuaWQpKSBpdCArIChzZXJ2ZXIuaWQgdG8gc3RhdGUpIGVsc2UgaXQgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGlubmVyIGNsYXNzIFNlc3Npb25BdXRob3JpemVyKHByaXZhdGUgdmFsIHNlcnZlcjogTWNwU2VydmVyKSA6IE1jcEF1dGhvcml6ZXIgewogICAgICAgIHByaXZhdGUgdmFsIHJlZnJlc2hMb2NrID0gTXV0ZXgoKQoKICAgICAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biBhdXRob3JpemF0aW9uKCk6IFN0cmluZz8gewogICAgICAgICAgICB2YWwgc2Vzc2lvbiA9IHNlc3Npb25zW3NlcnZlci5pZF0gPzogc2VydmVyLm9hdXRoID86IHJldHVybiBudWxsCiAgICAgICAgICAgIHZhbCBleHBpcmVzQXQgPSBzZXNzaW9uLmV4cGlyZXNBdAogICAgICAgICAgICBpZiAoZXhwaXJlc0F0ICE9IG51bGwgJiYgU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkgPiBleHBpcmVzQXQgLSBFWFBJUllfTUFSR0lOX01TKSByZWZyZXNoKCkKICAgICAgICAgICAgcmV0dXJuIChzZXNzaW9uc1tzZXJ2ZXIuaWRdID86IHNlc3Npb24pLmFjY2Vzc1Rva2VuLnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9Py5sZXQgeyAiQmVhcmVyICRpdCIgfQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gcmVmcmVzaCgpOiBCb29sZWFuID0gcmVmcmVzaExvY2sud2l0aExvY2sgewogICAgICAgICAgICB2YWwgc2Vzc2lvbiA9IHNlc3Npb25zW3NlcnZlci5pZF0gPzogc2VydmVyLm9hdXRoID86IHJldHVybkB3aXRoTG9jayBmYWxzZQogICAgICAgICAgICBpZiAoc2Vzc2lvbi5yZWZyZXNoVG9rZW4gPT0gbnVsbCkgcmV0dXJuQHdpdGhMb2NrIGZhbHNlCiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICB2YWwgcmVuZXdlZCA9IG9hdXRoLnJlZnJlc2goc2Vzc2lvbiwgc2VydmVyLnVybC50cmltKCkpCiAgICAgICAgICAgICAgICBzZXNzaW9uc1tzZXJ2ZXIuaWRdID0gcmVuZXdlZAogICAgICAgICAgICAgICAgc2F2ZVNlc3Npb24oc2VydmVyLmlkLCByZW5ld2VkKQogICAgICAgICAgICAgICAgdHJ1ZQogICAgICAgICAgICB9IGNhdGNoIChlOiBJT0V4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgTG9nLncoVEFHLCAiVG9rZW4gcmVmcmVzaCBmb3IgJHtzZXJ2ZXIubmFtZX0gZmFpbGVkIiwgZSkKICAgICAgICAgICAgICAgIGZhbHNlCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZm9yZ2V0KHNlcnZlcklkOiBTdHJpbmcpIHsKICAgICAgICBqb2JzLnJlbW92ZShzZXJ2ZXJJZCk/LmNhbmNlbCgpCiAgICAgICAgbG9hZGVkLnJlbW92ZShzZXJ2ZXJJZCkKICAgICAgICBfc3RhdGVzLnVwZGF0ZSB7IGl0IC0gc2VydmVySWQgfQogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIFRBRyA9ICJNY3BUb29sYm94IgogICAgICAgIGNvbnN0IHZhbCBTRVRUTEVfVElNRU9VVF9NUyA9IDE1XzAwMEwKICAgICAgICBjb25zdCB2YWwgRVhQSVJZX01BUkdJTl9NUyA9IDYwXzAwMEwKICAgIH0KfQo=
+package dev.huecoder.md3agent.mcp
+
+import android.util.Log
+import dev.huecoder.md3agent.data.attachments.AttachmentStore
+import dev.huecoder.md3agent.conversation.UserPrompts
+import dev.huecoder.md3agent.data.settings.McpOAuthSession
+import dev.huecoder.md3agent.data.settings.McpServer
+import dev.huecoder.md3agent.mcp.auth.McpOAuth
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import java.io.IOException
+import java.util.concurrent.ConcurrentHashMap
+import dev.huecoder.md3agent.net.HttpClientProvider
+import dev.huecoder.md3agent.tools.Tool
+import dev.huecoder.md3agent.tools.ToolSource
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withTimeoutOrNull
+
+sealed interface McpServerState {
+    data object Loading : McpServerState
+
+    data class Ready(val tools: List<McpTool>) : McpServerState
+
+    data class Failed(val message: String) : McpServerState
+
+    data class NeedsSignIn(val resourceMetadataUrl: String?) : McpServerState
+}
+
+class McpToolbox(
+    private val httpClients: HttpClientProvider,
+    private val attachments: AttachmentStore,
+    private val prompts: UserPrompts,
+    private val oauth: McpOAuth,
+    private val saveSession: suspend (serverId: String, session: McpOAuthSession) -> Unit,
+    private val scope: CoroutineScope,
+) : ToolSource {
+    private val sessions = ConcurrentHashMap<String, McpOAuthSession>()
+    private val _states = MutableStateFlow<Map<String, McpServerState>>(emptyMap())
+    private val loaded = mutableMapOf<String, McpServer>()
+    private val jobs = mutableMapOf<String, Job>()
+
+    val states: StateFlow<Map<String, McpServerState>> = _states.asStateFlow()
+
+    override fun tools(): List<Tool> {
+        val seen = mutableSetOf<String>()
+        return _states.value.values.filterIsInstance<McpServerState.Ready>().flatMap { it.tools }.filter { seen.add(it.spec.name) }
+    }
+
+    @Synchronized
+    fun sync(servers: List<McpServer>) {
+        val wanted = servers.filter { it.enabled && it.url.isNotBlank() }.associateBy { it.id }
+        wanted.values.forEach { server -> server.oauth?.let { sessions[server.id] = it } ?: sessions.remove(server.id) }
+        (loaded.keys - wanted.keys).forEach(::forget)
+        wanted.values.filter { loaded[it.id]?.withoutTokenValues() != it.withoutTokenValues() }.forEach(::load)
+    }
+
+    @Synchronized
+    fun reload(serverId: String) {
+        loaded[serverId]?.let(::load)
+    }
+
+    override suspend fun awaitReady() {
+        withTimeoutOrNull(SETTLE_TIMEOUT_MS) { _states.first { states -> states.values.none { it is McpServerState.Loading } } }
+    }
+
+    suspend fun probe(server: McpServer): List<McpRemoteTool> = McpClient(server, authorizerFor(server), httpClients::current).listTools()
+
+    private fun authorizerFor(server: McpServer): McpAuthorizer = SessionAuthorizer(server)
+
+    private fun load(server: McpServer) {
+        jobs.remove(server.id)?.cancel()
+        loaded[server.id] = server
+        _states.update { it + (server.id to McpServerState.Loading) }
+        jobs[server.id] = scope.launch {
+            val state = try {
+                val client = McpClient(server, authorizerFor(server), httpClients::current)
+                McpServerState.Ready(client.listTools().map { McpTool(server.name, it, client, attachments, prompts) })
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: McpUnauthorizedException) {
+                McpServerState.NeedsSignIn(e.resourceMetadataUrl)
+            } catch (e: Exception) {
+                Log.w(TAG, "MCP server ${server.name} failed to load", e)
+                McpServerState.Failed(e.message ?: e.javaClass.simpleName)
+            }
+            _states.update { if (it.containsKey(server.id)) it + (server.id to state) else it }
+        }
+    }
+
+    private inner class SessionAuthorizer(private val server: McpServer) : McpAuthorizer {
+        private val refreshLock = Mutex()
+
+        override suspend fun authorization(): String? {
+            val session = sessions[server.id] ?: server.oauth ?: return null
+            val expiresAt = session.expiresAt
+            if (expiresAt != null && System.currentTimeMillis() > expiresAt - EXPIRY_MARGIN_MS) refresh()
+            return (sessions[server.id] ?: session).accessToken.takeIf { it.isNotEmpty() }?.let { "Bearer $it" }
+        }
+
+        override suspend fun refresh(): Boolean = refreshLock.withLock {
+            val session = sessions[server.id] ?: server.oauth ?: return@withLock false
+            if (session.refreshToken == null) return@withLock false
+            try {
+                val renewed = oauth.refresh(session, server.url.trim())
+                sessions[server.id] = renewed
+                saveSession(server.id, renewed)
+                true
+            } catch (e: IOException) {
+                Log.w(TAG, "Token refresh for ${server.name} failed", e)
+                false
+            }
+        }
+    }
+
+    private fun forget(serverId: String) {
+        jobs.remove(serverId)?.cancel()
+        loaded.remove(serverId)
+        _states.update { it - serverId }
+    }
+
+    private companion object {
+        const val TAG = "McpToolbox"
+        const val SETTLE_TIMEOUT_MS = 15_000L
+        const val EXPIRY_MARGIN_MS = 60_000L
+    }
+}

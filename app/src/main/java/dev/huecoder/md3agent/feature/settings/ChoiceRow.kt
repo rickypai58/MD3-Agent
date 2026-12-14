@@ -1,1 +1,65 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uU3RyaW5nUmVzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlNlZ21lbnRlZEJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU2VnbWVudGVkQnV0dG9uRGVmYXVsdHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlNpbmdsZUNob2ljZVNlZ21lbnRlZEJ1dHRvblJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLkRyb3Bkb3duT3B0aW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5PcHRpb25Ecm9wZG93bgoKZGF0YSBjbGFzcyBDaG9pY2U8VD4odmFsIHZhbHVlOiBULCBAU3RyaW5nUmVzIHZhbCBsYWJlbDogSW50KQoKQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIDxUPiBDaG9pY2VSb3coCiAgICB0aXRsZTogU3RyaW5nLAogICAgY2hvaWNlczogTGlzdDxDaG9pY2U8VD4+LAogICAgc2VsZWN0ZWQ6IFQsCiAgICBvblNlbGVjdDogKFQpIC0+IFVuaXQsCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwKICAgIGhpbnQ6IFN0cmluZz8gPSBudWxsLAopIHsKICAgIENvbHVtbihtb2RpZmllci5maWxsTWF4V2lkdGgoKSwgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApKSB7CiAgICAgICAgVGV4dCh0aXRsZSwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keUxhcmdlKQogICAgICAgIFNlZ21lbnRlZENob2ljZXMoY2hvaWNlcywgc2VsZWN0ZWQsIG9uU2VsZWN0KQogICAgICAgIGhpbnQ/LmxldCB7IFRleHQoaXQsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCwgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQpIH0KICAgIH0KfQoKaW50ZXJuYWwgY29uc3QgdmFsIE1BWF9QSUxMX0NIT0lDRVMgPSAzCgpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gPFQ+IENob2ljZURyb3Bkb3duKGNob2ljZXM6IExpc3Q8Q2hvaWNlPFQ+Piwgc2VsZWN0ZWQ6IFQsIG9uU2VsZWN0OiAoVCkgLT4gVW5pdCwgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIpIHsKICAgIE9wdGlvbkRyb3Bkb3duKAogICAgICAgIG9wdGlvbnMgPSBjaG9pY2VzLm1hcCB7IERyb3Bkb3duT3B0aW9uKGl0LnZhbHVlLCBzdHJpbmdSZXNvdXJjZShpdC5sYWJlbCkpIH0sCiAgICAgICAgc2VsZWN0ZWQgPSBzZWxlY3RlZCwKICAgICAgICBvblNlbGVjdCA9IG9uU2VsZWN0LAogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICApCn0KCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biA8VD4gU2VnbWVudGVkQ2hvaWNlcyhjaG9pY2VzOiBMaXN0PENob2ljZTxUPj4sIHNlbGVjdGVkOiBULCBvblNlbGVjdDogKFQpIC0+IFVuaXQsIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyKSB7CiAgICBpZiAoY2hvaWNlcy5zaXplID4gTUFYX1BJTExfQ0hPSUNFUykgewogICAgICAgIENob2ljZURyb3Bkb3duKGNob2ljZXMsIHNlbGVjdGVkLCBvblNlbGVjdCwgbW9kaWZpZXIpCiAgICAgICAgcmV0dXJuCiAgICB9CiAgICBTaW5nbGVDaG9pY2VTZWdtZW50ZWRCdXR0b25Sb3cobW9kaWZpZXIuZmlsbE1heFdpZHRoKCkpIHsKICAgICAgICBjaG9pY2VzLmZvckVhY2hJbmRleGVkIHsgaW5kZXgsIGNob2ljZSAtPgogICAgICAgICAgICBTZWdtZW50ZWRCdXR0b24oCiAgICAgICAgICAgICAgICBzZWxlY3RlZCA9IGNob2ljZS52YWx1ZSA9PSBzZWxlY3RlZCwKICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IG9uU2VsZWN0KGNob2ljZS52YWx1ZSkgfSwKICAgICAgICAgICAgICAgIHNoYXBlID0gU2VnbWVudGVkQnV0dG9uRGVmYXVsdHMuaXRlbVNoYXBlKGluZGV4LCBjaG9pY2VzLnNpemUpLAogICAgICAgICAgICAgICAgbGFiZWwgPSB7IFRleHQoc3RyaW5nUmVzb3VyY2UoY2hvaWNlLmxhYmVsKSwgbWF4TGluZXMgPSAxKSB9LAogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQp9Cg==
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.annotation.StringRes
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.SegmentedButton
+import androidx.compose.material3.SegmentedButtonDefaults
+import androidx.compose.material3.SingleChoiceSegmentedButtonRow
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import dev.huecoder.md3agent.ui.components.DropdownOption
+import dev.huecoder.md3agent.ui.components.OptionDropdown
+
+data class Choice<T>(val value: T, @StringRes val label: Int)
+
+@Composable
+internal fun <T> ChoiceRow(
+    title: String,
+    choices: List<Choice<T>>,
+    selected: T,
+    onSelect: (T) -> Unit,
+    modifier: Modifier = Modifier,
+    hint: String? = null,
+) {
+    Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text(title, style = MaterialTheme.typography.bodyLarge)
+        SegmentedChoices(choices, selected, onSelect)
+        hint?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+    }
+}
+
+internal const val MAX_PILL_CHOICES = 3
+
+@Composable
+internal fun <T> ChoiceDropdown(choices: List<Choice<T>>, selected: T, onSelect: (T) -> Unit, modifier: Modifier = Modifier) {
+    OptionDropdown(
+        options = choices.map { DropdownOption(it.value, stringResource(it.label)) },
+        selected = selected,
+        onSelect = onSelect,
+        modifier = modifier.fillMaxWidth(),
+    )
+}
+
+@Composable
+internal fun <T> SegmentedChoices(choices: List<Choice<T>>, selected: T, onSelect: (T) -> Unit, modifier: Modifier = Modifier) {
+    if (choices.size > MAX_PILL_CHOICES) {
+        ChoiceDropdown(choices, selected, onSelect, modifier)
+        return
+    }
+    SingleChoiceSegmentedButtonRow(modifier.fillMaxWidth()) {
+        choices.forEachIndexed { index, choice ->
+            SegmentedButton(
+                selected = choice.value == selected,
+                onClick = { onSelect(choice.value) },
+                shape = SegmentedButtonDefaults.itemShape(index, choices.size),
+                label = { Text(stringResource(choice.label), maxLines = 1) },
+            )
+        }
+    }
+}

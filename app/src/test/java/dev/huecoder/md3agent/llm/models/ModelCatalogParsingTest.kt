@@ -1,1 +1,132 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLm1vZGVscwoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb24KaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBNb2RlbENhdGFsb2dQYXJzaW5nVGVzdCB7CiAgICBAVGVzdAogICAgZnVuIGBmYW1pbGllcyBhcmUgZGV0ZWN0ZWQgZnJvbSBpZHMgd2l0aCBhbmQgd2l0aG91dCB2ZW5kb3IgcHJlZml4ZXNgKCkgewogICAgICAgIHZhbCBleHBlY3RlZCA9IG1hcE9mKAogICAgICAgICAgICAiYW50aHJvcGljL2NsYXVkZS1zb25uZXQtNC41IiB0byBNb2RlbEZhbWlseS5DTEFVREUsCiAgICAgICAgICAgICJncHQtNS1taW5pIiB0byBNb2RlbEZhbWlseS5HUFQsCiAgICAgICAgICAgICJjaGF0Z3B0LTRvLWxhdGVzdCIgdG8gTW9kZWxGYW1pbHkuR1BULAogICAgICAgICAgICAibzMtcHJvIiB0byBNb2RlbEZhbWlseS5HUFQsCiAgICAgICAgICAgICJnb29nbGUvZ2VtaW5pLTMtcHJvLXByZXZpZXciIHRvIE1vZGVsRmFtaWx5LkdFTUlOSSwKICAgICAgICAgICAgImdvb2dsZS9nZW1tYS0zLTI3Yi1pdCIgdG8gTW9kZWxGYW1pbHkuR0VNTUEsCiAgICAgICAgICAgICJuYW5vLWJhbmFuYS1wcm8iIHRvIE1vZGVsRmFtaWx5LkdFTUlOSSwKICAgICAgICAgICAgIm1ldGEtbGxhbWEvbGxhbWEtNC1tYXZlcmljayIgdG8gTW9kZWxGYW1pbHkuTExBTUEsCiAgICAgICAgICAgICJtZXRhL211c2Utc3BhcmstMS4zIiB0byBNb2RlbEZhbWlseS5NVVNFLAogICAgICAgICAgICAibnZpZGlhL2xsYW1hLTMuMy1uZW1vdHJvbi1zdXBlci00OWIiIHRvIE1vZGVsRmFtaWx5LkxMQU1BLAogICAgICAgICAgICAibnZpZGlhL25lbW90cm9uLW5hbm8tOWItdjIiIHRvIE1vZGVsRmFtaWx5Lk5FTU9UUk9OLAogICAgICAgICAgICAicXdlbi0zLTUtZGlzdGlsbC1jbGF1ZGUiIHRvIE1vZGVsRmFtaWx5LlFXRU4sCiAgICAgICAgICAgICJjbGF1ZGUtZGlzdGlsbGVkLXF3ZW4iIHRvIE1vZGVsRmFtaWx5LkNMQVVERSwKICAgICAgICAgICAgImRlZXBzZWVrL2RlZXBzZWVrLXIxLWRpc3RpbGwtcXdlbi0zMmIiIHRvIE1vZGVsRmFtaWx5LkRFRVBTRUVLLAogICAgICAgICAgICAibW9vbnNob3RhaS9raW1pLWsyLXRoaW5raW5nIiB0byBNb2RlbEZhbWlseS5LSU1JLAogICAgICAgICAgICAiei1haS9nbG0tNC42IiB0byBNb2RlbEZhbWlseS5HTE0sCiAgICAgICAgICAgICJ4LWFpL2dyb2stNCIgdG8gTW9kZWxGYW1pbHkuR1JPSywKICAgICAgICAgICAgInF3ZW4vcXdlbjMtMjM1Yi1hMjJiIiB0byBNb2RlbEZhbWlseS5RV0VOLAogICAgICAgICAgICAicGVycGxleGl0eS9zb25hci1wcm8iIHRvIE1vZGVsRmFtaWx5LlNPTkFSLAogICAgICAgICAgICAibWluaW1heC9taW5pbWF4LW0yIiB0byBNb2RlbEZhbWlseS5NSU5JTUFYLAogICAgICAgICAgICAieGlhb21pL21pbW8tdjItZmxhc2giIHRvIE1vZGVsRmFtaWx5Lk1JTU8sCiAgICAgICAgICAgICJzdGVwZnVuLWFpL3N0ZXAzIiB0byBNb2RlbEZhbWlseS5TVEVQLAogICAgICAgICAgICAiYnl0ZWRhbmNlL3NlZWQtb3NzLTM2YiIgdG8gTW9kZWxGYW1pbHkuU0VFRCwKICAgICAgICAgICAgIm1pc3RyYWxhaS9tYWdpc3RyYWwtbWVkaXVtIiB0byBNb2RlbEZhbWlseS5NSVNUUkFMLAogICAgICAgICkKICAgICAgICBleHBlY3RlZC5mb3JFYWNoIHsgKGlkLCBmYW1pbHkpIC0+IGFzc2VydEVxdWFscyhpZCwgZmFtaWx5LCBNb2RlbEZhbWlseS5kZXRlY3QoaWQpKSB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKG51bGwsIE1vZGVsRmFtaWx5LmRldGVjdCgic29tZS1yYW5kb20tbW9kZWwiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBoZXVyaXN0aWNzIHNwb3QgcmVhc29uaW5nIHZpc2lvbiBhbmQgaW1hZ2Ugb3V0cHV0YCgpIHsKICAgICAgICB2YWwgc29ubmV0ID0gTW9kZWxJbmZvKCJhbnRocm9waWMvY2xhdWRlLXNvbm5ldC00LjUiKS50cmFpdHMKICAgICAgICBhc3NlcnRUcnVlKHNvbm5ldC5yZWFzb25pbmcgJiYgc29ubmV0LnZpc2lvbiAmJiAhc29ubmV0LmdlbmVyYXRlc0ltYWdlcykKICAgICAgICBhc3NlcnRFcXVhbHMoTW9kZWxPdXRwdXQuVEVYVF9BTkRfSU1BR0UsIE1vZGVsSW5mbygiZ29vZ2xlL2dlbWluaS0yLjUtZmxhc2gtaW1hZ2UiKS50cmFpdHMub3V0cHV0KQogICAgICAgIGFzc2VydEVxdWFscyhNb2RlbE91dHB1dC5JTUFHRSwgTW9kZWxJbmZvKCJibGFjay1mb3Jlc3QtbGFicy9mbHV4LTEuMS1wcm8iKS50cmFpdHMub3V0cHV0KQogICAgICAgIGFzc2VydEZhbHNlKE1vZGVsSW5mbygiZ3B0LTRvLW1pbmkiKS50cmFpdHMucmVhc29uaW5nKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYG9wZW5yb3V0ZXIgbWV0YWRhdGEgd2lucyBvdmVyIGd1ZXNzZXNgKCkgewogICAgICAgIHZhbCBib2R5ID0gIiIiCiAgICAgICAgICAgIHsiZGF0YSI6W3siaWQiOiJ2ZW5kb3Ivb2RkLW5hbWUiLCJuYW1lIjoiVmVuZG9yOiBPZGQgTmFtZSIsImNvbnRleHRfbGVuZ3RoIjoyMDAwMDAsCiAgICAgICAgICAgICAgImFyY2hpdGVjdHVyZSI6eyJpbnB1dF9tb2RhbGl0aWVzIjpbInRleHQiLCJpbWFnZSJdLCJvdXRwdXRfbW9kYWxpdGllcyI6WyJpbWFnZSIsInRleHQiXX0sCiAgICAgICAgICAgICAgInN1cHBvcnRlZF9wYXJhbWV0ZXJzIjpbInRvb2xzIiwicmVhc29uaW5nIiwiaW5jbHVkZV9yZWFzb25pbmciXX1dfQogICAgICAgICIiIi50cmltSW5kZW50KCkKICAgICAgICB2YWwgaW5mbyA9IE1vZGVsSW5mb1BhcnNlci5wYXJzZUxpc3QoSnNvbi5wYXJzZVRvSnNvbkVsZW1lbnQoYm9keSkpLnNpbmdsZSgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJPZGQgTmFtZSIsIGluZm8uZGlzcGxheU5hbWUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIwMDAwMCwgaW5mby5jb250ZXh0TGVuZ3RoKQogICAgICAgIHZhbCB0cmFpdHMgPSBpbmZvLnRyYWl0cwogICAgICAgIGFzc2VydFRydWUodHJhaXRzLnZpc2lvbiAmJiB0cmFpdHMucmVhc29uaW5nKQogICAgICAgIGFzc2VydEVxdWFscyhNb2RlbE91dHB1dC5URVhUX0FORF9JTUFHRSwgdHJhaXRzLm91dHB1dCkKICAgICAgICBhc3NlcnRFcXVhbHMoUmVhc29uaW5nQ29udHJvbC5SRUFTT05JTkdfT0JKRUNULCB0cmFpdHMucmVhc29uaW5nQ29udHJvbCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBwbGFpbiBvcGVuYWkgbGlzdHMgc3RpbGwgcGFyc2VgKCkgewogICAgICAgIHZhbCBpbmZvcyA9IE1vZGVsSW5mb1BhcnNlci5wYXJzZUxpc3QoSnNvbi5wYXJzZVRvSnNvbkVsZW1lbnQoIiIieyJvYmplY3QiOiJsaXN0IiwiZGF0YSI6W3siaWQiOiJiIn0seyJpZCI6ImEifV19IiIiKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJhIiwgImIiKSwgaW5mb3MubWFwIHsgaXQuaWQgfSkKICAgICAgICBhc3NlcnRFcXVhbHMobnVsbCwgaW5mb3MuZmlyc3QoKS5yZWFzb25pbmcpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZ2VtaW5pIGFuZCBhbnRocm9waWMgbW9kZWwgbGlzdHMga2VlcCBjbGVhbiBpZHMgYW5kIGRpc3BsYXkgbmFtZXNgKCkgewogICAgICAgIHZhbCBnZW1pbmkgPSBNb2RlbEluZm9QYXJzZXIucGFyc2VMaXN0KAogICAgICAgICAgICBKc29uLnBhcnNlVG9Kc29uRWxlbWVudCgKICAgICAgICAgICAgICAgICIiInsibW9kZWxzIjpbeyJuYW1lIjoibW9kZWxzL2dlbWluaS0yLjUtZmxhc2giLCJkaXNwbGF5TmFtZSI6IkdlbWluaSAyLjUgRmxhc2giLCJpbnB1dFRva2VuTGltaXQiOjEwNDg1NzYsInRoaW5raW5nIjp0cnVlfV19IiIiLAogICAgICAgICAgICApLAogICAgICAgICkuc2luZ2xlKCkKICAgICAgICBhc3NlcnRFcXVhbHMoImdlbWluaS0yLjUtZmxhc2giLCBnZW1pbmkuaWQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJHZW1pbmkgMi41IEZsYXNoIiwgZ2VtaW5pLmRpc3BsYXlOYW1lKQogICAgICAgIGFzc2VydEVxdWFscygxXzA0OF81NzYsIGdlbWluaS5jb250ZXh0TGVuZ3RoKQogICAgICAgIGFzc2VydEVxdWFscyh0cnVlLCBnZW1pbmkucmVhc29uaW5nKQoKICAgICAgICB2YWwgY2xhdWRlID0gTW9kZWxJbmZvUGFyc2VyLnBhcnNlTGlzdCgKICAgICAgICAgICAgSnNvbi5wYXJzZVRvSnNvbkVsZW1lbnQoIiIieyJkYXRhIjpbeyJ0eXBlIjoibW9kZWwiLCJpZCI6ImNsYXVkZS1zb25uZXQtNC01IiwiZGlzcGxheV9uYW1lIjoiQ2xhdWRlIFNvbm5ldCA0LjUifV19IiIiKSwKICAgICAgICApLnNpbmdsZSgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJjbGF1ZGUtc29ubmV0LTQtNSIsIGNsYXVkZS5pZCkKICAgICAgICBhc3NlcnRFcXVhbHMoIkNsYXVkZSBTb25uZXQgNC41IiwgY2xhdWRlLmRpc3BsYXlOYW1lKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGVsZXZlbmxhYnMgbW9kZWxzIGFyZSBsaXN0ZWQgYnkgbW9kZWxfaWRgKCkgewogICAgICAgIHZhbCBib2R5ID0gIiIiW3sibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIiwibmFtZSI6IkVsZXZlbiBNdWx0aWxpbmd1YWwgdjIifSx7Im1vZGVsX2lkIjoiZWxldmVuX2ZsYXNoX3YyXzUiLCJuYW1lIjoiRWxldmVuIEZsYXNoIHYyLjUifV0iIiIKICAgICAgICB2YWwgaWRzID0gTW9kZWxJbmZvUGFyc2VyLnBhcnNlTGlzdChKc29uLnBhcnNlVG9Kc29uRWxlbWVudChib2R5KSkubWFwIHsgaXQuaWQgfQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoImVsZXZlbl9mbGFzaF92Ml81IiwgImVsZXZlbl9tdWx0aWxpbmd1YWxfdjIiKSwgaWRzKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGRldGFpbHMgYXJlIHJlYWQgb25seSBvbiByZXF1ZXN0YCgpIHsKICAgICAgICB2YWwgYm9keSA9ICIiInsibW9kZWxzIjpbeyJuYW1lIjoibW9kZWxzL2dlbWluaS1lbWJlZGRpbmctMDAxIiwiZGlzcGxheU5hbWUiOiJHZW1pbmkgRW1iZWRkaW5nIiwiZGVzY3JpcHRpb24iOiJUZXh0IGVtYmVkZGluZ3MiLAogICAgICAgICAgICAiaW5wdXRUb2tlbkxpbWl0IjoyMDQ4LCJvdXRwdXRUb2tlbkxpbWl0IjoxLCJzdXBwb3J0ZWRHZW5lcmF0aW9uTWV0aG9kcyI6WyJlbWJlZENvbnRlbnQiLCJjb3VudFRva2VucyJdfV19IiIiCiAgICAgICAgdmFsIHBsYWluID0gTW9kZWxJbmZvUGFyc2VyLnBhcnNlTGlzdChKc29uLnBhcnNlVG9Kc29uRWxlbWVudChib2R5KSkuc2luZ2xlKCkKICAgICAgICB2YWwgZGV0YWlsZWQgPSBNb2RlbEluZm9QYXJzZXIucGFyc2VMaXN0KEpzb24ucGFyc2VUb0pzb25FbGVtZW50KGJvZHkpLCB3aXRoRGV0YWlscyA9IHRydWUpLnNpbmdsZSgpCgogICAgICAgIGFzc2VydEVxdWFscyhudWxsLCBwbGFpbi5kZXRhaWxzKQogICAgICAgIGFzc2VydEVxdWFscygiVGV4dCBlbWJlZGRpbmdzIiwgZGV0YWlsZWQuZGV0YWlscz8uZGVzY3JpcHRpb24pCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiZW1iZWRDb250ZW50IiwgImNvdW50VG9rZW5zIiksIGRldGFpbGVkLmRldGFpbHM/Lm1ldGhvZHMpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIGRldGFpbGVkLmRldGFpbHM/Lm91dHB1dFRva2VuTGltaXQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIwNDgsIGRldGFpbGVkLmNvbnRleHRMZW5ndGgpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZWxldmVubGFicyBtb2RlbCBkZXRhaWxzIG5hbWUgbGFuZ3VhZ2VzIGxpbWl0cyBhbmQgY29zdGAoKSB7CiAgICAgICAgdmFsIGJvZHkgPSAiIiJbeyJtb2RlbF9pZCI6ImVsZXZlbl90dXJib192Ml81IiwibmFtZSI6IkVsZXZlbiBUdXJibyB2Mi41IiwiZGVzY3JpcHRpb24iOiJGYXN0IiwiY2FuX2RvX3RleHRfdG9fc3BlZWNoIjp0cnVlLAogICAgICAgICAgICAidG9rZW5fY29zdF9mYWN0b3IiOjAuNSwibWF4aW11bV90ZXh0X2xlbmd0aF9wZXJfcmVxdWVzdCI6NDAwMDAsImxhbmd1YWdlcyI6W3sibGFuZ3VhZ2VfaWQiOiJlbiIsIm5hbWUiOiJFbmdsaXNoIn0seyJsYW5ndWFnZV9pZCI6InJ1IiwibmFtZSI6IlJ1c3NpYW4ifV19XSIiIgogICAgICAgIHZhbCBpbmZvID0gTW9kZWxJbmZvUGFyc2VyLnBhcnNlTGlzdChKc29uLnBhcnNlVG9Kc29uRWxlbWVudChib2R5KSwgd2l0aERldGFpbHMgPSB0cnVlKS5zaW5nbGUoKQoKICAgICAgICBhc3NlcnRFcXVhbHMoIkVsZXZlbiBUdXJibyB2Mi41IiwgaW5mby5kaXNwbGF5TmFtZSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJFbmdsaXNoIiwgIlJ1c3NpYW4iKSwgaW5mby5kZXRhaWxzPy5sYW5ndWFnZXMpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDQwMDAwLCBpbmZvLmRldGFpbHM/Lm1heElucHV0Q2hhcmFjdGVycykKICAgICAgICBhc3NlcnRFcXVhbHMoMC41LCBpbmZvLmRldGFpbHM/LmNvc3RGYWN0b3IpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHRydWUsIGluZm8uZGV0YWlscz8uY2FuU3BlYWspCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbWF4IHJlYXNvbmluZyBlZmZvcnQgaXMgcmVjb2duaXplZCBjYXNlIGluc2Vuc2l0aXZlbHlgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhSZWFzb25pbmdFZmZvcnQuTUFYLCBSZWFzb25pbmdFZmZvcnQuZnJvbVdpcmUoIk1heCIpKQogICAgICAgIGFzc2VydEVxdWFscygibWF4IiwgUmVhc29uaW5nRWZmb3J0Lk1BWC53aXJlTmFtZSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.llm.models
+
+import kotlinx.serialization.json.Json
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ModelCatalogParsingTest {
+    @Test
+    fun `families are detected from ids with and without vendor prefixes`() {
+        val expected = mapOf(
+            "anthropic/claude-sonnet-4.5" to ModelFamily.CLAUDE,
+            "gpt-5-mini" to ModelFamily.GPT,
+            "chatgpt-4o-latest" to ModelFamily.GPT,
+            "o3-pro" to ModelFamily.GPT,
+            "google/gemini-3-pro-preview" to ModelFamily.GEMINI,
+            "google/gemma-3-27b-it" to ModelFamily.GEMMA,
+            "nano-banana-pro" to ModelFamily.GEMINI,
+            "meta-llama/llama-4-maverick" to ModelFamily.LLAMA,
+            "meta/muse-spark-1.3" to ModelFamily.MUSE,
+            "nvidia/llama-3.3-nemotron-super-49b" to ModelFamily.LLAMA,
+            "nvidia/nemotron-nano-9b-v2" to ModelFamily.NEMOTRON,
+            "qwen-3-5-distill-claude" to ModelFamily.QWEN,
+            "claude-distilled-qwen" to ModelFamily.CLAUDE,
+            "deepseek/deepseek-r1-distill-qwen-32b" to ModelFamily.DEEPSEEK,
+            "moonshotai/kimi-k2-thinking" to ModelFamily.KIMI,
+            "z-ai/glm-4.6" to ModelFamily.GLM,
+            "x-ai/grok-4" to ModelFamily.GROK,
+            "qwen/qwen3-235b-a22b" to ModelFamily.QWEN,
+            "perplexity/sonar-pro" to ModelFamily.SONAR,
+            "minimax/minimax-m2" to ModelFamily.MINIMAX,
+            "xiaomi/mimo-v2-flash" to ModelFamily.MIMO,
+            "stepfun-ai/step3" to ModelFamily.STEP,
+            "bytedance/seed-oss-36b" to ModelFamily.SEED,
+            "mistralai/magistral-medium" to ModelFamily.MISTRAL,
+        )
+        expected.forEach { (id, family) -> assertEquals(id, family, ModelFamily.detect(id)) }
+        assertEquals(null, ModelFamily.detect("some-random-model"))
+    }
+
+    @Test
+    fun `heuristics spot reasoning vision and image output`() {
+        val sonnet = ModelInfo("anthropic/claude-sonnet-4.5").traits
+        assertTrue(sonnet.reasoning && sonnet.vision && !sonnet.generatesImages)
+        assertEquals(ModelOutput.TEXT_AND_IMAGE, ModelInfo("google/gemini-2.5-flash-image").traits.output)
+        assertEquals(ModelOutput.IMAGE, ModelInfo("black-forest-labs/flux-1.1-pro").traits.output)
+        assertFalse(ModelInfo("gpt-4o-mini").traits.reasoning)
+    }
+
+    @Test
+    fun `openrouter metadata wins over guesses`() {
+        val body = """
+            {"data":[{"id":"vendor/odd-name","name":"Vendor: Odd Name","context_length":200000,
+              "architecture":{"input_modalities":["text","image"],"output_modalities":["image","text"]},
+              "supported_parameters":["tools","reasoning","include_reasoning"]}]}
+        """.trimIndent()
+        val info = ModelInfoParser.parseList(Json.parseToJsonElement(body)).single()
+        assertEquals("Odd Name", info.displayName)
+        assertEquals(200000, info.contextLength)
+        val traits = info.traits
+        assertTrue(traits.vision && traits.reasoning)
+        assertEquals(ModelOutput.TEXT_AND_IMAGE, traits.output)
+        assertEquals(ReasoningControl.REASONING_OBJECT, traits.reasoningControl)
+    }
+
+    @Test
+    fun `plain openai lists still parse`() {
+        val infos = ModelInfoParser.parseList(Json.parseToJsonElement("""{"object":"list","data":[{"id":"b"},{"id":"a"}]}"""))
+        assertEquals(listOf("a", "b"), infos.map { it.id })
+        assertEquals(null, infos.first().reasoning)
+    }
+
+    @Test
+    fun `gemini and anthropic model lists keep clean ids and display names`() {
+        val gemini = ModelInfoParser.parseList(
+            Json.parseToJsonElement(
+                """{"models":[{"name":"models/gemini-2.5-flash","displayName":"Gemini 2.5 Flash","inputTokenLimit":1048576,"thinking":true}]}""",
+            ),
+        ).single()
+        assertEquals("gemini-2.5-flash", gemini.id)
+        assertEquals("Gemini 2.5 Flash", gemini.displayName)
+        assertEquals(1_048_576, gemini.contextLength)
+        assertEquals(true, gemini.reasoning)
+
+        val claude = ModelInfoParser.parseList(
+            Json.parseToJsonElement("""{"data":[{"type":"model","id":"claude-sonnet-4-5","display_name":"Claude Sonnet 4.5"}]}"""),
+        ).single()
+        assertEquals("claude-sonnet-4-5", claude.id)
+        assertEquals("Claude Sonnet 4.5", claude.displayName)
+    }
+
+    @Test
+    fun `elevenlabs models are listed by model_id`() {
+        val body = """[{"model_id":"eleven_multilingual_v2","name":"Eleven Multilingual v2"},{"model_id":"eleven_flash_v2_5","name":"Eleven Flash v2.5"}]"""
+        val ids = ModelInfoParser.parseList(Json.parseToJsonElement(body)).map { it.id }
+        assertEquals(listOf("eleven_flash_v2_5", "eleven_multilingual_v2"), ids)
+    }
+
+    @Test
+    fun `details are read only on request`() {
+        val body = """{"models":[{"name":"models/gemini-embedding-001","displayName":"Gemini Embedding","description":"Text embeddings",
+            "inputTokenLimit":2048,"outputTokenLimit":1,"supportedGenerationMethods":["embedContent","countTokens"]}]}"""
+        val plain = ModelInfoParser.parseList(Json.parseToJsonElement(body)).single()
+        val detailed = ModelInfoParser.parseList(Json.parseToJsonElement(body), withDetails = true).single()
+
+        assertEquals(null, plain.details)
+        assertEquals("Text embeddings", detailed.details?.description)
+        assertEquals(listOf("embedContent", "countTokens"), detailed.details?.methods)
+        assertEquals(1, detailed.details?.outputTokenLimit)
+        assertEquals(2048, detailed.contextLength)
+    }
+
+    @Test
+    fun `elevenlabs model details name languages limits and cost`() {
+        val body = """[{"model_id":"eleven_turbo_v2_5","name":"Eleven Turbo v2.5","description":"Fast","can_do_text_to_speech":true,
+            "token_cost_factor":0.5,"maximum_text_length_per_request":40000,"languages":[{"language_id":"en","name":"English"},{"language_id":"ru","name":"Russian"}]}]"""
+        val info = ModelInfoParser.parseList(Json.parseToJsonElement(body), withDetails = true).single()
+
+        assertEquals("Eleven Turbo v2.5", info.displayName)
+        assertEquals(listOf("English", "Russian"), info.details?.languages)
+        assertEquals(40000, info.details?.maxInputCharacters)
+        assertEquals(0.5, info.details?.costFactor)
+        assertEquals(true, info.details?.canSpeak)
+    }
+
+    @Test
+    fun `max reasoning effort is recognized case insensitively`() {
+        assertEquals(ReasoningEffort.MAX, ReasoningEffort.fromWire("Max"))
+        assertEquals("max", ReasoningEffort.MAX.wireName)
+    }
+}

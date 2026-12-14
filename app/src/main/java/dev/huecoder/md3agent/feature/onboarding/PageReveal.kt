@@ -1,1 +1,16 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5jb21wb3NpdGlvbkxvY2FsT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuZ3JhcGhpY3NMYXllcgoKY29uc3QgdmFsIExBVEVfT1JERVIgPSA2Cgp2YWwgTG9jYWxQYWdlT2Zmc2V0ID0gY29tcG9zaXRpb25Mb2NhbE9mPCgpIC0+IEZsb2F0PiB7IHsgMGYgfSB9CgpAQ29tcG9zYWJsZQpmdW4gTW9kaWZpZXIucmV2ZWFsKG9yZGVyOiBJbnQpOiBNb2RpZmllciB7CiAgICB2YWwgb2Zmc2V0ID0gTG9jYWxQYWdlT2Zmc2V0LmN1cnJlbnQKICAgIHJldHVybiBncmFwaGljc0xheWVyIHsgdHJhbnNsYXRpb25YID0gb2Zmc2V0KCkgKiBvcmRlciAqIE9uYm9hcmRpbmdNb3Rpb24uVFJBSUwudG9QeCgpIH0KfQo=
+package dev.huecoder.md3agent.feature.onboarding
+
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.compositionLocalOf
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.graphicsLayer
+
+const val LATE_ORDER = 6
+
+val LocalPageOffset = compositionLocalOf<() -> Float> { { 0f } }
+
+@Composable
+fun Modifier.reveal(order: Int): Modifier {
+    val offset = LocalPageOffset.current
+    return graphicsLayer { translationX = offset() * order * OnboardingMotion.TRAIL.toPx() }
+}

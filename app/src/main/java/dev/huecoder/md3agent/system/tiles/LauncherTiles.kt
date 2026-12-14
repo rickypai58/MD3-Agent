@@ -1,1 +1,40 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnRpbGVzCgppbXBvcnQgYW5kcm9pZC5hcHAuUGVuZGluZ0ludGVudAppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC51dGlsLkxvZwppbXBvcnQgYW5kcm9pZC5zZXJ2aWNlLnF1aWNrc2V0dGluZ3MuVGlsZQppbXBvcnQgYW5kcm9pZC5zZXJ2aWNlLnF1aWNrc2V0dGluZ3MuVGlsZVNlcnZpY2UKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5NYWluQWN0aXZpdHkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5uYXZpZ2F0aW9uLkxhdW5jaFRhcmdldAoKYWJzdHJhY3QgY2xhc3MgTGF1bmNoZXJUaWxlKHByaXZhdGUgdmFsIHRhcmdldDogTGF1bmNoVGFyZ2V0KSA6IFRpbGVTZXJ2aWNlKCkgewogICAgb3ZlcnJpZGUgZnVuIG9uU3RhcnRMaXN0ZW5pbmcoKSB7CiAgICAgICAgcXNUaWxlPy5hcHBseSB7CiAgICAgICAgICAgIHN0YXRlID0gVGlsZS5TVEFURV9JTkFDVElWRQogICAgICAgICAgICB1cGRhdGVUaWxlKCkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQ2xpY2soKSB7CiAgICAgICAgTG9nLmkoVEFHLCAidGlsZSBjbGlja2VkIHRhcmdldD0kdGFyZ2V0IikKICAgICAgICB2YWwgaW50ZW50ID0gTWFpbkFjdGl2aXR5LnRhcmdldEludGVudCh0aGlzLCB0YXJnZXQpCiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLlVQU0lERV9ET1dOX0NBS0UpIHsKICAgICAgICAgICAgdmFsIHBlbmRpbmcgPSBQZW5kaW5nSW50ZW50LmdldEFjdGl2aXR5KHRoaXMsIHRhcmdldC5vcmRpbmFsLCBpbnRlbnQsIFBlbmRpbmdJbnRlbnQuRkxBR19VUERBVEVfQ1VSUkVOVCBvciBQZW5kaW5nSW50ZW50LkZMQUdfSU1NVVRBQkxFKQogICAgICAgICAgICBzdGFydEFjdGl2aXR5QW5kQ29sbGFwc2UocGVuZGluZykKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICAgICAgc3RhcnRBY3Rpdml0eUFuZENvbGxhcHNlKGludGVudCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgVEFHID0gIlRpbGVzIgogICAgfQp9CgpjbGFzcyBOZXdDaGF0VGlsZSA6IExhdW5jaGVyVGlsZShMYXVuY2hUYXJnZXQuTkVXX0NIQVQpCgpjbGFzcyBGaWxlc1RpbGUgOiBMYXVuY2hlclRpbGUoTGF1bmNoVGFyZ2V0LkZJTEVTKQoKY2xhc3MgU2V0dGluZ3NUaWxlIDogTGF1bmNoZXJUaWxlKExhdW5jaFRhcmdldC5TRVRUSU5HUykK
+package dev.huecoder.md3agent.system.tiles
+
+import android.app.PendingIntent
+import android.os.Build
+import android.util.Log
+import android.service.quicksettings.Tile
+import android.service.quicksettings.TileService
+import dev.huecoder.md3agent.MainActivity
+import dev.huecoder.md3agent.ui.navigation.LaunchTarget
+
+abstract class LauncherTile(private val target: LaunchTarget) : TileService() {
+    override fun onStartListening() {
+        qsTile?.apply {
+            state = Tile.STATE_INACTIVE
+            updateTile()
+        }
+    }
+
+    override fun onClick() {
+        Log.i(TAG, "tile clicked target=$target")
+        val intent = MainActivity.targetIntent(this, target)
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+            val pending = PendingIntent.getActivity(this, target.ordinal, intent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+            startActivityAndCollapse(pending)
+        } else {
+            @Suppress("DEPRECATION")
+            startActivityAndCollapse(intent)
+        }
+    }
+
+    private companion object {
+        const val TAG = "Tiles"
+    }
+}
+
+class NewChatTile : LauncherTile(LaunchTarget.NEW_CHAT)
+
+class FilesTile : LauncherTile(LaunchTarget.FILES)
+
+class SettingsTile : LauncherTile(LaunchTarget.SETTINGS)

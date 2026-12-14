@@ -1,1 +1,15 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5tb2RlCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuTW9kZVNldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5TZXR0aW5nc1JlcG9zaXRvcnkKCmNsYXNzIE1vZGVDb250cm9sbGVyKHByaXZhdGUgdmFsIHNldHRpbmdzOiBTZXR0aW5nc1JlcG9zaXRvcnkpIHsKICAgIHN1c3BlbmQgZnVuIHVwZGF0ZSh0cmFuc2Zvcm06IChNb2RlU2V0dGluZ3MpIC0+IE1vZGVTZXR0aW5ncykgewogICAgICAgIHZhbCBiZWZvcmUgPSBzZXR0aW5ncy5jdXJyZW50KCkubW9kZQogICAgICAgIHZhbCBhZnRlciA9IHRyYW5zZm9ybShiZWZvcmUpCiAgICAgICAgc2V0dGluZ3MudXBkYXRlTW9kZSB7IGFmdGVyIH0KICAgICAgICBpZiAoYmVmb3JlLnBob25lQ29udHJvbCAhPSBhZnRlci5waG9uZUNvbnRyb2wgfHwgYmVmb3JlLnNoZWxsQW5kRmlsZXMgIT0gYWZ0ZXIuc2hlbGxBbmRGaWxlcykgewogICAgICAgICAgICBzZXR0aW5ncy51cGRhdGVUb29scyB7IGl0LmZvbGxvd2luZ01vZGUoYmVmb3JlLCBhZnRlcikgfQogICAgICAgIH0KICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.mode
+
+import dev.huecoder.md3agent.data.settings.ModeSettings
+import dev.huecoder.md3agent.data.settings.SettingsRepository
+
+class ModeController(private val settings: SettingsRepository) {
+    suspend fun update(transform: (ModeSettings) -> ModeSettings) {
+        val before = settings.current().mode
+        val after = transform(before)
+        settings.updateMode { after }
+        if (before.phoneControl != after.phoneControl || before.shellAndFiles != after.shellAndFiles) {
+            settings.updateTools { it.followingMode(before, after) }
+        }
+    }
+}

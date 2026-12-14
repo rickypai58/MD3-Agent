@@ -1,1 +1,109 @@
-bmFtZTogcmVsZWFzZQoKb246CiAgcHVzaDoKICAgIHRhZ3M6CiAgICAgIC0gJ3YqJwogIHdvcmtmbG93X2Rpc3BhdGNoOgoKcGVybWlzc2lvbnM6CiAgY29udGVudHM6IHJlYWQKCmpvYnM6CiAgYnVpbGQ6CiAgICBydW5zLW9uOiB1YnVudHUtMjQuMDQKICAgIHRpbWVvdXQtbWludXRlczogNDUKICAgIHBlcm1pc3Npb25zOgogICAgICBjb250ZW50czogd3JpdGUKICAgICAgaWQtdG9rZW46IHdyaXRlCiAgICAgIGF0dGVzdGF0aW9uczogd3JpdGUKICAgIGRlZmF1bHRzOgogICAgICBydW46CiAgICAgICAgc2hlbGw6IGJhc2gKICAgIHN0ZXBzOgogICAgICAtIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXRAM2QzYzQyZTVhYWM1YmE4MDU4MjVkYTc2NDEwYzE4MTI3M2JhOTBiMQogICAgICAgIHdpdGg6CiAgICAgICAgICBwZXJzaXN0LWNyZWRlbnRpYWxzOiBmYWxzZQoKICAgICAgLSB1c2VzOiBhY3Rpb25zL3NldHVwLWphdmFAZGU3Mjc0ZjA4MWYzODFjOGY4MTU4NjA1ZTAzMjFjMzZjMzc2ZTJlNgogICAgICAgIHdpdGg6CiAgICAgICAgICBkaXN0cmlidXRpb246IHRlbXVyaW4KICAgICAgICAgIGphdmEtdmVyc2lvbjogJzE3JwogICAgICAgICAgY2FjaGU6IGdyYWRsZQoKICAgICAgLSBuYW1lOiBSZWFkIHRoZSBhcHAgdmVyc2lvbgogICAgICAgIHJ1bjogfAogICAgICAgICAgdmVyc2lvbj0kKHNlZCAtbiAncy9eICp2ZXJzaW9uTmFtZSA9ICJcKC4qXCkiJC9cMS9wJyBhcHAvYnVpbGQuZ3JhZGxlLmt0cykKICAgICAgICAgIHRlc3QgLW4gIiR2ZXJzaW9uIgogICAgICAgICAgZWNobyAiQVBQX1ZFUlNJT049JHZlcnNpb24iID4+ICIkR0lUSFVCX0VOViIKCiAgICAgIC0gbmFtZTogQ2hlY2sgdGhlIHRhZyBhZ2FpbnN0IHRoZSBhcHAgdmVyc2lvbgogICAgICAgIGlmOiBnaXRodWIucmVmX3R5cGUgPT0gJ3RhZycKICAgICAgICBydW46IHwKICAgICAgICAgIGlmIFsgIiRHSVRIVUJfUkVGX05BTUUiICE9ICJ2JEFQUF9WRVJTSU9OIiBdOyB0aGVuCiAgICAgICAgICAgIGVjaG8gIjo6ZXJyb3I6OnRhZyAkR0lUSFVCX1JFRl9OQU1FIGRvZXMgbm90IG1hdGNoIHZlcnNpb25OYW1lICRBUFBfVkVSU0lPTiIKICAgICAgICAgICAgZXhpdCAxCiAgICAgICAgICBmaQoKICAgICAgLSBuYW1lOiBSZXN0b3JlIHRoZSBzaWduaW5nIGtleQogICAgICAgIGVudjoKICAgICAgICAgIEtFWVNUT1JFX0JBU0U2NDogJHt7IHNlY3JldHMuS0VZU1RPUkVfQkFTRTY0IH19CiAgICAgICAgICBLRVlTVE9SRV9QQVNTV09SRDogJHt7IHNlY3JldHMuS0VZU1RPUkVfUEFTU1dPUkQgfX0KICAgICAgICAgIEtFWV9BTElBUzogJHt7IHNlY3JldHMuS0VZX0FMSUFTIH19CiAgICAgICAgICBLRVlfUEFTU1dPUkQ6ICR7eyBzZWNyZXRzLktFWV9QQVNTV09SRCB9fQogICAgICAgIHJ1bjogfAogICAgICAgICAgdW1hc2sgMDc3CiAgICAgICAgICBta2RpciBrZXlzdG9yZQogICAgICAgICAgcHJpbnRmICclcycgIiRLRVlTVE9SRV9CQVNFNjQiIHwgdHIgLWQgJ1s6c3BhY2U6XScgfCBiYXNlNjQgLS1kZWNvZGUgPiBrZXlzdG9yZS9yZWxlYXNlLmprcwogICAgICAgICAgewogICAgICAgICAgICBwcmludGYgJ3N0b3JlRmlsZT1rZXlzdG9yZS9yZWxlYXNlLmprc1xuJwogICAgICAgICAgICBwcmludGYgJ3N0b3JlUGFzc3dvcmQ9JXNcbicgIiRLRVlTVE9SRV9QQVNTV09SRCIKICAgICAgICAgICAgcHJpbnRmICdrZXlBbGlhcz0lc1xuJyAiJEtFWV9BTElBUyIKICAgICAgICAgICAgcHJpbnRmICdrZXlQYXNzd29yZD0lc1xuJyAiJEtFWV9QQVNTV09SRCIKICAgICAgICAgIH0gPiBrZXlzdG9yZS9rZXlzdG9yZS5wcm9wZXJ0aWVzCgogICAgICAtIG5hbWU6IFRlc3QgYW5kIGJ1aWxkCiAgICAgICAgcnVuOiAuL2dyYWRsZXcgLS1uby1kYWVtb24gdGVzdERlYnVnVW5pdFRlc3QgYXNzZW1ibGVSZWxlYXNlCgogICAgICAtIG5hbWU6IFJlbW92ZSB0aGUgc2lnbmluZyBrZXkKICAgICAgICBpZjogYWx3YXlzKCkKICAgICAgICBydW46IHJtIC1yZiBrZXlzdG9yZQoKICAgICAgLSBuYW1lOiBDaGVjayB0aGUgc2lnbmF0dXJlCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBhcGs9Im1kMy1hZ2VudC0kQVBQX1ZFUlNJT04uYXBrIgogICAgICAgICAgY3AgYXBwL2J1aWxkL291dHB1dHMvYXBrL3JlbGVhc2UvYXBwLXJlbGVhc2UuYXBrICIkYXBrIgogICAgICAgICAgYXBrc2lnbmVyPSQobHMgLWQgIiRBTkRST0lEX0hPTUUiL2J1aWxkLXRvb2xzLyovYXBrc2lnbmVyIHwgc29ydCAtViB8IHRhaWwgLW4gMSkKICAgICAgICAgIGRpZ2VzdD0kKCIkYXBrc2lnbmVyIiB2ZXJpZnkgLS1wcmludC1jZXJ0cyAiJGFwayIgfCBhd2sgJy9jZXJ0aWZpY2F0ZSBTSEEtMjU2IGRpZ2VzdDovICYmICFmb3VuZCB7Zm91bmQgPSAkTkZ9IEVORCB7cHJpbnQgZm91bmR9JykKICAgICAgICAgIGlmIFsgLXogIiRkaWdlc3QiIF0gfHwgISBncmVwIC1xaSAiJGRpZ2VzdCIgUkVBRE1FLm1kOyB0aGVuCiAgICAgICAgICAgIGVjaG8gIjo6ZXJyb3I6OnNpZ25pbmcgY2VydGlmaWNhdGUgJyRkaWdlc3QnIGlzIG5vdCB0aGUgb25lIGxpc3RlZCBpbiBSRUFETUUubWQiCiAgICAgICAgICAgIGV4aXQgMQogICAgICAgICAgZmkKICAgICAgICAgIGVjaG8gIkFQSz0kYXBrIiA+PiAiJEdJVEhVQl9FTlYiCiAgICAgICAgICBlY2hvICJDRVJUX1NIQTI1Nj0kZGlnZXN0IiA+PiAiJEdJVEhVQl9FTlYiCgogICAgICAtIG5hbWU6IEtlZXAgdGhlIGFwayBvZiBhIHRlc3QgcnVuCiAgICAgICAgaWY6IGdpdGh1Yi5yZWZfdHlwZSAhPSAndGFnJwogICAgICAgIHVzZXM6IGFjdGlvbnMvdXBsb2FkLWFydGlmYWN0QGNmNDMwZTAzMGRkYmI1YjBhYmY5M2QyMjk2MmY0NzUyZjM2NDZjZDkKICAgICAgICB3aXRoOgogICAgICAgICAgbmFtZTogJHt7IGVudi5BUEsgfX0KICAgICAgICAgIHBhdGg6ICR7eyBlbnYuQVBLIH19CiAgICAgICAgICByZXRlbnRpb24tZGF5czogMwoKICAgICAgLSBuYW1lOiBBdHRlc3QgdGhlIGJ1aWxkIHByb3ZlbmFuY2UKICAgICAgICBpZjogZ2l0aHViLnJlZl90eXBlID09ICd0YWcnCiAgICAgICAgdXNlczogYWN0aW9ucy9hdHRlc3RAMWU2OWY0OGFjYjgyZDE5NjZhMzk0ZGE5MTZiNGMxNjk4YWE1NjlkNgogICAgICAgIHdpdGg6CiAgICAgICAgICBzdWJqZWN0LXBhdGg6ICR7eyBlbnYuQVBLIH19CgogICAgICAtIG5hbWU6IFB1Ymxpc2ggdGhlIHJlbGVhc2UKICAgICAgICBpZjogZ2l0aHViLnJlZl90eXBlID09ICd0YWcnCiAgICAgICAgZW52OgogICAgICAgICAgR0hfVE9LRU46ICR7eyBnaXRodWIudG9rZW4gfX0KICAgICAgICBydW46IHwKICAgICAgICAgIHsKICAgICAgICAgICAgcHJpbnRmICdTaWduaW5nIGNlcnRpZmljYXRlIFNIQS0yNTY6ICVzXG5cbicgIiRDRVJUX1NIQTI1NiIKICAgICAgICAgICAgcHJpbnRmICdDaGVjayB0aGF0IHRoaXMgZmlsZSB3YXMgYnVpbHQgZnJvbSB0aGlzIHRhZyBieSB0aGUgcmVsZWFzZSB3b3JrZmxvdzpcblxuJwogICAgICAgICAgICBwcmludGYgJyAgICBnaCBhdHRlc3RhdGlvbiB2ZXJpZnkgJXMgLS1yZXBvICVzXG4nICIkQVBLIiAiJEdJVEhVQl9SRVBPU0lUT1JZIgogICAgICAgICAgfSA+IG5vdGVzLm1kCiAgICAgICAgICBnaCByZWxlYXNlIGNyZWF0ZSAiJEdJVEhVQl9SRUZfTkFNRSIgIiRBUEsiIC0tdGl0bGUgIiRHSVRIVUJfUkVGX05BTUUiIC0tbm90ZXMtZmlsZSBub3Rlcy5tZCAtLXZlcmlmeS10YWcK
+name: release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@de7274f081f381c8f8158605e0321c36c376e2e6
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Read the app version
+        run: |
+          version=$(sed -n 's/^ *versionName = "\(.*\)"$/\1/p' app/build.gradle.kts)
+          test -n "$version"
+          echo "APP_VERSION=$version" >> "$GITHUB_ENV"
+
+      - name: Check the tag against the app version
+        if: github.ref_type == 'tag'
+        run: |
+          if [ "$GITHUB_REF_NAME" != "v$APP_VERSION" ]; then
+            echo "::error::tag $GITHUB_REF_NAME does not match versionName $APP_VERSION"
+            exit 1
+          fi
+
+      - name: Restore the signing key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          umask 077
+          mkdir keystore
+          printf '%s' "$KEYSTORE_BASE64" | tr -d '[:space:]' | base64 --decode > keystore/release.jks
+          {
+            printf 'storeFile=keystore/release.jks\n'
+            printf 'storePassword=%s\n' "$KEYSTORE_PASSWORD"
+            printf 'keyAlias=%s\n' "$KEY_ALIAS"
+            printf 'keyPassword=%s\n' "$KEY_PASSWORD"
+          } > keystore/keystore.properties
+
+      - name: Test and build
+        run: ./gradlew --no-daemon testDebugUnitTest assembleRelease
+
+      - name: Remove the signing key
+        if: always()
+        run: rm -rf keystore
+
+      - name: Check the signature
+        run: |
+          apk="md3-agent-$APP_VERSION.apk"
+          cp app/build/outputs/apk/release/app-release.apk "$apk"
+          apksigner=$(ls -d "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -n 1)
+          digest=$("$apksigner" verify --print-certs "$apk" | awk '/certificate SHA-256 digest:/ && !found {found = $NF} END {print found}')
+          if [ -z "$digest" ] || ! grep -qi "$digest" README.md; then
+            echo "::error::signing certificate '$digest' is not the one listed in README.md"
+            exit 1
+          fi
+          echo "APK=$apk" >> "$GITHUB_ENV"
+          echo "CERT_SHA256=$digest" >> "$GITHUB_ENV"
+
+      - name: Keep the apk of a test run
+        if: github.ref_type != 'tag'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: ${{ env.APK }}
+          path: ${{ env.APK }}
+          retention-days: 3
+
+      - name: Attest the build provenance
+        if: github.ref_type == 'tag'
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6
+        with:
+          subject-path: ${{ env.APK }}
+
+      - name: Publish the release
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            printf 'Signing certificate SHA-256: %s\n\n' "$CERT_SHA256"
+            printf 'Check that this file was built from this tag by the release workflow:\n\n'
+            printf '    gh attestation verify %s --repo %s\n' "$APK" "$GITHUB_REPOSITORY"
+          } > notes.md
+          gh release create "$GITHUB_REF_NAME" "$APK" --title "$GITHUB_REF_NAME" --notes-file notes.md --verify-tag

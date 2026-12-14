@@ -1,1 +1,80 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuc3lzdGVtCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuVG9vbFBlcm1pc3Npb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlRvb2xTZXR0aW5ncwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5Ub29sU3BlYwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5jb250cm9sLlNjcmlwdFBob25lCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnB5dGhvbi5QeXRob25SdW50aW1lCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuQ29udGV4dHVhbFRvb2wKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5Ub29sQ29udGV4dAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2xPdXRjb21lCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuaW50ZWdlclByb3BlcnR5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMub2JqZWN0U2NoZW1hCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMub3B0aW9uYWxJbnQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5waG9uZS5QaG9uZVNjcmlwdEJyaWRnZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLnJlcXVpcmVTdHJpbmcKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5zdHJpbmdQcm9wZXJ0eQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbk9iamVjdAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvblByaW1pdGl2ZQppbXBvcnQgamF2YS5pby5GaWxlCgpjbGFzcyBSdW5QeXRob25Ub29sKAogICAgcHJpdmF0ZSB2YWwgcHl0aG9uOiBQeXRob25SdW50aW1lLAogICAgcHJpdmF0ZSB2YWwgd29ya3NwYWNlOiBGaWxlLAogICAgcHJpdmF0ZSB2YWwgcGhvbmU6IFNjcmlwdFBob25lLAopIDogQ29udGV4dHVhbFRvb2wgewogICAgb3ZlcnJpZGUgdmFsIGRlZmF1bHRQZXJtaXNzaW9uID0gVG9vbFBlcm1pc3Npb24uQVNLCgogICAgb3ZlcnJpZGUgdmFsIHRpbWVvdXRNcyA9IChNQVhfVElNRU9VVF9TICsgVElNRU9VVF9HUkFDRV9TKSAqIE1TX1BFUl9TRUNPTkQKCiAgICBvdmVycmlkZSB2YWwgc3BlYyA9IFRvb2xTcGVjKAogICAgICAgIG5hbWUgPSBOQU1FLAogICAgICAgIGRlc2NyaXB0aW9uID0gIlJ1bnMgYSBQeXRob24gJHtweXRob24udmVyc2lvbn0gc2NyaXB0IGluc2lkZSB0aGUgYXBwIGFuZCByZXR1cm5zIGV2ZXJ5dGhpbmcgaXQgcHJpbnRlZC4gIiArCiAgICAgICAgICAgICJVc2UgaXQgZm9yIGNhbGN1bGF0aW9ucywgcGFyc2luZyBhbmQgY29udmVydGluZyBkYXRhLCBhbmQgd29ya2luZyB3aXRoIGZpbGVzLiAiICsKICAgICAgICAgICAgIk9ubHkgdGhlIHN0YW5kYXJkIGxpYnJhcnkgaXMgYXZhaWxhYmxlLCBubyBwaXAgcGFja2FnZXMuIEVhY2ggY2FsbCBzdGFydHMgd2l0aCBmcmVzaCBnbG9iYWxzLCBzbyBzYXZlIGFueXRoaW5nIHlvdSBuZWVkIGxhdGVyIHRvIGEgZmlsZS4gIiArCiAgICAgICAgICAgICJUaGUgd29ya2luZyBkaXJlY3RvcnkgaXMgdGhlIGFwcCB3b3Jrc3BhY2UgJHt3b3Jrc3BhY2UucGF0aH0sIGZpbGVzIHNhdmVkIHRoZXJlIGNhbiBiZSBzaG93biB0byB0aGUgdXNlciB3aXRoIHNlbmRfZmlsZXMuIiwKICAgICAgICBwYXJhbWV0ZXJzID0gb2JqZWN0U2NoZW1hKHJlcXVpcmVkID0gbGlzdE9mKENPREUpKSB7CiAgICAgICAgICAgIHN0cmluZ1Byb3BlcnR5KENPREUsICJQeXRob24gc291cmNlIHRvIHJ1biwgcHJpbnQgdGhlIHJlc3VsdHMgeW91IG5lZWQiKQogICAgICAgICAgICBpbnRlZ2VyUHJvcGVydHkoInRpbWVvdXRfc2Vjb25kcyIsICJIb3cgbG9uZyB0aGUgc2NyaXB0IG1heSBydW4sIGRlZmF1bHQgJERFRkFVTFRfVElNRU9VVF9TIiwgMSwgTUFYX1RJTUVPVVRfUy50b0ludCgpKQogICAgICAgIH0sCiAgICApCgogICAgb3ZlcnJpZGUgZnVuIHByb21wdE5vdGUoc2V0dGluZ3M6IFRvb2xTZXR0aW5ncyk6IFN0cmluZz8gPSBQSE9ORV9OT1RFLnRha2VJZiB7IHNldHRpbmdzLnBob25lVXNlLnB5dGhvbkNvbnRyb2wgfQoKICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIGV4ZWN1dGUoYXJndW1lbnRzOiBKc29uT2JqZWN0LCBzZXR0aW5nczogVG9vbFNldHRpbmdzLCBjb250ZXh0OiBUb29sQ29udGV4dCk6IFRvb2xPdXRjb21lIHsKICAgICAgICB2YWwgY29kZSA9IGFyZ3VtZW50cy5yZXF1aXJlU3RyaW5nKENPREUpCiAgICAgICAgdmFsIHRpbWVvdXRTZWNvbmRzID0gKGFyZ3VtZW50cy5vcHRpb25hbEludCgidGltZW91dF9zZWNvbmRzIik/LnRvTG9uZygpID86IERFRkFVTFRfVElNRU9VVF9TKS5jb2VyY2VJbigxLCBNQVhfVElNRU9VVF9TKQogICAgICAgIHZhbCBicmlkZ2UgPSBpZiAoc2V0dGluZ3MucGhvbmVVc2UucHl0aG9uQ29udHJvbCkgUGhvbmVTY3JpcHRCcmlkZ2UocGhvbmUsIGNvbnRleHQuY2hhdElkKSBlbHNlIG51bGwKICAgICAgICB2YWwgcmVzdWx0ID0gcHl0aG9uLnJ1bihjb2RlLCB3b3Jrc3BhY2UsIHRpbWVvdXRTZWNvbmRzLCBicmlkZ2UpCiAgICAgICAgdmFsIG91dHB1dCA9IHJlc3VsdC5vdXRwdXQuaWZCbGFuayB7ICIobm8gb3V0cHV0KSIgfS5sZXQgewogICAgICAgICAgICBpZiAoaXQubGVuZ3RoID4gTUFYX09VVFBVVF9DSEFSUykgaXQudGFrZShNQVhfT1VUUFVUX0NIQVJTKSArICJcbuKApltvdXRwdXQgdHJ1bmNhdGVkIGF0ICRNQVhfT1VUUFVUX0NIQVJTIGNoYXJhY3RlcnNdIiBlbHNlIGl0CiAgICAgICAgfQogICAgICAgIHZhbCB0ZXh0ID0gaWYgKHJlc3VsdC50aW1lZE91dCkgIiRvdXRwdXRcblN0b3BwZWQgYWZ0ZXIgJHRpbWVvdXRTZWNvbmRzIHMiIGVsc2Ugb3V0cHV0CiAgICAgICAgcmV0dXJuIFRvb2xPdXRjb21lKHRleHQsIGlzRXJyb3IgPSByZXN1bHQuZmFpbGVkIHx8IHJlc3VsdC50aW1lZE91dCkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgTkFNRSA9ICJydW5fcHl0aG9uIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIENPREUgPSAiY29kZSIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBERUZBVUxUX1RJTUVPVVRfUyA9IDMwTAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9USU1FT1VUX1MgPSAzMDBMCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgVElNRU9VVF9HUkFDRV9TID0gMTBMCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTVNfUEVSX1NFQ09ORCA9IDFfMDAwTAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9PVVRQVVRfQ0hBUlMgPSAyMF8wMDAKICAgICAgICBwcml2YXRlIHZhbCBQSE9ORV9JTVBPUlQgPSBSZWdleCgiIiIoPzpefFs7XHNdKSg/OmltcG9ydFxzKyg/Oltcdy5dK1xzKixccyopKnBob25lXGJ8ZnJvbVxzK3Bob25lXGIpfCg/Ol9faW1wb3J0X198aW1wb3J0X21vZHVsZSlcKFxzKlsiJ11waG9uZVsiJ10iIiIpCgogICAgICAgIGZ1biB1c2VzUGhvbmUoY29kZTogU3RyaW5nKTogQm9vbGVhbiA9IFBIT05FX0lNUE9SVC5jb250YWluc01hdGNoSW4oY29kZSkKCiAgICAgICAgZnVuIHVzZXNQaG9uZShhcmd1bWVudHM6IEpzb25PYmplY3QpOiBCb29sZWFuID0gdXNlc1Bob25lKChhcmd1bWVudHNbQ09ERV0gYXM/IEpzb25QcmltaXRpdmUpPy5jb250ZW50Lm9yRW1wdHkoKSkKCiAgICAgICAgcHJpdmF0ZSB2YWwgUEhPTkVfTk9URSA9IGxpc3RPZigKICAgICAgICAgICAgInJ1bl9weXRob24gY2FuIGRyaXZlIHRoZSBwaG9uZSB0aHJvdWdoIHRoZSBidWlsdC1pbiBwaG9uZSBtb2R1bGUgKGltcG9ydCBwaG9uZSkuIFVzZSBpdCBmb3IgbG9uZyBvciByZXBldGl0aXZlIGZsb3dzIHdpdGggbG9vcHMgYW5kIGNvbmRpdGlvbnMsIGFuZCBnaXZlIGl0IGEgbG9uZyB0aW1lb3V0X3NlY29uZHMgKHVwIHRvICRNQVhfVElNRU9VVF9TKS4gRm9yIGEgZmV3IHNpbmdsZSBzdGVwcyB1c2UgcGhvbmVfYWN0aW9uIGRpcmVjdGx5LiIsCiAgICAgICAgICAgICJwaG9uZS5zY3JlZW4odGV4dD0sIGlkPSwgcm9sZT0sIGV4YWN0PSwgZGV0YWlsZWQ9KSByZXR1cm5zIGEgU2NyZWVuIHdpdGggLnRleHQsIC5hcHAsIC5lbGVtZW50cyBhbmQgdGhlIGhlbHBlcnMgLmZpbmQoLi4uKSBhbmQgLmhhcyh0ZXh0KS4gRWFjaCBlbGVtZW50IGhhcyBudW1iZXIsIHJvbGUsIGxhYmVsLCB4LCB5LCBsZWZ0LCB0b3AsIHJpZ2h0LCBib3R0b20sIGNsaWNrYWJsZSwgZWRpdGFibGUsIHNjcm9sbGFibGUsIGNoZWNrZWQsIGZvY3VzZWQsIGlkLiBwaG9uZS5maW5kKC4uLikgcmV0dXJucyBtYXRjaGluZyBlbGVtZW50cyBhbmQgcGhvbmUuZXhpc3RzKC4uLikgYSBib29sLiIsCiAgICAgICAgICAgICJBY3Rpb25zIHRha2UgYSB0YXJnZXQgYXMgYSB0ZXh0IChcIldpLUZpXCIpLCBhbiBlbGVtZW50IG51bWJlciBvciBFbGVtZW50LCBvciB0aGUga2V5d29yZHMgdGV4dD0sIGlkPSwgcm9sZT0sIGV4YWN0PSwgaW5kZXg9OiBwaG9uZS50YXAsIHBob25lLmxvbmdfcHJlc3MsIHBob25lLmRvdWJsZV90YXAsIHBob25lLnNjcm9sbChkaXJlY3Rpb24sIHRhcmdldCksIHBob25lLnNjcm9sbF90byh0YXJnZXQsIGRpcmVjdGlvbj1Ob25lLCBtYXhfc3dpcGVzPTEyKSwgcGhvbmUudHlwZV90ZXh0KHRleHQsIHRhcmdldD1Ob25lLCBzdWJtaXQ9RmFsc2UpLCBwaG9uZS50YXBfYXQoeCwgeSksIHBob25lLnN3aXBlKGRpcmVjdGlvbiwgZGlzdGFuY2U9Tm9uZSwgZHVyYXRpb249Tm9uZSkgb3Igc3RhcnQ9KHgsIHkpLCBlbmQ9KHgsIHkpLCBwaG9uZS5kcmFnKFsoeCwgeSksIC4uLl0pLCBwaG9uZS5wcmVzcyhcImJhY2tcIiksIHBob25lLm9wZW5fYXBwKFwiU2V0dGluZ3NcIiksIHBob25lLndhaXQoc2Vjb25kcykuIiwKICAgICAgICAgICAgIkRpcmVjdGlvbnM6IHBob25lLnNjcm9sbCBhbmQgcGhvbmUuc2Nyb2xsX3RvIHRha2Ugd2hlcmUgeW91IHdhbnQgdG8gbG9vaywgXCJkb3duXCIgc2hvd3Mgd2hhdCBpcyBmdXJ0aGVyIGRvd24gYW5kIFwidXBcIiBnb2VzIGJhY2sgdG93YXJkIHRoZSB0b3AuIHBob25lLnN3aXBlIHRha2VzIHdoZXJlIHRoZSBmaW5nZXIgbW92ZXMsIHNvIHN3aXBlKFwidXBcIikgc2hvd3Mgd2hhdCBpcyBiZWxvdzogc2Nyb2xsKFwiZG93blwiKSBhbmQgc3dpcGUoXCJ1cFwiKSBkbyB0aGUgc2FtZSB0aGluZy4gUHJlZmVyIHNjcm9sbCBhbmQgc2Nyb2xsX3RvIGZvciBsaXN0cyBhbmQgcGFnZXMuIiwKICAgICAgICAgICAgInBob25lLndhaXRfZm9yKHRleHQ9LCBnb25lPSwgYXBwPSwgaWRsZT1UcnVlLCBjaGFuZ2VkPVRydWUsIHRpbWVvdXQ9MTApIHdhaXRzIGZvciBvbmUgY29uZGl0aW9uIGFuZCByZXR1cm5zIGEgZmFsc3kgUmVzdWx0IG9uIHRpbWVvdXQuIEV2ZXJ5IG90aGVyIGFjdGlvbiByZXR1cm5zIGEgUmVzdWx0IChvaywgY2hhbmdlZCwgdGV4dCkgYW5kIHJhaXNlcyBwaG9uZS5QaG9uZUVycm9yIHdoZW4gaXQgZmFpbHMsIHNvIGxldCBlcnJvcnMgc3RvcCB0aGUgc2NyaXB0IHVubGVzcyB5b3UgaGF2ZSBhIHBsYW4gZm9yIHRoZW0uIFByZWZlciB0ZXh0IGFuZCBpZCB0YXJnZXRzIG92ZXIgZWxlbWVudCBudW1iZXJzLCB3aGljaCBnbyBzdGFsZSB3aGVuIHRoZSBzY3JlZW4gY2hhbmdlcy4iLAogICAgICAgICAgICAiUGFzcyBzYXk9XCJzaG9ydCBmaXJzdC1wZXJzb24gcGhyYXNlXCIgdG8gYW4gYWN0aW9uLCBvciBjYWxsIHBob25lLnNheSguLi4pLCBzbyB0aGUgdXNlciBjYW4gZm9sbG93IGFsb25nLiBUaGUgc2FtZSBzYWZldHkgcnVsZXMgYXMgZm9yIHBob25lX2FjdGlvbiBhcHBseTogbm8gcGFzc3dvcmRzLCBwYXltZW50cywgcHVyY2hhc2VzIG9yIGRlbGV0aW9ucyB1bmxlc3MgdGhlIHVzZXIgYXNrZWQsIGFuZCBzdG9wIHdpdGggYW4gZXJyb3IgaWYgdGhlIHNjcmVlbiBpcyBub3Qgd2hhdCB5b3UgZXhwZWN0LiIsCiAgICAgICAgICAgICJTYXZlIGEgc2NyaXB0IHRoYXQgd29ya2VkIGFzIHJvdXRpbmVzLzxuYW1lPi5weSBpbiB0aGUgd29ya3NwYWNlIHdpdGggd3JpdGVfZmlsZS4gcGhvbmUucm91dGluZXMoKSBsaXN0cyB0aGVtIGFuZCBwaG9uZS5yb3V0aW5lKFwiPG5hbWU+XCIsIGtleT12YWx1ZSkgcnVucyBvbmUsIHRoZSBmaWxlIHJlYWRzIGl0cyBpbnB1dHMgZnJvbSB0aGUgcGFyYW1zIGRpY3QgYW5kIGNhbiBzZXQgcmVzdWx0LiIsCiAgICAgICAgKS5qb2luVG9TdHJpbmcoIlxuIikKICAgIH0KfQo=
+package dev.huecoder.md3agent.tools.system
+
+import dev.huecoder.md3agent.data.settings.ToolPermission
+import dev.huecoder.md3agent.data.settings.ToolSettings
+import dev.huecoder.md3agent.llm.ToolSpec
+import dev.huecoder.md3agent.system.control.ScriptPhone
+import dev.huecoder.md3agent.system.python.PythonRuntime
+import dev.huecoder.md3agent.tools.ContextualTool
+import dev.huecoder.md3agent.tools.ToolContext
+import dev.huecoder.md3agent.tools.ToolOutcome
+import dev.huecoder.md3agent.tools.integerProperty
+import dev.huecoder.md3agent.tools.objectSchema
+import dev.huecoder.md3agent.tools.optionalInt
+import dev.huecoder.md3agent.tools.phone.PhoneScriptBridge
+import dev.huecoder.md3agent.tools.requireString
+import dev.huecoder.md3agent.tools.stringProperty
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import java.io.File
+
+class RunPythonTool(
+    private val python: PythonRuntime,
+    private val workspace: File,
+    private val phone: ScriptPhone,
+) : ContextualTool {
+    override val defaultPermission = ToolPermission.ASK
+
+    override val timeoutMs = (MAX_TIMEOUT_S + TIMEOUT_GRACE_S) * MS_PER_SECOND
+
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Runs a Python ${python.version} script inside the app and returns everything it printed. " +
+            "Use it for calculations, parsing and converting data, and working with files. " +
+            "Only the standard library is available, no pip packages. Each call starts with fresh globals, so save anything you need later to a file. " +
+            "The working directory is the app workspace ${workspace.path}, files saved there can be shown to the user with send_files.",
+        parameters = objectSchema(required = listOf(CODE)) {
+            stringProperty(CODE, "Python source to run, print the results you need")
+            integerProperty("timeout_seconds", "How long the script may run, default $DEFAULT_TIMEOUT_S", 1, MAX_TIMEOUT_S.toInt())
+        },
+    )
+
+    override fun promptNote(settings: ToolSettings): String? = PHONE_NOTE.takeIf { settings.phoneUse.pythonControl }
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings, context: ToolContext): ToolOutcome {
+        val code = arguments.requireString(CODE)
+        val timeoutSeconds = (arguments.optionalInt("timeout_seconds")?.toLong() ?: DEFAULT_TIMEOUT_S).coerceIn(1, MAX_TIMEOUT_S)
+        val bridge = if (settings.phoneUse.pythonControl) PhoneScriptBridge(phone, context.chatId) else null
+        val result = python.run(code, workspace, timeoutSeconds, bridge)
+        val output = result.output.ifBlank { "(no output)" }.let {
+            if (it.length > MAX_OUTPUT_CHARS) it.take(MAX_OUTPUT_CHARS) + "\n…[output truncated at $MAX_OUTPUT_CHARS characters]" else it
+        }
+        val text = if (result.timedOut) "$output\nStopped after $timeoutSeconds s" else output
+        return ToolOutcome(text, isError = result.failed || result.timedOut)
+    }
+
+    companion object {
+        const val NAME = "run_python"
+        private const val CODE = "code"
+        private const val DEFAULT_TIMEOUT_S = 30L
+        private const val MAX_TIMEOUT_S = 300L
+        private const val TIMEOUT_GRACE_S = 10L
+        private const val MS_PER_SECOND = 1_000L
+        private const val MAX_OUTPUT_CHARS = 20_000
+        private val PHONE_IMPORT = Regex("""(?:^|[;\s])(?:import\s+(?:[\w.]+\s*,\s*)*phone\b|from\s+phone\b)|(?:__import__|import_module)\(\s*["']phone["']""")
+
+        fun usesPhone(code: String): Boolean = PHONE_IMPORT.containsMatchIn(code)
+
+        fun usesPhone(arguments: JsonObject): Boolean = usesPhone((arguments[CODE] as? JsonPrimitive)?.content.orEmpty())
+
+        private val PHONE_NOTE = listOf(
+            "run_python can drive the phone through the built-in phone module (import phone). Use it for long or repetitive flows with loops and conditions, and give it a long timeout_seconds (up to $MAX_TIMEOUT_S). For a few single steps use phone_action directly.",
+            "phone.screen(text=, id=, role=, exact=, detailed=) returns a Screen with .text, .app, .elements and the helpers .find(...) and .has(text). Each element has number, role, label, x, y, left, top, right, bottom, clickable, editable, scrollable, checked, focused, id. phone.find(...) returns matching elements and phone.exists(...) a bool.",
+            "Actions take a target as a text (\"Wi-Fi\"), an element number or Element, or the keywords text=, id=, role=, exact=, index=: phone.tap, phone.long_press, phone.double_tap, phone.scroll(direction, target), phone.scroll_to(target, direction=None, max_swipes=12), phone.type_text(text, target=None, submit=False), phone.tap_at(x, y), phone.swipe(direction, distance=None, duration=None) or start=(x, y), end=(x, y), phone.drag([(x, y), ...]), phone.press(\"back\"), phone.open_app(\"Settings\"), phone.wait(seconds).",
+            "Directions: phone.scroll and phone.scroll_to take where you want to look, \"down\" shows what is further down and \"up\" goes back toward the top. phone.swipe takes where the finger moves, so swipe(\"up\") shows what is below: scroll(\"down\") and swipe(\"up\") do the same thing. Prefer scroll and scroll_to for lists and pages.",
+            "phone.wait_for(text=, gone=, app=, idle=True, changed=True, timeout=10) waits for one condition and returns a falsy Result on timeout. Every other action returns a Result (ok, changed, text) and raises phone.PhoneError when it fails, so let errors stop the script unless you have a plan for them. Prefer text and id targets over element numbers, which go stale when the screen changes.",
+            "Pass say=\"short first-person phrase\" to an action, or call phone.say(...), so the user can follow along. The same safety rules as for phone_action apply: no passwords, payments, purchases or deletions unless the user asked, and stop with an error if the screen is not what you expect.",
+            "Save a script that worked as routines/<name>.py in the workspace with write_file. phone.routines() lists them and phone.routine(\"<name>\", key=value) runs one, the file reads its inputs from the params dict and can set result.",
+        ).joinToString("\n")
+    }
+}

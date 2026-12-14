@@ -1,1 +1,180 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5tYWluCgppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkuY29tcG9zZS5CYWNrSGFuZGxlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5wYWdlci5Ib3Jpem9udGFsUGFnZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5wYWdlci5yZW1lbWJlclBhZ2VyU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQubmF2aWdhdGlvbkJhcnNQYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5EcmF3ZXJWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTW9kYWxOYXZpZ2F0aW9uRHJhd2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5yZW1lbWJlckRyYXdlclN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zaXRpb25Mb2NhbFByb3ZpZGVyCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5ob21lLkNoYXRGaWx0ZXIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLmhvbWUuRm9sZGVyRWRpdG9yU2hlZXQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLmhvbWUuSG9tZVZpZXdNb2RlbAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuTXV0YWJsZVNoYXJlZEZsb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5MYXVuY2hlZEVmZmVjdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zbmFwc2hvdEZsb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zYXZlYWJsZS5yZW1lbWJlclNhdmVhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdlb21ldHJ5Lk9mZnNldAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5pbnB1dC5uZXN0ZWRzY3JvbGwuTmVzdGVkU2Nyb2xsQ29ubmVjdGlvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5pbnB1dC5uZXN0ZWRzY3JvbGwuTmVzdGVkU2Nyb2xsU291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmlucHV0Lm5lc3RlZHNjcm9sbC5uZXN0ZWRTY3JvbGwKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxDb250ZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsRGVuc2l0eQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuY29tcG9zZS5jb2xsZWN0QXNTdGF0ZVdpdGhMaWZlY3ljbGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmZpbGVzLkxpYnJhcnlSb290CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5maWxlcy5GaWxlc1NjcmVlbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LkFwcAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUuaG9tZS5Ib21lU2NyZWVuCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncy5TZXR0aW5nc0Rlc3RpbmF0aW9ucwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUuc2V0dGluZ3MuU2V0dGluZ3NTY3JlZW4KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLmFwcFZpZXdNb2RlbAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuYm90dG9tRWRnZUZhZGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5uYXZpZ2F0aW9uLkxhdW5jaFRhcmdldAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmhhcHRpY3MucmVtZW1iZXJIYXB0aWNzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5kcm9wCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5tYXAKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGtvdGxpbi5tYXRoLmFicwppbXBvcnQga290bGluLm1hdGguc2lnbgoKQENvbXBvc2FibGUKZnVuIE1haW5TY3JlZW4oCiAgICByZXF1ZXN0OiBMYXVuY2hUYXJnZXQ/LAogICAgb25SZXF1ZXN0SGFuZGxlZDogKCkgLT4gVW5pdCwKICAgIG9uT3BlbkNoYXQ6IChjaGF0SWQ6IFN0cmluZz8pIC0+IFVuaXQsCiAgICBvbk9wZW5NZXNzYWdlOiAoY2hhdElkOiBTdHJpbmcsIG1lc3NhZ2VJZDogU3RyaW5nKSAtPiBVbml0LAogICAgb25PcGVuRm9sZGVyOiAoTGlicmFyeVJvb3QpIC0+IFVuaXQsCiAgICBvbk9wZW5NZWRpYTogKCkgLT4gVW5pdCwKICAgIG9uT3BlbkNvbGxlY3Rpb246IChDaGF0RmlsdGVyKSAtPiBVbml0LAogICAgc2V0dGluZ3NEZXN0aW5hdGlvbnM6IFNldHRpbmdzRGVzdGluYXRpb25zLAopIHsKICAgIHZhbCBjb250YWluZXIgPSAoTG9jYWxDb250ZXh0LmN1cnJlbnQuYXBwbGljYXRpb25Db250ZXh0IGFzIEFwcCkuY29udGFpbmVyCiAgICB2YWwgaGFzUHJvdmlkZXIgYnkgcmVtZW1iZXIoY29udGFpbmVyKSB7IGNvbnRhaW5lci5zZXR0aW5ncy5zZXR0aW5ncy5tYXAgeyBpdC5wcm92aWRlcnMuaXNOb3RFbXB0eSgpIH0gfQogICAgICAgIC5jb2xsZWN0QXNTdGF0ZVdpdGhMaWZlY3ljbGUoaW5pdGlhbFZhbHVlID0gdHJ1ZSkKICAgIHZhbCBwYWdlciA9IHJlbWVtYmVyUGFnZXJTdGF0ZSB7IE1haW5UYWIuZW50cmllcy5zaXplIH0KICAgIHZhbCBzY29wZSA9IHJlbWVtYmVyQ29yb3V0aW5lU2NvcGUoKQogICAgdmFsIGhhcHRpY3MgPSByZW1lbWJlckhhcHRpY3MoKQogICAgdmFsIHRhYiA9IE1haW5UYWIuZW50cmllc1twYWdlci50YXJnZXRQYWdlXQogICAgdmFsIG9wZW4gPSB7IHRhcmdldDogTWFpblRhYiAtPiBzY29wZS5sYXVuY2ggeyBwYWdlci5hbmltYXRlU2Nyb2xsVG9QYWdlKHRhcmdldC5vcmRpbmFsKSB9IH0KICAgIHZhbCBob21lID0gYXBwVmlld01vZGVsIHsgSG9tZVZpZXdNb2RlbChpdC5jaGF0cywgaXQuc2V0dGluZ3MsIGl0LmNvbnZlcnNhdGlvbnMpIH0KICAgIHZhbCBob21lU3RhdGUgYnkgaG9tZS5zdGF0ZS5jb2xsZWN0QXNTdGF0ZVdpdGhMaWZlY3ljbGUoKQogICAgdmFsIGRyYXdlclN0YXRlID0gcmVtZW1iZXJEcmF3ZXJTdGF0ZShEcmF3ZXJWYWx1ZS5DbG9zZWQpCiAgICB2YXIgY3JlYXRpbmdGb2xkZXIgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQogICAgdmFsIHJlc2VsZWN0cyA9IHJlbWVtYmVyIHsgTXV0YWJsZVNoYXJlZEZsb3c8TWFpblRhYj4oZXh0cmFCdWZmZXJDYXBhY2l0eSA9IDEpIH0KICAgIHZhbCBvcGVuRnJvbURyYXdlciA9IHsgZmlsdGVyOiBDaGF0RmlsdGVyIC0+CiAgICAgICAgc2NvcGUubGF1bmNoIHsgZHJhd2VyU3RhdGUuY2xvc2UoKSB9CiAgICAgICAgb25PcGVuQ29sbGVjdGlvbihmaWx0ZXIpCiAgICB9CiAgICB2YWwgdXBkYXRlUHJvbXB0ID0gYXBwVmlld01vZGVsIHsgVXBkYXRlUHJvbXB0Vmlld01vZGVsKGl0LnVwZGF0ZXMsIGl0LnNldHRpbmdzLCBpdC51cGRhdGVEb3dubG9hZGVyKSB9CiAgICB2YWwgdXBkYXRlT2ZmZXIgYnkgdXBkYXRlUHJvbXB0Lm9mZmVyLmNvbGxlY3RBc1N0YXRlV2l0aExpZmVjeWNsZSgpCiAgICB2YXIgZXhwYW5kZWQgYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKHRydWUpIH0KICAgIHZhbCB0aHJlc2hvbGRQeCA9IHdpdGgoTG9jYWxEZW5zaXR5LmN1cnJlbnQpIHsgQ09MTEFQU0VfRElTVEFOQ0UudG9QeCgpIH0KICAgIHZhbCBjb2xsYXBzZU9uU2Nyb2xsID0gcmVtZW1iZXIodGhyZXNob2xkUHgpIHsgQ29sbGFwc2VPblNjcm9sbCh0aHJlc2hvbGRQeCkgeyBleHBhbmRlZCA9IGl0IH0gfQoKICAgIExhdW5jaGVkRWZmZWN0KHJlcXVlc3QpIHsKICAgICAgICB3aGVuIChyZXF1ZXN0ID86IHJldHVybkBMYXVuY2hlZEVmZmVjdCkgewogICAgICAgICAgICBMYXVuY2hUYXJnZXQuTkVXX0NIQVQgLT4gaWYgKGhhc1Byb3ZpZGVyKSBvbk9wZW5DaGF0KG51bGwpIGVsc2Ugb3BlbihNYWluVGFiLlNFVFRJTkdTKQogICAgICAgICAgICBMYXVuY2hUYXJnZXQuRklMRVMgLT4gb3BlbihNYWluVGFiLkZJTEVTKQogICAgICAgICAgICBMYXVuY2hUYXJnZXQuU0VUVElOR1MgLT4gb3BlbihNYWluVGFiLlNFVFRJTkdTKQogICAgICAgIH0KICAgICAgICBvblJlcXVlc3RIYW5kbGVkKCkKICAgIH0KCiAgICBMYXVuY2hlZEVmZmVjdChwYWdlcikgewogICAgICAgIHNuYXBzaG90RmxvdyB7IHBhZ2VyLnNldHRsZWRQYWdlIH0uZHJvcCgxKS5jb2xsZWN0IHsKICAgICAgICAgICAgaGFwdGljcy50aWNrKCkKICAgICAgICAgICAgZXhwYW5kZWQgPSB0cnVlCiAgICAgICAgfQogICAgfQoKICAgIEJhY2tIYW5kbGVyKGVuYWJsZWQgPSB0YWIgIT0gTWFpblRhYi5DSEFUUykgeyBvcGVuKE1haW5UYWIuQ0hBVFMpIH0KCiAgICB1cGRhdGVPZmZlcj8ubGV0IHsgb2ZmZXIgLT4gVXBkYXRlUHJvbXB0RGlhbG9nKG9mZmVyLCB1cGRhdGVQcm9tcHQ6OmRpc21pc3MpIHsgdXBkYXRlUHJvbXB0Lmluc3RhbGwob2ZmZXIpIH0gfQoKICAgIENvbXBvc2l0aW9uTG9jYWxQcm92aWRlcihMb2NhbFRhYlJlc2VsZWN0cyBwcm92aWRlcyByZXNlbGVjdHMpIHsKICAgICAgICBNb2RhbE5hdmlnYXRpb25EcmF3ZXIoCiAgICAgICAgICAgIGRyYXdlclN0YXRlID0gZHJhd2VyU3RhdGUsCiAgICAgICAgICAgIGdlc3R1cmVzRW5hYmxlZCA9IGRyYXdlclN0YXRlLmlzT3BlbiwKICAgICAgICAgICAgZHJhd2VyQ29udGVudCA9IHsKICAgICAgICAgICAgICAgIENoYXRzRHJhd2VyKAogICAgICAgICAgICAgICAgICAgIGRyYXdlclN0YXRlID0gZHJhd2VyU3RhdGUsCiAgICAgICAgICAgICAgICAgICAgZm9sZGVycyA9IGhvbWVTdGF0ZS5mb2xkZXJzLAogICAgICAgICAgICAgICAgICAgIG9uRm9sZGVyID0geyBvcGVuRnJvbURyYXdlcihDaGF0RmlsdGVyLkZvbGRlcihpdC5pZCkpIH0sCiAgICAgICAgICAgICAgICAgICAgb25OZXdGb2xkZXIgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHNjb3BlLmxhdW5jaCB7IGRyYXdlclN0YXRlLmNsb3NlKCkgfQogICAgICAgICAgICAgICAgICAgICAgICBjcmVhdGluZ0ZvbGRlciA9IHRydWUKICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIG9uQXJjaGl2ZSA9IHsgb3BlbkZyb21EcmF3ZXIoQ2hhdEZpbHRlci5BcmNoaXZlKSB9LAogICAgICAgICAgICAgICAgICAgIG9uVHJhc2ggPSB7IG9wZW5Gcm9tRHJhd2VyKENoYXRGaWx0ZXIuVHJhc2gpIH0sCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0sCiAgICAgICAgKSB7CiAgICAgICAgICAgIEJveChNb2RpZmllci5maWxsTWF4U2l6ZSgpLm5lc3RlZFNjcm9sbChjb2xsYXBzZU9uU2Nyb2xsKSkgewogICAgICAgICAgICAgICAgSG9yaXpvbnRhbFBhZ2VyKHN0YXRlID0gcGFnZXIsIGtleSA9IHsgTWFpblRhYi5lbnRyaWVzW2l0XSB9LCBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhTaXplKCkuYm90dG9tRWRnZUZhZGUoKSkgeyBwYWdlIC0+CiAgICAgICAgICAgICAgICAgICAgd2hlbiAoTWFpblRhYi5lbnRyaWVzW3BhZ2VdKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIE1haW5UYWIuQ0hBVFMgLT4gSG9tZVNjcmVlbigKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uT3BlbkNoYXQgPSBvbk9wZW5DaGF0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25PcGVuTWVzc2FnZSA9IG9uT3Blbk1lc3NhZ2UsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbk9wZW5TZXR0aW5ncyA9IHsgb3BlbihNYWluVGFiLlNFVFRJTkdTKSB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25PcGVuRHJhd2VyID0geyBzY29wZS5sYXVuY2ggeyBkcmF3ZXJTdGF0ZS5vcGVuKCkgfSB9LAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgIE1haW5UYWIuRklMRVMgLT4gRmlsZXNTY3JlZW4ob25PcGVuRm9sZGVyID0gb25PcGVuRm9sZGVyLCBvbk9wZW5NZWRpYSA9IG9uT3Blbk1lZGlhKQogICAgICAgICAgICAgICAgICAgICAgICBNYWluVGFiLlNFVFRJTkdTIC0+IFNldHRpbmdzU2NyZWVuKGRlc3RpbmF0aW9ucyA9IHNldHRpbmdzRGVzdGluYXRpb25zKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIE1haW5OYXZCYXIoCiAgICAgICAgICAgICAgICAgICAgc2VsZWN0ZWQgPSB0YWIsCiAgICAgICAgICAgICAgICAgICAgZXhwYW5kZWQgPSBleHBhbmRlZCwKICAgICAgICAgICAgICAgICAgICBvblNlbGVjdCA9IHsgdGFyZ2V0IC0+IGlmICh0YXJnZXQgPT0gdGFiKSByZXNlbGVjdHMudHJ5RW1pdCh0YXJnZXQpIGVsc2Ugb3Blbih0YXJnZXQpIH0sCiAgICAgICAgICAgICAgICAgICAgb25OZXdDaGF0ID0gewogICAgICAgICAgICAgICAgICAgICAgICBoYXB0aWNzLnRhcCgpCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChoYXNQcm92aWRlcikgb25PcGVuQ2hhdChudWxsKSBlbHNlIG9wZW4oTWFpblRhYi5TRVRUSU5HUykKICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuYWxpZ24oQWxpZ25tZW50LkJvdHRvbUVuZCkubmF2aWdhdGlvbkJhcnNQYWRkaW5nKCkucGFkZGluZyhlbmQgPSAxNi5kcCwgYm90dG9tID0gMTYuZHApLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGlmIChjcmVhdGluZ0ZvbGRlcikgewogICAgICAgIEZvbGRlckVkaXRvclNoZWV0KAogICAgICAgICAgICBmb2xkZXIgPSBudWxsLAogICAgICAgICAgICBvblNhdmUgPSB7IG5hbWUsIGxvb2sgLT4gaG9tZS5jcmVhdGVGb2xkZXIobmFtZSwgbG9vayk7IGNyZWF0aW5nRm9sZGVyID0gZmFsc2UgfSwKICAgICAgICAgICAgb25EaXNtaXNzID0geyBjcmVhdGluZ0ZvbGRlciA9IGZhbHNlIH0sCiAgICAgICAgKQogICAgfQp9Cgpwcml2YXRlIGNsYXNzIENvbGxhcHNlT25TY3JvbGwoCiAgICBwcml2YXRlIHZhbCB0aHJlc2hvbGRQeDogRmxvYXQsCiAgICBwcml2YXRlIHZhbCBvbkV4cGFuZGVkQ2hhbmdlOiAoQm9vbGVhbikgLT4gVW5pdCwKKSA6IE5lc3RlZFNjcm9sbENvbm5lY3Rpb24gewogICAgcHJpdmF0ZSB2YXIgdHJhdmVsbGVkID0gMGYKCiAgICBvdmVycmlkZSBmdW4gb25Qb3N0U2Nyb2xsKGNvbnN1bWVkOiBPZmZzZXQsIGF2YWlsYWJsZTogT2Zmc2V0LCBzb3VyY2U6IE5lc3RlZFNjcm9sbFNvdXJjZSk6IE9mZnNldCB7CiAgICAgICAgdmFsIGRlbHRhID0gY29uc3VtZWQueQogICAgICAgIGlmIChkZWx0YSA9PSAwZikgcmV0dXJuIE9mZnNldC5aZXJvCiAgICAgICAgaWYgKGRlbHRhLnNpZ24gIT0gdHJhdmVsbGVkLnNpZ24pIHRyYXZlbGxlZCA9IDBmCiAgICAgICAgdHJhdmVsbGVkICs9IGRlbHRhCiAgICAgICAgaWYgKGFicyh0cmF2ZWxsZWQpID49IHRocmVzaG9sZFB4KSB7CiAgICAgICAgICAgIG9uRXhwYW5kZWRDaGFuZ2UodHJhdmVsbGVkID4gMGYpCiAgICAgICAgICAgIHRyYXZlbGxlZCA9IDBmCiAgICAgICAgfQogICAgICAgIHJldHVybiBPZmZzZXQuWmVybwogICAgfQp9Cgpwcml2YXRlIHZhbCBDT0xMQVBTRV9ESVNUQU5DRSA9IDQ4LmRwCg==
+package dev.huecoder.md3agent.feature.main
+
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.pager.HorizontalPager
+import androidx.compose.foundation.pager.rememberPagerState
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.padding
+import androidx.compose.runtime.Composable
+import androidx.compose.material3.DrawerValue
+import androidx.compose.material3.ModalNavigationDrawer
+import androidx.compose.material3.rememberDrawerState
+import androidx.compose.runtime.CompositionLocalProvider
+import dev.huecoder.md3agent.feature.home.ChatFilter
+import dev.huecoder.md3agent.feature.home.FolderEditorSheet
+import dev.huecoder.md3agent.feature.home.HomeViewModel
+import kotlinx.coroutines.flow.MutableSharedFlow
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.snapshotFlow
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.input.nestedscroll.NestedScrollConnection
+import androidx.compose.ui.input.nestedscroll.NestedScrollSource
+import androidx.compose.ui.input.nestedscroll.nestedScroll
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import dev.huecoder.md3agent.data.files.LibraryRoot
+import dev.huecoder.md3agent.feature.files.FilesScreen
+import dev.huecoder.md3agent.App
+import dev.huecoder.md3agent.feature.home.HomeScreen
+import dev.huecoder.md3agent.feature.settings.SettingsDestinations
+import dev.huecoder.md3agent.feature.settings.SettingsScreen
+import dev.huecoder.md3agent.ui.components.appViewModel
+import dev.huecoder.md3agent.ui.components.bottomEdgeFade
+import dev.huecoder.md3agent.ui.navigation.LaunchTarget
+import dev.huecoder.md3agent.ui.haptics.rememberHaptics
+import kotlinx.coroutines.flow.drop
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.launch
+import kotlin.math.abs
+import kotlin.math.sign
+
+@Composable
+fun MainScreen(
+    request: LaunchTarget?,
+    onRequestHandled: () -> Unit,
+    onOpenChat: (chatId: String?) -> Unit,
+    onOpenMessage: (chatId: String, messageId: String) -> Unit,
+    onOpenFolder: (LibraryRoot) -> Unit,
+    onOpenMedia: () -> Unit,
+    onOpenCollection: (ChatFilter) -> Unit,
+    settingsDestinations: SettingsDestinations,
+) {
+    val container = (LocalContext.current.applicationContext as App).container
+    val hasProvider by remember(container) { container.settings.settings.map { it.providers.isNotEmpty() } }
+        .collectAsStateWithLifecycle(initialValue = true)
+    val pager = rememberPagerState { MainTab.entries.size }
+    val scope = rememberCoroutineScope()
+    val haptics = rememberHaptics()
+    val tab = MainTab.entries[pager.targetPage]
+    val open = { target: MainTab -> scope.launch { pager.animateScrollToPage(target.ordinal) } }
+    val home = appViewModel { HomeViewModel(it.chats, it.settings, it.conversations) }
+    val homeState by home.state.collectAsStateWithLifecycle()
+    val drawerState = rememberDrawerState(DrawerValue.Closed)
+    var creatingFolder by remember { mutableStateOf(false) }
+    val reselects = remember { MutableSharedFlow<MainTab>(extraBufferCapacity = 1) }
+    val openFromDrawer = { filter: ChatFilter ->
+        scope.launch { drawerState.close() }
+        onOpenCollection(filter)
+    }
+    val updatePrompt = appViewModel { UpdatePromptViewModel(it.updates, it.settings, it.updateDownloader) }
+    val updateOffer by updatePrompt.offer.collectAsStateWithLifecycle()
+    var expanded by rememberSaveable { mutableStateOf(true) }
+    val thresholdPx = with(LocalDensity.current) { COLLAPSE_DISTANCE.toPx() }
+    val collapseOnScroll = remember(thresholdPx) { CollapseOnScroll(thresholdPx) { expanded = it } }
+
+    LaunchedEffect(request) {
+        when (request ?: return@LaunchedEffect) {
+            LaunchTarget.NEW_CHAT -> if (hasProvider) onOpenChat(null) else open(MainTab.SETTINGS)
+            LaunchTarget.FILES -> open(MainTab.FILES)
+            LaunchTarget.SETTINGS -> open(MainTab.SETTINGS)
+        }
+        onRequestHandled()
+    }
+
+    LaunchedEffect(pager) {
+        snapshotFlow { pager.settledPage }.drop(1).collect {
+            haptics.tick()
+            expanded = true
+        }
+    }
+
+    BackHandler(enabled = tab != MainTab.CHATS) { open(MainTab.CHATS) }
+
+    updateOffer?.let { offer -> UpdatePromptDialog(offer, updatePrompt::dismiss) { updatePrompt.install(offer) } }
+
+    CompositionLocalProvider(LocalTabReselects provides reselects) {
+        ModalNavigationDrawer(
+            drawerState = drawerState,
+            gesturesEnabled = drawerState.isOpen,
+            drawerContent = {
+                ChatsDrawer(
+                    drawerState = drawerState,
+                    folders = homeState.folders,
+                    onFolder = { openFromDrawer(ChatFilter.Folder(it.id)) },
+                    onNewFolder = {
+                        scope.launch { drawerState.close() }
+                        creatingFolder = true
+                    },
+                    onArchive = { openFromDrawer(ChatFilter.Archive) },
+                    onTrash = { openFromDrawer(ChatFilter.Trash) },
+                )
+            },
+        ) {
+            Box(Modifier.fillMaxSize().nestedScroll(collapseOnScroll)) {
+                HorizontalPager(state = pager, key = { MainTab.entries[it] }, modifier = Modifier.fillMaxSize().bottomEdgeFade()) { page ->
+                    when (MainTab.entries[page]) {
+                        MainTab.CHATS -> HomeScreen(
+                            onOpenChat = onOpenChat,
+                            onOpenMessage = onOpenMessage,
+                            onOpenSettings = { open(MainTab.SETTINGS) },
+                            onOpenDrawer = { scope.launch { drawerState.open() } },
+                        )
+                        MainTab.FILES -> FilesScreen(onOpenFolder = onOpenFolder, onOpenMedia = onOpenMedia)
+                        MainTab.SETTINGS -> SettingsScreen(destinations = settingsDestinations)
+                    }
+                }
+                MainNavBar(
+                    selected = tab,
+                    expanded = expanded,
+                    onSelect = { target -> if (target == tab) reselects.tryEmit(target) else open(target) },
+                    onNewChat = {
+                        haptics.tap()
+                        if (hasProvider) onOpenChat(null) else open(MainTab.SETTINGS)
+                    },
+                    modifier = Modifier.align(Alignment.BottomEnd).navigationBarsPadding().padding(end = 16.dp, bottom = 16.dp),
+                )
+            }
+        }
+    }
+
+    if (creatingFolder) {
+        FolderEditorSheet(
+            folder = null,
+            onSave = { name, look -> home.createFolder(name, look); creatingFolder = false },
+            onDismiss = { creatingFolder = false },
+        )
+    }
+}
+
+private class CollapseOnScroll(
+    private val thresholdPx: Float,
+    private val onExpandedChange: (Boolean) -> Unit,
+) : NestedScrollConnection {
+    private var travelled = 0f
+
+    override fun onPostScroll(consumed: Offset, available: Offset, source: NestedScrollSource): Offset {
+        val delta = consumed.y
+        if (delta == 0f) return Offset.Zero
+        if (delta.sign != travelled.sign) travelled = 0f
+        travelled += delta
+        if (abs(travelled) >= thresholdPx) {
+            onExpandedChange(travelled > 0f)
+            travelled = 0f
+        }
+        return Offset.Zero
+    }
+}
+
+private val COLLAPSE_DISTANCE = 48.dp

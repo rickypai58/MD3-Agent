@@ -1,1 +1,11 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5maWxlcwoKaW1wb3J0IGphdmEuaW8uRmlsZQoKZGF0YSBjbGFzcyBGaWxlT3JpZ2luKHZhbCBjaGF0SWQ6IFN0cmluZywgdmFsIG1lc3NhZ2VJZDogU3RyaW5nKQoKZGF0YSBjbGFzcyBWaWV3YWJsZUZpbGUodmFsIGZpbGU6IEZpbGUsIHZhbCBuYW1lOiBTdHJpbmcsIHZhbCBtaW1lVHlwZTogU3RyaW5nLCB2YWwgdXJsOiBTdHJpbmc/ID0gbnVsbCwgdmFsIG9yaWdpbjogRmlsZU9yaWdpbj8gPSBudWxsKSB7CiAgICB2YWwgaXNJbWFnZTogQm9vbGVhbiBnZXQoKSA9IG1pbWVUeXBlLnN0YXJ0c1dpdGgoImltYWdlLyIpCgogICAgdmFsIGNhbkV4cG9ydDogQm9vbGVhbiBnZXQoKSA9IHVybCA9PSBudWxsIHx8IHVybC5zdGFydHNXaXRoKCJodHRwOi8vIikgfHwgdXJsLnN0YXJ0c1dpdGgoImh0dHBzOi8vIikKfQo=
+package dev.huecoder.md3agent.data.files
+
+import java.io.File
+
+data class FileOrigin(val chatId: String, val messageId: String)
+
+data class ViewableFile(val file: File, val name: String, val mimeType: String, val url: String? = null, val origin: FileOrigin? = null) {
+    val isImage: Boolean get() = mimeType.startsWith("image/")
+
+    val canExport: Boolean get() = url == null || url.startsWith("http://") || url.startsWith("https://")
+}

@@ -1,1 +1,60 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5maWxlcwoKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgppbXBvcnQgamF2YS5uaW8uZmlsZS5BY2Nlc3NEZW5pZWRFeGNlcHRpb24KaW1wb3J0IGphdmEubmlvLmZpbGUuRGlyZWN0b3J5Tm90RW1wdHlFeGNlcHRpb24KaW1wb3J0IGphdmEubmlvLmZpbGUuRmlsZVN5c3RlbUV4Y2VwdGlvbgppbXBvcnQgamF2YS5uaW8uZmlsZS5GaWxlcwppbXBvcnQgamF2YS5uaW8uZmlsZS5MaW5rT3B0aW9uCmltcG9ydCBqYXZhLm5pby5maWxlLlBhdGgKCmZ1biBpbnRlcmZhY2UgUmVtb3ZhbEZhbGxiYWNrIHsKICAgIHN1c3BlbmQgZnVuIHJlbW92ZShmaWxlOiBGaWxlKTogQm9vbGVhbgoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHZhbCBOb25lID0gUmVtb3ZhbEZhbGxiYWNrIHsgZmFsc2UgfQoKICAgICAgICBmdW4gZmlyc3RPZih2YXJhcmcgZmFsbGJhY2tzOiBSZW1vdmFsRmFsbGJhY2spID0gUmVtb3ZhbEZhbGxiYWNrIHsgZmlsZSAtPiBmYWxsYmFja3MuYW55IHsgaXQucmVtb3ZlKGZpbGUpIH0gfQogICAgfQp9CgplbnVtIGNsYXNzIERlbGV0ZVJlYXNvbiB7IFBFUk1JU1NJT05fREVOSUVELCBOT1RfRU1QVFksIE9USEVSIH0KCmNsYXNzIERlbGV0ZUZhaWxlZEV4Y2VwdGlvbih2YWwgcGF0aDogU3RyaW5nLCB2YWwgcmVhc29uOiBEZWxldGVSZWFzb24sIHZhbCBkZXRhaWw6IFN0cmluZz8sIGNhdXNlOiBJT0V4Y2VwdGlvbikgOgogICAgSU9FeGNlcHRpb24oIkNvdWxkIG5vdCBkZWxldGUgJHBhdGg6ICR7ZGV0YWlsID86IHJlYXNvbn0iLCBjYXVzZSkKCmludGVybmFsIGZ1biBGaWxlLmRlbGV0ZVRyZWUocmVtb3ZlOiAoUGF0aCkgLT4gVW5pdCA9IHsgRmlsZXMuZGVsZXRlSWZFeGlzdHMoaXQpIH0pIHsKICAgIHZhbCBwYXRoID0gdG9QYXRoKCkKICAgIHZhciBmaXJzdEZhaWx1cmU6IElPRXhjZXB0aW9uPyA9IG51bGwKICAgIGlmIChGaWxlcy5pc0RpcmVjdG9yeShwYXRoLCBMaW5rT3B0aW9uLk5PRk9MTE9XX0xJTktTKSkgewogICAgICAgIHVubG9ja0ZvckRlbGV0aW9uKCkKICAgICAgICBmb3IgKGNoaWxkIGluIGxpc3RGaWxlcygpLm9yRW1wdHkoKSkgewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgY2hpbGQuZGVsZXRlVHJlZShyZW1vdmUpCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IElPRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBmaXJzdEZhaWx1cmUgPSBmaXJzdEZhaWx1cmUgPzogZQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgZmlyc3RGYWlsdXJlPy5sZXQgeyB0aHJvdyBpdCB9CiAgICByZW1vdmUocGF0aCkKfQoKaW50ZXJuYWwgZnVuIEZpbGUuZGVzY3JpYmVGYWlsdXJlKGZhaWx1cmU6IElPRXhjZXB0aW9uKTogRGVsZXRlRmFpbGVkRXhjZXB0aW9uIHsKICAgIHZhbCBmYWlsZWQgPSAoZmFpbHVyZSBhcz8gRmlsZVN5c3RlbUV4Y2VwdGlvbik/LmZpbGU/LmxldCg6OkZpbGUpPy50YWtlSWYgeyBpdC5wYXRoLnN0YXJ0c1dpdGgocGF0aCkgfSA/OiB0aGlzCiAgICB2YWwgc2hvd24gPSBmYWlsZWQucmVsYXRpdmVUbyhwYXJlbnRGaWxlID86IHRoaXMpLnBhdGgKICAgIHZhbCByZWFzb24gPSB3aGVuIChmYWlsdXJlKSB7CiAgICAgICAgaXMgQWNjZXNzRGVuaWVkRXhjZXB0aW9uIC0+IERlbGV0ZVJlYXNvbi5QRVJNSVNTSU9OX0RFTklFRAogICAgICAgIGlzIERpcmVjdG9yeU5vdEVtcHR5RXhjZXB0aW9uIC0+IERlbGV0ZVJlYXNvbi5OT1RfRU1QVFkKICAgICAgICBlbHNlIC0+IERlbGV0ZVJlYXNvbi5PVEhFUgogICAgfQogICAgdmFsIGRldGFpbCA9IGlmIChmYWlsdXJlIGlzIEZpbGVTeXN0ZW1FeGNlcHRpb24pIGZhaWx1cmUucmVhc29uIGVsc2UgZmFpbHVyZS5tZXNzYWdlCiAgICByZXR1cm4gRGVsZXRlRmFpbGVkRXhjZXB0aW9uKHNob3duLCByZWFzb24sIGRldGFpbCwgZmFpbHVyZSkKfQoKcHJpdmF0ZSBmdW4gRmlsZS51bmxvY2tGb3JEZWxldGlvbigpIHsKICAgIHNldFJlYWRhYmxlKHRydWUpCiAgICBzZXRXcml0YWJsZSh0cnVlKQogICAgc2V0RXhlY3V0YWJsZSh0cnVlKQp9Cg==
+package dev.huecoder.md3agent.data.files
+
+import java.io.File
+import java.io.IOException
+import java.nio.file.AccessDeniedException
+import java.nio.file.DirectoryNotEmptyException
+import java.nio.file.FileSystemException
+import java.nio.file.Files
+import java.nio.file.LinkOption
+import java.nio.file.Path
+
+fun interface RemovalFallback {
+    suspend fun remove(file: File): Boolean
+
+    companion object {
+        val None = RemovalFallback { false }
+
+        fun firstOf(vararg fallbacks: RemovalFallback) = RemovalFallback { file -> fallbacks.any { it.remove(file) } }
+    }
+}
+
+enum class DeleteReason { PERMISSION_DENIED, NOT_EMPTY, OTHER }
+
+class DeleteFailedException(val path: String, val reason: DeleteReason, val detail: String?, cause: IOException) :
+    IOException("Could not delete $path: ${detail ?: reason}", cause)
+
+internal fun File.deleteTree(remove: (Path) -> Unit = { Files.deleteIfExists(it) }) {
+    val path = toPath()
+    var firstFailure: IOException? = null
+    if (Files.isDirectory(path, LinkOption.NOFOLLOW_LINKS)) {
+        unlockForDeletion()
+        for (child in listFiles().orEmpty()) {
+            try {
+                child.deleteTree(remove)
+            } catch (e: IOException) {
+                firstFailure = firstFailure ?: e
+            }
+        }
+    }
+    firstFailure?.let { throw it }
+    remove(path)
+}
+
+internal fun File.describeFailure(failure: IOException): DeleteFailedException {
+    val failed = (failure as? FileSystemException)?.file?.let(::File)?.takeIf { it.path.startsWith(path) } ?: this
+    val shown = failed.relativeTo(parentFile ?: this).path
+    val reason = when (failure) {
+        is AccessDeniedException -> DeleteReason.PERMISSION_DENIED
+        is DirectoryNotEmptyException -> DeleteReason.NOT_EMPTY
+        else -> DeleteReason.OTHER
+    }
+    val detail = if (failure is FileSystemException) failure.reason else failure.message
+    return DeleteFailedException(shown, reason, detail, failure)
+}
+
+private fun File.unlockForDeletion() {
+    setReadable(true)
+    setWritable(true)
+    setExecutable(true)
+}

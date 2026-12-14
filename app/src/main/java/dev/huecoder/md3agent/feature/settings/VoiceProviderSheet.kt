@@ -1,1 +1,97 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxSZXNvdXJjZXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLk1hdGVyaWFsU3ltYm9scwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkdyYXBoaWNfZXEKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5NaWMKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5SZWNvcmRfdm9pY2Vfb3ZlcgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LlIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkFwaUZvcm1hdAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuVm9pY2VQdXJwb3NlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5tb2RlbHMuT3B0aW9uUGlja2VyU2hlZXQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLm1vZGVscy5QaWNrZXJPcHRpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLm1vZGVscy5QaWNrZXJQYWdlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlNwZWVjaFZvaWNlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLm1vZGVscy5Nb2RlbEluZm8KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0ubW9kZWxzLk1vZGVsUm9sZXMKCmludGVybmFsIGVudW0gY2xhc3MgVm9pY2VTaGVldFRhYiB7IFJFQ09HTklUSU9OLCBTUEVFQ0gsIFZPSUNFIH0KCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBWb2ljZVByb3ZpZGVyU2hlZXQoCiAgICBpbml0aWFsOiBWb2ljZVNoZWV0VGFiLAogICAgcHVycG9zZTogVm9pY2VQdXJwb3NlLAogICAgZm9ybTogVm9pY2VQcm92aWRlckZvcm0sCiAgICBtb2RlbHM6IExvYWRlZDxNb2RlbEluZm8+LAogICAgdm9pY2VzOiBMb2FkZWQ8U3BlZWNoVm9pY2U+LAogICAgb25FZGl0OiAoKFZvaWNlUHJvdmlkZXJGb3JtKSAtPiBWb2ljZVByb3ZpZGVyRm9ybSkgLT4gVW5pdCwKICAgIG9uUmVmcmVzaDogKCkgLT4gVW5pdCwKICAgIG9uRGlzbWlzczogKCkgLT4gVW5pdCwKKSB7CiAgICB2YWwgcmVzb3VyY2VzID0gTG9jYWxSZXNvdXJjZXMuY3VycmVudAogICAgdmFsIGxhYmVscyA9IHJlbWVtYmVyKHJlc291cmNlcykgeyBPcHRpb25MYWJlbHMocmVzb3VyY2VzKSB9CiAgICB2YWwgcmVjb2duaXRpb24gPSByZW1lbWJlcihmb3JtLmZvcm1hdCwgbW9kZWxzLml0ZW1zKSB7IE1vZGVsUm9sZXMucmVjb2duaXRpb24oZm9ybS5mb3JtYXQsIG1vZGVscy5pdGVtcykgfQogICAgdmFsIHNwZWVjaCA9IHJlbWVtYmVyKGZvcm0uZm9ybWF0LCBtb2RlbHMuaXRlbXMpIHsgTW9kZWxSb2xlcy5zcGVlY2goZm9ybS5mb3JtYXQsIG1vZGVscy5pdGVtcykgfQogICAgdmFsIHJlY29nbml0aW9uT3B0aW9ucyA9IHJlbWVtYmVyKHJlY29nbml0aW9uLCBsYWJlbHMpIHsgcmVjb2duaXRpb24uc3VnZ2VzdGVkLm1hcChsYWJlbHM6Om1vZGVsKSB9CiAgICB2YWwgcmVjb2duaXRpb25Nb3JlID0gcmVtZW1iZXIocmVjb2duaXRpb24sIGxhYmVscykgeyByZWNvZ25pdGlvbi5vdGhlcnMubWFwKGxhYmVsczo6bW9kZWwpIH0KICAgIHZhbCBzcGVlY2hPcHRpb25zID0gcmVtZW1iZXIoc3BlZWNoLCBsYWJlbHMpIHsgc3BlZWNoLnN1Z2dlc3RlZC5tYXAobGFiZWxzOjptb2RlbCkgfQogICAgdmFsIHNwZWVjaE1vcmUgPSByZW1lbWJlcihzcGVlY2gsIGxhYmVscykgeyBzcGVlY2gub3RoZXJzLm1hcChsYWJlbHM6Om1vZGVsKSB9CiAgICB2YWwgdm9pY2VPcHRpb25zID0gcmVtZW1iZXIodm9pY2VzLml0ZW1zLCBsYWJlbHMpIHsgdm9pY2VzLml0ZW1zLm1hcChsYWJlbHM6OnZvaWNlKSB9CiAgICB2YWwgbW9kZWxzRW1wdHkgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5waWNrZXJfbW9kZWxzX2VtcHR5KQogICAgdmFsIHJlY29nbml0aW9uVGFiID0gUGlja2VyUGFnZSgKICAgICAgICB0aXRsZSA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnZvaWNlX3BpY2tfdGFiX3JlY29nbml0aW9uKSwKICAgICAgICBpY29uID0gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuTWljLAogICAgICAgIHNlbGVjdGVkSWQgPSBmb3JtLnRyYW5zY3JpcHRpb25Nb2RlbCwKICAgICAgICBvcHRpb25zID0gcmVjb2duaXRpb25PcHRpb25zLAogICAgICAgIG1vcmVPcHRpb25zID0gcmVjb2duaXRpb25Nb3JlLAogICAgICAgIGNvdW50TGFiZWwgPSBSLnBsdXJhbHMubW9kZWxfcGlja2VyX2NvdW50LAogICAgICAgIGVtcHR5SGludCA9IG1vZGVsc0VtcHR5LAogICAgICAgIGxvYWRpbmcgPSBtb2RlbHMubG9hZGluZyAmJiBmb3JtLmZvcm1hdCAhPSBBcGlGb3JtYXQuRUxFVkVOTEFCUywKICAgICAgICBlcnJvciA9IG1vZGVscy5lcnJvci50YWtlSWYgeyBmb3JtLmZvcm1hdCAhPSBBcGlGb3JtYXQuRUxFVkVOTEFCUyB9LAogICAgICAgIG9uUmVmcmVzaCA9IG9uUmVmcmVzaC50YWtlSWYgeyBmb3JtLmZvcm1hdCAhPSBBcGlGb3JtYXQuRUxFVkVOTEFCUyB9LAogICAgICAgIG9uUGljayA9IHsgb3B0aW9uIC0+IG9uRWRpdCB7IGl0LmNvcHkodHJhbnNjcmlwdGlvbk1vZGVsID0gb3B0aW9uLmlkKSB9IH0sCiAgICApCiAgICB2YWwgc3BlZWNoVGFiID0gUGlja2VyUGFnZSgKICAgICAgICB0aXRsZSA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnZvaWNlX3BpY2tfdGFiX3NwZWVjaCksCiAgICAgICAgaWNvbiA9IE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLkdyYXBoaWNfZXEsCiAgICAgICAgc2VsZWN0ZWRJZCA9IGZvcm0uc3BlZWNoTW9kZWwsCiAgICAgICAgb3B0aW9ucyA9IHNwZWVjaE9wdGlvbnMsCiAgICAgICAgbW9yZU9wdGlvbnMgPSBzcGVlY2hNb3JlLAogICAgICAgIGNvdW50TGFiZWwgPSBSLnBsdXJhbHMubW9kZWxfcGlja2VyX2NvdW50LAogICAgICAgIGVtcHR5SGludCA9IG1vZGVsc0VtcHR5LAogICAgICAgIGxvYWRpbmcgPSBtb2RlbHMubG9hZGluZywKICAgICAgICBlcnJvciA9IG1vZGVscy5lcnJvciwKICAgICAgICBvblJlZnJlc2ggPSBvblJlZnJlc2gsCiAgICAgICAgb25QaWNrID0geyBvcHRpb24gLT4gb25FZGl0IHsgaXQuY29weShzcGVlY2hNb2RlbCA9IG9wdGlvbi5pZCkgfSB9LAogICAgKQogICAgdmFsIHZvaWNlVGFiID0gUGlja2VyUGFnZSgKICAgICAgICB0aXRsZSA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnZvaWNlX3BpY2tfdGFiX3ZvaWNlKSwKICAgICAgICBpY29uID0gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuUmVjb3JkX3ZvaWNlX292ZXIsCiAgICAgICAgc2VsZWN0ZWRJZCA9IGZvcm0uc3BlZWNoVm9pY2UsCiAgICAgICAgb3B0aW9ucyA9IHZvaWNlT3B0aW9ucywKICAgICAgICBjb3VudExhYmVsID0gUi5wbHVyYWxzLnZvaWNlX3BpY2tlcl9jb3VudCwKICAgICAgICBlbXB0eUhpbnQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5waWNrZXJfdm9pY2VzX2VtcHR5KSwKICAgICAgICBsb2FkaW5nID0gdm9pY2VzLmxvYWRpbmcsCiAgICAgICAgZXJyb3IgPSB2b2ljZXMuZXJyb3IsCiAgICAgICAgb25SZWZyZXNoID0gb25SZWZyZXNoLnRha2VJZiB7IGZvcm0uZm9ybWF0Lmxpc3RzVm9pY2VzIH0sCiAgICAgICAgb25QaWNrID0geyBvcHRpb24gLT4gb25FZGl0IHsgaXQud2l0aFZvaWNlKG9wdGlvbikgfSB9LAogICAgKQogICAgdmFsIHBhZ2VzID0gYnVpbGRMaXN0IHsKICAgICAgICBpZiAocHVycG9zZSA9PSBWb2ljZVB1cnBvc2UuUkVDT0dOSVRJT04pIHsKICAgICAgICAgICAgYWRkKFZvaWNlU2hlZXRUYWIuUkVDT0dOSVRJT04gdG8gcmVjb2duaXRpb25UYWIpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgaWYgKGZvcm0uZm9ybWF0Lmhhc1ZvaWNlTW9kZWxzKSBhZGQoVm9pY2VTaGVldFRhYi5TUEVFQ0ggdG8gc3BlZWNoVGFiKQogICAgICAgICAgICBhZGQoVm9pY2VTaGVldFRhYi5WT0lDRSB0byB2b2ljZVRhYikKICAgICAgICB9CiAgICB9CiAgICBPcHRpb25QaWNrZXJTaGVldCgKICAgICAgICB0YWJzID0gcGFnZXMubWFwIHsgaXQuc2Vjb25kIH0sCiAgICAgICAgaW5pdGlhbFRhYiA9IHBhZ2VzLmluZGV4T2ZGaXJzdCB7IGl0LmZpcnN0ID09IGluaXRpYWwgfS5jb2VyY2VBdExlYXN0KDApLAogICAgICAgIG9uRGlzbWlzcyA9IG9uRGlzbWlzcywKICAgICkKfQoKaW50ZXJuYWwgZnVuIFZvaWNlUHJvdmlkZXJGb3JtLndpdGhWb2ljZShvcHRpb246IFBpY2tlck9wdGlvbikgPSBjb3B5KHNwZWVjaFZvaWNlID0gb3B0aW9uLmlkLCBzcGVlY2hWb2ljZU5hbWUgPSBvcHRpb24udGl0bGUudGFrZUlmIHsgaXQgIT0gb3B0aW9uLmlkIH0ub3JFbXB0eSgpKQo=
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.platform.LocalResources
+import androidx.compose.ui.res.stringResource
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Graphic_eq
+import com.composables.icons.materialsymbols.rounded.Mic
+import com.composables.icons.materialsymbols.rounded.Record_voice_over
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.settings.ApiFormat
+import dev.huecoder.md3agent.data.settings.VoicePurpose
+import dev.huecoder.md3agent.feature.models.OptionPickerSheet
+import dev.huecoder.md3agent.feature.models.PickerOption
+import dev.huecoder.md3agent.feature.models.PickerPage
+import dev.huecoder.md3agent.llm.SpeechVoice
+import dev.huecoder.md3agent.llm.models.ModelInfo
+import dev.huecoder.md3agent.llm.models.ModelRoles
+
+internal enum class VoiceSheetTab { RECOGNITION, SPEECH, VOICE }
+
+@Composable
+internal fun VoiceProviderSheet(
+    initial: VoiceSheetTab,
+    purpose: VoicePurpose,
+    form: VoiceProviderForm,
+    models: Loaded<ModelInfo>,
+    voices: Loaded<SpeechVoice>,
+    onEdit: ((VoiceProviderForm) -> VoiceProviderForm) -> Unit,
+    onRefresh: () -> Unit,
+    onDismiss: () -> Unit,
+) {
+    val resources = LocalResources.current
+    val labels = remember(resources) { OptionLabels(resources) }
+    val recognition = remember(form.format, models.items) { ModelRoles.recognition(form.format, models.items) }
+    val speech = remember(form.format, models.items) { ModelRoles.speech(form.format, models.items) }
+    val recognitionOptions = remember(recognition, labels) { recognition.suggested.map(labels::model) }
+    val recognitionMore = remember(recognition, labels) { recognition.others.map(labels::model) }
+    val speechOptions = remember(speech, labels) { speech.suggested.map(labels::model) }
+    val speechMore = remember(speech, labels) { speech.others.map(labels::model) }
+    val voiceOptions = remember(voices.items, labels) { voices.items.map(labels::voice) }
+    val modelsEmpty = stringResource(R.string.picker_models_empty)
+    val recognitionTab = PickerPage(
+        title = stringResource(R.string.voice_pick_tab_recognition),
+        icon = MaterialSymbols.Rounded.Mic,
+        selectedId = form.transcriptionModel,
+        options = recognitionOptions,
+        moreOptions = recognitionMore,
+        countLabel = R.plurals.model_picker_count,
+        emptyHint = modelsEmpty,
+        loading = models.loading && form.format != ApiFormat.ELEVENLABS,
+        error = models.error.takeIf { form.format != ApiFormat.ELEVENLABS },
+        onRefresh = onRefresh.takeIf { form.format != ApiFormat.ELEVENLABS },
+        onPick = { option -> onEdit { it.copy(transcriptionModel = option.id) } },
+    )
+    val speechTab = PickerPage(
+        title = stringResource(R.string.voice_pick_tab_speech),
+        icon = MaterialSymbols.Rounded.Graphic_eq,
+        selectedId = form.speechModel,
+        options = speechOptions,
+        moreOptions = speechMore,
+        countLabel = R.plurals.model_picker_count,
+        emptyHint = modelsEmpty,
+        loading = models.loading,
+        error = models.error,
+        onRefresh = onRefresh,
+        onPick = { option -> onEdit { it.copy(speechModel = option.id) } },
+    )
+    val voiceTab = PickerPage(
+        title = stringResource(R.string.voice_pick_tab_voice),
+        icon = MaterialSymbols.Rounded.Record_voice_over,
+        selectedId = form.speechVoice,
+        options = voiceOptions,
+        countLabel = R.plurals.voice_picker_count,
+        emptyHint = stringResource(R.string.picker_voices_empty),
+        loading = voices.loading,
+        error = voices.error,
+        onRefresh = onRefresh.takeIf { form.format.listsVoices },
+        onPick = { option -> onEdit { it.withVoice(option) } },
+    )
+    val pages = buildList {
+        if (purpose == VoicePurpose.RECOGNITION) {
+            add(VoiceSheetTab.RECOGNITION to recognitionTab)
+        } else {
+            if (form.format.hasVoiceModels) add(VoiceSheetTab.SPEECH to speechTab)
+            add(VoiceSheetTab.VOICE to voiceTab)
+        }
+    }
+    OptionPickerSheet(
+        tabs = pages.map { it.second },
+        initialTab = pages.indexOfFirst { it.first == initial }.coerceAtLeast(0),
+        onDismiss = onDismiss,
+    )
+}
+
+internal fun VoiceProviderForm.withVoice(option: PickerOption) = copy(speechVoice = option.id, speechVoiceName = option.title.takeIf { it != option.id }.orEmpty())

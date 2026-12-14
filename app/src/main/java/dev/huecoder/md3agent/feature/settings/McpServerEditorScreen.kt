@@ -1,1 +1,228 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnRleHQuS2V5Ym9hcmRPcHRpb25zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5BbGVydERpYWxvZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0QnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5CdXR0b25EZWZhdWx0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbkJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbkJ1dHRvbkRlZmF1bHRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5PdXRsaW5lZEJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2F2ZWFibGUucmVtZW1iZXJTYXZlYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLlNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsQ29udGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMucGx1cmFsU3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuaW5wdXQuS2V5Ym9hcmRUeXBlCmltcG9ydCBhbmRyb2lkeC5jb3JlLm5ldC50b1VyaQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmNvbXBvc2UuY29sbGVjdEFzU3RhdGVXaXRoTGlmZWN5Y2xlCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLk1hdGVyaWFsU3ltYm9scwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkRlbGV0ZQppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkh1YgppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLktleQppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLlBvd2VyX3NldHRpbmdzX25ldwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLlZlcmlmaWVkX3VzZXIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5SCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubWNwLmF1dGguU2lnbkluU3RhdHVzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5Gb3JtRmllbGQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLlNhdmVBY3Rpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLkxvb2tTaGVldAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuU2V0dGluZ3NTY2FmZm9sZAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuY29sb3JzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5nbHlwaAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuaWNvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMudGludAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuYXBwVmlld01vZGVsCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkudGV4dC5hc1N0cmluZwoKQENvbXBvc2FibGUKZnVuIE1jcFNlcnZlckVkaXRvclNjcmVlbihzZXJ2ZXJJZDogU3RyaW5nPywgb25Eb25lOiAoKSAtPiBVbml0KSB7CiAgICB2YWwgdmlld01vZGVsID0gYXBwVmlld01vZGVsKGtleSA9ICJtY3Atc2VydmVyLSRzZXJ2ZXJJZCIpIHsgTWNwU2VydmVyRWRpdG9yVmlld01vZGVsKHNlcnZlcklkLCBpdC5zZXR0aW5ncywgaXQubWNwLCBpdC5tY3BTaWduSW4pIH0KICAgIHZhbCBmb3JtIGJ5IHZpZXdNb2RlbC5mb3JtLmNvbGxlY3RBc1N0YXRlV2l0aExpZmVjeWNsZSgpCiAgICB2YWwgaXNEaXJ0eSBieSB2aWV3TW9kZWwuaXNEaXJ0eS5jb2xsZWN0QXNTdGF0ZVdpdGhMaWZlY3ljbGUoKQogICAgdmFsIHByb2JlIGJ5IHZpZXdNb2RlbC5wcm9iZS5jb2xsZWN0QXNTdGF0ZVdpdGhMaWZlY3ljbGUoKQogICAgdmFsIHNpZ25JblN0YXR1cyBieSB2aWV3TW9kZWwuc2lnbkluU3RhdHVzLmNvbGxlY3RBc1N0YXRlV2l0aExpZmVjeWNsZSgpCiAgICB2YWwgY29udGV4dCA9IExvY2FsQ29udGV4dC5jdXJyZW50CiAgICB2YXIgaGVhZGVyc09wZW4gYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9CiAgICB2YXIgcGlja2luZyBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0KICAgIHZhciBjb25maXJtaW5nRGVsZXRlIGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQoKICAgIGlmIChjb25maXJtaW5nRGVsZXRlKSB7CiAgICAgICAgQWxlcnREaWFsb2coCiAgICAgICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSB7IGNvbmZpcm1pbmdEZWxldGUgPSBmYWxzZSB9LAogICAgICAgICAgICB0aXRsZSA9IHsgVGV4dChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5tY3Bfc2VydmVyX2RlbGV0ZV9jb25maXJtKSkgfSwKICAgICAgICAgICAgY29uZmlybUJ1dHRvbiA9IHsKICAgICAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IHsgdmlld01vZGVsLmRlbGV0ZShvbkRvbmUpIH0pIHsKICAgICAgICAgICAgICAgICAgICBUZXh0KHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLm1jcF9zZXJ2ZXJfZGVsZXRlKSwgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLmVycm9yKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9LAogICAgICAgICAgICBkaXNtaXNzQnV0dG9uID0geyBUZXh0QnV0dG9uKG9uQ2xpY2sgPSB7IGNvbmZpcm1pbmdEZWxldGUgPSBmYWxzZSB9KSB7IFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuaG9tZV9kZWxldGVfY2hhdF9jYW5jZWwpKSB9IH0sCiAgICAgICAgKQogICAgfQoKICAgIFNldHRpbmdzU2NhZmZvbGQoCiAgICAgICAgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZShpZiAoZm9ybT8uaXNOZXcgPT0gZmFsc2UpIFIuc3RyaW5nLm1jcF9zZXJ2ZXJfdGl0bGUgZWxzZSBSLnN0cmluZy5tY3Bfc2VydmVyX3RpdGxlX25ldyksCiAgICAgICAgb25CYWNrID0gb25Eb25lLAogICAgICAgIHNhdmUgPSBTYXZlQWN0aW9uKGlzRGlydHksIGZvcm0/LmNhblNhdmUgPT0gdHJ1ZSkgeyB2aWV3TW9kZWwuc2F2ZShvbkRvbmUpIH0sCiAgICAgICAgYWN0aW9ucyA9IHsKICAgICAgICAgICAgaWYgKGZvcm0/LmlzTmV3ID09IGZhbHNlKSB7CiAgICAgICAgICAgICAgICBJY29uQnV0dG9uKG9uQ2xpY2sgPSB7IGNvbmZpcm1pbmdEZWxldGUgPSB0cnVlIH0sIHNoYXBlcyA9IEljb25CdXR0b25EZWZhdWx0cy5zaGFwZXMoKSkgewogICAgICAgICAgICAgICAgICAgIEljb24oTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuRGVsZXRlLCBjb250ZW50RGVzY3JpcHRpb24gPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5tY3Bfc2VydmVyX2RlbGV0ZSkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9LAogICAgKSB7IHBhZGRpbmcgLT4KICAgICAgICB2YWwgY3VycmVudCA9IGZvcm0gPzogcmV0dXJuQFNldHRpbmdzU2NhZmZvbGQKICAgICAgICBDb2x1bW4oTW9kaWZpZXIuc2V0dGluZ3NQYWdlKHBhZGRpbmcpLCB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoRURJVE9SX0dST1VQX0dBUCkpIHsKICAgICAgICAgICAgQ2FyZEdyb3VwIHsKICAgICAgICAgICAgICAgIGNhcmQgeyBzaGFwZSAtPgogICAgICAgICAgICAgICAgICAgIEZpZWxkc0NhcmQoc2hhcGUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgRm9ybUZpZWxkKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsdWUgPSBjdXJyZW50Lm5hbWUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyB2YWx1ZSAtPiB2aWV3TW9kZWwuZWRpdCB7IGl0LmNvcHkobmFtZSA9IHZhbHVlKSB9IH0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBsYWJlbCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLm1jcF9zZXJ2ZXJfbmFtZSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgIEZvcm1GaWVsZCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlID0gY3VycmVudC51cmwsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyB2YWx1ZSAtPiB2aWV3TW9kZWwuZWRpdCB7IGl0LmNvcHkodXJsID0gdmFsdWUpIH0gfSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxhYmVsID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcubWNwX3NlcnZlcl91cmwpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgcGxhY2Vob2xkZXIgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5tY3Bfc2VydmVyX3VybF9wbGFjZWhvbGRlciksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpc0Vycm9yID0gY3VycmVudC51cmxFcnJvciAhPSBudWxsLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3VwcG9ydGluZ1RleHQgPSBjdXJyZW50LnVybEVycm9yPy5hc1N0cmluZygpID86IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLm1jcF9zZXJ2ZXJfdXJsX2hpbnQpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5Ym9hcmRPcHRpb25zID0gS2V5Ym9hcmRPcHRpb25zKGtleWJvYXJkVHlwZSA9IEtleWJvYXJkVHlwZS5VcmkpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICBTZWNyZXRGaWVsZCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlID0gY3VycmVudC5hcGlLZXksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyB2YWx1ZSAtPiB2aWV3TW9kZWwuZWRpdCB7IGl0LmNvcHkoYXBpS2V5ID0gdmFsdWUpIH0gfSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxhYmVsID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcubWNwX3NlcnZlcl90b2tlbiksCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBjYXJkIHsgc2hhcGUgLT4KICAgICAgICAgICAgICAgICAgICB2YWwgc2VydmVyID0gY3VycmVudC50b1NlcnZlcigpCiAgICAgICAgICAgICAgICAgICAgdmFsIGNvbG9ycyA9IHNlcnZlci50aW50LmNvbG9ycygpCiAgICAgICAgICAgICAgICAgICAgU2V0dGluZ0NhcmQoCiAgICAgICAgICAgICAgICAgICAgICAgIGljb24gPSBzZXJ2ZXIuaWNvbiwKICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5tY3Bfc2VydmVyX2xvb2spLAogICAgICAgICAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcubWNwX3NlcnZlcl9sb29rX3N1bW1hcnkpLAogICAgICAgICAgICAgICAgICAgICAgICBiYWRnZUNvbnRhaW5lciA9IGNvbG9ycy5jb250YWluZXIsCiAgICAgICAgICAgICAgICAgICAgICAgIGJhZGdlQ29udGVudCA9IGNvbG9ycy5jb250ZW50LAogICAgICAgICAgICAgICAgICAgICAgICBzaGFwZSA9IHNoYXBlLAogICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0geyBwaWNraW5nID0gdHJ1ZSB9LAogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGNhcmQgeyBzaGFwZSAtPgogICAgICAgICAgICAgICAgICAgIFN3aXRjaENhcmQoCiAgICAgICAgICAgICAgICAgICAgICAgIGljb24gPSBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5Qb3dlcl9zZXR0aW5nc19uZXcsCiAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcubWNwX3NlcnZlcl9lbmFibGVkKSwKICAgICAgICAgICAgICAgICAgICAgICAgc3VtbWFyeSA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLm1jcF9zZXJ2ZXJfZW5hYmxlZF9zdW1tYXJ5KSwKICAgICAgICAgICAgICAgICAgICAgICAgY2hlY2tlZCA9IGN1cnJlbnQuZW5hYmxlZCwKICAgICAgICAgICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0geyB2YWx1ZSAtPiB2aWV3TW9kZWwuZWRpdCB7IGl0LmNvcHkoZW5hYmxlZCA9IHZhbHVlKSB9IH0sCiAgICAgICAgICAgICAgICAgICAgICAgIHNoYXBlID0gc2hhcGUsCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgY2FyZCB7IHNoYXBlIC0+IFByb2JlQ2FyZChwcm9iZSwgZW5hYmxlZCA9IGN1cnJlbnQuY2FuU2F2ZSwgb25UZXN0ID0gdmlld01vZGVsOjp0ZXN0LCBzaGFwZSA9IHNoYXBlKSB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIG5lZWRzU2lnbkluID0gY3VycmVudC5vYXV0aCAhPSBudWxsIHx8IHByb2JlIGlzIE1jcFByb2JlU3RhdGUuTmVlZHNTaWduSW4gfHwgc2lnbkluU3RhdHVzLnNlcnZlcklkT3JOdWxsKCkgPT0gY3VycmVudC5pZAogICAgICAgICAgICBpZiAobmVlZHNTaWduSW4pIHsKICAgICAgICAgICAgICAgIENhcmRHcm91cCB7CiAgICAgICAgICAgICAgICAgICAgY2FyZCB7IHNoYXBlIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIFNpZ25JbkNhcmQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpc1NpZ25lZEluID0gY3VycmVudC5vYXV0aCAhPSBudWxsLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RhdHVzID0gc2lnbkluU3RhdHVzLnRha2VJZiB7IGl0LnNlcnZlcklkT3JOdWxsKCkgPT0gY3VycmVudC5pZCB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25TaWduSW4gPSB7IHZpZXdNb2RlbC5zaWduSW4geyB1cmwgLT4gY29udGV4dC5zdGFydEFjdGl2aXR5KEludGVudChJbnRlbnQuQUNUSU9OX1ZJRVcsIHVybC50b1VyaSgpKSkgfSB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25TaWduT3V0ID0gdmlld01vZGVsOjpzaWduT3V0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2hhcGUgPSBzaGFwZSwKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAocGlja2luZykgewogICAgICAgICAgICAgICAgdmFsIHNlcnZlciA9IGN1cnJlbnQudG9TZXJ2ZXIoKQogICAgICAgICAgICAgICAgTG9va1NoZWV0KAogICAgICAgICAgICAgICAgICAgIGdseXBoID0gc2VydmVyLmdseXBoLAogICAgICAgICAgICAgICAgICAgIHRpbnQgPSBzZXJ2ZXIudGludCwKICAgICAgICAgICAgICAgICAgICBmYWxsYmFjayA9IE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLkh1YiwKICAgICAgICAgICAgICAgICAgICBvbkdseXBoID0geyBnbHlwaCAtPiB2aWV3TW9kZWwuZWRpdCB7IGl0LmNvcHkoaWNvbktleSA9IGdseXBoLmtleSkgfSB9LAogICAgICAgICAgICAgICAgICAgIG9uVGludCA9IHsgdGludCAtPiB2aWV3TW9kZWwuZWRpdCB7IGl0LmNvcHkoY29sb3JLZXkgPSB0aW50LmtleSkgfSB9LAogICAgICAgICAgICAgICAgICAgIG9uRGlzbWlzcyA9IHsgcGlja2luZyA9IGZhbHNlIH0sCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgQ2FyZEdyb3VwIHsgaGVhZGVyc0NhcmQoY3VycmVudC5oZWFkZXJzLCBoZWFkZXJzT3BlbiwgeyBoZWFkZXJzT3BlbiA9ICFoZWFkZXJzT3BlbiB9KSB7IGhlYWRlcnMgLT4gdmlld01vZGVsLmVkaXQgeyBpdC5jb3B5KGhlYWRlcnMgPSBoZWFkZXJzKSB9IH0gfQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gUHJvYmVDYXJkKHByb2JlOiBNY3BQcm9iZVN0YXRlLCBlbmFibGVkOiBCb29sZWFuLCBvblRlc3Q6ICgpIC0+IFVuaXQsIHNoYXBlOiBTaGFwZSkgewogICAgdmFsIGNvbG9ycyA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUKICAgIFRlc3RDYXJkKAogICAgICAgIHRpdGxlID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcubWNwX3NlcnZlcl90ZXN0KSwKICAgICAgICBzdW1tYXJ5ID0gd2hlbiAocHJvYmUpIHsKICAgICAgICAgICAgaXMgTWNwUHJvYmVTdGF0ZS5Gb3VuZCAtPiBwbHVyYWxTdHJpbmdSZXNvdXJjZShSLnBsdXJhbHMubWNwX3NlcnZlcl9mb3VuZF90b29scywgcHJvYmUudG9vbE5hbWVzLnNpemUsIHByb2JlLnRvb2xOYW1lcy5zaXplKSArCiAgICAgICAgICAgICAgICBwcm9iZS50b29sTmFtZXMudGFrZUlmIHsgaXQuaXNOb3RFbXB0eSgpIH0/LmpvaW5Ub1N0cmluZyhwcmVmaXggPSAiOiAiKS5vckVtcHR5KCkKICAgICAgICAgICAgaXMgTWNwUHJvYmVTdGF0ZS5GYWlsZWQgLT4gcHJvYmUubWVzc2FnZQogICAgICAgICAgICBNY3BQcm9iZVN0YXRlLklkbGUsIE1jcFByb2JlU3RhdGUuUnVubmluZywgaXMgTWNwUHJvYmVTdGF0ZS5OZWVkc1NpZ25JbiAtPiBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5tY3Bfc2VydmVyX3Rlc3RfaGludCkKICAgICAgICB9LAogICAgICAgIHN1bW1hcnlDb2xvciA9IHdoZW4gKHByb2JlKSB7CiAgICAgICAgICAgIGlzIE1jcFByb2JlU3RhdGUuRm91bmQgLT4gY29sb3JzLnByaW1hcnkKICAgICAgICAgICAgaXMgTWNwUHJvYmVTdGF0ZS5GYWlsZWQgLT4gY29sb3JzLmVycm9yCiAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgIH0sCiAgICAgICAgcnVubmluZyA9IHByb2JlID09IE1jcFByb2JlU3RhdGUuUnVubmluZywKICAgICAgICBlbmFibGVkID0gZW5hYmxlZCwKICAgICAgICBvblRlc3QgPSBvblRlc3QsCiAgICAgICAgc2hhcGUgPSBzaGFwZSwKICAgICkKfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gU2lnbkluQ2FyZCgKICAgIGlzU2lnbmVkSW46IEJvb2xlYW4sCiAgICBzdGF0dXM6IFNpZ25JblN0YXR1cz8sCiAgICBvblNpZ25JbjogKCkgLT4gVW5pdCwKICAgIG9uU2lnbk91dDogKCkgLT4gVW5pdCwKICAgIHNoYXBlOiBTaGFwZSwKKSB7CiAgICBTZXR0aW5nQ2FyZCgKICAgICAgICBpY29uID0gaWYgKGlzU2lnbmVkSW4pIE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLlZlcmlmaWVkX3VzZXIgZWxzZSBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5LZXksCiAgICAgICAgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZSgKICAgICAgICAgICAgd2hlbiB7CiAgICAgICAgICAgICAgICBpc1NpZ25lZEluIC0+IFIuc3RyaW5nLm1jcF9zaWduZWRfaW4KICAgICAgICAgICAgICAgIHN0YXR1cyBpcyBTaWduSW5TdGF0dXMuSW5Qcm9ncmVzcyAtPiBSLnN0cmluZy5tY3Bfc2lnbl9pbl93YWl0aW5nCiAgICAgICAgICAgICAgICBlbHNlIC0+IFIuc3RyaW5nLm1jcF9zaWduX2luX25lZWRlZAogICAgICAgICAgICB9LAogICAgICAgICksCiAgICAgICAgc3VtbWFyeSA9IChzdGF0dXMgYXM/IFNpZ25JblN0YXR1cy5GYWlsZWQpPy5tZXNzYWdlLAogICAgICAgIHN1bW1hcnlDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuZXJyb3IsCiAgICAgICAgc2hhcGUgPSBzaGFwZSwKICAgICAgICBpbmRlbnRCZWxvdyA9IGZhbHNlLAogICAgICAgIGJlbG93ID0gewogICAgICAgICAgICBpZiAoaXNTaWduZWRJbikgewogICAgICAgICAgICAgICAgT3V0bGluZWRCdXR0b24ob25DbGljayA9IG9uU2lnbk91dCwgc2hhcGVzID0gQnV0dG9uRGVmYXVsdHMuc2hhcGVzKCkpIHsgVGV4dChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5tY3Bfc2lnbl9vdXQpKSB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBCdXR0b24ob25DbGljayA9IG9uU2lnbkluLCBzaGFwZXMgPSBCdXR0b25EZWZhdWx0cy5zaGFwZXMoKSkgeyBUZXh0KHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLm1jcF9zaWduX2luKSkgfQogICAgICAgICAgICB9CiAgICAgICAgfSwKICAgICkKfQoKcHJpdmF0ZSBmdW4gU2lnbkluU3RhdHVzLnNlcnZlcklkT3JOdWxsKCk6IFN0cmluZz8gPSB3aGVuICh0aGlzKSB7CiAgICBTaWduSW5TdGF0dXMuSWRsZSAtPiBudWxsCiAgICBpcyBTaWduSW5TdGF0dXMuSW5Qcm9ncmVzcyAtPiBzZXJ2ZXJJZAogICAgaXMgU2lnbkluU3RhdHVzLkZhaWxlZCAtPiBzZXJ2ZXJJZAp9Cg==
+package dev.huecoder.md3agent.feature.settings
+
+import android.content.Intent
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.IconButtonDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.core.net.toUri
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Delete
+import com.composables.icons.materialsymbols.rounded.Hub
+import com.composables.icons.materialsymbols.rounded.Key
+import com.composables.icons.materialsymbols.rounded.Power_settings_new
+import com.composables.icons.materialsymbols.rounded.Verified_user
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.mcp.auth.SignInStatus
+import dev.huecoder.md3agent.ui.components.FormField
+import dev.huecoder.md3agent.ui.components.SaveAction
+import dev.huecoder.md3agent.ui.components.LookSheet
+import dev.huecoder.md3agent.ui.components.SettingsScaffold
+import dev.huecoder.md3agent.ui.components.colors
+import dev.huecoder.md3agent.ui.components.glyph
+import dev.huecoder.md3agent.ui.components.icon
+import dev.huecoder.md3agent.ui.components.tint
+import dev.huecoder.md3agent.ui.components.appViewModel
+import dev.huecoder.md3agent.ui.text.asString
+
+@Composable
+fun McpServerEditorScreen(serverId: String?, onDone: () -> Unit) {
+    val viewModel = appViewModel(key = "mcp-server-$serverId") { McpServerEditorViewModel(serverId, it.settings, it.mcp, it.mcpSignIn) }
+    val form by viewModel.form.collectAsStateWithLifecycle()
+    val isDirty by viewModel.isDirty.collectAsStateWithLifecycle()
+    val probe by viewModel.probe.collectAsStateWithLifecycle()
+    val signInStatus by viewModel.signInStatus.collectAsStateWithLifecycle()
+    val context = LocalContext.current
+    var headersOpen by rememberSaveable { mutableStateOf(false) }
+    var picking by rememberSaveable { mutableStateOf(false) }
+    var confirmingDelete by rememberSaveable { mutableStateOf(false) }
+
+    if (confirmingDelete) {
+        AlertDialog(
+            onDismissRequest = { confirmingDelete = false },
+            title = { Text(stringResource(R.string.mcp_server_delete_confirm)) },
+            confirmButton = {
+                TextButton(onClick = { viewModel.delete(onDone) }) {
+                    Text(stringResource(R.string.mcp_server_delete), color = MaterialTheme.colorScheme.error)
+                }
+            },
+            dismissButton = { TextButton(onClick = { confirmingDelete = false }) { Text(stringResource(R.string.home_delete_chat_cancel)) } },
+        )
+    }
+
+    SettingsScaffold(
+        title = stringResource(if (form?.isNew == false) R.string.mcp_server_title else R.string.mcp_server_title_new),
+        onBack = onDone,
+        save = SaveAction(isDirty, form?.canSave == true) { viewModel.save(onDone) },
+        actions = {
+            if (form?.isNew == false) {
+                IconButton(onClick = { confirmingDelete = true }, shapes = IconButtonDefaults.shapes()) {
+                    Icon(MaterialSymbols.Rounded.Delete, contentDescription = stringResource(R.string.mcp_server_delete))
+                }
+            }
+        },
+    ) { padding ->
+        val current = form ?: return@SettingsScaffold
+        Column(Modifier.settingsPage(padding), verticalArrangement = Arrangement.spacedBy(EDITOR_GROUP_GAP)) {
+            CardGroup {
+                card { shape ->
+                    FieldsCard(shape) {
+                        FormField(
+                            value = current.name,
+                            onValueChange = { value -> viewModel.edit { it.copy(name = value) } },
+                            label = stringResource(R.string.mcp_server_name),
+                            modifier = Modifier.fillMaxWidth(),
+                        )
+                        FormField(
+                            value = current.url,
+                            onValueChange = { value -> viewModel.edit { it.copy(url = value) } },
+                            label = stringResource(R.string.mcp_server_url),
+                            placeholder = stringResource(R.string.mcp_server_url_placeholder),
+                            isError = current.urlError != null,
+                            supportingText = current.urlError?.asString() ?: stringResource(R.string.mcp_server_url_hint),
+                            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri),
+                            modifier = Modifier.fillMaxWidth(),
+                        )
+                        SecretField(
+                            value = current.apiKey,
+                            onValueChange = { value -> viewModel.edit { it.copy(apiKey = value) } },
+                            label = stringResource(R.string.mcp_server_token),
+                        )
+                    }
+                }
+                card { shape ->
+                    val server = current.toServer()
+                    val colors = server.tint.colors()
+                    SettingCard(
+                        icon = server.icon,
+                        title = stringResource(R.string.mcp_server_look),
+                        summary = stringResource(R.string.mcp_server_look_summary),
+                        badgeContainer = colors.container,
+                        badgeContent = colors.content,
+                        shape = shape,
+                        onClick = { picking = true },
+                    )
+                }
+                card { shape ->
+                    SwitchCard(
+                        icon = MaterialSymbols.Rounded.Power_settings_new,
+                        title = stringResource(R.string.mcp_server_enabled),
+                        summary = stringResource(R.string.mcp_server_enabled_summary),
+                        checked = current.enabled,
+                        onCheckedChange = { value -> viewModel.edit { it.copy(enabled = value) } },
+                        shape = shape,
+                    )
+                }
+                card { shape -> ProbeCard(probe, enabled = current.canSave, onTest = viewModel::test, shape = shape) }
+            }
+            val needsSignIn = current.oauth != null || probe is McpProbeState.NeedsSignIn || signInStatus.serverIdOrNull() == current.id
+            if (needsSignIn) {
+                CardGroup {
+                    card { shape ->
+                        SignInCard(
+                            isSignedIn = current.oauth != null,
+                            status = signInStatus.takeIf { it.serverIdOrNull() == current.id },
+                            onSignIn = { viewModel.signIn { url -> context.startActivity(Intent(Intent.ACTION_VIEW, url.toUri())) } },
+                            onSignOut = viewModel::signOut,
+                            shape = shape,
+                        )
+                    }
+                }
+            }
+            if (picking) {
+                val server = current.toServer()
+                LookSheet(
+                    glyph = server.glyph,
+                    tint = server.tint,
+                    fallback = MaterialSymbols.Rounded.Hub,
+                    onGlyph = { glyph -> viewModel.edit { it.copy(iconKey = glyph.key) } },
+                    onTint = { tint -> viewModel.edit { it.copy(colorKey = tint.key) } },
+                    onDismiss = { picking = false },
+                )
+            }
+            CardGroup { headersCard(current.headers, headersOpen, { headersOpen = !headersOpen }) { headers -> viewModel.edit { it.copy(headers = headers) } } }
+        }
+    }
+}
+
+@Composable
+private fun ProbeCard(probe: McpProbeState, enabled: Boolean, onTest: () -> Unit, shape: Shape) {
+    val colors = MaterialTheme.colorScheme
+    TestCard(
+        title = stringResource(R.string.mcp_server_test),
+        summary = when (probe) {
+            is McpProbeState.Found -> pluralStringResource(R.plurals.mcp_server_found_tools, probe.toolNames.size, probe.toolNames.size) +
+                probe.toolNames.takeIf { it.isNotEmpty() }?.joinToString(prefix = ": ").orEmpty()
+            is McpProbeState.Failed -> probe.message
+            McpProbeState.Idle, McpProbeState.Running, is McpProbeState.NeedsSignIn -> stringResource(R.string.mcp_server_test_hint)
+        },
+        summaryColor = when (probe) {
+            is McpProbeState.Found -> colors.primary
+            is McpProbeState.Failed -> colors.error
+            else -> null
+        },
+        running = probe == McpProbeState.Running,
+        enabled = enabled,
+        onTest = onTest,
+        shape = shape,
+    )
+}
+
+@Composable
+private fun SignInCard(
+    isSignedIn: Boolean,
+    status: SignInStatus?,
+    onSignIn: () -> Unit,
+    onSignOut: () -> Unit,
+    shape: Shape,
+) {
+    SettingCard(
+        icon = if (isSignedIn) MaterialSymbols.Rounded.Verified_user else MaterialSymbols.Rounded.Key,
+        title = stringResource(
+            when {
+                isSignedIn -> R.string.mcp_signed_in
+                status is SignInStatus.InProgress -> R.string.mcp_sign_in_waiting
+                else -> R.string.mcp_sign_in_needed
+            },
+        ),
+        summary = (status as? SignInStatus.Failed)?.message,
+        summaryColor = MaterialTheme.colorScheme.error,
+        shape = shape,
+        indentBelow = false,
+        below = {
+            if (isSignedIn) {
+                OutlinedButton(onClick = onSignOut, shapes = ButtonDefaults.shapes()) { Text(stringResource(R.string.mcp_sign_out)) }
+            } else {
+                Button(onClick = onSignIn, shapes = ButtonDefaults.shapes()) { Text(stringResource(R.string.mcp_sign_in)) }
+            }
+        },
+    )
+}
+
+private fun SignInStatus.serverIdOrNull(): String? = when (this) {
+    SignInStatus.Idle -> null
+    is SignInStatus.InProgress -> serverId
+    is SignInStatus.Failed -> serverId
+}

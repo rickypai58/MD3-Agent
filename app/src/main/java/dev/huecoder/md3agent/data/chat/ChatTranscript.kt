@@ -1,1 +1,40 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0CgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLnRleHQuUXVvdGVNYXJrcwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuYXR0YWNobWVudHMuQXR0YWNobWVudAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZUVudGl0eQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZVJvbGUKaW1wb3J0IGphdmEudGltZS5JbnN0YW50CmltcG9ydCBqYXZhLnRpbWUuWm9uZUlkCmltcG9ydCBqYXZhLnRpbWUuZm9ybWF0LkRhdGVUaW1lRm9ybWF0dGVyCgpvYmplY3QgQ2hhdFRyYW5zY3JpcHQgewogICAgcHJpdmF0ZSB2YWwgc3RhbXAgPSBEYXRlVGltZUZvcm1hdHRlci5vZlBhdHRlcm4oInl5eXktTU0tZGQgSEg6bW0iKQoKICAgIGZ1biBtYXJrZG93bih0aXRsZTogU3RyaW5nLCBtZXNzYWdlczogTGlzdDxNZXNzYWdlRW50aXR5Piwgem9uZTogWm9uZUlkID0gWm9uZUlkLnN5c3RlbURlZmF1bHQoKSk6IFN0cmluZyA9IGJ1aWxkU3RyaW5nIHsKICAgICAgICBhcHBlbmQoIiMgIikuYXBwZW5kKHRpdGxlKS5hcHBlbmQoIlxuXG4iKQogICAgICAgIHNwb2tlbihtZXNzYWdlcykuZm9yRWFjaCB7IG1lc3NhZ2UgLT4KICAgICAgICAgICAgYXBwZW5kKCIjIyAiKS5hcHBlbmQoc3BlYWtlcihtZXNzYWdlLnJvbGUpKS5hcHBlbmQoIiDCtyAiKS5hcHBlbmQoZm9ybWF0KG1lc3NhZ2UuY3JlYXRlZEF0LCB6b25lKSkuYXBwZW5kKCJcblxuIikKICAgICAgICAgICAgYXBwZW5kKG1lc3NhZ2UuY29udGVudC50cmltKCkpLmFwcGVuZCgiXG4iKQogICAgICAgICAgICBhdHRhY2htZW50TmFtZXMobWVzc2FnZSkudGFrZUlmIHsgaXQuaXNOb3RFbXB0eSgpIH0/LmxldCB7IGFwcGVuZCgiXG5fQXR0YWNobWVudHM6ICIpLmFwcGVuZChpdC5qb2luVG9TdHJpbmcoKSkuYXBwZW5kKCJfXG4iKSB9CiAgICAgICAgICAgIGFwcGVuZCgiXG4iKQogICAgICAgIH0KICAgIH0udHJpbUVuZCgpICsgIlxuIgoKICAgIGZ1biBleGNlcnB0KG1lc3NhZ2VzOiBMaXN0PE1lc3NhZ2VFbnRpdHk+LCBtYXhDaGFyc1Blck1lc3NhZ2U6IEludCwgem9uZTogWm9uZUlkID0gWm9uZUlkLnN5c3RlbURlZmF1bHQoKSk6IFN0cmluZyA9CiAgICAgICAgc3Bva2VuKG1lc3NhZ2VzKS5qb2luVG9TdHJpbmcoIlxuXG4iKSB7IG1lc3NhZ2UgLT4KICAgICAgICAgICAgdmFsIHRleHQgPSBRdW90ZU1hcmtzLmV4cGFuZChtZXNzYWdlLmNvbnRlbnQpLnRyaW0oKQogICAgICAgICAgICB2YWwgY2xpcHBlZCA9IGlmICh0ZXh0Lmxlbmd0aCA+IG1heENoYXJzUGVyTWVzc2FnZSkgdGV4dC50YWtlKG1heENoYXJzUGVyTWVzc2FnZSkgKyAiIFsuLi5dIiBlbHNlIHRleHQKICAgICAgICAgICAgdmFsIGZpbGVzID0gYXR0YWNobWVudE5hbWVzKG1lc3NhZ2UpLnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9Py5qb2luVG9TdHJpbmcocHJlZml4ID0gIiBbZmlsZXM6ICIsIHBvc3RmaXggPSAiXSIpLm9yRW1wdHkoKQogICAgICAgICAgICAiWyR7Zm9ybWF0KG1lc3NhZ2UuY3JlYXRlZEF0LCB6b25lKX1dICR7c3BlYWtlcihtZXNzYWdlLnJvbGUpfTogJGNsaXBwZWQkZmlsZXMiCiAgICAgICAgfQoKICAgIGZ1biBzcG9rZW4obWVzc2FnZXM6IExpc3Q8TWVzc2FnZUVudGl0eT4pOiBMaXN0PE1lc3NhZ2VFbnRpdHk+ID0KICAgICAgICBtZXNzYWdlcy5maWx0ZXIgeyAoaXQucm9sZSA9PSBNZXNzYWdlUm9sZS5VU0VSIHx8IGl0LnJvbGUgPT0gTWVzc2FnZVJvbGUuQVNTSVNUQU5UKSAmJiAoaXQuY29udGVudC5pc05vdEJsYW5rKCkgfHwgaXQuYXR0YWNobWVudHNKc29uICE9IG51bGwpIH0KCiAgICBwcml2YXRlIGZ1biBhdHRhY2htZW50TmFtZXMobWVzc2FnZTogTWVzc2FnZUVudGl0eSkgPSBBdHRhY2htZW50LmRlY29kZShtZXNzYWdlLmF0dGFjaG1lbnRzSnNvbikubWFwIHsgaXQubmFtZSB9CgogICAgcHJpdmF0ZSBmdW4gc3BlYWtlcihyb2xlOiBNZXNzYWdlUm9sZSkgPSBpZiAocm9sZSA9PSBNZXNzYWdlUm9sZS5VU0VSKSAiVXNlciIgZWxzZSAiQXNzaXN0YW50IgoKICAgIHByaXZhdGUgZnVuIGZvcm1hdChlcG9jaE1pbGxpczogTG9uZywgem9uZTogWm9uZUlkKSA9IHN0YW1wLmZvcm1hdChJbnN0YW50Lm9mRXBvY2hNaWxsaShlcG9jaE1pbGxpcykuYXRab25lKHpvbmUpKQp9Cg==
+package dev.huecoder.md3agent.data.chat
+
+import dev.huecoder.md3agent.ui.text.QuoteMarks
+import dev.huecoder.md3agent.data.attachments.Attachment
+import dev.huecoder.md3agent.data.db.MessageEntity
+import dev.huecoder.md3agent.data.db.MessageRole
+import java.time.Instant
+import java.time.ZoneId
+import java.time.format.DateTimeFormatter
+
+object ChatTranscript {
+    private val stamp = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm")
+
+    fun markdown(title: String, messages: List<MessageEntity>, zone: ZoneId = ZoneId.systemDefault()): String = buildString {
+        append("# ").append(title).append("\n\n")
+        spoken(messages).forEach { message ->
+            append("## ").append(speaker(message.role)).append(" · ").append(format(message.createdAt, zone)).append("\n\n")
+            append(message.content.trim()).append("\n")
+            attachmentNames(message).takeIf { it.isNotEmpty() }?.let { append("\n_Attachments: ").append(it.joinToString()).append("_\n") }
+            append("\n")
+        }
+    }.trimEnd() + "\n"
+
+    fun excerpt(messages: List<MessageEntity>, maxCharsPerMessage: Int, zone: ZoneId = ZoneId.systemDefault()): String =
+        spoken(messages).joinToString("\n\n") { message ->
+            val text = QuoteMarks.expand(message.content).trim()
+            val clipped = if (text.length > maxCharsPerMessage) text.take(maxCharsPerMessage) + " [...]" else text
+            val files = attachmentNames(message).takeIf { it.isNotEmpty() }?.joinToString(prefix = " [files: ", postfix = "]").orEmpty()
+            "[${format(message.createdAt, zone)}] ${speaker(message.role)}: $clipped$files"
+        }
+
+    fun spoken(messages: List<MessageEntity>): List<MessageEntity> =
+        messages.filter { (it.role == MessageRole.USER || it.role == MessageRole.ASSISTANT) && (it.content.isNotBlank() || it.attachmentsJson != null) }
+
+    private fun attachmentNames(message: MessageEntity) = Attachment.decode(message.attachmentsJson).map { it.name }
+
+    private fun speaker(role: MessageRole) = if (role == MessageRole.USER) "User" else "Assistant"
+
+    private fun format(epochMillis: Long, zone: ZoneId) = stamp.format(Instant.ofEpochMilli(epochMillis).atZone(zone))
+}

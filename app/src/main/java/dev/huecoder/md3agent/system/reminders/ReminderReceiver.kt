@@ -1,1 +1,37 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnJlbWluZGVycwoKaW1wb3J0IGFuZHJvaWQuYXBwLkFsYXJtTWFuYWdlcgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkJyb2FkY2FzdFJlY2VpdmVyCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LkFwcAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAoKY2xhc3MgUmVtaW5kZXJSZWNlaXZlciA6IEJyb2FkY2FzdFJlY2VpdmVyKCkgewogICAgb3ZlcnJpZGUgZnVuIG9uUmVjZWl2ZShjb250ZXh0OiBDb250ZXh0LCBpbnRlbnQ6IEludGVudCkgewogICAgICAgIHZhbCBjb250YWluZXIgPSAoY29udGV4dC5hcHBsaWNhdGlvbkNvbnRleHQgYXMgQXBwKS5jb250YWluZXIKICAgICAgICB2YWwgcmVtaW5kZXJzID0gY29udGFpbmVyLnJlbWluZGVycwogICAgICAgIHZhbCB3b3JrOiBzdXNwZW5kICgpIC0+IFVuaXQgPSB3aGVuIChpbnRlbnQuYWN0aW9uKSB7CiAgICAgICAgICAgIEFDVElPTl9GSVJFIC0+IFJlbWluZGVyQWxhcm1zLnJlbWluZGVySWQoaW50ZW50KT8ubGV0IHsgaWQgLT4geyByZW1pbmRlcnMuZmlyZShpZCkgfSB9ID86IHJldHVybgogICAgICAgICAgICBJbnRlbnQuQUNUSU9OX0JPT1RfQ09NUExFVEVELAogICAgICAgICAgICBJbnRlbnQuQUNUSU9OX01ZX1BBQ0tBR0VfUkVQTEFDRUQsCiAgICAgICAgICAgIEludGVudC5BQ1RJT05fVElNRV9DSEFOR0VELAogICAgICAgICAgICBJbnRlbnQuQUNUSU9OX1RJTUVaT05FX0NIQU5HRUQsCiAgICAgICAgICAgIEFsYXJtTWFuYWdlci5BQ1RJT05fU0NIRURVTEVfRVhBQ1RfQUxBUk1fUEVSTUlTU0lPTl9TVEFURV9DSEFOR0VELAogICAgICAgICAgICAtPiByZW1pbmRlcnM6OnJlc3RvcmUKICAgICAgICAgICAgZWxzZSAtPiByZXR1cm4KICAgICAgICB9CiAgICAgICAgdmFsIHBlbmRpbmcgPSBnb0FzeW5jKCkKICAgICAgICBjb250YWluZXIuYXBwbGljYXRpb25TY29wZS5sYXVuY2ggewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgd29yaygpCiAgICAgICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgICAgICBwZW5kaW5nLmZpbmlzaCgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIEFDVElPTl9GSVJFID0gImRldi5odWVjb2Rlci5tZDNhZ2VudC5hY3Rpb24uRklSRV9SRU1JTkRFUiIKICAgIH0KfQo=
+package dev.huecoder.md3agent.system.reminders
+
+import android.app.AlarmManager
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import dev.huecoder.md3agent.App
+import kotlinx.coroutines.launch
+
+class ReminderReceiver : BroadcastReceiver() {
+    override fun onReceive(context: Context, intent: Intent) {
+        val container = (context.applicationContext as App).container
+        val reminders = container.reminders
+        val work: suspend () -> Unit = when (intent.action) {
+            ACTION_FIRE -> ReminderAlarms.reminderId(intent)?.let { id -> { reminders.fire(id) } } ?: return
+            Intent.ACTION_BOOT_COMPLETED,
+            Intent.ACTION_MY_PACKAGE_REPLACED,
+            Intent.ACTION_TIME_CHANGED,
+            Intent.ACTION_TIMEZONE_CHANGED,
+            AlarmManager.ACTION_SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED,
+            -> reminders::restore
+            else -> return
+        }
+        val pending = goAsync()
+        container.applicationScope.launch {
+            try {
+                work()
+            } finally {
+                pending.finish()
+            }
+        }
+    }
+
+    companion object {
+        const val ACTION_FIRE = "dev.huecoder.md3agent.action.FIRE_REMINDER"
+    }
+}

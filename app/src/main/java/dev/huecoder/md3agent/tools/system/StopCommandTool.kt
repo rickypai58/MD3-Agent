@@ -1,1 +1,37 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuc3lzdGVtCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuVG9vbFNldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlRvb2xTcGVjCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuQ29udGV4dHVhbFRvb2wKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5Ub29sQ29udGV4dAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2xBcmd1bWVudEV4Y2VwdGlvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2xPdXRjb21lCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuaW50ZWdlclByb3BlcnR5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMub2JqZWN0U2NoZW1hCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMub3B0aW9uYWxJbnQKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25PYmplY3QKCmNsYXNzIFN0b3BDb21tYW5kVG9vbCA6IENvbnRleHR1YWxUb29sIHsKICAgIG92ZXJyaWRlIHZhbCBzcGVjID0gVG9vbFNwZWMoCiAgICAgICAgbmFtZSA9IE5BTUUsCiAgICAgICAgZGVzY3JpcHRpb24gPSAiU3RvcHMgYSBjb21tYW5kIHRoYXQgJHtSdW5Db21tYW5kVG9vbC5OQU1FfSBtb3ZlZCB0byB0aGUgYmFja2dyb3VuZC4gUGFzcyB0aGUgaWQgaXQgcmVwb3J0ZWQuIiwKICAgICAgICBwYXJhbWV0ZXJzID0gb2JqZWN0U2NoZW1hKHJlcXVpcmVkID0gbGlzdE9mKCJpZCIpKSB7CiAgICAgICAgICAgIGludGVnZXJQcm9wZXJ0eSgiaWQiLCAiQmFja2dyb3VuZCBjb21tYW5kIGlkIiwgMSwgTUFYX0lEKQogICAgICAgIH0sCiAgICApCgogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gZXhlY3V0ZShhcmd1bWVudHM6IEpzb25PYmplY3QsIHNldHRpbmdzOiBUb29sU2V0dGluZ3MsIGNvbnRleHQ6IFRvb2xDb250ZXh0KTogVG9vbE91dGNvbWUgewogICAgICAgIHZhbCBpZCA9IGFyZ3VtZW50cy5vcHRpb25hbEludCgiaWQiKSA/OiB0aHJvdyBUb29sQXJndW1lbnRFeGNlcHRpb24oIkFuIGludGVnZXIgcGFyYW1ldGVyICdpZCcgaXMgcmVxdWlyZWQiKQogICAgICAgIHZhbCBjb21tYW5kcyA9IGNvbnRleHQuY29tbWFuZHMgPzogcmV0dXJuIFRvb2xPdXRjb21lLmVycm9yKCJCYWNrZ3JvdW5kIGNvbW1hbmRzIGFyZSB1bmF2YWlsYWJsZSBoZXJlIikKICAgICAgICByZXR1cm4gaWYgKGNvbW1hbmRzLnN0b3AoY29udGV4dC5jaGF0SWQsIGlkKSkgewogICAgICAgICAgICBUb29sT3V0Y29tZSgiU3RvcHBlZCBiYWNrZ3JvdW5kIGNvbW1hbmQgIyRpZCIpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgVG9vbE91dGNvbWUuZXJyb3IoIk5vIHJ1bm5pbmcgYmFja2dyb3VuZCBjb21tYW5kICMkaWQgaW4gdGhpcyBjaGF0IikKICAgICAgICB9CiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIE5BTUUgPSAic3RvcF9jb21tYW5kIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9JRCA9IDFfMDAwXzAwMAogICAgfQp9Cg==
+package dev.huecoder.md3agent.tools.system
+
+import dev.huecoder.md3agent.data.settings.ToolSettings
+import dev.huecoder.md3agent.llm.ToolSpec
+import dev.huecoder.md3agent.tools.ContextualTool
+import dev.huecoder.md3agent.tools.ToolContext
+import dev.huecoder.md3agent.tools.ToolArgumentException
+import dev.huecoder.md3agent.tools.ToolOutcome
+import dev.huecoder.md3agent.tools.integerProperty
+import dev.huecoder.md3agent.tools.objectSchema
+import dev.huecoder.md3agent.tools.optionalInt
+import kotlinx.serialization.json.JsonObject
+
+class StopCommandTool : ContextualTool {
+    override val spec = ToolSpec(
+        name = NAME,
+        description = "Stops a command that ${RunCommandTool.NAME} moved to the background. Pass the id it reported.",
+        parameters = objectSchema(required = listOf("id")) {
+            integerProperty("id", "Background command id", 1, MAX_ID)
+        },
+    )
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings, context: ToolContext): ToolOutcome {
+        val id = arguments.optionalInt("id") ?: throw ToolArgumentException("An integer parameter 'id' is required")
+        val commands = context.commands ?: return ToolOutcome.error("Background commands are unavailable here")
+        return if (commands.stop(context.chatId, id)) {
+            ToolOutcome("Stopped background command #$id")
+        } else {
+            ToolOutcome.error("No running background command #$id in this chat")
+        }
+    }
+
+    companion object {
+        const val NAME = "stop_command"
+        private const val MAX_ID = 1_000_000
+    }
+}

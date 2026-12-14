@@ -1,1 +1,40 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxSZXNvdXJjZXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLk1hdGVyaWFsU3ltYm9scwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLk1vZGVsX3RyYWluaW5nCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUubW9kZWxzLk9wdGlvblBpY2tlclNoZWV0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5tb2RlbHMuUGlja2VyUGFnZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5tb2RlbHMuTW9kZWxJbmZvCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLm1vZGVscy5Nb2RlbFJvbGVzCgpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gRW1iZWRkaW5nTW9kZWxTaGVldCgKICAgIHNlbGVjdGVkSWQ6IFN0cmluZywKICAgIG1vZGVsczogTG9hZGVkPE1vZGVsSW5mbz4sCiAgICBvblBpY2s6IChTdHJpbmcpIC0+IFVuaXQsCiAgICBvblJlZnJlc2g6ICgpIC0+IFVuaXQsCiAgICBvbkRpc21pc3M6ICgpIC0+IFVuaXQsCikgewogICAgdmFsIHJlc291cmNlcyA9IExvY2FsUmVzb3VyY2VzLmN1cnJlbnQKICAgIHZhbCBsYWJlbHMgPSByZW1lbWJlcihyZXNvdXJjZXMpIHsgT3B0aW9uTGFiZWxzKHJlc291cmNlcykgfQogICAgdmFsIHNwbGl0ID0gcmVtZW1iZXIobW9kZWxzLml0ZW1zKSB7IE1vZGVsUm9sZXMuZW1iZWRkaW5nKG1vZGVscy5pdGVtcykgfQogICAgdmFsIHBhZ2UgPSBQaWNrZXJQYWdlKAogICAgICAgIHRpdGxlID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcubWVtb3J5X21vZGVsKSwKICAgICAgICBpY29uID0gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuTW9kZWxfdHJhaW5pbmcsCiAgICAgICAgc2VsZWN0ZWRJZCA9IHNlbGVjdGVkSWQsCiAgICAgICAgb3B0aW9ucyA9IHJlbWVtYmVyKHNwbGl0LCBsYWJlbHMpIHsgc3BsaXQuc3VnZ2VzdGVkLm1hcChsYWJlbHM6Om1vZGVsKSB9LAogICAgICAgIG1vcmVPcHRpb25zID0gcmVtZW1iZXIoc3BsaXQsIGxhYmVscykgeyBzcGxpdC5vdGhlcnMubWFwKGxhYmVsczo6bW9kZWwpIH0sCiAgICAgICAgY291bnRMYWJlbCA9IFIucGx1cmFscy5tb2RlbF9waWNrZXJfY291bnQsCiAgICAgICAgZW1wdHlIaW50ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcucGlja2VyX21vZGVsc19lbXB0eSksCiAgICAgICAgbG9hZGluZyA9IG1vZGVscy5sb2FkaW5nLAogICAgICAgIGVycm9yID0gbW9kZWxzLmVycm9yLAogICAgICAgIG9uUmVmcmVzaCA9IG9uUmVmcmVzaCwKICAgICAgICBvblBpY2sgPSB7IG9wdGlvbiAtPiBvblBpY2sob3B0aW9uLmlkKSB9LAogICAgKQogICAgT3B0aW9uUGlja2VyU2hlZXQodGFicyA9IGxpc3RPZihwYWdlKSwgaW5pdGlhbFRhYiA9IDAsIG9uRGlzbWlzcyA9IG9uRGlzbWlzcykKfQo=
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.platform.LocalResources
+import androidx.compose.ui.res.stringResource
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Model_training
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.feature.models.OptionPickerSheet
+import dev.huecoder.md3agent.feature.models.PickerPage
+import dev.huecoder.md3agent.llm.models.ModelInfo
+import dev.huecoder.md3agent.llm.models.ModelRoles
+
+@Composable
+internal fun EmbeddingModelSheet(
+    selectedId: String,
+    models: Loaded<ModelInfo>,
+    onPick: (String) -> Unit,
+    onRefresh: () -> Unit,
+    onDismiss: () -> Unit,
+) {
+    val resources = LocalResources.current
+    val labels = remember(resources) { OptionLabels(resources) }
+    val split = remember(models.items) { ModelRoles.embedding(models.items) }
+    val page = PickerPage(
+        title = stringResource(R.string.memory_model),
+        icon = MaterialSymbols.Rounded.Model_training,
+        selectedId = selectedId,
+        options = remember(split, labels) { split.suggested.map(labels::model) },
+        moreOptions = remember(split, labels) { split.others.map(labels::model) },
+        countLabel = R.plurals.model_picker_count,
+        emptyHint = stringResource(R.string.picker_models_empty),
+        loading = models.loading,
+        error = models.error,
+        onRefresh = onRefresh,
+        onPick = { option -> onPick(option.id) },
+    )
+    OptionPickerSheet(tabs = listOf(page), initialTab = 0, onDismiss = onDismiss)
+}

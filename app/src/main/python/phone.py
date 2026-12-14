@@ -1,1 +1,320 @@
-aW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCByZQppbXBvcnQgcnVucHkKaW1wb3J0IHN5cwppbXBvcnQgdGhyZWFkaW5nCmltcG9ydCB0aW1lCgpQT0xMX1NFQ09ORFMgPSAwLjAzCk1JTExJUyA9IDEwMDAKTUFYX1dBSVRfTVMgPSAxMDAwMApMQUJFTF9TRVBBUkFUT1IgPSAiIMK3ICIKUk9VVElORVNfRElSRUNUT1JZID0gInJvdXRpbmVzIgpST1VUSU5FX05BTUUgPSByZS5jb21waWxlKHIiW0EtWmEtejAtOV8tXSsiKQpOT1RfQUxMT1dFRCA9ICgKICAgICJQeXRob24gaXMgbm90IGFsbG93ZWQgdG8gY29udHJvbCB0aGUgcGhvbmUuICIKICAgICJUdXJuIG9uICdQeXRob24gY2FuIGNvbnRyb2wgdGhlIHBob25lJyBpbiBTZXR0aW5ncyA+IFBob25lIHVzZS4iCikKCl9sb2NhbCA9IHRocmVhZGluZy5sb2NhbCgpCgoKY2xhc3MgUGhvbmVFcnJvcihFeGNlcHRpb24pOgogICAgcGFzcwoKCmNsYXNzIENhbmNlbGxlZChLZXlib2FyZEludGVycnVwdCk6CiAgICBwYXNzCgoKZGVmIGF0dGFjaChicmlkZ2UpOgogICAgX2xvY2FsLmJyaWRnZSA9IGJyaWRnZQoKCmRlZiBkZXRhY2goKToKICAgIF9sb2NhbC5icmlkZ2UgPSBOb25lCgoKZGVmIF9icmlkZ2UoKToKICAgIGJyaWRnZSA9IGdldGF0dHIoX2xvY2FsLCAiYnJpZGdlIiwgTm9uZSkKICAgIGlmIGJyaWRnZSBpcyBOb25lOgogICAgICAgIHJhaXNlIFBlcm1pc3Npb25FcnJvcihOT1RfQUxMT1dFRCkKICAgIHJldHVybiBicmlkZ2UKCgpkZWYgX2NhbGwob3BlcmF0aW9uLCBwYXlsb2FkKToKICAgIGJyaWRnZSA9IF9icmlkZ2UoKQogICAgaGFuZGxlID0gYnJpZGdlLmJlZ2luKG9wZXJhdGlvbiwganNvbi5kdW1wcyhwYXlsb2FkKSkKICAgIHJlcGx5ID0gYnJpZGdlLnBvbGwoaGFuZGxlKQogICAgd2hpbGUgcmVwbHkgaXMgTm9uZToKICAgICAgICB0aW1lLnNsZWVwKFBPTExfU0VDT05EUykKICAgICAgICByZXBseSA9IGJyaWRnZS5wb2xsKGhhbmRsZSkKICAgIGRhdGEgPSBqc29uLmxvYWRzKHN0cihyZXBseSkpCiAgICBpZiBkYXRhLmdldCgiY2FuY2VsbGVkIik6CiAgICAgICAgcmFpc2UgQ2FuY2VsbGVkKGRhdGEuZ2V0KCJlcnJvciIsICJTdG9wcGVkIikpCiAgICBpZiAiZXJyb3IiIGluIGRhdGE6CiAgICAgICAgcmFpc2UgUGhvbmVFcnJvcihkYXRhWyJlcnJvciJdKQogICAgcmV0dXJuIGRhdGEKCgpjbGFzcyBFbGVtZW50OgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGRhdGEpOgogICAgICAgIHNlbGYubnVtYmVyID0gZGF0YVsibnVtYmVyIl0KICAgICAgICBzZWxmLnJvbGUgPSBkYXRhWyJyb2xlIl0KICAgICAgICBzZWxmLmxhYmVsID0gZGF0YVsibGFiZWwiXQogICAgICAgIHNlbGYueCA9IGRhdGFbIngiXQogICAgICAgIHNlbGYueSA9IGRhdGFbInkiXQogICAgICAgIHNlbGYubGVmdCA9IGRhdGFbImxlZnQiXQogICAgICAgIHNlbGYudG9wID0gZGF0YVsidG9wIl0KICAgICAgICBzZWxmLnJpZ2h0ID0gZGF0YVsicmlnaHQiXQogICAgICAgIHNlbGYuYm90dG9tID0gZGF0YVsiYm90dG9tIl0KICAgICAgICBzZWxmLmNsaWNrYWJsZSA9IGRhdGFbImNsaWNrYWJsZSJdCiAgICAgICAgc2VsZi5lZGl0YWJsZSA9IGRhdGFbImVkaXRhYmxlIl0KICAgICAgICBzZWxmLnNjcm9sbGFibGUgPSBkYXRhWyJzY3JvbGxhYmxlIl0KICAgICAgICBzZWxmLmNoZWNrZWQgPSBkYXRhWyJjaGVja2VkIl0KICAgICAgICBzZWxmLmZvY3VzZWQgPSBkYXRhWyJmb2N1c2VkIl0KICAgICAgICBzZWxmLmlkID0gZGF0YVsiaWQiXQogICAgICAgIHNlbGYucGFydGlhbCA9IGRhdGFbInBhcnRpYWwiXQoKICAgIGRlZiBtYXRjaGVzKHNlbGYsIHRleHQ9Tm9uZSwgaWQ9Tm9uZSwgcm9sZT1Ob25lLCBleGFjdD1GYWxzZSk6CiAgICAgICAgaWYgdGV4dCBpcyBub3QgTm9uZToKICAgICAgICAgICAgd2FudGVkID0gdGV4dC5sb3dlcigpCiAgICAgICAgICAgIGlmIGV4YWN0OgogICAgICAgICAgICAgICAgcGFydHMgPSBbcGFydC5zdHJpcCgpLmxvd2VyKCkgZm9yIHBhcnQgaW4gc2VsZi5sYWJlbC5zcGxpdChMQUJFTF9TRVBBUkFUT1IpXQogICAgICAgICAgICAgICAgaWYgd2FudGVkIG5vdCBpbiBwYXJ0czoKICAgICAgICAgICAgICAgICAgICByZXR1cm4gRmFsc2UKICAgICAgICAgICAgZWxpZiB3YW50ZWQgbm90IGluIHNlbGYubGFiZWwubG93ZXIoKToKICAgICAgICAgICAgICAgIHJldHVybiBGYWxzZQogICAgICAgIGlmIGlkIGlzIG5vdCBOb25lIGFuZCAoc2VsZi5pZCBvciAiIikubG93ZXIoKSAhPSBpZC5zcGxpdCgiOmlkLyIpWy0xXS5sb3dlcigpOgogICAgICAgICAgICByZXR1cm4gRmFsc2UKICAgICAgICBpZiByb2xlIGlzIG5vdCBOb25lIGFuZCBzZWxmLnJvbGUubG93ZXIoKSAhPSByb2xlLmxvd2VyKCk6CiAgICAgICAgICAgIHJldHVybiBGYWxzZQogICAgICAgIHJldHVybiBUcnVlCgogICAgZGVmIF9fcmVwcl9fKHNlbGYpOgogICAgICAgIHJldHVybiBmIlt7c2VsZi5udW1iZXJ9XSB7c2VsZi5yb2xlfSB7c2VsZi5sYWJlbCFyfSBAe3NlbGYueH0se3NlbGYueX0iCgoKY2xhc3MgU2NyZWVuOgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGRhdGEpOgogICAgICAgIHNlbGYuYXBwID0gZGF0YVsiYXBwIl0KICAgICAgICBzZWxmLndpZHRoID0gZGF0YVsid2lkdGgiXQogICAgICAgIHNlbGYuaGVpZ2h0ID0gZGF0YVsiaGVpZ2h0Il0KICAgICAgICBzZWxmLnRleHQgPSBkYXRhWyJ0ZXh0Il0KICAgICAgICBzZWxmLmVsZW1lbnRzID0gW0VsZW1lbnQoaXRlbSkgZm9yIGl0ZW0gaW4gZGF0YVsiZWxlbWVudHMiXV0KCiAgICBkZWYgZmluZChzZWxmLCB0ZXh0PU5vbmUsIGlkPU5vbmUsIHJvbGU9Tm9uZSwgZXhhY3Q9RmFsc2UpOgogICAgICAgIHJldHVybiBbZWxlbWVudCBmb3IgZWxlbWVudCBpbiBzZWxmLmVsZW1lbnRzIGlmIGVsZW1lbnQubWF0Y2hlcyh0ZXh0LCBpZCwgcm9sZSwgZXhhY3QpXQoKICAgIGRlZiBoYXMoc2VsZiwgdGV4dCwgZXhhY3Q9RmFsc2UpOgogICAgICAgIHJldHVybiBib29sKHNlbGYuZmluZCh0ZXh0PXRleHQsIGV4YWN0PWV4YWN0KSkKCiAgICBkZWYgX19zdHJfXyhzZWxmKToKICAgICAgICByZXR1cm4gc2VsZi50ZXh0CgoKY2xhc3MgUmVzdWx0OgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGRhdGEpOgogICAgICAgIHNlbGYub2sgPSBkYXRhWyJvayJdCiAgICAgICAgc2VsZi50ZXh0ID0gZGF0YS5nZXQoInRleHQiLCAiIikKICAgICAgICBzZWxmLmNoYW5nZWQgPSBkYXRhLmdldCgiY2hhbmdlZCIpCiAgICAgICAgc2VsZi5zY3JlZW4gPSBkYXRhLmdldCgic2NyZWVuIikKCiAgICBkZWYgX19ib29sX18oc2VsZik6CiAgICAgICAgcmV0dXJuIHNlbGYub2sKCiAgICBkZWYgX19zdHJfXyhzZWxmKToKICAgICAgICByZXR1cm4gc2VsZi50ZXh0CgoKZGVmIF9zZWxlY3Rvcih0ZXh0LCBpZCwgcm9sZSwgZXhhY3QsIGluZGV4KToKICAgIHNlbGVjdG9yID0ge30KICAgIGlmIHRleHQgaXMgbm90IE5vbmU6CiAgICAgICAgc2VsZWN0b3JbInRleHQiXSA9IHRleHQKICAgIGlmIGlkIGlzIG5vdCBOb25lOgogICAgICAgIHNlbGVjdG9yWyJpZCJdID0gaWQKICAgIGlmIHJvbGUgaXMgbm90IE5vbmU6CiAgICAgICAgc2VsZWN0b3JbInJvbGUiXSA9IHJvbGUKICAgIGlmIGV4YWN0OgogICAgICAgIHNlbGVjdG9yWyJleGFjdCJdID0gVHJ1ZQogICAgaWYgaW5kZXggaXMgbm90IE5vbmU6CiAgICAgICAgc2VsZWN0b3JbImluZGV4Il0gPSBpbmRleAogICAgcmV0dXJuIHNlbGVjdG9yCgoKZGVmIF9uYW1lZCh0YXJnZXQsIHRleHQpOgogICAgaWYgaXNpbnN0YW5jZSh0YXJnZXQsIHN0cik6CiAgICAgICAgaWYgdGV4dCBpcyBub3QgTm9uZToKICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigiUGFzcyB0aGUgdGV4dCBlaXRoZXIgYXMgdGhlIHRhcmdldCBvciBhcyB0ZXh0PSwgbm90IGJvdGgiKQogICAgICAgIHJldHVybiB0YXJnZXQKICAgIHJldHVybiB0ZXh0CgoKZGVmIF9haW0odGFyZ2V0LCB0ZXh0LCBpZCwgcm9sZSwgZXhhY3QsIGluZGV4KToKICAgIGlmIGlzaW5zdGFuY2UodGFyZ2V0LCBFbGVtZW50KToKICAgICAgICByZXR1cm4geyJlbGVtZW50IjogdGFyZ2V0Lm51bWJlcn0KICAgIGlmIGlzaW5zdGFuY2UodGFyZ2V0LCBpbnQpIGFuZCBub3QgaXNpbnN0YW5jZSh0YXJnZXQsIGJvb2wpOgogICAgICAgIHJldHVybiB7ImVsZW1lbnQiOiB0YXJnZXR9CiAgICBpZiBpc2luc3RhbmNlKHRhcmdldCwgZGljdCk6CiAgICAgICAgcmV0dXJuIHsidGFyZ2V0IjogZGljdCh0YXJnZXQpfQogICAgaWYgdGFyZ2V0IGlzIG5vdCBOb25lIGFuZCBub3QgaXNpbnN0YW5jZSh0YXJnZXQsIHN0cik6CiAgICAgICAgcmFpc2UgVHlwZUVycm9yKCJBIHRhcmdldCBpcyBhIHRleHQsIGFuIGVsZW1lbnQgbnVtYmVyLCBhbiBFbGVtZW50IG9yIGEgZGljdCB3aXRoIHRleHQsIGlkIGFuZCByb2xlIikKICAgIHNlbGVjdG9yID0gX3NlbGVjdG9yKF9uYW1lZCh0YXJnZXQsIHRleHQpLCBpZCwgcm9sZSwgZXhhY3QsIGluZGV4KQogICAgcmV0dXJuIHsidGFyZ2V0Ijogc2VsZWN0b3J9IGlmIHNlbGVjdG9yIGVsc2Uge30KCgpkZWYgX3JlcXVpcmVkX2FpbShhY3Rpb24sIHRhcmdldCwgdGV4dCwgaWQsIHJvbGUsIGV4YWN0LCBpbmRleCk6CiAgICBhaW0gPSBfYWltKHRhcmdldCwgdGV4dCwgaWQsIHJvbGUsIGV4YWN0LCBpbmRleCkKICAgIGlmIG5vdCBhaW06CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmInthY3Rpb259IG5lZWRzIGEgdGFyZ2V0OiBhIHRleHQsIGFuIGVsZW1lbnQgbnVtYmVyLCBvciBpZD0gb3Igcm9sZT0iKQogICAgcmV0dXJuIGFpbQoKCmRlZiBfcG9pbnQocG9pbnQpOgogICAgaWYgcG9pbnQgaXMgTm9uZToKICAgICAgICByZXR1cm4gTm9uZQogICAgeCwgeSA9IHBvaW50CiAgICByZXR1cm4geyJ4IjogaW50KHgpLCAieSI6IGludCh5KX0KCgpkZWYgX21pbGxpcyhzZWNvbmRzKToKICAgIHJldHVybiBOb25lIGlmIHNlY29uZHMgaXMgTm9uZSBlbHNlIGludChzZWNvbmRzICogTUlMTElTKQoKCmRlZiBfYWN0KGFjdGlvbiwgc2F5PU5vbmUsIHN0cmljdD1UcnVlLCAqKmZpZWxkcyk6CiAgICByZXF1ZXN0ID0geyJhY3Rpb24iOiBhY3Rpb24sICJvYnNlcnZlIjogIm5vbmUifQogICAgcmVxdWVzdC51cGRhdGUoe2tleTogdmFsdWUgZm9yIGtleSwgdmFsdWUgaW4gZmllbGRzLml0ZW1zKCkgaWYgdmFsdWUgaXMgbm90IE5vbmV9KQogICAgaWYgc2F5IGlzIG5vdCBOb25lOgogICAgICAgIHJlcXVlc3RbInNheSJdID0gc2F5CiAgICByZXN1bHQgPSBSZXN1bHQoX2NhbGwoImFjdCIsIHJlcXVlc3QpKQogICAgaWYgc3RyaWN0IGFuZCBub3QgcmVzdWx0Lm9rOgogICAgICAgIHJhaXNlIFBob25lRXJyb3IocmVzdWx0LnRleHQpCiAgICByZXR1cm4gcmVzdWx0CgoKZGVmIHNjcmVlbigqLCB0ZXh0PU5vbmUsIGlkPU5vbmUsIHJvbGU9Tm9uZSwgZXhhY3Q9RmFsc2UsIGluZGV4PU5vbmUsIGRldGFpbGVkPUZhbHNlLCBzYXk9Tm9uZSk6CiAgICBwYXlsb2FkID0geyJkZXRhaWxlZCI6IGRldGFpbGVkfQogICAgc2VsZWN0b3IgPSBfc2VsZWN0b3IodGV4dCwgaWQsIHJvbGUsIGV4YWN0LCBpbmRleCkKICAgIGlmIHNlbGVjdG9yOgogICAgICAgIHBheWxvYWRbImZpbmQiXSA9IHNlbGVjdG9yCiAgICBpZiBzYXkgaXMgbm90IE5vbmU6CiAgICAgICAgcGF5bG9hZFsic2F5Il0gPSBzYXkKICAgIHJldHVybiBTY3JlZW4oX2NhbGwoInNjcmVlbiIsIHBheWxvYWQpKQoKCmRlZiBmaW5kKHRleHQ9Tm9uZSwgKiwgaWQ9Tm9uZSwgcm9sZT1Ob25lLCBleGFjdD1GYWxzZSwgaW5kZXg9Tm9uZSk6CiAgICBpZiB0ZXh0IGlzIE5vbmUgYW5kIGlkIGlzIE5vbmUgYW5kIHJvbGUgaXMgTm9uZToKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKCJmaW5kIG5lZWRzIGEgdGV4dCwgYW4gaWQgb3IgYSByb2xlIikKICAgIHJldHVybiBzY3JlZW4odGV4dD10ZXh0LCBpZD1pZCwgcm9sZT1yb2xlLCBleGFjdD1leGFjdCwgaW5kZXg9aW5kZXgpLmVsZW1lbnRzCgoKZGVmIGV4aXN0cyh0ZXh0PU5vbmUsICosIGlkPU5vbmUsIHJvbGU9Tm9uZSwgZXhhY3Q9RmFsc2UpOgogICAgcmV0dXJuIGJvb2woZmluZCh0ZXh0LCBpZD1pZCwgcm9sZT1yb2xlLCBleGFjdD1leGFjdCkpCgoKZGVmIHRhcCh0YXJnZXQ9Tm9uZSwgKiwgdGV4dD1Ob25lLCBpZD1Ob25lLCByb2xlPU5vbmUsIGV4YWN0PUZhbHNlLCBpbmRleD1Ob25lLCBzYXk9Tm9uZSk6CiAgICByZXR1cm4gX2FjdCgidGFwIiwgc2F5LCAqKl9yZXF1aXJlZF9haW0oInRhcCIsIHRhcmdldCwgdGV4dCwgaWQsIHJvbGUsIGV4YWN0LCBpbmRleCkpCgoKZGVmIGxvbmdfcHJlc3ModGFyZ2V0PU5vbmUsICosIHRleHQ9Tm9uZSwgaWQ9Tm9uZSwgcm9sZT1Ob25lLCBleGFjdD1GYWxzZSwgaW5kZXg9Tm9uZSwgc2F5PU5vbmUpOgogICAgcmV0dXJuIF9hY3QoImxvbmdfcHJlc3MiLCBzYXksICoqX3JlcXVpcmVkX2FpbSgibG9uZ19wcmVzcyIsIHRhcmdldCwgdGV4dCwgaWQsIHJvbGUsIGV4YWN0LCBpbmRleCkpCgoKZGVmIGRvdWJsZV90YXAodGFyZ2V0PU5vbmUsICosIHRleHQ9Tm9uZSwgaWQ9Tm9uZSwgcm9sZT1Ob25lLCBleGFjdD1GYWxzZSwgaW5kZXg9Tm9uZSwgc2F5PU5vbmUpOgogICAgcmV0dXJuIF9hY3QoImRvdWJsZV90YXAiLCBzYXksICoqX3JlcXVpcmVkX2FpbSgiZG91YmxlX3RhcCIsIHRhcmdldCwgdGV4dCwgaWQsIHJvbGUsIGV4YWN0LCBpbmRleCkpCgoKZGVmIHRhcF9hdCh4LCB5LCBzYXk9Tm9uZSk6CiAgICByZXR1cm4gX2FjdCgidGFwX2F0Iiwgc2F5LCB4PWludCh4KSwgeT1pbnQoeSkpCgoKZGVmIHR5cGVfdGV4dCh0ZXh0LCB0YXJnZXQ9Tm9uZSwgKiwgaWQ9Tm9uZSwgcm9sZT1Ob25lLCBleGFjdD1GYWxzZSwgaW5kZXg9Tm9uZSwgc3VibWl0PUZhbHNlLCBzYXk9Tm9uZSk6CiAgICByZXR1cm4gX2FjdCgidHlwZSIsIHNheSwgdGV4dD10ZXh0LCBzdWJtaXQ9VHJ1ZSBpZiBzdWJtaXQgZWxzZSBOb25lLCAqKl9haW0odGFyZ2V0LCBOb25lLCBpZCwgcm9sZSwgZXhhY3QsIGluZGV4KSkKCgpkZWYgc2Nyb2xsKGRpcmVjdGlvbiwgdGFyZ2V0PU5vbmUsICosIHRleHQ9Tm9uZSwgaWQ9Tm9uZSwgcm9sZT1Ob25lLCBleGFjdD1GYWxzZSwgaW5kZXg9Tm9uZSwgc2F5PU5vbmUpOgogICAgcmV0dXJuIF9hY3QoInNjcm9sbCIsIHNheSwgZGlyZWN0aW9uPWRpcmVjdGlvbiwgKipfYWltKHRhcmdldCwgdGV4dCwgaWQsIHJvbGUsIGV4YWN0LCBpbmRleCkpCgoKZGVmIHNjcm9sbF90byh0YXJnZXQ9Tm9uZSwgKiwgdGV4dD1Ob25lLCBpZD1Ob25lLCByb2xlPU5vbmUsIGV4YWN0PUZhbHNlLCBpbmRleD1Ob25lLCBkaXJlY3Rpb249Tm9uZSwgbWF4X3N3aXBlcz1Ob25lLCBzYXk9Tm9uZSk6CiAgICBhaW0gPSBfcmVxdWlyZWRfYWltKCJzY3JvbGxfdG8iLCB0YXJnZXQsIHRleHQsIGlkLCByb2xlLCBleGFjdCwgaW5kZXgpCiAgICBpZiAidGFyZ2V0IiBub3QgaW4gYWltOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoInNjcm9sbF90byBsb29rcyBmb3IgdGV4dCwgYW4gaWQgb3IgYSByb2xlLCBub3QgZm9yIGFuIGVsZW1lbnQgbnVtYmVyIikKICAgIHJldHVybiBfYWN0KCJzY3JvbGxfdG8iLCBzYXksIGRpcmVjdGlvbj1kaXJlY3Rpb24sIG1heF9zd2lwZXM9bWF4X3N3aXBlcywgKiphaW0pCgoKZGVmIHN3aXBlKGRpcmVjdGlvbj1Ob25lLCAqLCBzdGFydD1Ob25lLCBlbmQ9Tm9uZSwgZGlzdGFuY2U9Tm9uZSwgZHVyYXRpb249Tm9uZSwgc2F5PU5vbmUpOgogICAgZmllbGRzID0geyJkaXJlY3Rpb24iOiBkaXJlY3Rpb24sICJkaXN0YW5jZSI6IGRpc3RhbmNlLCAiZHVyYXRpb25fbXMiOiBfbWlsbGlzKGR1cmF0aW9uKSwgImZyb20iOiBfcG9pbnQoc3RhcnQpLCAidG8iOiBfcG9pbnQoZW5kKX0KICAgIHJldHVybiBfYWN0KCJzd2lwZSIsIHNheSwgKipmaWVsZHMpCgoKZGVmIGRyYWcocG9pbnRzLCBkdXJhdGlvbj1Ob25lLCBzYXk9Tm9uZSk6CiAgICByZXR1cm4gX2FjdCgiZHJhZyIsIHNheSwgcGF0aD1bX3BvaW50KHBvaW50KSBmb3IgcG9pbnQgaW4gcG9pbnRzXSwgZHVyYXRpb25fbXM9X21pbGxpcyhkdXJhdGlvbikpCgoKZGVmIHByZXNzKGtleSwgc2F5PU5vbmUpOgogICAgcmV0dXJuIF9hY3QoInByZXNzIiwgc2F5LCBrZXk9a2V5KQoKCmRlZiBvcGVuX2FwcChuYW1lLCBzYXk9Tm9uZSk6CiAgICByZXR1cm4gX2FjdCgib3Blbl9hcHAiLCBzYXksIGFwcD1uYW1lKQoKCmRlZiB3YWl0KHNlY29uZHMsIHNheT1Ob25lKToKICAgIHJlbWFpbmluZyA9IGludChzZWNvbmRzICogTUlMTElTKQogICAgd2hpbGUgcmVtYWluaW5nID4gMDoKICAgICAgICBzdGVwID0gbWluKHJlbWFpbmluZywgTUFYX1dBSVRfTVMpCiAgICAgICAgX2FjdCgid2FpdCIsIHNheSwgbXM9c3RlcCkKICAgICAgICByZW1haW5pbmcgLT0gc3RlcAoKCmRlZiB3YWl0X2Zvcih0ZXh0PU5vbmUsICosIGdvbmU9Tm9uZSwgYXBwPU5vbmUsIGlkbGU9RmFsc2UsIGNoYW5nZWQ9RmFsc2UsIHRpbWVvdXQ9MTAsIHNheT1Ob25lKToKICAgIGNvbmRpdGlvbnMgPSBbCiAgICAgICAgKG5hbWUsIGdpdmVuKQogICAgICAgIGZvciBuYW1lLCBnaXZlbiBpbiAoKCJ0ZXh0X3Zpc2libGUiLCB0ZXh0KSwgKCJ0ZXh0X2dvbmUiLCBnb25lKSwgKCJhcHAiLCBhcHApLCAoImlkbGUiLCBpZGxlIG9yIE5vbmUpLCAoInNjcmVlbl9jaGFuZ2VkIiwgY2hhbmdlZCBvciBOb25lKSkKICAgICAgICBpZiBnaXZlbiBpcyBub3QgTm9uZQogICAgXQogICAgaWYgbGVuKGNvbmRpdGlvbnMpICE9IDE6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigiUGFzcyBleGFjdGx5IG9uZSBvZiB0ZXh0LCBnb25lLCBhcHAsIGlkbGUgb3IgY2hhbmdlZCIpCiAgICBjb25kaXRpb24sIGdpdmVuID0gY29uZGl0aW9uc1swXQogICAgZmllbGRzID0geyJjb25kaXRpb24iOiBjb25kaXRpb24sICJ0aW1lb3V0X21zIjogaW50KHRpbWVvdXQgKiBNSUxMSVMpfQogICAgaWYgY29uZGl0aW9uIGluICgidGV4dF92aXNpYmxlIiwgInRleHRfZ29uZSIpOgogICAgICAgIGZpZWxkc1sidGV4dCJdID0gZ2l2ZW4KICAgIGlmIGNvbmRpdGlvbiA9PSAiYXBwIjoKICAgICAgICBmaWVsZHNbImFwcCJdID0gZ2l2ZW4KICAgIHJldHVybiBfYWN0KCJ3YWl0X2ZvciIsIHNheSwgc3RyaWN0PUZhbHNlLCAqKmZpZWxkcykKCgpkZWYgc2F5KHRleHQpOgogICAgX2NhbGwoInNheSIsIHsidGV4dCI6IHRleHR9KQoKCmRlZiBkbyhhY3Rpb24sICoqZmllbGRzKToKICAgIHJldHVybiBfYWN0KGFjdGlvbiwgZmllbGRzLnBvcCgic2F5IiwgTm9uZSksICoqZmllbGRzKQoKCmRlZiByb3V0aW5lcygpOgogICAgaWYgbm90IG9zLnBhdGguaXNkaXIoUk9VVElORVNfRElSRUNUT1JZKToKICAgICAgICByZXR1cm4gW10KICAgIHJldHVybiBzb3J0ZWQobmFtZVs6IC1sZW4oIi5weSIpXSBmb3IgbmFtZSBpbiBvcy5saXN0ZGlyKFJPVVRJTkVTX0RJUkVDVE9SWSkgaWYgbmFtZS5lbmRzd2l0aCgiLnB5IikpCgoKZGVmIHJvdXRpbmUobmFtZSwgKipwYXJhbXMpOgogICAgaWYgbm90IFJPVVRJTkVfTkFNRS5mdWxsbWF0Y2gobmFtZSk6CiAgICAgICAgcmFpc2UgUGhvbmVFcnJvcigiQSByb3V0aW5lIG5hbWUgaGFzIGxldHRlcnMsIGRpZ2l0cywgZGFzaCBhbmQgdW5kZXJzY29yZSBvbmx5IikKICAgIHBhdGggPSBvcy5wYXRoLmpvaW4oUk9VVElORVNfRElSRUNUT1JZLCBuYW1lICsgIi5weSIpCiAgICBpZiBub3Qgb3MucGF0aC5pc2ZpbGUocGF0aCk6CiAgICAgICAgc2F2ZWQgPSAiLCAiLmpvaW4ocm91dGluZXMoKSkgb3IgIm5vbmUiCiAgICAgICAgcmFpc2UgUGhvbmVFcnJvcihmIk5vIHJvdXRpbmUgY2FsbGVkIHtuYW1lfSwgc2F2ZWQgcm91dGluZXM6IHtzYXZlZH0iKQogICAgbmFtZXNwYWNlID0gcnVucHkucnVuX3BhdGgocGF0aCwgaW5pdF9nbG9iYWxzPXsicGFyYW1zIjogcGFyYW1zLCAicGhvbmUiOiBzeXMubW9kdWxlc1tfX25hbWVfX119KQogICAgcmV0dXJuIG5hbWVzcGFjZS5nZXQoInJlc3VsdCIpCgoKdHlwZSA9IHR5cGVfdGV4dAoKX19hbGxfXyA9IFsKICAgICJDYW5jZWxsZWQiLCAiRWxlbWVudCIsICJQaG9uZUVycm9yIiwgIlJlc3VsdCIsICJTY3JlZW4iLCAiZG8iLCAiZG91YmxlX3RhcCIsICJkcmFnIiwgImV4aXN0cyIsICJmaW5kIiwgImxvbmdfcHJlc3MiLAogICAgIm9wZW5fYXBwIiwgInByZXNzIiwgInJvdXRpbmUiLCAicm91dGluZXMiLCAic2F5IiwgInNjcmVlbiIsICJzY3JvbGwiLCAic2Nyb2xsX3RvIiwgInN3aXBlIiwgInRhcCIsICJ0YXBfYXQiLAogICAgInR5cGVfdGV4dCIsICJ3YWl0IiwgIndhaXRfZm9yIiwKXQo=
+import json
+import os
+import re
+import runpy
+import sys
+import threading
+import time
+
+POLL_SECONDS = 0.03
+MILLIS = 1000
+MAX_WAIT_MS = 10000
+LABEL_SEPARATOR = " · "
+ROUTINES_DIRECTORY = "routines"
+ROUTINE_NAME = re.compile(r"[A-Za-z0-9_-]+")
+NOT_ALLOWED = (
+    "Python is not allowed to control the phone. "
+    "Turn on 'Python can control the phone' in Settings > Phone use."
+)
+
+_local = threading.local()
+
+
+class PhoneError(Exception):
+    pass
+
+
+class Cancelled(KeyboardInterrupt):
+    pass
+
+
+def attach(bridge):
+    _local.bridge = bridge
+
+
+def detach():
+    _local.bridge = None
+
+
+def _bridge():
+    bridge = getattr(_local, "bridge", None)
+    if bridge is None:
+        raise PermissionError(NOT_ALLOWED)
+    return bridge
+
+
+def _call(operation, payload):
+    bridge = _bridge()
+    handle = bridge.begin(operation, json.dumps(payload))
+    reply = bridge.poll(handle)
+    while reply is None:
+        time.sleep(POLL_SECONDS)
+        reply = bridge.poll(handle)
+    data = json.loads(str(reply))
+    if data.get("cancelled"):
+        raise Cancelled(data.get("error", "Stopped"))
+    if "error" in data:
+        raise PhoneError(data["error"])
+    return data
+
+
+class Element:
+    def __init__(self, data):
+        self.number = data["number"]
+        self.role = data["role"]
+        self.label = data["label"]
+        self.x = data["x"]
+        self.y = data["y"]
+        self.left = data["left"]
+        self.top = data["top"]
+        self.right = data["right"]
+        self.bottom = data["bottom"]
+        self.clickable = data["clickable"]
+        self.editable = data["editable"]
+        self.scrollable = data["scrollable"]
+        self.checked = data["checked"]
+        self.focused = data["focused"]
+        self.id = data["id"]
+        self.partial = data["partial"]
+
+    def matches(self, text=None, id=None, role=None, exact=False):
+        if text is not None:
+            wanted = text.lower()
+            if exact:
+                parts = [part.strip().lower() for part in self.label.split(LABEL_SEPARATOR)]
+                if wanted not in parts:
+                    return False
+            elif wanted not in self.label.lower():
+                return False
+        if id is not None and (self.id or "").lower() != id.split(":id/")[-1].lower():
+            return False
+        if role is not None and self.role.lower() != role.lower():
+            return False
+        return True
+
+    def __repr__(self):
+        return f"[{self.number}] {self.role} {self.label!r} @{self.x},{self.y}"
+
+
+class Screen:
+    def __init__(self, data):
+        self.app = data["app"]
+        self.width = data["width"]
+        self.height = data["height"]
+        self.text = data["text"]
+        self.elements = [Element(item) for item in data["elements"]]
+
+    def find(self, text=None, id=None, role=None, exact=False):
+        return [element for element in self.elements if element.matches(text, id, role, exact)]
+
+    def has(self, text, exact=False):
+        return bool(self.find(text=text, exact=exact))
+
+    def __str__(self):
+        return self.text
+
+
+class Result:
+    def __init__(self, data):
+        self.ok = data["ok"]
+        self.text = data.get("text", "")
+        self.changed = data.get("changed")
+        self.screen = data.get("screen")
+
+    def __bool__(self):
+        return self.ok
+
+    def __str__(self):
+        return self.text
+
+
+def _selector(text, id, role, exact, index):
+    selector = {}
+    if text is not None:
+        selector["text"] = text
+    if id is not None:
+        selector["id"] = id
+    if role is not None:
+        selector["role"] = role
+    if exact:
+        selector["exact"] = True
+    if index is not None:
+        selector["index"] = index
+    return selector
+
+
+def _named(target, text):
+    if isinstance(target, str):
+        if text is not None:
+            raise ValueError("Pass the text either as the target or as text=, not both")
+        return target
+    return text
+
+
+def _aim(target, text, id, role, exact, index):
+    if isinstance(target, Element):
+        return {"element": target.number}
+    if isinstance(target, int) and not isinstance(target, bool):
+        return {"element": target}
+    if isinstance(target, dict):
+        return {"target": dict(target)}
+    if target is not None and not isinstance(target, str):
+        raise TypeError("A target is a text, an element number, an Element or a dict with text, id and role")
+    selector = _selector(_named(target, text), id, role, exact, index)
+    return {"target": selector} if selector else {}
+
+
+def _required_aim(action, target, text, id, role, exact, index):
+    aim = _aim(target, text, id, role, exact, index)
+    if not aim:
+        raise ValueError(f"{action} needs a target: a text, an element number, or id= or role=")
+    return aim
+
+
+def _point(point):
+    if point is None:
+        return None
+    x, y = point
+    return {"x": int(x), "y": int(y)}
+
+
+def _millis(seconds):
+    return None if seconds is None else int(seconds * MILLIS)
+
+
+def _act(action, say=None, strict=True, **fields):
+    request = {"action": action, "observe": "none"}
+    request.update({key: value for key, value in fields.items() if value is not None})
+    if say is not None:
+        request["say"] = say
+    result = Result(_call("act", request))
+    if strict and not result.ok:
+        raise PhoneError(result.text)
+    return result
+
+
+def screen(*, text=None, id=None, role=None, exact=False, index=None, detailed=False, say=None):
+    payload = {"detailed": detailed}
+    selector = _selector(text, id, role, exact, index)
+    if selector:
+        payload["find"] = selector
+    if say is not None:
+        payload["say"] = say
+    return Screen(_call("screen", payload))
+
+
+def find(text=None, *, id=None, role=None, exact=False, index=None):
+    if text is None and id is None and role is None:
+        raise ValueError("find needs a text, an id or a role")
+    return screen(text=text, id=id, role=role, exact=exact, index=index).elements
+
+
+def exists(text=None, *, id=None, role=None, exact=False):
+    return bool(find(text, id=id, role=role, exact=exact))
+
+
+def tap(target=None, *, text=None, id=None, role=None, exact=False, index=None, say=None):
+    return _act("tap", say, **_required_aim("tap", target, text, id, role, exact, index))
+
+
+def long_press(target=None, *, text=None, id=None, role=None, exact=False, index=None, say=None):
+    return _act("long_press", say, **_required_aim("long_press", target, text, id, role, exact, index))
+
+
+def double_tap(target=None, *, text=None, id=None, role=None, exact=False, index=None, say=None):
+    return _act("double_tap", say, **_required_aim("double_tap", target, text, id, role, exact, index))
+
+
+def tap_at(x, y, say=None):
+    return _act("tap_at", say, x=int(x), y=int(y))
+
+
+def type_text(text, target=None, *, id=None, role=None, exact=False, index=None, submit=False, say=None):
+    return _act("type", say, text=text, submit=True if submit else None, **_aim(target, None, id, role, exact, index))
+
+
+def scroll(direction, target=None, *, text=None, id=None, role=None, exact=False, index=None, say=None):
+    return _act("scroll", say, direction=direction, **_aim(target, text, id, role, exact, index))
+
+
+def scroll_to(target=None, *, text=None, id=None, role=None, exact=False, index=None, direction=None, max_swipes=None, say=None):
+    aim = _required_aim("scroll_to", target, text, id, role, exact, index)
+    if "target" not in aim:
+        raise ValueError("scroll_to looks for text, an id or a role, not for an element number")
+    return _act("scroll_to", say, direction=direction, max_swipes=max_swipes, **aim)
+
+
+def swipe(direction=None, *, start=None, end=None, distance=None, duration=None, say=None):
+    fields = {"direction": direction, "distance": distance, "duration_ms": _millis(duration), "from": _point(start), "to": _point(end)}
+    return _act("swipe", say, **fields)
+
+
+def drag(points, duration=None, say=None):
+    return _act("drag", say, path=[_point(point) for point in points], duration_ms=_millis(duration))
+
+
+def press(key, say=None):
+    return _act("press", say, key=key)
+
+
+def open_app(name, say=None):
+    return _act("open_app", say, app=name)
+
+
+def wait(seconds, say=None):
+    remaining = int(seconds * MILLIS)
+    while remaining > 0:
+        step = min(remaining, MAX_WAIT_MS)
+        _act("wait", say, ms=step)
+        remaining -= step
+
+
+def wait_for(text=None, *, gone=None, app=None, idle=False, changed=False, timeout=10, say=None):
+    conditions = [
+        (name, given)
+        for name, given in (("text_visible", text), ("text_gone", gone), ("app", app), ("idle", idle or None), ("screen_changed", changed or None))
+        if given is not None
+    ]
+    if len(conditions) != 1:
+        raise ValueError("Pass exactly one of text, gone, app, idle or changed")
+    condition, given = conditions[0]
+    fields = {"condition": condition, "timeout_ms": int(timeout * MILLIS)}
+    if condition in ("text_visible", "text_gone"):
+        fields["text"] = given
+    if condition == "app":
+        fields["app"] = given
+    return _act("wait_for", say, strict=False, **fields)
+
+
+def say(text):
+    _call("say", {"text": text})
+
+
+def do(action, **fields):
+    return _act(action, fields.pop("say", None), **fields)
+
+
+def routines():
+    if not os.path.isdir(ROUTINES_DIRECTORY):
+        return []
+    return sorted(name[: -len(".py")] for name in os.listdir(ROUTINES_DIRECTORY) if name.endswith(".py"))
+
+
+def routine(name, **params):
+    if not ROUTINE_NAME.fullmatch(name):
+        raise PhoneError("A routine name has letters, digits, dash and underscore only")
+    path = os.path.join(ROUTINES_DIRECTORY, name + ".py")
+    if not os.path.isfile(path):
+        saved = ", ".join(routines()) or "none"
+        raise PhoneError(f"No routine called {name}, saved routines: {saved}")
+    namespace = runpy.run_path(path, init_globals={"params": params, "phone": sys.modules[__name__]})
+    return namespace.get("result")
+
+
+type = type_text
+
+__all__ = [
+    "Cancelled", "Element", "PhoneError", "Result", "Screen", "do", "double_tap", "drag", "exists", "find", "long_press",
+    "open_app", "press", "routine", "routines", "say", "screen", "scroll", "scroll_to", "swipe", "tap", "tap_at",
+    "type_text", "wait", "wait_for",
+]

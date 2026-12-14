@@ -1,1 +1,21 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0CgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBDYXNlQmxpbmRQYXR0ZXJuVGVzdCB7CiAgICBAVGVzdAogICAgZnVuIGBldmVyeSBsZXR0ZXIgbWF0Y2hlcyBib3RoIGl0cyBjYXNlcywgaW4gYW55IGFscGhhYmV0YCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoIipb0L/Qn11b0YDQoF1b0LjQmF1b0LLQkl1b0LXQlV1b0YLQol0qIiwgQ2FzZUJsaW5kUGF0dGVybi5jb250YWluaW5nKCIgINCf0YDQuNCy0LXRgiAiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBnbG9iIHdpbGRjYXJkcyBpbiB0aGUgcXVlcnkgYXJlIG1hdGNoZWQgbGl0ZXJhbGx5YCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoIipbKl1bP11bW10qIiwgQ2FzZUJsaW5kUGF0dGVybi5jb250YWluaW5nKCIqP1siKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBkaWdpdHMgYW5kIHB1bmN0dWF0aW9uIHN0YXkgYXMgdGhleSBhcmVgKCkgewogICAgICAgIGFzc2VydEVxdWFscygiKjEwMCUtW3hYXSoiLCBDYXNlQmxpbmRQYXR0ZXJuLmNvbnRhaW5pbmcoIjEwMCUteCIpKQogICAgfQp9Cg==
+package dev.huecoder.md3agent.data.chat
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class CaseBlindPatternTest {
+    @Test
+    fun `every letter matches both its cases, in any alphabet`() {
+        assertEquals("*[пП][рР][иИ][вВ][еЕ][тТ]*", CaseBlindPattern.containing("  Привет "))
+    }
+
+    @Test
+    fun `glob wildcards in the query are matched literally`() {
+        assertEquals("*[*][?][[]*", CaseBlindPattern.containing("*?["))
+    }
+
+    @Test
+    fun `digits and punctuation stay as they are`() {
+        assertEquals("*100%-[xX]*", CaseBlindPattern.containing("100%-x"))
+    }
+}

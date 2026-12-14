@@ -1,1 +1,40 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudm9pY2UKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgU3BlZWNoQ2h1bmtlclRlc3QgewogICAgQFRlc3QKICAgIGZ1biBgaG9sZHMgYSBzZW50ZW5jZSB1bnRpbCBpdCBlbmRzYCgpIHsKICAgICAgICB2YWwgY2h1bmtlciA9IFNwZWVjaENodW5rZXIoKQogICAgICAgIGFzc2VydFRydWUoY2h1bmtlci5yZWFkeSgiVGhlIHdlYXRoZXIgdG9kYXkgaXMgc3VubnkgYW5kIHdhIikuaXNFbXB0eSgpKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoIlRoZSB3ZWF0aGVyIHRvZGF5IGlzIHN1bm55IGFuZCB3YXJtLiIpLCBjaHVua2VyLnJlYWR5KCJUaGUgd2VhdGhlciB0b2RheSBpcyBzdW5ueSBhbmQgd2FybS4gVG9tb3IiKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJUb21vcnJvdyBpdCByYWlucy4iKSwgY2h1bmtlci5yZXN0KCJUaGUgd2VhdGhlciB0b2RheSBpcyBzdW5ueSBhbmQgd2FybS4gVG9tb3Jyb3cgaXQgcmFpbnMuIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgd2FpdHMgZm9yIGEgY29kZSBibG9jayB0byBjbG9zZSBhbmQgc2tpcHMgaXRgKCkgewogICAgICAgIHZhbCBjaHVua2VyID0gU3BlZWNoQ2h1bmtlcigpCiAgICAgICAgdmFsIG9wZW4gPSAiUnVuIHRoaXMgY29tbWFuZCBwbGVhc2U6XG5gYGBcbmxzIC1sYS4gL3RtcFxuIgogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoIlJ1biB0aGlzIGNvbW1hbmQgcGxlYXNlOiIpLCBjaHVua2VyLnJlYWR5KG9wZW4pKQogICAgICAgIGFzc2VydFRydWUoY2h1bmtlci5yZWFkeShvcGVuICsgInJtIHguXG4iKS5pc0VtcHR5KCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGVtcHR5TGlzdDxTdHJpbmc+KCksIGNodW5rZXIucmVhZHkob3BlbiArICJybSB4LlxuYGBgXG4iKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJEb25lLCB0aGF0IGlzIGFsbC4iKSwgY2h1bmtlci5yZXN0KG9wZW4gKyAicm0geC5cbmBgYFxuRG9uZSwgdGhhdCBpcyBhbGwuIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbWFya2Rvd24gaXMgcmVhZCBhcyBwbGFpbiB0ZXh0YCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgICJUaXRsZSBMb29rIGF0IHRoZSBkb2NzIGZvciBib2xkIGRldGFpbHMgYW5kIHJ1bi4iLAogICAgICAgICAgICBTcGVha2FibGVUZXh0Lm9mKCIjIyBUaXRsZVxuLSBMb29rIGF0IFt0aGUgZG9jc10oaHR0cHM6Ly94LmlvKSBmb3IgKipib2xkKiogZGV0YWlscyBhbmQgYHJ1bmAuIiksCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGxvbmcgdGV4dCB3aXRob3V0IHB1bmN0dWF0aW9uIGlzIHNwbGl0IG9uIHNwYWNlc2AoKSB7CiAgICAgICAgdmFsIGNodW5rcyA9IFNwZWVjaENodW5rZXIoKS5yZXN0KCJ3b3JkICIucmVwZWF0KDIwMCkpCiAgICAgICAgYXNzZXJ0VHJ1ZShjaHVua3Muc2l6ZSA+IDEpCiAgICAgICAgYXNzZXJ0VHJ1ZShjaHVua3MuYWxsIHsgaXQubGVuZ3RoIDw9IDQwMCB9KQogICAgfQp9Cg==
+package dev.huecoder.md3agent.voice
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class SpeechChunkerTest {
+    @Test
+    fun `holds a sentence until it ends`() {
+        val chunker = SpeechChunker()
+        assertTrue(chunker.ready("The weather today is sunny and wa").isEmpty())
+        assertEquals(listOf("The weather today is sunny and warm."), chunker.ready("The weather today is sunny and warm. Tomor"))
+        assertEquals(listOf("Tomorrow it rains."), chunker.rest("The weather today is sunny and warm. Tomorrow it rains."))
+    }
+
+    @Test
+    fun `waits for a code block to close and skips it`() {
+        val chunker = SpeechChunker()
+        val open = "Run this command please:\n```\nls -la. /tmp\n"
+        assertEquals(listOf("Run this command please:"), chunker.ready(open))
+        assertTrue(chunker.ready(open + "rm x.\n").isEmpty())
+        assertEquals(emptyList<String>(), chunker.ready(open + "rm x.\n```\n"))
+        assertEquals(listOf("Done, that is all."), chunker.rest(open + "rm x.\n```\nDone, that is all."))
+    }
+
+    @Test
+    fun `markdown is read as plain text`() {
+        assertEquals(
+            "Title Look at the docs for bold details and run.",
+            SpeakableText.of("## Title\n- Look at [the docs](https://x.io) for **bold** details and `run`."),
+        )
+    }
+
+    @Test
+    fun `long text without punctuation is split on spaces`() {
+        val chunks = SpeechChunker().rest("word ".repeat(200))
+        assertTrue(chunks.size > 1)
+        assertTrue(chunks.all { it.length <= 400 })
+    }
+}

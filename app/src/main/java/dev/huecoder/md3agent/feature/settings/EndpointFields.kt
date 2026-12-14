@@ -1,1 +1,78 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkJ1dHRvbkRlZmF1bHRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0QnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zYXZlYWJsZS5yZW1lbWJlclNhdmVhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdSZXNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmlucHV0LlBhc3N3b3JkVmlzdWFsVHJhbnNmb3JtYXRpb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5pbnB1dC5WaXN1YWxUcmFuc2Zvcm1hdGlvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLk1hdGVyaWFsU3ltYm9scwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkFkZAppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkNsb3NlCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuVmlzaWJpbGl0eQppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLlZpc2liaWxpdHlfb2ZmCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuSGVhZGVyRW50cnkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLkZvcm1GaWVsZAoKQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIFNlY3JldEZpZWxkKHZhbHVlOiBTdHJpbmcsIG9uVmFsdWVDaGFuZ2U6IChTdHJpbmcpIC0+IFVuaXQsIGxhYmVsOiBTdHJpbmcsIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyKSB7CiAgICB2YXIgcmV2ZWFsZWQgYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9CiAgICBGb3JtRmllbGQoCiAgICAgICAgdmFsdWUgPSB2YWx1ZSwKICAgICAgICBvblZhbHVlQ2hhbmdlID0gb25WYWx1ZUNoYW5nZSwKICAgICAgICBsYWJlbCA9IGxhYmVsLAogICAgICAgIHZpc3VhbFRyYW5zZm9ybWF0aW9uID0gaWYgKHJldmVhbGVkKSBWaXN1YWxUcmFuc2Zvcm1hdGlvbi5Ob25lIGVsc2UgUGFzc3dvcmRWaXN1YWxUcmFuc2Zvcm1hdGlvbigpLAogICAgICAgIHRyYWlsaW5nSWNvbiA9IHsKICAgICAgICAgICAgSWNvbkJ1dHRvbihvbkNsaWNrID0geyByZXZlYWxlZCA9ICFyZXZlYWxlZCB9KSB7CiAgICAgICAgICAgICAgICBJY29uKAogICAgICAgICAgICAgICAgICAgIGlmIChyZXZlYWxlZCkgTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuVmlzaWJpbGl0eV9vZmYgZWxzZSBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5WaXNpYmlsaXR5LAogICAgICAgICAgICAgICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9IHN0cmluZ1Jlc291cmNlKGlmIChyZXZlYWxlZCkgUi5zdHJpbmcucHJvdmlkZXJfc2VjcmV0X2hpZGUgZWxzZSBSLnN0cmluZy5wcm92aWRlcl9zZWNyZXRfc2hvdyksCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9LAogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICApCn0KCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBIZWFkZXJFZGl0b3IoaGVhZGVyczogTGlzdDxIZWFkZXJFbnRyeT4sIG9uQ2hhbmdlOiAoTGlzdDxIZWFkZXJFbnRyeT4pIC0+IFVuaXQpIHsKICAgIGhlYWRlcnMuZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgaGVhZGVyIC0+CiAgICAgICAgUm93KHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHksIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApKSB7CiAgICAgICAgICAgIEZvcm1GaWVsZCgKICAgICAgICAgICAgICAgIHZhbHVlID0gaGVhZGVyLm5hbWUsCiAgICAgICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyB2YWx1ZSAtPiBvbkNoYW5nZShoZWFkZXJzLnRvTXV0YWJsZUxpc3QoKS5hbHNvIHsgaXRbaW5kZXhdID0gaGVhZGVyLmNvcHkobmFtZSA9IHZhbHVlKSB9KSB9LAogICAgICAgICAgICAgICAgbGFiZWwgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5wcm92aWRlcl9oZWFkZXJfbmFtZSksCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZiksCiAgICAgICAgICAgICkKICAgICAgICAgICAgRm9ybUZpZWxkKAogICAgICAgICAgICAgICAgdmFsdWUgPSBoZWFkZXIudmFsdWUsCiAgICAgICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyB2YWx1ZSAtPiBvbkNoYW5nZShoZWFkZXJzLnRvTXV0YWJsZUxpc3QoKS5hbHNvIHsgaXRbaW5kZXhdID0gaGVhZGVyLmNvcHkodmFsdWUgPSB2YWx1ZSkgfSkgfSwKICAgICAgICAgICAgICAgIGxhYmVsID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcucHJvdmlkZXJfaGVhZGVyX3ZhbHVlKSwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDEuNGYpLAogICAgICAgICAgICApCiAgICAgICAgICAgIEljb25CdXR0b24ob25DbGljayA9IHsgb25DaGFuZ2UoaGVhZGVycy5maWx0ZXJJbmRleGVkIHsgaSwgXyAtPiBpICE9IGluZGV4IH0pIH0pIHsKICAgICAgICAgICAgICAgIEljb24oTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuQ2xvc2UsIGNvbnRlbnREZXNjcmlwdGlvbiA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnByb3ZpZGVyX2hlYWRlcl9yZW1vdmUpKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgVGV4dEJ1dHRvbihvbkNsaWNrID0geyBvbkNoYW5nZShoZWFkZXJzICsgSGVhZGVyRW50cnkoIiIsICIiKSkgfSkgewogICAgICAgIEljb24oTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuQWRkLCBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsLCBtb2RpZmllciA9IE1vZGlmaWVyLnNpemUoQnV0dG9uRGVmYXVsdHMuSWNvblNpemUpKQogICAgICAgIFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcucHJvdmlkZXJfaGVhZGVyX2FkZCksIE1vZGlmaWVyLnBhZGRpbmcoc3RhcnQgPSBCdXR0b25EZWZhdWx0cy5JY29uU3BhY2luZykpCiAgICB9Cn0K
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.compose.ui.text.input.VisualTransformation
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Add
+import com.composables.icons.materialsymbols.rounded.Close
+import com.composables.icons.materialsymbols.rounded.Visibility
+import com.composables.icons.materialsymbols.rounded.Visibility_off
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.settings.HeaderEntry
+import dev.huecoder.md3agent.ui.components.FormField
+
+@Composable
+internal fun SecretField(value: String, onValueChange: (String) -> Unit, label: String, modifier: Modifier = Modifier) {
+    var revealed by rememberSaveable { mutableStateOf(false) }
+    FormField(
+        value = value,
+        onValueChange = onValueChange,
+        label = label,
+        visualTransformation = if (revealed) VisualTransformation.None else PasswordVisualTransformation(),
+        trailingIcon = {
+            IconButton(onClick = { revealed = !revealed }) {
+                Icon(
+                    if (revealed) MaterialSymbols.Rounded.Visibility_off else MaterialSymbols.Rounded.Visibility,
+                    contentDescription = stringResource(if (revealed) R.string.provider_secret_hide else R.string.provider_secret_show),
+                )
+            }
+        },
+        modifier = modifier.fillMaxWidth(),
+    )
+}
+
+@Composable
+internal fun HeaderEditor(headers: List<HeaderEntry>, onChange: (List<HeaderEntry>) -> Unit) {
+    headers.forEachIndexed { index, header ->
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            FormField(
+                value = header.name,
+                onValueChange = { value -> onChange(headers.toMutableList().also { it[index] = header.copy(name = value) }) },
+                label = stringResource(R.string.provider_header_name),
+                modifier = Modifier.weight(1f),
+            )
+            FormField(
+                value = header.value,
+                onValueChange = { value -> onChange(headers.toMutableList().also { it[index] = header.copy(value = value) }) },
+                label = stringResource(R.string.provider_header_value),
+                modifier = Modifier.weight(1.4f),
+            )
+            IconButton(onClick = { onChange(headers.filterIndexed { i, _ -> i != index }) }) {
+                Icon(MaterialSymbols.Rounded.Close, contentDescription = stringResource(R.string.provider_header_remove))
+            }
+        }
+    }
+    TextButton(onClick = { onChange(headers + HeaderEntry("", "")) }) {
+        Icon(MaterialSymbols.Rounded.Add, contentDescription = null, modifier = Modifier.size(ButtonDefaults.IconSize))
+        Text(stringResource(R.string.provider_header_add), Modifier.padding(start = ButtonDefaults.IconSpacing))
+    }
+}

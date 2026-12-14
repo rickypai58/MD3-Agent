@@ -1,1 +1,147 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLkNhbnZhcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5nZW9tZXRyeS5Db3JuZXJSYWRpdXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuT2Zmc2V0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdlb21ldHJ5LlNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuUGF0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5TdHJva2VDYXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuU3Ryb2tlSm9pbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5kcmF3c2NvcGUuRHJhd1Njb3BlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmRyYXdzY29wZS5TdHJva2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5UZXh0TWVhc3VyZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5UZXh0U3R5bGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5kcmF3VGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LnJlbWVtYmVyVGV4dE1lYXN1cmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuc3R5bGUuVGV4dE92ZXJmbG93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuQ29uc3RyYWludHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLkNoYXJ0S2luZAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLkNoYXJ0U3BlYwppbXBvcnQga290bGluLm1hdGguYWJzCmltcG9ydCBrb3RsaW4ubWF0aC5jZWlsCmltcG9ydCBrb3RsaW4ubWF0aC5mbG9vcgppbXBvcnQga290bGluLm1hdGgubG9nMTAKaW1wb3J0IGtvdGxpbi5tYXRoLnBvdwoKQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIEF4aXNDaGFydChzcGVjOiBDaGFydFNwZWMsIHBhbGV0dGU6IExpc3Q8Q29sb3I+LCBtb2RpZmllcjogTW9kaWZpZXIpIHsKICAgIHZhbCBtZWFzdXJlciA9IHJlbWVtYmVyVGV4dE1lYXN1cmVyKCkKICAgIHZhbCBsYWJlbFN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsU21hbGwuY29weShjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCkKICAgIHZhbCBncmlkQ29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm91dGxpbmVWYXJpYW50CiAgICB2YWwgc2NhbGUgPSByZW1lbWJlcihzcGVjKSB7IFZhbHVlU2NhbGUub2Yoc3BlYy5zZXJpZXMuZmxhdE1hcCB7IGl0LnZhbHVlcyB9KSB9CgogICAgQ2FudmFzKG1vZGlmaWVyKSB7CiAgICAgICAgdmFsIHRpY2tMYWJlbHMgPSBzY2FsZS50aWNrcy5tYXAgeyBtZWFzdXJlci5tZWFzdXJlKGZvcm1hdFZhbHVlKGl0LCBudWxsKSwgbGFiZWxTdHlsZSkgfQogICAgICAgIHZhbCBsZWZ0ID0gKHRpY2tMYWJlbHMubWF4T2ZPck51bGwgeyBpdC5zaXplLndpZHRoIH0gPzogMCkgKyBBWElTX0dBUC50b1B4KCkKICAgICAgICB2YWwgbGFiZWxIZWlnaHQgPSBtZWFzdXJlci5tZWFzdXJlKCIwIiwgbGFiZWxTdHlsZSkuc2l6ZS5oZWlnaHQKICAgICAgICB2YWwgYm90dG9tID0gc2l6ZS5oZWlnaHQgLSBsYWJlbEhlaWdodCAtIEFYSVNfR0FQLnRvUHgoKQogICAgICAgIHZhbCBwbG90ID0gUGxvdEFyZWEobGVmdCwgbGFiZWxIZWlnaHQgLyAyZiwgc2l6ZS53aWR0aCwgYm90dG9tKQoKICAgICAgICBzY2FsZS50aWNrcy5mb3JFYWNoSW5kZXhlZCB7IGluZGV4LCB0aWNrIC0+CiAgICAgICAgICAgIHZhbCB5ID0gcGxvdC55KHNjYWxlLmZyYWN0aW9uKHRpY2spKQogICAgICAgICAgICBkcmF3TGluZShncmlkQ29sb3IsIE9mZnNldChwbG90LmxlZnQsIHkpLCBPZmZzZXQocGxvdC5yaWdodCwgeSksIHN0cm9rZVdpZHRoID0gR1JJRF9TVFJPS0UudG9QeCgpKQogICAgICAgICAgICB2YWwgbGFiZWwgPSB0aWNrTGFiZWxzW2luZGV4XQogICAgICAgICAgICBkcmF3VGV4dChsYWJlbCwgdG9wTGVmdCA9IE9mZnNldChwbG90LmxlZnQgLSBBWElTX0dBUC50b1B4KCkgLSBsYWJlbC5zaXplLndpZHRoLCB5IC0gbGFiZWwuc2l6ZS5oZWlnaHQgLyAyZikpCiAgICAgICAgfQogICAgICAgIGRyYXdDYXRlZ29yeUxhYmVscyhzcGVjLCBtZWFzdXJlciwgbGFiZWxTdHlsZSwgcGxvdCwgc2l6ZS5oZWlnaHQgLSBsYWJlbEhlaWdodCkKICAgICAgICB3aGVuIChzcGVjLmtpbmQpIHsKICAgICAgICAgICAgQ2hhcnRLaW5kLkJBUiAtPiBkcmF3QmFycyhzcGVjLCBzY2FsZSwgcGxvdCwgcGFsZXR0ZSkKICAgICAgICAgICAgQ2hhcnRLaW5kLkxJTkUgLT4gZHJhd0xpbmVzKHNwZWMsIHNjYWxlLCBwbG90LCBwYWxldHRlKQogICAgICAgICAgICBDaGFydEtpbmQuUElFIC0+IFVuaXQKICAgICAgICB9CiAgICB9Cn0KCnByaXZhdGUgY2xhc3MgUGxvdEFyZWEodmFsIGxlZnQ6IEZsb2F0LCB2YWwgdG9wOiBGbG9hdCwgdmFsIHJpZ2h0OiBGbG9hdCwgdmFsIGJvdHRvbTogRmxvYXQpIHsKICAgIHZhbCB3aWR0aCBnZXQoKSA9IHJpZ2h0IC0gbGVmdAoKICAgIGZ1biB5KGZyYWN0aW9uOiBGbG9hdCkgPSBib3R0b20gLSAoYm90dG9tIC0gdG9wKSAqIGZyYWN0aW9uCgogICAgZnVuIHNsb3QoaW5kZXg6IEludCwgY291bnQ6IEludCkgPSB3aWR0aCAvIGNvdW50ICogaW5kZXgKCiAgICBmdW4gcG9pbnRYKGluZGV4OiBJbnQsIGNvdW50OiBJbnQpID0gaWYgKGNvdW50ID09IDEpIGxlZnQgKyB3aWR0aCAvIDIgZWxzZSBsZWZ0ICsgd2lkdGggKiBpbmRleCAvIChjb3VudCAtIDEpCn0KCnByaXZhdGUgY2xhc3MgVmFsdWVTY2FsZSh2YWwgbG93OiBEb3VibGUsIHZhbCBoaWdoOiBEb3VibGUsIHZhbCB0aWNrczogTGlzdDxEb3VibGU+KSB7CiAgICBmdW4gZnJhY3Rpb24odmFsdWU6IERvdWJsZSkgPSAoKHZhbHVlIC0gbG93KSAvIChoaWdoIC0gbG93KSkudG9GbG9hdCgpCgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgZnVuIG9mKHZhbHVlczogTGlzdDxEb3VibGU+KTogVmFsdWVTY2FsZSB7CiAgICAgICAgICAgIHZhbCBtaW4gPSBtaW5PZigwLjAsIHZhbHVlcy5taW5Pck51bGwoKSA/OiAwLjApCiAgICAgICAgICAgIHZhbCBtYXggPSBtYXhPZigwLjAsIHZhbHVlcy5tYXhPck51bGwoKSA/OiAwLjApLmxldCB7IGlmIChpdCA9PSBtaW4pIG1pbiArIDEgZWxzZSBpdCB9CiAgICAgICAgICAgIHZhbCByb3VnaCA9IChtYXggLSBtaW4pIC8gVEFSR0VUX1RJQ0tTCiAgICAgICAgICAgIHZhbCBtYWduaXR1ZGUgPSAxMC4wLnBvdyhmbG9vcihsb2cxMChyb3VnaCkpKQogICAgICAgICAgICB2YWwgc3RlcCA9IE5JQ0VfU1RFUFMuZmlyc3QgeyBpdCAqIG1hZ25pdHVkZSA+PSByb3VnaCB9ICogbWFnbml0dWRlCiAgICAgICAgICAgIHZhbCBsb3cgPSBmbG9vcihtaW4gLyBzdGVwKSAqIHN0ZXAKICAgICAgICAgICAgdmFsIGhpZ2ggPSBjZWlsKG1heCAvIHN0ZXApICogc3RlcAogICAgICAgICAgICB2YWwgY291bnQgPSAoKGhpZ2ggLSBsb3cpIC8gc3RlcCkudG9JbnQoKQogICAgICAgICAgICByZXR1cm4gVmFsdWVTY2FsZShsb3csIGhpZ2gsICgwLi5jb3VudCkubWFwIHsgbG93ICsgaXQgKiBzdGVwIH0pCiAgICAgICAgfQogICAgfQp9Cgpwcml2YXRlIGZ1biBEcmF3U2NvcGUuZHJhd0NhdGVnb3J5TGFiZWxzKHNwZWM6IENoYXJ0U3BlYywgbWVhc3VyZXI6IFRleHRNZWFzdXJlciwgc3R5bGU6IFRleHRTdHlsZSwgcGxvdDogUGxvdEFyZWEsIHRvcDogRmxvYXQpIHsKICAgIHZhbCBjb3VudCA9IHNwZWMubGFiZWxzLnNpemUKICAgIHZhbCB3aWRlc3QgPSBzcGVjLmxhYmVscy5tYXhPZiB7IG1lYXN1cmVyLm1lYXN1cmUoaXQsIHN0eWxlKS5zaXplLndpZHRoIH0gKyBBWElTX0dBUC50b1B4KCkKICAgIHZhbCBmaXRzID0gKHBsb3Qud2lkdGggLyB3aWRlc3QpLnRvSW50KCkuY29lcmNlQXRMZWFzdCgxKQogICAgdmFsIGV2ZXJ5ID0gY2VpbChjb3VudC50b0RvdWJsZSgpIC8gZml0cykudG9JbnQoKS5jb2VyY2VBdExlYXN0KDEpCiAgICB2YWwgbWF4V2lkdGggPSAocGxvdC53aWR0aCAvIGNvdW50ICogZXZlcnkpLnRvSW50KCkuY29lcmNlQXRMZWFzdCgxKQogICAgc3BlYy5sYWJlbHMuZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgbGFiZWwgLT4KICAgICAgICBpZiAoaW5kZXggJSBldmVyeSAhPSAwKSByZXR1cm5AZm9yRWFjaEluZGV4ZWQKICAgICAgICB2YWwgY2VudGVyID0gaWYgKHNwZWMua2luZCA9PSBDaGFydEtpbmQuQkFSKSBwbG90LmxlZnQgKyBwbG90LnNsb3QoaW5kZXgsIGNvdW50KSArIHBsb3Qud2lkdGggLyBjb3VudCAvIDIgZWxzZSBwbG90LnBvaW50WChpbmRleCwgY291bnQpCiAgICAgICAgdmFsIGxheW91dCA9IG1lYXN1cmVyLm1lYXN1cmUobGFiZWwsIHN0eWxlLCBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcywgbWF4TGluZXMgPSAxLCBjb25zdHJhaW50cyA9IENvbnN0cmFpbnRzKG1heFdpZHRoID0gbWF4V2lkdGgpKQogICAgICAgIHZhbCB4ID0gKGNlbnRlciAtIGxheW91dC5zaXplLndpZHRoIC8gMmYpLmNvZXJjZUluKDBmLCBzaXplLndpZHRoIC0gbGF5b3V0LnNpemUud2lkdGgpCiAgICAgICAgZHJhd1RleHQobGF5b3V0LCB0b3BMZWZ0ID0gT2Zmc2V0KHgsIHRvcCkpCiAgICB9Cn0KCnByaXZhdGUgZnVuIERyYXdTY29wZS5kcmF3QmFycyhzcGVjOiBDaGFydFNwZWMsIHNjYWxlOiBWYWx1ZVNjYWxlLCBwbG90OiBQbG90QXJlYSwgcGFsZXR0ZTogTGlzdDxDb2xvcj4pIHsKICAgIHZhbCBjb3VudCA9IHNwZWMubGFiZWxzLnNpemUKICAgIHZhbCBzbG90ID0gcGxvdC53aWR0aCAvIGNvdW50CiAgICB2YWwgZ3JvdXBXaWR0aCA9IHNsb3QgKiBCQVJfR1JPVVBfRlJBQ1RJT04KICAgIHZhbCBiYXJXaWR0aCA9IGdyb3VwV2lkdGggLyBzcGVjLnNlcmllcy5zaXplCiAgICB2YWwgemVybyA9IHBsb3QueShzY2FsZS5mcmFjdGlvbigwLjApKQogICAgdmFsIHJhZGl1cyA9IENvcm5lclJhZGl1cyhCQVJfQ09STkVSLnRvUHgoKS5jb2VyY2VBdE1vc3QoYmFyV2lkdGggLyAyKSkKICAgIHNwZWMuc2VyaWVzLmZvckVhY2hJbmRleGVkIHsgc2VyaWVzSW5kZXgsIHNlcmllcyAtPgogICAgICAgIHNlcmllcy52YWx1ZXMuZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgdmFsdWUgLT4KICAgICAgICAgICAgdmFsIHggPSBwbG90LmxlZnQgKyBwbG90LnNsb3QoaW5kZXgsIGNvdW50KSArIChzbG90IC0gZ3JvdXBXaWR0aCkgLyAyICsgYmFyV2lkdGggKiBzZXJpZXNJbmRleAogICAgICAgICAgICB2YWwgeSA9IHBsb3QueShzY2FsZS5mcmFjdGlvbih2YWx1ZSkpCiAgICAgICAgICAgIGRyYXdSb3VuZFJlY3QoCiAgICAgICAgICAgICAgICBwYWxldHRlW3Nlcmllc0luZGV4ICUgcGFsZXR0ZS5zaXplXSwKICAgICAgICAgICAgICAgIHRvcExlZnQgPSBPZmZzZXQoeCArIEJBUl9HQVAudG9QeCgpIC8gMiwgbWluT2YoeSwgemVybykpLAogICAgICAgICAgICAgICAgc2l6ZSA9IFNpemUoKGJhcldpZHRoIC0gQkFSX0dBUC50b1B4KCkpLmNvZXJjZUF0TGVhc3QoMWYpLCBhYnMoemVybyAtIHkpKSwKICAgICAgICAgICAgICAgIGNvcm5lclJhZGl1cyA9IHJhZGl1cywKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KfQoKcHJpdmF0ZSBmdW4gRHJhd1Njb3BlLmRyYXdMaW5lcyhzcGVjOiBDaGFydFNwZWMsIHNjYWxlOiBWYWx1ZVNjYWxlLCBwbG90OiBQbG90QXJlYSwgcGFsZXR0ZTogTGlzdDxDb2xvcj4pIHsKICAgIHZhbCBjb3VudCA9IHNwZWMubGFiZWxzLnNpemUKICAgIHNwZWMuc2VyaWVzLmZvckVhY2hJbmRleGVkIHsgc2VyaWVzSW5kZXgsIHNlcmllcyAtPgogICAgICAgIHZhbCBjb2xvciA9IHBhbGV0dGVbc2VyaWVzSW5kZXggJSBwYWxldHRlLnNpemVdCiAgICAgICAgdmFsIHBvaW50cyA9IHNlcmllcy52YWx1ZXMubWFwSW5kZXhlZCB7IGluZGV4LCB2YWx1ZSAtPiBPZmZzZXQocGxvdC5wb2ludFgoaW5kZXgsIGNvdW50KSwgcGxvdC55KHNjYWxlLmZyYWN0aW9uKHZhbHVlKSkpIH0KICAgICAgICB2YWwgcGF0aCA9IFBhdGgoKS5hcHBseSB7CiAgICAgICAgICAgIHBvaW50cy5mb3JFYWNoSW5kZXhlZCB7IGluZGV4LCBwb2ludCAtPiBpZiAoaW5kZXggPT0gMCkgbW92ZVRvKHBvaW50LngsIHBvaW50LnkpIGVsc2UgbGluZVRvKHBvaW50LngsIHBvaW50LnkpIH0KICAgICAgICB9CiAgICAgICAgZHJhd1BhdGgocGF0aCwgY29sb3IsIHN0eWxlID0gU3Ryb2tlKExJTkVfU1RST0tFLnRvUHgoKSwgY2FwID0gU3Ryb2tlQ2FwLlJvdW5kLCBqb2luID0gU3Ryb2tlSm9pbi5Sb3VuZCkpCiAgICAgICAgaWYgKGNvdW50IDw9IE1BWF9ET1RURURfUE9JTlRTKSBwb2ludHMuZm9yRWFjaCB7IGRyYXdDaXJjbGUoY29sb3IsIFBPSU5UX1JBRElVUy50b1B4KCksIGl0KSB9CiAgICB9Cn0KCnByaXZhdGUgY29uc3QgdmFsIFRBUkdFVF9USUNLUyA9IDQKcHJpdmF0ZSBjb25zdCB2YWwgQkFSX0dST1VQX0ZSQUNUSU9OID0gMC43MmYKcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0RPVFRFRF9QT0lOVFMgPSAyNApwcml2YXRlIHZhbCBOSUNFX1NURVBTID0gbGlzdE9mKDEuMCwgMi4wLCAyLjUsIDUuMCwgMTAuMCkKcHJpdmF0ZSB2YWwgQVhJU19HQVAgPSA2LmRwCnByaXZhdGUgdmFsIEdSSURfU1RST0tFID0gMS5kcApwcml2YXRlIHZhbCBMSU5FX1NUUk9LRSA9IDIuNS5kcApwcml2YXRlIHZhbCBQT0lOVF9SQURJVVMgPSAzLmRwCnByaXZhdGUgdmFsIEJBUl9HQVAgPSAyLmRwCnByaXZhdGUgdmFsIEJBUl9DT1JORVIgPSA0LmRwCg==
+package dev.huecoder.md3agent.feature.chat
+
+import androidx.compose.foundation.Canvas
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.StrokeJoin
+import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.text.TextMeasurer
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.drawText
+import androidx.compose.ui.text.rememberTextMeasurer
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.unit.dp
+import dev.huecoder.md3agent.tools.ChartKind
+import dev.huecoder.md3agent.tools.ChartSpec
+import kotlin.math.abs
+import kotlin.math.ceil
+import kotlin.math.floor
+import kotlin.math.log10
+import kotlin.math.pow
+
+@Composable
+internal fun AxisChart(spec: ChartSpec, palette: List<Color>, modifier: Modifier) {
+    val measurer = rememberTextMeasurer()
+    val labelStyle = MaterialTheme.typography.labelSmall.copy(color = MaterialTheme.colorScheme.onSurfaceVariant)
+    val gridColor = MaterialTheme.colorScheme.outlineVariant
+    val scale = remember(spec) { ValueScale.of(spec.series.flatMap { it.values }) }
+
+    Canvas(modifier) {
+        val tickLabels = scale.ticks.map { measurer.measure(formatValue(it, null), labelStyle) }
+        val left = (tickLabels.maxOfOrNull { it.size.width } ?: 0) + AXIS_GAP.toPx()
+        val labelHeight = measurer.measure("0", labelStyle).size.height
+        val bottom = size.height - labelHeight - AXIS_GAP.toPx()
+        val plot = PlotArea(left, labelHeight / 2f, size.width, bottom)
+
+        scale.ticks.forEachIndexed { index, tick ->
+            val y = plot.y(scale.fraction(tick))
+            drawLine(gridColor, Offset(plot.left, y), Offset(plot.right, y), strokeWidth = GRID_STROKE.toPx())
+            val label = tickLabels[index]
+            drawText(label, topLeft = Offset(plot.left - AXIS_GAP.toPx() - label.size.width, y - label.size.height / 2f))
+        }
+        drawCategoryLabels(spec, measurer, labelStyle, plot, size.height - labelHeight)
+        when (spec.kind) {
+            ChartKind.BAR -> drawBars(spec, scale, plot, palette)
+            ChartKind.LINE -> drawLines(spec, scale, plot, palette)
+            ChartKind.PIE -> Unit
+        }
+    }
+}
+
+private class PlotArea(val left: Float, val top: Float, val right: Float, val bottom: Float) {
+    val width get() = right - left
+
+    fun y(fraction: Float) = bottom - (bottom - top) * fraction
+
+    fun slot(index: Int, count: Int) = width / count * index
+
+    fun pointX(index: Int, count: Int) = if (count == 1) left + width / 2 else left + width * index / (count - 1)
+}
+
+private class ValueScale(val low: Double, val high: Double, val ticks: List<Double>) {
+    fun fraction(value: Double) = ((value - low) / (high - low)).toFloat()
+
+    companion object {
+        fun of(values: List<Double>): ValueScale {
+            val min = minOf(0.0, values.minOrNull() ?: 0.0)
+            val max = maxOf(0.0, values.maxOrNull() ?: 0.0).let { if (it == min) min + 1 else it }
+            val rough = (max - min) / TARGET_TICKS
+            val magnitude = 10.0.pow(floor(log10(rough)))
+            val step = NICE_STEPS.first { it * magnitude >= rough } * magnitude
+            val low = floor(min / step) * step
+            val high = ceil(max / step) * step
+            val count = ((high - low) / step).toInt()
+            return ValueScale(low, high, (0..count).map { low + it * step })
+        }
+    }
+}
+
+private fun DrawScope.drawCategoryLabels(spec: ChartSpec, measurer: TextMeasurer, style: TextStyle, plot: PlotArea, top: Float) {
+    val count = spec.labels.size
+    val widest = spec.labels.maxOf { measurer.measure(it, style).size.width } + AXIS_GAP.toPx()
+    val fits = (plot.width / widest).toInt().coerceAtLeast(1)
+    val every = ceil(count.toDouble() / fits).toInt().coerceAtLeast(1)
+    val maxWidth = (plot.width / count * every).toInt().coerceAtLeast(1)
+    spec.labels.forEachIndexed { index, label ->
+        if (index % every != 0) return@forEachIndexed
+        val center = if (spec.kind == ChartKind.BAR) plot.left + plot.slot(index, count) + plot.width / count / 2 else plot.pointX(index, count)
+        val layout = measurer.measure(label, style, overflow = TextOverflow.Ellipsis, maxLines = 1, constraints = Constraints(maxWidth = maxWidth))
+        val x = (center - layout.size.width / 2f).coerceIn(0f, size.width - layout.size.width)
+        drawText(layout, topLeft = Offset(x, top))
+    }
+}
+
+private fun DrawScope.drawBars(spec: ChartSpec, scale: ValueScale, plot: PlotArea, palette: List<Color>) {
+    val count = spec.labels.size
+    val slot = plot.width / count
+    val groupWidth = slot * BAR_GROUP_FRACTION
+    val barWidth = groupWidth / spec.series.size
+    val zero = plot.y(scale.fraction(0.0))
+    val radius = CornerRadius(BAR_CORNER.toPx().coerceAtMost(barWidth / 2))
+    spec.series.forEachIndexed { seriesIndex, series ->
+        series.values.forEachIndexed { index, value ->
+            val x = plot.left + plot.slot(index, count) + (slot - groupWidth) / 2 + barWidth * seriesIndex
+            val y = plot.y(scale.fraction(value))
+            drawRoundRect(
+                palette[seriesIndex % palette.size],
+                topLeft = Offset(x + BAR_GAP.toPx() / 2, minOf(y, zero)),
+                size = Size((barWidth - BAR_GAP.toPx()).coerceAtLeast(1f), abs(zero - y)),
+                cornerRadius = radius,
+            )
+        }
+    }
+}
+
+private fun DrawScope.drawLines(spec: ChartSpec, scale: ValueScale, plot: PlotArea, palette: List<Color>) {
+    val count = spec.labels.size
+    spec.series.forEachIndexed { seriesIndex, series ->
+        val color = palette[seriesIndex % palette.size]
+        val points = series.values.mapIndexed { index, value -> Offset(plot.pointX(index, count), plot.y(scale.fraction(value))) }
+        val path = Path().apply {
+            points.forEachIndexed { index, point -> if (index == 0) moveTo(point.x, point.y) else lineTo(point.x, point.y) }
+        }
+        drawPath(path, color, style = Stroke(LINE_STROKE.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
+        if (count <= MAX_DOTTED_POINTS) points.forEach { drawCircle(color, POINT_RADIUS.toPx(), it) }
+    }
+}
+
+private const val TARGET_TICKS = 4
+private const val BAR_GROUP_FRACTION = 0.72f
+private const val MAX_DOTTED_POINTS = 24
+private val NICE_STEPS = listOf(1.0, 2.0, 2.5, 5.0, 10.0)
+private val AXIS_GAP = 6.dp
+private val GRID_STROKE = 1.dp
+private val LINE_STROKE = 2.5.dp
+private val POINT_RADIUS = 3.dp
+private val BAR_GAP = 2.dp
+private val BAR_CORNER = 4.dp

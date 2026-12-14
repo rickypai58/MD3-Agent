@@ -1,1 +1,126 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nLnNjZW5lCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5GYXN0T3V0U2xvd0luRWFzaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuU3RhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlRmxvYXRTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLndpdGhGcmFtZU5hbm9zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy50b1BhdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuT2Zmc2V0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLlBhdGgKaW1wb3J0IGFuZHJvaWR4LmdyYXBoaWNzLnNoYXBlcy5Nb3JwaAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuQWdlbnRTaGFwZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmF2YXRhci5wb2x5Z29uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkucGh5c2ljcy5TaGFwZVBhcnRzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAppbXBvcnQga290bGluLm1hdGgubWluCgpAU3RhYmxlCmNsYXNzIEJhY2tkcm9wU2NlbmUgewogICAgdmFyIHBvc2l0aW9uIGJ5IG11dGFibGVGbG9hdFN0YXRlT2YoMGYpCiAgICB2YXIgdG9wWCBieSBtdXRhYmxlRmxvYXRTdGF0ZU9mKDBmKQogICAgdmFyIHRvcFkgYnkgbXV0YWJsZUZsb2F0U3RhdGVPZigwZikKICAgIHZhciBzcXVhc2ggYnkgbXV0YWJsZUZsb2F0U3RhdGVPZigwZikKICAgIHZhciBib3R0b21BbmdsZSBieSBtdXRhYmxlRmxvYXRTdGF0ZU9mKDBmKQogICAgdmFyIHN0YWdlIGJ5IG11dGFibGVTdGF0ZU9mPFNjZW5lU3RhZ2U/PihudWxsKQogICAgICAgIHByaXZhdGUgc2V0CgogICAgdmFyIGhpdFBvaW50ID0gT2Zmc2V0Llplcm8KICAgICAgICBwcml2YXRlIHNldAoKICAgIHZhciBoaXRBeGlzID0gT2Zmc2V0Llplcm8KICAgICAgICBwcml2YXRlIHNldAoKICAgIHZhbCBib3R0b21QYXRoID0gUGF0aCgpCgogICAgcHJpdmF0ZSB2YWwgcGF0aHMgPSBIYXNoTWFwPEFnZW50U2hhcGUsIFBhdGg+KCkKICAgIHByaXZhdGUgdmFsIG1vcnBocyA9IEhhc2hNYXA8UGFpcjxBZ2VudFNoYXBlLCBBZ2VudFNoYXBlPiwgTW9ycGg+KCkKICAgIHByaXZhdGUgdmFyIHBoeXNpY3M6IEJhY2tkcm9wUGh5c2ljcz8gPSBudWxsCiAgICBwcml2YXRlIHZhciBzcXVhc2hTcGVlZCA9IDBmCiAgICBwcml2YXRlIHZhciBib3R0b21JbmRleCA9IDAKICAgIHByaXZhdGUgdmFyIG1vcnBoaW5nID0gZmFsc2UKICAgIHByaXZhdGUgdmFyIG1vcnBoU2Vjb25kcyA9IDBmCgogICAgcHJpdmF0ZSB2YWwgYm90dG9tU2hhcGU6IEFnZW50U2hhcGUgZ2V0KCkgPSBTY2VuZVBsYW4uYm90dG9tU2hhcGVzW2JvdHRvbUluZGV4XQogICAgcHJpdmF0ZSB2YWwgbmV4dEJvdHRvbVNoYXBlOiBBZ2VudFNoYXBlIGdldCgpID0gU2NlbmVQbGFuLmJvdHRvbVNoYXBlc1soYm90dG9tSW5kZXggKyAxKSAlIFNjZW5lUGxhbi5ib3R0b21TaGFwZXMuc2l6ZV0KCiAgICBmdW4gcGF0aChzaGFwZTogQWdlbnRTaGFwZSk6IFBhdGggPSBwYXRocy5nZXRPclB1dChzaGFwZSkgeyBNb3JwaChzaGFwZS5wb2x5Z29uLCBzaGFwZS5wb2x5Z29uKS50b1BhdGgoMGYpIH0KCiAgICBzdXNwZW5kIGZ1biBwcmVwYXJlKG5leHQ6IFNjZW5lU3RhZ2UpIHsKICAgICAgICB2YWwgZW5naW5lID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuRGVmYXVsdCkgewogICAgICAgICAgICBTY2VuZVBsYW4uYm90dG9tU2hhcGVzLmZvckVhY2ggeyBTaGFwZVBhcnRzLm9mKGl0KSB9CiAgICAgICAgICAgIEJhY2tkcm9wUGh5c2ljcyhuZXh0LCBTY2VuZVBsYW4udG9wU2hhcGUsIGJvdHRvbVNoYXBlKQogICAgICAgIH0KICAgICAgICBwaHlzaWNzID0gZW5naW5lCiAgICAgICAgc3RhZ2UgPSBuZXh0CiAgICAgICAgc3F1YXNoID0gMGYKICAgICAgICBzcXVhc2hTcGVlZCA9IDBmCiAgICAgICAgbW9ycGhpbmcgPSBmYWxzZQogICAgICAgIGJsZW5kQm90dG9tUGF0aChib3R0b21TaGFwZSwgYm90dG9tU2hhcGUsIDBmKQogICAgICAgIHB1Ymxpc2goZW5naW5lKQogICAgfQoKICAgIHN1c3BlbmQgZnVuIHJ1bigpIHsKICAgICAgICB2YWwgZW5naW5lID0gcGh5c2ljcyA/OiByZXR1cm4KICAgICAgICB2YXIgcHJldmlvdXMgPSB3aXRoRnJhbWVOYW5vcyB7IGl0IH0KICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICB2YWwgbm93ID0gd2l0aEZyYW1lTmFub3MgeyBpdCB9CiAgICAgICAgICAgIHZhbCBzZWNvbmRzID0gbWluKChub3cgLSBwcmV2aW91cykgLyBOQU5PU19QRVJfU0VDT05ELCBNQVhfRlJBTUVfU0VDT05EUykKICAgICAgICAgICAgcHJldmlvdXMgPSBub3cKICAgICAgICAgICAgZW5naW5lLnN0ZXAoc2Vjb25kcywgOjpyZWFjdCkKICAgICAgICAgICAgcmVsYXhTcXVhc2goc2Vjb25kcykKICAgICAgICAgICAgYWR2YW5jZU1vcnBoKHNlY29uZHMsIGVuZ2luZSkKICAgICAgICAgICAgcHVibGlzaChlbmdpbmUpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlYWN0KGhpdDogQmFja2Ryb3BQaHlzaWNzLkhpdCkgewogICAgICAgIHZhbCBwb3dlciA9IChoaXQubWV0ZXJzUGVyU2Vjb25kIC8gU2NlbmVNb3Rpb24uU1FVQVNIX1JFRkVSRU5DRV9TUEVFRCkuY29lcmNlSW4oMGYsIDFmKQogICAgICAgIHZhbCB0b3dhcmQgPSBoaXQucG9pbnQgLSBoaXQudG9wQ2VudGVyCiAgICAgICAgdmFsIHJlYWNoID0gdG93YXJkLmdldERpc3RhbmNlKCkKICAgICAgICBoaXRQb2ludCA9IGhpdC5wb2ludAogICAgICAgIGhpdEF4aXMgPSBpZiAocmVhY2ggPiAwZikgdG93YXJkIC8gcmVhY2ggZWxzZSBPZmZzZXQuWmVybwogICAgICAgIHNxdWFzaFNwZWVkICs9IHBvd2VyICogU2NlbmVNb3Rpb24uU1FVQVNIX0tJQ0sKICAgICAgICBpZiAoIW1vcnBoaW5nKSB7CiAgICAgICAgICAgIG1vcnBoaW5nID0gdHJ1ZQogICAgICAgICAgICBtb3JwaFNlY29uZHMgPSAwZgogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWxheFNxdWFzaChzZWNvbmRzOiBGbG9hdCkgewogICAgICAgIHZhbCBwdWxsID0gLVNjZW5lTW90aW9uLlNRVUFTSF9TVElGRk5FU1MgKiBzcXVhc2ggLSBTY2VuZU1vdGlvbi5TUVVBU0hfRFJBRyAqIHNxdWFzaFNwZWVkCiAgICAgICAgc3F1YXNoU3BlZWQgKz0gcHVsbCAqIHNlY29uZHMKICAgICAgICBzcXVhc2ggKz0gc3F1YXNoU3BlZWQgKiBzZWNvbmRzCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYWR2YW5jZU1vcnBoKHNlY29uZHM6IEZsb2F0LCBlbmdpbmU6IEJhY2tkcm9wUGh5c2ljcykgewogICAgICAgIGlmICghbW9ycGhpbmcpIHJldHVybgogICAgICAgIG1vcnBoU2Vjb25kcyArPSBzZWNvbmRzCiAgICAgICAgdmFsIHByb2dyZXNzID0gKG1vcnBoU2Vjb25kcyAvIFNjZW5lTW90aW9uLk1PUlBIX1NFQ09ORFMpLmNvZXJjZUluKDBmLCAxZikKICAgICAgICBibGVuZEJvdHRvbVBhdGgoYm90dG9tU2hhcGUsIG5leHRCb3R0b21TaGFwZSwgRmFzdE91dFNsb3dJbkVhc2luZy50cmFuc2Zvcm0ocHJvZ3Jlc3MpKQogICAgICAgIGlmIChwcm9ncmVzcyA8IDFmKSByZXR1cm4KICAgICAgICBib3R0b21JbmRleCA9IChib3R0b21JbmRleCArIDEpICUgU2NlbmVQbGFuLmJvdHRvbVNoYXBlcy5zaXplCiAgICAgICAgZW5naW5lLnJlc2hhcGVCb3R0b20oYm90dG9tU2hhcGUpCiAgICAgICAgbW9ycGhpbmcgPSBmYWxzZQogICAgfQoKICAgIHByaXZhdGUgZnVuIGJsZW5kQm90dG9tUGF0aChmcm9tOiBBZ2VudFNoYXBlLCB0bzogQWdlbnRTaGFwZSwgcHJvZ3Jlc3M6IEZsb2F0KSB7CiAgICAgICAgYm90dG9tUGF0aC5yZXdpbmQoKQogICAgICAgIG1vcnBocy5nZXRPclB1dChmcm9tIHRvIHRvKSB7IE1vcnBoKGZyb20ucG9seWdvbiwgdG8ucG9seWdvbikgfS50b1BhdGgocHJvZ3Jlc3MsIGJvdHRvbVBhdGgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcHVibGlzaChlbmdpbmU6IEJhY2tkcm9wUGh5c2ljcykgewogICAgICAgIHZhbCBjZW50ZXIgPSBlbmdpbmUudG9wQ2VudGVyCiAgICAgICAgdG9wWCA9IGNlbnRlci54CiAgICAgICAgdG9wWSA9IGNlbnRlci55CiAgICAgICAgYm90dG9tQW5nbGUgPSBlbmdpbmUuYm90dG9tQW5nbGUKICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBOQU5PU19QRVJfU0VDT05EID0gMV8wMDBfMDAwXzAwMGYKICAgICAgICBjb25zdCB2YWwgTUFYX0ZSQU1FX1NFQ09ORFMgPSAxZiAvIDMwZgogICAgfQp9Cg==
+package dev.huecoder.md3agent.feature.onboarding.scene
+
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.runtime.Stable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.withFrameNanos
+import androidx.compose.material3.toPath
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Path
+import androidx.graphics.shapes.Morph
+import dev.huecoder.md3agent.data.settings.AgentShape
+import dev.huecoder.md3agent.ui.avatar.polygon
+import dev.huecoder.md3agent.ui.physics.ShapeParts
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import kotlin.math.min
+
+@Stable
+class BackdropScene {
+    var position by mutableFloatStateOf(0f)
+    var topX by mutableFloatStateOf(0f)
+    var topY by mutableFloatStateOf(0f)
+    var squash by mutableFloatStateOf(0f)
+    var bottomAngle by mutableFloatStateOf(0f)
+    var stage by mutableStateOf<SceneStage?>(null)
+        private set
+
+    var hitPoint = Offset.Zero
+        private set
+
+    var hitAxis = Offset.Zero
+        private set
+
+    val bottomPath = Path()
+
+    private val paths = HashMap<AgentShape, Path>()
+    private val morphs = HashMap<Pair<AgentShape, AgentShape>, Morph>()
+    private var physics: BackdropPhysics? = null
+    private var squashSpeed = 0f
+    private var bottomIndex = 0
+    private var morphing = false
+    private var morphSeconds = 0f
+
+    private val bottomShape: AgentShape get() = ScenePlan.bottomShapes[bottomIndex]
+    private val nextBottomShape: AgentShape get() = ScenePlan.bottomShapes[(bottomIndex + 1) % ScenePlan.bottomShapes.size]
+
+    fun path(shape: AgentShape): Path = paths.getOrPut(shape) { Morph(shape.polygon, shape.polygon).toPath(0f) }
+
+    suspend fun prepare(next: SceneStage) {
+        val engine = withContext(Dispatchers.Default) {
+            ScenePlan.bottomShapes.forEach { ShapeParts.of(it) }
+            BackdropPhysics(next, ScenePlan.topShape, bottomShape)
+        }
+        physics = engine
+        stage = next
+        squash = 0f
+        squashSpeed = 0f
+        morphing = false
+        blendBottomPath(bottomShape, bottomShape, 0f)
+        publish(engine)
+    }
+
+    suspend fun run() {
+        val engine = physics ?: return
+        var previous = withFrameNanos { it }
+        while (true) {
+            val now = withFrameNanos { it }
+            val seconds = min((now - previous) / NANOS_PER_SECOND, MAX_FRAME_SECONDS)
+            previous = now
+            engine.step(seconds, ::react)
+            relaxSquash(seconds)
+            advanceMorph(seconds, engine)
+            publish(engine)
+        }
+    }
+
+    private fun react(hit: BackdropPhysics.Hit) {
+        val power = (hit.metersPerSecond / SceneMotion.SQUASH_REFERENCE_SPEED).coerceIn(0f, 1f)
+        val toward = hit.point - hit.topCenter
+        val reach = toward.getDistance()
+        hitPoint = hit.point
+        hitAxis = if (reach > 0f) toward / reach else Offset.Zero
+        squashSpeed += power * SceneMotion.SQUASH_KICK
+        if (!morphing) {
+            morphing = true
+            morphSeconds = 0f
+        }
+    }
+
+    private fun relaxSquash(seconds: Float) {
+        val pull = -SceneMotion.SQUASH_STIFFNESS * squash - SceneMotion.SQUASH_DRAG * squashSpeed
+        squashSpeed += pull * seconds
+        squash += squashSpeed * seconds
+    }
+
+    private fun advanceMorph(seconds: Float, engine: BackdropPhysics) {
+        if (!morphing) return
+        morphSeconds += seconds
+        val progress = (morphSeconds / SceneMotion.MORPH_SECONDS).coerceIn(0f, 1f)
+        blendBottomPath(bottomShape, nextBottomShape, FastOutSlowInEasing.transform(progress))
+        if (progress < 1f) return
+        bottomIndex = (bottomIndex + 1) % ScenePlan.bottomShapes.size
+        engine.reshapeBottom(bottomShape)
+        morphing = false
+    }
+
+    private fun blendBottomPath(from: AgentShape, to: AgentShape, progress: Float) {
+        bottomPath.rewind()
+        morphs.getOrPut(from to to) { Morph(from.polygon, to.polygon) }.toPath(progress, bottomPath)
+    }
+
+    private fun publish(engine: BackdropPhysics) {
+        val center = engine.topCenter
+        topX = center.x
+        topY = center.y
+        bottomAngle = engine.bottomAngle
+    }
+
+    private companion object {
+        const val NANOS_PER_SECOND = 1_000_000_000f
+        const val MAX_FRAME_SECONDS = 1f / 30f
+    }
+}

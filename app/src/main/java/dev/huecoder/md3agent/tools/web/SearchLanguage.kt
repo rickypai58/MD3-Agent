@@ -1,1 +1,31 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMud2ViCgppbXBvcnQgamF2YS51dGlsLkxvY2FsZQoKaW50ZXJuYWwgb2JqZWN0IFNlYXJjaExhbmd1YWdlIHsKICAgIHByaXZhdGUgdmFsIERVQ0tEVUNLR09fUkVHSU9OUyA9IG1hcE9mKAogICAgICAgICJlbiIgdG8gInVzLWVuIiwKICAgICAgICAicnUiIHRvICJydS1ydSIsCiAgICAgICAgImVzIiB0byAiZXMtZXMiLAogICAgICAgICJwdCIgdG8gImJyLXB0IiwKICAgICAgICAidmkiIHRvICJ2bi12aSIsCiAgICAgICAgImlkIiB0byAiaWQtaWQiLAogICAgICAgICJ0ciIgdG8gInRyLXRyIiwKICAgICAgICAiZGUiIHRvICJkZS1kZSIsCiAgICApCiAgICBwcml2YXRlIHZhbCBCUkFWRV9MQU5HVUFHRVMgPSBtYXBPZigKICAgICAgICAiZW4iIHRvICJlbiIsCiAgICAgICAgInJ1IiB0byAicnUiLAogICAgICAgICJlcyIgdG8gImVzIiwKICAgICAgICAicHQiIHRvICJwdC1iciIsCiAgICAgICAgInZpIiB0byAidmkiLAogICAgICAgICJ0ciIgdG8gInRyIiwKICAgICAgICAiZGUiIHRvICJkZSIsCiAgICApCgogICAgZnVuIGR1Y2tEdWNrR29SZWdpb24obG9jYWxlOiBMb2NhbGUpOiBTdHJpbmc/ID0gRFVDS0RVQ0tHT19SRUdJT05TW3ByaW1hcnkobG9jYWxlKV0KCiAgICBmdW4gYnJhdmVMYW5ndWFnZShsb2NhbGU6IExvY2FsZSk6IFN0cmluZz8gPSBCUkFWRV9MQU5HVUFHRVNbcHJpbWFyeShsb2NhbGUpXQoKICAgIHByaXZhdGUgZnVuIHByaW1hcnkobG9jYWxlOiBMb2NhbGUpOiBTdHJpbmcgPSBsb2NhbGUudG9MYW5ndWFnZVRhZygpLnN1YnN0cmluZ0JlZm9yZSgnLScpCn0K
+package dev.huecoder.md3agent.tools.web
+
+import java.util.Locale
+
+internal object SearchLanguage {
+    private val DUCKDUCKGO_REGIONS = mapOf(
+        "en" to "us-en",
+        "ru" to "ru-ru",
+        "es" to "es-es",
+        "pt" to "br-pt",
+        "vi" to "vn-vi",
+        "id" to "id-id",
+        "tr" to "tr-tr",
+        "de" to "de-de",
+    )
+    private val BRAVE_LANGUAGES = mapOf(
+        "en" to "en",
+        "ru" to "ru",
+        "es" to "es",
+        "pt" to "pt-br",
+        "vi" to "vi",
+        "tr" to "tr",
+        "de" to "de",
+    )
+
+    fun duckDuckGoRegion(locale: Locale): String? = DUCKDUCKGO_REGIONS[primary(locale)]
+
+    fun braveLanguage(locale: Locale): String? = BRAVE_LANGUAGES[primary(locale)]
+
+    private fun primary(locale: Locale): String = locale.toLanguageTag().substringBefore('-')
+}

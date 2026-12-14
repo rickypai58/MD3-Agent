@@ -1,1 +1,161 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMud2ViCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuQ3VzdG9tU2VhcmNoCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5IZWFkZXJFbnRyeQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuTmV0d29ya1NldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5TZWFyY2hCYWNrZW5kCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5TZWFyY2hNZXRob2QKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlNlYXJjaFByZXNldHMKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlNlYXJjaFNldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubmV0Lkh0dHBDbGllbnRQcm92aWRlcgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2xBcmd1bWVudEV4Y2VwdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZmxvd09mCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMudGVzdC5UZXN0U2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy50ZXN0LnJ1blRlc3QKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb24KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLmpzb25PYmplY3QKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLmpzb25QcmltaXRpdmUKaW1wb3J0IG1vY2t3ZWJzZXJ2ZXIzLk1vY2tSZXNwb25zZQppbXBvcnQgbW9ja3dlYnNlcnZlcjMuTW9ja1dlYlNlcnZlcgppbXBvcnQgb2tpby5CdWZmZXIKaW1wb3J0IG9yZy5qdW5pdC5BZnRlcgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LkJlZm9yZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEN1c3RvbVNlYXJjaEFwaVRlc3QgewogICAgcHJpdmF0ZSB2YWwgc2VydmVyID0gTW9ja1dlYlNlcnZlcigpCiAgICBwcml2YXRlIHZhbCBleGEgPSBTZWFyY2hQcmVzZXRzLkVYQS50ZW1wbGF0ZS5jb3B5KGFwaUtleSA9ICJzZWNyZXQiKQoKICAgIEBCZWZvcmUKICAgIGZ1biBzZXRVcCgpID0gc2VydmVyLnN0YXJ0KCkKCiAgICBAQWZ0ZXIKICAgIGZ1biB0ZWFyRG93bigpID0gc2VydmVyLmNsb3NlKCkKCiAgICBAVGVzdAogICAgZnVuIGBhIHBvc3QgcmVxdWVzdCBmaWxscyB0aGUgcXVlcnkgYW5kIGNvdW50IGludG8gdGhlIGJvZHkgYW5kIHRoZSBrZXkgaW50byB0aGUgaGVhZGVyYCgpIHsKICAgICAgICB2YWwgcmVxdWVzdCA9IEN1c3RvbVNlYXJjaEFwaS5yZXF1ZXN0KGV4YSwgInNheSBcImhpXCJcbm5vdyIsIDcpCgogICAgICAgIGFzc2VydEVxdWFscygiUE9TVCIsIHJlcXVlc3QubWV0aG9kKQogICAgICAgIGFzc2VydEVxdWFscygiaHR0cHM6Ly9hcGkuZXhhLmFpL3NlYXJjaCIsIHJlcXVlc3QudXJsLnRvU3RyaW5nKCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJzZWNyZXQiLCByZXF1ZXN0LmhlYWRlcigieC1hcGkta2V5IikpCiAgICAgICAgdmFsIGJvZHkgPSBKc29uLnBhcnNlVG9Kc29uRWxlbWVudChCdWZmZXIoKS5hbHNvIHsgcmVxdWVzdC5ib2R5ISEud3JpdGVUbyhpdCkgfS5yZWFkVXRmOCgpKS5qc29uT2JqZWN0CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJzYXkgXCJoaVwiXG5ub3ciLCBib2R5LmdldFZhbHVlKCJxdWVyeSIpLmpzb25QcmltaXRpdmUuY29udGVudCkKICAgICAgICBhc3NlcnRFcXVhbHMoNywgYm9keS5nZXRWYWx1ZSgibnVtUmVzdWx0cyIpLmpzb25QcmltaXRpdmUuY29udGVudC50b0ludCgpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgZ2V0IHJlcXVlc3QgZW5jb2RlcyB0aGUgcXVlcnkgaW4gdGhlIGFkZHJlc3NgKCkgewogICAgICAgIHZhbCBjdXN0b20gPSBDdXN0b21TZWFyY2godXJsID0gImh0dHBzOi8vc2VhcmNoLmV4YW1wbGUuY29tL3YxP3E9e3F1ZXJ5fSZuPXtjb3VudH0mdG9rZW49e2tleX0iLCBtZXRob2QgPSBTZWFyY2hNZXRob2QuR0VULCBhcGlLZXkgPSAiYSBiIikKCiAgICAgICAgdmFsIHJlcXVlc3QgPSBDdXN0b21TZWFyY2hBcGkucmVxdWVzdChjdXN0b20sICJjKysgJiBrb3RsaW4iLCAzKQoKICAgICAgICBhc3NlcnRFcXVhbHMoIkdFVCIsIHJlcXVlc3QubWV0aG9kKQogICAgICAgIGFzc2VydEVxdWFscygiaHR0cHM6Ly9zZWFyY2guZXhhbXBsZS5jb20vdjE/cT1jJTJCJTJCKyUyNitrb3RsaW4mbj0zJnRva2VuPWErYiIsIHJlcXVlc3QudXJsLnRvU3RyaW5nKCkpCiAgICB9CgogICAgQFRlc3QoZXhwZWN0ZWQgPSBUb29sQXJndW1lbnRFeGNlcHRpb246OmNsYXNzKQogICAgZnVuIGBhIGtleSBwbGFjZWhvbGRlciB3aXRob3V0IGEga2V5IGlzIHJlZnVzZWRgKCkgewogICAgICAgIEN1c3RvbVNlYXJjaEFwaS5yZXF1ZXN0KGV4YS5jb3B5KGFwaUtleSA9ICIgIiksICJxdWVyeSIsIDUpCiAgICB9CgogICAgQFRlc3QoZXhwZWN0ZWQgPSBUb29sQXJndW1lbnRFeGNlcHRpb246OmNsYXNzKQogICAgZnVuIGBhIHBvc3Qgd2l0aG91dCBhIGJvZHkgaXMgcmVmdXNlZGAoKSB7CiAgICAgICAgQ3VzdG9tU2VhcmNoQXBpLnJlcXVlc3QoQ3VzdG9tU2VhcmNoKHVybCA9ICJodHRwczovL3NlYXJjaC5leGFtcGxlLmNvbSIsIG1ldGhvZCA9IFNlYXJjaE1ldGhvZC5QT1NUKSwgInF1ZXJ5IiwgNSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBoaWdobGlnaHRzIGFyZSBqb2luZWQgaW50byB0aGUgc25pcHBldCBhbmQgcmVzdWx0cyB3aXRob3V0IGEgbGluayBhcmUgc2tpcHBlZGAoKSB7CiAgICAgICAgdmFsIHJlc3BvbnNlID0gSnNvbi5wYXJzZVRvSnNvbkVsZW1lbnQoCiAgICAgICAgICAgICIiInsicmVzdWx0cyI6IFsKICAgICAgICAgICAgICAgIHsidGl0bGUiOiAiT25lIiwgInVybCI6ICJodHRwczovL29uZS5leGFtcGxlIiwgImhpZ2hsaWdodHMiOiBbImZpcnN0IHBhcnQiLCAic2Vjb25kIHBhcnQiXX0sCiAgICAgICAgICAgICAgICB7InRpdGxlIjogIk5vIGxpbmsifSwKICAgICAgICAgICAgICAgIHsidGl0bGUiOiAiVHdvIiwgInVybCI6ICJodHRwczovL3R3by5leGFtcGxlIiwgInRleHQiOiAiPGI+RnVsbDwvYj4gdGV4dCJ9CiAgICAgICAgICAgIF19IiIiLAogICAgICAgICkKCiAgICAgICAgdmFsIGhpdHMgPSBDdXN0b21TZWFyY2hBcGkuaGl0cyhyZXNwb25zZSwgZXhhKQoKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgIGxpc3RPZihTZWFyY2hIaXQoIk9uZSIsICJodHRwczovL29uZS5leGFtcGxlIiwgImZpcnN0IHBhcnQg4oCmIHNlY29uZCBwYXJ0IiksIFNlYXJjaEhpdCgiVHdvIiwgImh0dHBzOi8vdHdvLmV4YW1wbGUiLCAiRnVsbCB0ZXh0IikpLAogICAgICAgICAgICBoaXRzLAogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIG5lc3RlZCByZXN1bHRzIHBhdGggYW5kIGN1c3RvbSBmaWVsZCBuYW1lcyBhcmUgZm9sbG93ZWRgKCkgewogICAgICAgIHZhbCBjdXN0b20gPSBDdXN0b21TZWFyY2godXJsID0gImh0dHBzOi8veC5leGFtcGxlIiwgcmVzdWx0c1BhdGggPSAiZGF0YS53ZWIiLCB0aXRsZUZpZWxkID0gIm5hbWUiLCBsaW5rRmllbGQgPSAibWV0YS5saW5rIiwgc25pcHBldEZpZWxkcyA9ICJzdW1tYXJ5IikKICAgICAgICB2YWwgcmVzcG9uc2UgPSBKc29uLnBhcnNlVG9Kc29uRWxlbWVudCgiIiJ7ImRhdGEiOiB7IndlYiI6IFt7Im5hbWUiOiAiUGFnZSIsICJtZXRhIjogeyJsaW5rIjogImh0dHBzOi8vcC5leGFtcGxlIn0sICJzdW1tYXJ5IjogIkFib3V0In1dfX0iIiIpCgogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoU2VhcmNoSGl0KCJQYWdlIiwgImh0dHBzOi8vcC5leGFtcGxlIiwgIkFib3V0IikpLCBDdXN0b21TZWFyY2hBcGkuaGl0cyhyZXNwb25zZSwgY3VzdG9tKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIG1pc3NpbmcgbGlzdCBuYW1lcyB0aGUga2V5cyB0aGUgcmVzcG9uc2UgaGFzYCgpIHsKICAgICAgICB2YWwgZmFpbHVyZSA9IHJ1bkNhdGNoaW5nIHsgQ3VzdG9tU2VhcmNoQXBpLmhpdHMoSnNvbi5wYXJzZVRvSnNvbkVsZW1lbnQoIiIieyJlcnJvciI6ICJiYWQga2V5IiwgImNvZGUiOiAzfSIiIiksIGV4YSkgfS5leGNlcHRpb25Pck51bGwoKQoKICAgICAgICBhc3NlcnRUcnVlKGZhaWx1cmUgaXMgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKQogICAgICAgIGFzc2VydFRydWUoZmFpbHVyZT8ubWVzc2FnZS5vckVtcHR5KCkuY29udGFpbnMoImVycm9yLCBjb2RlIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdGhlIHNlYXJjaGVyIHNlbmRzIHRoZSBjdXN0b20gcmVxdWVzdCBhbmQgcmVhZHMgdGhlIGFuc3dlcmAoKSA9IHJ1blRlc3QgewogICAgICAgIHNlcnZlci5lbnF1ZXVlKE1vY2tSZXNwb25zZS5CdWlsZGVyKCkuYm9keSgiIiJ7InJlc3VsdHMiOiBbeyJ0aXRsZSI6ICJIaXQiLCAidXJsIjogImh0dHBzOi8vaGl0LmV4YW1wbGUiLCAiaGlnaGxpZ2h0cyI6IFsiZm91bmQgaXQiXX1dfSIiIikuYnVpbGQoKSkKICAgICAgICB2YWwgc2VhcmNoZXIgPSBXZWJTZWFyY2hlcihIdHRwQ2xpZW50UHJvdmlkZXIoZmxvd09mKE5ldHdvcmtTZXR0aW5ncygpKSwgVGVzdFNjb3BlKCkpKQogICAgICAgIHZhbCBzZXR0aW5ncyA9IFNlYXJjaFNldHRpbmdzKGJhY2tlbmQgPSBTZWFyY2hCYWNrZW5kLkNVU1RPTSwgY3VzdG9tID0gZXhhLmNvcHkodXJsID0gc2VydmVyLnVybCgiL3NlYXJjaCIpLnRvU3RyaW5nKCkpKQoKICAgICAgICB2YWwgaGl0cyA9IHNlYXJjaGVyLnNlYXJjaCgiZXhhIHF1ZXJ5IiwgMywgc2V0dGluZ3MpCgogICAgICAgIHZhbCByZWNvcmRlZCA9IHNlcnZlci50YWtlUmVxdWVzdCgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJQT1NUIiwgcmVjb3JkZWQubWV0aG9kKQogICAgICAgIGFzc2VydEVxdWFscygic2VjcmV0IiwgcmVjb3JkZWQuaGVhZGVyc1sieC1hcGkta2V5Il0pCiAgICAgICAgYXNzZXJ0VHJ1ZShyZWNvcmRlZC5ib2R5Py51dGY4KCkub3JFbXB0eSgpLmNvbnRhaW5zKCJleGEgcXVlcnkiKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKFNlYXJjaEhpdCgiSGl0IiwgImh0dHBzOi8vaGl0LmV4YW1wbGUiLCAiZm91bmQgaXQiKSksIGhpdHMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYW4gZXh0cmEgaGVhZGVyIGlzIHNlbnQgd2l0aCB0aGUga2V5IGZpbGxlZCBpbiBhbmQgYmxhbmsgaGVhZGVyIG5hbWVzIGFyZSBkcm9wcGVkYCgpIHsKICAgICAgICB2YWwgY3VzdG9tID0gQ3VzdG9tU2VhcmNoKAogICAgICAgICAgICB1cmwgPSAiaHR0cHM6Ly94LmV4YW1wbGUiLAogICAgICAgICAgICBtZXRob2QgPSBTZWFyY2hNZXRob2QuR0VULAogICAgICAgICAgICBhcGlLZXkgPSAiayIsCiAgICAgICAgICAgIGhlYWRlcnMgPSBsaXN0T2YoSGVhZGVyRW50cnkoIkF1dGhvcml6YXRpb24iLCAiQmVhcmVyIHtrZXl9IiksIEhlYWRlckVudHJ5KCIgIiwgImlnbm9yZWQiKSksCiAgICAgICAgKQoKICAgICAgICB2YWwgcmVxdWVzdCA9IEN1c3RvbVNlYXJjaEFwaS5yZXF1ZXN0KGN1c3RvbSwgInEiLCAxKQoKICAgICAgICBhc3NlcnRFcXVhbHMoIkJlYXJlciBrIiwgcmVxdWVzdC5oZWFkZXIoIkF1dGhvcml6YXRpb24iKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB0aGUga2VlbmFibGUgcHJlc2V0IG5lZWRzIG5vIGtleSBhbmQgc2VuZHMgaXRzIHRpdGxlIGhlYWRlciBhbmQgcmVzdWx0IGxpbWl0YCgpIHsKICAgICAgICB2YWwga2VlbmFibGUgPSBTZWFyY2hQcmVzZXRzLktFRU5BQkxFLnRlbXBsYXRlCiAgICAgICAgYXNzZXJ0VHJ1ZShrZWVuYWJsZS5pc0NvbXBsZXRlKQoKICAgICAgICB2YWwgcmVxdWVzdCA9IEN1c3RvbVNlYXJjaEFwaS5yZXF1ZXN0KGtlZW5hYmxlLCAic2F5IFwiaGlcIiIsIDQpCgogICAgICAgIGFzc2VydEVxdWFscygiUE9TVCIsIHJlcXVlc3QubWV0aG9kKQogICAgICAgIGFzc2VydEVxdWFscygiaHR0cHM6Ly9hcGkua2VlbmFibGUuYWkvdjEvc2VhcmNoL3B1YmxpYyIsIHJlcXVlc3QudXJsLnRvU3RyaW5nKCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJNRDMgQWdlbnQiLCByZXF1ZXN0LmhlYWRlcigiWC1LZWVuYWJsZS1UaXRsZSIpKQogICAgICAgIHZhbCBib2R5ID0gSnNvbi5wYXJzZVRvSnNvbkVsZW1lbnQoQnVmZmVyKCkuYWxzbyB7IHJlcXVlc3QuYm9keSEhLndyaXRlVG8oaXQpIH0ucmVhZFV0ZjgoKSkuanNvbk9iamVjdAogICAgICAgIGFzc2VydEVxdWFscygic2F5IFwiaGlcIiIsIGJvZHkuZ2V0VmFsdWUoInF1ZXJ5IikuanNvblByaW1pdGl2ZS5jb250ZW50KQogICAgICAgIGFzc2VydEVxdWFscyg0LCBib2R5LmdldFZhbHVlKCJtYXhfcmVzdWx0cyIpLmpzb25QcmltaXRpdmUuY29udGVudC50b0ludCgpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGtlZW5hYmxlIHJlc3VsdHMgYXJlIHJlYWQgZnJvbSB0aGUgc25pcHBldCBhbmQgZmFsbCBiYWNrIHRvIHRoZSBkZXNjcmlwdGlvbmAoKSB7CiAgICAgICAgdmFsIHJlc3BvbnNlID0gSnNvbi5wYXJzZVRvSnNvbkVsZW1lbnQoCiAgICAgICAgICAgICIiInsicXVlcnkiOiAicSIsICJyZXN1bHRzIjogWwogICAgICAgICAgICAgICAgeyJ0aXRsZSI6ICJPbmUiLCAidXJsIjogImh0dHBzOi8vb25lLmV4YW1wbGUiLCAiZGVzY3JpcHRpb24iOiAiIiwgInNuaXBwZXQiOiAiZmlyc3Qgc25pcHBldCJ9LAogICAgICAgICAgICAgICAgeyJ0aXRsZSI6ICJUd28iLCAidXJsIjogImh0dHBzOi8vdHdvLmV4YW1wbGUiLCAiZGVzY3JpcHRpb24iOiAib25seSBhIGRlc2NyaXB0aW9uIiwgInNuaXBwZXQiOiAiIn0KICAgICAgICAgICAgXX0iIiIsCiAgICAgICAgKQoKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgIGxpc3RPZihTZWFyY2hIaXQoIk9uZSIsICJodHRwczovL29uZS5leGFtcGxlIiwgImZpcnN0IHNuaXBwZXQiKSwgU2VhcmNoSGl0KCJUd28iLCAiaHR0cHM6Ly90d28uZXhhbXBsZSIsICJvbmx5IGEgZGVzY3JpcHRpb24iKSksCiAgICAgICAgICAgIEN1c3RvbVNlYXJjaEFwaS5oaXRzKHJlc3BvbnNlLCBTZWFyY2hQcmVzZXRzLktFRU5BQkxFLnRlbXBsYXRlKSwKICAgICAgICApCiAgICB9Cn0K
+package dev.huecoder.md3agent.tools.web
+
+import dev.huecoder.md3agent.data.settings.CustomSearch
+import dev.huecoder.md3agent.data.settings.HeaderEntry
+import dev.huecoder.md3agent.data.settings.NetworkSettings
+import dev.huecoder.md3agent.data.settings.SearchBackend
+import dev.huecoder.md3agent.data.settings.SearchMethod
+import dev.huecoder.md3agent.data.settings.SearchPresets
+import dev.huecoder.md3agent.data.settings.SearchSettings
+import dev.huecoder.md3agent.net.HttpClientProvider
+import dev.huecoder.md3agent.tools.ToolArgumentException
+import kotlinx.coroutines.flow.flowOf
+import kotlinx.coroutines.test.TestScope
+import kotlinx.coroutines.test.runTest
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
+import mockwebserver3.MockResponse
+import mockwebserver3.MockWebServer
+import okio.Buffer
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Before
+import org.junit.Test
+
+class CustomSearchApiTest {
+    private val server = MockWebServer()
+    private val exa = SearchPresets.EXA.template.copy(apiKey = "secret")
+
+    @Before
+    fun setUp() = server.start()
+
+    @After
+    fun tearDown() = server.close()
+
+    @Test
+    fun `a post request fills the query and count into the body and the key into the header`() {
+        val request = CustomSearchApi.request(exa, "say \"hi\"\nnow", 7)
+
+        assertEquals("POST", request.method)
+        assertEquals("https://api.exa.ai/search", request.url.toString())
+        assertEquals("secret", request.header("x-api-key"))
+        val body = Json.parseToJsonElement(Buffer().also { request.body!!.writeTo(it) }.readUtf8()).jsonObject
+        assertEquals("say \"hi\"\nnow", body.getValue("query").jsonPrimitive.content)
+        assertEquals(7, body.getValue("numResults").jsonPrimitive.content.toInt())
+    }
+
+    @Test
+    fun `a get request encodes the query in the address`() {
+        val custom = CustomSearch(url = "https://search.example.com/v1?q={query}&n={count}&token={key}", method = SearchMethod.GET, apiKey = "a b")
+
+        val request = CustomSearchApi.request(custom, "c++ & kotlin", 3)
+
+        assertEquals("GET", request.method)
+        assertEquals("https://search.example.com/v1?q=c%2B%2B+%26+kotlin&n=3&token=a+b", request.url.toString())
+    }
+
+    @Test(expected = ToolArgumentException::class)
+    fun `a key placeholder without a key is refused`() {
+        CustomSearchApi.request(exa.copy(apiKey = " "), "query", 5)
+    }
+
+    @Test(expected = ToolArgumentException::class)
+    fun `a post without a body is refused`() {
+        CustomSearchApi.request(CustomSearch(url = "https://search.example.com", method = SearchMethod.POST), "query", 5)
+    }
+
+    @Test
+    fun `highlights are joined into the snippet and results without a link are skipped`() {
+        val response = Json.parseToJsonElement(
+            """{"results": [
+                {"title": "One", "url": "https://one.example", "highlights": ["first part", "second part"]},
+                {"title": "No link"},
+                {"title": "Two", "url": "https://two.example", "text": "<b>Full</b> text"}
+            ]}""",
+        )
+
+        val hits = CustomSearchApi.hits(response, exa)
+
+        assertEquals(
+            listOf(SearchHit("One", "https://one.example", "first part … second part"), SearchHit("Two", "https://two.example", "Full text")),
+            hits,
+        )
+    }
+
+    @Test
+    fun `a nested results path and custom field names are followed`() {
+        val custom = CustomSearch(url = "https://x.example", resultsPath = "data.web", titleField = "name", linkField = "meta.link", snippetFields = "summary")
+        val response = Json.parseToJsonElement("""{"data": {"web": [{"name": "Page", "meta": {"link": "https://p.example"}, "summary": "About"}]}}""")
+
+        assertEquals(listOf(SearchHit("Page", "https://p.example", "About")), CustomSearchApi.hits(response, custom))
+    }
+
+    @Test
+    fun `a missing list names the keys the response has`() {
+        val failure = runCatching { CustomSearchApi.hits(Json.parseToJsonElement("""{"error": "bad key", "code": 3}"""), exa) }.exceptionOrNull()
+
+        assertTrue(failure is ToolArgumentException)
+        assertTrue(failure?.message.orEmpty().contains("error, code"))
+    }
+
+    @Test
+    fun `the searcher sends the custom request and reads the answer`() = runTest {
+        server.enqueue(MockResponse.Builder().body("""{"results": [{"title": "Hit", "url": "https://hit.example", "highlights": ["found it"]}]}""").build())
+        val searcher = WebSearcher(HttpClientProvider(flowOf(NetworkSettings()), TestScope()))
+        val settings = SearchSettings(backend = SearchBackend.CUSTOM, custom = exa.copy(url = server.url("/search").toString()))
+
+        val hits = searcher.search("exa query", 3, settings)
+
+        val recorded = server.takeRequest()
+        assertEquals("POST", recorded.method)
+        assertEquals("secret", recorded.headers["x-api-key"])
+        assertTrue(recorded.body?.utf8().orEmpty().contains("exa query"))
+        assertEquals(listOf(SearchHit("Hit", "https://hit.example", "found it")), hits)
+    }
+
+    @Test
+    fun `an extra header is sent with the key filled in and blank header names are dropped`() {
+        val custom = CustomSearch(
+            url = "https://x.example",
+            method = SearchMethod.GET,
+            apiKey = "k",
+            headers = listOf(HeaderEntry("Authorization", "Bearer {key}"), HeaderEntry(" ", "ignored")),
+        )
+
+        val request = CustomSearchApi.request(custom, "q", 1)
+
+        assertEquals("Bearer k", request.header("Authorization"))
+    }
+
+    @Test
+    fun `the keenable preset needs no key and sends its title header and result limit`() {
+        val keenable = SearchPresets.KEENABLE.template
+        assertTrue(keenable.isComplete)
+
+        val request = CustomSearchApi.request(keenable, "say \"hi\"", 4)
+
+        assertEquals("POST", request.method)
+        assertEquals("https://api.keenable.ai/v1/search/public", request.url.toString())
+        assertEquals("MD3 Agent", request.header("X-Keenable-Title"))
+        val body = Json.parseToJsonElement(Buffer().also { request.body!!.writeTo(it) }.readUtf8()).jsonObject
+        assertEquals("say \"hi\"", body.getValue("query").jsonPrimitive.content)
+        assertEquals(4, body.getValue("max_results").jsonPrimitive.content.toInt())
+    }
+
+    @Test
+    fun `keenable results are read from the snippet and fall back to the description`() {
+        val response = Json.parseToJsonElement(
+            """{"query": "q", "results": [
+                {"title": "One", "url": "https://one.example", "description": "", "snippet": "first snippet"},
+                {"title": "Two", "url": "https://two.example", "description": "only a description", "snippet": ""}
+            ]}""",
+        )
+
+        assertEquals(
+            listOf(SearchHit("One", "https://one.example", "first snippet"), SearchHit("Two", "https://two.example", "only a description")),
+            CustomSearchApi.hits(response, SearchPresets.KEENABLE.template),
+        )
+    }
+}

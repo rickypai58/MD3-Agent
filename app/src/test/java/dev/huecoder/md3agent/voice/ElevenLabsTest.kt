@@ -1,1 +1,233 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudm9pY2UKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5BcGlGb3JtYXQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLk5ldHdvcmtTZXR0aW5ncwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuUHJvdmlkZXJQcm9maWxlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Wb2ljZVByb3ZpZGVyCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlByb3ZpZGVyRXhjZXB0aW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlNwZWVjaFZvaWNlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlRyYW5zY3JpcHRpb25DbGllbnQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5sbG0uVm9pY2VMaXN0Q2xpZW50CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubmV0Lkh0dHBDbGllbnRQcm92aWRlcgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZmxvd09mCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMudGVzdC5UZXN0U2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy50ZXN0LnJ1blRlc3QKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb24KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLmpzb25PYmplY3QKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLmpzb25QcmltaXRpdmUKaW1wb3J0IG1vY2t3ZWJzZXJ2ZXIzLk1vY2tSZXNwb25zZQppbXBvcnQgbW9ja3dlYnNlcnZlcjMuTW9ja1dlYlNlcnZlcgppbXBvcnQgb2tpby5CdWZmZXIKaW1wb3J0IG9yZy5qdW5pdC5BZnRlcgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0QXJyYXlFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5mYWlsCmltcG9ydCBvcmcuanVuaXQuQmVmb3JlCmltcG9ydCBvcmcuanVuaXQuUnVsZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IG9yZy5qdW5pdC5ydWxlcy5UZW1wb3JhcnlGb2xkZXIKCmNsYXNzIEVsZXZlbkxhYnNUZXN0IHsKICAgIEBnZXQ6UnVsZQogICAgdmFsIHRlbXAgPSBUZW1wb3JhcnlGb2xkZXIoKQoKICAgIHByaXZhdGUgdmFsIHNlcnZlciA9IE1vY2tXZWJTZXJ2ZXIoKQogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgaHR0cENsaWVudHM6IEh0dHBDbGllbnRQcm92aWRlcgoKICAgIEBCZWZvcmUKICAgIGZ1biBzZXRVcCgpIHsKICAgICAgICBzZXJ2ZXIuc3RhcnQoKQogICAgICAgIGh0dHBDbGllbnRzID0gSHR0cENsaWVudFByb3ZpZGVyKGZsb3dPZihOZXR3b3JrU2V0dGluZ3MoKSksIFRlc3RTY29wZSgpKQogICAgfQoKICAgIEBBZnRlcgogICAgZnVuIHRlYXJEb3duKCkgPSBzZXJ2ZXIuY2xvc2UoKQoKICAgIHByaXZhdGUgdmFsIGJhc2VVcmwgZ2V0KCkgPSBzZXJ2ZXIudXJsKCIvdjEiKS50b1N0cmluZygpCgogICAgcHJpdmF0ZSBmdW4gcHJvZmlsZSgpID0gUHJvdmlkZXJQcm9maWxlKCJwIiwgIkVsZXZlbkxhYnMiLCBiYXNlVXJsLCBhcGlLZXkgPSAia2V5LTEiLCBmb3JtYXQgPSBBcGlGb3JtYXQuRUxFVkVOTEFCUykKCiAgICBwcml2YXRlIGZ1biB2b2ljZVByb3ZpZGVyKHZvaWNlOiBTdHJpbmcgPSAidm9pY2UtMSIpID0gVm9pY2VQcm92aWRlcigKICAgICAgICBpZCA9ICJwIiwKICAgICAgICBuYW1lID0gIkVsZXZlbkxhYnMiLAogICAgICAgIGJhc2VVcmwgPSBiYXNlVXJsLAogICAgICAgIGFwaUtleSA9ICJrZXktMSIsCiAgICAgICAgc3BlZWNoTW9kZWwgPSAiZWxldmVuX211bHRpbGluZ3VhbF92MiIsCiAgICAgICAgc3BlZWNoVm9pY2UgPSB2b2ljZSwKICAgICAgICBmb3JtYXQgPSBBcGlGb3JtYXQuRUxFVkVOTEFCUywKICAgICkKCiAgICBAVGVzdAogICAgZnVuIGBzcGVlY2ggZ29lcyB0byB0aGUgdm9pY2UgcGF0aCB3aXRoIHRoZSBrZXkgaGVhZGVyIGFuZCB0aGUgY2hvc2VuIG1vZGVsYCgpID0gcnVuVGVzdCB7CiAgICAgICAgdmFsIGF1ZGlvID0gYnl0ZUFycmF5T2YoMSwgMiwgMywgNCkKICAgICAgICBzZXJ2ZXIuZW5xdWV1ZShNb2NrUmVzcG9uc2UuQnVpbGRlcigpLmFkZEhlYWRlcigiQ29udGVudC1UeXBlIiwgImF1ZGlvL21wZWciKS5ib2R5KEJ1ZmZlcigpLndyaXRlKGF1ZGlvKSkuYnVpbGQoKSkKCiAgICAgICAgdmFsIHNwZWVjaCA9IFByb3ZpZGVyU3BlZWNoU3ludGhlc2l6ZXIoaHR0cENsaWVudHMsIHZvaWNlUHJvdmlkZXIoKSwgdGVtcC5uZXdGb2xkZXIoImNhY2hlIikpLnByZXBhcmUoItCf0YDQuNCy0LXRgiwg0LzQuNGAIikKCiAgICAgICAgdmFsIHJlcXVlc3QgPSBzZXJ2ZXIudGFrZVJlcXVlc3QoKQogICAgICAgIGFzc2VydEVxdWFscygiL3YxL3RleHQtdG8tc3BlZWNoL3ZvaWNlLTEiLCByZXF1ZXN0LnVybC5lbmNvZGVkUGF0aCkKICAgICAgICBhc3NlcnRFcXVhbHMoImtleS0xIiwgcmVxdWVzdC5oZWFkZXJzWyJ4aS1hcGkta2V5Il0pCiAgICAgICAgdmFsIGJvZHkgPSBKc29uLnBhcnNlVG9Kc29uRWxlbWVudChyZXF1ZXN0LmJvZHkhIS51dGY4KCkpLmpzb25PYmplY3QKICAgICAgICBhc3NlcnRFcXVhbHMoItCf0YDQuNCy0LXRgiwg0LzQuNGAIiwgYm9keVsidGV4dCJdISEuanNvblByaW1pdGl2ZS5jb250ZW50KQogICAgICAgIGFzc2VydEVxdWFscygiZWxldmVuX211bHRpbGluZ3VhbF92MiIsIGJvZHlbIm1vZGVsX2lkIl0hIS5qc29uUHJpbWl0aXZlLmNvbnRlbnQpCiAgICAgICAgYXNzZXJ0QXJyYXlFcXVhbHMoYXVkaW8sIChzcGVlY2ggYXMgUHJlcGFyZWRTcGVlY2guQXVkaW8pLmZpbGUucmVhZEJ5dGVzKCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSB2b2ljZSBpZCB3aXRoIG9kZCBjaGFyYWN0ZXJzIHN0YXlzIG9uZSBwYXRoIHNlZ21lbnRgKCkgPSBydW5UZXN0IHsKICAgICAgICBzZXJ2ZXIuZW5xdWV1ZShNb2NrUmVzcG9uc2UuQnVpbGRlcigpLmJvZHkoQnVmZmVyKCkud3JpdGUoYnl0ZUFycmF5T2YoMSkpKS5idWlsZCgpKQoKICAgICAgICBQcm92aWRlclNwZWVjaFN5bnRoZXNpemVyKGh0dHBDbGllbnRzLCB2b2ljZVByb3ZpZGVyKCJhL2IgYyIpLCB0ZW1wLm5ld0ZvbGRlcigiY2FjaGUiKSkucHJlcGFyZSgiaGkiKQoKICAgICAgICBhc3NlcnRFcXVhbHMoIi92MS90ZXh0LXRvLXNwZWVjaC9hJTJGYiUyMGMiLCBzZXJ2ZXIudGFrZVJlcXVlc3QoKS51cmwuZW5jb2RlZFBhdGgpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBqc29uIGJvZHkgaW4gcGxhY2Ugb2YgYXVkaW8gaXMgcmVwb3J0ZWQgd2l0aCBpdHMgdGV4dGAoKSA9IHJ1blRlc3QgewogICAgICAgIHNlcnZlci5lbnF1ZXVlKE1vY2tSZXNwb25zZS5CdWlsZGVyKCkuYm9keSgiIiJ7ImRldGFpbCI6eyJtZXNzYWdlIjoicXVvdGEgZXhjZWVkZWQifX0iIiIpLmJ1aWxkKCkpCgogICAgICAgIHZhbCBmYWlsdXJlID0gcnVuQ2F0Y2hpbmcgeyBQcm92aWRlclNwZWVjaFN5bnRoZXNpemVyKGh0dHBDbGllbnRzLCB2b2ljZVByb3ZpZGVyKCksIHRlbXAubmV3Rm9sZGVyKCJjYWNoZSIpKS5wcmVwYXJlKCJoaSIpIH0uZXhjZXB0aW9uT3JOdWxsKCkKCiAgICAgICAgYXNzZXJ0VHJ1ZShmYWlsdXJlIGlzIFByb3ZpZGVyRXhjZXB0aW9uLk1hbGZvcm1lZFJlc3BvbnNlKQogICAgICAgIGFzc2VydFRydWUoZmFpbHVyZSEhLm1lc3NhZ2UhIS5jb250YWlucygicXVvdGEgZXhjZWVkZWQiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB0cmFuc2NyaXB0aW9uIHBvc3RzIGEgc2NyaWJlIGZvcm0gYW5kIHJlYWRzIHRoZSB0ZXh0YCgpID0gcnVuVGVzdCB7CiAgICAgICAgc2VydmVyLmVucXVldWUoTW9ja1Jlc3BvbnNlLkJ1aWxkZXIoKS5ib2R5KCIiInsibGFuZ3VhZ2VfY29kZSI6InJ1cyIsImxhbmd1YWdlX3Byb2JhYmlsaXR5IjowLjk5LCJ0ZXh0IjoiICDQv9GA0LjQstC10YIg0LzQuNGAICAiLCJ3b3JkcyI6W119IiIiKS5idWlsZCgpKQogICAgICAgIHZhbCBhdWRpbyA9IHRlbXAubmV3RmlsZSgicmVjLm9nZyIpLmFwcGx5IHsgd3JpdGVCeXRlcyhieXRlQXJyYXlPZig5LCA5KSkgfQoKICAgICAgICB2YWwgdGV4dCA9IFRyYW5zY3JpcHRpb25DbGllbnQoaHR0cENsaWVudHMpLnRyYW5zY3JpYmUocHJvZmlsZSgpLCAic2NyaWJlX3YyIiwgInJ1IiwgYXVkaW8sICJhdWRpby9vZ2ciKQoKICAgICAgICBhc3NlcnRFcXVhbHMoItC/0YDQuNCy0LXRgiDQvNC40YAiLCB0ZXh0KQogICAgICAgIHZhbCByZXF1ZXN0ID0gc2VydmVyLnRha2VSZXF1ZXN0KCkKICAgICAgICBhc3NlcnRFcXVhbHMoIi92MS9zcGVlY2gtdG8tdGV4dCIsIHJlcXVlc3QudXJsLmVuY29kZWRQYXRoKQogICAgICAgIGFzc2VydEVxdWFscygia2V5LTEiLCByZXF1ZXN0LmhlYWRlcnNbInhpLWFwaS1rZXkiXSkKICAgICAgICB2YWwgZm9ybSA9IHJlcXVlc3QuYm9keSEhLnV0ZjgoKQogICAgICAgIGxpc3RPZigibW9kZWxfaWQiLCAic2NyaWJlX3YyIiwgImxhbmd1YWdlX2NvZGUiLCAicnUiLCAidGFnX2F1ZGlvX2V2ZW50cyIsICJmYWxzZSIsICJuYW1lPVwiZmlsZVwiIikuZm9yRWFjaCB7CiAgICAgICAgICAgIGFzc2VydFRydWUoImZvcm0gbGFja3MgJGl0IiwgZm9ybS5jb250YWlucyhpdCkpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHZvaWNlcyBhcmUgcmVhZCBmcm9tIHRoZSBhY2NvdW50IGxpc3QgYW5kIHNvcnRlZCBieSBuYW1lYCgpID0gcnVuVGVzdCB7CiAgICAgICAgc2VydmVyLmVucXVldWUoCiAgICAgICAgICAgIE1vY2tSZXNwb25zZS5CdWlsZGVyKCkuYm9keSgKICAgICAgICAgICAgICAgICIiInsidm9pY2VzIjpbeyJ2b2ljZV9pZCI6ImIiLCJuYW1lIjoiUmFjaGVsIiwiY2F0ZWdvcnkiOiJwcmVtYWRlIn0seyJ2b2ljZV9pZCI6ImEiLCJuYW1lIjoiYWRhbSJ9LHsidm9pY2VfaWQiOiJiIiwibmFtZSI6IlJhY2hlbCJ9LHsibmFtZSI6Im5vIGlkIn1dfSIiIiwKICAgICAgICAgICAgKS5idWlsZCgpLAogICAgICAgICkKCiAgICAgICAgdmFsIHZvaWNlcyA9IFZvaWNlTGlzdENsaWVudChodHRwQ2xpZW50cykubGlzdChwcm9maWxlKCkpCgogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoU3BlZWNoVm9pY2UoImEiLCAiYWRhbSIpLCBTcGVlY2hWb2ljZSgiYiIsICJSYWNoZWwiLCB0cmFpdHMgPSBsaXN0T2YoIlByZW1hZGUiKSkpLCB2b2ljZXMpCiAgICAgICAgdmFsIHJlcXVlc3QgPSBzZXJ2ZXIudGFrZVJlcXVlc3QoKQogICAgICAgIGFzc2VydEVxdWFscygiL3YxL3ZvaWNlcyIsIHJlcXVlc3QudXJsLmVuY29kZWRQYXRoKQogICAgICAgIGFzc2VydEVxdWFscygia2V5LTEiLCByZXF1ZXN0LmhlYWRlcnNbInhpLWFwaS1rZXkiXSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIGxpYnJhcnkgb2YgaHVuZHJlZHMgb2YgaGVhdnkgZW50cmllcyBpcyByZWFkIGluIGZ1bGxgKCkgPSBydW5UZXN0IHsKICAgICAgICB2YWwgcGFkZGluZyA9ICJ4Ii5yZXBlYXQoNF8wMDApCiAgICAgICAgdmFsIGJvZHkgPSAoMS4uNzAwKS5qb2luVG9TdHJpbmcocHJlZml4ID0gIiIieyJ2b2ljZXMiOlsiIiIsIHBvc3RmaXggPSAiXX0iLCBzZXBhcmF0b3IgPSAiLCIpIHsgaW5kZXggLT4KICAgICAgICAgICAgIiIieyJ2b2ljZV9pZCI6InYkaW5kZXgiLCJuYW1lIjoiVm9pY2UgJGluZGV4Iiwic2FtcGxlcyI6bnVsbCwiZmluZV90dW5pbmciOnsic3RhdGUiOnsiYSI6ImIifX0sImRlc2NyaXB0aW9uIjoiJHBhZGRpbmcifSIiIgogICAgICAgIH0KICAgICAgICBhc3NlcnRUcnVlKCJ0aGUgYm9keSBtdXN0IGJlIGxhcmdlciB0aGFuIHRoZSBjYXBwZWQgdGV4dCByZWFkZXIgYWxsb3dzIiwgYm9keS5sZW5ndGggPiAyICogMTAyNCAqIDEwMjQpCiAgICAgICAgc2VydmVyLmVucXVldWUoTW9ja1Jlc3BvbnNlLkJ1aWxkZXIoKS5ib2R5KGJvZHkpLmJ1aWxkKCkpCgogICAgICAgIHZhbCB2b2ljZXMgPSBWb2ljZUxpc3RDbGllbnQoaHR0cENsaWVudHMpLmxpc3QocHJvZmlsZSgpKQoKICAgICAgICBhc3NlcnRFcXVhbHMoNzAwLCB2b2ljZXMuc2l6ZSkKICAgICAgICBhc3NlcnRUcnVlKHZvaWNlcy5hbnkgeyBpdC5pZCA9PSAidjcwMCIgfSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIGJvZHkgd2l0aG91dCBhIHZvaWNlcyBhcnJheSBpcyByZXBvcnRlZCBhcyBhbiB1bmtub3duIGZvcm1hdGAoKSA9IHJ1blRlc3QgewogICAgICAgIHNlcnZlci5lbnF1ZXVlKE1vY2tSZXNwb25zZS5CdWlsZGVyKCkuYm9keSgiIiJ7ImRldGFpbCI6Im5vdGhpbmcgaGVyZSJ9IiIiKS5idWlsZCgpKQoKICAgICAgICB0cnkgewogICAgICAgICAgICBWb2ljZUxpc3RDbGllbnQoaHR0cENsaWVudHMpLmxpc3QocHJvZmlsZSgpKQogICAgICAgICAgICBmYWlsKCJleHBlY3RlZCBhIGZhaWx1cmUiKQogICAgICAgIH0gY2F0Y2ggKGU6IFByb3ZpZGVyRXhjZXB0aW9uLk1hbGZvcm1lZFJlc3BvbnNlKSB7CiAgICAgICAgICAgIGFzc2VydFRydWUoZS5tZXNzYWdlLm9yRW1wdHkoKS5jb250YWlucygidm9pY2UgbGlzdCIpKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIHJlamVjdGVkIGtleSBzdXJmYWNlcyBhcyBhbiBodHRwIGVycm9yYCgpID0gcnVuVGVzdCB7CiAgICAgICAgc2VydmVyLmVucXVldWUoTW9ja1Jlc3BvbnNlLkJ1aWxkZXIoKS5jb2RlKDQwMSkuYm9keSgiIiJ7ImRldGFpbCI6eyJzdGF0dXMiOiJpbnZhbGlkX2FwaV9rZXkifX0iIiIpLmJ1aWxkKCkpCgogICAgICAgIHRyeSB7CiAgICAgICAgICAgIFZvaWNlTGlzdENsaWVudChodHRwQ2xpZW50cykubGlzdChwcm9maWxlKCkpCiAgICAgICAgICAgIGZhaWwoImV4cGVjdGVkIGEgZmFpbHVyZSIpCiAgICAgICAgfSBjYXRjaCAoZTogUHJvdmlkZXJFeGNlcHRpb24uSHR0cCkgewogICAgICAgICAgICBhc3NlcnRFcXVhbHMoNDAxLCBlLmNvZGUpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgdm9pY2UgY2FycmllcyBpdHMgbGFiZWxzIGRlc2NyaXB0aW9uIGFuZCBwcmV2aWV3IGxpbmtgKCkgPSBydW5UZXN0IHsKICAgICAgICBzZXJ2ZXIuZW5xdWV1ZSgKICAgICAgICAgICAgTW9ja1Jlc3BvbnNlLkJ1aWxkZXIoKS5ib2R5KAogICAgICAgICAgICAgICAgIiIieyJ2b2ljZXMiOlt7InZvaWNlX2lkIjoidjEiLCJuYW1lIjoiSm9uIiwiY2F0ZWdvcnkiOiJwcmVtYWRlIiwiZGVzY3JpcHRpb24iOiJXYXJtIGFuZCBjYWxtIiwKICAgICAgICAgICAgICAgICAgICAibGFiZWxzIjp7ImFjY2VudCI6ImFtZXJpY2FuIiwiZ2VuZGVyIjoibWFsZSIsImFnZSI6Im1pZGRsZV9hZ2VkIiwidXNlX2Nhc2UiOiJjb252ZXJzYXRpb25hbCIsImxhbmd1YWdlIjoiZW4iLCJtb29kIjoiY2FsbSJ9LAogICAgICAgICAgICAgICAgICAgICJwcmV2aWV3X3VybCI6Imh0dHBzOi8vY2RuLmV4YW1wbGUvam9uLm1wMyJ9XX0iIiIsCiAgICAgICAgICAgICkuYnVpbGQoKSwKICAgICAgICApCgogICAgICAgIHZhbCB2b2ljZSA9IFZvaWNlTGlzdENsaWVudChodHRwQ2xpZW50cykubGlzdChwcm9maWxlKCkpLnNpbmdsZSgpCgogICAgICAgIGFzc2VydEVxdWFscygiV2FybSBhbmQgY2FsbSIsIHZvaWNlLmRlc2NyaXB0aW9uKQogICAgICAgIGFzc2VydEVxdWFscygiaHR0cHM6Ly9jZG4uZXhhbXBsZS9qb24ubXAzIiwgdm9pY2UucHJldmlld1VybCkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJQcmVtYWRlIiwgIk1hbGUiLCAiTWlkZGxlIGFnZWQiLCAiQW1lcmljYW4iLCAiQ29udmVyc2F0aW9uYWwiLCAiRU4iLCAiQ2FsbSIpLCB2b2ljZS50cmFpdHMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZ2VtaW5pIHZvaWNlcyBjb21lIGZyb20gdGhlIHByZWJ1aWx0IGxpc3Qgd2l0aCB0aGVpciB0cmFpdHMgYW5kIG5vIHByZXZpZXdgKCkgPSBydW5UZXN0IHsKICAgICAgICBzZXJ2ZXIuZW5xdWV1ZSgKICAgICAgICAgICAgTW9ja1Jlc3BvbnNlLkJ1aWxkZXIoKS5ib2R5KAogICAgICAgICAgICAgICAgIiIieyJ2b2ljZXMiOlsKICAgICAgICAgICAgICAgICAgICB7ImlkIjoiUHVjayIsImRpc3BsYXlfbmFtZSI6IlB1Y2siLCJsYW5ndWFnZV9jb2RlIjoiZW4tVVMiLCJhY2NlbnQiOiJBbWVyaWNhbiIsImdlbmRlciI6Im1hbGUiLCJwaXRjaCI6Im1lZGl1bSIsInBlcnNvbmEiOiJVcGJlYXQiLCJjb250ZXh0IjoiQ29udmVyc2F0aW9uYWwiLCJkZXNjcmlwdGlvbiI6IlBsYXlmdWwifSwKICAgICAgICAgICAgICAgICAgICB7ImlkIjoiS29yZSIsImRpc3BsYXlOYW1lIjoiS29yZSIsImdlbmRlciI6ImZlbWFsZSJ9CiAgICAgICAgICAgICAgICBdfSIiIiwKICAgICAgICAgICAgKS5idWlsZCgpLAogICAgICAgICkKCiAgICAgICAgdmFsIHZvaWNlcyA9IFZvaWNlTGlzdENsaWVudChodHRwQ2xpZW50cykubGlzdChwcm9maWxlKCkuY29weShmb3JtYXQgPSBBcGlGb3JtYXQuR0VNSU5JLCBiYXNlVXJsID0gc2VydmVyLnVybCgiL3YxYmV0YSIpLnRvU3RyaW5nKCkpKQoKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJLb3JlIiwgIlB1Y2siKSwgdm9pY2VzLm1hcCB7IGl0LmlkIH0pCiAgICAgICAgdmFsIHB1Y2sgPSB2b2ljZXMubGFzdCgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiTWFsZSIsICJNZWRpdW0gcGl0Y2giLCAiQW1lcmljYW4iLCAiZW4tVVMiLCAiVXBiZWF0IiwgIkNvbnZlcnNhdGlvbmFsIiksIHB1Y2sudHJhaXRzKQogICAgICAgIGFzc2VydEVxdWFscygiUGxheWZ1bCIsIHB1Y2suZGVzY3JpcHRpb24pCiAgICAgICAgYXNzZXJ0RXF1YWxzKG51bGwsIHB1Y2sucHJldmlld1VybCkKICAgICAgICB2YWwgcmVxdWVzdCA9IHNlcnZlci50YWtlUmVxdWVzdCgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIvdjFiZXRhL3ZvaWNlcyIsIHJlcXVlc3QudXJsLmVuY29kZWRQYXRoKQogICAgICAgIGFzc2VydEVxdWFscygicHJlYnVpbHQiLCByZXF1ZXN0LnVybC5xdWVyeVBhcmFtZXRlcigidHlwZSIpKQogICAgICAgIGFzc2VydEVxdWFscygia2V5LTEiLCByZXF1ZXN0LmhlYWRlcnNbIngtZ29vZy1hcGkta2V5Il0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZ2VtaW5pIHZvaWNlcyBhcmUgcmVhZCBwYWdlIGJ5IHBhZ2VgKCkgPSBydW5UZXN0IHsKICAgICAgICBzZXJ2ZXIuZW5xdWV1ZShNb2NrUmVzcG9uc2UuQnVpbGRlcigpLmJvZHkoIiIieyJ2b2ljZXMiOlt7ImlkIjoiQSJ9XSwibmV4dF9wYWdlX3Rva2VuIjoidDIifSIiIikuYnVpbGQoKSkKICAgICAgICBzZXJ2ZXIuZW5xdWV1ZShNb2NrUmVzcG9uc2UuQnVpbGRlcigpLmJvZHkoIiIieyJ2b2ljZXMiOlt7ImlkIjoiQiJ9XX0iIiIpLmJ1aWxkKCkpCgogICAgICAgIHZhbCB2b2ljZXMgPSBWb2ljZUxpc3RDbGllbnQoaHR0cENsaWVudHMpLmxpc3QocHJvZmlsZSgpLmNvcHkoZm9ybWF0ID0gQXBpRm9ybWF0LkdFTUlOSSwgYmFzZVVybCA9IHNlcnZlci51cmwoIi92MWJldGEiKS50b1N0cmluZygpKSkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiQSIsICJCIiksIHZvaWNlcy5tYXAgeyBpdC5pZCB9KQogICAgICAgIHNlcnZlci50YWtlUmVxdWVzdCgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJ0MiIsIHNlcnZlci50YWtlUmVxdWVzdCgpLnVybC5xdWVyeVBhcmFtZXRlcigicGFnZV90b2tlbiIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYG9wZW5haSB2b2ljZXMgYXJlIHRoZSBidWlsdCBpbiBuYW1lcyB3aXRob3V0IGEgcmVxdWVzdGAoKSA9IHJ1blRlc3QgewogICAgICAgIHZhbCB2b2ljZXMgPSBWb2ljZUxpc3RDbGllbnQoaHR0cENsaWVudHMpLmxpc3QocHJvZmlsZSgpLmNvcHkoZm9ybWF0ID0gQXBpRm9ybWF0Lk9QRU5BSSkpCgogICAgICAgIGFzc2VydFRydWUodm9pY2VzLmFueSB7IGl0LmlkID09ICJtYXJpbiIgJiYgaXQubmFtZSA9PSAiTWFyaW4iIH0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIHNlcnZlci5yZXF1ZXN0Q291bnQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYW50aHJvcGljIGhhcyBubyB2b2ljZSBsaXN0YCgpID0gcnVuVGVzdCB7CiAgICAgICAgYXNzZXJ0VHJ1ZShWb2ljZUxpc3RDbGllbnQoaHR0cENsaWVudHMpLmxpc3QocHJvZmlsZSgpLmNvcHkoZm9ybWF0ID0gQXBpRm9ybWF0LkFOVEhST1BJQykpLmlzRW1wdHkoKSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.voice
+
+import dev.huecoder.md3agent.data.settings.ApiFormat
+import dev.huecoder.md3agent.data.settings.NetworkSettings
+import dev.huecoder.md3agent.data.settings.ProviderProfile
+import dev.huecoder.md3agent.data.settings.VoiceProvider
+import dev.huecoder.md3agent.llm.ProviderException
+import dev.huecoder.md3agent.llm.SpeechVoice
+import dev.huecoder.md3agent.llm.TranscriptionClient
+import dev.huecoder.md3agent.llm.VoiceListClient
+import dev.huecoder.md3agent.net.HttpClientProvider
+import kotlinx.coroutines.flow.flowOf
+import kotlinx.coroutines.test.TestScope
+import kotlinx.coroutines.test.runTest
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
+import mockwebserver3.MockResponse
+import mockwebserver3.MockWebServer
+import okio.Buffer
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertArrayEquals
+import org.junit.Assert.assertTrue
+import org.junit.Assert.fail
+import org.junit.Before
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+
+class ElevenLabsTest {
+    @get:Rule
+    val temp = TemporaryFolder()
+
+    private val server = MockWebServer()
+    private lateinit var httpClients: HttpClientProvider
+
+    @Before
+    fun setUp() {
+        server.start()
+        httpClients = HttpClientProvider(flowOf(NetworkSettings()), TestScope())
+    }
+
+    @After
+    fun tearDown() = server.close()
+
+    private val baseUrl get() = server.url("/v1").toString()
+
+    private fun profile() = ProviderProfile("p", "ElevenLabs", baseUrl, apiKey = "key-1", format = ApiFormat.ELEVENLABS)
+
+    private fun voiceProvider(voice: String = "voice-1") = VoiceProvider(
+        id = "p",
+        name = "ElevenLabs",
+        baseUrl = baseUrl,
+        apiKey = "key-1",
+        speechModel = "eleven_multilingual_v2",
+        speechVoice = voice,
+        format = ApiFormat.ELEVENLABS,
+    )
+
+    @Test
+    fun `speech goes to the voice path with the key header and the chosen model`() = runTest {
+        val audio = byteArrayOf(1, 2, 3, 4)
+        server.enqueue(MockResponse.Builder().addHeader("Content-Type", "audio/mpeg").body(Buffer().write(audio)).build())
+
+        val speech = ProviderSpeechSynthesizer(httpClients, voiceProvider(), temp.newFolder("cache")).prepare("Привет, мир")
+
+        val request = server.takeRequest()
+        assertEquals("/v1/text-to-speech/voice-1", request.url.encodedPath)
+        assertEquals("key-1", request.headers["xi-api-key"])
+        val body = Json.parseToJsonElement(request.body!!.utf8()).jsonObject
+        assertEquals("Привет, мир", body["text"]!!.jsonPrimitive.content)
+        assertEquals("eleven_multilingual_v2", body["model_id"]!!.jsonPrimitive.content)
+        assertArrayEquals(audio, (speech as PreparedSpeech.Audio).file.readBytes())
+    }
+
+    @Test
+    fun `a voice id with odd characters stays one path segment`() = runTest {
+        server.enqueue(MockResponse.Builder().body(Buffer().write(byteArrayOf(1))).build())
+
+        ProviderSpeechSynthesizer(httpClients, voiceProvider("a/b c"), temp.newFolder("cache")).prepare("hi")
+
+        assertEquals("/v1/text-to-speech/a%2Fb%20c", server.takeRequest().url.encodedPath)
+    }
+
+    @Test
+    fun `a json body in place of audio is reported with its text`() = runTest {
+        server.enqueue(MockResponse.Builder().body("""{"detail":{"message":"quota exceeded"}}""").build())
+
+        val failure = runCatching { ProviderSpeechSynthesizer(httpClients, voiceProvider(), temp.newFolder("cache")).prepare("hi") }.exceptionOrNull()
+
+        assertTrue(failure is ProviderException.MalformedResponse)
+        assertTrue(failure!!.message!!.contains("quota exceeded"))
+    }
+
+    @Test
+    fun `transcription posts a scribe form and reads the text`() = runTest {
+        server.enqueue(MockResponse.Builder().body("""{"language_code":"rus","language_probability":0.99,"text":"  привет мир  ","words":[]}""").build())
+        val audio = temp.newFile("rec.ogg").apply { writeBytes(byteArrayOf(9, 9)) }
+
+        val text = TranscriptionClient(httpClients).transcribe(profile(), "scribe_v2", "ru", audio, "audio/ogg")
+
+        assertEquals("привет мир", text)
+        val request = server.takeRequest()
+        assertEquals("/v1/speech-to-text", request.url.encodedPath)
+        assertEquals("key-1", request.headers["xi-api-key"])
+        val form = request.body!!.utf8()
+        listOf("model_id", "scribe_v2", "language_code", "ru", "tag_audio_events", "false", "name=\"file\"").forEach {
+            assertTrue("form lacks $it", form.contains(it))
+        }
+    }
+
+    @Test
+    fun `voices are read from the account list and sorted by name`() = runTest {
+        server.enqueue(
+            MockResponse.Builder().body(
+                """{"voices":[{"voice_id":"b","name":"Rachel","category":"premade"},{"voice_id":"a","name":"adam"},{"voice_id":"b","name":"Rachel"},{"name":"no id"}]}""",
+            ).build(),
+        )
+
+        val voices = VoiceListClient(httpClients).list(profile())
+
+        assertEquals(listOf(SpeechVoice("a", "adam"), SpeechVoice("b", "Rachel", traits = listOf("Premade"))), voices)
+        val request = server.takeRequest()
+        assertEquals("/v1/voices", request.url.encodedPath)
+        assertEquals("key-1", request.headers["xi-api-key"])
+    }
+
+    @Test
+    fun `a library of hundreds of heavy entries is read in full`() = runTest {
+        val padding = "x".repeat(4_000)
+        val body = (1..700).joinToString(prefix = """{"voices":[""", postfix = "]}", separator = ",") { index ->
+            """{"voice_id":"v$index","name":"Voice $index","samples":null,"fine_tuning":{"state":{"a":"b"}},"description":"$padding"}"""
+        }
+        assertTrue("the body must be larger than the capped text reader allows", body.length > 2 * 1024 * 1024)
+        server.enqueue(MockResponse.Builder().body(body).build())
+
+        val voices = VoiceListClient(httpClients).list(profile())
+
+        assertEquals(700, voices.size)
+        assertTrue(voices.any { it.id == "v700" })
+    }
+
+    @Test
+    fun `a body without a voices array is reported as an unknown format`() = runTest {
+        server.enqueue(MockResponse.Builder().body("""{"detail":"nothing here"}""").build())
+
+        try {
+            VoiceListClient(httpClients).list(profile())
+            fail("expected a failure")
+        } catch (e: ProviderException.MalformedResponse) {
+            assertTrue(e.message.orEmpty().contains("voice list"))
+        }
+    }
+
+    @Test
+    fun `a rejected key surfaces as an http error`() = runTest {
+        server.enqueue(MockResponse.Builder().code(401).body("""{"detail":{"status":"invalid_api_key"}}""").build())
+
+        try {
+            VoiceListClient(httpClients).list(profile())
+            fail("expected a failure")
+        } catch (e: ProviderException.Http) {
+            assertEquals(401, e.code)
+        }
+    }
+
+    @Test
+    fun `a voice carries its labels description and preview link`() = runTest {
+        server.enqueue(
+            MockResponse.Builder().body(
+                """{"voices":[{"voice_id":"v1","name":"Jon","category":"premade","description":"Warm and calm",
+                    "labels":{"accent":"american","gender":"male","age":"middle_aged","use_case":"conversational","language":"en","mood":"calm"},
+                    "preview_url":"https://cdn.example/jon.mp3"}]}""",
+            ).build(),
+        )
+
+        val voice = VoiceListClient(httpClients).list(profile()).single()
+
+        assertEquals("Warm and calm", voice.description)
+        assertEquals("https://cdn.example/jon.mp3", voice.previewUrl)
+        assertEquals(listOf("Premade", "Male", "Middle aged", "American", "Conversational", "EN", "Calm"), voice.traits)
+    }
+
+    @Test
+    fun `gemini voices come from the prebuilt list with their traits and no preview`() = runTest {
+        server.enqueue(
+            MockResponse.Builder().body(
+                """{"voices":[
+                    {"id":"Puck","display_name":"Puck","language_code":"en-US","accent":"American","gender":"male","pitch":"medium","persona":"Upbeat","context":"Conversational","description":"Playful"},
+                    {"id":"Kore","displayName":"Kore","gender":"female"}
+                ]}""",
+            ).build(),
+        )
+
+        val voices = VoiceListClient(httpClients).list(profile().copy(format = ApiFormat.GEMINI, baseUrl = server.url("/v1beta").toString()))
+
+        assertEquals(listOf("Kore", "Puck"), voices.map { it.id })
+        val puck = voices.last()
+        assertEquals(listOf("Male", "Medium pitch", "American", "en-US", "Upbeat", "Conversational"), puck.traits)
+        assertEquals("Playful", puck.description)
+        assertEquals(null, puck.previewUrl)
+        val request = server.takeRequest()
+        assertEquals("/v1beta/voices", request.url.encodedPath)
+        assertEquals("prebuilt", request.url.queryParameter("type"))
+        assertEquals("key-1", request.headers["x-goog-api-key"])
+    }
+
+    @Test
+    fun `gemini voices are read page by page`() = runTest {
+        server.enqueue(MockResponse.Builder().body("""{"voices":[{"id":"A"}],"next_page_token":"t2"}""").build())
+        server.enqueue(MockResponse.Builder().body("""{"voices":[{"id":"B"}]}""").build())
+
+        val voices = VoiceListClient(httpClients).list(profile().copy(format = ApiFormat.GEMINI, baseUrl = server.url("/v1beta").toString()))
+
+        assertEquals(listOf("A", "B"), voices.map { it.id })
+        server.takeRequest()
+        assertEquals("t2", server.takeRequest().url.queryParameter("page_token"))
+    }
+
+    @Test
+    fun `openai voices are the built in names without a request`() = runTest {
+        val voices = VoiceListClient(httpClients).list(profile().copy(format = ApiFormat.OPENAI))
+
+        assertTrue(voices.any { it.id == "marin" && it.name == "Marin" })
+        assertEquals(0, server.requestCount)
+    }
+
+    @Test
+    fun `anthropic has no voice list`() = runTest {
+        assertTrue(VoiceListClient(httpClients).list(profile().copy(format = ApiFormat.ANTHROPIC)).isEmpty())
+    }
+}

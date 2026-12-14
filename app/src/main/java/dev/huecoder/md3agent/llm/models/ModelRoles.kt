@@ -1,1 +1,39 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLm1vZGVscwoKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkFwaUZvcm1hdAoKZGF0YSBjbGFzcyBNb2RlbFNwbGl0KHZhbCBzdWdnZXN0ZWQ6IExpc3Q8TW9kZWxJbmZvPiwgdmFsIG90aGVyczogTGlzdDxNb2RlbEluZm8+ID0gZW1wdHlMaXN0KCkpCgpvYmplY3QgTW9kZWxSb2xlcyB7CiAgICBwcml2YXRlIHZhbCBFTEVWRU5MQUJTX1JFQ09HTklUSU9OID0gbGlzdE9mKCJzY3JpYmVfdjIiLCAic2NyaWJlX3YyX3R1cmJvIiwgInNjcmliZV92Ml9tZWRpY2FsIikubWFwKDo6TW9kZWxJbmZvKQogICAgcHJpdmF0ZSB2YWwgUkVDT0dOSVRJT05fSElOVFMgPSBsaXN0T2YoIndoaXNwZXIiLCAidHJhbnNjcmliZSIsICJzdHQiKQogICAgcHJpdmF0ZSB2YWwgR0VNSU5JX05PTl9TUEVFQ0hfSU5QVVQgPSBsaXN0T2YoInR0cyIsICJlbWJlZCIsICJpbWFnZSIsICJpbWFnZW4iLCAidmVvIiwgImFxYSIsICJyb2JvdGljcyIpCiAgICBwcml2YXRlIHZhbCBTUEVFQ0hfSElOVFMgPSBsaXN0T2YoInR0cyIsICJzcGVlY2giKQogICAgcHJpdmF0ZSB2YWwgRU1CRURESU5HX0hJTlRTID0gbGlzdE9mKCJlbWJlZCIpCiAgICBwcml2YXRlIGNvbnN0IHZhbCBHRU5FUkFURV9DT05URU5UID0gImdlbmVyYXRlQ29udGVudCIKICAgIHByaXZhdGUgY29uc3QgdmFsIEVNQkVEX0NPTlRFTlQgPSAiZW1iZWRDb250ZW50IgoKICAgIGZ1biByZWNvZ25pdGlvbihmb3JtYXQ6IEFwaUZvcm1hdCwgbW9kZWxzOiBMaXN0PE1vZGVsSW5mbz4pOiBNb2RlbFNwbGl0ID0gd2hlbiAoZm9ybWF0KSB7CiAgICAgICAgQXBpRm9ybWF0LkVMRVZFTkxBQlMgLT4gTW9kZWxTcGxpdChFTEVWRU5MQUJTX1JFQ09HTklUSU9OKQogICAgICAgIEFwaUZvcm1hdC5HRU1JTkkgLT4gbW9kZWxzLnNwbGl0IHsgbW9kZWwgLT4KICAgICAgICAgICAgR0VORVJBVEVfQ09OVEVOVCBpbiBtb2RlbC5tZXRob2RzKCkgJiYgR0VNSU5JX05PTl9TUEVFQ0hfSU5QVVQubm9uZSB7IG1vZGVsLmlkLmNvbnRhaW5zKGl0LCBpZ25vcmVDYXNlID0gdHJ1ZSkgfQogICAgICAgIH0KICAgICAgICBlbHNlIC0+IG1vZGVscy5zcGxpdCB7IG1vZGVsIC0+IFJFQ09HTklUSU9OX0hJTlRTLmFueSB7IG1vZGVsLmlkLmNvbnRhaW5zKGl0LCBpZ25vcmVDYXNlID0gdHJ1ZSkgfSB9CiAgICB9CgogICAgZnVuIHNwZWVjaChmb3JtYXQ6IEFwaUZvcm1hdCwgbW9kZWxzOiBMaXN0PE1vZGVsSW5mbz4pOiBNb2RlbFNwbGl0ID0gd2hlbiAoZm9ybWF0KSB7CiAgICAgICAgQXBpRm9ybWF0LkVMRVZFTkxBQlMgLT4gbW9kZWxzLnNwbGl0IHsgaXQuZGV0YWlscz8uY2FuU3BlYWsgIT0gZmFsc2UgfQogICAgICAgIGVsc2UgLT4gbW9kZWxzLnNwbGl0IHsgbW9kZWwgLT4gU1BFRUNIX0hJTlRTLmFueSB7IG1vZGVsLmlkLmNvbnRhaW5zKGl0LCBpZ25vcmVDYXNlID0gdHJ1ZSkgfSB9CiAgICB9CgogICAgZnVuIGVtYmVkZGluZyhtb2RlbHM6IExpc3Q8TW9kZWxJbmZvPik6IE1vZGVsU3BsaXQgPSBtb2RlbHMuc3BsaXQgeyBtb2RlbCAtPgogICAgICAgIEVNQkVEX0NPTlRFTlQgaW4gbW9kZWwubWV0aG9kcygpIHx8IEVNQkVERElOR19ISU5UUy5hbnkgeyBtb2RlbC5pZC5jb250YWlucyhpdCwgaWdub3JlQ2FzZSA9IHRydWUpIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBNb2RlbEluZm8ubWV0aG9kcygpID0gZGV0YWlscz8ubWV0aG9kcy5vckVtcHR5KCkKCiAgICBwcml2YXRlIGZ1biBMaXN0PE1vZGVsSW5mbz4uc3BsaXQoaXNTdWdnZXN0ZWQ6IChNb2RlbEluZm8pIC0+IEJvb2xlYW4pOiBNb2RlbFNwbGl0IHsKICAgICAgICB2YWwgKHN1Z2dlc3RlZCwgb3RoZXJzKSA9IHBhcnRpdGlvbihpc1N1Z2dlc3RlZCkKICAgICAgICByZXR1cm4gaWYgKHN1Z2dlc3RlZC5pc0VtcHR5KCkpIE1vZGVsU3BsaXQodGhpcykgZWxzZSBNb2RlbFNwbGl0KHN1Z2dlc3RlZCwgb3RoZXJzKQogICAgfQp9Cg==
+package dev.huecoder.md3agent.llm.models
+
+import dev.huecoder.md3agent.data.settings.ApiFormat
+
+data class ModelSplit(val suggested: List<ModelInfo>, val others: List<ModelInfo> = emptyList())
+
+object ModelRoles {
+    private val ELEVENLABS_RECOGNITION = listOf("scribe_v2", "scribe_v2_turbo", "scribe_v2_medical").map(::ModelInfo)
+    private val RECOGNITION_HINTS = listOf("whisper", "transcribe", "stt")
+    private val GEMINI_NON_SPEECH_INPUT = listOf("tts", "embed", "image", "imagen", "veo", "aqa", "robotics")
+    private val SPEECH_HINTS = listOf("tts", "speech")
+    private val EMBEDDING_HINTS = listOf("embed")
+    private const val GENERATE_CONTENT = "generateContent"
+    private const val EMBED_CONTENT = "embedContent"
+
+    fun recognition(format: ApiFormat, models: List<ModelInfo>): ModelSplit = when (format) {
+        ApiFormat.ELEVENLABS -> ModelSplit(ELEVENLABS_RECOGNITION)
+        ApiFormat.GEMINI -> models.split { model ->
+            GENERATE_CONTENT in model.methods() && GEMINI_NON_SPEECH_INPUT.none { model.id.contains(it, ignoreCase = true) }
+        }
+        else -> models.split { model -> RECOGNITION_HINTS.any { model.id.contains(it, ignoreCase = true) } }
+    }
+
+    fun speech(format: ApiFormat, models: List<ModelInfo>): ModelSplit = when (format) {
+        ApiFormat.ELEVENLABS -> models.split { it.details?.canSpeak != false }
+        else -> models.split { model -> SPEECH_HINTS.any { model.id.contains(it, ignoreCase = true) } }
+    }
+
+    fun embedding(models: List<ModelInfo>): ModelSplit = models.split { model ->
+        EMBED_CONTENT in model.methods() || EMBEDDING_HINTS.any { model.id.contains(it, ignoreCase = true) }
+    }
+
+    private fun ModelInfo.methods() = details?.methods.orEmpty()
+
+    private fun List<ModelInfo>.split(isSuggested: (ModelInfo) -> Boolean): ModelSplit {
+        val (suggested, others) = partition(isSuggested)
+        return if (suggested.isEmpty()) ModelSplit(this) else ModelSplit(suggested, others)
+    }
+}

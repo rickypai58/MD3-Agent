@@ -1,1 +1,233 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wKCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZpcnN0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMucnVuQmxvY2tpbmcKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy50ZXN0LlRlc3RTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnRlc3QuY3VycmVudFRpbWUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy50ZXN0LnJ1blRlc3QKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE51bGwKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFBob25lVXNlU2Vzc2lvblRlc3QgewogICAgcHJpdmF0ZSB2YWwgc2Vzc2lvbiA9IFBob25lVXNlU2Vzc2lvbigpCgogICAgQFRlc3QKICAgIGZ1biBgYmVnaW5uaW5nIGEgY2hhdCByZXNldHMgdGhlIGN1cnNvciBhbmQgZW5kaW5nIGNsZWFycyB0aGUgY2hhdGAoKSB7CiAgICAgICAgc2Vzc2lvbi5iZWdpbigiY2hhdCIpCiAgICAgICAgcnVuQmxvY2tpbmcgeyBzZXNzaW9uLmFpbSgxMCwgMjAsICJUYXBwaW5nIikgfQogICAgICAgIGFzc2VydEVxdWFscygxMGYsIHNlc3Npb24uY3Vyc29yLnZhbHVlLngpCiAgICAgICAgc2Vzc2lvbi5iZWdpbigib3RoZXIiKQogICAgICAgIGFzc2VydEVxdWFscygib3RoZXIiLCBzZXNzaW9uLmNoYXRJZC52YWx1ZSkKICAgICAgICBhc3NlcnROdWxsKHNlc3Npb24uY3Vyc29yLnZhbHVlLngpCiAgICAgICAgc2Vzc2lvbi5lbmQoKQogICAgICAgIGFzc2VydE51bGwoc2Vzc2lvbi5jaGF0SWQudmFsdWUpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdGhlIGNoYXQgaXMgb3BlbmVkIGFmdGVyIHBob25lIHVzZSBvbmx5IHdoZW4gdGhlIGFnZW50IGFza2VkIGZvciBpdGAoKSB7CiAgICAgICAgc2Vzc2lvbi5iZWdpbigiY2hhdCIpCiAgICAgICAgYXNzZXJ0RmFsc2Uoc2Vzc2lvbi5vcGVuc0NoYXRXaGVuRG9uZSkKICAgICAgICBzZXNzaW9uLm9wZW5DaGF0V2hlbkRvbmUodHJ1ZSkKICAgICAgICBzZXNzaW9uLmJlZ2luKCJjaGF0IikKICAgICAgICBhc3NlcnRUcnVlKHNlc3Npb24ub3BlbnNDaGF0V2hlbkRvbmUpCiAgICAgICAgc2Vzc2lvbi5lbmQoKQogICAgICAgIGFzc2VydFRydWUoc2Vzc2lvbi5vcGVuc0NoYXRXaGVuRG9uZSkKICAgICAgICBzZXNzaW9uLmJlZ2luKCJjaGF0IikKICAgICAgICBhc3NlcnRGYWxzZShzZXNzaW9uLm9wZW5zQ2hhdFdoZW5Eb25lKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGJlZ2lubmluZyB0aGUgc2FtZSBjaGF0IGFnYWluIGtlZXBzIHRoZSBjdXJzb3JgKCkgewogICAgICAgIHNlc3Npb24uYmVnaW4oImNoYXQiKQogICAgICAgIHJ1bkJsb2NraW5nIHsgc2Vzc2lvbi5haW0oNSwgNiwgbnVsbCkgfQogICAgICAgIHNlc3Npb24uYmVnaW4oImNoYXQiKQogICAgICAgIGFzc2VydEVxdWFscyg1Ziwgc2Vzc2lvbi5jdXJzb3IudmFsdWUueCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIG5ldyBjaGF0IGtlZXBzIGNvdW50aW5nIHRva2VucyBzbyBvbGQgYWNrbm93bGVkZ2VtZW50cyBjYW5ub3Qgc2F0aXNmeSBuZXcgd2FpdHNgKCkgewogICAgICAgIHNlc3Npb24uYmVnaW4oImNoYXQiKQogICAgICAgIHJ1bkJsb2NraW5nIHsgc2Vzc2lvbi5haW0oNSwgNiwgIk9uZSIpIH0KICAgICAgICB2YWwgYmVmb3JlID0gc2Vzc2lvbi5jdXJzb3IudmFsdWUKICAgICAgICBzZXNzaW9uLmJlZ2luKCJvdGhlciIpCgogICAgICAgIGFzc2VydEVxdWFscyhiZWZvcmUuYWltVG9rZW4sIHNlc3Npb24uY3Vyc29yLnZhbHVlLmFpbVRva2VuKQogICAgICAgIGFzc2VydEVxdWFscyhiZWZvcmUuY2FwdGlvblRva2VuLCBzZXNzaW9uLmN1cnNvci52YWx1ZS5jYXB0aW9uVG9rZW4pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYWltaW5nIG9mZiBzY3JlZW4gZG9lcyBub3Qgd2FpdGAoKSB7CiAgICAgICAgdmFsIHN0YXJ0ZWQgPSBTeXN0ZW0ubmFub1RpbWUoKQogICAgICAgIHJ1bkJsb2NraW5nIHsgc2Vzc2lvbi5haW0oMSwgMiwgIlRhcHBpbmciKSB9CiAgICAgICAgYXNzZXJ0VHJ1ZSgoU3lzdGVtLm5hbm9UaW1lKCkgLSBzdGFydGVkKSAvIE5BTk9TX1BFUl9NUyA8IEZBU1RfTVMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBjYXB0aW9uIGJ1bXBzIHRoZSB0b2tlbiBvbmx5IHdoZW4gZ2l2ZW5gKCkgewogICAgICAgIHJ1bkJsb2NraW5nIHsgc2Vzc2lvbi5haW0oMSwgMiwgIkZpcnN0IikgfQogICAgICAgIHZhbCBmaXJzdCA9IHNlc3Npb24uY3Vyc29yLnZhbHVlLmNhcHRpb25Ub2tlbgogICAgICAgIHJ1bkJsb2NraW5nIHsgc2Vzc2lvbi5haW0oMywgNCwgbnVsbCkgfQogICAgICAgIGFzc2VydEVxdWFscyhmaXJzdCwgc2Vzc2lvbi5jdXJzb3IudmFsdWUuY2FwdGlvblRva2VuKQogICAgICAgIHNlc3Npb24uc2F5KCJTZWNvbmQiKQogICAgICAgIGFzc2VydEVxdWFscyhmaXJzdCArIDEsIHNlc3Npb24uY3Vyc29yLnZhbHVlLmNhcHRpb25Ub2tlbikKICAgICAgICBhc3NlcnRFcXVhbHMoIlNlY29uZCIsIHNlc3Npb24uY3Vyc29yLnZhbHVlLmNhcHRpb24pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdG91Y2hlcyBwYXNzIG9ubHkgd2hpbGUgdGhlIGdlc3R1cmUgcnVuc2AoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICBhc3NlcnRGYWxzZShzZXNzaW9uLmlzUGFzc2luZ1RvdWNoZXMuZmlyc3QoKSkKICAgICAgICBzZXNzaW9uLnBhc3NpbmdUb3VjaGVzKFRvdWNoQXJlYSgxLCAxLCAyLCAyKSkgeyBhc3NlcnRUcnVlKHNlc3Npb24uaXNQYXNzaW5nVG91Y2hlcy5maXJzdCgpKSB9CiAgICAgICAgYXNzZXJ0RmFsc2Uoc2Vzc2lvbi5pc1Bhc3NpbmdUb3VjaGVzLmZpcnN0KCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdGhlIG92ZXJsYXkgaXMgaGlkZGVuIGFyb3VuZCBhIGNhcHR1cmUgb25seSB3aGVuIGl0IGlzIG9uIHNjcmVlbmAoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICBzZXNzaW9uLndpdGhPdmVybGF5SGlkZGVuIHsgYXNzZXJ0RmFsc2Uoc2Vzc2lvbi5pc092ZXJsYXlIaWRkZW4uZmlyc3QoKSkgfQogICAgICAgIHNlc3Npb24uc2V0T25TY3JlZW4odHJ1ZSkKICAgICAgICBzZXNzaW9uLndpdGhPdmVybGF5SGlkZGVuIHsgYXNzZXJ0VHJ1ZShzZXNzaW9uLmlzT3ZlcmxheUhpZGRlbi5maXJzdCgpKSB9CiAgICAgICAgYXNzZXJ0RmFsc2Uoc2Vzc2lvbi5pc092ZXJsYXlIaWRkZW4uZmlyc3QoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB3YWl0aW5nIGlzIHRyYWNrZWRgKCkgewogICAgICAgIHNlc3Npb24ud2FpdGluZyh0cnVlKQogICAgICAgIGFzc2VydFRydWUoc2Vzc2lvbi5jdXJzb3IudmFsdWUud2FpdGluZykKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIGNsaWNrIHJ1bnMgaXRzIGFjdGlvbiB3aXRoIHRoZSBjdXJzb3IgcHJlc3NlZCBhbmQgcmVsZWFzZXMgaXQgYWZ0ZXJ3YXJkc2AoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICB2YXIgcHJlc3NlZER1cmluZyA9IGZhbHNlCiAgICAgICAgdmFyIGFyZWFEdXJpbmc6IExpc3Q8VG91Y2hBcmVhPiA9IGVtcHR5TGlzdCgpCgogICAgICAgIHZhbCByZXN1bHQgPSBzZXNzaW9uLmNsaWNrKDMwLCA0MCwgIlRhcHBpbmciKSB7CiAgICAgICAgICAgIHByZXNzZWREdXJpbmcgPSBzZXNzaW9uLmN1cnNvci52YWx1ZS5wcmVzc2VkCiAgICAgICAgICAgIGFyZWFEdXJpbmcgPSBzZXNzaW9uLmdlc3R1cmVzLnZhbHVlCiAgICAgICAgICAgICJ0YXBwZWQiCiAgICAgICAgfQoKICAgICAgICBhc3NlcnRFcXVhbHMoInRhcHBlZCIsIHJlc3VsdCkKICAgICAgICBhc3NlcnRUcnVlKHByZXNzZWREdXJpbmcpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihUb3VjaEFyZWEoMzAsIDQwLCAzMCwgNDApKSwgYXJlYUR1cmluZykKICAgICAgICBhc3NlcnRGYWxzZShzZXNzaW9uLmN1cnNvci52YWx1ZS5wcmVzc2VkKQogICAgICAgIGFzc2VydFRydWUoc2Vzc2lvbi5nZXN0dXJlcy52YWx1ZS5pc0VtcHR5KCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBmYWlsaW5nIGFjdGlvbiBzdGlsbCByZWxlYXNlcyB0aGUgY3Vyc29yYCgpID0gcnVuQmxvY2tpbmcgewogICAgICAgIHJ1bkNhdGNoaW5nIHsgc2Vzc2lvbi5jbGljaygxLCAyLCBudWxsKSB7IGVycm9yKCJnZXN0dXJlIGZhaWxlZCIpIH0gfQoKICAgICAgICBhc3NlcnRGYWxzZShzZXNzaW9uLmN1cnNvci52YWx1ZS5wcmVzc2VkKQogICAgICAgIGFzc2VydFRydWUoc2Vzc2lvbi5nZXN0dXJlcy52YWx1ZS5pc0VtcHR5KCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBjbGljayB3YWl0cyBmb3IgdGhlIGN1cnNvciB0byBhcnJpdmUgYW5kIHRoZSBwcmVzcyB0byBzZXR0bGUgYmVmb3JlIGFjdGluZ2AoKSA9IHJ1blRlc3QgewogICAgICAgIHNlc3Npb24uc2V0T25TY3JlZW4odHJ1ZSkKICAgICAgICBmYWtlT3ZlcmxheSh0cmF2ZWxNcyA9IDMwMCwgcHJlc3NNcyA9IDEyMCkKICAgICAgICB2YXIgYWN0ZWRBdCA9IC0xTAoKICAgICAgICBzZXNzaW9uLmNsaWNrKDEwLCAyMCwgIlRhcHBpbmciKSB7IGFjdGVkQXQgPSBjdXJyZW50VGltZSB9CgogICAgICAgIGFzc2VydEVxdWFscyg0MjBMLCBhY3RlZEF0KQogICAgICAgIGFzc2VydEZhbHNlKHNlc3Npb24uY3Vyc29yLnZhbHVlLnByZXNzZWQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBjbGljayBkb2VzIG5vdCB3YWl0IGZvciBldmVyIGZvciBhbiBvdmVybGF5IHRoYXQgbmV2ZXIgYW5zd2Vyc2AoKSA9IHJ1blRlc3QgewogICAgICAgIHNlc3Npb24uc2V0T25TY3JlZW4odHJ1ZSkKICAgICAgICB2YXIgYWN0ZWRBdCA9IC0xTAoKICAgICAgICBzZXNzaW9uLmNsaWNrKDEwLCAyMCwgIlRhcHBpbmciKSB7IGFjdGVkQXQgPSBjdXJyZW50VGltZSB9CgogICAgICAgIGFzc2VydEVxdWFscyg5MDBMICsgNDAwTCwgYWN0ZWRBdCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhbiBhY2tub3dsZWRnZW1lbnQgZm9yIGFuIG9sZGVyIGFpbSBkb2VzIG5vdCByZWxlYXNlIGEgbmV3ZXIgb25lYCgpID0gcnVuVGVzdCB7CiAgICAgICAgc2Vzc2lvbi5zZXRPblNjcmVlbih0cnVlKQogICAgICAgIGJhY2tncm91bmRTY29wZS5sYXVuY2ggewogICAgICAgICAgICBkZWxheSgxMDApCiAgICAgICAgICAgIHNlc3Npb24uYXJyaXZlZChzZXNzaW9uLmN1cnNvci52YWx1ZS5haW1Ub2tlbiAtIDEpCiAgICAgICAgfQogICAgICAgIHZhciBhaW1lZEF0ID0gLTFMCgogICAgICAgIHNlc3Npb24uYWltKDEsIDEsIG51bGwpCiAgICAgICAgYWltZWRBdCA9IGN1cnJlbnRUaW1lCgogICAgICAgIGFzc2VydEVxdWFscyg5MDBMLCBhaW1lZEF0KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgZHJhZyBob2xkcyB0aGUgY3Vyc29yIGF0IHRoZSBzdGFydCBhbmQgbW92ZXMgaXQgb25seSB3aGVuIHRoZSBnZXN0dXJlIGJlZ2luc2AoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICB2YXIgYXRTdGFydDogUGFpcjxGbG9hdD8sIEZsb2F0Pz4/ID0gbnVsbAogICAgICAgIHZhciB0cmF2ZWxBdFN0YXJ0OiBJbnQ/ID0gbnVsbAoKICAgICAgICBzZXNzaW9uLmRyYWdnaW5nKDEsIDIsIDMwLCA0MCwgMzIwLCAiU3dpcGluZyIpIHsKICAgICAgICAgICAgYXRTdGFydCA9IHNlc3Npb24uY3Vyc29yLnZhbHVlLnggdG8gc2Vzc2lvbi5jdXJzb3IudmFsdWUueQogICAgICAgICAgICB0cmF2ZWxBdFN0YXJ0ID0gc2Vzc2lvbi5jdXJzb3IudmFsdWUudHJhdmVsTXMKICAgICAgICB9CgogICAgICAgIGFzc2VydEVxdWFscygzMGYgdG8gNDBmLCBhdFN0YXJ0KQogICAgICAgIGFzc2VydEVxdWFscygzMjAsIHRyYXZlbEF0U3RhcnQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFRvdWNoQXJlYSgxLCAyLCAzMCwgNDApLCBUb3VjaEFyZWEuYXJvdW5kKDEsIDIsIDMwLCA0MCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBkb3VibGUgY2xpY2sgcHJlc3NlcyB0aGUgY3Vyc29yIHR3aWNlIHdoaWxlIG9uZSBhY3Rpb24gcnVuc2AoKSA9IHJ1blRlc3QgewogICAgICAgIHZhciBwcmVzc2VzU2VlbkJ5QWN0aW9uID0gMAogICAgICAgIHZhciBwcmVzc2VkQXRFbmQgPSB0cnVlCgogICAgICAgIHNlc3Npb24uZG91YmxlQ2xpY2soNSwgNiwgIkRvdWJsZSB0YXBwaW5nIikgewogICAgICAgICAgICBkZWxheSg0MDApCiAgICAgICAgICAgIHByZXNzZXNTZWVuQnlBY3Rpb24gPSBzZXNzaW9uLmN1cnNvci52YWx1ZS5wcmVzc1Rva2VuCiAgICAgICAgICAgIHByZXNzZWRBdEVuZCA9IHNlc3Npb24uY3Vyc29yLnZhbHVlLnByZXNzZWQKICAgICAgICB9CgogICAgICAgIGFzc2VydEVxdWFscygyLCBwcmVzc2VzU2VlbkJ5QWN0aW9uKQogICAgICAgIGFzc2VydFRydWUocHJlc3NlZEF0RW5kKQogICAgICAgIGFzc2VydEZhbHNlKHNlc3Npb24uY3Vyc29yLnZhbHVlLnByZXNzZWQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdG91Y2ggYXJlYXMga25vdyB3aGVuIHRoZXkgb3ZlcmxhcGAoKSB7CiAgICAgICAgdmFsIHBhbmVsID0gVG91Y2hBcmVhKDAsIDEwMCwgNTAsIDIwMCkKCiAgICAgICAgYXNzZXJ0VHJ1ZShwYW5lbC5pbnRlcnNlY3RzKFRvdWNoQXJlYSg0MCwgMTkwLCA2MCwgMjEwKSkpCiAgICAgICAgYXNzZXJ0RmFsc2UocGFuZWwuaW50ZXJzZWN0cyhUb3VjaEFyZWEoNjAsIDAsIDgwLCA5MCkpKQogICAgICAgIGFzc2VydFRydWUocGFuZWwuaW5mbGF0ZWQoMjApLmludGVyc2VjdHMoVG91Y2hBcmVhKDYwLCAwLCA4MCwgOTApLmNvcHkoYm90dG9tID0gODUpKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBUZXN0U2NvcGUuZmFrZU92ZXJsYXkodHJhdmVsTXM6IExvbmcsIHByZXNzTXM6IExvbmcpIHsKICAgICAgICBiYWNrZ3JvdW5kU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgdmFyIGxhc3RBaW0gPSAwCiAgICAgICAgICAgIHZhciBsYXN0UHJlc3MgPSAwCiAgICAgICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgICAgICB2YWwgY3Vyc29yID0gc2Vzc2lvbi5jdXJzb3IuZmlyc3QgeyBpdC5haW1Ub2tlbiA+IGxhc3RBaW0gfHwgKGl0LnByZXNzZWQgJiYgaXQucHJlc3NUb2tlbiA+IGxhc3RQcmVzcykgfQogICAgICAgICAgICAgICAgaWYgKGN1cnNvci5haW1Ub2tlbiA+IGxhc3RBaW0pIHsKICAgICAgICAgICAgICAgICAgICBsYXN0QWltID0gY3Vyc29yLmFpbVRva2VuCiAgICAgICAgICAgICAgICAgICAgbGF1bmNoIHsKICAgICAgICAgICAgICAgICAgICAgICAgZGVsYXkodHJhdmVsTXMpCiAgICAgICAgICAgICAgICAgICAgICAgIHNlc3Npb24uYXJyaXZlZChjdXJzb3IuYWltVG9rZW4pCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGN1cnNvci5wcmVzc2VkICYmIGN1cnNvci5wcmVzc1Rva2VuID4gbGFzdFByZXNzKSB7CiAgICAgICAgICAgICAgICAgICAgbGFzdFByZXNzID0gY3Vyc29yLnByZXNzVG9rZW4KICAgICAgICAgICAgICAgICAgICBsYXVuY2ggewogICAgICAgICAgICAgICAgICAgICAgICBkZWxheShwcmVzc01zKQogICAgICAgICAgICAgICAgICAgICAgICBzZXNzaW9uLnByZXNzU2V0dGxlZChjdXJzb3IucHJlc3NUb2tlbikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgTkFOT1NfUEVSX01TID0gMV8wMDBfMDAwTAogICAgICAgIGNvbnN0IHZhbCBGQVNUX01TID0gMjAwTAogICAgfQp9Cg==
+package dev.huecoder.md3agent.system.control
+
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.test.TestScope
+import kotlinx.coroutines.test.currentTime
+import kotlinx.coroutines.test.runTest
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class PhoneUseSessionTest {
+    private val session = PhoneUseSession()
+
+    @Test
+    fun `beginning a chat resets the cursor and ending clears the chat`() {
+        session.begin("chat")
+        runBlocking { session.aim(10, 20, "Tapping") }
+        assertEquals(10f, session.cursor.value.x)
+        session.begin("other")
+        assertEquals("other", session.chatId.value)
+        assertNull(session.cursor.value.x)
+        session.end()
+        assertNull(session.chatId.value)
+    }
+
+    @Test
+    fun `the chat is opened after phone use only when the agent asked for it`() {
+        session.begin("chat")
+        assertFalse(session.opensChatWhenDone)
+        session.openChatWhenDone(true)
+        session.begin("chat")
+        assertTrue(session.opensChatWhenDone)
+        session.end()
+        assertTrue(session.opensChatWhenDone)
+        session.begin("chat")
+        assertFalse(session.opensChatWhenDone)
+    }
+
+    @Test
+    fun `beginning the same chat again keeps the cursor`() {
+        session.begin("chat")
+        runBlocking { session.aim(5, 6, null) }
+        session.begin("chat")
+        assertEquals(5f, session.cursor.value.x)
+    }
+
+    @Test
+    fun `a new chat keeps counting tokens so old acknowledgements cannot satisfy new waits`() {
+        session.begin("chat")
+        runBlocking { session.aim(5, 6, "One") }
+        val before = session.cursor.value
+        session.begin("other")
+
+        assertEquals(before.aimToken, session.cursor.value.aimToken)
+        assertEquals(before.captionToken, session.cursor.value.captionToken)
+    }
+
+    @Test
+    fun `aiming off screen does not wait`() {
+        val started = System.nanoTime()
+        runBlocking { session.aim(1, 2, "Tapping") }
+        assertTrue((System.nanoTime() - started) / NANOS_PER_MS < FAST_MS)
+    }
+
+    @Test
+    fun `a caption bumps the token only when given`() {
+        runBlocking { session.aim(1, 2, "First") }
+        val first = session.cursor.value.captionToken
+        runBlocking { session.aim(3, 4, null) }
+        assertEquals(first, session.cursor.value.captionToken)
+        session.say("Second")
+        assertEquals(first + 1, session.cursor.value.captionToken)
+        assertEquals("Second", session.cursor.value.caption)
+    }
+
+    @Test
+    fun `touches pass only while the gesture runs`() = runBlocking {
+        assertFalse(session.isPassingTouches.first())
+        session.passingTouches(TouchArea(1, 1, 2, 2)) { assertTrue(session.isPassingTouches.first()) }
+        assertFalse(session.isPassingTouches.first())
+    }
+
+    @Test
+    fun `the overlay is hidden around a capture only when it is on screen`() = runBlocking {
+        session.withOverlayHidden { assertFalse(session.isOverlayHidden.first()) }
+        session.setOnScreen(true)
+        session.withOverlayHidden { assertTrue(session.isOverlayHidden.first()) }
+        assertFalse(session.isOverlayHidden.first())
+    }
+
+    @Test
+    fun `waiting is tracked`() {
+        session.waiting(true)
+        assertTrue(session.cursor.value.waiting)
+    }
+
+    @Test
+    fun `a click runs its action with the cursor pressed and releases it afterwards`() = runBlocking {
+        var pressedDuring = false
+        var areaDuring: List<TouchArea> = emptyList()
+
+        val result = session.click(30, 40, "Tapping") {
+            pressedDuring = session.cursor.value.pressed
+            areaDuring = session.gestures.value
+            "tapped"
+        }
+
+        assertEquals("tapped", result)
+        assertTrue(pressedDuring)
+        assertEquals(listOf(TouchArea(30, 40, 30, 40)), areaDuring)
+        assertFalse(session.cursor.value.pressed)
+        assertTrue(session.gestures.value.isEmpty())
+    }
+
+    @Test
+    fun `a failing action still releases the cursor`() = runBlocking {
+        runCatching { session.click(1, 2, null) { error("gesture failed") } }
+
+        assertFalse(session.cursor.value.pressed)
+        assertTrue(session.gestures.value.isEmpty())
+    }
+
+    @Test
+    fun `a click waits for the cursor to arrive and the press to settle before acting`() = runTest {
+        session.setOnScreen(true)
+        fakeOverlay(travelMs = 300, pressMs = 120)
+        var actedAt = -1L
+
+        session.click(10, 20, "Tapping") { actedAt = currentTime }
+
+        assertEquals(420L, actedAt)
+        assertFalse(session.cursor.value.pressed)
+    }
+
+    @Test
+    fun `a click does not wait for ever for an overlay that never answers`() = runTest {
+        session.setOnScreen(true)
+        var actedAt = -1L
+
+        session.click(10, 20, "Tapping") { actedAt = currentTime }
+
+        assertEquals(900L + 400L, actedAt)
+    }
+
+    @Test
+    fun `an acknowledgement for an older aim does not release a newer one`() = runTest {
+        session.setOnScreen(true)
+        backgroundScope.launch {
+            delay(100)
+            session.arrived(session.cursor.value.aimToken - 1)
+        }
+        var aimedAt = -1L
+
+        session.aim(1, 1, null)
+        aimedAt = currentTime
+
+        assertEquals(900L, aimedAt)
+    }
+
+    @Test
+    fun `a drag holds the cursor at the start and moves it only when the gesture begins`() = runBlocking {
+        var atStart: Pair<Float?, Float?>? = null
+        var travelAtStart: Int? = null
+
+        session.dragging(1, 2, 30, 40, 320, "Swiping") {
+            atStart = session.cursor.value.x to session.cursor.value.y
+            travelAtStart = session.cursor.value.travelMs
+        }
+
+        assertEquals(30f to 40f, atStart)
+        assertEquals(320, travelAtStart)
+        assertEquals(TouchArea(1, 2, 30, 40), TouchArea.around(1, 2, 30, 40))
+    }
+
+    @Test
+    fun `a double click presses the cursor twice while one action runs`() = runTest {
+        var pressesSeenByAction = 0
+        var pressedAtEnd = true
+
+        session.doubleClick(5, 6, "Double tapping") {
+            delay(400)
+            pressesSeenByAction = session.cursor.value.pressToken
+            pressedAtEnd = session.cursor.value.pressed
+        }
+
+        assertEquals(2, pressesSeenByAction)
+        assertTrue(pressedAtEnd)
+        assertFalse(session.cursor.value.pressed)
+    }
+
+    @Test
+    fun `touch areas know when they overlap`() {
+        val panel = TouchArea(0, 100, 50, 200)
+
+        assertTrue(panel.intersects(TouchArea(40, 190, 60, 210)))
+        assertFalse(panel.intersects(TouchArea(60, 0, 80, 90)))
+        assertTrue(panel.inflated(20).intersects(TouchArea(60, 0, 80, 90).copy(bottom = 85)))
+    }
+
+    private fun TestScope.fakeOverlay(travelMs: Long, pressMs: Long) {
+        backgroundScope.launch {
+            var lastAim = 0
+            var lastPress = 0
+            while (true) {
+                val cursor = session.cursor.first { it.aimToken > lastAim || (it.pressed && it.pressToken > lastPress) }
+                if (cursor.aimToken > lastAim) {
+                    lastAim = cursor.aimToken
+                    launch {
+                        delay(travelMs)
+                        session.arrived(cursor.aimToken)
+                    }
+                }
+                if (cursor.pressed && cursor.pressToken > lastPress) {
+                    lastPress = cursor.pressToken
+                    launch {
+                        delay(pressMs)
+                        session.pressSettled(cursor.pressToken)
+                    }
+                }
+            }
+        }
+    }
+
+    private companion object {
+        const val NANOS_PER_MS = 1_000_000L
+        const val FAST_MS = 200L
+    }
+}

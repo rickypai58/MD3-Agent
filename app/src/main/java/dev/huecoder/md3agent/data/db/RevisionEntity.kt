@@ -1,1 +1,51 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5kYgoKaW1wb3J0IGFuZHJvaWR4LnJvb20uQ29sdW1uSW5mbwppbXBvcnQgYW5kcm9pZHgucm9vbS5EYW8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLkZvcmVpZ25LZXkKaW1wb3J0IGFuZHJvaWR4LnJvb20uSW5kZXgKaW1wb3J0IGFuZHJvaWR4LnJvb20uSW5zZXJ0CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKaW1wb3J0IGFuZHJvaWR4LnJvb20uUXVlcnkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LkZsb3cKCmVudW0gY2xhc3MgUmV2aXNpb25PcGVyYXRpb24geyBDUkVBVEVELCBNT0RJRklFRCB9CgpARW50aXR5KAogICAgdGFibGVOYW1lID0gImZpbGVfcmV2aXNpb25zIiwKICAgIGZvcmVpZ25LZXlzID0gW0ZvcmVpZ25LZXkoZW50aXR5ID0gQ2hhdEVudGl0eTo6Y2xhc3MsIHBhcmVudENvbHVtbnMgPSBbImlkIl0sIGNoaWxkQ29sdW1ucyA9IFsiY2hhdElkIl0sIG9uRGVsZXRlID0gRm9yZWlnbktleS5DQVNDQURFKV0sCiAgICBpbmRpY2VzID0gW0luZGV4KHZhbHVlID0gWyJjaGF0SWQiLCAiY3JlYXRlZEF0Il0pXSwKKQpkYXRhIGNsYXNzIFJldmlzaW9uRW50aXR5KAogICAgQFByaW1hcnlLZXkgdmFsIGlkOiBTdHJpbmcsCiAgICB2YWwgY2hhdElkOiBTdHJpbmcsCiAgICB2YWwgdG9vbENhbGxJZDogU3RyaW5nLAogICAgdmFsIHBhdGg6IFN0cmluZywKICAgIHZhbCBjcmVhdGVkQXQ6IExvbmcsCiAgICB2YWwgb3BlcmF0aW9uOiBSZXZpc2lvbk9wZXJhdGlvbiwKICAgIHZhbCBiZWZvcmVIYXNoOiBTdHJpbmc/LAogICAgdmFsIGFmdGVySGFzaDogU3RyaW5nPywKICAgIHZhbCBzbmFwc2hvdHM6IEJvb2xlYW4sCiAgICB2YWwgYWRkZWQ6IEludCwKICAgIHZhbCByZW1vdmVkOiBJbnQsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpIHZhbCByb2xsZWRCYWNrOiBCb29sZWFuID0gZmFsc2UsCikKCkBEYW8KaW50ZXJmYWNlIFJldmlzaW9uRGFvIHsKICAgIEBJbnNlcnQKICAgIHN1c3BlbmQgZnVuIGFkZChyZXZpc2lvbjogUmV2aXNpb25FbnRpdHkpCgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGZpbGVfcmV2aXNpb25zIFdIRVJFIGNoYXRJZCA9IDpjaGF0SWQgT1JERVIgQlkgY3JlYXRlZEF0LCByb3dpZCIpCiAgICBmdW4gb2JzZXJ2ZShjaGF0SWQ6IFN0cmluZyk6IEZsb3c8TGlzdDxSZXZpc2lvbkVudGl0eT4+CgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGZpbGVfcmV2aXNpb25zIFdIRVJFIGlkIElOICg6aWRzKSBPUkRFUiBCWSBjcmVhdGVkQXQsIHJvd2lkIikKICAgIHN1c3BlbmQgZnVuIGJ5SWRzKGlkczogTGlzdDxTdHJpbmc+KTogTGlzdDxSZXZpc2lvbkVudGl0eT4KCiAgICBAUXVlcnkoIlNFTEVDVCBpZCBGUk9NIGZpbGVfcmV2aXNpb25zIFdIRVJFIGNoYXRJZCA9IDpjaGF0SWQiKQogICAgc3VzcGVuZCBmdW4gaWRzT2YoY2hhdElkOiBTdHJpbmcpOiBMaXN0PFN0cmluZz4KCiAgICBAUXVlcnkoIlVQREFURSBmaWxlX3JldmlzaW9ucyBTRVQgcm9sbGVkQmFjayA9IDp2YWx1ZSBXSEVSRSBpZCBJTiAoOmlkcykiKQogICAgc3VzcGVuZCBmdW4gbWFya1JvbGxlZEJhY2soaWRzOiBMaXN0PFN0cmluZz4sIHZhbHVlOiBCb29sZWFuKQp9Cg==
+package dev.huecoder.md3agent.data.db
+
+import androidx.room.ColumnInfo
+import androidx.room.Dao
+import androidx.room.Entity
+import androidx.room.ForeignKey
+import androidx.room.Index
+import androidx.room.Insert
+import androidx.room.PrimaryKey
+import androidx.room.Query
+import kotlinx.coroutines.flow.Flow
+
+enum class RevisionOperation { CREATED, MODIFIED }
+
+@Entity(
+    tableName = "file_revisions",
+    foreignKeys = [ForeignKey(entity = ChatEntity::class, parentColumns = ["id"], childColumns = ["chatId"], onDelete = ForeignKey.CASCADE)],
+    indices = [Index(value = ["chatId", "createdAt"])],
+)
+data class RevisionEntity(
+    @PrimaryKey val id: String,
+    val chatId: String,
+    val toolCallId: String,
+    val path: String,
+    val createdAt: Long,
+    val operation: RevisionOperation,
+    val beforeHash: String?,
+    val afterHash: String?,
+    val snapshots: Boolean,
+    val added: Int,
+    val removed: Int,
+    @ColumnInfo(defaultValue = "0") val rolledBack: Boolean = false,
+)
+
+@Dao
+interface RevisionDao {
+    @Insert
+    suspend fun add(revision: RevisionEntity)
+
+    @Query("SELECT * FROM file_revisions WHERE chatId = :chatId ORDER BY createdAt, rowid")
+    fun observe(chatId: String): Flow<List<RevisionEntity>>
+
+    @Query("SELECT * FROM file_revisions WHERE id IN (:ids) ORDER BY createdAt, rowid")
+    suspend fun byIds(ids: List<String>): List<RevisionEntity>
+
+    @Query("SELECT id FROM file_revisions WHERE chatId = :chatId")
+    suspend fun idsOf(chatId: String): List<String>
+
+    @Query("UPDATE file_revisions SET rolledBack = :value WHERE id IN (:ids)")
+    suspend fun markRolledBack(ids: List<String>, value: Boolean)
+}

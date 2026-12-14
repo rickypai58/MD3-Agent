@@ -1,1 +1,137 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5WaWV3TW9kZWwKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS52aWV3TW9kZWxTY29wZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LlIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmRiLk1lbW9yeUVudGl0eQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVtb3J5VGllcgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEubWVtb3J5Lk1lbW9yeVN0b3JlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5FbWJlZGRpbmdLaW5kCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5NZW1vcnlTZXR0aW5ncwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuU2V0dGluZ3NSZXBvc2l0b3J5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLk1vZGVsQ2F0YWxvZ0NsaWVudAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmxsbS5tb2RlbHMuTW9kZWxJbmZvCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ2FuY2VsbGF0aW9uRXhjZXB0aW9uCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuSm9iCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5NdXRhYmxlU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TaGFyaW5nU3RhcnRlZAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5hc1N0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cubWFwCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5zdGF0ZUluCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCgpkYXRhIGNsYXNzIE1lbW9yeUxpc3RzKAogICAgdmFsIGluc3RhbnQ6IExpc3Q8TWVtb3J5RW50aXR5PiA9IGVtcHR5TGlzdCgpLAogICAgdmFsIGxvbmdUZXJtOiBMaXN0PE1lbW9yeUVudGl0eT4gPSBlbXB0eUxpc3QoKSwKKQoKZGF0YSBjbGFzcyBNZW1vcnlEcmFmdCgKICAgIHZhbCBpZDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgdGllcjogTWVtb3J5VGllciA9IE1lbW9yeVRpZXIuTE9OR19URVJNLAogICAgdmFsIHRpdGxlOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjb250ZW50OiBTdHJpbmcgPSAiIiwKKSB7CiAgICB2YWwgY2FuU3VibWl0OiBCb29sZWFuIGdldCgpID0gdGl0bGUuaXNOb3RCbGFuaygpICYmIGNvbnRlbnQuaXNOb3RCbGFuaygpCn0KCnNlYWxlZCBpbnRlcmZhY2UgRW1iZWRkaW5nUHJvYmUgewogICAgZGF0YSBvYmplY3QgSWRsZSA6IEVtYmVkZGluZ1Byb2JlCiAgICBkYXRhIG9iamVjdCBSdW5uaW5nIDogRW1iZWRkaW5nUHJvYmUKICAgIGRhdGEgY2xhc3MgUmVhZHkodmFsIGRpbWVuc2lvbnM6IEludCkgOiBFbWJlZGRpbmdQcm9iZQogICAgZGF0YSBjbGFzcyBGYWlsZWQodmFsIG1lc3NhZ2U6IFN0cmluZykgOiBFbWJlZGRpbmdQcm9iZQp9CgpjbGFzcyBNZW1vcnlWaWV3TW9kZWwoCiAgICBwcml2YXRlIHZhbCBzZXR0aW5nczogU2V0dGluZ3NSZXBvc2l0b3J5LAogICAgcHJpdmF0ZSB2YWwgbWVtb3JpZXM6IE1lbW9yeVN0b3JlLAogICAgcHJpdmF0ZSB2YWwgY2F0YWxvZzogTW9kZWxDYXRhbG9nQ2xpZW50LAopIDogVmlld01vZGVsKCkgewogICAgcHJpdmF0ZSB2YWwgZHJhZnQgPSBGb3JtRHJhZnQ8TWVtb3J5U2V0dGluZ3M+KHZpZXdNb2RlbFNjb3BlKQogICAgcHJpdmF0ZSB2YWwgbW9kZWxMb2FkZXIgPSBDYXRhbG9nTG9hZGVyKHZpZXdNb2RlbFNjb3BlLCBSLnN0cmluZy5wcm92aWRlcl9tb2RlbHNfZmV0Y2hfZmFpbGVkKSB7IGNhdGFsb2cubGlzdE1vZGVsSW5mbyhpdCwgd2l0aERldGFpbHMgPSB0cnVlKSB9CiAgICBwcml2YXRlIHZhbCBfcHJvYmUgPSBNdXRhYmxlU3RhdGVGbG93PEVtYmVkZGluZ1Byb2JlPihFbWJlZGRpbmdQcm9iZS5JZGxlKQogICAgcHJpdmF0ZSB2YXIgcHJvYmVKb2I6IEpvYj8gPSBudWxsCgogICAgdmFsIGVtYmVkZGluZzogU3RhdGVGbG93PE1lbW9yeVNldHRpbmdzPz4gPSBkcmFmdC52YWx1ZQogICAgdmFsIGlzRGlydHk6IFN0YXRlRmxvdzxCb29sZWFuPiA9IGRyYWZ0LmlzRGlydHkKICAgIHZhbCBwcm9iZTogU3RhdGVGbG93PEVtYmVkZGluZ1Byb2JlPiA9IF9wcm9iZS5hc1N0YXRlRmxvdygpCiAgICB2YWwgbW9kZWxzOiBTdGF0ZUZsb3c8TG9hZGVkPE1vZGVsSW5mbz4+ID0gbW9kZWxMb2FkZXIuc3RhdGUKCiAgICB2YWwgbGlzdHM6IFN0YXRlRmxvdzxNZW1vcnlMaXN0cz4gPSBtZW1vcmllcy5hbGwKICAgICAgICAubWFwIHsgYWxsIC0+CiAgICAgICAgICAgIE1lbW9yeUxpc3RzKAogICAgICAgICAgICAgICAgaW5zdGFudCA9IGFsbC5maWx0ZXIgeyBpdC50aWVyID09IE1lbW9yeVRpZXIuSU5TVEFOVCB9LnNvcnRlZEJ5IHsgaXQuY3JlYXRlZEF0IH0sCiAgICAgICAgICAgICAgICBsb25nVGVybSA9IGFsbC5maWx0ZXIgeyBpdC50aWVyID09IE1lbW9yeVRpZXIuTE9OR19URVJNIH0sCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgLnN0YXRlSW4odmlld01vZGVsU2NvcGUsIFNoYXJpbmdTdGFydGVkLldoaWxlU3Vic2NyaWJlZChTVE9QX1RJTUVPVVRfTVMpLCBNZW1vcnlMaXN0cygpKQoKICAgIGluaXQgewogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7IGRyYWZ0LmxvYWQoc2V0dGluZ3MuY3VycmVudCgpLnRvb2xzLm1lbW9yeSkgfQogICAgfQoKICAgIGZ1biBlZGl0KHRyYW5zZm9ybTogKE1lbW9yeVNldHRpbmdzKSAtPiBNZW1vcnlTZXR0aW5ncykgewogICAgICAgIGRyYWZ0LmVkaXQodHJhbnNmb3JtKQogICAgICAgIHByb2JlSm9iPy5jYW5jZWwoKQogICAgICAgIF9wcm9iZS52YWx1ZSA9IEVtYmVkZGluZ1Byb2JlLklkbGUKICAgIH0KCiAgICBmdW4gc2VsZWN0S2luZChraW5kOiBFbWJlZGRpbmdLaW5kKSA9IGVkaXQgeyBpdC5jb3B5KGVtYmVkZGluZ0tpbmQgPSBraW5kKSB9CgogICAgZnVuIGxvYWRNb2RlbHMoZm9yY2U6IEJvb2xlYW4gPSBmYWxzZSkgewogICAgICAgIHZhbCBjdXJyZW50ID0gZHJhZnQuY3VycmVudD8udHJpbW1lZCgpPy50YWtlSWYgeyBpdC5jYW5MaXN0TW9kZWxzIH0gPzogcmV0dXJuCiAgICAgICAgbW9kZWxMb2FkZXIubG9hZChjdXJyZW50LmFzRW5kcG9pbnRQcm9maWxlKCksIGZvcmNlKQogICAgfQoKICAgIGZ1biBwcm9iZUVtYmVkZGluZ3MoKSB7CiAgICAgICAgdmFsIGN1cnJlbnQgPSBkcmFmdC5jdXJyZW50Py50cmltbWVkKCk/LnRha2VJZiB7IGl0LmVtYmVkZGluZ3NSZWFkeSB9ID86IHJldHVybgogICAgICAgIHByb2JlSm9iPy5jYW5jZWwoKQogICAgICAgIF9wcm9iZS52YWx1ZSA9IEVtYmVkZGluZ1Byb2JlLlJ1bm5pbmcKICAgICAgICBwcm9iZUpvYiA9IHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIF9wcm9iZS52YWx1ZSA9IHRyeSB7CiAgICAgICAgICAgICAgICBFbWJlZGRpbmdQcm9iZS5SZWFkeShtZW1vcmllcy5wcm9iZUVtYmVkZGluZ3MoY3VycmVudCkpCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IENhbmNlbGxhdGlvbkV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgdGhyb3cgZQogICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIEVtYmVkZGluZ1Byb2JlLkZhaWxlZChlLm1lc3NhZ2UgPzogZS5qYXZhQ2xhc3Muc2ltcGxlTmFtZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2F2ZShvblNhdmVkOiAoKSAtPiBVbml0KSB7CiAgICAgICAgdmFsIGN1cnJlbnQgPSBkcmFmdC5jdXJyZW50Py50cmltbWVkKCkgPzogcmV0dXJuCiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgc2V0dGluZ3MudXBkYXRlVG9vbHMgeyBpdC5jb3B5KG1lbW9yeSA9IGN1cnJlbnQpIH0KICAgICAgICAgICAgZHJhZnQubWFya1NhdmVkKCkKICAgICAgICAgICAgb25TYXZlZCgpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzdWJtaXQobWVtb3J5OiBNZW1vcnlEcmFmdCwgb25SZXN1bHQ6IChTdHJpbmc/KSAtPiBVbml0KSB7CiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgdmFsIGVycm9yID0gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgaWYgKG1lbW9yeS5pZCA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgbWVtb3JpZXMuc2F2ZShtZW1vcnkudGllciwgbWVtb3J5LnRpdGxlLCBtZW1vcnkuY29udGVudCkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgbWVtb3JpZXMudXBkYXRlKG1lbW9yeS5pZCwgbWVtb3J5LnRpdGxlLCBtZW1vcnkuY29udGVudCwgbWVtb3J5LnRpZXIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0uZXhjZXB0aW9uT3JOdWxsKCkKICAgICAgICAgICAgaWYgKGVycm9yIGlzIENhbmNlbGxhdGlvbkV4Y2VwdGlvbikgdGhyb3cgZXJyb3IKICAgICAgICAgICAgb25SZXN1bHQoZXJyb3I/LmxldCB7IGl0Lm1lc3NhZ2UgPzogaXQuamF2YUNsYXNzLnNpbXBsZU5hbWUgfSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGRlbGV0ZShpZDogU3RyaW5nKSB7CiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsgbWVtb3JpZXMuZGVsZXRlKGlkKSB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gTWVtb3J5U2V0dGluZ3MudHJpbW1lZCgpID0gY29weSgKICAgICAgICBlbWJlZGRpbmdCYXNlVXJsID0gZW1iZWRkaW5nQmFzZVVybC50cmltKCksCiAgICAgICAgZW1iZWRkaW5nQXBpS2V5ID0gZW1iZWRkaW5nQXBpS2V5LnRyaW0oKSwKICAgICAgICBlbWJlZGRpbmdNb2RlbCA9IGVtYmVkZGluZ01vZGVsLnRyaW0oKSwKICAgICkKCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBTVE9QX1RJTUVPVVRfTVMgPSA1XzAwMEwKICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.db.MemoryEntity
+import dev.huecoder.md3agent.data.db.MemoryTier
+import dev.huecoder.md3agent.data.memory.MemoryStore
+import dev.huecoder.md3agent.data.settings.EmbeddingKind
+import dev.huecoder.md3agent.data.settings.MemorySettings
+import dev.huecoder.md3agent.data.settings.SettingsRepository
+import dev.huecoder.md3agent.llm.ModelCatalogClient
+import dev.huecoder.md3agent.llm.models.ModelInfo
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.launch
+
+data class MemoryLists(
+    val instant: List<MemoryEntity> = emptyList(),
+    val longTerm: List<MemoryEntity> = emptyList(),
+)
+
+data class MemoryDraft(
+    val id: String? = null,
+    val tier: MemoryTier = MemoryTier.LONG_TERM,
+    val title: String = "",
+    val content: String = "",
+) {
+    val canSubmit: Boolean get() = title.isNotBlank() && content.isNotBlank()
+}
+
+sealed interface EmbeddingProbe {
+    data object Idle : EmbeddingProbe
+    data object Running : EmbeddingProbe
+    data class Ready(val dimensions: Int) : EmbeddingProbe
+    data class Failed(val message: String) : EmbeddingProbe
+}
+
+class MemoryViewModel(
+    private val settings: SettingsRepository,
+    private val memories: MemoryStore,
+    private val catalog: ModelCatalogClient,
+) : ViewModel() {
+    private val draft = FormDraft<MemorySettings>(viewModelScope)
+    private val modelLoader = CatalogLoader(viewModelScope, R.string.provider_models_fetch_failed) { catalog.listModelInfo(it, withDetails = true) }
+    private val _probe = MutableStateFlow<EmbeddingProbe>(EmbeddingProbe.Idle)
+    private var probeJob: Job? = null
+
+    val embedding: StateFlow<MemorySettings?> = draft.value
+    val isDirty: StateFlow<Boolean> = draft.isDirty
+    val probe: StateFlow<EmbeddingProbe> = _probe.asStateFlow()
+    val models: StateFlow<Loaded<ModelInfo>> = modelLoader.state
+
+    val lists: StateFlow<MemoryLists> = memories.all
+        .map { all ->
+            MemoryLists(
+                instant = all.filter { it.tier == MemoryTier.INSTANT }.sortedBy { it.createdAt },
+                longTerm = all.filter { it.tier == MemoryTier.LONG_TERM },
+            )
+        }
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MS), MemoryLists())
+
+    init {
+        viewModelScope.launch { draft.load(settings.current().tools.memory) }
+    }
+
+    fun edit(transform: (MemorySettings) -> MemorySettings) {
+        draft.edit(transform)
+        probeJob?.cancel()
+        _probe.value = EmbeddingProbe.Idle
+    }
+
+    fun selectKind(kind: EmbeddingKind) = edit { it.copy(embeddingKind = kind) }
+
+    fun loadModels(force: Boolean = false) {
+        val current = draft.current?.trimmed()?.takeIf { it.canListModels } ?: return
+        modelLoader.load(current.asEndpointProfile(), force)
+    }
+
+    fun probeEmbeddings() {
+        val current = draft.current?.trimmed()?.takeIf { it.embeddingsReady } ?: return
+        probeJob?.cancel()
+        _probe.value = EmbeddingProbe.Running
+        probeJob = viewModelScope.launch {
+            _probe.value = try {
+                EmbeddingProbe.Ready(memories.probeEmbeddings(current))
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                EmbeddingProbe.Failed(e.message ?: e.javaClass.simpleName)
+            }
+        }
+    }
+
+    fun save(onSaved: () -> Unit) {
+        val current = draft.current?.trimmed() ?: return
+        viewModelScope.launch {
+            settings.updateTools { it.copy(memory = current) }
+            draft.markSaved()
+            onSaved()
+        }
+    }
+
+    fun submit(memory: MemoryDraft, onResult: (String?) -> Unit) {
+        viewModelScope.launch {
+            val error = runCatching {
+                if (memory.id == null) {
+                    memories.save(memory.tier, memory.title, memory.content)
+                } else {
+                    memories.update(memory.id, memory.title, memory.content, memory.tier)
+                }
+            }.exceptionOrNull()
+            if (error is CancellationException) throw error
+            onResult(error?.let { it.message ?: it.javaClass.simpleName })
+        }
+    }
+
+    fun delete(id: String) {
+        viewModelScope.launch { memories.delete(id) }
+    }
+
+    private fun MemorySettings.trimmed() = copy(
+        embeddingBaseUrl = embeddingBaseUrl.trim(),
+        embeddingApiKey = embeddingApiKey.trim(),
+        embeddingModel = embeddingModel.trim(),
+    )
+
+    private companion object {
+        const val STOP_TIMEOUT_MS = 5_000L
+    }
+}

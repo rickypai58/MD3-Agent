@@ -1,1 +1,144 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuYXZhdGFyCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQga290bGluLm1hdGguUEkKaW1wb3J0IGtvdGxpbi5tYXRoLmFicwppbXBvcnQga290bGluLm1hdGguc2lnbgoKY2xhc3MgRXllR2x5cGhUZXN0IHsKICAgIHByaXZhdGUgdmFsIHNhZmUgPSAwLjRmCiAgICBwcml2YXRlIHZhbCBnbHlwaHMgPSBsaXN0T2YoRXllR2x5cGguU3F1aW50LCBFeWVHbHlwaC5Dcm9zcykKICAgIHByaXZhdGUgdmFsIGdyaWQgPSAoLTUuLjUpLm1hcCB7IGl0IC8gNWYgfQoKICAgIHByaXZhdGUgZnVuIGV5ZXMoCiAgICAgICAgZ2x5cGg6IEV5ZUdseXBoLAogICAgICAgIHNjYWxlOiBGbG9hdCA9IDFmLAogICAgICAgIG9yaWVudGF0aW9uOiBPcmllbnRhdGlvbiA9IE9yaWVudGF0aW9uLklkZW50aXR5LAogICAgICAgIGdhemU6IEdhemUgPSBHYXplLkNlbnRlciwKICAgICkgPSBCb3RHZW9tZXRyeS5leWVzKG9yaWVudGF0aW9uLCBibGluayA9IDBmLCBzYWZlUmFkaXVzID0gc2FmZSwgZ2F6ZSA9IGdhemUsIGdseXBoID0gZ2x5cGgsIHNjYWxlID0gc2NhbGUpCgogICAgcHJpdmF0ZSBmdW4gdHVybmVkQXJvdW5kKHJhZGlhbnM6IEZsb2F0KSA9IE9yaWVudGF0aW9uLmFyb3VuZChWZWMzKDBmLCAxZiwgMGYpLCByYWRpYW5zKQoKICAgIHByaXZhdGUgZnVuIEV5ZS5wb2ludHMoKTogTGlzdDxQYWlyPEZsb2F0LCBGbG9hdD4+ID0gb3V0bGluZXMuZmxhdE1hcCB7IG91dGxpbmUgLT4gb3V0bGluZS54cy5pbmRpY2VzLm1hcCB7IG91dGxpbmUueHNbaXRdIHRvIG91dGxpbmUueXNbaXRdIH0gfQoKICAgIHByaXZhdGUgZnVuIHNpZ25lZEFyZWEob3V0bGluZTogT3V0bGluZSk6IEZsb2F0IHsKICAgICAgICB2YXIgdHdpY2UgPSAwZgogICAgICAgIG91dGxpbmUueHMuaW5kaWNlcy5mb3JFYWNoIHsgaW5kZXggLT4KICAgICAgICAgICAgdmFsIG5leHQgPSAoaW5kZXggKyAxKSAlIG91dGxpbmUueHMuc2l6ZQogICAgICAgICAgICB0d2ljZSArPSBvdXRsaW5lLnhzW2luZGV4XSAqIG91dGxpbmUueXNbbmV4dF0gLSBvdXRsaW5lLnhzW25leHRdICogb3V0bGluZS55c1tpbmRleF0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHR3aWNlIC8gMmYKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBnbHlwaHMgc3RheSBpbnNpZGUgdGhlIHNhZmUgY2lyY2xlIGZvciBldmVyeSBnYXplIGFuZCBwb3Agc2l6ZWAoKSB7CiAgICAgICAgZ2x5cGhzLmZvckVhY2ggeyBnbHlwaCAtPgogICAgICAgICAgICBsaXN0T2YoMC4yZiwgMWYsIDEuM2YpLmZvckVhY2ggeyBzY2FsZSAtPgogICAgICAgICAgICAgICAgZ3JpZC5mb3JFYWNoIHsgZHggLT4KICAgICAgICAgICAgICAgICAgICBncmlkLmZvckVhY2ggeyBkeSAtPgogICAgICAgICAgICAgICAgICAgICAgICB2YWwgKGxlZnQsIHJpZ2h0KSA9IGV5ZXMoZ2x5cGgsIHNjYWxlLCBnYXplID0gQm90R2VvbWV0cnkuZ2F6ZVRvd2FyZHMoZHggKiAyLCBkeSAqIDIpKQogICAgICAgICAgICAgICAgICAgICAgICBhc3NlcnRUcnVlKCIkZ2x5cGggJHNjYWxlIGxlZnQiLCBCb3RHZW9tZXRyeS5pc0luc2lkZShsZWZ0ISEsIHNhZmUpKQogICAgICAgICAgICAgICAgICAgICAgICBhc3NlcnRUcnVlKCIkZ2x5cGggJHNjYWxlIHJpZ2h0IiwgQm90R2VvbWV0cnkuaXNJbnNpZGUocmlnaHQhISwgc2FmZSkpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRoZSB0d28gZXllcyBtaXJyb3IgZWFjaCBvdGhlcmAoKSB7CiAgICAgICAgZ2x5cGhzLmZvckVhY2ggeyBnbHlwaCAtPgogICAgICAgICAgICB2YWwgKGxlZnQsIHJpZ2h0KSA9IGV5ZXMoZ2x5cGgpCiAgICAgICAgICAgIGFzc2VydEVxdWFscygtbGVmdCEhLmNlbnRlclgsIHJpZ2h0ISEuY2VudGVyWCwgMWUtNGYpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhsZWZ0LmNlbnRlclksIHJpZ2h0LmNlbnRlclksIDFlLTRmKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMobGVmdC53aWR0aCwgcmlnaHQud2lkdGgsIDFlLTRmKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMobGVmdC5oZWlnaHQsIHJpZ2h0LmhlaWdodCwgMWUtNGYpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGdseXBocyBzaXQgZXhhY3RseSB3aGVyZSB0aGUgcGxhaW4gZXllcyBzaXRgKCkgewogICAgICAgIHZhbCAocGxhaW5MZWZ0LCBwbGFpblJpZ2h0KSA9IGV5ZXMoRXllR2x5cGguUGxhaW4pCiAgICAgICAgZ2x5cGhzLmZvckVhY2ggeyBnbHlwaCAtPgogICAgICAgICAgICB2YWwgKGxlZnQsIHJpZ2h0KSA9IGV5ZXMoZ2x5cGgpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhwbGFpbkxlZnQhIS5jZW50ZXJYLCBsZWZ0ISEuY2VudGVyWCwgMC4wMWYpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhwbGFpbkxlZnQuY2VudGVyWSwgbGVmdC5jZW50ZXJZLCAwLjAxZikKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKHBsYWluUmlnaHQhIS5jZW50ZXJYLCByaWdodCEhLmNlbnRlclgsIDAuMDFmKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMocGxhaW5SaWdodC5jZW50ZXJZLCByaWdodC5jZW50ZXJZLCAwLjAxZikKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdGhlIHNxdWludCBjaGV2cm9ucyBwb2ludCB0aGVpciB0aXBzIGF0IHRoZSBub3NlYCgpIHsKICAgICAgICB2YWwgKGxlZnQsIHJpZ2h0KSA9IGV5ZXMoRXllR2x5cGguU3F1aW50KQogICAgICAgIGZ1biBFeWUubWVhblgoaW5CYW5kOiAoRmxvYXQpIC0+IEJvb2xlYW4pID0gcG9pbnRzKCkuZmlsdGVyIHsgaW5CYW5kKGl0LnNlY29uZCkgfS5tYXAgeyBpdC5maXJzdCB9LmF2ZXJhZ2UoKQogICAgICAgIGxpc3RPZihsZWZ0ISEgdG8gMSwgcmlnaHQhISB0byAtMSkuZm9yRWFjaCB7IChleWUsIHRvd2FyZHNOb3NlKSAtPgogICAgICAgICAgICB2YWwgdG9wRWRnZSA9IGV5ZS5jZW50ZXJZIC0gZXllLmhlaWdodCAvIDJmCiAgICAgICAgICAgIHZhbCBhcm1zID0gZXllLm1lYW5YIHsgaXQgPCB0b3BFZGdlICsgZXllLmhlaWdodCAqIDAuMmYgfQogICAgICAgICAgICB2YWwgZWxib3cgPSBleWUubWVhblggeyBhYnMoaXQgLSBleWUuY2VudGVyWSkgPCBleWUuaGVpZ2h0ICogMC4xZiB9CiAgICAgICAgICAgIGFzc2VydFRydWUoImVsYm93ICRlbGJvdyBhcm1zICRhcm1zIiwgKGVsYm93IC0gYXJtcykgKiB0b3dhcmRzTm9zZSA+IDAuMCkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZ2x5cGhzIHR1cm4gd2l0aCB0aGUgc3BoZXJlIGxpa2UgdGhlIHBsYWluIGV5ZXMgZG9gKCkgewogICAgICAgIGdseXBocy5mb3JFYWNoIHsgZ2x5cGggLT4KICAgICAgICAgICAgdmFsIChzdHJhaWdodExlZnQsIHN0cmFpZ2h0UmlnaHQpID0gZXllcyhnbHlwaCkKICAgICAgICAgICAgdmFsIHNlZW4gPSBleWVzKGdseXBoLCBvcmllbnRhdGlvbiA9IHR1cm5lZEFyb3VuZCgxLjBmKSkudG9MaXN0KCkuZmlsdGVyTm90TnVsbCgpCiAgICAgICAgICAgIGFzc2VydEVxdWFscygyLCBzZWVuLnNpemUpCiAgICAgICAgICAgIGFzc2VydFRydWUoIiRnbHlwaCBzcXVlZXplZCIsIHNlZW4ubWluT2YgeyBpdC53aWR0aCB9IDwgbWluT2Yoc3RyYWlnaHRMZWZ0ISEud2lkdGgsIHN0cmFpZ2h0UmlnaHQhIS53aWR0aCkgKiAwLjhmKQogICAgICAgICAgICBzZWVuLmZvckVhY2ggeyBhc3NlcnRUcnVlKEJvdEdlb21ldHJ5LmlzSW5zaWRlKGl0LCBzYWZlKSkgfQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBnbHlwaHMgaGlkZSBiZWhpbmQgdGhlIHNwaGVyZSB3aGVuIGl0IHR1cm5zIGl0cyBiYWNrYCgpIHsKICAgICAgICBnbHlwaHMuZm9yRWFjaCB7IGdseXBoIC0+CiAgICAgICAgICAgIHZhbCAobGVmdCwgcmlnaHQpID0gZXllcyhnbHlwaCwgb3JpZW50YXRpb24gPSB0dXJuZWRBcm91bmQoUEkudG9GbG9hdCgpKSkKICAgICAgICAgICAgYXNzZXJ0TnVsbChsZWZ0KQogICAgICAgICAgICBhc3NlcnROdWxsKHJpZ2h0KQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIGhhbGYgaGlkZGVuIGdseXBoIGtlZXBzIGl0cyB2aXNpYmxlIHBhcnQgaW5zaWRlIHRoZSBjaXJjbGVgKCkgewogICAgICAgIGdseXBocy5mb3JFYWNoIHsgZ2x5cGggLT4KICAgICAgICAgICAgdmFsIHNlZW4gPSBleWVzKGdseXBoLCBvcmllbnRhdGlvbiA9IHR1cm5lZEFyb3VuZCgxLjQ1ZikpLnRvTGlzdCgpLmZpbHRlck5vdE51bGwoKQogICAgICAgICAgICBhc3NlcnRUcnVlKCIkZ2x5cGgiLCBzZWVuLmlzTm90RW1wdHkoKSkKICAgICAgICAgICAgc2Vlbi5mb3JFYWNoIHsgYXNzZXJ0VHJ1ZShCb3RHZW9tZXRyeS5pc0luc2lkZShpdCwgc2FmZSkpIH0KICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc2NhbGUgc2hyaW5rcyB0aGUgZ2x5cGggZG93biB0byBub3RoaW5nYCgpIHsKICAgICAgICAoZ2x5cGhzICsgRXllR2x5cGguUGxhaW4pLmZvckVhY2ggeyBnbHlwaCAtPgogICAgICAgICAgICB2YWwgZnVsbCA9IGV5ZXMoZ2x5cGgpLmZpcnN0ISEKICAgICAgICAgICAgdmFsIGhhbGYgPSBleWVzKGdseXBoLCBzY2FsZSA9IDAuNWYpLmZpcnN0ISEKICAgICAgICAgICAgYXNzZXJ0VHJ1ZSgiJGdseXBoIGhhbGYgJHtoYWxmLmhlaWdodH0gZnVsbCAke2Z1bGwuaGVpZ2h0fSIsIGhhbGYuaGVpZ2h0IDwgZnVsbC5oZWlnaHQgKiAwLjdmKQogICAgICAgICAgICBhc3NlcnROdWxsKGV5ZXMoZ2x5cGgsIHNjYWxlID0gMGYpLmZpcnN0KQogICAgICAgICAgICBhc3NlcnROdWxsKGV5ZXMoZ2x5cGgsIHNjYWxlID0gMGYpLnNlY29uZCkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBwbGFpbiBleWUgaXMgb25lIG91dGxpbmUgYW5kIGEgZ2x5cGggaXMgdHdvIGNyb3NzaW5nIHN0cm9rZXNgKCkgewogICAgICAgIGFzc2VydEVxdWFscygxLCBleWVzKEV5ZUdseXBoLlBsYWluKS5maXJzdCEhLm91dGxpbmVzLnNpemUpCiAgICAgICAgZ2x5cGhzLmZvckVhY2ggeyBhc3NlcnRFcXVhbHMoMiwgZXllcyhpdCkuZmlyc3QhIS5vdXRsaW5lcy5zaXplKSB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc3Ryb2tlcyBvZiBvbmUgZXllIHdpbmQgdGhlIHNhbWUgd2F5IHNvIHRoZWlyIGZpbGwgbmV2ZXIgY2FuY2VscyBvdXRgKCkgewogICAgICAgIHZhbCB0dXJucyA9IGxpc3RPZihPcmllbnRhdGlvbi5JZGVudGl0eSwgdHVybmVkQXJvdW5kKDAuNWYpLCB0dXJuZWRBcm91bmQoLTAuOWYpLCB0dXJuZWRBcm91bmQoMS4yZikpCiAgICAgICAgZ2x5cGhzLmZvckVhY2ggeyBnbHlwaCAtPgogICAgICAgICAgICB0dXJucy5mb3JFYWNoIHsgdHVybiAtPgogICAgICAgICAgICAgICAgZXllcyhnbHlwaCwgb3JpZW50YXRpb24gPSB0dXJuKS50b0xpc3QoKS5maWx0ZXJOb3ROdWxsKCkuZm9yRWFjaCB7IGV5ZSAtPgogICAgICAgICAgICAgICAgICAgIHZhbCBkaXJlY3Rpb25zID0gZXllLm91dGxpbmVzLm1hcCB7IHNpZ24oc2lnbmVkQXJlYShpdCkpIH0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRUcnVlKCIkZ2x5cGggJGRpcmVjdGlvbnMiLCBkaXJlY3Rpb25zLmFsbCB7IGl0ICE9IDBmICYmIGl0ID09IGRpcmVjdGlvbnMuZmlyc3QoKSB9KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+package dev.huecoder.md3agent.ui.avatar
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.sign
+
+class EyeGlyphTest {
+    private val safe = 0.4f
+    private val glyphs = listOf(EyeGlyph.Squint, EyeGlyph.Cross)
+    private val grid = (-5..5).map { it / 5f }
+
+    private fun eyes(
+        glyph: EyeGlyph,
+        scale: Float = 1f,
+        orientation: Orientation = Orientation.Identity,
+        gaze: Gaze = Gaze.Center,
+    ) = BotGeometry.eyes(orientation, blink = 0f, safeRadius = safe, gaze = gaze, glyph = glyph, scale = scale)
+
+    private fun turnedAround(radians: Float) = Orientation.around(Vec3(0f, 1f, 0f), radians)
+
+    private fun Eye.points(): List<Pair<Float, Float>> = outlines.flatMap { outline -> outline.xs.indices.map { outline.xs[it] to outline.ys[it] } }
+
+    private fun signedArea(outline: Outline): Float {
+        var twice = 0f
+        outline.xs.indices.forEach { index ->
+            val next = (index + 1) % outline.xs.size
+            twice += outline.xs[index] * outline.ys[next] - outline.xs[next] * outline.ys[index]
+        }
+        return twice / 2f
+    }
+
+    @Test
+    fun `glyphs stay inside the safe circle for every gaze and pop size`() {
+        glyphs.forEach { glyph ->
+            listOf(0.2f, 1f, 1.3f).forEach { scale ->
+                grid.forEach { dx ->
+                    grid.forEach { dy ->
+                        val (left, right) = eyes(glyph, scale, gaze = BotGeometry.gazeTowards(dx * 2, dy * 2))
+                        assertTrue("$glyph $scale left", BotGeometry.isInside(left!!, safe))
+                        assertTrue("$glyph $scale right", BotGeometry.isInside(right!!, safe))
+                    }
+                }
+            }
+        }
+    }
+
+    @Test
+    fun `the two eyes mirror each other`() {
+        glyphs.forEach { glyph ->
+            val (left, right) = eyes(glyph)
+            assertEquals(-left!!.centerX, right!!.centerX, 1e-4f)
+            assertEquals(left.centerY, right.centerY, 1e-4f)
+            assertEquals(left.width, right.width, 1e-4f)
+            assertEquals(left.height, right.height, 1e-4f)
+        }
+    }
+
+    @Test
+    fun `glyphs sit exactly where the plain eyes sit`() {
+        val (plainLeft, plainRight) = eyes(EyeGlyph.Plain)
+        glyphs.forEach { glyph ->
+            val (left, right) = eyes(glyph)
+            assertEquals(plainLeft!!.centerX, left!!.centerX, 0.01f)
+            assertEquals(plainLeft.centerY, left.centerY, 0.01f)
+            assertEquals(plainRight!!.centerX, right!!.centerX, 0.01f)
+            assertEquals(plainRight.centerY, right.centerY, 0.01f)
+        }
+    }
+
+    @Test
+    fun `the squint chevrons point their tips at the nose`() {
+        val (left, right) = eyes(EyeGlyph.Squint)
+        fun Eye.meanX(inBand: (Float) -> Boolean) = points().filter { inBand(it.second) }.map { it.first }.average()
+        listOf(left!! to 1, right!! to -1).forEach { (eye, towardsNose) ->
+            val topEdge = eye.centerY - eye.height / 2f
+            val arms = eye.meanX { it < topEdge + eye.height * 0.2f }
+            val elbow = eye.meanX { abs(it - eye.centerY) < eye.height * 0.1f }
+            assertTrue("elbow $elbow arms $arms", (elbow - arms) * towardsNose > 0.0)
+        }
+    }
+
+    @Test
+    fun `glyphs turn with the sphere like the plain eyes do`() {
+        glyphs.forEach { glyph ->
+            val (straightLeft, straightRight) = eyes(glyph)
+            val seen = eyes(glyph, orientation = turnedAround(1.0f)).toList().filterNotNull()
+            assertEquals(2, seen.size)
+            assertTrue("$glyph squeezed", seen.minOf { it.width } < minOf(straightLeft!!.width, straightRight!!.width) * 0.8f)
+            seen.forEach { assertTrue(BotGeometry.isInside(it, safe)) }
+        }
+    }
+
+    @Test
+    fun `glyphs hide behind the sphere when it turns its back`() {
+        glyphs.forEach { glyph ->
+            val (left, right) = eyes(glyph, orientation = turnedAround(PI.toFloat()))
+            assertNull(left)
+            assertNull(right)
+        }
+    }
+
+    @Test
+    fun `a half hidden glyph keeps its visible part inside the circle`() {
+        glyphs.forEach { glyph ->
+            val seen = eyes(glyph, orientation = turnedAround(1.45f)).toList().filterNotNull()
+            assertTrue("$glyph", seen.isNotEmpty())
+            seen.forEach { assertTrue(BotGeometry.isInside(it, safe)) }
+        }
+    }
+
+    @Test
+    fun `scale shrinks the glyph down to nothing`() {
+        (glyphs + EyeGlyph.Plain).forEach { glyph ->
+            val full = eyes(glyph).first!!
+            val half = eyes(glyph, scale = 0.5f).first!!
+            assertTrue("$glyph half ${half.height} full ${full.height}", half.height < full.height * 0.7f)
+            assertNull(eyes(glyph, scale = 0f).first)
+            assertNull(eyes(glyph, scale = 0f).second)
+        }
+    }
+
+    @Test
+    fun `a plain eye is one outline and a glyph is two crossing strokes`() {
+        assertEquals(1, eyes(EyeGlyph.Plain).first!!.outlines.size)
+        glyphs.forEach { assertEquals(2, eyes(it).first!!.outlines.size) }
+    }
+
+    @Test
+    fun `strokes of one eye wind the same way so their fill never cancels out`() {
+        val turns = listOf(Orientation.Identity, turnedAround(0.5f), turnedAround(-0.9f), turnedAround(1.2f))
+        glyphs.forEach { glyph ->
+            turns.forEach { turn ->
+                eyes(glyph, orientation = turn).toList().filterNotNull().forEach { eye ->
+                    val directions = eye.outlines.map { sign(signedArea(it)) }
+                    assertTrue("$glyph $directions", directions.all { it != 0f && it == directions.first() })
+                }
+            }
+        }
+    }
+}

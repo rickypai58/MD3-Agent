@@ -1,1 +1,95 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuc3lzdGVtCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHRXcmFwcGVyCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5QaG9uZVVzZVNldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Ub29sU2V0dGluZ3MKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5zeXN0ZW0uY29udHJvbC5FbGVtZW50U2VsZWN0b3IKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5zeXN0ZW0uY29udHJvbC5QaG9uZVJlcG9ydAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5jb250cm9sLlBob25lUmVxdWVzdAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5jb250cm9sLlNjcmVlblJlYWRpbmcKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5zeXN0ZW0uY29udHJvbC5TY3JpcHRQaG9uZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5weXRob24uUHl0aG9uUnVudGltZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnJ1bkJsb2NraW5nCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5idWlsZEpzb25PYmplY3QKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLnB1dAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0Tm90TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBqYXZhLmlvLkZpbGUKCmNsYXNzIFJ1blB5dGhvblRvb2xUZXN0IHsKICAgIHByaXZhdGUgdmFsIHBob25lID0gb2JqZWN0IDogU2NyaXB0UGhvbmUgewogICAgICAgIG92ZXJyaWRlIGZ1biBiZWdpbihjaGF0SWQ6IFN0cmluZykgPSBVbml0CgogICAgICAgIG92ZXJyaWRlIGZ1biBzYXkoY2FwdGlvbjogU3RyaW5nKSA9IFVuaXQKCiAgICAgICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gcnVuKHJlcXVlc3Q6IFBob25lUmVxdWVzdCk6IFBob25lUmVwb3J0PyA9IG51bGwKCiAgICAgICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gcmVhZChzYXk6IFN0cmluZz8sIGRldGFpbGVkOiBCb29sZWFuLCBmaW5kOiBFbGVtZW50U2VsZWN0b3I/KTogU2NyZWVuUmVhZGluZz8gPSBudWxsCiAgICB9CiAgICBwcml2YXRlIHZhbCB0b29sID0gUnVuUHl0aG9uVG9vbChQeXRob25SdW50aW1lKENvbnRleHRXcmFwcGVyKG51bGwpKSwgRmlsZSgiL3dvcmtzcGFjZSIpLCBwaG9uZSkKCiAgICBAVGVzdAogICAgZnVuIGBzY3JpcHRzIHRoYXQgaW1wb3J0IHRoZSBwaG9uZSBtb2R1bGUgYXJlIHJlY29nbmlzZWRgKCkgewogICAgICAgIGxpc3RPZigKICAgICAgICAgICAgImltcG9ydCBwaG9uZVxucGhvbmUudGFwKCd4JykiLAogICAgICAgICAgICAiaW1wb3J0IG9zLCBwaG9uZSIsCiAgICAgICAgICAgICJmcm9tIHBob25lIGltcG9ydCB0YXAiLAogICAgICAgICAgICAiZGVmIGdvKCk6XG4gICAgaW1wb3J0IHBob25lXG4iLAogICAgICAgICAgICAieCA9IF9faW1wb3J0X18oJ3Bob25lJykiLAogICAgICAgICAgICAiaW1wb3J0bGliLmltcG9ydF9tb2R1bGUoXCJwaG9uZVwiKSIsCiAgICAgICAgICAgICJhID0gMTsgaW1wb3J0IHBob25lIiwKICAgICAgICApLmZvckVhY2ggeyBhc3NlcnRUcnVlKCJzaG91bGQgYmUgcmVjb2duaXNlZDogJGl0IiwgUnVuUHl0aG9uVG9vbC51c2VzUGhvbmUoaXQpKSB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBjYWxsIGlzIGp1ZGdlZCBieSBpdHMgY29kZSBhcmd1bWVudGAoKSB7CiAgICAgICAgYXNzZXJ0VHJ1ZShSdW5QeXRob25Ub29sLnVzZXNQaG9uZShidWlsZEpzb25PYmplY3QgeyBwdXQoImNvZGUiLCAiaW1wb3J0IHBob25lXG5waG9uZS5wcmVzcygnYmFjaycpIikgfSkpCiAgICAgICAgYXNzZXJ0RmFsc2UoUnVuUHl0aG9uVG9vbC51c2VzUGhvbmUoYnVpbGRKc29uT2JqZWN0IHsgcHV0KCJjb2RlIiwgInByaW50KDEpIikgfSkpCiAgICAgICAgYXNzZXJ0RmFsc2UoUnVuUHl0aG9uVG9vbC51c2VzUGhvbmUoYnVpbGRKc29uT2JqZWN0IHsgcHV0KCJ0aW1lb3V0X3NlY29uZHMiLCA1KSB9KSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBvdGhlciB1c2VzIG9mIHRoZSB3b3JkIHBob25lIGFyZSBub3RgKCkgewogICAgICAgIGxpc3RPZigKICAgICAgICAgICAgInBob25lID0gJysxIDU1NSdcbnByaW50KHBob25lLnN0cmlwKCkpIiwKICAgICAgICAgICAgImltcG9ydCBwaG9uZW51bWJlcnMiLAogICAgICAgICAgICAiZnJvbSBwaG9uZXMgaW1wb3J0IHgiLAogICAgICAgICAgICAicHJpbnQoY29udGFjdC5waG9uZSkiLAogICAgICAgICAgICAiIiwKICAgICAgICApLmZvckVhY2ggeyBhc3NlcnRGYWxzZSgic2hvdWxkIG5vdCBiZSByZWNvZ25pc2VkOiAkaXQiLCBSdW5QeXRob25Ub29sLnVzZXNQaG9uZShpdCkpIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB0aGUgcGhvbmUgbm90ZXMgYXBwZWFyIG9ubHkgd2hlbiBweXRob24gbWF5IGNvbnRyb2wgdGhlIHBob25lYCgpIHsKICAgICAgICBhc3NlcnROdWxsKHRvb2wucHJvbXB0Tm90ZShUb29sU2V0dGluZ3MoKSkpCgogICAgICAgIHZhbCBub3RlID0gdG9vbC5wcm9tcHROb3RlKFRvb2xTZXR0aW5ncyhwaG9uZVVzZSA9IFBob25lVXNlU2V0dGluZ3MocHl0aG9uQ29udHJvbCA9IHRydWUpKSkKCiAgICAgICAgYXNzZXJ0Tm90TnVsbChub3RlKQogICAgICAgIGFzc2VydFRydWUobm90ZSEhLmNvbnRhaW5zKCJyb3V0aW5lcy88bmFtZT4ucHkiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB0aGUgbm90ZXMgb25seSBuYW1lIHRoaW5ncyB0aGUgcGhvbmUgbW9kdWxlIHJlYWxseSBoYXNgKCkgewogICAgICAgIHZhbCBzb3VyY2UgPSBGaWxlKCJzcmMvbWFpbi9weXRob24vcGhvbmUucHkiKS5yZWFkVGV4dCgpCiAgICAgICAgdmFsIGRlZmluZWQgPSBSZWdleCgiIiIoP20pXig/OmRlZnxjbGFzcylccysoXHcrKSIiIikuZmluZEFsbChzb3VyY2UpLm1hcCB7IGl0Lmdyb3VwVmFsdWVzWzFdIH0udG9TZXQoKSArICJ0eXBlIgogICAgICAgIHZhbCBub3RlID0gdG9vbC5wcm9tcHROb3RlKFRvb2xTZXR0aW5ncyhwaG9uZVVzZSA9IFBob25lVXNlU2V0dGluZ3MocHl0aG9uQ29udHJvbCA9IHRydWUpKSkhIQoKICAgICAgICB2YWwgbWVudGlvbmVkID0gUmVnZXgoIiIicGhvbmVcLihcdyspIiIiKS5maW5kQWxsKG5vdGUpLm1hcCB7IGl0Lmdyb3VwVmFsdWVzWzFdIH0udG9TZXQoKQoKICAgICAgICBhc3NlcnRUcnVlKG1lbnRpb25lZC5pc05vdEVtcHR5KCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJ0aGUgbm90ZXMgbWVudGlvbiBuYW1lcyB0aGUgbW9kdWxlIGxhY2tzIiwgZW1wdHlTZXQ8U3RyaW5nPigpLCBtZW50aW9uZWQgLSBkZWZpbmVkKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRoZSB0b29sIG9ubHkgd29ya3MgaW5zaWRlIGEgY2hhdGAoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICB2YWwgb3V0Y29tZSA9IHRvb2wuZXhlY3V0ZShidWlsZEpzb25PYmplY3QgeyBwdXQoImNvZGUiLCAicHJpbnQoMSkiKSB9LCBUb29sU2V0dGluZ3MoKSkKCiAgICAgICAgYXNzZXJ0VHJ1ZShvdXRjb21lLmlzRXJyb3IpCiAgICAgICAgYXNzZXJ0VHJ1ZShvdXRjb21lLmNvbnRlbnQuY29udGFpbnMoImluc2lkZSBhIGNoYXQiKSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.tools.system
+
+import android.content.ContextWrapper
+import dev.huecoder.md3agent.data.settings.PhoneUseSettings
+import dev.huecoder.md3agent.data.settings.ToolSettings
+import dev.huecoder.md3agent.system.control.ElementSelector
+import dev.huecoder.md3agent.system.control.PhoneReport
+import dev.huecoder.md3agent.system.control.PhoneRequest
+import dev.huecoder.md3agent.system.control.ScreenReading
+import dev.huecoder.md3agent.system.control.ScriptPhone
+import dev.huecoder.md3agent.system.python.PythonRuntime
+import kotlinx.coroutines.runBlocking
+import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.put
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.io.File
+
+class RunPythonToolTest {
+    private val phone = object : ScriptPhone {
+        override fun begin(chatId: String) = Unit
+
+        override fun say(caption: String) = Unit
+
+        override suspend fun run(request: PhoneRequest): PhoneReport? = null
+
+        override suspend fun read(say: String?, detailed: Boolean, find: ElementSelector?): ScreenReading? = null
+    }
+    private val tool = RunPythonTool(PythonRuntime(ContextWrapper(null)), File("/workspace"), phone)
+
+    @Test
+    fun `scripts that import the phone module are recognised`() {
+        listOf(
+            "import phone\nphone.tap('x')",
+            "import os, phone",
+            "from phone import tap",
+            "def go():\n    import phone\n",
+            "x = __import__('phone')",
+            "importlib.import_module(\"phone\")",
+            "a = 1; import phone",
+        ).forEach { assertTrue("should be recognised: $it", RunPythonTool.usesPhone(it)) }
+    }
+
+    @Test
+    fun `a call is judged by its code argument`() {
+        assertTrue(RunPythonTool.usesPhone(buildJsonObject { put("code", "import phone\nphone.press('back')") }))
+        assertFalse(RunPythonTool.usesPhone(buildJsonObject { put("code", "print(1)") }))
+        assertFalse(RunPythonTool.usesPhone(buildJsonObject { put("timeout_seconds", 5) }))
+    }
+
+    @Test
+    fun `other uses of the word phone are not`() {
+        listOf(
+            "phone = '+1 555'\nprint(phone.strip())",
+            "import phonenumbers",
+            "from phones import x",
+            "print(contact.phone)",
+            "",
+        ).forEach { assertFalse("should not be recognised: $it", RunPythonTool.usesPhone(it)) }
+    }
+
+    @Test
+    fun `the phone notes appear only when python may control the phone`() {
+        assertNull(tool.promptNote(ToolSettings()))
+
+        val note = tool.promptNote(ToolSettings(phoneUse = PhoneUseSettings(pythonControl = true)))
+
+        assertNotNull(note)
+        assertTrue(note!!.contains("routines/<name>.py"))
+    }
+
+    @Test
+    fun `the notes only name things the phone module really has`() {
+        val source = File("src/main/python/phone.py").readText()
+        val defined = Regex("""(?m)^(?:def|class)\s+(\w+)""").findAll(source).map { it.groupValues[1] }.toSet() + "type"
+        val note = tool.promptNote(ToolSettings(phoneUse = PhoneUseSettings(pythonControl = true)))!!
+
+        val mentioned = Regex("""phone\.(\w+)""").findAll(note).map { it.groupValues[1] }.toSet()
+
+        assertTrue(mentioned.isNotEmpty())
+        assertEquals("the notes mention names the module lacks", emptySet<String>(), mentioned - defined)
+    }
+
+    @Test
+    fun `the tool only works inside a chat`() = runBlocking {
+        val outcome = tool.execute(buildJsonObject { put("code", "print(1)") }, ToolSettings())
+
+        assertTrue(outcome.isError)
+        assertTrue(outcome.content.contains("inside a chat"))
+    }
+}

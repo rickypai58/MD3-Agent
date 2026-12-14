@@ -1,1 +1,132 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkucGljdHVyZXMKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROb3ROdWxsCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE51bGwKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBQaWN0dXJlU3ludGF4VGVzdCB7CiAgICBwcml2YXRlIGZ1biBvcHRpb25zKHRpdGxlOiBTdHJpbmc/KSA9IFBpY3R1cmVPcHRpb25zLnBhcnNlKHRpdGxlKQoKICAgIEBUZXN0CiAgICBmdW4gYGEgcGxhaW4gaW1hZ2UgbGluZSBnaXZlcyB0aGUgdXJsIGFuZCB0aGUgZGVzY3JpcHRpb25gKCkgewogICAgICAgIHZhbCBwaWN0dXJlcyA9IFBpY3R1cmVTeW50YXgubGluZSgiIVtPYnNpZGlhbl0oaHR0cHM6Ly9leGFtcGxlLmNvbS9hLnBuZykiKSEhCgogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoUGljdHVyZSgiaHR0cHM6Ly9leGFtcGxlLmNvbS9hLnBuZyIsICJPYnNpZGlhbiIpKSwgcGljdHVyZXMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc2V2ZXJhbCBpbWFnZXMgb24gb25lIGxpbmUgYXJlIGFsbCBmb3VuZGAoKSB7CiAgICAgICAgdmFsIHBpY3R1cmVzID0gUGljdHVyZVN5bnRheC5saW5lKCIhW2FdKHUxKSAhW2JdKHUyKSAgIVtjXSh1MykiKSEhCgogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoInUxIiwgInUyIiwgInUzIiksIHBpY3R1cmVzLm1hcCB7IGl0LnVybCB9KQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoImEiLCAiYiIsICJjIiksIHBpY3R1cmVzLm1hcCB7IGl0LmRlc2NyaXB0aW9uIH0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdGV4dCBhcm91bmQgYW4gaW1hZ2UgbWFrZXMgdGhlIGxpbmUgc29tZXRoaW5nIGVsc2VgKCkgewogICAgICAgIGFzc2VydE51bGwoUGljdHVyZVN5bnRheC5saW5lKCJMb29rOiAhW2FdKHUpIikpCiAgICAgICAgYXNzZXJ0TnVsbChQaWN0dXJlU3ludGF4LmxpbmUoIiFbYV0odSkgY2FwdGlvbiIpKQogICAgICAgIGFzc2VydE51bGwoUGljdHVyZVN5bnRheC5saW5lKCIiKSkKICAgICAgICBhc3NlcnROdWxsKFBpY3R1cmVTeW50YXgubGluZSgiICAgIikpCiAgICAgICAgYXNzZXJ0TnVsbChQaWN0dXJlU3ludGF4LmxpbmUoIiFbYnJva2VuXSh1IikpCiAgICAgICAgYXNzZXJ0TnVsbChQaWN0dXJlU3ludGF4LmxpbmUoIiFbXSggICkiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBpbmRlbnRlZCBsaW5lcyBiZWxvbmcgdG8gbGlzdHMgYW5kIGNvZGUgYW5kIGFyZSBsZWZ0IGFsb25lYCgpIHsKICAgICAgICBhc3NlcnROb3ROdWxsKFBpY3R1cmVTeW50YXgubGluZSgiICFbYV0odSkiKSkKICAgICAgICBhc3NlcnROdWxsKFBpY3R1cmVTeW50YXgubGluZSgiICAhW2FdKHUpIikpCiAgICAgICAgYXNzZXJ0TnVsbChQaWN0dXJlU3ludGF4LmxpbmUoIiAgICAhW2FdKHUpIikpCiAgICAgICAgYXNzZXJ0TnVsbChQaWN0dXJlU3ludGF4LmxpbmUoIi0gIVthXSh1KSIpKQogICAgICAgIGFzc2VydE51bGwoUGljdHVyZVN5bnRheC5saW5lKCI+ICFbYV0odSkiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBiYWxhbmNlZCBwYXJlbnRoZXNlcyBhbmQgYW5nbGUgYnJhY2tldHMgc3RheSBpbiB0aGUgdXJsYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoImh0dHBzOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpL0ZpbGU6Rm9vXyhiYXIpLmpwZyIsIFBpY3R1cmVTeW50YXgubGluZSgiIVt4XShodHRwczovL2VuLndpa2lwZWRpYS5vcmcvd2lraS9GaWxlOkZvb18oYmFyKS5qcGcpIikhIS5zaW5nbGUoKS51cmwpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJhIGIucG5nIiwgUGljdHVyZVN5bnRheC5saW5lKCIhW3hdKDxhIGIucG5nPikiKSEhLnNpbmdsZSgpLnVybCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIHRpdGxlIGNhcnJpZXMgdGhlIG9wdGlvbnMgaW4gYW55IHF1b3RlIHN0eWxlYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoUGljdHVyZUFsaWduLkVORCwgUGljdHVyZVN5bnRheC5saW5lKCIhW3hdKHUgXCJyaWdodFwiKSIpISEuc2luZ2xlKCkub3B0aW9ucy5hbGlnbikKICAgICAgICBhc3NlcnRFcXVhbHMoUGljdHVyZUFsaWduLkNFTlRFUiwgUGljdHVyZVN5bnRheC5saW5lKCIhW3hdKHUgJ2NlbnRlcicpIikhIS5zaW5nbGUoKS5vcHRpb25zLmFsaWduKQogICAgICAgIGFzc2VydEVxdWFscyhQaWN0dXJlQWxpZ24uU1RBUlQsIFBpY3R1cmVTeW50YXgubGluZSgiIVt4XSh1IChsZWZ0KSkiKSEhLnNpbmdsZSgpLm9wdGlvbnMuYWxpZ24pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZXNjYXBlZCBicmFja2V0cyBpbiB0aGUgZGVzY3JpcHRpb24gYXJlIHVuZXNjYXBlZGAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJhIFtiXSBjIiwgUGljdHVyZVN5bnRheC5saW5lKCIhW2EgXFxbYlxcXSBjXSh1KSIpISEuc2luZ2xlKCkuZGVzY3JpcHRpb24pCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJhIFtiXSBjIiwgUGljdHVyZVN5bnRheC5saW5lKCIhW2EgW2JdIGNdKHUpIikhIS5zaW5nbGUoKS5kZXNjcmlwdGlvbikKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzaW5nbGUgdGFrZXMgZXhhY3RseSBvbmUgaW1hZ2VgKCkgewogICAgICAgIGFzc2VydEVxdWFscygidSIsIFBpY3R1cmVTeW50YXguc2luZ2xlKCIhW3hdKHUpIikhIS51cmwpCiAgICAgICAgYXNzZXJ0TnVsbChQaWN0dXJlU3ludGF4LnNpbmdsZSgiIVt4XSh1KSB0YWlsIikpCiAgICAgICAgYXNzZXJ0TnVsbChQaWN0dXJlU3ludGF4LnNpbmdsZSgiW3hdKHUpIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgb3B0aW9ucyB1bmRlcnN0YW5kIHBvc2l0aW9uIHNpemUgYW5kIGdyb3VwaW5nIHdvcmRzYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoUGljdHVyZU9wdGlvbnMoUGljdHVyZUFsaWduLkVORCwgMC41ZiwgbnVsbCksIG9wdGlvbnMoInJpZ2h0IDUwJSIpKQogICAgICAgIGFzc2VydEVxdWFscyhQaWN0dXJlT3B0aW9ucyhQaWN0dXJlQWxpZ24uQ0VOVEVSLCAwLjZmLCBudWxsKSwgb3B0aW9ucygiQ2VudGVyLCBtZWRpdW0iKSkKICAgICAgICBhc3NlcnRFcXVhbHMoUGljdHVyZU9wdGlvbnMobnVsbCwgMC40ZiwgUGljdHVyZUdyb3VwaW5nLlNMSURFUiksIG9wdGlvbnMoInNtYWxsIHNsaWRlciIpKQogICAgICAgIGFzc2VydEVxdWFscyhQaWN0dXJlT3B0aW9ucyhudWxsLCAxZiwgUGljdHVyZUdyb3VwaW5nLkFMQlVNKSwgb3B0aW9ucygiZ3JpZCBmdWxsIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFBpY3R1cmVPcHRpb25zKG51bGwsIG51bGwsIFBpY3R1cmVHcm91cGluZy5TTElERVIpLCBvcHRpb25zKCJyb3ciKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBvcHRpb25zIGFjY2VwdCB0aGUga2V5IGVxdWFscyB2YWx1ZSBzcGVsbGluZ2AoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKFBpY3R1cmVPcHRpb25zKFBpY3R1cmVBbGlnbi5FTkQsIDAuM2YsIFBpY3R1cmVHcm91cGluZy5BTEJVTSksIG9wdGlvbnMoImFsaWduPXJpZ2h0IHdpZHRoPTMwJSBsYXlvdXQ9YWxidW0iKSkKICAgICAgICBhc3NlcnROdWxsKG9wdGlvbnMoImNvbG91cj1yZWQiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBwZXJjZW50YWdlcyBhcmUga2VwdCBpbiBhIHNhbmUgcmFuZ2VgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhQaWN0dXJlT3B0aW9ucy5NSU5fU0hBUkUsIG9wdGlvbnMoIjElIikhIS53aWR0aFNoYXJlKQogICAgICAgIGFzc2VydEVxdWFscygxZiwgb3B0aW9ucygiMjUwJSIpISEud2lkdGhTaGFyZSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIHRpdGxlIHdpdGggYW55IHVua25vd24gd29yZCBpcyBqdXN0IGEgdGl0bGVgKCkgewogICAgICAgIGFzc2VydE51bGwob3B0aW9ucygiTGVmdCBzaWRlIHZpZXciKSkKICAgICAgICBhc3NlcnROdWxsKG9wdGlvbnMoIlBpeGVsIDEwIFBybywgcmlnaHQiKSkKICAgICAgICBhc3NlcnROdWxsKG9wdGlvbnMoInJpZ2h0IDUwIikpCiAgICAgICAgYXNzZXJ0TnVsbChvcHRpb25zKCIiKSkKICAgICAgICBhc3NlcnROdWxsKG9wdGlvbnMobnVsbCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFBpY3R1cmVPcHRpb25zLk5PTkUsIFBpY3R1cmVTeW50YXgubGluZSgiIVt4XSh1IFwiTGVmdCBzaWRlIHZpZXdcIikiKSEhLnNpbmdsZSgpLm9wdGlvbnMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdGhlIGZpcnN0IHdvcmQgb2YgYSBraW5kIHdpbnNgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhQaWN0dXJlQWxpZ24uRU5ELCBvcHRpb25zKCJyaWdodCBsZWZ0IikhIS5hbGlnbikKICAgICAgICBhc3NlcnRFcXVhbHMoMC40Ziwgb3B0aW9ucygic21hbGwgbGFyZ2UiKSEhLndpZHRoU2hhcmUpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSB0aXRsZSB0aGF0IGlzIG5vdCBhIGxpc3Qgb2Ygb3B0aW9ucyBpcyB0aGUgY2FwdGlvbmAoKSB7CiAgICAgICAgdmFsIHBpY3R1cmUgPSBQaWN0dXJlU3ludGF4LmxpbmUoIiFbeF0odSBcIkxlZnQgc2lkZSB2aWV3XCIpIikhIS5zaW5nbGUoKQoKICAgICAgICBhc3NlcnRFcXVhbHMoIkxlZnQgc2lkZSB2aWV3IiwgcGljdHVyZS5jYXB0aW9uKQogICAgICAgIGFzc2VydEVxdWFscyhQaWN0dXJlT3B0aW9ucy5OT05FLCBwaWN0dXJlLm9wdGlvbnMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgb3B0aW9ucyBhbmQgYSBjYXB0aW9uIHNoYXJlIGEgdGl0bGUgYWZ0ZXIgYSBiYXJgKCkgewogICAgICAgIHZhbCBwaWN0dXJlID0gUGljdHVyZVN5bnRheC5saW5lKCIhW3hdKHUgXCJyaWdodCA1MCUgfCBFdmVuaW5nLCAxODo0MFwiKSIpISEuc2luZ2xlKCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKFBpY3R1cmVPcHRpb25zKFBpY3R1cmVBbGlnbi5FTkQsIDAuNWYsIG51bGwpLCBwaWN0dXJlLm9wdGlvbnMpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJFdmVuaW5nLCAxODo0MCIsIHBpY3R1cmUuY2FwdGlvbikKICAgICAgICBhc3NlcnRFcXVhbHMoIk9ubHkgY2FwdGlvbiIsIFBpY3R1cmVTeW50YXgubGluZSgiIVt4XSh1IFwifCBPbmx5IGNhcHRpb25cIikiKSEhLnNpbmdsZSgpLmNhcHRpb24pCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJSb2NrIHwgUm9sbCIsIFBpY3R1cmVTeW50YXgubGluZSgiIVt4XSh1IFwiUm9jayB8IFJvbGxcIikiKSEhLnNpbmdsZSgpLmNhcHRpb24pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcHVyZSBvcHRpb25zIGFuZCBlbXB0eSB0aXRsZXMgZ2l2ZSBubyBjYXB0aW9uYCgpIHsKICAgICAgICBhc3NlcnROdWxsKFBpY3R1cmVTeW50YXgubGluZSgiIVt4XSh1IFwicmlnaHRcIikiKSEhLnNpbmdsZSgpLmNhcHRpb24pCiAgICAgICAgYXNzZXJ0TnVsbChQaWN0dXJlU3ludGF4LmxpbmUoIiFbeF0odSBcInJpZ2h0IHxcIikiKSEhLnNpbmdsZSgpLmNhcHRpb24pCiAgICAgICAgYXNzZXJ0TnVsbChQaWN0dXJlU3ludGF4LmxpbmUoIiFbeF0odSkiKSEhLnNpbmdsZSgpLmNhcHRpb24pCiAgICB9Cn0K
+package dev.huecoder.md3agent.ui.pictures
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class PictureSyntaxTest {
+    private fun options(title: String?) = PictureOptions.parse(title)
+
+    @Test
+    fun `a plain image line gives the url and the description`() {
+        val pictures = PictureSyntax.line("![Obsidian](https://example.com/a.png)")!!
+
+        assertEquals(listOf(Picture("https://example.com/a.png", "Obsidian")), pictures)
+    }
+
+    @Test
+    fun `several images on one line are all found`() {
+        val pictures = PictureSyntax.line("![a](u1) ![b](u2)  ![c](u3)")!!
+
+        assertEquals(listOf("u1", "u2", "u3"), pictures.map { it.url })
+        assertEquals(listOf("a", "b", "c"), pictures.map { it.description })
+    }
+
+    @Test
+    fun `text around an image makes the line something else`() {
+        assertNull(PictureSyntax.line("Look: ![a](u)"))
+        assertNull(PictureSyntax.line("![a](u) caption"))
+        assertNull(PictureSyntax.line(""))
+        assertNull(PictureSyntax.line("   "))
+        assertNull(PictureSyntax.line("![broken](u"))
+        assertNull(PictureSyntax.line("![](  )"))
+    }
+
+    @Test
+    fun `indented lines belong to lists and code and are left alone`() {
+        assertNotNull(PictureSyntax.line(" ![a](u)"))
+        assertNull(PictureSyntax.line("  ![a](u)"))
+        assertNull(PictureSyntax.line("    ![a](u)"))
+        assertNull(PictureSyntax.line("- ![a](u)"))
+        assertNull(PictureSyntax.line("> ![a](u)"))
+    }
+
+    @Test
+    fun `balanced parentheses and angle brackets stay in the url`() {
+        assertEquals("https://en.wikipedia.org/wiki/File:Foo_(bar).jpg", PictureSyntax.line("![x](https://en.wikipedia.org/wiki/File:Foo_(bar).jpg)")!!.single().url)
+        assertEquals("a b.png", PictureSyntax.line("![x](<a b.png>)")!!.single().url)
+    }
+
+    @Test
+    fun `a title carries the options in any quote style`() {
+        assertEquals(PictureAlign.END, PictureSyntax.line("![x](u \"right\")")!!.single().options.align)
+        assertEquals(PictureAlign.CENTER, PictureSyntax.line("![x](u 'center')")!!.single().options.align)
+        assertEquals(PictureAlign.START, PictureSyntax.line("![x](u (left))")!!.single().options.align)
+    }
+
+    @Test
+    fun `escaped brackets in the description are unescaped`() {
+        assertEquals("a [b] c", PictureSyntax.line("![a \\[b\\] c](u)")!!.single().description)
+        assertEquals("a [b] c", PictureSyntax.line("![a [b] c](u)")!!.single().description)
+    }
+
+    @Test
+    fun `single takes exactly one image`() {
+        assertEquals("u", PictureSyntax.single("![x](u)")!!.url)
+        assertNull(PictureSyntax.single("![x](u) tail"))
+        assertNull(PictureSyntax.single("[x](u)"))
+    }
+
+    @Test
+    fun `options understand position size and grouping words`() {
+        assertEquals(PictureOptions(PictureAlign.END, 0.5f, null), options("right 50%"))
+        assertEquals(PictureOptions(PictureAlign.CENTER, 0.6f, null), options("Center, medium"))
+        assertEquals(PictureOptions(null, 0.4f, PictureGrouping.SLIDER), options("small slider"))
+        assertEquals(PictureOptions(null, 1f, PictureGrouping.ALBUM), options("grid full"))
+        assertEquals(PictureOptions(null, null, PictureGrouping.SLIDER), options("row"))
+    }
+
+    @Test
+    fun `options accept the key equals value spelling`() {
+        assertEquals(PictureOptions(PictureAlign.END, 0.3f, PictureGrouping.ALBUM), options("align=right width=30% layout=album"))
+        assertNull(options("colour=red"))
+    }
+
+    @Test
+    fun `percentages are kept in a sane range`() {
+        assertEquals(PictureOptions.MIN_SHARE, options("1%")!!.widthShare)
+        assertEquals(1f, options("250%")!!.widthShare)
+    }
+
+    @Test
+    fun `a title with any unknown word is just a title`() {
+        assertNull(options("Left side view"))
+        assertNull(options("Pixel 10 Pro, right"))
+        assertNull(options("right 50"))
+        assertNull(options(""))
+        assertNull(options(null))
+        assertEquals(PictureOptions.NONE, PictureSyntax.line("![x](u \"Left side view\")")!!.single().options)
+    }
+
+    @Test
+    fun `the first word of a kind wins`() {
+        assertEquals(PictureAlign.END, options("right left")!!.align)
+        assertEquals(0.4f, options("small large")!!.widthShare)
+    }
+
+    @Test
+    fun `a title that is not a list of options is the caption`() {
+        val picture = PictureSyntax.line("![x](u \"Left side view\")")!!.single()
+
+        assertEquals("Left side view", picture.caption)
+        assertEquals(PictureOptions.NONE, picture.options)
+    }
+
+    @Test
+    fun `options and a caption share a title after a bar`() {
+        val picture = PictureSyntax.line("![x](u \"right 50% | Evening, 18:40\")")!!.single()
+
+        assertEquals(PictureOptions(PictureAlign.END, 0.5f, null), picture.options)
+        assertEquals("Evening, 18:40", picture.caption)
+        assertEquals("Only caption", PictureSyntax.line("![x](u \"| Only caption\")")!!.single().caption)
+        assertEquals("Rock | Roll", PictureSyntax.line("![x](u \"Rock | Roll\")")!!.single().caption)
+    }
+
+    @Test
+    fun `pure options and empty titles give no caption`() {
+        assertNull(PictureSyntax.line("![x](u \"right\")")!!.single().caption)
+        assertNull(PictureSyntax.line("![x](u \"right |\")")!!.single().caption)
+        assertNull(PictureSyntax.line("![x](u)")!!.single().caption)
+    }
+}

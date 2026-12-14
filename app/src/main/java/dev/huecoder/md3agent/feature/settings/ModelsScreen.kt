@@ -1,1 +1,89 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUGFkZGluZ1ZhbHVlcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4U2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxhenkuTGF6eUNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxhenkuTGF6eUxpc3RTY29wZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxhenkuaXRlbXNJbmRleGVkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5MaXN0SXRlbURlZmF1bHRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5TZWdtZW50ZWRMaXN0SXRlbQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0T3ZlcmZsb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmNvbXBvc2UuY29sbGVjdEFzU3RhdGVXaXRoTGlmZWN5Y2xlCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLk1hdGVyaWFsU3ltYm9scwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkFkZAppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkh1YgppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkZmlsbGVkLkNoZWNrX2NpcmNsZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LlIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkFwcFNldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5TZWN0aW9uSGVhZGVyCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5TZXR0aW5nc1NjYWZmb2xkCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5TaGFwZUJhZGdlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5hcHBWaWV3TW9kZWwKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLmdyb3VwZWRMaXN0Q29sb3JzCgpAQ29tcG9zYWJsZQpmdW4gTW9kZWxzU2NyZWVuKG9uQmFjazogKCkgLT4gVW5pdCwgb25FZGl0UHJvdmlkZXI6IChwcm92aWRlcklkOiBTdHJpbmc/KSAtPiBVbml0KSB7CiAgICB2YWwgdmlld01vZGVsID0gYXBwVmlld01vZGVsIHsgU2V0dGluZ3NWaWV3TW9kZWwoaXQuc2V0dGluZ3MpIH0KICAgIHZhbCBzZXR0aW5ncyBieSB2aWV3TW9kZWwuc2V0dGluZ3MuY29sbGVjdEFzU3RhdGVXaXRoTGlmZWN5Y2xlKCkKCiAgICBTZXR0aW5nc1NjYWZmb2xkKHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnNldHRpbmdzX21vZGVscyksIG9uQmFjaykgeyBwYWRkaW5nIC0+CiAgICAgICAgdmFsIGN1cnJlbnQgPSBzZXR0aW5ncyA/OiByZXR1cm5AU2V0dGluZ3NTY2FmZm9sZAogICAgICAgIExhenlDb2x1bW4oCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFNpemUoKSwKICAgICAgICAgICAgY29udGVudFBhZGRpbmcgPSBQYWRkaW5nVmFsdWVzKHN0YXJ0ID0gMTYuZHAsIGVuZCA9IDE2LmRwLCB0b3AgPSBwYWRkaW5nLmNhbGN1bGF0ZVRvcFBhZGRpbmcoKSwgYm90dG9tID0gMzIuZHApLAogICAgICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoTGlzdEl0ZW1EZWZhdWx0cy5TZWdtZW50ZWRHYXApLAogICAgICAgICkgewogICAgICAgICAgICBpdGVtIHsgU2VjdGlvbkhlYWRlcihzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc19zZWN0aW9uX3Byb3ZpZGVycykpIH0KICAgICAgICAgICAgcHJvdmlkZXJJdGVtcyhjdXJyZW50LCBvbkVkaXRQcm92aWRlcikKICAgICAgICB9CiAgICB9Cn0KCnByaXZhdGUgZnVuIExhenlMaXN0U2NvcGUucHJvdmlkZXJJdGVtcyhzZXR0aW5nczogQXBwU2V0dGluZ3MsIG9uRWRpdFByb3ZpZGVyOiAoU3RyaW5nPykgLT4gVW5pdCkgewogICAgdmFsIGNvdW50ID0gc2V0dGluZ3MucHJvdmlkZXJzLnNpemUgKyAxCiAgICBpdGVtc0luZGV4ZWQoc2V0dGluZ3MucHJvdmlkZXJzLCBrZXkgPSB7IF8sIHByb3ZpZGVyIC0+IHByb3ZpZGVyLmlkIH0pIHsgaW5kZXgsIHByb3ZpZGVyIC0+CiAgICAgICAgdmFsIGlzQWN0aXZlID0gc2V0dGluZ3MuYWN0aXZlU2VsZWN0aW9uPy5wcm92aWRlcklkID09IHByb3ZpZGVyLmlkCiAgICAgICAgdmFsIHJlbWVtYmVyZWQgPSBzZXR0aW5ncy5yZW1lbWJlcmVkTW9kZWxzW3Byb3ZpZGVyLmlkXT8ubW9kZWxJZAogICAgICAgIFNlZ21lbnRlZExpc3RJdGVtKAogICAgICAgICAgICBvbkNsaWNrID0geyBvbkVkaXRQcm92aWRlcihwcm92aWRlci5pZCkgfSwKICAgICAgICAgICAgc2hhcGVzID0gTGlzdEl0ZW1EZWZhdWx0cy5zZWdtZW50ZWRTaGFwZXMoaW5kZXgsIGNvdW50KSwKICAgICAgICAgICAgY29sb3JzID0gZ3JvdXBlZExpc3RDb2xvcnMoKSwKICAgICAgICAgICAgbGVhZGluZ0NvbnRlbnQgPSB7IFNoYXBlQmFkZ2UoTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuSHViKSB9LAogICAgICAgICAgICBzdXBwb3J0aW5nQ29udGVudCA9IHsKICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgcmVtZW1iZXJlZCA/OiBwcm92aWRlci5iYXNlVXJsLAogICAgICAgICAgICAgICAgICAgIG1heExpbmVzID0gMSwKICAgICAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcywKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfSwKICAgICAgICAgICAgdHJhaWxpbmdDb250ZW50ID0gaWYgKGlzQWN0aXZlKSB7CiAgICAgICAgICAgICAgICB7IEljb24oTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWRGaWxsZWQuQ2hlY2tfY2lyY2xlLCBjb250ZW50RGVzY3JpcHRpb24gPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc19wcm92aWRlcl9hY3RpdmUpLCB0aW50ID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5wcmltYXJ5KSB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBudWxsCiAgICAgICAgICAgIH0sCiAgICAgICAgKSB7IFRleHQocHJvdmlkZXIubmFtZSwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkudGl0bGVNZWRpdW1FbXBoYXNpemVkKSB9CiAgICB9CiAgICBpdGVtKGtleSA9ICJhZGQtcHJvdmlkZXIiKSB7CiAgICAgICAgU2VnbWVudGVkTGlzdEl0ZW0oCiAgICAgICAgICAgIG9uQ2xpY2sgPSB7IG9uRWRpdFByb3ZpZGVyKG51bGwpIH0sCiAgICAgICAgICAgIHNoYXBlcyA9IExpc3RJdGVtRGVmYXVsdHMuc2VnbWVudGVkU2hhcGVzKGNvdW50IC0gMSwgY291bnQpLAogICAgICAgICAgICBjb2xvcnMgPSBncm91cGVkTGlzdENvbG9ycygpLAogICAgICAgICAgICBsZWFkaW5nQ29udGVudCA9IHsKICAgICAgICAgICAgICAgIFNoYXBlQmFkZ2UoCiAgICAgICAgICAgICAgICAgICAgTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuQWRkLAogICAgICAgICAgICAgICAgICAgIGNvbnRhaW5lckNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlQ29udGFpbmVySGlnaGVzdCwKICAgICAgICAgICAgICAgICAgICBjb250ZW50Q29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfSwKICAgICAgICApIHsgVGV4dChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc19hZGRfcHJvdmlkZXIpLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZU1lZGl1bUVtcGhhc2l6ZWQpIH0KICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListScope
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.material3.Icon
+import androidx.compose.material3.ListItemDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.SegmentedListItem
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Add
+import com.composables.icons.materialsymbols.rounded.Hub
+import com.composables.icons.materialsymbols.roundedfilled.Check_circle
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.settings.AppSettings
+import dev.huecoder.md3agent.ui.components.SectionHeader
+import dev.huecoder.md3agent.ui.components.SettingsScaffold
+import dev.huecoder.md3agent.ui.components.ShapeBadge
+import dev.huecoder.md3agent.ui.components.appViewModel
+import dev.huecoder.md3agent.ui.components.groupedListColors
+
+@Composable
+fun ModelsScreen(onBack: () -> Unit, onEditProvider: (providerId: String?) -> Unit) {
+    val viewModel = appViewModel { SettingsViewModel(it.settings) }
+    val settings by viewModel.settings.collectAsStateWithLifecycle()
+
+    SettingsScaffold(stringResource(R.string.settings_models), onBack) { padding ->
+        val current = settings ?: return@SettingsScaffold
+        LazyColumn(
+            modifier = Modifier.fillMaxSize(),
+            contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = padding.calculateTopPadding(), bottom = 32.dp),
+            verticalArrangement = Arrangement.spacedBy(ListItemDefaults.SegmentedGap),
+        ) {
+            item { SectionHeader(stringResource(R.string.settings_section_providers)) }
+            providerItems(current, onEditProvider)
+        }
+    }
+}
+
+private fun LazyListScope.providerItems(settings: AppSettings, onEditProvider: (String?) -> Unit) {
+    val count = settings.providers.size + 1
+    itemsIndexed(settings.providers, key = { _, provider -> provider.id }) { index, provider ->
+        val isActive = settings.activeSelection?.providerId == provider.id
+        val remembered = settings.rememberedModels[provider.id]?.modelId
+        SegmentedListItem(
+            onClick = { onEditProvider(provider.id) },
+            shapes = ListItemDefaults.segmentedShapes(index, count),
+            colors = groupedListColors(),
+            leadingContent = { ShapeBadge(MaterialSymbols.Rounded.Hub) },
+            supportingContent = {
+                Text(
+                    remembered ?: provider.baseUrl,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+            },
+            trailingContent = if (isActive) {
+                { Icon(MaterialSymbols.RoundedFilled.Check_circle, contentDescription = stringResource(R.string.settings_provider_active), tint = MaterialTheme.colorScheme.primary) }
+            } else {
+                null
+            },
+        ) { Text(provider.name, style = MaterialTheme.typography.titleMediumEmphasized) }
+    }
+    item(key = "add-provider") {
+        SegmentedListItem(
+            onClick = { onEditProvider(null) },
+            shapes = ListItemDefaults.segmentedShapes(count - 1, count),
+            colors = groupedListColors(),
+            leadingContent = {
+                ShapeBadge(
+                    MaterialSymbols.Rounded.Add,
+                    containerColor = MaterialTheme.colorScheme.surfaceContainerHighest,
+                    contentColor = MaterialTheme.colorScheme.onSurface,
+                )
+            },
+        ) { Text(stringResource(R.string.settings_add_provider), style = MaterialTheme.typography.titleMediumEmphasized) }
+    }
+}

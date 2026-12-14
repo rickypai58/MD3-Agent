@@ -1,1 +1,16 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkudGhlbWUKCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuUm91bmRlZENvcm5lclNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5TaGFwZXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAoKdmFsIEFzc2lzdGFudFNoYXBlcyA9IFNoYXBlcygKICAgIGV4dHJhU21hbGwgPSBSb3VuZGVkQ29ybmVyU2hhcGUoMTIuZHApLAogICAgc21hbGwgPSBSb3VuZGVkQ29ybmVyU2hhcGUoMTguZHApLAogICAgbWVkaXVtID0gUm91bmRlZENvcm5lclNoYXBlKDI2LmRwKSwKICAgIGxhcmdlID0gUm91bmRlZENvcm5lclNoYXBlKDMyLmRwKSwKICAgIGV4dHJhTGFyZ2UgPSBSb3VuZGVkQ29ybmVyU2hhcGUoNDAuZHApLAogICAgbGFyZ2VJbmNyZWFzZWQgPSBSb3VuZGVkQ29ybmVyU2hhcGUoMzYuZHApLAogICAgZXh0cmFMYXJnZUluY3JlYXNlZCA9IFJvdW5kZWRDb3JuZXJTaGFwZSg0NC5kcCksCiAgICBleHRyYUV4dHJhTGFyZ2UgPSBSb3VuZGVkQ29ybmVyU2hhcGUoNDguZHApLAopCg==
+package dev.huecoder.md3agent.ui.theme
+
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Shapes
+import androidx.compose.ui.unit.dp
+
+val AssistantShapes = Shapes(
+    extraSmall = RoundedCornerShape(12.dp),
+    small = RoundedCornerShape(18.dp),
+    medium = RoundedCornerShape(26.dp),
+    large = RoundedCornerShape(32.dp),
+    extraLarge = RoundedCornerShape(40.dp),
+    largeIncreased = RoundedCornerShape(36.dp),
+    extraLargeIncreased = RoundedCornerShape(44.dp),
+    extraExtraLarge = RoundedCornerShape(48.dp),
+)

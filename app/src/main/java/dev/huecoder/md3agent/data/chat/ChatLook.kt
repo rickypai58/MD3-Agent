@@ -1,1 +1,51 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0CgplbnVtIGNsYXNzIENoYXRHbHlwaCB7CiAgICBDSEFULCBDT0RFLCBCVUcsIFRFUk1JTkFMLCBJREVBLCBTQ0lFTkNFLCBNQVRILCBCT09LLCBTQ0hPT0wsIFdSSVRJTkcsIERPQ1VNRU5ULCBUUkFOU0xBVEUsIE1BSUwsIENBTEVOREFSLCBXT1JLLAogICAgTU9ORVksIFNIT1BQSU5HLCBGT09ELCBDT09LSU5HLCBIRUFMVEgsIE1FRElDSU5FLCBGSVRORVNTLCBNSU5ELCBUUkFWRUwsIENBUiwgV09STEQsIEhPTUUsIFBFVFMsIE5BVFVSRSwgTVVTSUMsCiAgICBNT1ZJRSwgR0FNRSwgUEhPVE8sIEFSVCwgUEFSVFksIExPVkUsIFJPQ0tFVCwgU0VDVVJJVFksIFJFUEFJUiwgU0VBUkNILCBST0JPVDsKCiAgICB2YWwga2V5OiBTdHJpbmcgZ2V0KCkgPSBuYW1lLmxvd2VyY2FzZSgpCgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgdmFsIERlZmF1bHQgPSBDSEFUCgogICAgICAgIGZ1biBvZihrZXk6IFN0cmluZz8pOiBDaGF0R2x5cGg/ID0gZW50cmllcy5maXJzdE9yTnVsbCB7IGl0LmtleSA9PSBrZXkgfQogICAgfQp9CgplbnVtIGNsYXNzIENoYXRUaW50IHsKICAgIFRIRU1FLCBSRUQsIE9SQU5HRSwgQU1CRVIsIEdSRUVOLCBURUFMLCBDWUFOLCBCTFVFLCBJTkRJR08sIFBVUlBMRSwgUElOSywgR1JBWTsKCiAgICB2YWwga2V5OiBTdHJpbmcgZ2V0KCkgPSBuYW1lLmxvd2VyY2FzZSgpCgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgdmFsIERlZmF1bHQgPSBUSEVNRQoKICAgICAgICBmdW4gb2Yoa2V5OiBTdHJpbmc/KTogQ2hhdFRpbnQ/ID0gZW50cmllcy5maXJzdE9yTnVsbCB7IGl0LmtleSA9PSBrZXkgfQogICAgfQp9CgplbnVtIGNsYXNzIENoYXRTaGFwZSB7CiAgICBDT09LSUUsIENMT1ZFUiwgRkxPV0VSLCBTVU5OWSwgR0VNLCBQVUZGWSwgQlVSU1QsIEhFQVJULCBBUkNILCBQSUxMLCBDSVJDTEUsIFNRVUFSRSwgUEVOVEFHT04sIEdIT1NULCBCVU4sIEZBTjsKCiAgICB2YWwga2V5OiBTdHJpbmcgZ2V0KCkgPSBuYW1lLmxvd2VyY2FzZSgpCgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgdmFsIERlZmF1bHQgPSBDT09LSUUKCiAgICAgICAgZnVuIG9mKGtleTogU3RyaW5nPyk6IENoYXRTaGFwZT8gPSBlbnRyaWVzLmZpcnN0T3JOdWxsIHsgaXQua2V5ID09IGtleSB9CiAgICB9Cn0KCmRhdGEgY2xhc3MgQ2hhdExvb2sodmFsIGdseXBoOiBDaGF0R2x5cGgsIHZhbCB0aW50OiBDaGF0VGludCwgdmFsIHNoYXBlOiBDaGF0U2hhcGUpIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHZhbCBEZWZhdWx0ID0gQ2hhdExvb2soQ2hhdEdseXBoLkRlZmF1bHQsIENoYXRUaW50LkRlZmF1bHQsIENoYXRTaGFwZS5EZWZhdWx0KQoKICAgICAgICBmdW4gb2YoaWNvbktleTogU3RyaW5nPywgY29sb3JLZXk6IFN0cmluZz8sIHNoYXBlS2V5OiBTdHJpbmc/KSA9IENoYXRMb29rKAogICAgICAgICAgICBnbHlwaCA9IENoYXRHbHlwaC5vZihpY29uS2V5KSA/OiBDaGF0R2x5cGguRGVmYXVsdCwKICAgICAgICAgICAgdGludCA9IENoYXRUaW50Lm9mKGNvbG9yS2V5KSA/OiBDaGF0VGludC5EZWZhdWx0LAogICAgICAgICAgICBzaGFwZSA9IENoYXRTaGFwZS5vZihzaGFwZUtleSkgPzogQ2hhdFNoYXBlLkRlZmF1bHQsCiAgICAgICAgKQogICAgfQp9Cg==
+package dev.huecoder.md3agent.data.chat
+
+enum class ChatGlyph {
+    CHAT, CODE, BUG, TERMINAL, IDEA, SCIENCE, MATH, BOOK, SCHOOL, WRITING, DOCUMENT, TRANSLATE, MAIL, CALENDAR, WORK,
+    MONEY, SHOPPING, FOOD, COOKING, HEALTH, MEDICINE, FITNESS, MIND, TRAVEL, CAR, WORLD, HOME, PETS, NATURE, MUSIC,
+    MOVIE, GAME, PHOTO, ART, PARTY, LOVE, ROCKET, SECURITY, REPAIR, SEARCH, ROBOT;
+
+    val key: String get() = name.lowercase()
+
+    companion object {
+        val Default = CHAT
+
+        fun of(key: String?): ChatGlyph? = entries.firstOrNull { it.key == key }
+    }
+}
+
+enum class ChatTint {
+    THEME, RED, ORANGE, AMBER, GREEN, TEAL, CYAN, BLUE, INDIGO, PURPLE, PINK, GRAY;
+
+    val key: String get() = name.lowercase()
+
+    companion object {
+        val Default = THEME
+
+        fun of(key: String?): ChatTint? = entries.firstOrNull { it.key == key }
+    }
+}
+
+enum class ChatShape {
+    COOKIE, CLOVER, FLOWER, SUNNY, GEM, PUFFY, BURST, HEART, ARCH, PILL, CIRCLE, SQUARE, PENTAGON, GHOST, BUN, FAN;
+
+    val key: String get() = name.lowercase()
+
+    companion object {
+        val Default = COOKIE
+
+        fun of(key: String?): ChatShape? = entries.firstOrNull { it.key == key }
+    }
+}
+
+data class ChatLook(val glyph: ChatGlyph, val tint: ChatTint, val shape: ChatShape) {
+    companion object {
+        val Default = ChatLook(ChatGlyph.Default, ChatTint.Default, ChatShape.Default)
+
+        fun of(iconKey: String?, colorKey: String?, shapeKey: String?) = ChatLook(
+            glyph = ChatGlyph.of(iconKey) ?: ChatGlyph.Default,
+            tint = ChatTint.of(colorKey) ?: ChatTint.Default,
+            shape = ChatShape.of(shapeKey) ?: ChatShape.Default,
+        )
+    }
+}

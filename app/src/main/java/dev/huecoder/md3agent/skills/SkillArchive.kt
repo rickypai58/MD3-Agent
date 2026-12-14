@@ -1,1 +1,89 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc2tpbGxzCgppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlJbnB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlPdXRwdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEudXRpbC56aXAuWmlwSW5wdXRTdHJlYW0KCmNsYXNzIFNraWxsQnVuZGxlKAogICAgdmFsIHBhdGg6IFN0cmluZywKICAgIHZhbCBuYW1lOiBTdHJpbmcsCiAgICB2YWwgZGVzY3JpcHRpb246IFN0cmluZywKICAgIHZhbCBmaWxlczogTWFwPFN0cmluZywgQnl0ZUFycmF5PiwKKSB7CiAgICB2YWwgZGlyZWN0b3J5OiBTdHJpbmcgZ2V0KCkgPSBwYXRoLnN1YnN0cmluZ0FmdGVyTGFzdCgnLycpCn0KCmVudW0gY2xhc3MgU2tpbGxJbnN0YWxsRmFpbHVyZSB7IElOVkFMSURfTElOSywgRE9XTkxPQURfRkFJTEVELCBUT09fTEFSR0UsIE5PX1NLSUxMUyB9CgpjbGFzcyBTa2lsbEluc3RhbGxFeGNlcHRpb24odmFsIGZhaWx1cmU6IFNraWxsSW5zdGFsbEZhaWx1cmUpIDogRXhjZXB0aW9uKGZhaWx1cmUubmFtZSkKCm9iamVjdCBTa2lsbEFyY2hpdmUgewogICAgY29uc3QgdmFsIFNLSUxMX0ZJTEUgPSAiU0tJTEwubWQiCiAgICBjb25zdCB2YWwgTUFYX0FSQ0hJVkVfQllURVMgPSAyNUwgKiAxMDI0ICogMTAyNAogICAgY29uc3QgdmFsIE1BWF9GSUxFX0JZVEVTID0gMTAyNCAqIDEwMjQKICAgIGNvbnN0IHZhbCBNQVhfRklMRVNfUEVSX1NLSUxMID0gMzAwCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfVE9UQUxfQllURVMgPSA0MEwgKiAxMDI0ICogMTAyNAogICAgcHJpdmF0ZSB2YWwgSUdOT1JFRF9TRUdNRU5UUyA9IHNldE9mKCJfX01BQ09TWCIsICIuZ2l0IikKCiAgICBmdW4gc2luZ2xlKHRleHQ6IFN0cmluZyk6IFNraWxsQnVuZGxlPyB7CiAgICAgICAgdmFsIHBhcnNlZCA9IFNraWxsRnJvbnRtYXR0ZXIucGFyc2UodGV4dCkgPzogcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gU2tpbGxCdW5kbGUoIiIsIHBhcnNlZC5uYW1lLCBwYXJzZWQuZGVzY3JpcHRpb24sIG1hcE9mKFNLSUxMX0ZJTEUgdG8gdGV4dC50b0J5dGVBcnJheSgpKSkKICAgIH0KCiAgICBmdW4gYnVuZGxlcyh6aXA6IEJ5dGVBcnJheSwgc3RyaXBSb290OiBCb29sZWFuKTogTGlzdDxTa2lsbEJ1bmRsZT4gewogICAgICAgIHZhbCBlbnRyaWVzID0gcmVhZEVudHJpZXMoemlwLCBzdHJpcFJvb3QpCiAgICAgICAgdmFsIHJvb3RzID0gZW50cmllcy5rZXlzLmZpbHRlciB7IGl0ID09IFNLSUxMX0ZJTEUgfHwgaXQuZW5kc1dpdGgoIi8kU0tJTExfRklMRSIpIH0ubWFwIHsgaXQucmVtb3ZlU3VmZml4KFNLSUxMX0ZJTEUpLnJlbW92ZVN1ZmZpeCgiLyIpIH0KICAgICAgICByZXR1cm4gcm9vdHMubWFwTm90TnVsbCB7IHJvb3QgLT4gYnVuZGxlQXQocm9vdCwgZW50cmllcywgcm9vdHMpIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBidW5kbGVBdChyb290OiBTdHJpbmcsIGVudHJpZXM6IE1hcDxTdHJpbmcsIEJ5dGVBcnJheT4sIHJvb3RzOiBMaXN0PFN0cmluZz4pOiBTa2lsbEJ1bmRsZT8gewogICAgICAgIHZhbCBwcmVmaXggPSBpZiAocm9vdC5pc0VtcHR5KCkpICIiIGVsc2UgIiRyb290LyIKICAgICAgICB2YWwgZGVlcGVyID0gcm9vdHMuZmlsdGVyIHsgaXQubGVuZ3RoID4gcm9vdC5sZW5ndGggJiYgKHJvb3QuaXNFbXB0eSgpIHx8IGl0LnN0YXJ0c1dpdGgocHJlZml4KSkgfQogICAgICAgIHZhbCBmaWxlcyA9IGVudHJpZXMKICAgICAgICAgICAgLmZpbHRlcktleXMgeyBwYXRoIC0+IHBhdGguc3RhcnRzV2l0aChwcmVmaXgpICYmIGRlZXBlci5ub25lIHsgcGF0aC5zdGFydHNXaXRoKCIkaXQvIikgfSB9CiAgICAgICAgICAgIC5tYXBLZXlzIHsgaXQua2V5LnJlbW92ZVByZWZpeChwcmVmaXgpIH0KICAgICAgICAgICAgLnRvU29ydGVkTWFwKCkKICAgICAgICAgICAgLmVudHJpZXMudGFrZShNQVhfRklMRVNfUEVSX1NLSUxMKS5hc3NvY2lhdGUgeyBpdC5rZXkgdG8gaXQudmFsdWUgfQogICAgICAgIHZhbCBwYXJzZWQgPSBmaWxlc1tTS0lMTF9GSUxFXT8ubGV0IHsgU2tpbGxGcm9udG1hdHRlci5wYXJzZShTdHJpbmcoaXQpKSB9ID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIFNraWxsQnVuZGxlKHJvb3QsIHBhcnNlZC5uYW1lLCBwYXJzZWQuZGVzY3JpcHRpb24sIGZpbGVzKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlYWRFbnRyaWVzKHppcDogQnl0ZUFycmF5LCBzdHJpcFJvb3Q6IEJvb2xlYW4pOiBNYXA8U3RyaW5nLCBCeXRlQXJyYXk+IHsKICAgICAgICB2YWwgZW50cmllcyA9IGxpbmtlZE1hcE9mPFN0cmluZywgQnl0ZUFycmF5PigpCiAgICAgICAgdmFyIHRvdGFsID0gMEwKICAgICAgICBaaXBJbnB1dFN0cmVhbShCeXRlQXJyYXlJbnB1dFN0cmVhbSh6aXApKS51c2UgeyBzdHJlYW0gLT4KICAgICAgICAgICAgd2hpbGUgKHRydWUpIHsKICAgICAgICAgICAgICAgIHZhbCBlbnRyeSA9IHN0cmVhbS5uZXh0RW50cnkgPzogYnJlYWsKICAgICAgICAgICAgICAgIHZhbCBwYXRoID0gaWYgKGVudHJ5LmlzRGlyZWN0b3J5KSBudWxsIGVsc2Ugc2FmZVBhdGgoZW50cnkubmFtZSwgc3RyaXBSb290KQogICAgICAgICAgICAgICAgaWYgKHBhdGggPT0gbnVsbCkgY29udGludWUKICAgICAgICAgICAgICAgIHZhbCBieXRlcyA9IHN0cmVhbS5yZWFkVXBUbyhNQVhfRklMRV9CWVRFUy50b0xvbmcoKSkgPzogY29udGludWUKICAgICAgICAgICAgICAgIHRvdGFsICs9IGJ5dGVzLnNpemUKICAgICAgICAgICAgICAgIGlmICh0b3RhbCA+IE1BWF9UT1RBTF9CWVRFUykgdGhyb3cgU2tpbGxJbnN0YWxsRXhjZXB0aW9uKFNraWxsSW5zdGFsbEZhaWx1cmUuVE9PX0xBUkdFKQogICAgICAgICAgICAgICAgZW50cmllc1twYXRoXSA9IGJ5dGVzCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGVudHJpZXMKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzYWZlUGF0aChuYW1lOiBTdHJpbmcsIHN0cmlwUm9vdDogQm9vbGVhbik6IFN0cmluZz8gewogICAgICAgIHZhbCBzZWdtZW50cyA9IG5hbWUucmVwbGFjZSgnXFwnLCAnLycpLnNwbGl0KCcvJykuZmlsdGVyKFN0cmluZzo6aXNOb3RFbXB0eSkKICAgICAgICBpZiAoc2VnbWVudHMuYW55IHsgaXQgPT0gIi4uIiB8fCBpdCA9PSAiLiIgfHwgaXQgaW4gSUdOT1JFRF9TRUdNRU5UUyB9KSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBrZXB0ID0gaWYgKHN0cmlwUm9vdCkgc2VnbWVudHMuZHJvcCgxKSBlbHNlIHNlZ21lbnRzCiAgICAgICAgcmV0dXJuIGtlcHQudGFrZUlmIHsgaXQuaXNOb3RFbXB0eSgpIH0/LmpvaW5Ub1N0cmluZygiLyIpCiAgICB9Cn0KCnByaXZhdGUgY29uc3QgdmFsIENPUFlfQlVGRkVSX0JZVEVTID0gODE5MgoKZnVuIElucHV0U3RyZWFtLnJlYWRVcFRvKGxpbWl0OiBMb25nKTogQnl0ZUFycmF5PyB7CiAgICB2YWwgb3V0ID0gQnl0ZUFycmF5T3V0cHV0U3RyZWFtKCkKICAgIHZhbCBidWZmZXIgPSBCeXRlQXJyYXkoQ09QWV9CVUZGRVJfQllURVMpCiAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgIHZhbCByZWFkID0gcmVhZChidWZmZXIpCiAgICAgICAgaWYgKHJlYWQgPCAwKSBicmVhawogICAgICAgIG91dC53cml0ZShidWZmZXIsIDAsIHJlYWQpCiAgICAgICAgaWYgKG91dC5zaXplKCkgPiBsaW1pdCkgcmV0dXJuIG51bGwKICAgIH0KICAgIHJldHVybiBvdXQudG9CeXRlQXJyYXkoKQp9Cg==
+package dev.huecoder.md3agent.skills
+
+import java.io.ByteArrayInputStream
+import java.io.ByteArrayOutputStream
+import java.io.InputStream
+import java.util.zip.ZipInputStream
+
+class SkillBundle(
+    val path: String,
+    val name: String,
+    val description: String,
+    val files: Map<String, ByteArray>,
+) {
+    val directory: String get() = path.substringAfterLast('/')
+}
+
+enum class SkillInstallFailure { INVALID_LINK, DOWNLOAD_FAILED, TOO_LARGE, NO_SKILLS }
+
+class SkillInstallException(val failure: SkillInstallFailure) : Exception(failure.name)
+
+object SkillArchive {
+    const val SKILL_FILE = "SKILL.md"
+    const val MAX_ARCHIVE_BYTES = 25L * 1024 * 1024
+    const val MAX_FILE_BYTES = 1024 * 1024
+    const val MAX_FILES_PER_SKILL = 300
+    private const val MAX_TOTAL_BYTES = 40L * 1024 * 1024
+    private val IGNORED_SEGMENTS = setOf("__MACOSX", ".git")
+
+    fun single(text: String): SkillBundle? {
+        val parsed = SkillFrontmatter.parse(text) ?: return null
+        return SkillBundle("", parsed.name, parsed.description, mapOf(SKILL_FILE to text.toByteArray()))
+    }
+
+    fun bundles(zip: ByteArray, stripRoot: Boolean): List<SkillBundle> {
+        val entries = readEntries(zip, stripRoot)
+        val roots = entries.keys.filter { it == SKILL_FILE || it.endsWith("/$SKILL_FILE") }.map { it.removeSuffix(SKILL_FILE).removeSuffix("/") }
+        return roots.mapNotNull { root -> bundleAt(root, entries, roots) }
+    }
+
+    private fun bundleAt(root: String, entries: Map<String, ByteArray>, roots: List<String>): SkillBundle? {
+        val prefix = if (root.isEmpty()) "" else "$root/"
+        val deeper = roots.filter { it.length > root.length && (root.isEmpty() || it.startsWith(prefix)) }
+        val files = entries
+            .filterKeys { path -> path.startsWith(prefix) && deeper.none { path.startsWith("$it/") } }
+            .mapKeys { it.key.removePrefix(prefix) }
+            .toSortedMap()
+            .entries.take(MAX_FILES_PER_SKILL).associate { it.key to it.value }
+        val parsed = files[SKILL_FILE]?.let { SkillFrontmatter.parse(String(it)) } ?: return null
+        return SkillBundle(root, parsed.name, parsed.description, files)
+    }
+
+    private fun readEntries(zip: ByteArray, stripRoot: Boolean): Map<String, ByteArray> {
+        val entries = linkedMapOf<String, ByteArray>()
+        var total = 0L
+        ZipInputStream(ByteArrayInputStream(zip)).use { stream ->
+            while (true) {
+                val entry = stream.nextEntry ?: break
+                val path = if (entry.isDirectory) null else safePath(entry.name, stripRoot)
+                if (path == null) continue
+                val bytes = stream.readUpTo(MAX_FILE_BYTES.toLong()) ?: continue
+                total += bytes.size
+                if (total > MAX_TOTAL_BYTES) throw SkillInstallException(SkillInstallFailure.TOO_LARGE)
+                entries[path] = bytes
+            }
+        }
+        return entries
+    }
+
+    private fun safePath(name: String, stripRoot: Boolean): String? {
+        val segments = name.replace('\\', '/').split('/').filter(String::isNotEmpty)
+        if (segments.any { it == ".." || it == "." || it in IGNORED_SEGMENTS }) return null
+        val kept = if (stripRoot) segments.drop(1) else segments
+        return kept.takeIf { it.isNotEmpty() }?.joinToString("/")
+    }
+}
+
+private const val COPY_BUFFER_BYTES = 8192
+
+fun InputStream.readUpTo(limit: Long): ByteArray? {
+    val out = ByteArrayOutputStream()
+    val buffer = ByteArray(COPY_BUFFER_BYTES)
+    while (true) {
+        val read = read(buffer)
+        if (read < 0) break
+        out.write(buffer, 0, read)
+        if (out.size() > limit) return null
+    }
+    return out.toByteArray()
+}

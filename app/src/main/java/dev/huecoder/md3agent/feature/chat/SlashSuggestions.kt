@@ -1,1 +1,98 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS53aW5kb3cuUG9wdXBQb3NpdGlvblByb3ZpZGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuTGF5b3V0RGlyZWN0aW9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuSW50U2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LkludFJlY3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5JbnRPZmZzZXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZHJhdy5jbGlwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uY2xpY2thYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU3VyZmFjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmZvbnQuRm9udFdlaWdodAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LnN0eWxlLlRleHRPdmVyZmxvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuY29tcG9zZS5jb2xsZWN0QXNTdGF0ZVdpdGhMaWZlY3ljbGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5BcHAKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5za2lsbHMuU2tpbGwKCmNsYXNzIFNsYXNoRW50cnkodmFsIG5hbWU6IFN0cmluZywgdmFsIGRlc2NyaXB0aW9uOiBTdHJpbmcpCgpvYmplY3QgU2xhc2hDb21tYW5kcyB7CiAgICBwcml2YXRlIGNvbnN0IHZhbCBQUkVGSVggPSAiLyIKICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9TVUdHRVNUSU9OUyA9IDQKICAgIGNvbnN0IHZhbCBDT01QQUNUID0gImNvbXBhY3QiCiAgICBjb25zdCB2YWwgUkVWRVJUID0gInJldmVydCIKCiAgICBmdW4gbWF0Y2hlcyh0ZXh0OiBTdHJpbmcsIGVudHJpZXM6IExpc3Q8U2xhc2hFbnRyeT4pOiBMaXN0PFNsYXNoRW50cnk+IHsKICAgICAgICBpZiAoIXRleHQuc3RhcnRzV2l0aChQUkVGSVgpIHx8IHRleHQuYW55KENoYXI6OmlzV2hpdGVzcGFjZSkpIHJldHVybiBlbXB0eUxpc3QoKQogICAgICAgIHZhbCB0eXBlZCA9IHRleHQuZHJvcCgxKS5sb3dlcmNhc2UoKQogICAgICAgIHJldHVybiBlbnRyaWVzLmZpbHRlciB7IGl0Lm5hbWUuc3RhcnRzV2l0aCh0eXBlZCkgfS50YWtlKE1BWF9TVUdHRVNUSU9OUykKICAgIH0KCiAgICBmdW4gaW5zZXJ0aW9uKGVudHJ5OiBTbGFzaEVudHJ5KTogU3RyaW5nID0gIiRQUkVGSVgke2VudHJ5Lm5hbWV9ICIKCiAgICBmdW4gYnVpbHRpbih0ZXh0OiBTdHJpbmcpOiBTdHJpbmc/ID0gdGV4dC50cmltKCkudGFrZUlmIHsgaXQuc3RhcnRzV2l0aChQUkVGSVgpIH0/LmRyb3AoMSk/LnRha2VJZiB7IGl0ID09IENPTVBBQ1QgfHwgaXQgPT0gUkVWRVJUIH0KfQoKQENvbXBvc2FibGUKZnVuIHJlbWVtYmVyU2xhc2hTa2lsbHMoKTogTGlzdDxTbGFzaEVudHJ5PiB7CiAgICB2YWwgY29udGFpbmVyID0gKExvY2FsQ29udGV4dC5jdXJyZW50LmFwcGxpY2F0aW9uQ29udGV4dCBhcyBBcHApLmNvbnRhaW5lcgogICAgdmFsIHNraWxscyBieSBjb250YWluZXIuc2tpbGxzLnNraWxscy5jb2xsZWN0QXNTdGF0ZVdpdGhMaWZlY3ljbGUoKQogICAgcmV0dXJuIHNraWxscy5maWx0ZXIoU2tpbGw6OmVuYWJsZWQpLm1hcCB7IFNsYXNoRW50cnkoaXQubmFtZSwgaXQuZGVzY3JpcHRpb24pIH0KfQoKQENvbXBvc2FibGUKZnVuIHJlbWVtYmVyU2xhc2hDb21tYW5kcygpOiBMaXN0PFNsYXNoRW50cnk+ID0gbGlzdE9mKAogICAgU2xhc2hFbnRyeShTbGFzaENvbW1hbmRzLkNPTVBBQ1QsIHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnNsYXNoX2NvbXBhY3RfZGVzY3JpcHRpb24pKSwKICAgIFNsYXNoRW50cnkoU2xhc2hDb21tYW5kcy5SRVZFUlQsIHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnNsYXNoX3JldmVydF9kZXNjcmlwdGlvbikpLAopICsgcmVtZW1iZXJTbGFzaFNraWxscygpCgpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gU2xhc2hTdWdnZXN0aW9ucyhtYXRjaGVzOiBMaXN0PFNsYXNoRW50cnk+LCBvblBpY2s6IChTbGFzaEVudHJ5KSAtPiBVbml0LCBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllcikgewogICAgU3VyZmFjZShzaGFwZSA9IFBhbmVsU2hhcGUsIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlQ29udGFpbmVySGlnaCwgbW9kaWZpZXIgPSBtb2RpZmllci5maWxsTWF4V2lkdGgoKSkgewogICAgICAgIENvbHVtbihNb2RpZmllci5wYWRkaW5nKHZlcnRpY2FsID0gUEFORUxfVkVSVElDQUxfSU5TRVQpKSB7CiAgICAgICAgICAgIG1hdGNoZXMuZm9yRWFjaCB7IGVudHJ5IC0+CiAgICAgICAgICAgICAgICBDb2x1bW4oCiAgICAgICAgICAgICAgICAgICAgTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSBST1dfT1VURVJfSU5TRVQpCiAgICAgICAgICAgICAgICAgICAgICAgIC5jbGlwKE1hdGVyaWFsVGhlbWUuc2hhcGVzLmxhcmdlKQogICAgICAgICAgICAgICAgICAgICAgICAuY2xpY2thYmxlIHsgb25QaWNrKGVudHJ5KSB9CiAgICAgICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSBST1dfSE9SSVpPTlRBTF9JTlNFVCwgdmVydGljYWwgPSBST1dfVkVSVElDQUxfSU5TRVQpLAogICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgVGV4dCgiLyR7ZW50cnkubmFtZX0iLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZVNtYWxsLCBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5Cb2xkLCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSkKICAgICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICBlbnRyeS5kZXNjcmlwdGlvbiwKICAgICAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsLAogICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICAgICAgICAgICAgICAgICAgbWF4TGluZXMgPSAxLAogICAgICAgICAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcywKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCmludGVybmFsIGNsYXNzIEFib3ZlQW5jaG9yUG9zaXRpb25lcihwcml2YXRlIHZhbCBnYXA6IEludCkgOiBQb3B1cFBvc2l0aW9uUHJvdmlkZXIgewogICAgb3ZlcnJpZGUgZnVuIGNhbGN1bGF0ZVBvc2l0aW9uKGFuY2hvckJvdW5kczogSW50UmVjdCwgd2luZG93U2l6ZTogSW50U2l6ZSwgbGF5b3V0RGlyZWN0aW9uOiBMYXlvdXREaXJlY3Rpb24sIHBvcHVwQ29udGVudFNpemU6IEludFNpemUpOiBJbnRPZmZzZXQgPQogICAgICAgIEludE9mZnNldChhbmNob3JCb3VuZHMubGVmdCwgKGFuY2hvckJvdW5kcy50b3AgLSBwb3B1cENvbnRlbnRTaXplLmhlaWdodCAtIGdhcCkuY29lcmNlQXRMZWFzdCgwKSkKfQoKcHJpdmF0ZSB2YWwgUGFuZWxTaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZSgyOC5kcCkKcHJpdmF0ZSB2YWwgUEFORUxfVkVSVElDQUxfSU5TRVQgPSA4LmRwCnByaXZhdGUgdmFsIFJPV19PVVRFUl9JTlNFVCA9IDguZHAKcHJpdmF0ZSB2YWwgUk9XX0hPUklaT05UQUxfSU5TRVQgPSAxMi5kcApwcml2YXRlIHZhbCBST1dfVkVSVElDQUxfSU5TRVQgPSAxMC5kcAo=
+package dev.huecoder.md3agent.feature.chat
+
+import androidx.compose.ui.window.PopupPositionProvider
+import androidx.compose.ui.unit.LayoutDirection
+import androidx.compose.ui.unit.IntSize
+import androidx.compose.ui.unit.IntRect
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.draw.clip
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import dev.huecoder.md3agent.R
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import dev.huecoder.md3agent.App
+import dev.huecoder.md3agent.skills.Skill
+
+class SlashEntry(val name: String, val description: String)
+
+object SlashCommands {
+    private const val PREFIX = "/"
+    private const val MAX_SUGGESTIONS = 4
+    const val COMPACT = "compact"
+    const val REVERT = "revert"
+
+    fun matches(text: String, entries: List<SlashEntry>): List<SlashEntry> {
+        if (!text.startsWith(PREFIX) || text.any(Char::isWhitespace)) return emptyList()
+        val typed = text.drop(1).lowercase()
+        return entries.filter { it.name.startsWith(typed) }.take(MAX_SUGGESTIONS)
+    }
+
+    fun insertion(entry: SlashEntry): String = "$PREFIX${entry.name} "
+
+    fun builtin(text: String): String? = text.trim().takeIf { it.startsWith(PREFIX) }?.drop(1)?.takeIf { it == COMPACT || it == REVERT }
+}
+
+@Composable
+fun rememberSlashSkills(): List<SlashEntry> {
+    val container = (LocalContext.current.applicationContext as App).container
+    val skills by container.skills.skills.collectAsStateWithLifecycle()
+    return skills.filter(Skill::enabled).map { SlashEntry(it.name, it.description) }
+}
+
+@Composable
+fun rememberSlashCommands(): List<SlashEntry> = listOf(
+    SlashEntry(SlashCommands.COMPACT, stringResource(R.string.slash_compact_description)),
+    SlashEntry(SlashCommands.REVERT, stringResource(R.string.slash_revert_description)),
+) + rememberSlashSkills()
+
+@Composable
+internal fun SlashSuggestions(matches: List<SlashEntry>, onPick: (SlashEntry) -> Unit, modifier: Modifier = Modifier) {
+    Surface(shape = PanelShape, color = MaterialTheme.colorScheme.surfaceContainerHigh, modifier = modifier.fillMaxWidth()) {
+        Column(Modifier.padding(vertical = PANEL_VERTICAL_INSET)) {
+            matches.forEach { entry ->
+                Column(
+                    Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = ROW_OUTER_INSET)
+                        .clip(MaterialTheme.shapes.large)
+                        .clickable { onPick(entry) }
+                        .padding(horizontal = ROW_HORIZONTAL_INSET, vertical = ROW_VERTICAL_INSET),
+                ) {
+                    Text("/${entry.name}", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+                    Text(
+                        entry.description,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                }
+            }
+        }
+    }
+}
+
+internal class AboveAnchorPositioner(private val gap: Int) : PopupPositionProvider {
+    override fun calculatePosition(anchorBounds: IntRect, windowSize: IntSize, layoutDirection: LayoutDirection, popupContentSize: IntSize): IntOffset =
+        IntOffset(anchorBounds.left, (anchorBounds.top - popupContentSize.height - gap).coerceAtLeast(0))
+}
+
+private val PanelShape = RoundedCornerShape(28.dp)
+private val PANEL_VERTICAL_INSET = 8.dp
+private val ROW_OUTER_INSET = 8.dp
+private val ROW_HORIZONTAL_INSET = 12.dp
+private val ROW_VERTICAL_INSET = 10.dp

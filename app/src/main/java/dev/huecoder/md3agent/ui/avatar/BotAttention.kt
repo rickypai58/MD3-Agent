@@ -1,1 +1,167 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuYXZhdGFyCgppbXBvcnQgYW5kcm9pZC5vcy5TeXN0ZW1DbG9jawppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5BbmltYXRhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLkFuaW1hdGlvblNwZWMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuc3ByaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc25hcHNob3RGbG93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdlb21ldHJ5Lk9mZnNldAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkpvYgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZpcnN0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aFRpbWVvdXRPck51bGwKaW1wb3J0IGtvdGxpbi5yYW5kb20uUmFuZG9tCgpvYmplY3QgR2F6ZVNwcmluZ3MgewogICAgdmFsIFNhY2NhZGUgPSBzcHJpbmc8T2Zmc2V0PihkYW1waW5nUmF0aW8gPSAwLjg1Ziwgc3RpZmZuZXNzID0gNDIwZikKICAgIHZhbCBHbGFuY2UgPSBzcHJpbmc8T2Zmc2V0PihkYW1waW5nUmF0aW8gPSAwLjhmLCBzdGlmZm5lc3MgPSA1MGYpCiAgICB2YWwgSG9tZSA9IHNwcmluZzxPZmZzZXQ+KGRhbXBpbmdSYXRpbyA9IDAuOGYsIHN0aWZmbmVzcyA9IDcwZikKICAgIHZhbCBCb3JlZCA9IHNwcmluZzxPZmZzZXQ+KGRhbXBpbmdSYXRpbyA9IDAuOWYsIHN0aWZmbmVzcyA9IDI4ZikKICAgIHZhbCBGb2xsb3cgPSBzcHJpbmc8T2Zmc2V0PihkYW1waW5nUmF0aW8gPSAwLjlmLCBzdGlmZm5lc3MgPSA5MGYpCn0KCnN1c3BlbmQgZnVuIEJvdE1vdGlvbi53YXRjaFR5cGluZyh0eXBpbmc6IFR5cGluZ0F0dGVudGlvbiwgdG9HYXplOiAoT2Zmc2V0KSAtPiBPZmZzZXQ/KSA9IGNvcm91dGluZVNjb3BlIHsKICAgIHZhciBzZWVuID0gdHlwaW5nLmtleXN0cm9rZXMKICAgIHZhciBzZXNzaW9uU3RhcnQgPSAwTAogICAgdmFyIGxhc3RLZXlBdCA9IDBMCiAgICB2YXIgYm9yZWQ6IEpvYj8gPSBudWxsCiAgICB2YXIgZ2F6ZUpvYjogSm9iPyA9IG51bGwKICAgIGZ1biBsb29rKHRhcmdldDogT2Zmc2V0LCBzcGVjOiBBbmltYXRpb25TcGVjPE9mZnNldD4pIHsKICAgICAgICBnYXplSm9iPy5jYW5jZWwoKQogICAgICAgIGdhemVKb2IgPSBsYXVuY2ggeyBsb29rVG8odGFyZ2V0LCBzcGVjKSB9CiAgICB9CgogICAgd2hpbGUgKHRydWUpIHsKICAgICAgICB2YWwga2V5c3Ryb2tlID0gd2l0aFRpbWVvdXRPck51bGwoSURMRV9DSEVDS19NUykgeyBzbmFwc2hvdEZsb3cgeyB0eXBpbmcua2V5c3Ryb2tlcyB9LmZpcnN0IHsgaXQgIT0gc2VlbiB9IH0KICAgICAgICB2YWwgbm93ID0gU3lzdGVtQ2xvY2sudXB0aW1lTWlsbGlzKCkKICAgICAgICBpZiAoa2V5c3Ryb2tlID09IG51bGwpIHsKICAgICAgICAgICAgaWYgKGxhc3RLZXlBdCAhPSAwTCAmJiBub3cgLSBsYXN0S2V5QXQgPiBQQVVTRV9NUykgewogICAgICAgICAgICAgICAgYm9yZWQ/LmNhbmNlbCgpCiAgICAgICAgICAgICAgICBib3JlZCA9IG51bGwKICAgICAgICAgICAgICAgIGxhc3RLZXlBdCA9IDBMCiAgICAgICAgICAgICAgICBsb29rKE9mZnNldC5aZXJvLCBHYXplU3ByaW5ncy5Ib21lKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgfQogICAgICAgIHNlZW4gPSBrZXlzdHJva2UKICAgICAgICBpZiAobm93IC0gbGFzdEtleUF0ID4gUEFVU0VfTVMpIHNlc3Npb25TdGFydCA9IG5vdwogICAgICAgIGxhc3RLZXlBdCA9IG5vdwogICAgICAgIHZhbCB0eXBpbmdGb3IgPSBub3cgLSBzZXNzaW9uU3RhcnQKICAgICAgICBpZiAodHlwaW5nRm9yIDwgTk9USUNFX0FGVEVSX01TKSBjb250aW51ZQogICAgICAgIGlmICh0eXBpbmdGb3IgPCBCT1JFRF9BRlRFUl9NUykgewogICAgICAgICAgICB0eXBpbmcubGV0dGVyPy5sZXQodG9HYXplKT8ubGV0IHsgbG9vayhpdCwgR2F6ZVNwcmluZ3MuRm9sbG93KSB9CiAgICAgICAgfSBlbHNlIGlmIChib3JlZD8uaXNBY3RpdmUgIT0gdHJ1ZSkgewogICAgICAgICAgICBnYXplSm9iPy5jYW5jZWwoKQogICAgICAgICAgICBib3JlZCA9IGxhdW5jaCB7IGFjdEJvcmVkKHR5cGluZywgdG9HYXplKSB9CiAgICAgICAgfQogICAgfQp9Cgpwcml2YXRlIHN1c3BlbmQgZnVuIEJvdE1vdGlvbi5hY3RCb3JlZCh0eXBpbmc6IFR5cGluZ0F0dGVudGlvbiwgdG9HYXplOiAoT2Zmc2V0KSAtPiBPZmZzZXQ/KSB7CiAgICB2YXIgc2lkZSA9IGlmIChSYW5kb20ubmV4dEJvb2xlYW4oKSkgMWYgZWxzZSAtMWYKICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgdmFsIGF3YXkgPSBPZmZzZXQoc2lkZSAqIFJhbmRvbS5uZXh0RG91YmxlKEFXQVlfTUlOX1gsIDEuMCkudG9GbG9hdCgpLCAtUmFuZG9tLm5leHREb3VibGUoMC4wLCBBV0FZX01BWF9VUCkudG9GbG9hdCgpKQogICAgICAgIGxvb2tUbyhhd2F5LCBHYXplU3ByaW5ncy5Cb3JlZCkKICAgICAgICBkZWxheShSYW5kb20ubmV4dExvbmcoQVdBWV9NSU5fTVMsIEFXQVlfTUFYX01TKSkKICAgICAgICB0eXBpbmcubGV0dGVyPy5sZXQodG9HYXplKT8ubGV0IHsgbG9va1RvKGl0LCBHYXplU3ByaW5ncy5Gb2xsb3cpIH0KICAgICAgICBkZWxheShQRUVLX01TKQogICAgICAgIGlmIChSYW5kb20ubmV4dEZsb2F0KCkgPCBTV0lUQ0hfU0lERV9DSEFOQ0UpIHNpZGUgPSAtc2lkZQogICAgfQp9CgpzdXNwZW5kIGZ1biBCb3RNb3Rpb24ud2F0Y2hCZWxvdygpIHsKICAgIGxvb2tUbyhCRUxPV19QT1NFLCBHYXplU3ByaW5ncy5HbGFuY2UpCiAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgIGRlbGF5KFJhbmRvbS5uZXh0TG9uZyhCRUxPV19IT0xEX01JTl9NUywgQkVMT1dfSE9MRF9NQVhfTVMpKQogICAgICAgIHZhbCBzaWRlID0gaWYgKFJhbmRvbS5uZXh0Qm9vbGVhbigpKSAxZiBlbHNlIC0xZgogICAgICAgIGlmIChSYW5kb20ubmV4dEZsb2F0KCkgPCBBUk9VTkRfQ0hBTkNFKSBnbGFuY2VBcm91bmQoc2lkZSkgZWxzZSBzY2FuQmVsb3coc2lkZSkKICAgICAgICBsb29rVG8oQkVMT1dfUE9TRSwgR2F6ZVNwcmluZ3MuR2xhbmNlKQogICAgfQp9Cgpwcml2YXRlIHN1c3BlbmQgZnVuIEJvdE1vdGlvbi5zY2FuQmVsb3coc2lkZTogRmxvYXQpIHsKICAgIGxvb2tUbyhPZmZzZXQoLXNpZGUgKiBTQ0FOX1JFQUNIX1gsIFNDQU5fREVQVEhfWSksIEdhemVTcHJpbmdzLkdsYW5jZSkKICAgIGRlbGF5KFJhbmRvbS5uZXh0TG9uZyhTQ0FOX0hPTERfTUlOX01TLCBTQ0FOX0hPTERfTUFYX01TKSkKICAgIGxvb2tUbyhPZmZzZXQoc2lkZSAqIFNDQU5fUkVBQ0hfWCwgU0NBTl9ERVBUSF9ZKSwgR2F6ZVNwcmluZ3MuR2xhbmNlKQogICAgZGVsYXkoUmFuZG9tLm5leHRMb25nKFNDQU5fSE9MRF9NSU5fTVMsIFNDQU5fSE9MRF9NQVhfTVMpKQp9Cgpwcml2YXRlIHN1c3BlbmQgZnVuIEJvdE1vdGlvbi5nbGFuY2VBcm91bmQoc2lkZTogRmxvYXQpIHsKICAgIGxvb2tUbyhPZmZzZXQoc2lkZSAqIEFST1VORF9SRUFDSF9YLCBBUk9VTkRfSEVJR0hUX1kpLCBHYXplU3ByaW5ncy5TYWNjYWRlKQogICAgZGVsYXkoUmFuZG9tLm5leHRMb25nKEFST1VORF9IT0xEX01JTl9NUywgQVJPVU5EX0hPTERfTUFYX01TKSkKICAgIGlmIChSYW5kb20ubmV4dEZsb2F0KCkgPCBPVEhFUl9TSURFX0NIQU5DRSkgewogICAgICAgIGxvb2tUbyhPZmZzZXQoLXNpZGUgKiBBUk9VTkRfUkVBQ0hfWCwgQVJPVU5EX0hFSUdIVF9ZKSwgR2F6ZVNwcmluZ3MuU2FjY2FkZSkKICAgICAgICBkZWxheShSYW5kb20ubmV4dExvbmcoQVJPVU5EX0hPTERfTUlOX01TLCBBUk9VTkRfSE9MRF9NQVhfTVMpKQogICAgfQp9CgpjbGFzcyBCb3RMaXN0ZW5pbmcgewogICAgdmFsIGhlYWRUaWx0ID0gQW5pbWF0YWJsZSgwZikKICAgIHZhbCBzd2VsbCA9IEFuaW1hdGFibGUoMGYpCgogICAgc3VzcGVuZCBmdW4gbGlzdGVuKGxldmVsOiAoKSAtPiBGbG9hdCkgPSBjb3JvdXRpbmVTY29wZSB7CiAgICAgICAgdmFsIHN3YXkgPSBsYXVuY2ggeyBzd2F5SGVhZCgpIH0KICAgICAgICB0cnkgewogICAgICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICAgICAgdmFsIGxvdWRuZXNzID0gbGV2ZWwoKS5jb2VyY2VJbigwZiwgMWYpCiAgICAgICAgICAgICAgICBzd2VsbC5hbmltYXRlVG8obG91ZG5lc3MgKiBNQVhfU1dFTEwsIFNXRUxMX1NQRUMpCiAgICAgICAgICAgICAgICBkZWxheShMRVZFTF9QT0xMX01TKQogICAgICAgICAgICB9CiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgc3dheS5jYW5jZWwoKQogICAgICAgIH0KICAgIH0KCiAgICBzdXNwZW5kIGZ1biBzdG9wKCkgPSBjb3JvdXRpbmVTY29wZSB7CiAgICAgICAgbGF1bmNoIHsgaGVhZFRpbHQuYW5pbWF0ZVRvKDBmLCBTRVRUTEVfU1BFQykgfQogICAgICAgIHN3ZWxsLmFuaW1hdGVUbygwZiwgU0VUVExFX1NQRUMpCiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBzd2F5SGVhZCgpIHsKICAgICAgICB2YXIgdGlsdFJpZ2h0ID0gUmFuZG9tLm5leHRCb29sZWFuKCkKICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICB2YWwgZGVncmVlcyA9IFJhbmRvbS5uZXh0RG91YmxlKE1JTl9USUxUX0RFR1JFRVMsIE1BWF9USUxUX0RFR1JFRVMpLnRvRmxvYXQoKQogICAgICAgICAgICBoZWFkVGlsdC5hbmltYXRlVG8oaWYgKHRpbHRSaWdodCkgZGVncmVlcyBlbHNlIC1kZWdyZWVzLCBTV0FZX1NQRUMpCiAgICAgICAgICAgIGRlbGF5KFJhbmRvbS5uZXh0TG9uZyhTV0FZX0hPTERfTUlOX01TLCBTV0FZX0hPTERfTUFYX01TKSkKICAgICAgICAgICAgaWYgKFJhbmRvbS5uZXh0RmxvYXQoKSA8IFNXSVRDSF9TSURFX0NIQU5DRSkgdGlsdFJpZ2h0ID0gIXRpbHRSaWdodAogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBNQVhfU1dFTEwgPSAwLjEyZgogICAgICAgIGNvbnN0IHZhbCBMRVZFTF9QT0xMX01TID0gNjBMCiAgICAgICAgY29uc3QgdmFsIE1JTl9USUxUX0RFR1JFRVMgPSA2LjAKICAgICAgICBjb25zdCB2YWwgTUFYX1RJTFRfREVHUkVFUyA9IDE0LjAKICAgICAgICBjb25zdCB2YWwgU1dBWV9IT0xEX01JTl9NUyA9IDkwMEwKICAgICAgICBjb25zdCB2YWwgU1dBWV9IT0xEX01BWF9NUyA9IDJfMjAwTAogICAgICAgIHZhbCBTV0VMTF9TUEVDID0gc3ByaW5nPEZsb2F0PihkYW1waW5nUmF0aW8gPSAwLjU1Ziwgc3RpZmZuZXNzID0gNTAwZikKICAgICAgICB2YWwgU1dBWV9TUEVDID0gc3ByaW5nPEZsb2F0PihkYW1waW5nUmF0aW8gPSAwLjVmLCBzdGlmZm5lc3MgPSA2MGYpCiAgICAgICAgdmFsIFNFVFRMRV9TUEVDID0gc3ByaW5nPEZsb2F0PihkYW1waW5nUmF0aW8gPSAwLjVmLCBzdGlmZm5lc3MgPSAyMDBmKQogICAgfQp9Cgpwcml2YXRlIGNvbnN0IHZhbCBJRExFX0NIRUNLX01TID0gMjUwTApwcml2YXRlIGNvbnN0IHZhbCBQQVVTRV9NUyA9IDFfODAwTApwcml2YXRlIGNvbnN0IHZhbCBOT1RJQ0VfQUZURVJfTVMgPSA5MDBMCnByaXZhdGUgY29uc3QgdmFsIEJPUkVEX0FGVEVSX01TID0gMTBfMDAwTApwcml2YXRlIGNvbnN0IHZhbCBBV0FZX01JTl9YID0gMC43CnByaXZhdGUgY29uc3QgdmFsIEFXQVlfTUFYX1VQID0gMC44CnByaXZhdGUgY29uc3QgdmFsIEFXQVlfTUlOX01TID0gMl8yMDBMCnByaXZhdGUgY29uc3QgdmFsIEFXQVlfTUFYX01TID0gNF8yMDBMCnByaXZhdGUgY29uc3QgdmFsIFBFRUtfTVMgPSA3MDBMCnByaXZhdGUgY29uc3QgdmFsIFNXSVRDSF9TSURFX0NIQU5DRSA9IDAuMzVmCnByaXZhdGUgdmFsIEJFTE9XX1BPU0UgPSBPZmZzZXQoMGYsIDFmKQpwcml2YXRlIGNvbnN0IHZhbCBTQ0FOX1JFQUNIX1ggPSAwLjdmCnByaXZhdGUgY29uc3QgdmFsIFNDQU5fREVQVEhfWSA9IDAuOWYKcHJpdmF0ZSBjb25zdCB2YWwgQVJPVU5EX1JFQUNIX1ggPSAxZgpwcml2YXRlIGNvbnN0IHZhbCBBUk9VTkRfSEVJR0hUX1kgPSAtMC4xZgpwcml2YXRlIGNvbnN0IHZhbCBBUk9VTkRfQ0hBTkNFID0gMC41Zgpwcml2YXRlIGNvbnN0IHZhbCBPVEhFUl9TSURFX0NIQU5DRSA9IDAuNDVmCnByaXZhdGUgY29uc3QgdmFsIEJFTE9XX0hPTERfTUlOX01TID0gMV8yMDBMCnByaXZhdGUgY29uc3QgdmFsIEJFTE9XX0hPTERfTUFYX01TID0gMl84MDBMCnByaXZhdGUgY29uc3QgdmFsIFNDQU5fSE9MRF9NSU5fTVMgPSAyNTBMCnByaXZhdGUgY29uc3QgdmFsIFNDQU5fSE9MRF9NQVhfTVMgPSA2MDBMCnByaXZhdGUgY29uc3QgdmFsIEFST1VORF9IT0xEX01JTl9NUyA9IDUwMEwKcHJpdmF0ZSBjb25zdCB2YWwgQVJPVU5EX0hPTERfTUFYX01TID0gMV8wMDBMCg==
+package dev.huecoder.md3agent.ui.avatar
+
+import android.os.SystemClock
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.AnimationSpec
+import androidx.compose.animation.core.spring
+import androidx.compose.runtime.snapshotFlow
+import androidx.compose.ui.geometry.Offset
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withTimeoutOrNull
+import kotlin.random.Random
+
+object GazeSprings {
+    val Saccade = spring<Offset>(dampingRatio = 0.85f, stiffness = 420f)
+    val Glance = spring<Offset>(dampingRatio = 0.8f, stiffness = 50f)
+    val Home = spring<Offset>(dampingRatio = 0.8f, stiffness = 70f)
+    val Bored = spring<Offset>(dampingRatio = 0.9f, stiffness = 28f)
+    val Follow = spring<Offset>(dampingRatio = 0.9f, stiffness = 90f)
+}
+
+suspend fun BotMotion.watchTyping(typing: TypingAttention, toGaze: (Offset) -> Offset?) = coroutineScope {
+    var seen = typing.keystrokes
+    var sessionStart = 0L
+    var lastKeyAt = 0L
+    var bored: Job? = null
+    var gazeJob: Job? = null
+    fun look(target: Offset, spec: AnimationSpec<Offset>) {
+        gazeJob?.cancel()
+        gazeJob = launch { lookTo(target, spec) }
+    }
+
+    while (true) {
+        val keystroke = withTimeoutOrNull(IDLE_CHECK_MS) { snapshotFlow { typing.keystrokes }.first { it != seen } }
+        val now = SystemClock.uptimeMillis()
+        if (keystroke == null) {
+            if (lastKeyAt != 0L && now - lastKeyAt > PAUSE_MS) {
+                bored?.cancel()
+                bored = null
+                lastKeyAt = 0L
+                look(Offset.Zero, GazeSprings.Home)
+            }
+            continue
+        }
+        seen = keystroke
+        if (now - lastKeyAt > PAUSE_MS) sessionStart = now
+        lastKeyAt = now
+        val typingFor = now - sessionStart
+        if (typingFor < NOTICE_AFTER_MS) continue
+        if (typingFor < BORED_AFTER_MS) {
+            typing.letter?.let(toGaze)?.let { look(it, GazeSprings.Follow) }
+        } else if (bored?.isActive != true) {
+            gazeJob?.cancel()
+            bored = launch { actBored(typing, toGaze) }
+        }
+    }
+}
+
+private suspend fun BotMotion.actBored(typing: TypingAttention, toGaze: (Offset) -> Offset?) {
+    var side = if (Random.nextBoolean()) 1f else -1f
+    while (true) {
+        val away = Offset(side * Random.nextDouble(AWAY_MIN_X, 1.0).toFloat(), -Random.nextDouble(0.0, AWAY_MAX_UP).toFloat())
+        lookTo(away, GazeSprings.Bored)
+        delay(Random.nextLong(AWAY_MIN_MS, AWAY_MAX_MS))
+        typing.letter?.let(toGaze)?.let { lookTo(it, GazeSprings.Follow) }
+        delay(PEEK_MS)
+        if (Random.nextFloat() < SWITCH_SIDE_CHANCE) side = -side
+    }
+}
+
+suspend fun BotMotion.watchBelow() {
+    lookTo(BELOW_POSE, GazeSprings.Glance)
+    while (true) {
+        delay(Random.nextLong(BELOW_HOLD_MIN_MS, BELOW_HOLD_MAX_MS))
+        val side = if (Random.nextBoolean()) 1f else -1f
+        if (Random.nextFloat() < AROUND_CHANCE) glanceAround(side) else scanBelow(side)
+        lookTo(BELOW_POSE, GazeSprings.Glance)
+    }
+}
+
+private suspend fun BotMotion.scanBelow(side: Float) {
+    lookTo(Offset(-side * SCAN_REACH_X, SCAN_DEPTH_Y), GazeSprings.Glance)
+    delay(Random.nextLong(SCAN_HOLD_MIN_MS, SCAN_HOLD_MAX_MS))
+    lookTo(Offset(side * SCAN_REACH_X, SCAN_DEPTH_Y), GazeSprings.Glance)
+    delay(Random.nextLong(SCAN_HOLD_MIN_MS, SCAN_HOLD_MAX_MS))
+}
+
+private suspend fun BotMotion.glanceAround(side: Float) {
+    lookTo(Offset(side * AROUND_REACH_X, AROUND_HEIGHT_Y), GazeSprings.Saccade)
+    delay(Random.nextLong(AROUND_HOLD_MIN_MS, AROUND_HOLD_MAX_MS))
+    if (Random.nextFloat() < OTHER_SIDE_CHANCE) {
+        lookTo(Offset(-side * AROUND_REACH_X, AROUND_HEIGHT_Y), GazeSprings.Saccade)
+        delay(Random.nextLong(AROUND_HOLD_MIN_MS, AROUND_HOLD_MAX_MS))
+    }
+}
+
+class BotListening {
+    val headTilt = Animatable(0f)
+    val swell = Animatable(0f)
+
+    suspend fun listen(level: () -> Float) = coroutineScope {
+        val sway = launch { swayHead() }
+        try {
+            while (true) {
+                val loudness = level().coerceIn(0f, 1f)
+                swell.animateTo(loudness * MAX_SWELL, SWELL_SPEC)
+                delay(LEVEL_POLL_MS)
+            }
+        } finally {
+            sway.cancel()
+        }
+    }
+
+    suspend fun stop() = coroutineScope {
+        launch { headTilt.animateTo(0f, SETTLE_SPEC) }
+        swell.animateTo(0f, SETTLE_SPEC)
+    }
+
+    private suspend fun swayHead() {
+        var tiltRight = Random.nextBoolean()
+        while (true) {
+            val degrees = Random.nextDouble(MIN_TILT_DEGREES, MAX_TILT_DEGREES).toFloat()
+            headTilt.animateTo(if (tiltRight) degrees else -degrees, SWAY_SPEC)
+            delay(Random.nextLong(SWAY_HOLD_MIN_MS, SWAY_HOLD_MAX_MS))
+            if (Random.nextFloat() < SWITCH_SIDE_CHANCE) tiltRight = !tiltRight
+        }
+    }
+
+    private companion object {
+        const val MAX_SWELL = 0.12f
+        const val LEVEL_POLL_MS = 60L
+        const val MIN_TILT_DEGREES = 6.0
+        const val MAX_TILT_DEGREES = 14.0
+        const val SWAY_HOLD_MIN_MS = 900L
+        const val SWAY_HOLD_MAX_MS = 2_200L
+        val SWELL_SPEC = spring<Float>(dampingRatio = 0.55f, stiffness = 500f)
+        val SWAY_SPEC = spring<Float>(dampingRatio = 0.5f, stiffness = 60f)
+        val SETTLE_SPEC = spring<Float>(dampingRatio = 0.5f, stiffness = 200f)
+    }
+}
+
+private const val IDLE_CHECK_MS = 250L
+private const val PAUSE_MS = 1_800L
+private const val NOTICE_AFTER_MS = 900L
+private const val BORED_AFTER_MS = 10_000L
+private const val AWAY_MIN_X = 0.7
+private const val AWAY_MAX_UP = 0.8
+private const val AWAY_MIN_MS = 2_200L
+private const val AWAY_MAX_MS = 4_200L
+private const val PEEK_MS = 700L
+private const val SWITCH_SIDE_CHANCE = 0.35f
+private val BELOW_POSE = Offset(0f, 1f)
+private const val SCAN_REACH_X = 0.7f
+private const val SCAN_DEPTH_Y = 0.9f
+private const val AROUND_REACH_X = 1f
+private const val AROUND_HEIGHT_Y = -0.1f
+private const val AROUND_CHANCE = 0.5f
+private const val OTHER_SIDE_CHANCE = 0.45f
+private const val BELOW_HOLD_MIN_MS = 1_200L
+private const val BELOW_HOLD_MAX_MS = 2_800L
+private const val SCAN_HOLD_MIN_MS = 250L
+private const val SCAN_HOLD_MAX_MS = 600L
+private const val AROUND_HOLD_MIN_MS = 500L
+private const val AROUND_HOLD_MAX_MS = 1_000L

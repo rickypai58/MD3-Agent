@@ -1,1 +1,39 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZUVudGl0eQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuZGIuTWVzc2FnZVJvbGUKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmRiLk1lc3NhZ2VTdGF0dXMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE51bGwKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBDaGF0VGltZWxpbmVGb2N1c1Rlc3QgewogICAgcHJpdmF0ZSBmdW4gbWVzc2FnZShpZDogU3RyaW5nLCByb2xlOiBNZXNzYWdlUm9sZSwgYXQ6IExvbmcsIGNvbnRlbnQ6IFN0cmluZyA9IGlkKSA9IE1lc3NhZ2VFbnRpdHkoCiAgICAgICAgaWQgPSBpZCwgY2hhdElkID0gImNoYXQiLCByb2xlID0gcm9sZSwgY29udGVudCA9IGNvbnRlbnQsIHJlYXNvbmluZyA9IG51bGwsIHN0YXR1cyA9IE1lc3NhZ2VTdGF0dXMuQ09NUExFVEUsCiAgICAgICAgZXJyb3JUZXh0ID0gbnVsbCwgY3JlYXRlZEF0ID0gYXQsIG1vZGVsSWQgPSBudWxsLCB0b29sQ2FsbHNKc29uID0gbnVsbCwgdG9vbENhbGxJZCA9IG51bGwsCiAgICApCgogICAgcHJpdmF0ZSB2YWwgbWVzc2FnZXMgPSBsaXN0T2YoCiAgICAgICAgbWVzc2FnZSgiYXNrIiwgTWVzc2FnZVJvbGUuVVNFUiwgMSksCiAgICAgICAgbWVzc2FnZSgiZmlyc3Qtcm91bmQiLCBNZXNzYWdlUm9sZS5BU1NJU1RBTlQsIDIpLAogICAgICAgIG1lc3NhZ2UoInNlY29uZC1yb3VuZCIsIE1lc3NhZ2VSb2xlLkFTU0lTVEFOVCwgMyksCiAgICAgICAgbWVzc2FnZSgiZm9sbG93LXVwIiwgTWVzc2FnZVJvbGUuVVNFUiwgNCksCiAgICAgICAgbWVzc2FnZSgiYW5zd2VyIiwgTWVzc2FnZVJvbGUuQVNTSVNUQU5ULCA1KSwKICAgICkKICAgIHByaXZhdGUgdmFsIGl0ZW1zID0gQ2hhdFRpbWVsaW5lLmJ1aWxkKG1lc3NhZ2VzLCBkcmFmdCA9IG51bGwpCgogICAgQFRlc3QKICAgIGZ1biBgdXNlciBtZXNzYWdlIGZvY3VzZXMgaXRzZWxmYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoImZvbGxvdy11cCIsIENoYXRUaW1lbGluZS5pdGVtRm9yKCJmb2xsb3ctdXAiLCBtZXNzYWdlcywgaXRlbXMpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGxhdGVyIHJvdW5kIG9mIGEgcmVwbHkgZm9jdXNlcyB0aGUgd2hvbGUgcmVwbHlgKCkgewogICAgICAgIGFzc2VydEVxdWFscygiZmlyc3Qtcm91bmQiLCBDaGF0VGltZWxpbmUuaXRlbUZvcigic2Vjb25kLXJvdW5kIiwgbWVzc2FnZXMsIGl0ZW1zKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB1bmtub3duIG1lc3NhZ2UgZm9jdXNlcyBub3RoaW5nYCgpIHsKICAgICAgICBhc3NlcnROdWxsKENoYXRUaW1lbGluZS5pdGVtRm9yKCJnb25lIiwgbWVzc2FnZXMsIGl0ZW1zKSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.chat
+
+import dev.huecoder.md3agent.data.db.MessageEntity
+import dev.huecoder.md3agent.data.db.MessageRole
+import dev.huecoder.md3agent.data.db.MessageStatus
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class ChatTimelineFocusTest {
+    private fun message(id: String, role: MessageRole, at: Long, content: String = id) = MessageEntity(
+        id = id, chatId = "chat", role = role, content = content, reasoning = null, status = MessageStatus.COMPLETE,
+        errorText = null, createdAt = at, modelId = null, toolCallsJson = null, toolCallId = null,
+    )
+
+    private val messages = listOf(
+        message("ask", MessageRole.USER, 1),
+        message("first-round", MessageRole.ASSISTANT, 2),
+        message("second-round", MessageRole.ASSISTANT, 3),
+        message("follow-up", MessageRole.USER, 4),
+        message("answer", MessageRole.ASSISTANT, 5),
+    )
+    private val items = ChatTimeline.build(messages, draft = null)
+
+    @Test
+    fun `user message focuses itself`() {
+        assertEquals("follow-up", ChatTimeline.itemFor("follow-up", messages, items))
+    }
+
+    @Test
+    fun `later round of a reply focuses the whole reply`() {
+        assertEquals("first-round", ChatTimeline.itemFor("second-round", messages, items))
+    }
+
+    @Test
+    fun `unknown message focuses nothing`() {
+        assertNull(ChatTimeline.itemFor("gone", messages, items))
+    }
+}

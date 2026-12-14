@@ -1,1 +1,128 @@
-aW1wb3J0IGphdmEudXRpbC5Qcm9wZXJ0aWVzCgpwbHVnaW5zIHsKICAgIGFsaWFzKGxpYnMucGx1Z2lucy5hbmRyb2lkLmFwcGxpY2F0aW9uKQogICAgYWxpYXMobGlicy5wbHVnaW5zLmtvdGxpbi5jb21wb3NlKQogICAgYWxpYXMobGlicy5wbHVnaW5zLmtvdGxpbi5zZXJpYWxpemF0aW9uKQogICAgYWxpYXMobGlicy5wbHVnaW5zLmtzcCkKICAgIGFsaWFzKGxpYnMucGx1Z2lucy5jaGFxdW9weSkKfQoKdmFsIHNpZ25pbmdQcm9wZXJ0aWVzID0gUHJvcGVydGllcygpLmFwcGx5IHsKICAgIHZhbCBmaWxlID0gcm9vdFByb2plY3QuZmlsZSgia2V5c3RvcmUva2V5c3RvcmUucHJvcGVydGllcyIpCiAgICBpZiAoZmlsZS5leGlzdHMoKSkgZmlsZS5pbnB1dFN0cmVhbSgpLnVzZSg6OmxvYWQpCn0KCmFuZHJvaWQgewogICAgbmFtZXNwYWNlID0gImRldi5odWVjb2Rlci5tZDNhZ2VudCIKICAgIGNvbXBpbGVTZGsgPSAzNwoKICAgIGRlZmF1bHRDb25maWcgewogICAgICAgIGFwcGxpY2F0aW9uSWQgPSAiZGV2Lmh1ZWNvZGVyLm1kM2FnZW50IgogICAgICAgIG1pblNkayA9IDI5CiAgICAgICAgdGFyZ2V0U2RrID0gMzYKICAgICAgICB2ZXJzaW9uQ29kZSA9IDE1CiAgICAgICAgdmVyc2lvbk5hbWUgPSAiMC45LjkiCgogICAgICAgIG5kayB7IGFiaUZpbHRlcnMgKz0gImFybTY0LXY4YSIgfQogICAgfQoKICAgIHNpZ25pbmdDb25maWdzIHsKICAgICAgICBjcmVhdGUoInJlbGVhc2UiKSB7CiAgICAgICAgICAgIGlmIChzaWduaW5nUHJvcGVydGllcy5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgICAgIHN0b3JlRmlsZSA9IHJvb3RQcm9qZWN0LmZpbGUoc2lnbmluZ1Byb3BlcnRpZXMuZ2V0UHJvcGVydHkoInN0b3JlRmlsZSIpKQogICAgICAgICAgICAgICAgc3RvcmVQYXNzd29yZCA9IHNpZ25pbmdQcm9wZXJ0aWVzLmdldFByb3BlcnR5KCJzdG9yZVBhc3N3b3JkIikKICAgICAgICAgICAgICAgIGtleUFsaWFzID0gc2lnbmluZ1Byb3BlcnRpZXMuZ2V0UHJvcGVydHkoImtleUFsaWFzIikKICAgICAgICAgICAgICAgIGtleVBhc3N3b3JkID0gc2lnbmluZ1Byb3BlcnRpZXMuZ2V0UHJvcGVydHkoImtleVBhc3N3b3JkIikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBidWlsZFR5cGVzIHsKICAgICAgICByZWxlYXNlIHsKICAgICAgICAgICAgaXNNaW5pZnlFbmFibGVkID0gdHJ1ZQogICAgICAgICAgICBpc1Nocmlua1Jlc291cmNlcyA9IHRydWUKICAgICAgICAgICAgcHJvZ3VhcmRGaWxlcyhnZXREZWZhdWx0UHJvZ3VhcmRGaWxlKCJwcm9ndWFyZC1hbmRyb2lkLW9wdGltaXplLnR4dCIpLCAicHJvZ3VhcmQtcnVsZXMucHJvIikKICAgICAgICAgICAgc2lnbmluZ0NvbmZpZyA9IHNpZ25pbmdDb25maWdzLmdldEJ5TmFtZSgicmVsZWFzZSIpCiAgICAgICAgfQogICAgfQoKICAgIGNvbXBpbGVPcHRpb25zIHsKICAgICAgICBzb3VyY2VDb21wYXRpYmlsaXR5ID0gSmF2YVZlcnNpb24uVkVSU0lPTl8xNwogICAgICAgIHRhcmdldENvbXBhdGliaWxpdHkgPSBKYXZhVmVyc2lvbi5WRVJTSU9OXzE3CiAgICB9CgogICAgYnVpbGRGZWF0dXJlcyB7CiAgICAgICAgY29tcG9zZSA9IHRydWUKICAgICAgICBhaWRsID0gdHJ1ZQogICAgICAgIGJ1aWxkQ29uZmlnID0gdHJ1ZQogICAgfQoKICAgIHBhY2thZ2luZyB7IGpuaUxpYnMgeyB1c2VMZWdhY3lQYWNrYWdpbmcgPSB0cnVlIH0gfQoKICAgIHRlc3RPcHRpb25zIHsgdW5pdFRlc3RzLmlzUmV0dXJuRGVmYXVsdFZhbHVlcyA9IHRydWUgfQp9CgpjaGFxdW9weSB7CiAgICBkZWZhdWx0Q29uZmlnIHsKICAgICAgICB2ZXJzaW9uID0gIjMuMTMiCiAgICB9Cn0KCmtvdGxpbiB7CiAgICBqdm1Ub29sY2hhaW4oMTcpCiAgICBjb21waWxlck9wdGlvbnMgewogICAgICAgIG9wdEluLmFkZEFsbCgKICAgICAgICAgICAgImFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkV4cGVyaW1lbnRhbE1hdGVyaWFsM0FwaSIsCiAgICAgICAgICAgICJhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5FeHBlcmltZW50YWxNYXRlcmlhbDNFeHByZXNzaXZlQXBpIiwKICAgICAgICApCiAgICB9Cn0KCmtzcCB7CiAgICBhcmcoInJvb20uc2NoZW1hTG9jYXRpb24iLCAiJHByb2plY3REaXIvc2NoZW1hcyIpCn0KCmRlcGVuZGVuY2llcyB7CiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmNvcmUua3R4KQogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5hY3Rpdml0eS5jb21wb3NlKQogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5saWZlY3ljbGUucnVudGltZS5jb21wb3NlKQogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5saWZlY3ljbGUudmlld21vZGVsLmNvbXBvc2UpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4Lm5hdmlnYXRpb24uY29tcG9zZSkKCiAgICBpbXBsZW1lbnRhdGlvbihwbGF0Zm9ybShsaWJzLmNvbXBvc2UuYm9tKSkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuY29tcG9zZS51aSkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuY29tcG9zZS51aS50b29saW5nLnByZXZpZXcpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmNvbXBvc2UubWF0ZXJpYWwzKQogICAgaW1wbGVtZW50YXRpb24obGlicy5tYXRlcmlhbC5zeW1ib2xzLnJvdW5kZWQpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLm1hdGVyaWFsLnN5bWJvbHMucm91bmRlZC5maWxsZWQpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmdyYXBoaWNzLnNoYXBlcykKICAgIGRlYnVnSW1wbGVtZW50YXRpb24obGlicy5jb21wb3NlLnVpLnRvb2xpbmcpCgogICAgaW1wbGVtZW50YXRpb24obGlicy5yb29tLnJ1bnRpbWUpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLnJvb20ua3R4KQogICAga3NwKGxpYnMucm9vbS5jb21waWxlcikKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuZGF0YXN0b3JlLnByZWZlcmVuY2VzKQoKICAgIGltcGxlbWVudGF0aW9uKGxpYnMua290bGlueC5zZXJpYWxpemF0aW9uLmpzb24pCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmtvdGxpbnguY29yb3V0aW5lcy5hbmRyb2lkKQogICAgaW1wbGVtZW50YXRpb24obGlicy5va2h0dHApCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLm9raHR0cC5kbnNvdmVyaHR0cHMpCgogICAgaW1wbGVtZW50YXRpb24obGlicy5tYXJrZG93bi5tMykKICAgIGltcGxlbWVudGF0aW9uKGxpYnMubWFya2Rvd24uY29kZSkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMubWFya2Rvd24uY29pbDMpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmpsYXRleG1hdGgpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmpsYXRleG1hdGguY3lyaWxsaWMpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLm1hdGVyaWFsLmtvbG9yKQogICAgaW1wbGVtZW50YXRpb24obGlicy5jb2lsLmNvbXBvc2UpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmNvaWwubmV0d29yay5va2h0dHApCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmNvaWwuZ2lmKQogICAgaW1wbGVtZW50YXRpb24obGlicy5zaGl6dWt1LmFwaSkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuc2hpenVrdS5wcm92aWRlcikKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuZHluNGopCgogICAgdGVzdEltcGxlbWVudGF0aW9uKGxpYnMuanVuaXQpCiAgICB0ZXN0SW1wbGVtZW50YXRpb24obGlicy5va2h0dHAubW9ja3dlYnNlcnZlcikKICAgIHRlc3RJbXBsZW1lbnRhdGlvbihsaWJzLmtvdGxpbnguY29yb3V0aW5lcy50ZXN0KQp9Cg==
+import java.util.Properties
+
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.kotlin.serialization)
+    alias(libs.plugins.ksp)
+    alias(libs.plugins.chaquopy)
+}
+
+val signingProperties = Properties().apply {
+    val file = rootProject.file("keystore/keystore.properties")
+    if (file.exists()) file.inputStream().use(::load)
+}
+
+android {
+    namespace = "dev.huecoder.md3agent"
+    compileSdk = 37
+
+    defaultConfig {
+        applicationId = "dev.huecoder.md3agent"
+        minSdk = 29
+        targetSdk = 36
+        versionCode = 15
+        versionName = "0.9.9"
+
+        ndk { abiFilters += "arm64-v8a" }
+    }
+
+    signingConfigs {
+        create("release") {
+            if (signingProperties.isNotEmpty()) {
+                storeFile = rootProject.file(signingProperties.getProperty("storeFile"))
+                storePassword = signingProperties.getProperty("storePassword")
+                keyAlias = signingProperties.getProperty("keyAlias")
+                keyPassword = signingProperties.getProperty("keyPassword")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+            signingConfig = signingConfigs.getByName("release")
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        compose = true
+        aidl = true
+        buildConfig = true
+    }
+
+    packaging { jniLibs { useLegacyPackaging = true } }
+
+    testOptions { unitTests.isReturnDefaultValues = true }
+}
+
+chaquopy {
+    defaultConfig {
+        version = "3.13"
+    }
+}
+
+kotlin {
+    jvmToolchain(17)
+    compilerOptions {
+        optIn.addAll(
+            "androidx.compose.material3.ExperimentalMaterial3Api",
+            "androidx.compose.material3.ExperimentalMaterial3ExpressiveApi",
+        )
+    }
+}
+
+ksp {
+    arg("room.schemaLocation", "$projectDir/schemas")
+}
+
+dependencies {
+    implementation(libs.androidx.core.ktx)
+    implementation(libs.androidx.activity.compose)
+    implementation(libs.androidx.lifecycle.runtime.compose)
+    implementation(libs.androidx.lifecycle.viewmodel.compose)
+    implementation(libs.androidx.navigation.compose)
+
+    implementation(platform(libs.compose.bom))
+    implementation(libs.compose.ui)
+    implementation(libs.compose.ui.tooling.preview)
+    implementation(libs.compose.material3)
+    implementation(libs.material.symbols.rounded)
+    implementation(libs.material.symbols.rounded.filled)
+    implementation(libs.androidx.graphics.shapes)
+    debugImplementation(libs.compose.ui.tooling)
+
+    implementation(libs.room.runtime)
+    implementation(libs.room.ktx)
+    ksp(libs.room.compiler)
+    implementation(libs.datastore.preferences)
+
+    implementation(libs.kotlinx.serialization.json)
+    implementation(libs.kotlinx.coroutines.android)
+    implementation(libs.okhttp)
+    implementation(libs.okhttp.dnsoverhttps)
+
+    implementation(libs.markdown.m3)
+    implementation(libs.markdown.code)
+    implementation(libs.markdown.coil3)
+    implementation(libs.jlatexmath)
+    implementation(libs.jlatexmath.cyrillic)
+    implementation(libs.material.kolor)
+    implementation(libs.coil.compose)
+    implementation(libs.coil.network.okhttp)
+    implementation(libs.coil.gif)
+    implementation(libs.shizuku.api)
+    implementation(libs.shizuku.provider)
+    implementation(libs.dyn4j)
+
+    testImplementation(libs.junit)
+    testImplementation(libs.okhttp.mockwebserver)
+    testImplementation(libs.kotlinx.coroutines.test)
+}

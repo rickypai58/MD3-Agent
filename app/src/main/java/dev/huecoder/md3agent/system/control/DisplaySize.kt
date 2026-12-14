@@ -1,1 +1,13 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wKCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBvaW50CmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLnZpZXcuV2luZG93TWFuYWdlcgoKZnVuIFdpbmRvd01hbmFnZXIucmVhbERpc3BsYXlTaXplKCk6IFBvaW50ID0KICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5SKSB7CiAgICAgICAgbWF4aW11bVdpbmRvd01ldHJpY3MuYm91bmRzLmxldCB7IFBvaW50KGl0LndpZHRoKCksIGl0LmhlaWdodCgpKSB9CiAgICB9IGVsc2UgewogICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQogICAgICAgIFBvaW50KCkuYWxzbyB7IGRlZmF1bHREaXNwbGF5LmdldFJlYWxTaXplKGl0KSB9CiAgICB9Cg==
+package dev.huecoder.md3agent.system.control
+
+import android.graphics.Point
+import android.os.Build
+import android.view.WindowManager
+
+fun WindowManager.realDisplaySize(): Point =
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+        maximumWindowMetrics.bounds.let { Point(it.width(), it.height()) }
+    } else {
+        @Suppress("DEPRECATION")
+        Point().also { defaultDisplay.getRealSize(it) }
+    }

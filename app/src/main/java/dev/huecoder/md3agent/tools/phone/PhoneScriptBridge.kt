@@ -1,1 +1,146 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMucGhvbmUKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wuRWxlbWVudFBpY2tlcgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5jb250cm9sLlBob25lQ29udHJvbAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5jb250cm9sLlBob25lU2F5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wuU2NyZWVuRWxlbWVudAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5jb250cm9sLlNjcmlwdFBob25lCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnB5dGhvbi5TY3JpcHRCcmlkZ2UKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5Ub29sQXJndW1lbnRFeGNlcHRpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5vcHRpb25hbEJvb2xlYW4KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5vcHRpb25hbFN0cmluZwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNhbmNlbGxhdGlvbkV4Y2VwdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZURpc3BhdGNoZXIKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuU3VwZXJ2aXNvckpvYgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmNhbmNlbAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmlzQWN0aXZlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuc3luYy5NdXRleAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN5bmMud2l0aExvY2sKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemF0aW9uRXhjZXB0aW9uCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uT2JqZWN0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5idWlsZEpzb25PYmplY3QKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLnB1dAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24ucHV0SnNvbkFycmF5CmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5Db25jdXJyZW50SGFzaE1hcAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuYXRvbWljLkF0b21pY0ludGVnZXIKCmNsYXNzIFBob25lU2NyaXB0QnJpZGdlKAogICAgcHJpdmF0ZSB2YWwgcGhvbmU6IFNjcmlwdFBob25lLAogICAgcHJpdmF0ZSB2YWwgY2hhdElkOiBTdHJpbmcsCiAgICBkaXNwYXRjaGVyOiBDb3JvdXRpbmVEaXNwYXRjaGVyID0gRGlzcGF0Y2hlcnMuRGVmYXVsdCwKKSA6IFNjcmlwdEJyaWRnZSB7CiAgICBwcml2YXRlIHZhbCBzY29wZSA9IENvcm91dGluZVNjb3BlKFN1cGVydmlzb3JKb2IoKSArIGRpc3BhdGNoZXIpCiAgICBwcml2YXRlIHZhbCB0dXJuID0gTXV0ZXgoKQogICAgcHJpdmF0ZSB2YWwgcmVwbGllcyA9IENvbmN1cnJlbnRIYXNoTWFwPEludCwgU3RyaW5nPigpCiAgICBwcml2YXRlIHZhbCBoYW5kbGVzID0gQXRvbWljSW50ZWdlcigpCgogICAgZnVuIGJlZ2luKG9wZXJhdGlvbjogU3RyaW5nLCBwYXlsb2FkOiBTdHJpbmcpOiBJbnQgewogICAgICAgIHZhbCBoYW5kbGUgPSBoYW5kbGVzLmluY3JlbWVudEFuZEdldCgpCiAgICAgICAgc2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgcmVwbGllc1toYW5kbGVdID0gdHJ5IHsKICAgICAgICAgICAgICAgIHR1cm4ud2l0aExvY2sgeyByZXBseShvcGVyYXRpb24sIHBheWxvYWQpIH0KICAgICAgICAgICAgfSBjYXRjaCAoZTogQ2FuY2VsbGF0aW9uRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBDQU5DRUxMRURfUkVQTFkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gaGFuZGxlCiAgICB9CgogICAgZnVuIHBvbGwoaGFuZGxlOiBJbnQpOiBTdHJpbmc/ID0gcmVwbGllcy5yZW1vdmUoaGFuZGxlKSA/OiBDQU5DRUxMRURfUkVQTFkudGFrZVVubGVzcyB7IHNjb3BlLmlzQWN0aXZlIH0KCiAgICBvdmVycmlkZSBmdW4gYWJvcnQoKSA9IHNjb3BlLmNhbmNlbCgpCgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biByZXBseShvcGVyYXRpb246IFN0cmluZywgcGF5bG9hZDogU3RyaW5nKTogU3RyaW5nID0gdHJ5IHsKICAgICAgICB2YWwgYXJndW1lbnRzID0gSnNvbi5wYXJzZVRvSnNvbkVsZW1lbnQocGF5bG9hZCkgYXM/IEpzb25PYmplY3QgPzogdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJUaGUgcmVxdWVzdCBpcyBub3QgYW4gb2JqZWN0IikKICAgICAgICBwaG9uZS5iZWdpbihjaGF0SWQpCiAgICAgICAgd2hlbiAob3BlcmF0aW9uKSB7CiAgICAgICAgICAgIEFDVCAtPiBhY3QoYXJndW1lbnRzKQogICAgICAgICAgICBTQ1JFRU4gLT4gc2NyZWVuKGFyZ3VtZW50cykKICAgICAgICAgICAgU0FZIC0+IHNheShhcmd1bWVudHMpCiAgICAgICAgICAgIGVsc2UgLT4gdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJVbmtub3duIG9wZXJhdGlvbiBcIiRvcGVyYXRpb25cIiIpCiAgICAgICAgfQogICAgfSBjYXRjaCAoZTogQ2FuY2VsbGF0aW9uRXhjZXB0aW9uKSB7CiAgICAgICAgdGhyb3cgZQogICAgfSBjYXRjaCAoZTogVG9vbEFyZ3VtZW50RXhjZXB0aW9uKSB7CiAgICAgICAgZmFpbHVyZShlLm1lc3NhZ2Uub3JFbXB0eSgpKQogICAgfSBjYXRjaCAoZTogU2VyaWFsaXphdGlvbkV4Y2VwdGlvbikgewogICAgICAgIGZhaWx1cmUoIlVucmVhZGFibGUgcmVxdWVzdDogJHtlLm1lc3NhZ2V9IikKICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgIGZhaWx1cmUoZS5tZXNzYWdlID86IGUuamF2YUNsYXNzLnNpbXBsZU5hbWUpCiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBhY3QoYXJndW1lbnRzOiBKc29uT2JqZWN0KTogU3RyaW5nIHsKICAgICAgICB2YWwgcmVwb3J0ID0gcGhvbmUucnVuKFBob25lUmVxdWVzdFBhcnNlci5wYXJzZShhcmd1bWVudHMpKSA/OiByZXR1cm4gZmFpbHVyZShQaG9uZUNvbnRyb2wuTk9UX0NPTk5FQ1RFRCkKICAgICAgICByZXR1cm4gYnVpbGRKc29uT2JqZWN0IHsKICAgICAgICAgICAgcHV0KCJvayIsICFyZXBvcnQuZmFpbGVkKQogICAgICAgICAgICBwdXQoInRleHQiLCByZXBvcnQucmVuZGVyKCkpCiAgICAgICAgICAgIHJlcG9ydC5zY3JlZW5DaGFuZ2VkPy5sZXQgeyBwdXQoImNoYW5nZWQiLCBpdCkgfQogICAgICAgICAgICByZXBvcnQub2JzZXJ2ZWQ/LmxldCB7IHB1dCgic2NyZWVuIiwgaXQpIH0KICAgICAgICB9LnRvU3RyaW5nKCkKICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIHNjcmVlbihhcmd1bWVudHM6IEpzb25PYmplY3QpOiBTdHJpbmcgewogICAgICAgIHZhbCBmaW5kID0gUGhvbmVSZXF1ZXN0UGFyc2VyLnNlbGVjdG9yKGFyZ3VtZW50cywgRklORCkKICAgICAgICB2YWwgcmVhZGluZyA9IHBob25lLnJlYWQoUGhvbmVTYXkuY2xlYW4oYXJndW1lbnRzLm9wdGlvbmFsU3RyaW5nKFNBWV9LRVkpKSwgYXJndW1lbnRzLm9wdGlvbmFsQm9vbGVhbihERVRBSUxFRCkgPzogZmFsc2UsIGZpbmQpCiAgICAgICAgICAgID86IHJldHVybiBmYWlsdXJlKFBob25lQ29udHJvbC5OT1RfQ09OTkVDVEVEKQogICAgICAgIHZhbCBzbmFwc2hvdCA9IHJlYWRpbmcuc25hcHNob3QKICAgICAgICB2YWwgc2hvd24gPSBpZiAoZmluZCA9PSBudWxsKSBzbmFwc2hvdC5lbGVtZW50cyBlbHNlIEVsZW1lbnRQaWNrZXIuZmlsdGVyKGZpbmQsIHNuYXBzaG90LmVsZW1lbnRzKQogICAgICAgIHJldHVybiBidWlsZEpzb25PYmplY3QgewogICAgICAgICAgICBwdXQoIm9rIiwgdHJ1ZSkKICAgICAgICAgICAgcHV0KCJhcHAiLCBzbmFwc2hvdC5wYWNrYWdlTmFtZSkKICAgICAgICAgICAgcHV0KCJ3aWR0aCIsIHNuYXBzaG90LnNjcmVlbldpZHRoKQogICAgICAgICAgICBwdXQoImhlaWdodCIsIHNuYXBzaG90LnNjcmVlbkhlaWdodCkKICAgICAgICAgICAgcHV0KCJ0ZXh0IiwgcmVhZGluZy50ZXh0KQogICAgICAgICAgICBwdXRKc29uQXJyYXkoImVsZW1lbnRzIikgeyBzaG93bi5mb3JFYWNoIHsgYWRkKGRlc2NyaWJlKGl0KSkgfSB9CiAgICAgICAgfS50b1N0cmluZygpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2F5KGFyZ3VtZW50czogSnNvbk9iamVjdCk6IFN0cmluZyB7CiAgICAgICAgdmFsIGNhcHRpb24gPSBQaG9uZVNheS5jbGVhbihhcmd1bWVudHMub3B0aW9uYWxTdHJpbmcoVEVYVCkpID86IHJldHVybiBmYWlsdXJlKCJUaGVyZSBpcyBub3RoaW5nIHRvIHNob3ciKQogICAgICAgIHBob25lLnNheShjYXB0aW9uKQogICAgICAgIHJldHVybiBidWlsZEpzb25PYmplY3QgeyBwdXQoIm9rIiwgdHJ1ZSkgfS50b1N0cmluZygpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGVzY3JpYmUoZWxlbWVudDogU2NyZWVuRWxlbWVudCk6IEpzb25PYmplY3QgPSBidWlsZEpzb25PYmplY3QgewogICAgICAgIHB1dCgibnVtYmVyIiwgZWxlbWVudC5udW1iZXIpCiAgICAgICAgcHV0KCJyb2xlIiwgZWxlbWVudC5yb2xlKQogICAgICAgIHB1dCgibGFiZWwiLCBlbGVtZW50LmxhYmVsKQogICAgICAgIHB1dCgieCIsIGVsZW1lbnQuYm91bmRzLmNlbnRlclgpCiAgICAgICAgcHV0KCJ5IiwgZWxlbWVudC5ib3VuZHMuY2VudGVyWSkKICAgICAgICBwdXQoImxlZnQiLCBlbGVtZW50LmJvdW5kcy5sZWZ0KQogICAgICAgIHB1dCgidG9wIiwgZWxlbWVudC5ib3VuZHMudG9wKQogICAgICAgIHB1dCgicmlnaHQiLCBlbGVtZW50LmJvdW5kcy5yaWdodCkKICAgICAgICBwdXQoImJvdHRvbSIsIGVsZW1lbnQuYm91bmRzLmJvdHRvbSkKICAgICAgICBwdXQoImNsaWNrYWJsZSIsIGVsZW1lbnQuY2xpY2thYmxlKQogICAgICAgIHB1dCgiZWRpdGFibGUiLCBlbGVtZW50LmVkaXRhYmxlKQogICAgICAgIHB1dCgic2Nyb2xsYWJsZSIsIGVsZW1lbnQuc2Nyb2xsYWJsZSkKICAgICAgICBwdXQoImNoZWNrZWQiLCBlbGVtZW50LmNoZWNrZWQpCiAgICAgICAgcHV0KCJmb2N1c2VkIiwgZWxlbWVudC5mb2N1c2VkKQogICAgICAgIHB1dCgiaWQiLCBlbGVtZW50LnZpZXdJZCkKICAgICAgICBwdXQoInBhcnRpYWwiLCBlbGVtZW50LnBhcnRpYWwpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZmFpbHVyZShtZXNzYWdlOiBTdHJpbmcpOiBTdHJpbmcgPSBidWlsZEpzb25PYmplY3QgewogICAgICAgIHB1dCgib2siLCBmYWxzZSkKICAgICAgICBwdXQoImVycm9yIiwgbWVzc2FnZSkKICAgIH0udG9TdHJpbmcoKQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBBQ1QgPSAiYWN0IgogICAgICAgIGNvbnN0IHZhbCBTQ1JFRU4gPSAic2NyZWVuIgogICAgICAgIGNvbnN0IHZhbCBTQVkgPSAic2F5IgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEZJTkQgPSAiZmluZCIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBERVRBSUxFRCA9ICJkZXRhaWxlZCIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBURVhUID0gInRleHQiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgU0FZX0tFWSA9ICJzYXkiCiAgICAgICAgcHJpdmF0ZSB2YWwgQ0FOQ0VMTEVEX1JFUExZID0gYnVpbGRKc29uT2JqZWN0IHsKICAgICAgICAgICAgcHV0KCJvayIsIGZhbHNlKQogICAgICAgICAgICBwdXQoImNhbmNlbGxlZCIsIHRydWUpCiAgICAgICAgICAgIHB1dCgiZXJyb3IiLCAiU3RvcHBlZCBieSB0aGUgdXNlciIpCiAgICAgICAgfS50b1N0cmluZygpCiAgICB9Cn0K
+package dev.huecoder.md3agent.tools.phone
+
+import dev.huecoder.md3agent.system.control.ElementPicker
+import dev.huecoder.md3agent.system.control.PhoneControl
+import dev.huecoder.md3agent.system.control.PhoneSay
+import dev.huecoder.md3agent.system.control.ScreenElement
+import dev.huecoder.md3agent.system.control.ScriptPhone
+import dev.huecoder.md3agent.system.python.ScriptBridge
+import dev.huecoder.md3agent.tools.ToolArgumentException
+import dev.huecoder.md3agent.tools.optionalBoolean
+import dev.huecoder.md3agent.tools.optionalString
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.cancel
+import kotlinx.coroutines.isActive
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.serialization.SerializationException
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.put
+import kotlinx.serialization.json.putJsonArray
+import java.util.concurrent.ConcurrentHashMap
+import java.util.concurrent.atomic.AtomicInteger
+
+class PhoneScriptBridge(
+    private val phone: ScriptPhone,
+    private val chatId: String,
+    dispatcher: CoroutineDispatcher = Dispatchers.Default,
+) : ScriptBridge {
+    private val scope = CoroutineScope(SupervisorJob() + dispatcher)
+    private val turn = Mutex()
+    private val replies = ConcurrentHashMap<Int, String>()
+    private val handles = AtomicInteger()
+
+    fun begin(operation: String, payload: String): Int {
+        val handle = handles.incrementAndGet()
+        scope.launch {
+            replies[handle] = try {
+                turn.withLock { reply(operation, payload) }
+            } catch (e: CancellationException) {
+                CANCELLED_REPLY
+            }
+        }
+        return handle
+    }
+
+    fun poll(handle: Int): String? = replies.remove(handle) ?: CANCELLED_REPLY.takeUnless { scope.isActive }
+
+    override fun abort() = scope.cancel()
+
+    private suspend fun reply(operation: String, payload: String): String = try {
+        val arguments = Json.parseToJsonElement(payload) as? JsonObject ?: throw ToolArgumentException("The request is not an object")
+        phone.begin(chatId)
+        when (operation) {
+            ACT -> act(arguments)
+            SCREEN -> screen(arguments)
+            SAY -> say(arguments)
+            else -> throw ToolArgumentException("Unknown operation \"$operation\"")
+        }
+    } catch (e: CancellationException) {
+        throw e
+    } catch (e: ToolArgumentException) {
+        failure(e.message.orEmpty())
+    } catch (e: SerializationException) {
+        failure("Unreadable request: ${e.message}")
+    } catch (e: Exception) {
+        failure(e.message ?: e.javaClass.simpleName)
+    }
+
+    private suspend fun act(arguments: JsonObject): String {
+        val report = phone.run(PhoneRequestParser.parse(arguments)) ?: return failure(PhoneControl.NOT_CONNECTED)
+        return buildJsonObject {
+            put("ok", !report.failed)
+            put("text", report.render())
+            report.screenChanged?.let { put("changed", it) }
+            report.observed?.let { put("screen", it) }
+        }.toString()
+    }
+
+    private suspend fun screen(arguments: JsonObject): String {
+        val find = PhoneRequestParser.selector(arguments, FIND)
+        val reading = phone.read(PhoneSay.clean(arguments.optionalString(SAY_KEY)), arguments.optionalBoolean(DETAILED) ?: false, find)
+            ?: return failure(PhoneControl.NOT_CONNECTED)
+        val snapshot = reading.snapshot
+        val shown = if (find == null) snapshot.elements else ElementPicker.filter(find, snapshot.elements)
+        return buildJsonObject {
+            put("ok", true)
+            put("app", snapshot.packageName)
+            put("width", snapshot.screenWidth)
+            put("height", snapshot.screenHeight)
+            put("text", reading.text)
+            putJsonArray("elements") { shown.forEach { add(describe(it)) } }
+        }.toString()
+    }
+
+    private fun say(arguments: JsonObject): String {
+        val caption = PhoneSay.clean(arguments.optionalString(TEXT)) ?: return failure("There is nothing to show")
+        phone.say(caption)
+        return buildJsonObject { put("ok", true) }.toString()
+    }
+
+    private fun describe(element: ScreenElement): JsonObject = buildJsonObject {
+        put("number", element.number)
+        put("role", element.role)
+        put("label", element.label)
+        put("x", element.bounds.centerX)
+        put("y", element.bounds.centerY)
+        put("left", element.bounds.left)
+        put("top", element.bounds.top)
+        put("right", element.bounds.right)
+        put("bottom", element.bounds.bottom)
+        put("clickable", element.clickable)
+        put("editable", element.editable)
+        put("scrollable", element.scrollable)
+        put("checked", element.checked)
+        put("focused", element.focused)
+        put("id", element.viewId)
+        put("partial", element.partial)
+    }
+
+    private fun failure(message: String): String = buildJsonObject {
+        put("ok", false)
+        put("error", message)
+    }.toString()
+
+    companion object {
+        const val ACT = "act"
+        const val SCREEN = "screen"
+        const val SAY = "say"
+        private const val FIND = "find"
+        private const val DETAILED = "detailed"
+        private const val TEXT = "text"
+        private const val SAY_KEY = "say"
+        private val CANCELLED_REPLY = buildJsonObject {
+            put("ok", false)
+            put("cancelled", true)
+            put("error", "Stopped by the user")
+        }.toString()
+    }
+}

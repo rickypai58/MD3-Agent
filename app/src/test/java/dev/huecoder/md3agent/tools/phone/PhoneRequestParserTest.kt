@@ -1,1 +1,199 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMucGhvbmUKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wuRWxlbWVudFNlbGVjdG9yCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wuR2xvYmFsS2V5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wuT2JzZXJ2ZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5jb250cm9sLlBob25lQWN0aW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wuU2NyZWVuUG9pbnQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5zeXN0ZW0uY29udHJvbC5Td2lwZURpcmVjdGlvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5jb250cm9sLlRhcmdldAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5jb250cm9sLldhaXRDb25kaXRpb24KaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC50b29scy5Ub29sQXJndW1lbnRFeGNlcHRpb24KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb24KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25PYmplY3QKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE51bGwKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VGhyb3dzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBQaG9uZVJlcXVlc3RQYXJzZXJUZXN0IHsKICAgIHByaXZhdGUgZnVuIHBhcnNlKGpzb246IFN0cmluZykgPSBQaG9uZVJlcXVlc3RQYXJzZXIucGFyc2UoSnNvbi5wYXJzZVRvSnNvbkVsZW1lbnQoanNvbikgYXMgSnNvbk9iamVjdCkKCiAgICBwcml2YXRlIGZ1biBzaW5nbGUoanNvbjogU3RyaW5nKTogUGhvbmVBY3Rpb24gPSBwYXJzZShqc29uKS5zdGVwcy5zaW5nbGUoKS5hY3Rpb24KCiAgICBAVGVzdAogICAgZnVuIGBhIHRhcCBieSBudW1iZXIga2VlcHMgd29ya2luZ2AoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKFBob25lQWN0aW9uLlRhcChUYXJnZXQuTnVtYmVyZWQoNSkpLCBzaW5nbGUoIiIieyJhY3Rpb24iOiJ0YXAiLCJlbGVtZW50Ijo1LCJzYXkiOiJ4In0iIiIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgdGFwIGJ5IHRleHQgbmVlZHMgbm8gbnVtYmVyYCgpIHsKICAgICAgICB2YWwgYWN0aW9uID0gc2luZ2xlKCIiInsiYWN0aW9uIjoidGFwIiwidGFyZ2V0Ijp7InRleHQiOiJXaS1GaSIsImV4YWN0Ijp0cnVlLCJpbmRleCI6Mn19IiIiKQoKICAgICAgICBhc3NlcnRFcXVhbHMoUGhvbmVBY3Rpb24uVGFwKFRhcmdldC5TZWxlY3RlZChFbGVtZW50U2VsZWN0b3IodGV4dCA9ICJXaS1GaSIsIGV4YWN0ID0gdHJ1ZSwgaW5kZXggPSAyKSkpLCBhY3Rpb24pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSB0YXAgd2l0aG91dCBhbnkgdGFyZ2V0IHNheXMgd2hhdCB0byBwYXNzYCgpIHsKICAgICAgICB2YWwgZXJyb3IgPSBhc3NlcnRUaHJvd3MoVG9vbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IHBhcnNlKCIiInsiYWN0aW9uIjoidGFwIn0iIiIpIH0KCiAgICAgICAgYXNzZXJ0VHJ1ZShlcnJvci5tZXNzYWdlISEuY29udGFpbnMoImVsZW1lbnQiKSkKICAgICAgICBhc3NlcnRUcnVlKGVycm9yLm1lc3NhZ2UhIS5jb250YWlucygidGFyZ2V0IikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBibGFuayB0YXJnZXQgaXMgcmVqZWN0ZWQgYW5kIGluZGV4ZXMgY291bnQgZnJvbSBvbmVgKCkgewogICAgICAgIGFzc2VydFRocm93cyhUb29sQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgcGFyc2UoIiIieyJhY3Rpb24iOiJ0YXAiLCJ0YXJnZXQiOnt9fSIiIikgfQogICAgICAgIGFzc2VydFRocm93cyhUb29sQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgcGFyc2UoIiIieyJhY3Rpb24iOiJ0YXAiLCJ0YXJnZXQiOnsidGV4dCI6ImEiLCJpbmRleCI6MH19IiIiKSB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdHlwaW5nIHRha2VzIHRoZSB0ZXh0IGFuZCBhbiBvcHRpb25hbCBmaWVsZGAoKSB7CiAgICAgICAgdmFsIGFjdGlvbiA9IHNpbmdsZSgiIiJ7ImFjdGlvbiI6InR5cGUiLCJ0ZXh0IjoiaGVsbG8iLCJzdWJtaXQiOnRydWUsInRhcmdldCI6eyJyb2xlIjoiSW5wdXQifX0iIiIpCgogICAgICAgIGFzc2VydEVxdWFscyhQaG9uZUFjdGlvbi5UeXBlKFRhcmdldC5TZWxlY3RlZChFbGVtZW50U2VsZWN0b3Iocm9sZSA9ICJJbnB1dCIpKSwgImhlbGxvIiwgdHJ1ZSksIGFjdGlvbikKICAgICAgICBhc3NlcnRFcXVhbHMoUGhvbmVBY3Rpb24uVHlwZShudWxsLCAiaGkiLCBmYWxzZSksIHNpbmdsZSgiIiJ7ImFjdGlvbiI6InR5cGUiLCJ0ZXh0IjoiaGkifSIiIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc2F5IGlzIGNsZWFuZWQgYW5kIGtlcHQgcGVyIHN0ZXBgKCkgewogICAgICAgIHZhbCByZXF1ZXN0ID0gcGFyc2UoIiIieyJhY3Rpb24iOiJwcmVzcyIsImtleSI6ImJhY2siLCJzYXkiOiIqKkdvaW5nIGJhY2sqKiJ9IiIiKQoKICAgICAgICBhc3NlcnRFcXVhbHMoIkdvaW5nIGJhY2siLCByZXF1ZXN0LnN0ZXBzLnNpbmdsZSgpLnNheSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB3YWl0X2ZvciBuZWVkcyBhIHRpbWVvdXQgaW4gcmFuZ2VgKCkgewogICAgICAgIGFzc2VydFRocm93cyhUb29sQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgcGFyc2UoIiIieyJhY3Rpb24iOiJ3YWl0X2ZvciIsImNvbmRpdGlvbiI6ImlkbGUifSIiIikgfQogICAgICAgIGFzc2VydFRocm93cyhUb29sQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgcGFyc2UoIiIieyJhY3Rpb24iOiJ3YWl0X2ZvciIsImNvbmRpdGlvbiI6ImlkbGUiLCJ0aW1lb3V0X21zIjo1MH0iIiIpIH0KICAgICAgICBhc3NlcnRUaHJvd3MoVG9vbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IHBhcnNlKCIiInsiYWN0aW9uIjoid2FpdF9mb3IiLCJjb25kaXRpb24iOiJpZGxlIiwidGltZW91dF9tcyI6MzEwMDB9IiIiKSB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBQaG9uZUFjdGlvbi5XYWl0Rm9yKFdhaXRDb25kaXRpb24uVGV4dFZpc2libGUoIkNvbm5lY3RlZCIpLCA4XzAwMCksCiAgICAgICAgICAgIHNpbmdsZSgiIiJ7ImFjdGlvbiI6IndhaXRfZm9yIiwiY29uZGl0aW9uIjoidGV4dF92aXNpYmxlIiwidGV4dCI6IkNvbm5lY3RlZCIsInRpbWVvdXRfbXMiOjgwMDB9IiIiKSwKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZXZlcnkgd2FpdCBjb25kaXRpb24gcGFyc2VzYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoV2FpdENvbmRpdGlvbi5UZXh0R29uZSgiTG9hZGluZyIpLCAoc2luZ2xlKCIiInsiYWN0aW9uIjoid2FpdF9mb3IiLCJjb25kaXRpb24iOiJ0ZXh0X2dvbmUiLCJ0ZXh0IjoiTG9hZGluZyIsInRpbWVvdXRfbXMiOjEwMDB9IiIiKSBhcyBQaG9uZUFjdGlvbi5XYWl0Rm9yKS5jb25kaXRpb24pCiAgICAgICAgYXNzZXJ0RXF1YWxzKFdhaXRDb25kaXRpb24uQXBwSW5Gcm9udCgic2V0dGluZ3MiKSwgKHNpbmdsZSgiIiJ7ImFjdGlvbiI6IndhaXRfZm9yIiwiY29uZGl0aW9uIjoiYXBwIiwiYXBwIjoic2V0dGluZ3MiLCJ0aW1lb3V0X21zIjoxMDAwfSIiIikgYXMgUGhvbmVBY3Rpb24uV2FpdEZvcikuY29uZGl0aW9uKQogICAgICAgIGFzc2VydEVxdWFscyhXYWl0Q29uZGl0aW9uLklkbGUoKSwgKHNpbmdsZSgiIiJ7ImFjdGlvbiI6IndhaXRfZm9yIiwiY29uZGl0aW9uIjoiaWRsZSIsInRpbWVvdXRfbXMiOjEwMDB9IiIiKSBhcyBQaG9uZUFjdGlvbi5XYWl0Rm9yKS5jb25kaXRpb24pCiAgICAgICAgYXNzZXJ0RXF1YWxzKFdhaXRDb25kaXRpb24uU2NyZWVuQ2hhbmdlZCwgKHNpbmdsZSgiIiJ7ImFjdGlvbiI6IndhaXRfZm9yIiwiY29uZGl0aW9uIjoic2NyZWVuX2NoYW5nZWQiLCJ0aW1lb3V0X21zIjoxMDAwfSIiIikgYXMgUGhvbmVBY3Rpb24uV2FpdEZvcikuY29uZGl0aW9uKQogICAgICAgIGFzc2VydFRocm93cyhUb29sQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgcGFyc2UoIiIieyJhY3Rpb24iOiJ3YWl0X2ZvciIsImNvbmRpdGlvbiI6InNvb24iLCJ0aW1lb3V0X21zIjoxMDAwfSIiIikgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHNjcm9sbF90byB0YWtlcyBhIHRhcmdldCwgYW4gb3B0aW9uYWwgZGlyZWN0aW9uIGFuZCBhIGNhcHBlZCBzd2lwZSBjb3VudGAoKSB7CiAgICAgICAgdmFsIGFjdGlvbiA9IHNpbmdsZSgiIiJ7ImFjdGlvbiI6InNjcm9sbF90byIsInRhcmdldCI6eyJ0ZXh0IjoiV2ktRmkifSwibWF4X3N3aXBlcyI6OTl9IiIiKSBhcyBQaG9uZUFjdGlvbi5TY3JvbGxUbwoKICAgICAgICBhc3NlcnRFcXVhbHMoRWxlbWVudFNlbGVjdG9yKHRleHQgPSAiV2ktRmkiKSwgYWN0aW9uLnNlbGVjdG9yKQogICAgICAgIGFzc2VydE51bGwoYWN0aW9uLmRpcmVjdGlvbikKICAgICAgICBhc3NlcnRFcXVhbHMoUGhvbmVSZXF1ZXN0UGFyc2VyLk1BWF9TV0lQRVMsIGFjdGlvbi5tYXhTd2lwZXMpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFBob25lUmVxdWVzdFBhcnNlci5ERUZBVUxUX01BWF9TV0lQRVMsIChzaW5nbGUoIiIieyJhY3Rpb24iOiJzY3JvbGxfdG8iLCJ0YXJnZXQiOnsiaWQiOiJ0aXRsZSJ9fSIiIikgYXMgUGhvbmVBY3Rpb24uU2Nyb2xsVG8pLm1heFN3aXBlcykKICAgICAgICBhc3NlcnRUaHJvd3MoVG9vbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IHBhcnNlKCIiInsiYWN0aW9uIjoic2Nyb2xsX3RvIn0iIiIpIH0KICAgICAgICBhc3NlcnRUaHJvd3MoVG9vbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IHBhcnNlKCIiInsiYWN0aW9uIjoic2Nyb2xsX3RvIiwidGFyZ2V0Ijp7InRleHQiOiJhIn0sImRpcmVjdGlvbiI6InVwX2xlZnQifSIiIikgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHNjcm9sbCBhY2NlcHRzIG9ubHkgc3RyYWlnaHQgZGlyZWN0aW9uc2AoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKFBob25lQWN0aW9uLlNjcm9sbChudWxsLCBTd2lwZURpcmVjdGlvbi5ET1dOKSwgc2luZ2xlKCIiInsiYWN0aW9uIjoic2Nyb2xsIiwiZGlyZWN0aW9uIjoiZG93biJ9IiIiKSkKICAgICAgICBhc3NlcnRUaHJvd3MoVG9vbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IHBhcnNlKCIiInsiYWN0aW9uIjoic2Nyb2xsIiwiZGlyZWN0aW9uIjoiZG93bl9sZWZ0In0iIiIpIH0KICAgICAgICBhc3NlcnRUaHJvd3MoVG9vbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IHBhcnNlKCIiInsiYWN0aW9uIjoic2Nyb2xsIn0iIiIpIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIHN3aXBlIHRha2VzIGEgZGlyZWN0aW9uIHdpdGggZGlhZ29uYWxzIG9yIHR3byBwb2ludHNgKCkgewogICAgICAgIHZhbCBieURpcmVjdGlvbiA9IHNpbmdsZSgiIiJ7ImFjdGlvbiI6InN3aXBlIiwiZGlyZWN0aW9uIjoidXBfcmlnaHQiLCJkaXN0YW5jZSI6MC41LCJkdXJhdGlvbl9tcyI6NTAwfSIiIikgYXMgUGhvbmVBY3Rpb24uU3dpcGUKICAgICAgICBhc3NlcnRFcXVhbHMoU3dpcGVEaXJlY3Rpb24uVVBfUklHSFQsIGJ5RGlyZWN0aW9uLnNwZWMuZGlyZWN0aW9uKQogICAgICAgIGFzc2VydEVxdWFscygwLjVmLCBieURpcmVjdGlvbi5zcGVjLmRpc3RhbmNlKQogICAgICAgIGFzc2VydEVxdWFscyg1MDBMLCBieURpcmVjdGlvbi5zcGVjLmR1cmF0aW9uTXMpCgogICAgICAgIHZhbCBieVBvaW50cyA9IHNpbmdsZSgiIiJ7ImFjdGlvbiI6InN3aXBlIiwiZnJvbSI6eyJ4IjoxMDAsInkiOjkwMH0sInRvIjp7IngiOjEwMCwieSI6MzAwfX0iIiIpIGFzIFBob25lQWN0aW9uLlN3aXBlCiAgICAgICAgYXNzZXJ0RXF1YWxzKFNjcmVlblBvaW50KDEwMCwgOTAwKSwgYnlQb2ludHMuc3BlYy5mcm9tKQogICAgICAgIGFzc2VydEVxdWFscyhTY3JlZW5Qb2ludCgxMDAsIDMwMCksIGJ5UG9pbnRzLnNwZWMudG8pCgogICAgICAgIGFzc2VydFRocm93cyhUb29sQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgcGFyc2UoIiIieyJhY3Rpb24iOiJzd2lwZSJ9IiIiKSB9CiAgICAgICAgYXNzZXJ0VGhyb3dzKFRvb2xBcmd1bWVudEV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgeyBwYXJzZSgiIiJ7ImFjdGlvbiI6InN3aXBlIiwiZnJvbSI6eyJ4IjoxLCJ5IjoyfX0iIiIpIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzd2lwZSBkaXN0YW5jZSBhbmQgZHVyYXRpb24gYXJlIGNsYW1wZWRgKCkgewogICAgICAgIHZhbCBhY3Rpb24gPSBzaW5nbGUoIiIieyJhY3Rpb24iOiJzd2lwZSIsImRpcmVjdGlvbiI6InVwIiwiZGlzdGFuY2UiOjUsImR1cmF0aW9uX21zIjoxfSIiIikgYXMgUGhvbmVBY3Rpb24uU3dpcGUKCiAgICAgICAgYXNzZXJ0RXF1YWxzKFBob25lUmVxdWVzdFBhcnNlci5NQVhfRElTVEFOQ0UsIGFjdGlvbi5zcGVjLmRpc3RhbmNlKQogICAgICAgIGFzc2VydEVxdWFscyhQaG9uZVJlcXVlc3RQYXJzZXIuTUlOX0RVUkFUSU9OX01TLnRvTG9uZygpLCBhY3Rpb24uc3BlYy5kdXJhdGlvbk1zKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgZHJhZyBuZWVkcyBhIHBhdGggb2YgcG9pbnRzYCgpIHsKICAgICAgICB2YWwgYWN0aW9uID0gc2luZ2xlKCIiInsiYWN0aW9uIjoiZHJhZyIsInBhdGgiOlt7IngiOjEwLCJ5IjoyMH0seyJ4IjozMCwieSI6NDB9LHsieCI6NTAsInkiOjYwfV0sImR1cmF0aW9uX21zIjo5MDB9IiIiKSBhcyBQaG9uZUFjdGlvbi5EcmFnCgogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoU2NyZWVuUG9pbnQoMTAsIDIwKSwgU2NyZWVuUG9pbnQoMzAsIDQwKSwgU2NyZWVuUG9pbnQoNTAsIDYwKSksIGFjdGlvbi5wYXRoKQogICAgICAgIGFzc2VydEVxdWFscyg5MDBMLCBhY3Rpb24uZHVyYXRpb25NcykKICAgICAgICBhc3NlcnRUaHJvd3MoVG9vbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IHBhcnNlKCIiInsiYWN0aW9uIjoiZHJhZyIsInBhdGgiOlt7IngiOjEwLCJ5IjoyMH1dfSIiIikgfQogICAgICAgIGFzc2VydFRocm93cyhUb29sQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgcGFyc2UoIiIieyJhY3Rpb24iOiJkcmFnIn0iIiIpIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIGJhdGNoIHBhcnNlcyBlYWNoIHN0ZXAgd2l0aCBpdHMgb3duIHNheWAoKSB7CiAgICAgICAgdmFsIHJlcXVlc3QgPSBwYXJzZSgKICAgICAgICAgICAgIiIieyJzYXkiOiJDb25uZWN0aW5nIHRvIFdpLUZpIiwib2JzZXJ2ZSI6ImNoYW5nZXMiLCJzdGVwcyI6WwogICAgICAgICAgICAgICAgeyJhY3Rpb24iOiJvcGVuX2FwcCIsImFwcCI6IlNldHRpbmdzIiwic2F5IjoiT3BlbmluZyBTZXR0aW5ncyJ9LAogICAgICAgICAgICAgICAgeyJhY3Rpb24iOiJ0YXAiLCJ0YXJnZXQiOnsidGV4dCI6Ik5ldHdvcmsifX0sCiAgICAgICAgICAgICAgICB7ImFjdGlvbiI6InNjcm9sbF90byIsInRhcmdldCI6eyJ0ZXh0IjoiV2ktRmkifX0sCiAgICAgICAgICAgICAgICB7ImFjdGlvbiI6IndhaXRfZm9yIiwiY29uZGl0aW9uIjoidGV4dF92aXNpYmxlIiwidGV4dCI6IkNvbm5lY3RlZCIsInRpbWVvdXRfbXMiOjUwMDB9CiAgICAgICAgICAgIF19IiIiLAogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDQsIHJlcXVlc3Quc3RlcHMuc2l6ZSkKICAgICAgICBhc3NlcnRFcXVhbHMoT2JzZXJ2ZS5DSEFOR0VTLCByZXF1ZXN0Lm9ic2VydmUpCiAgICAgICAgYXNzZXJ0VHJ1ZShyZXF1ZXN0LnN0b3BPbkVycm9yKQogICAgICAgIGFzc2VydEVxdWFscygiT3BlbmluZyBTZXR0aW5ncyIsIHJlcXVlc3Quc3RlcHNbMF0uc2F5KQogICAgICAgIGFzc2VydE51bGwocmVxdWVzdC5zdGVwc1sxXS5zYXkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFBob25lQWN0aW9uLk9wZW5BcHAoIlNldHRpbmdzIiksIHJlcXVlc3Quc3RlcHNbMF0uYWN0aW9uKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgYmF0Y2ggY2FuIGNhcnJ5IG9uIGFmdGVyIGEgZmFpbHVyZWAoKSB7CiAgICAgICAgdmFsIHJlcXVlc3QgPSBwYXJzZSgiIiJ7Im9uX2Vycm9yIjoiY29udGludWUiLCJzdGVwcyI6W3siYWN0aW9uIjoicHJlc3MiLCJrZXkiOiJiYWNrIn1dfSIiIikKCiAgICAgICAgYXNzZXJ0RmFsc2UocmVxdWVzdC5zdG9wT25FcnJvcikKICAgICAgICBhc3NlcnRFcXVhbHMoUGhvbmVBY3Rpb24uUHJlc3MoR2xvYmFsS2V5LkJBQ0spLCByZXF1ZXN0LnN0ZXBzLnNpbmdsZSgpLmFjdGlvbikKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBiYXRjaGVzIGFyZSBib3VuZGVkIGFuZCBjYW5ub3QgbmVzdGAoKSB7CiAgICAgICAgYXNzZXJ0VGhyb3dzKFRvb2xBcmd1bWVudEV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgeyBwYXJzZSgiIiJ7InN0ZXBzIjpbXX0iIiIpIH0KICAgICAgICB2YWwgZWxldmVuID0gKDEuLjExKS5qb2luVG9TdHJpbmcoIiwiKSB7ICIiInsiYWN0aW9uIjoicHJlc3MiLCJrZXkiOiJiYWNrIn0iIiIgfQogICAgICAgIGFzc2VydFRocm93cyhUb29sQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgcGFyc2UoIiIieyJzdGVwcyI6WyRlbGV2ZW5dfSIiIikgfQogICAgICAgIGFzc2VydFRocm93cyhUb29sQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgcGFyc2UoIiIieyJzdGVwcyI6W3siYWN0aW9uIjoicHJlc3MiLCJrZXkiOiJiYWNrIiwic3RlcHMiOltdfV19IiIiKSB9CiAgICAgICAgYXNzZXJ0VGhyb3dzKFRvb2xBcmd1bWVudEV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgeyBwYXJzZSgiIiJ7InN0ZXBzIjpbInRhcCJdfSIiIikgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHdpdGhvdXQgYWN0aW9uIG9yIHN0ZXBzIHRoZXJlIGlzIG5vdGhpbmcgdG8gZG9gKCkgewogICAgICAgIGFzc2VydFRocm93cyhUb29sQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgcGFyc2UoIiIieyJzYXkiOiJoZWxsbyJ9IiIiKSB9CiAgICAgICAgYXNzZXJ0VGhyb3dzKFRvb2xBcmd1bWVudEV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgeyBwYXJzZSgiIiJ7ImFjdGlvbiI6ImRhbmNlIn0iIiIpIH0KICAgICAgICBhc3NlcnRUaHJvd3MoVG9vbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IHBhcnNlKCIiInsiYWN0aW9uIjoidGFwIiwiZWxlbWVudCI6MSwib2JzZXJ2ZSI6ImV2ZXJ5dGhpbmcifSIiIikgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHdhaXRpbmcgYSBmaXhlZCB0aW1lIGlzIGNsYW1wZWRgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhQaG9uZUFjdGlvbi5XYWl0KDEwXzAwMCksIHNpbmdsZSgiIiJ7ImFjdGlvbiI6IndhaXQiLCJtcyI6OTk5OTk5fSIiIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFBob25lQWN0aW9uLldhaXQoMTAwKSwgc2luZ2xlKCIiInsiYWN0aW9uIjoid2FpdCIsIm1zIjoxfSIiIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFBob25lQWN0aW9uLldhaXQoMV81MDApLCBzaW5nbGUoIiIieyJhY3Rpb24iOiJ3YWl0In0iIiIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGZpbmQgcmVhZHMgYSBzZWxlY3RvciB1bmRlciBpdHMgb3duIGtleWAoKSB7CiAgICAgICAgdmFsIGFyZ3VtZW50cyA9IEpzb24ucGFyc2VUb0pzb25FbGVtZW50KCIiInsiZmluZCI6eyJ0ZXh0IjoiV2ktRmkiLCJyb2xlIjoiU3dpdGNoIn0sInRhcmdldCI6eyJpZCI6IngifX0iIiIpIGFzIEpzb25PYmplY3QKCiAgICAgICAgYXNzZXJ0RXF1YWxzKEVsZW1lbnRTZWxlY3Rvcih0ZXh0ID0gIldpLUZpIiwgcm9sZSA9ICJTd2l0Y2giKSwgUGhvbmVSZXF1ZXN0UGFyc2VyLnNlbGVjdG9yKGFyZ3VtZW50cywgImZpbmQiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoRWxlbWVudFNlbGVjdG9yKGlkID0gIngiKSwgUGhvbmVSZXF1ZXN0UGFyc2VyLnNlbGVjdG9yKGFyZ3VtZW50cykpCiAgICAgICAgYXNzZXJ0TnVsbChQaG9uZVJlcXVlc3RQYXJzZXIuc2VsZWN0b3IoSnNvbi5wYXJzZVRvSnNvbkVsZW1lbnQoIiIie30iIiIpIGFzIEpzb25PYmplY3QsICJmaW5kIikpCiAgICAgICAgdmFsIGJsYW5rID0gYXNzZXJ0VGhyb3dzKFRvb2xBcmd1bWVudEV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgeyBQaG9uZVJlcXVlc3RQYXJzZXIuc2VsZWN0b3IoSnNvbi5wYXJzZVRvSnNvbkVsZW1lbnQoIiIieyJmaW5kIjp7ImV4YWN0Ijp0cnVlfX0iIiIpIGFzIEpzb25PYmplY3QsICJmaW5kIikgfQogICAgICAgIGFzc2VydFRydWUoYmxhbmsubWVzc2FnZSEhLnN0YXJ0c1dpdGgoImZpbmQiKSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.tools.phone
+
+import dev.huecoder.md3agent.system.control.ElementSelector
+import dev.huecoder.md3agent.system.control.GlobalKey
+import dev.huecoder.md3agent.system.control.Observe
+import dev.huecoder.md3agent.system.control.PhoneAction
+import dev.huecoder.md3agent.system.control.ScreenPoint
+import dev.huecoder.md3agent.system.control.SwipeDirection
+import dev.huecoder.md3agent.system.control.Target
+import dev.huecoder.md3agent.system.control.WaitCondition
+import dev.huecoder.md3agent.tools.ToolArgumentException
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonObject
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertThrows
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class PhoneRequestParserTest {
+    private fun parse(json: String) = PhoneRequestParser.parse(Json.parseToJsonElement(json) as JsonObject)
+
+    private fun single(json: String): PhoneAction = parse(json).steps.single().action
+
+    @Test
+    fun `a tap by number keeps working`() {
+        assertEquals(PhoneAction.Tap(Target.Numbered(5)), single("""{"action":"tap","element":5,"say":"x"}"""))
+    }
+
+    @Test
+    fun `a tap by text needs no number`() {
+        val action = single("""{"action":"tap","target":{"text":"Wi-Fi","exact":true,"index":2}}""")
+
+        assertEquals(PhoneAction.Tap(Target.Selected(ElementSelector(text = "Wi-Fi", exact = true, index = 2))), action)
+    }
+
+    @Test
+    fun `a tap without any target says what to pass`() {
+        val error = assertThrows(ToolArgumentException::class.java) { parse("""{"action":"tap"}""") }
+
+        assertTrue(error.message!!.contains("element"))
+        assertTrue(error.message!!.contains("target"))
+    }
+
+    @Test
+    fun `a blank target is rejected and indexes count from one`() {
+        assertThrows(ToolArgumentException::class.java) { parse("""{"action":"tap","target":{}}""") }
+        assertThrows(ToolArgumentException::class.java) { parse("""{"action":"tap","target":{"text":"a","index":0}}""") }
+    }
+
+    @Test
+    fun `typing takes the text and an optional field`() {
+        val action = single("""{"action":"type","text":"hello","submit":true,"target":{"role":"Input"}}""")
+
+        assertEquals(PhoneAction.Type(Target.Selected(ElementSelector(role = "Input")), "hello", true), action)
+        assertEquals(PhoneAction.Type(null, "hi", false), single("""{"action":"type","text":"hi"}"""))
+    }
+
+    @Test
+    fun `say is cleaned and kept per step`() {
+        val request = parse("""{"action":"press","key":"back","say":"**Going back**"}""")
+
+        assertEquals("Going back", request.steps.single().say)
+    }
+
+    @Test
+    fun `wait_for needs a timeout in range`() {
+        assertThrows(ToolArgumentException::class.java) { parse("""{"action":"wait_for","condition":"idle"}""") }
+        assertThrows(ToolArgumentException::class.java) { parse("""{"action":"wait_for","condition":"idle","timeout_ms":50}""") }
+        assertThrows(ToolArgumentException::class.java) { parse("""{"action":"wait_for","condition":"idle","timeout_ms":31000}""") }
+        assertEquals(
+            PhoneAction.WaitFor(WaitCondition.TextVisible("Connected"), 8_000),
+            single("""{"action":"wait_for","condition":"text_visible","text":"Connected","timeout_ms":8000}"""),
+        )
+    }
+
+    @Test
+    fun `every wait condition parses`() {
+        assertEquals(WaitCondition.TextGone("Loading"), (single("""{"action":"wait_for","condition":"text_gone","text":"Loading","timeout_ms":1000}""") as PhoneAction.WaitFor).condition)
+        assertEquals(WaitCondition.AppInFront("settings"), (single("""{"action":"wait_for","condition":"app","app":"settings","timeout_ms":1000}""") as PhoneAction.WaitFor).condition)
+        assertEquals(WaitCondition.Idle(), (single("""{"action":"wait_for","condition":"idle","timeout_ms":1000}""") as PhoneAction.WaitFor).condition)
+        assertEquals(WaitCondition.ScreenChanged, (single("""{"action":"wait_for","condition":"screen_changed","timeout_ms":1000}""") as PhoneAction.WaitFor).condition)
+        assertThrows(ToolArgumentException::class.java) { parse("""{"action":"wait_for","condition":"soon","timeout_ms":1000}""") }
+    }
+
+    @Test
+    fun `scroll_to takes a target, an optional direction and a capped swipe count`() {
+        val action = single("""{"action":"scroll_to","target":{"text":"Wi-Fi"},"max_swipes":99}""") as PhoneAction.ScrollTo
+
+        assertEquals(ElementSelector(text = "Wi-Fi"), action.selector)
+        assertNull(action.direction)
+        assertEquals(PhoneRequestParser.MAX_SWIPES, action.maxSwipes)
+        assertEquals(PhoneRequestParser.DEFAULT_MAX_SWIPES, (single("""{"action":"scroll_to","target":{"id":"title"}}""") as PhoneAction.ScrollTo).maxSwipes)
+        assertThrows(ToolArgumentException::class.java) { parse("""{"action":"scroll_to"}""") }
+        assertThrows(ToolArgumentException::class.java) { parse("""{"action":"scroll_to","target":{"text":"a"},"direction":"up_left"}""") }
+    }
+
+    @Test
+    fun `scroll accepts only straight directions`() {
+        assertEquals(PhoneAction.Scroll(null, SwipeDirection.DOWN), single("""{"action":"scroll","direction":"down"}"""))
+        assertThrows(ToolArgumentException::class.java) { parse("""{"action":"scroll","direction":"down_left"}""") }
+        assertThrows(ToolArgumentException::class.java) { parse("""{"action":"scroll"}""") }
+    }
+
+    @Test
+    fun `a swipe takes a direction with diagonals or two points`() {
+        val byDirection = single("""{"action":"swipe","direction":"up_right","distance":0.5,"duration_ms":500}""") as PhoneAction.Swipe
+        assertEquals(SwipeDirection.UP_RIGHT, byDirection.spec.direction)
+        assertEquals(0.5f, byDirection.spec.distance)
+        assertEquals(500L, byDirection.spec.durationMs)
+
+        val byPoints = single("""{"action":"swipe","from":{"x":100,"y":900},"to":{"x":100,"y":300}}""") as PhoneAction.Swipe
+        assertEquals(ScreenPoint(100, 900), byPoints.spec.from)
+        assertEquals(ScreenPoint(100, 300), byPoints.spec.to)
+
+        assertThrows(ToolArgumentException::class.java) { parse("""{"action":"swipe"}""") }
+        assertThrows(ToolArgumentException::class.java) { parse("""{"action":"swipe","from":{"x":1,"y":2}}""") }
+    }
+
+    @Test
+    fun `swipe distance and duration are clamped`() {
+        val action = single("""{"action":"swipe","direction":"up","distance":5,"duration_ms":1}""") as PhoneAction.Swipe
+
+        assertEquals(PhoneRequestParser.MAX_DISTANCE, action.spec.distance)
+        assertEquals(PhoneRequestParser.MIN_DURATION_MS.toLong(), action.spec.durationMs)
+    }
+
+    @Test
+    fun `a drag needs a path of points`() {
+        val action = single("""{"action":"drag","path":[{"x":10,"y":20},{"x":30,"y":40},{"x":50,"y":60}],"duration_ms":900}""") as PhoneAction.Drag
+
+        assertEquals(listOf(ScreenPoint(10, 20), ScreenPoint(30, 40), ScreenPoint(50, 60)), action.path)
+        assertEquals(900L, action.durationMs)
+        assertThrows(ToolArgumentException::class.java) { parse("""{"action":"drag","path":[{"x":10,"y":20}]}""") }
+        assertThrows(ToolArgumentException::class.java) { parse("""{"action":"drag"}""") }
+    }
+
+    @Test
+    fun `a batch parses each step with its own say`() {
+        val request = parse(
+            """{"say":"Connecting to Wi-Fi","observe":"changes","steps":[
+                {"action":"open_app","app":"Settings","say":"Opening Settings"},
+                {"action":"tap","target":{"text":"Network"}},
+                {"action":"scroll_to","target":{"text":"Wi-Fi"}},
+                {"action":"wait_for","condition":"text_visible","text":"Connected","timeout_ms":5000}
+            ]}""",
+        )
+
+        assertEquals(4, request.steps.size)
+        assertEquals(Observe.CHANGES, request.observe)
+        assertTrue(request.stopOnError)
+        assertEquals("Opening Settings", request.steps[0].say)
+        assertNull(request.steps[1].say)
+        assertEquals(PhoneAction.OpenApp("Settings"), request.steps[0].action)
+    }
+
+    @Test
+    fun `a batch can carry on after a failure`() {
+        val request = parse("""{"on_error":"continue","steps":[{"action":"press","key":"back"}]}""")
+
+        assertFalse(request.stopOnError)
+        assertEquals(PhoneAction.Press(GlobalKey.BACK), request.steps.single().action)
+    }
+
+    @Test
+    fun `batches are bounded and cannot nest`() {
+        assertThrows(ToolArgumentException::class.java) { parse("""{"steps":[]}""") }
+        val eleven = (1..11).joinToString(",") { """{"action":"press","key":"back"}""" }
+        assertThrows(ToolArgumentException::class.java) { parse("""{"steps":[$eleven]}""") }
+        assertThrows(ToolArgumentException::class.java) { parse("""{"steps":[{"action":"press","key":"back","steps":[]}]}""") }
+        assertThrows(ToolArgumentException::class.java) { parse("""{"steps":["tap"]}""") }
+    }
+
+    @Test
+    fun `without action or steps there is nothing to do`() {
+        assertThrows(ToolArgumentException::class.java) { parse("""{"say":"hello"}""") }
+        assertThrows(ToolArgumentException::class.java) { parse("""{"action":"dance"}""") }
+        assertThrows(ToolArgumentException::class.java) { parse("""{"action":"tap","element":1,"observe":"everything"}""") }
+    }
+
+    @Test
+    fun `waiting a fixed time is clamped`() {
+        assertEquals(PhoneAction.Wait(10_000), single("""{"action":"wait","ms":999999}"""))
+        assertEquals(PhoneAction.Wait(100), single("""{"action":"wait","ms":1}"""))
+        assertEquals(PhoneAction.Wait(1_500), single("""{"action":"wait"}"""))
+    }
+
+    @Test
+    fun `find reads a selector under its own key`() {
+        val arguments = Json.parseToJsonElement("""{"find":{"text":"Wi-Fi","role":"Switch"},"target":{"id":"x"}}""") as JsonObject
+
+        assertEquals(ElementSelector(text = "Wi-Fi", role = "Switch"), PhoneRequestParser.selector(arguments, "find"))
+        assertEquals(ElementSelector(id = "x"), PhoneRequestParser.selector(arguments))
+        assertNull(PhoneRequestParser.selector(Json.parseToJsonElement("""{}""") as JsonObject, "find"))
+        val blank = assertThrows(ToolArgumentException::class.java) { PhoneRequestParser.selector(Json.parseToJsonElement("""{"find":{"exact":true}}""") as JsonObject, "find") }
+        assertTrue(blank.message!!.startsWith("find"))
+    }
+}

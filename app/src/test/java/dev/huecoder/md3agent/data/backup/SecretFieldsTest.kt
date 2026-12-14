@@ -1,1 +1,32 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5iYWNrdXAKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFNlY3JldEZpZWxkc1Rlc3QgewogICAgcHJpdmF0ZSB2YWwgcHJvdmlkZXJzID0gIiIiW3siaWQiOiJhIiwibmFtZSI6Ik9uZSIsImFwaUtleSI6InNrLW9uZSIsImV4dHJhSGVhZGVycyI6W3sibmFtZSI6IlgtQXBpLUtleSIsInZhbHVlIjoiaDEifSx7Im5hbWUiOiJBY2NlcHQiLCJ2YWx1ZSI6Impzb24ifV19LHsiaWQiOiJiIiwibmFtZSI6IlR3byIsImFwaUtleSI6InNrLXR3byJ9XSIiIgoKICAgIEBUZXN0CiAgICBmdW4gc3RyaXBCbGFua3NLZXlzQW5kU2VjcmV0SGVhZGVyc09ubHkoKSB7CiAgICAgICAgdmFsIHN0cmlwcGVkID0gU2VjcmV0RmllbGRzLnN0cmlwKHByb3ZpZGVycykKICAgICAgICBhc3NlcnRGYWxzZSgic2stb25lIiBpbiBzdHJpcHBlZCkKICAgICAgICBhc3NlcnRGYWxzZSgic2stdHdvIiBpbiBzdHJpcHBlZCkKICAgICAgICBhc3NlcnRGYWxzZSgiaDEiIGluIHN0cmlwcGVkKQogICAgICAgIGFzc2VydEVxdWFscyh0cnVlLCAianNvbiIgaW4gc3RyaXBwZWQgJiYgIk9uZSIgaW4gc3RyaXBwZWQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBmaWxsUmVzdG9yZXNDdXJyZW50U2VjcmV0c0J5SWQoKSB7CiAgICAgICAgdmFsIHN0cmlwcGVkID0gU2VjcmV0RmllbGRzLnN0cmlwKHByb3ZpZGVycykKICAgICAgICB2YWwgY3VycmVudCA9IHByb3ZpZGVycy5yZXBsYWNlKCJzay1vbmUiLCAic2stbmV3IikucmVwbGFjZSgiaDEiLCAiaDIiKQogICAgICAgIHZhbCBmaWxsZWQgPSBTZWNyZXRGaWVsZHMuZmlsbChzdHJpcHBlZCwgY3VycmVudCkKICAgICAgICBhc3NlcnRFcXVhbHModHJ1ZSwgInNrLW5ldyIgaW4gZmlsbGVkICYmICJzay10d28iIGluIGZpbGxlZCAmJiAiaDIiIGluIGZpbGxlZCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHBsYWluVmFsdWVzUGFzc1Rocm91Z2goKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKCI2ZjFjLXV1aWQiLCBTZWNyZXRGaWVsZHMuc3RyaXAoIjZmMWMtdXVpZCIpKQogICAgICAgIGFzc2VydEVxdWFscygidHJ1ZSIsIFNlY3JldEZpZWxkcy5maWxsKCJ0cnVlIiwgbnVsbCkpCiAgICB9Cn0K
+package dev.huecoder.md3agent.data.backup
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Test
+
+class SecretFieldsTest {
+    private val providers = """[{"id":"a","name":"One","apiKey":"sk-one","extraHeaders":[{"name":"X-Api-Key","value":"h1"},{"name":"Accept","value":"json"}]},{"id":"b","name":"Two","apiKey":"sk-two"}]"""
+
+    @Test
+    fun stripBlanksKeysAndSecretHeadersOnly() {
+        val stripped = SecretFields.strip(providers)
+        assertFalse("sk-one" in stripped)
+        assertFalse("sk-two" in stripped)
+        assertFalse("h1" in stripped)
+        assertEquals(true, "json" in stripped && "One" in stripped)
+    }
+
+    @Test
+    fun fillRestoresCurrentSecretsById() {
+        val stripped = SecretFields.strip(providers)
+        val current = providers.replace("sk-one", "sk-new").replace("h1", "h2")
+        val filled = SecretFields.fill(stripped, current)
+        assertEquals(true, "sk-new" in filled && "sk-two" in filled && "h2" in filled)
+    }
+
+    @Test
+    fun plainValuesPassThrough() {
+        assertEquals("6f1c-uuid", SecretFields.strip("6f1c-uuid"))
+        assertEquals("true", SecretFields.fill("true", null))
+    }
+}

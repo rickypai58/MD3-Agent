@@ -1,1 +1,180 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5pc1N5c3RlbUluRGFya1RoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5zaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFNoYXBlcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU3VyZmFjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMudG9TaGFwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLlNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLnZlY3Rvci5JbWFnZVZlY3RvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LkRwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmdyYXBoaWNzLnNoYXBlcy5Sb3VuZGVkUG9seWdvbgppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5NYXRlcmlhbFN5bWJvbHMKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5CdWdfcmVwb3J0CmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuQnVpbGQKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5DYWxjdWxhdGUKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5DYWxlbmRhcl9tb250aAppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkNhcmRpb2xvZ3kKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5DZWxlYnJhdGlvbgppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkNoYXQKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5DaGVmX2hhdAppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkNvZGUKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5EZXNjcmlwdGlvbgppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkRpcmVjdGlvbnNfY2FyCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuRWNvCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuRWRpdF9ub3RlCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuRmF2b3JpdGUKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5GaXRuZXNzX2NlbnRlcgppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkZsaWdodAppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkhvbWUKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5MaWdodGJ1bGIKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5Mb2NrCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuTWFpbAppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLk1lZGljYXRpb24KaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5NZW51X2Jvb2sKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5Nb3ZpZQppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLk11c2ljX25vdGUKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5QYWxldHRlCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuUGF5bWVudHMKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5QZXRzCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuUGhvdG9fY2FtZXJhCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuUHN5Y2hvbG9neQppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLlB1YmxpYwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLlJlc3RhdXJhbnQKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5Sb2NrZXRfbGF1bmNoCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuU2Nob29sCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuU2NpZW5jZQppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLlNlYXJjaAppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLlNob3BwaW5nX2NhcnQKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5TbWFydF90b3kKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5TcG9ydHNfZXNwb3J0cwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLlRlcm1pbmFsCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuVHJhbnNsYXRlCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuV29yawppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuY2hhdC5DaGF0R2x5cGgKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmNoYXQuQ2hhdExvb2sKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmNoYXQuQ2hhdFNoYXBlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0LkNoYXRUaW50CgpkYXRhIGNsYXNzIFRpbnRDb2xvcnModmFsIGNvbnRhaW5lcjogQ29sb3IsIHZhbCBjb250ZW50OiBDb2xvcikKCkBDb21wb3NhYmxlCmZ1biBDaGF0QmFkZ2UobG9vazogQ2hhdExvb2ssIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLCBzaXplOiBEcCA9IDQ0LmRwKSB7CiAgICB2YWwgY29sb3JzID0gbG9vay50aW50LmNvbG9ycygpCiAgICBTdXJmYWNlKHNoYXBlID0gbG9vay5iYWRnZVNoYXBlKCksIGNvbG9yID0gY29sb3JzLmNvbnRhaW5lciwgY29udGVudENvbG9yID0gY29sb3JzLmNvbnRlbnQsIG1vZGlmaWVyID0gbW9kaWZpZXIuc2l6ZShzaXplKSkgewogICAgICAgIEJveChjb250ZW50QWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlcikgewogICAgICAgICAgICBJY29uKGxvb2suZ2x5cGguaWNvbiwgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCwgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKHNpemUgKiBJQ09OX0ZSQUNUSU9OKSkKICAgICAgICB9CiAgICB9Cn0KCkBDb21wb3NhYmxlCmZ1biBDaGF0TG9vay5iYWRnZVNoYXBlKCk6IFNoYXBlID0gc2hhcGUucG9seWdvbi50b1NoYXBlKCkKCkBDb21wb3NhYmxlCmZ1biBDaGF0VGludC5jb2xvcnMoKTogVGludENvbG9ycyB7CiAgICBpZiAodGhpcyA9PSBDaGF0VGludC5USEVNRSkgewogICAgICAgIHJldHVybiBUaW50Q29sb3JzKE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeUNvbnRhaW5lciwgTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblByaW1hcnlDb250YWluZXIpCiAgICB9CiAgICB2YWwgKGxpZ2h0LCBkZWVwKSA9IHBhbGV0dGUKICAgIHJldHVybiBpZiAoaXNTeXN0ZW1JbkRhcmtUaGVtZSgpKSBUaW50Q29sb3JzKGRlZXAsIGxpZ2h0KSBlbHNlIFRpbnRDb2xvcnMobGlnaHQsIGRlZXApCn0KCkBDb21wb3NhYmxlCmZ1biBDaGF0VGludC5ib2xkQ29sb3JzKCk6IFRpbnRDb2xvcnMgewogICAgaWYgKHRoaXMgPT0gQ2hhdFRpbnQuVEhFTUUpIHsKICAgICAgICByZXR1cm4gVGludENvbG9ycyhNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnksIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25QcmltYXJ5KQogICAgfQogICAgdmFsIChsaWdodCwgZGVlcCkgPSBwYWxldHRlCiAgICByZXR1cm4gaWYgKGlzU3lzdGVtSW5EYXJrVGhlbWUoKSkgVGludENvbG9ycyhsaWdodCwgZGVlcCkgZWxzZSBUaW50Q29sb3JzKGRlZXAsIGxpZ2h0KQp9Cgpwcml2YXRlIHZhbCBDaGF0VGludC5wYWxldHRlOiBQYWlyPENvbG9yLCBDb2xvcj4KICAgIGdldCgpID0gd2hlbiAodGhpcykgewogICAgICAgIENoYXRUaW50LlRIRU1FLCBDaGF0VGludC5CTFVFIC0+IENvbG9yKDB4RkZEOEUyRkYpIHRvIENvbG9yKDB4RkYyQTQ2NzgpCiAgICAgICAgQ2hhdFRpbnQuUkVEIC0+IENvbG9yKDB4RkZGRkRBRDYpIHRvIENvbG9yKDB4RkY3MzMzMkUpCiAgICAgICAgQ2hhdFRpbnQuT1JBTkdFIC0+IENvbG9yKDB4RkZGRkRCQ0EpIHRvIENvbG9yKDB4RkY3MjM2MTEpCiAgICAgICAgQ2hhdFRpbnQuQU1CRVIgLT4gQ29sb3IoMHhGRkZGREY5RSkgdG8gQ29sb3IoMHhGRjVCNDMwMCkKICAgICAgICBDaGF0VGludC5HUkVFTiAtPiBDb2xvcigweEZGQkNGMEI0KSB0byBDb2xvcigweEZGMjM1MDI0KQogICAgICAgIENoYXRUaW50LlRFQUwgLT4gQ29sb3IoMHhGRkEwRjJFQSkgdG8gQ29sb3IoMHhGRjAwNTA0OSkKICAgICAgICBDaGF0VGludC5DWUFOIC0+IENvbG9yKDB4RkZCRUU5RkYpIHRvIENvbG9yKDB4RkYwMDRENjYpCiAgICAgICAgQ2hhdFRpbnQuSU5ESUdPIC0+IENvbG9yKDB4RkZFMEUwRkYpIHRvIENvbG9yKDB4RkYzQjQyNzkpCiAgICAgICAgQ2hhdFRpbnQuUFVSUExFIC0+IENvbG9yKDB4RkZGMERCRkYpIHRvIENvbG9yKDB4RkY1QTNENzEpCiAgICAgICAgQ2hhdFRpbnQuUElOSyAtPiBDb2xvcigweEZGRkZEOEU4KSB0byBDb2xvcigweEZGNzAzMzU0KQogICAgICAgIENoYXRUaW50LkdSQVkgLT4gQ29sb3IoMHhGRkUxRTJFQykgdG8gQ29sb3IoMHhGRjQ0NDc0RikKICAgIH0KCnZhbCBDaGF0U2hhcGUucG9seWdvbjogUm91bmRlZFBvbHlnb24KICAgIGdldCgpID0gd2hlbiAodGhpcykgewogICAgICAgIENoYXRTaGFwZS5DT09LSUUgLT4gTWF0ZXJpYWxTaGFwZXMuQ29va2llOVNpZGVkCiAgICAgICAgQ2hhdFNoYXBlLkNMT1ZFUiAtPiBNYXRlcmlhbFNoYXBlcy5DbG92ZXI0TGVhZgogICAgICAgIENoYXRTaGFwZS5GTE9XRVIgLT4gTWF0ZXJpYWxTaGFwZXMuRmxvd2VyCiAgICAgICAgQ2hhdFNoYXBlLlNVTk5ZIC0+IE1hdGVyaWFsU2hhcGVzLlN1bm55CiAgICAgICAgQ2hhdFNoYXBlLkdFTSAtPiBNYXRlcmlhbFNoYXBlcy5HZW0KICAgICAgICBDaGF0U2hhcGUuUFVGRlkgLT4gTWF0ZXJpYWxTaGFwZXMuUHVmZnkKICAgICAgICBDaGF0U2hhcGUuQlVSU1QgLT4gTWF0ZXJpYWxTaGFwZXMuU29mdEJ1cnN0CiAgICAgICAgQ2hhdFNoYXBlLkhFQVJUIC0+IE1hdGVyaWFsU2hhcGVzLkhlYXJ0CiAgICAgICAgQ2hhdFNoYXBlLkFSQ0ggLT4gTWF0ZXJpYWxTaGFwZXMuQXJjaAogICAgICAgIENoYXRTaGFwZS5QSUxMIC0+IE1hdGVyaWFsU2hhcGVzLlBpbGwKICAgICAgICBDaGF0U2hhcGUuQ0lSQ0xFIC0+IE1hdGVyaWFsU2hhcGVzLkNpcmNsZQogICAgICAgIENoYXRTaGFwZS5TUVVBUkUgLT4gTWF0ZXJpYWxTaGFwZXMuU3F1YXJlCiAgICAgICAgQ2hhdFNoYXBlLlBFTlRBR09OIC0+IE1hdGVyaWFsU2hhcGVzLlBlbnRhZ29uCiAgICAgICAgQ2hhdFNoYXBlLkdIT1NUIC0+IE1hdGVyaWFsU2hhcGVzLkdob3N0aXNoCiAgICAgICAgQ2hhdFNoYXBlLkJVTiAtPiBNYXRlcmlhbFNoYXBlcy5CdW4KICAgICAgICBDaGF0U2hhcGUuRkFOIC0+IE1hdGVyaWFsU2hhcGVzLkZhbgogICAgfQoKdmFsIENoYXRHbHlwaC5pY29uOiBJbWFnZVZlY3RvcgogICAgZ2V0KCkgPSB3aGVuICh0aGlzKSB7CiAgICAgICAgQ2hhdEdseXBoLkNIQVQgLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuQ2hhdAogICAgICAgIENoYXRHbHlwaC5DT0RFIC0+IE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLkNvZGUKICAgICAgICBDaGF0R2x5cGguQlVHIC0+IE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLkJ1Z19yZXBvcnQKICAgICAgICBDaGF0R2x5cGguVEVSTUlOQUwgLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuVGVybWluYWwKICAgICAgICBDaGF0R2x5cGguSURFQSAtPiBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5MaWdodGJ1bGIKICAgICAgICBDaGF0R2x5cGguU0NJRU5DRSAtPiBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5TY2llbmNlCiAgICAgICAgQ2hhdEdseXBoLk1BVEggLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuQ2FsY3VsYXRlCiAgICAgICAgQ2hhdEdseXBoLkJPT0sgLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuTWVudV9ib29rCiAgICAgICAgQ2hhdEdseXBoLlNDSE9PTCAtPiBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5TY2hvb2wKICAgICAgICBDaGF0R2x5cGguV1JJVElORyAtPiBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5FZGl0X25vdGUKICAgICAgICBDaGF0R2x5cGguRE9DVU1FTlQgLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuRGVzY3JpcHRpb24KICAgICAgICBDaGF0R2x5cGguVFJBTlNMQVRFIC0+IE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLlRyYW5zbGF0ZQogICAgICAgIENoYXRHbHlwaC5NQUlMIC0+IE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLk1haWwKICAgICAgICBDaGF0R2x5cGguQ0FMRU5EQVIgLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuQ2FsZW5kYXJfbW9udGgKICAgICAgICBDaGF0R2x5cGguV09SSyAtPiBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5Xb3JrCiAgICAgICAgQ2hhdEdseXBoLk1PTkVZIC0+IE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLlBheW1lbnRzCiAgICAgICAgQ2hhdEdseXBoLlNIT1BQSU5HIC0+IE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLlNob3BwaW5nX2NhcnQKICAgICAgICBDaGF0R2x5cGguRk9PRCAtPiBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5SZXN0YXVyYW50CiAgICAgICAgQ2hhdEdseXBoLkNPT0tJTkcgLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuQ2hlZl9oYXQKICAgICAgICBDaGF0R2x5cGguSEVBTFRIIC0+IE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLkNhcmRpb2xvZ3kKICAgICAgICBDaGF0R2x5cGguTUVESUNJTkUgLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuTWVkaWNhdGlvbgogICAgICAgIENoYXRHbHlwaC5GSVRORVNTIC0+IE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLkZpdG5lc3NfY2VudGVyCiAgICAgICAgQ2hhdEdseXBoLk1JTkQgLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuUHN5Y2hvbG9neQogICAgICAgIENoYXRHbHlwaC5UUkFWRUwgLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuRmxpZ2h0CiAgICAgICAgQ2hhdEdseXBoLkNBUiAtPiBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5EaXJlY3Rpb25zX2NhcgogICAgICAgIENoYXRHbHlwaC5XT1JMRCAtPiBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5QdWJsaWMKICAgICAgICBDaGF0R2x5cGguSE9NRSAtPiBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5Ib21lCiAgICAgICAgQ2hhdEdseXBoLlBFVFMgLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuUGV0cwogICAgICAgIENoYXRHbHlwaC5OQVRVUkUgLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuRWNvCiAgICAgICAgQ2hhdEdseXBoLk1VU0lDIC0+IE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLk11c2ljX25vdGUKICAgICAgICBDaGF0R2x5cGguTU9WSUUgLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuTW92aWUKICAgICAgICBDaGF0R2x5cGguR0FNRSAtPiBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5TcG9ydHNfZXNwb3J0cwogICAgICAgIENoYXRHbHlwaC5QSE9UTyAtPiBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5QaG90b19jYW1lcmEKICAgICAgICBDaGF0R2x5cGguQVJUIC0+IE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLlBhbGV0dGUKICAgICAgICBDaGF0R2x5cGguUEFSVFkgLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuQ2VsZWJyYXRpb24KICAgICAgICBDaGF0R2x5cGguTE9WRSAtPiBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5GYXZvcml0ZQogICAgICAgIENoYXRHbHlwaC5ST0NLRVQgLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuUm9ja2V0X2xhdW5jaAogICAgICAgIENoYXRHbHlwaC5TRUNVUklUWSAtPiBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5Mb2NrCiAgICAgICAgQ2hhdEdseXBoLlJFUEFJUiAtPiBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5CdWlsZAogICAgICAgIENoYXRHbHlwaC5TRUFSQ0ggLT4gTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuU2VhcmNoCiAgICAgICAgQ2hhdEdseXBoLlJPQk9UIC0+IE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLlNtYXJ0X3RveQogICAgfQoKcHJpdmF0ZSBjb25zdCB2YWwgSUNPTl9GUkFDVElPTiA9IDAuNWYK
+package dev.huecoder.md3agent.ui.components
+
+import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.size
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialShapes
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.toShape
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import androidx.graphics.shapes.RoundedPolygon
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Bug_report
+import com.composables.icons.materialsymbols.rounded.Build
+import com.composables.icons.materialsymbols.rounded.Calculate
+import com.composables.icons.materialsymbols.rounded.Calendar_month
+import com.composables.icons.materialsymbols.rounded.Cardiology
+import com.composables.icons.materialsymbols.rounded.Celebration
+import com.composables.icons.materialsymbols.rounded.Chat
+import com.composables.icons.materialsymbols.rounded.Chef_hat
+import com.composables.icons.materialsymbols.rounded.Code
+import com.composables.icons.materialsymbols.rounded.Description
+import com.composables.icons.materialsymbols.rounded.Directions_car
+import com.composables.icons.materialsymbols.rounded.Eco
+import com.composables.icons.materialsymbols.rounded.Edit_note
+import com.composables.icons.materialsymbols.rounded.Favorite
+import com.composables.icons.materialsymbols.rounded.Fitness_center
+import com.composables.icons.materialsymbols.rounded.Flight
+import com.composables.icons.materialsymbols.rounded.Home
+import com.composables.icons.materialsymbols.rounded.Lightbulb
+import com.composables.icons.materialsymbols.rounded.Lock
+import com.composables.icons.materialsymbols.rounded.Mail
+import com.composables.icons.materialsymbols.rounded.Medication
+import com.composables.icons.materialsymbols.rounded.Menu_book
+import com.composables.icons.materialsymbols.rounded.Movie
+import com.composables.icons.materialsymbols.rounded.Music_note
+import com.composables.icons.materialsymbols.rounded.Palette
+import com.composables.icons.materialsymbols.rounded.Payments
+import com.composables.icons.materialsymbols.rounded.Pets
+import com.composables.icons.materialsymbols.rounded.Photo_camera
+import com.composables.icons.materialsymbols.rounded.Psychology
+import com.composables.icons.materialsymbols.rounded.Public
+import com.composables.icons.materialsymbols.rounded.Restaurant
+import com.composables.icons.materialsymbols.rounded.Rocket_launch
+import com.composables.icons.materialsymbols.rounded.School
+import com.composables.icons.materialsymbols.rounded.Science
+import com.composables.icons.materialsymbols.rounded.Search
+import com.composables.icons.materialsymbols.rounded.Shopping_cart
+import com.composables.icons.materialsymbols.rounded.Smart_toy
+import com.composables.icons.materialsymbols.rounded.Sports_esports
+import com.composables.icons.materialsymbols.rounded.Terminal
+import com.composables.icons.materialsymbols.rounded.Translate
+import com.composables.icons.materialsymbols.rounded.Work
+import dev.huecoder.md3agent.data.chat.ChatGlyph
+import dev.huecoder.md3agent.data.chat.ChatLook
+import dev.huecoder.md3agent.data.chat.ChatShape
+import dev.huecoder.md3agent.data.chat.ChatTint
+
+data class TintColors(val container: Color, val content: Color)
+
+@Composable
+fun ChatBadge(look: ChatLook, modifier: Modifier = Modifier, size: Dp = 44.dp) {
+    val colors = look.tint.colors()
+    Surface(shape = look.badgeShape(), color = colors.container, contentColor = colors.content, modifier = modifier.size(size)) {
+        Box(contentAlignment = Alignment.Center) {
+            Icon(look.glyph.icon, contentDescription = null, modifier = Modifier.size(size * ICON_FRACTION))
+        }
+    }
+}
+
+@Composable
+fun ChatLook.badgeShape(): Shape = shape.polygon.toShape()
+
+@Composable
+fun ChatTint.colors(): TintColors {
+    if (this == ChatTint.THEME) {
+        return TintColors(MaterialTheme.colorScheme.primaryContainer, MaterialTheme.colorScheme.onPrimaryContainer)
+    }
+    val (light, deep) = palette
+    return if (isSystemInDarkTheme()) TintColors(deep, light) else TintColors(light, deep)
+}
+
+@Composable
+fun ChatTint.boldColors(): TintColors {
+    if (this == ChatTint.THEME) {
+        return TintColors(MaterialTheme.colorScheme.primary, MaterialTheme.colorScheme.onPrimary)
+    }
+    val (light, deep) = palette
+    return if (isSystemInDarkTheme()) TintColors(light, deep) else TintColors(deep, light)
+}
+
+private val ChatTint.palette: Pair<Color, Color>
+    get() = when (this) {
+        ChatTint.THEME, ChatTint.BLUE -> Color(0xFFD8E2FF) to Color(0xFF2A4678)
+        ChatTint.RED -> Color(0xFFFFDAD6) to Color(0xFF73332E)
+        ChatTint.ORANGE -> Color(0xFFFFDBCA) to Color(0xFF723611)
+        ChatTint.AMBER -> Color(0xFFFFDF9E) to Color(0xFF5B4300)
+        ChatTint.GREEN -> Color(0xFFBCF0B4) to Color(0xFF235024)
+        ChatTint.TEAL -> Color(0xFFA0F2EA) to Color(0xFF005049)
+        ChatTint.CYAN -> Color(0xFFBEE9FF) to Color(0xFF004D66)
+        ChatTint.INDIGO -> Color(0xFFE0E0FF) to Color(0xFF3B4279)
+        ChatTint.PURPLE -> Color(0xFFF0DBFF) to Color(0xFF5A3D71)
+        ChatTint.PINK -> Color(0xFFFFD8E8) to Color(0xFF703354)
+        ChatTint.GRAY -> Color(0xFFE1E2EC) to Color(0xFF44474F)
+    }
+
+val ChatShape.polygon: RoundedPolygon
+    get() = when (this) {
+        ChatShape.COOKIE -> MaterialShapes.Cookie9Sided
+        ChatShape.CLOVER -> MaterialShapes.Clover4Leaf
+        ChatShape.FLOWER -> MaterialShapes.Flower
+        ChatShape.SUNNY -> MaterialShapes.Sunny
+        ChatShape.GEM -> MaterialShapes.Gem
+        ChatShape.PUFFY -> MaterialShapes.Puffy
+        ChatShape.BURST -> MaterialShapes.SoftBurst
+        ChatShape.HEART -> MaterialShapes.Heart
+        ChatShape.ARCH -> MaterialShapes.Arch
+        ChatShape.PILL -> MaterialShapes.Pill
+        ChatShape.CIRCLE -> MaterialShapes.Circle
+        ChatShape.SQUARE -> MaterialShapes.Square
+        ChatShape.PENTAGON -> MaterialShapes.Pentagon
+        ChatShape.GHOST -> MaterialShapes.Ghostish
+        ChatShape.BUN -> MaterialShapes.Bun
+        ChatShape.FAN -> MaterialShapes.Fan
+    }
+
+val ChatGlyph.icon: ImageVector
+    get() = when (this) {
+        ChatGlyph.CHAT -> MaterialSymbols.Rounded.Chat
+        ChatGlyph.CODE -> MaterialSymbols.Rounded.Code
+        ChatGlyph.BUG -> MaterialSymbols.Rounded.Bug_report
+        ChatGlyph.TERMINAL -> MaterialSymbols.Rounded.Terminal
+        ChatGlyph.IDEA -> MaterialSymbols.Rounded.Lightbulb
+        ChatGlyph.SCIENCE -> MaterialSymbols.Rounded.Science
+        ChatGlyph.MATH -> MaterialSymbols.Rounded.Calculate
+        ChatGlyph.BOOK -> MaterialSymbols.Rounded.Menu_book
+        ChatGlyph.SCHOOL -> MaterialSymbols.Rounded.School
+        ChatGlyph.WRITING -> MaterialSymbols.Rounded.Edit_note
+        ChatGlyph.DOCUMENT -> MaterialSymbols.Rounded.Description
+        ChatGlyph.TRANSLATE -> MaterialSymbols.Rounded.Translate
+        ChatGlyph.MAIL -> MaterialSymbols.Rounded.Mail
+        ChatGlyph.CALENDAR -> MaterialSymbols.Rounded.Calendar_month
+        ChatGlyph.WORK -> MaterialSymbols.Rounded.Work
+        ChatGlyph.MONEY -> MaterialSymbols.Rounded.Payments
+        ChatGlyph.SHOPPING -> MaterialSymbols.Rounded.Shopping_cart
+        ChatGlyph.FOOD -> MaterialSymbols.Rounded.Restaurant
+        ChatGlyph.COOKING -> MaterialSymbols.Rounded.Chef_hat
+        ChatGlyph.HEALTH -> MaterialSymbols.Rounded.Cardiology
+        ChatGlyph.MEDICINE -> MaterialSymbols.Rounded.Medication
+        ChatGlyph.FITNESS -> MaterialSymbols.Rounded.Fitness_center
+        ChatGlyph.MIND -> MaterialSymbols.Rounded.Psychology
+        ChatGlyph.TRAVEL -> MaterialSymbols.Rounded.Flight
+        ChatGlyph.CAR -> MaterialSymbols.Rounded.Directions_car
+        ChatGlyph.WORLD -> MaterialSymbols.Rounded.Public
+        ChatGlyph.HOME -> MaterialSymbols.Rounded.Home
+        ChatGlyph.PETS -> MaterialSymbols.Rounded.Pets
+        ChatGlyph.NATURE -> MaterialSymbols.Rounded.Eco
+        ChatGlyph.MUSIC -> MaterialSymbols.Rounded.Music_note
+        ChatGlyph.MOVIE -> MaterialSymbols.Rounded.Movie
+        ChatGlyph.GAME -> MaterialSymbols.Rounded.Sports_esports
+        ChatGlyph.PHOTO -> MaterialSymbols.Rounded.Photo_camera
+        ChatGlyph.ART -> MaterialSymbols.Rounded.Palette
+        ChatGlyph.PARTY -> MaterialSymbols.Rounded.Celebration
+        ChatGlyph.LOVE -> MaterialSymbols.Rounded.Favorite
+        ChatGlyph.ROCKET -> MaterialSymbols.Rounded.Rocket_launch
+        ChatGlyph.SECURITY -> MaterialSymbols.Rounded.Lock
+        ChatGlyph.REPAIR -> MaterialSymbols.Rounded.Build
+        ChatGlyph.SEARCH -> MaterialSymbols.Rounded.Search
+        ChatGlyph.ROBOT -> MaterialSymbols.Rounded.Smart_toy
+    }
+
+private const val ICON_FRACTION = 0.5f

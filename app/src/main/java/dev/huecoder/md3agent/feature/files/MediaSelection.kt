@@ -1,1 +1,43 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5maWxlcwoKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlRvYXN0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5BbGVydERpYWxvZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dEJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5MYXVuY2hlZEVmZmVjdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsQ29udGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5jb21wb3NlLmNvbGxlY3RBc1N0YXRlV2l0aExpZmVjeWNsZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LlIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5oYXB0aWNzLmNsaWNrSGFwdGljcwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLnRleHQucmVzb2x2ZQoKQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIE1lZGlhRXJyb3JUb2FzdHModmlld01vZGVsOiBNZWRpYVZpZXdNb2RlbCkgewogICAgdmFsIGVycm9yIGJ5IHZpZXdNb2RlbC5lcnJvcnMuY29sbGVjdEFzU3RhdGVXaXRoTGlmZWN5Y2xlKCkKICAgIHZhbCBjb250ZXh0ID0gTG9jYWxDb250ZXh0LmN1cnJlbnQKICAgIExhdW5jaGVkRWZmZWN0KGVycm9yKSB7CiAgICAgICAgZXJyb3I/LmxldCB7CiAgICAgICAgICAgIFRvYXN0Lm1ha2VUZXh0KGNvbnRleHQsIGl0LnJlc29sdmUoY29udGV4dCksIFRvYXN0LkxFTkdUSF9MT05HKS5zaG93KCkKICAgICAgICAgICAgdmlld01vZGVsLmNvbnN1bWVFcnJvcigpCiAgICAgICAgfQogICAgfQp9CgpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gTWVkaWFEZWxldGVEaWFsb2coY291bnQ6IEludCwgb25Db25maXJtOiAoKSAtPiBVbml0LCBvbkRpc21pc3M6ICgpIC0+IFVuaXQpIHsKICAgIEFsZXJ0RGlhbG9nKAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuY2xpY2tIYXB0aWNzKCksCiAgICAgICAgb25EaXNtaXNzUmVxdWVzdCA9IG9uRGlzbWlzcywKICAgICAgICB0aXRsZSA9IHsgVGV4dChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5maWxlc19kZWxldGVfdGl0bGUsIGNvdW50KSkgfSwKICAgICAgICB0ZXh0ID0geyBUZXh0KHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmZpbGVzX21lZGlhX2RlbGV0ZV9ib2R5KSkgfSwKICAgICAgICBjb25maXJtQnV0dG9uID0gewogICAgICAgICAgICBUZXh0QnV0dG9uKG9uQ2xpY2sgPSBvbkNvbmZpcm0pIHsgVGV4dChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5maWxlc19kZWxldGUpLCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuZXJyb3IpIH0KICAgICAgICB9LAogICAgICAgIGRpc21pc3NCdXR0b24gPSB7IFRleHRCdXR0b24ob25DbGljayA9IG9uRGlzbWlzcykgeyBUZXh0KHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmhvbWVfZGVsZXRlX2NoYXRfY2FuY2VsKSkgfSB9LAogICAgKQp9Cg==
+package dev.huecoder.md3agent.feature.files
+
+import android.widget.Toast
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.ui.haptics.clickHaptics
+import dev.huecoder.md3agent.ui.text.resolve
+
+@Composable
+internal fun MediaErrorToasts(viewModel: MediaViewModel) {
+    val error by viewModel.errors.collectAsStateWithLifecycle()
+    val context = LocalContext.current
+    LaunchedEffect(error) {
+        error?.let {
+            Toast.makeText(context, it.resolve(context), Toast.LENGTH_LONG).show()
+            viewModel.consumeError()
+        }
+    }
+}
+
+@Composable
+internal fun MediaDeleteDialog(count: Int, onConfirm: () -> Unit, onDismiss: () -> Unit) {
+    AlertDialog(
+        modifier = Modifier.clickHaptics(),
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.files_delete_title, count)) },
+        text = { Text(stringResource(R.string.files_media_delete_body)) },
+        confirmButton = {
+            TextButton(onClick = onConfirm) { Text(stringResource(R.string.files_delete), color = MaterialTheme.colorScheme.error) }
+        },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.home_delete_chat_cancel)) } },
+    )
+}

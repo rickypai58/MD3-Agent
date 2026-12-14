@@ -1,1 +1,31 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBNb2RlbERpc3BsYXlOYW1lVGVzdCB7CiAgICBAVGVzdAogICAgZnVuIGBjb21wYWN0IGRhdGUgaXMgZHJvcHBlZGAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJjbGF1ZGUtc29ubmV0LTQtNSIsIE1vZGVsRGlzcGxheU5hbWUuc2hvcnQoImNsYXVkZS1zb25uZXQtNC01LTIwMjUwOTI5IikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZGFzaGVkIGRhdGUgaXMgZHJvcHBlZGAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJncHQtNG8iLCBNb2RlbERpc3BsYXlOYW1lLnNob3J0KCJncHQtNG8tMjAyNC0wOC0wNiIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGF0IHNpZ24gZGF0ZSBpcyBkcm9wcGVkYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoImNsYXVkZS0zLW9wdXMiLCBNb2RlbERpc3BsYXlOYW1lLnNob3J0KCJjbGF1ZGUtMy1vcHVzQDIwMjQwMjI5IikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbmFtZXMgd2l0aG91dCBhIGRhdGUgc3RheWAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJraW1pLWszIiwgTW9kZWxEaXNwbGF5TmFtZS5zaG9ydCgia2ltaS1rMyIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgYmFyZSBkYXRlIGlzIG5vdCBlcmFzZWRgKCkgewogICAgICAgIGFzc2VydEVxdWFscygiMjAyNTA5MjkiLCBNb2RlbERpc3BsYXlOYW1lLnNob3J0KCIyMDI1MDkyOSIpKQogICAgfQp9Cg==
+package dev.huecoder.md3agent.feature.chat
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class ModelDisplayNameTest {
+    @Test
+    fun `compact date is dropped`() {
+        assertEquals("claude-sonnet-4-5", ModelDisplayName.short("claude-sonnet-4-5-20250929"))
+    }
+
+    @Test
+    fun `dashed date is dropped`() {
+        assertEquals("gpt-4o", ModelDisplayName.short("gpt-4o-2024-08-06"))
+    }
+
+    @Test
+    fun `at sign date is dropped`() {
+        assertEquals("claude-3-opus", ModelDisplayName.short("claude-3-opus@20240229"))
+    }
+
+    @Test
+    fun `names without a date stay`() {
+        assertEquals("kimi-k3", ModelDisplayName.short("kimi-k3"))
+    }
+
+    @Test
+    fun `a bare date is not erased`() {
+        assertEquals("20250929", ModelDisplayName.short("20250929"))
+    }
+}

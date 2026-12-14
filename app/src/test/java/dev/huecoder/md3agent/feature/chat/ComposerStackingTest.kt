@@ -1,1 +1,59 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgQ29tcG9zZXJTdGFja2luZ1Rlc3QgewogICAgQFRlc3QKICAgIGZ1biBgYW4gZW1wdHkgZmllbGQgaXMgbmV2ZXIgc3RhY2tlZGAoKSB7CiAgICAgICAgYXNzZXJ0RmFsc2UoQ29tcG9zZXJTdGFja2luZy5pc1N0YWNrZWQod3JhcHBlZEF0ID0gbnVsbCwgdGV4dCA9ICIiKSkKICAgICAgICBhc3NlcnROdWxsKENvbXBvc2VyU3RhY2tpbmcuc2V0dGxlKHdyYXBwZWRBdCA9IDQwLCB0ZXh0ID0gIiIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgZmllbGQgdGhhdCB3cmFwcGVkIGFmdGVyIG9ubHkgYSBmZXcgY2hhcmFjdGVycyBzaHJpbmtzIG9uY2UgaXQgaXMgZW1wdGllZGAoKSB7CiAgICAgICAgYXNzZXJ0TnVsbChDb21wb3NlclN0YWNraW5nLnNldHRsZSh3cmFwcGVkQXQgPSAzLCB0ZXh0ID0gIiIpKQogICAgICAgIGFzc2VydE51bGwoQ29tcG9zZXJTdGFja2luZy5zZXR0bGUod3JhcHBlZEF0ID0gNiwgdGV4dCA9ICIiKSkKICAgICAgICBhc3NlcnROdWxsKENvbXBvc2VyU3RhY2tpbmcuc2V0dGxlKHdyYXBwZWRBdCA9IDEsIHRleHQgPSAiIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBuZXdsaW5lIHN0YWNrcyB0aGUgZmllbGQgd2l0aG91dCByZW1lbWJlcmluZyBhIHdyYXAgbGVuZ3RoYCgpIHsKICAgICAgICB2YWwgdGV4dCA9ICJhYlxuIgogICAgICAgIHZhbCB3cmFwcGVkQXQgPSBDb21wb3NlclN0YWNraW5nLndyYXBwZWRBZnRlcihudWxsLCB0ZXh0LCBsaW5lQ291bnQgPSAyKQoKICAgICAgICBhc3NlcnROdWxsKHdyYXBwZWRBdCkKICAgICAgICBhc3NlcnRUcnVlKENvbXBvc2VyU3RhY2tpbmcuaXNTdGFja2VkKHdyYXBwZWRBdCwgdGV4dCkpCiAgICAgICAgYXNzZXJ0RmFsc2UoQ29tcG9zZXJTdGFja2luZy5pc1N0YWNrZWQod3JhcHBlZEF0LCAiYWIiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIHdyYXBwZWQgbGluZSBzdGFja3MgdGhlIGZpZWxkIGFuZCByZW1lbWJlcnMgd2hlcmUgaXQgd3JhcHBlZGAoKSB7CiAgICAgICAgdmFsIHRleHQgPSAieCIucmVwZWF0KDQyKQoKICAgICAgICB2YWwgd3JhcHBlZEF0ID0gQ29tcG9zZXJTdGFja2luZy53cmFwcGVkQWZ0ZXIobnVsbCwgdGV4dCwgbGluZUNvdW50ID0gMikKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDQyLCB3cmFwcGVkQXQpCiAgICAgICAgYXNzZXJ0VHJ1ZShDb21wb3NlclN0YWNraW5nLmlzU3RhY2tlZCh3cmFwcGVkQXQsIHRleHQpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYG9uZSBsaW5lIG9mIHRleHQgZG9lcyBub3Qgc3RhY2sgdGhlIGZpZWxkYCgpIHsKICAgICAgICBhc3NlcnROdWxsKENvbXBvc2VyU3RhY2tpbmcud3JhcHBlZEFmdGVyKG51bGwsICJoZWxsbyIsIGxpbmVDb3VudCA9IDEpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRoZSByZW1lbWJlcmVkIHdyYXAgbGVuZ3RoIGlzIGtlcHQgd2hpbGUgbW9yZSB0ZXh0IGlzIHR5cGVkYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoNDIsIENvbXBvc2VyU3RhY2tpbmcud3JhcHBlZEFmdGVyKDQyLCAieCIucmVwZWF0KDYwKSwgbGluZUNvdW50ID0gMykpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZGVsZXRpbmcgYSBsaXR0bGUga2VlcHMgdGhlIGZpZWxkIHN0YWNrZWQsIGRlbGV0aW5nIGVub3VnaCBzaHJpbmtzIGl0YCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoNDIsIENvbXBvc2VyU3RhY2tpbmcuc2V0dGxlKDQyLCAieCIucmVwZWF0KDQwKSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDQyLCBDb21wb3NlclN0YWNraW5nLnNldHRsZSg0MiwgIngiLnJlcGVhdCgzNikpKQogICAgICAgIGFzc2VydE51bGwoQ29tcG9zZXJTdGFja2luZy5zZXR0bGUoNDIsICJ4Ii5yZXBlYXQoMzUpKSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.chat
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ComposerStackingTest {
+    @Test
+    fun `an empty field is never stacked`() {
+        assertFalse(ComposerStacking.isStacked(wrappedAt = null, text = ""))
+        assertNull(ComposerStacking.settle(wrappedAt = 40, text = ""))
+    }
+
+    @Test
+    fun `a field that wrapped after only a few characters shrinks once it is emptied`() {
+        assertNull(ComposerStacking.settle(wrappedAt = 3, text = ""))
+        assertNull(ComposerStacking.settle(wrappedAt = 6, text = ""))
+        assertNull(ComposerStacking.settle(wrappedAt = 1, text = ""))
+    }
+
+    @Test
+    fun `a newline stacks the field without remembering a wrap length`() {
+        val text = "ab\n"
+        val wrappedAt = ComposerStacking.wrappedAfter(null, text, lineCount = 2)
+
+        assertNull(wrappedAt)
+        assertTrue(ComposerStacking.isStacked(wrappedAt, text))
+        assertFalse(ComposerStacking.isStacked(wrappedAt, "ab"))
+    }
+
+    @Test
+    fun `a wrapped line stacks the field and remembers where it wrapped`() {
+        val text = "x".repeat(42)
+
+        val wrappedAt = ComposerStacking.wrappedAfter(null, text, lineCount = 2)
+
+        assertEquals(42, wrappedAt)
+        assertTrue(ComposerStacking.isStacked(wrappedAt, text))
+    }
+
+    @Test
+    fun `one line of text does not stack the field`() {
+        assertNull(ComposerStacking.wrappedAfter(null, "hello", lineCount = 1))
+    }
+
+    @Test
+    fun `the remembered wrap length is kept while more text is typed`() {
+        assertEquals(42, ComposerStacking.wrappedAfter(42, "x".repeat(60), lineCount = 3))
+    }
+
+    @Test
+    fun `deleting a little keeps the field stacked, deleting enough shrinks it`() {
+        assertEquals(42, ComposerStacking.settle(42, "x".repeat(40)))
+        assertEquals(42, ComposerStacking.settle(42, "x".repeat(36)))
+        assertNull(ComposerStacking.settle(42, "x".repeat(35)))
+    }
+}

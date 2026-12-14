@@ -1,1 +1,41 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkudGhlbWUKCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLkNoZWNrc1Nka0ludEF0TGVhc3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkNvbG9yU2NoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5kYXJrQ29sb3JTY2hlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLmxpZ2h0Q29sb3JTY2hlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKCm9iamVjdCBEeW5hbWljQ29sb3JTdXBwb3J0IHsKICAgIEBnZXQ6Q2hlY2tzU2RrSW50QXRMZWFzdChhcGkgPSBCdWlsZC5WRVJTSU9OX0NPREVTLlMpCiAgICB2YWwgaXNBdmFpbGFibGU6IEJvb2xlYW4gZ2V0KCkgPSBCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5TCn0KCm9iamVjdCBCcmFuZENvbG9ycyB7CiAgICB2YWwgZGFyazogQ29sb3JTY2hlbWUgPSBkYXJrQ29sb3JTY2hlbWUoCiAgICAgICAgcHJpbWFyeSA9IENvbG9yKDB4RkZCMEM2RkYpLAogICAgICAgIG9uUHJpbWFyeSA9IENvbG9yKDB4RkYxNTJFNjApLAogICAgICAgIHByaW1hcnlDb250YWluZXIgPSBDb2xvcigweEZGMkQ0NTc4KSwKICAgICAgICBvblByaW1hcnlDb250YWluZXIgPSBDb2xvcigweEZGRDlFMkZGKSwKICAgICAgICBzZWNvbmRhcnlDb250YWluZXIgPSBDb2xvcigweEZGM0Y0NzU5KSwKICAgICAgICBvblNlY29uZGFyeUNvbnRhaW5lciA9IENvbG9yKDB4RkZEQkUyRjkpLAogICAgICAgIHN1cmZhY2UgPSBDb2xvcigweEZGMTIxMzE4KSwKICAgICAgICBzdXJmYWNlQ29udGFpbmVyID0gQ29sb3IoMHhGRjFFMUYyNSksCiAgICAgICAgc3VyZmFjZUNvbnRhaW5lckhpZ2ggPSBDb2xvcigweEZGMjgyQTJGKSwKICAgICAgICBzdXJmYWNlQ29udGFpbmVySGlnaGVzdCA9IENvbG9yKDB4RkYzMzM1M0EpLAogICAgKQoKICAgIHZhbCBsaWdodDogQ29sb3JTY2hlbWUgPSBsaWdodENvbG9yU2NoZW1lKAogICAgICAgIHByaW1hcnkgPSBDb2xvcigweEZGNDU1RDkzKSwKICAgICAgICBvblByaW1hcnkgPSBDb2xvcigweEZGRkZGRkZGKSwKICAgICAgICBwcmltYXJ5Q29udGFpbmVyID0gQ29sb3IoMHhGRkQ5RTJGRiksCiAgICAgICAgb25QcmltYXJ5Q29udGFpbmVyID0gQ29sb3IoMHhGRjJENDU3OCksCiAgICAgICAgc2Vjb25kYXJ5Q29udGFpbmVyID0gQ29sb3IoMHhGRkRCRTJGOSksCiAgICAgICAgb25TZWNvbmRhcnlDb250YWluZXIgPSBDb2xvcigweEZGM0Y0NzU5KSwKICAgICAgICBzdXJmYWNlID0gQ29sb3IoMHhGRkZBRjhGRiksCiAgICAgICAgc3VyZmFjZUNvbnRhaW5lciA9IENvbG9yKDB4RkZFRUVERjQpLAogICAgICAgIHN1cmZhY2VDb250YWluZXJIaWdoID0gQ29sb3IoMHhGRkU4RTdFRiksCiAgICAgICAgc3VyZmFjZUNvbnRhaW5lckhpZ2hlc3QgPSBDb2xvcigweEZGRTJFMkU5KSwKICAgICkKfQo=
+package dev.huecoder.md3agent.ui.theme
+
+import android.os.Build
+import androidx.annotation.ChecksSdkIntAtLeast
+import androidx.compose.material3.ColorScheme
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
+import androidx.compose.ui.graphics.Color
+
+object DynamicColorSupport {
+    @get:ChecksSdkIntAtLeast(api = Build.VERSION_CODES.S)
+    val isAvailable: Boolean get() = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
+}
+
+object BrandColors {
+    val dark: ColorScheme = darkColorScheme(
+        primary = Color(0xFFB0C6FF),
+        onPrimary = Color(0xFF152E60),
+        primaryContainer = Color(0xFF2D4578),
+        onPrimaryContainer = Color(0xFFD9E2FF),
+        secondaryContainer = Color(0xFF3F4759),
+        onSecondaryContainer = Color(0xFFDBE2F9),
+        surface = Color(0xFF121318),
+        surfaceContainer = Color(0xFF1E1F25),
+        surfaceContainerHigh = Color(0xFF282A2F),
+        surfaceContainerHighest = Color(0xFF33353A),
+    )
+
+    val light: ColorScheme = lightColorScheme(
+        primary = Color(0xFF455D93),
+        onPrimary = Color(0xFFFFFFFF),
+        primaryContainer = Color(0xFFD9E2FF),
+        onPrimaryContainer = Color(0xFF2D4578),
+        secondaryContainer = Color(0xFFDBE2F9),
+        onSecondaryContainer = Color(0xFF3F4759),
+        surface = Color(0xFFFAF8FF),
+        surfaceContainer = Color(0xFFEEEDF4),
+        surfaceContainerHigh = Color(0xFFE8E7EF),
+        surfaceContainerHighest = Color(0xFFE2E2E9),
+    )
+}

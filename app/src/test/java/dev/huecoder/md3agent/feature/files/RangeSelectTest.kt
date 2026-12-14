@@ -1,1 +1,47 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5maWxlcwoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgUmFuZ2VTZWxlY3RUZXN0IHsKICAgIHByaXZhdGUgdmFsIG9yZGVyZWQgPSBsaXN0T2YoImEiLCAiYiIsICJjIiwgImQiLCAiZSIpCiAgICBwcml2YXRlIHZhbCByYW5nZSA9IFJhbmdlU2VsZWN0KCkKCiAgICBAVGVzdAogICAgZnVuIGBkcmFnZ2luZyBmcm9tIHRoZSBhbmNob3Igc2VsZWN0cyBldmVyeXRoaW5nIGluIGJldHdlZW5gKCkgewogICAgICAgIGFzc2VydEVxdWFscyhzZXRPZigiYiIsICJjIiwgImQiKSwgcmFuZ2UuZXh0ZW5kKHNldE9mKCJiIiksIG9yZGVyZWQsIGFuY2hvciA9ICJiIiwgY3VycmVudCA9ICJkIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZHJhZ2dpbmcgYmFja3dhcmRzIHdvcmtzIHRoZSBzYW1lYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoc2V0T2YoImIiLCAiYyIsICJkIiksIHJhbmdlLmV4dGVuZChzZXRPZigiZCIpLCBvcmRlcmVkLCBhbmNob3IgPSAiZCIsIGN1cnJlbnQgPSAiYiIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHNocmlua2luZyB0aGUgZHJhZyBkcm9wcyB0aGUgaXRlbXMgaXQgbm8gbG9uZ2VyIGNvdmVyc2AoKSB7CiAgICAgICAgdmFsIHN0YXJ0ID0gc2V0T2YoImIiKQogICAgICAgIHJhbmdlLmV4dGVuZChzdGFydCwgb3JkZXJlZCwgYW5jaG9yID0gImIiLCBjdXJyZW50ID0gImUiKQoKICAgICAgICBhc3NlcnRFcXVhbHMoc2V0T2YoImIiLCAiYyIpLCByYW5nZS5leHRlbmQoc2V0T2YoImIiLCAiYyIsICJkIiwgImUiKSwgb3JkZXJlZCwgYW5jaG9yID0gImIiLCBjdXJyZW50ID0gImMiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB3aGF0IHdhcyBzZWxlY3RlZCBiZWZvcmUgdGhlIGRyYWcgc3RheXMgc2VsZWN0ZWRgKCkgewogICAgICAgIHZhbCBiZWZvcmUgPSBzZXRPZigiYSIsICJlIikKCiAgICAgICAgYXNzZXJ0RXF1YWxzKHNldE9mKCJhIiwgImUiLCAiYiIsICJjIiksIHJhbmdlLmV4dGVuZChiZWZvcmUsIG9yZGVyZWQsIGFuY2hvciA9ICJiIiwgY3VycmVudCA9ICJjIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBuZXcgZHJhZyBzdGFydHMgZnJvbSB0aGUgc2VsZWN0aW9uIGFzIGl0IGlzIGFmdGVyIHRoZSBsYXN0IG9uZWAoKSB7CiAgICAgICAgcmFuZ2UuZXh0ZW5kKHNldE9mKCJhIiksIG9yZGVyZWQsIGFuY2hvciA9ICJiIiwgY3VycmVudCA9ICJjIikKICAgICAgICByYW5nZS5lbmQoKQoKICAgICAgICBhc3NlcnRFcXVhbHMoc2V0T2YoImIiLCAiYyIsICJkIiksIHJhbmdlLmV4dGVuZChzZXRPZigiYiIsICJjIiksIG9yZGVyZWQsIGFuY2hvciA9ICJkIiwgY3VycmVudCA9ICJkIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYW4gdW5rbm93biBrZXkgY2hhbmdlcyBub3RoaW5nYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoc2V0T2YoImEiKSwgcmFuZ2UuZXh0ZW5kKHNldE9mKCJhIiksIG9yZGVyZWQsIGFuY2hvciA9ICJhIiwgY3VycmVudCA9ICJ6enoiKSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.files
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class RangeSelectTest {
+    private val ordered = listOf("a", "b", "c", "d", "e")
+    private val range = RangeSelect()
+
+    @Test
+    fun `dragging from the anchor selects everything in between`() {
+        assertEquals(setOf("b", "c", "d"), range.extend(setOf("b"), ordered, anchor = "b", current = "d"))
+    }
+
+    @Test
+    fun `dragging backwards works the same`() {
+        assertEquals(setOf("b", "c", "d"), range.extend(setOf("d"), ordered, anchor = "d", current = "b"))
+    }
+
+    @Test
+    fun `shrinking the drag drops the items it no longer covers`() {
+        val start = setOf("b")
+        range.extend(start, ordered, anchor = "b", current = "e")
+
+        assertEquals(setOf("b", "c"), range.extend(setOf("b", "c", "d", "e"), ordered, anchor = "b", current = "c"))
+    }
+
+    @Test
+    fun `what was selected before the drag stays selected`() {
+        val before = setOf("a", "e")
+
+        assertEquals(setOf("a", "e", "b", "c"), range.extend(before, ordered, anchor = "b", current = "c"))
+    }
+
+    @Test
+    fun `a new drag starts from the selection as it is after the last one`() {
+        range.extend(setOf("a"), ordered, anchor = "b", current = "c")
+        range.end()
+
+        assertEquals(setOf("b", "c", "d"), range.extend(setOf("b", "c"), ordered, anchor = "d", current = "d"))
+    }
+
+    @Test
+    fun `an unknown key changes nothing`() {
+        assertEquals(setOf("a"), range.extend(setOf("a"), ordered, anchor = "a", current = "zzz"))
+    }
+}

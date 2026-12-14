@@ -1,1 +1,41 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnNoZWxsCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkFjY2Vzc1NldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5TaGVsbE1vZGUKaW1wb3J0IGphdmEuaW8uRmlsZQoKY2xhc3MgU2hlbGxBY2Nlc3MoY29udGV4dDogQ29udGV4dCkgewogICAgdmFsIHdvcmtzcGFjZSA9IEZpbGUoY29udGV4dC5maWxlc0RpciwgV09SS1NQQUNFX0RJUikKICAgIHZhbCB0ZXJtdXggPSBUZXJtdXhTaGVsbChjb250ZXh0KQogICAgdmFsIGxpbnV4ID0gTGludXhTaGVsbChjb250ZXh0LCB3b3Jrc3BhY2UpCiAgICB2YWwgc2hpenVrdSA9IFNoaXp1a3VTaGVsbChjb250ZXh0KQogICAgdmFsIHJvb3QgPSBSb290U2hlbGwoKQogICAgcHJpdmF0ZSB2YWwgc2FuZGJveCA9IFNhbmRib3hTaGVsbCh3b3Jrc3BhY2UsIGNvbnRleHQuY2FjaGVEaXIpCgogICAgZnVuIHByaXZpbGVnZWRTaGVsbChhY2Nlc3M6IEFjY2Vzc1NldHRpbmdzKTogU2hlbGw/ID0gd2hlbiB7CiAgICAgICAgYWNjZXNzLnVzZXNSb290IC0+IHJvb3QKICAgICAgICBhY2Nlc3Muc2hlbGwgPT0gU2hlbGxNb2RlLlNISVpVS1UgLT4gc2hpenVrdQogICAgICAgIGVsc2UgLT4gbnVsbAogICAgfQoKICAgIGZ1biBzaGVsbChtb2RlOiBTaGVsbE1vZGUpOiBTaGVsbCA9IHdoZW4gKG1vZGUpIHsKICAgICAgICBTaGVsbE1vZGUuU0FOREJPWCAtPiBzYW5kYm94CiAgICAgICAgU2hlbGxNb2RlLkxJTlVYIC0+IGxpbnV4CiAgICAgICAgU2hlbGxNb2RlLlRFUk1VWCAtPiB0ZXJtdXgKICAgICAgICBTaGVsbE1vZGUuU0hJWlVLVSAtPiBzaGl6dWt1CiAgICAgICAgU2hlbGxNb2RlLlJPT1QgLT4gcm9vdAogICAgfQoKICAgIHN1c3BlbmQgZnVuIHN0YXR1cyhtb2RlOiBTaGVsbE1vZGUsIHByb2JlUm9vdDogQm9vbGVhbik6IEFjY2Vzc1N0YXR1cyA9IHdoZW4gKG1vZGUpIHsKICAgICAgICBTaGVsbE1vZGUuU0FOREJPWCAtPiBBY2Nlc3NTdGF0dXMuUkVBRFkKICAgICAgICBTaGVsbE1vZGUuTElOVVggLT4gbGludXguc3RhdHVzKCkKICAgICAgICBTaGVsbE1vZGUuVEVSTVVYIC0+IHRlcm11eC5zdGF0dXMoKQogICAgICAgIFNoZWxsTW9kZS5TSElaVUtVIC0+IHNoaXp1a3Uuc3RhdHVzKCkKICAgICAgICBTaGVsbE1vZGUuUk9PVCAtPiBpZiAocHJvYmVSb290KSByb290LnN0YXR1cygpIGVsc2UgQWNjZXNzU3RhdHVzLlVOS05PV04KICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBXT1JLU1BBQ0VfRElSID0gIndvcmtzcGFjZSIKICAgIH0KfQo=
+package dev.huecoder.md3agent.system.shell
+
+import android.content.Context
+import dev.huecoder.md3agent.data.settings.AccessSettings
+import dev.huecoder.md3agent.data.settings.ShellMode
+import java.io.File
+
+class ShellAccess(context: Context) {
+    val workspace = File(context.filesDir, WORKSPACE_DIR)
+    val termux = TermuxShell(context)
+    val linux = LinuxShell(context, workspace)
+    val shizuku = ShizukuShell(context)
+    val root = RootShell()
+    private val sandbox = SandboxShell(workspace, context.cacheDir)
+
+    fun privilegedShell(access: AccessSettings): Shell? = when {
+        access.usesRoot -> root
+        access.shell == ShellMode.SHIZUKU -> shizuku
+        else -> null
+    }
+
+    fun shell(mode: ShellMode): Shell = when (mode) {
+        ShellMode.SANDBOX -> sandbox
+        ShellMode.LINUX -> linux
+        ShellMode.TERMUX -> termux
+        ShellMode.SHIZUKU -> shizuku
+        ShellMode.ROOT -> root
+    }
+
+    suspend fun status(mode: ShellMode, probeRoot: Boolean): AccessStatus = when (mode) {
+        ShellMode.SANDBOX -> AccessStatus.READY
+        ShellMode.LINUX -> linux.status()
+        ShellMode.TERMUX -> termux.status()
+        ShellMode.SHIZUKU -> shizuku.status()
+        ShellMode.ROOT -> if (probeRoot) root.status() else AccessStatus.UNKNOWN
+    }
+
+    private companion object {
+        const val WORKSPACE_DIR = "workspace"
+    }
+}

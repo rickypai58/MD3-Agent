@@ -1,1 +1,10 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkudGhlbWUKCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLkZpbml0ZUFuaW1hdGlvblNwZWMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuU3ByaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLnNwcmluZwoKb2JqZWN0IExheW91dE1vdGlvbiB7CiAgICBmdW4gPFQ+IHNldHRsZSgpOiBGaW5pdGVBbmltYXRpb25TcGVjPFQ+ID0KICAgICAgICBzcHJpbmcoZGFtcGluZ1JhdGlvID0gU3ByaW5nLkRhbXBpbmdSYXRpb05vQm91bmN5LCBzdGlmZm5lc3MgPSBTcHJpbmcuU3RpZmZuZXNzTWVkaXVtTG93KQp9Cg==
+package dev.huecoder.md3agent.ui.theme
+
+import androidx.compose.animation.core.FiniteAnimationSpec
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.spring
+
+object LayoutMotion {
+    fun <T> settle(): FiniteAnimationSpec<T> =
+        spring(dampingRatio = Spring.DampingRatioNoBouncy, stiffness = Spring.StiffnessMediumLow)
+}

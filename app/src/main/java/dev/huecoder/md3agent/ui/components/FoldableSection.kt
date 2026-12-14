@@ -1,1 +1,109 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuYW5pbWF0ZUZsb2F0QXNTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodEluCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5DaXJjbGVTaGFwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU3VyZmFjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5TdGFibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2F2ZWFibGUubGlzdFNhdmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2F2ZWFibGUucmVtZW1iZXJTYXZlYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5kcmF3LnJvdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuc2VtYW50aWNzLnNlbWFudGljcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5zZW1hbnRpY3Muc3RhdGVEZXNjcmlwdGlvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LnN0eWxlLlRleHRPdmVyZmxvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLk1hdGVyaWFsU3ltYm9scwppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5yb3VuZGVkLkV4cGFuZF9tb3JlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmhhcHRpY3MucmVtZW1iZXJIYXB0aWNzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkudGhlbWUuTGF5b3V0TW90aW9uCgpAU3RhYmxlCmNsYXNzIFNlY3Rpb25Gb2xkcyhpbml0aWFsbHlPcGVuOiBTZXQ8U3RyaW5nPikgewogICAgcHJpdmF0ZSB2YXIgb3BlbiBieSBtdXRhYmxlU3RhdGVPZihpbml0aWFsbHlPcGVuKQoKICAgIGZ1biBpc09wZW4oa2V5OiBTdHJpbmcpID0ga2V5IGluIG9wZW4KCiAgICBmdW4gdG9nZ2xlKGtleTogU3RyaW5nKSB7CiAgICAgICAgb3BlbiA9IGlmIChrZXkgaW4gb3Blbikgb3BlbiAtIGtleSBlbHNlIG9wZW4gKyBrZXkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICB2YWwgU2F2ZXIgPSBsaXN0U2F2ZXI8U2VjdGlvbkZvbGRzLCBTdHJpbmc+KHNhdmUgPSB7IGl0Lm9wZW4udG9MaXN0KCkgfSwgcmVzdG9yZSA9IHsgU2VjdGlvbkZvbGRzKGl0LnRvU2V0KCkpIH0pCiAgICB9Cn0KCkBDb21wb3NhYmxlCmZ1biByZW1lbWJlclNlY3Rpb25Gb2xkcyh2YXJhcmcgaW5pdGlhbGx5T3BlbjogU3RyaW5nKTogU2VjdGlvbkZvbGRzID0KICAgIHJlbWVtYmVyU2F2ZWFibGUoc2F2ZXIgPSBTZWN0aW9uRm9sZHMuU2F2ZXIpIHsgU2VjdGlvbkZvbGRzKGluaXRpYWxseU9wZW4udG9TZXQoKSkgfQoKQENvbXBvc2FibGUKZnVuIEZvbGRhYmxlSGVhZGVyKAogICAgdGl0bGU6IFN0cmluZywKICAgIGV4cGFuZGVkOiBCb29sZWFuLAogICAgb25Ub2dnbGU6ICgpIC0+IFVuaXQsCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwKICAgIHN1bW1hcnk6IFN0cmluZz8gPSBudWxsLAopIHsKICAgIHZhbCBoYXB0aWNzID0gcmVtZW1iZXJIYXB0aWNzKCkKICAgIHZhbCB0dXJuIGJ5IGFuaW1hdGVGbG9hdEFzU3RhdGUoaWYgKGV4cGFuZGVkKSBIQUxGX1RVUk4gZWxzZSAwZiwgTGF5b3V0TW90aW9uLnNldHRsZSgpLCBsYWJlbCA9ICJmb2xkLWNoZXZyb24iKQogICAgdmFsIHN0YXRlID0gc3RyaW5nUmVzb3VyY2UoaWYgKGV4cGFuZGVkKSBSLnN0cmluZy5jb21tb25fZXhwYW5kZWQgZWxzZSBSLnN0cmluZy5jb21tb25fY29sbGFwc2VkKQogICAgU3VyZmFjZSgKICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICBoYXB0aWNzLnRpY2soKQogICAgICAgICAgICBvblRvZ2dsZSgpCiAgICAgICAgfSwKICAgICAgICBzaGFwZSA9IENpcmNsZVNoYXBlLAogICAgICAgIGNvbG9yID0gQ29sb3IuVHJhbnNwYXJlbnQsCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllcgogICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgLnBhZGRpbmcodG9wID0gMTYuZHAsIGJvdHRvbSA9IDQuZHApCiAgICAgICAgICAgIC5zZW1hbnRpY3MgeyBzdGF0ZURlc2NyaXB0aW9uID0gc3RhdGUgfSwKICAgICkgewogICAgICAgIFJvdygKICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwKICAgICAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCksCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0SW4obWluID0gSEVBREVSX0hFSUdIVCkucGFkZGluZyhzdGFydCA9IDEyLmRwLCBlbmQgPSA4LmRwKSwKICAgICAgICApIHsKICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgIHRpdGxlLAogICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkudGl0bGVTbWFsbEVtcGhhc2l6ZWQsCiAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKSwKICAgICAgICAgICAgKQogICAgICAgICAgICBzdW1tYXJ5Py5sZXQgewogICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICBpdCwKICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbExhcmdlLAogICAgICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LAogICAgICAgICAgICAgICAgICAgIG1heExpbmVzID0gMSwKICAgICAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcywKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgICAgICBJY29uKAogICAgICAgICAgICAgICAgTWF0ZXJpYWxTeW1ib2xzLlJvdW5kZWQuRXhwYW5kX21vcmUsCiAgICAgICAgICAgICAgICBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsLAogICAgICAgICAgICAgICAgdGludCA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucm90YXRlKHR1cm4pLAogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQp9Cgpwcml2YXRlIGNvbnN0IHZhbCBIQUxGX1RVUk4gPSAxODBmCnByaXZhdGUgdmFsIEhFQURFUl9IRUlHSFQgPSA0MC5kcAo=
+package dev.huecoder.md3agent.ui.components
+
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Stable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.listSaver
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.rotate
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Expand_more
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.ui.haptics.rememberHaptics
+import dev.huecoder.md3agent.ui.theme.LayoutMotion
+
+@Stable
+class SectionFolds(initiallyOpen: Set<String>) {
+    private var open by mutableStateOf(initiallyOpen)
+
+    fun isOpen(key: String) = key in open
+
+    fun toggle(key: String) {
+        open = if (key in open) open - key else open + key
+    }
+
+    companion object {
+        val Saver = listSaver<SectionFolds, String>(save = { it.open.toList() }, restore = { SectionFolds(it.toSet()) })
+    }
+}
+
+@Composable
+fun rememberSectionFolds(vararg initiallyOpen: String): SectionFolds =
+    rememberSaveable(saver = SectionFolds.Saver) { SectionFolds(initiallyOpen.toSet()) }
+
+@Composable
+fun FoldableHeader(
+    title: String,
+    expanded: Boolean,
+    onToggle: () -> Unit,
+    modifier: Modifier = Modifier,
+    summary: String? = null,
+) {
+    val haptics = rememberHaptics()
+    val turn by animateFloatAsState(if (expanded) HALF_TURN else 0f, LayoutMotion.settle(), label = "fold-chevron")
+    val state = stringResource(if (expanded) R.string.common_expanded else R.string.common_collapsed)
+    Surface(
+        onClick = {
+            haptics.tick()
+            onToggle()
+        },
+        shape = CircleShape,
+        color = Color.Transparent,
+        modifier = modifier
+            .fillMaxWidth()
+            .padding(top = 16.dp, bottom = 4.dp)
+            .semantics { stateDescription = state },
+    ) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            modifier = Modifier.heightIn(min = HEADER_HEIGHT).padding(start = 12.dp, end = 8.dp),
+        ) {
+            Text(
+                title,
+                style = MaterialTheme.typography.titleSmallEmphasized,
+                color = MaterialTheme.colorScheme.primary,
+                modifier = Modifier.weight(1f),
+            )
+            summary?.let {
+                Text(
+                    it,
+                    style = MaterialTheme.typography.labelLarge,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+            }
+            Icon(
+                MaterialSymbols.Rounded.Expand_more,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.rotate(turn),
+            )
+        }
+    }
+}
+
+private const val HALF_TURN = 180f
+private val HEADER_HEIGHT = 40.dp

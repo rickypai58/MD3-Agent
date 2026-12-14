@@ -1,1 +1,70 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnJlbWluZGVycwoKaW1wb3J0IGFuZHJvaWQuYXBwLkFsYXJtTWFuYWdlcgppbXBvcnQgYW5kcm9pZC5hcHAuUGVuZGluZ0ludGVudAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWQuYW5ub3RhdGlvbi5TdXBwcmVzc0xpbnQKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQKaW1wb3J0IGFuZHJvaWR4LmNvcmUuYXBwLk5vdGlmaWNhdGlvbkNvbXBhdAppbXBvcnQgYW5kcm9pZHguY29yZS5hcHAuTm90aWZpY2F0aW9uTWFuYWdlckNvbXBhdAppbXBvcnQgYW5kcm9pZHguY29yZS5uZXQudG9VcmkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5SCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5kYi5SZW1pbmRlckVudGl0eQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5ub3RpZmljYXRpb25zLkFwcENoYW5uZWwKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5zeXN0ZW0ubm90aWZpY2F0aW9ucy5BcHBOb3RpZmljYXRpb25zCgpjbGFzcyBSZW1pbmRlckFsYXJtcyhwcml2YXRlIHZhbCBjb250ZXh0OiBDb250ZXh0KSB7CiAgICBwcml2YXRlIHZhbCBhbGFybXMgPSBjb250ZXh0LmdldFN5c3RlbVNlcnZpY2UoQWxhcm1NYW5hZ2VyOjpjbGFzcy5qYXZhKQoKICAgIHZhbCBjYW5TY2hlZHVsZUV4YWN0OiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSBCdWlsZC5WRVJTSU9OLlNES19JTlQgPCBCdWlsZC5WRVJTSU9OX0NPREVTLlMgfHwgYWxhcm1zLmNhblNjaGVkdWxlRXhhY3RBbGFybXMoKQoKICAgIHZhbCBjYW5Ob3RpZnk6IEJvb2xlYW4gZ2V0KCkgPSBBcHBOb3RpZmljYXRpb25zLmNhblBvc3QoY29udGV4dCkKCiAgICBmdW4gc2NoZWR1bGUocmVtaW5kZXI6IFJlbWluZGVyRW50aXR5KSB7CiAgICAgICAgdmFsIHRyaWdnZXIgPSBmaXJlUGVuZGluZ0ludGVudChyZW1pbmRlci5pZCkKICAgICAgICBpZiAoY2FuU2NoZWR1bGVFeGFjdCkgewogICAgICAgICAgICBhbGFybXMuc2V0RXhhY3RBbmRBbGxvd1doaWxlSWRsZShBbGFybU1hbmFnZXIuUlRDX1dBS0VVUCwgcmVtaW5kZXIudHJpZ2dlckF0LCB0cmlnZ2VyKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGFsYXJtcy5zZXRBbmRBbGxvd1doaWxlSWRsZShBbGFybU1hbmFnZXIuUlRDX1dBS0VVUCwgcmVtaW5kZXIudHJpZ2dlckF0LCB0cmlnZ2VyKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gY2FuY2VsKHJlbWluZGVySWQ6IFN0cmluZykgewogICAgICAgIGFsYXJtcy5jYW5jZWwoZmlyZVBlbmRpbmdJbnRlbnQocmVtaW5kZXJJZCkpCiAgICAgICAgTm90aWZpY2F0aW9uTWFuYWdlckNvbXBhdC5mcm9tKGNvbnRleHQpLmNhbmNlbChyZW1pbmRlcklkLCBOT1RJRklDQVRJT05fSUQpCiAgICB9CgogICAgQFN1cHByZXNzTGludCgiTWlzc2luZ1Blcm1pc3Npb24iKQogICAgZnVuIG5vdGlmeShyZW1pbmRlcjogUmVtaW5kZXJFbnRpdHkpIHsKICAgICAgICBpZiAoIWNhbk5vdGlmeSkgcmV0dXJuCiAgICAgICAgdmFsIG5vdGlmaWNhdGlvbiA9IE5vdGlmaWNhdGlvbkNvbXBhdC5CdWlsZGVyKGNvbnRleHQsIEFwcENoYW5uZWwuUkVNSU5ERVJTLmlkKQogICAgICAgICAgICAuc2V0U21hbGxJY29uKFIuZHJhd2FibGUuaWNfbm90aWZpY2F0aW9uKQogICAgICAgICAgICAuc2V0Q29udGVudFRpdGxlKGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLnJlbWluZGVyX25vdGlmaWNhdGlvbl90aXRsZSkpCiAgICAgICAgICAgIC5zZXRDb250ZW50VGV4dChyZW1pbmRlci50ZXh0KQogICAgICAgICAgICAuc2V0U3R5bGUoTm90aWZpY2F0aW9uQ29tcGF0LkJpZ1RleHRTdHlsZSgpLmJpZ1RleHQocmVtaW5kZXIudGV4dCkpCiAgICAgICAgICAgIC5zZXRDYXRlZ29yeShOb3RpZmljYXRpb25Db21wYXQuQ0FURUdPUllfUkVNSU5ERVIpCiAgICAgICAgICAgIC5zZXRQcmlvcml0eShOb3RpZmljYXRpb25Db21wYXQuUFJJT1JJVFlfSElHSCkKICAgICAgICAgICAgLnNldFdoZW4ocmVtaW5kZXIudHJpZ2dlckF0KQogICAgICAgICAgICAuc2V0U2hvd1doZW4odHJ1ZSkKICAgICAgICAgICAgLnNldEF1dG9DYW5jZWwodHJ1ZSkKICAgICAgICAgICAgLnNldENvbnRlbnRJbnRlbnQoQXBwTm90aWZpY2F0aW9ucy5vcGVuQ2hhdEludGVudChjb250ZXh0LCByZW1pbmRlci5jaGF0SWQsIHJlbWluZGVyLmlkLmhhc2hDb2RlKCkpKQogICAgICAgICAgICAuYnVpbGQoKQogICAgICAgIE5vdGlmaWNhdGlvbk1hbmFnZXJDb21wYXQuZnJvbShjb250ZXh0KS5ub3RpZnkocmVtaW5kZXIuaWQsIE5PVElGSUNBVElPTl9JRCwgbm90aWZpY2F0aW9uKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGZpcmVQZW5kaW5nSW50ZW50KHJlbWluZGVySWQ6IFN0cmluZyk6IFBlbmRpbmdJbnRlbnQgewogICAgICAgIHZhbCBpbnRlbnQgPSBJbnRlbnQoY29udGV4dCwgUmVtaW5kZXJSZWNlaXZlcjo6Y2xhc3MuamF2YSkKICAgICAgICAgICAgLnNldEFjdGlvbihSZW1pbmRlclJlY2VpdmVyLkFDVElPTl9GSVJFKQogICAgICAgICAgICAuc2V0RGF0YSgiJFVSSV9QUkVGSVgkcmVtaW5kZXJJZCIudG9VcmkoKSkKICAgICAgICByZXR1cm4gUGVuZGluZ0ludGVudC5nZXRCcm9hZGNhc3QoY29udGV4dCwgMCwgaW50ZW50LCBQZW5kaW5nSW50ZW50LkZMQUdfVVBEQVRFX0NVUlJFTlQgb3IgUGVuZGluZ0ludGVudC5GTEFHX0lNTVVUQUJMRSkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBOT1RJRklDQVRJT05fSUQgPSA0XzEwMAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFVSSV9QUkVGSVggPSAibWQzYWdlbnQ6Ly9yZW1pbmRlci8iCgogICAgICAgIGZ1biByZW1pbmRlcklkKGludGVudDogSW50ZW50KTogU3RyaW5nPyA9IGludGVudC5kYXRhU3RyaW5nPy5yZW1vdmVQcmVmaXgoVVJJX1BSRUZJWCk/LnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9CiAgICB9Cn0K
+package dev.huecoder.md3agent.system.reminders
+
+import android.app.AlarmManager
+import android.app.PendingIntent
+import android.content.Context
+import android.content.Intent
+import android.annotation.SuppressLint
+import android.os.Build
+import androidx.core.app.NotificationCompat
+import androidx.core.app.NotificationManagerCompat
+import androidx.core.net.toUri
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.data.db.ReminderEntity
+import dev.huecoder.md3agent.system.notifications.AppChannel
+import dev.huecoder.md3agent.system.notifications.AppNotifications
+
+class ReminderAlarms(private val context: Context) {
+    private val alarms = context.getSystemService(AlarmManager::class.java)
+
+    val canScheduleExact: Boolean
+        get() = Build.VERSION.SDK_INT < Build.VERSION_CODES.S || alarms.canScheduleExactAlarms()
+
+    val canNotify: Boolean get() = AppNotifications.canPost(context)
+
+    fun schedule(reminder: ReminderEntity) {
+        val trigger = firePendingIntent(reminder.id)
+        if (canScheduleExact) {
+            alarms.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, reminder.triggerAt, trigger)
+        } else {
+            alarms.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, reminder.triggerAt, trigger)
+        }
+    }
+
+    fun cancel(reminderId: String) {
+        alarms.cancel(firePendingIntent(reminderId))
+        NotificationManagerCompat.from(context).cancel(reminderId, NOTIFICATION_ID)
+    }
+
+    @SuppressLint("MissingPermission")
+    fun notify(reminder: ReminderEntity) {
+        if (!canNotify) return
+        val notification = NotificationCompat.Builder(context, AppChannel.REMINDERS.id)
+            .setSmallIcon(R.drawable.ic_notification)
+            .setContentTitle(context.getString(R.string.reminder_notification_title))
+            .setContentText(reminder.text)
+            .setStyle(NotificationCompat.BigTextStyle().bigText(reminder.text))
+            .setCategory(NotificationCompat.CATEGORY_REMINDER)
+            .setPriority(NotificationCompat.PRIORITY_HIGH)
+            .setWhen(reminder.triggerAt)
+            .setShowWhen(true)
+            .setAutoCancel(true)
+            .setContentIntent(AppNotifications.openChatIntent(context, reminder.chatId, reminder.id.hashCode()))
+            .build()
+        NotificationManagerCompat.from(context).notify(reminder.id, NOTIFICATION_ID, notification)
+    }
+
+    private fun firePendingIntent(reminderId: String): PendingIntent {
+        val intent = Intent(context, ReminderReceiver::class.java)
+            .setAction(ReminderReceiver.ACTION_FIRE)
+            .setData("$URI_PREFIX$reminderId".toUri())
+        return PendingIntent.getBroadcast(context, 0, intent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+    }
+
+    companion object {
+        private const val NOTIFICATION_ID = 4_100
+        private const val URI_PREFIX = "md3agent://reminder/"
+
+        fun reminderId(intent: Intent): String? = intent.dataString?.removePrefix(URI_PREFIX)?.takeIf { it.isNotEmpty() }
+    }
+}

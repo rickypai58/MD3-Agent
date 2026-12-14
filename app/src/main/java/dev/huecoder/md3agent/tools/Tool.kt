@@ -1,1 +1,102 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5hdHRhY2htZW50cy5BdHRhY2htZW50CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Ub29sUGVybWlzc2lvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuVG9vbFNldHRpbmdzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlRvb2xTcGVjCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuc3lzdGVtLkJhY2tncm91bmRDb21tYW5kcwppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbkFycmF5CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uT2JqZWN0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uT2JqZWN0QnVpbGRlcgppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvblByaW1pdGl2ZQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uYm9vbGVhbk9yTnVsbAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uYnVpbGRKc29uT2JqZWN0CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5jb250ZW50T3JOdWxsCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5pbnRPck51bGwKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLnB1dAppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24ucHV0SnNvbkFycmF5CmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5wdXRKc29uT2JqZWN0CgppbnRlcmZhY2UgVG9vbCB7CiAgICB2YWwgc3BlYzogVG9vbFNwZWMKCiAgICB2YWwgZW5kc1R1cm46IEJvb2xlYW4gZ2V0KCkgPSBmYWxzZQoKICAgIHZhbCBkZWZhdWx0UGVybWlzc2lvbjogVG9vbFBlcm1pc3Npb24gZ2V0KCkgPSBUb29sUGVybWlzc2lvbi5BVVRPCgogICAgdmFsIHRpbWVvdXRNczogTG9uZyBnZXQoKSA9IERFRkFVTFRfVE9PTF9USU1FT1VUX01TCgogICAgZnVuIHByb21wdE5vdGUoc2V0dGluZ3M6IFRvb2xTZXR0aW5ncyk6IFN0cmluZz8gPSBudWxsCgogICAgc3VzcGVuZCBmdW4gZXhlY3V0ZShhcmd1bWVudHM6IEpzb25PYmplY3QsIHNldHRpbmdzOiBUb29sU2V0dGluZ3MpOiBUb29sT3V0Y29tZQoKICAgIHN1c3BlbmQgZnVuIGV4ZWN1dGUoYXJndW1lbnRzOiBKc29uT2JqZWN0LCBzZXR0aW5nczogVG9vbFNldHRpbmdzLCBjb250ZXh0OiBUb29sQ29udGV4dCk6IFRvb2xPdXRjb21lID0gZXhlY3V0ZShhcmd1bWVudHMsIHNldHRpbmdzKQp9CgpkYXRhIGNsYXNzIFRvb2xDb250ZXh0KHZhbCBjaGF0SWQ6IFN0cmluZywgdmFsIGNvbW1hbmRzOiBCYWNrZ3JvdW5kQ29tbWFuZHM/ID0gbnVsbCwgdmFsIGNhbGxJZDogU3RyaW5nPyA9IG51bGwpCgppbnRlcmZhY2UgQ29udGV4dHVhbFRvb2wgOiBUb29sIHsKICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIGV4ZWN1dGUoYXJndW1lbnRzOiBKc29uT2JqZWN0LCBzZXR0aW5nczogVG9vbFNldHRpbmdzKTogVG9vbE91dGNvbWUgPQogICAgICAgIFRvb2xPdXRjb21lLmVycm9yKCJUaGlzIHRvb2wgb25seSB3b3JrcyBpbnNpZGUgYSBjaGF0IikKCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biBleGVjdXRlKGFyZ3VtZW50czogSnNvbk9iamVjdCwgc2V0dGluZ3M6IFRvb2xTZXR0aW5ncywgY29udGV4dDogVG9vbENvbnRleHQpOiBUb29sT3V0Y29tZQp9Cgpjb25zdCB2YWwgREVGQVVMVF9UT09MX1RJTUVPVVRfTVMgPSA0NV8wMDBMCgpkYXRhIGNsYXNzIFRvb2xPdXRjb21lKAogICAgdmFsIGNvbnRlbnQ6IFN0cmluZywKICAgIHZhbCBpc0Vycm9yOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgaXNEZW5pZWQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBhdHRhY2htZW50czogTGlzdDxBdHRhY2htZW50PiA9IGVtcHR5TGlzdCgpLAopIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGZ1biBlcnJvcihtZXNzYWdlOiBTdHJpbmcpID0gVG9vbE91dGNvbWUobWVzc2FnZSwgaXNFcnJvciA9IHRydWUpCgogICAgICAgIGZ1biBkZW5pZWQoKSA9IFRvb2xPdXRjb21lKCJUaGUgdXNlciBkZWNsaW5lZCB0aGlzIGFjdGlvbi4gRG8gbm90IHJldHJ5IGl0IHVubGVzcyB0aGV5IGFzay4iLCBpc0Vycm9yID0gdHJ1ZSwgaXNEZW5pZWQgPSB0cnVlKQogICAgfQp9CgpjbGFzcyBUb29sQXJndW1lbnRFeGNlcHRpb24obWVzc2FnZTogU3RyaW5nKSA6IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbihtZXNzYWdlKQoKZnVuIEpzb25PYmplY3QucmVxdWlyZVN0cmluZyhuYW1lOiBTdHJpbmcpOiBTdHJpbmcgPQogICAgb3B0aW9uYWxTdHJpbmcobmFtZSkgPzogdGhyb3cgVG9vbEFyZ3VtZW50RXhjZXB0aW9uKCJBIG5vbi1lbXB0eSBzdHJpbmcgcGFyYW1ldGVyICckbmFtZScgaXMgcmVxdWlyZWQiKQoKZnVuIEpzb25PYmplY3Qub3B0aW9uYWxTdHJpbmcobmFtZTogU3RyaW5nKTogU3RyaW5nPyA9CiAgICAodGhpc1tuYW1lXSBhcz8gSnNvblByaW1pdGl2ZSk/LmNvbnRlbnRPck51bGw/LnRyaW0oKT8udGFrZUlmIHsgaXQuaXNOb3RFbXB0eSgpIH0KCmZ1biBKc29uT2JqZWN0Lm9wdGlvbmFsSW50KG5hbWU6IFN0cmluZyk6IEludD8gPSAodGhpc1tuYW1lXSBhcz8gSnNvblByaW1pdGl2ZSk/LmludE9yTnVsbAoKZnVuIEpzb25PYmplY3Qub3B0aW9uYWxCb29sZWFuKG5hbWU6IFN0cmluZyk6IEJvb2xlYW4/ID0gKHRoaXNbbmFtZV0gYXM/IEpzb25QcmltaXRpdmUpPy5ib29sZWFuT3JOdWxsCgpmdW4gSnNvbk9iamVjdC5vcHRpb25hbEFycmF5KG5hbWU6IFN0cmluZyk6IEpzb25BcnJheSA9IHRoaXNbbmFtZV0gYXM/IEpzb25BcnJheSA/OiBKc29uQXJyYXkoZW1wdHlMaXN0KCkpCgpmdW4gb2JqZWN0U2NoZW1hKHJlcXVpcmVkOiBMaXN0PFN0cmluZz4sIHByb3BlcnRpZXM6IEpzb25PYmplY3RCdWlsZGVyLigpIC0+IFVuaXQpOiBKc29uT2JqZWN0ID0gYnVpbGRKc29uT2JqZWN0IHsKICAgIHB1dCgidHlwZSIsICJvYmplY3QiKQogICAgcHV0SnNvbk9iamVjdCgicHJvcGVydGllcyIsIHByb3BlcnRpZXMpCiAgICBwdXRKc29uQXJyYXkoInJlcXVpcmVkIikgeyByZXF1aXJlZC5mb3JFYWNoIHsgYWRkKEpzb25QcmltaXRpdmUoaXQpKSB9IH0KfQoKZnVuIEpzb25PYmplY3RCdWlsZGVyLnN0cmluZ1Byb3BlcnR5KG5hbWU6IFN0cmluZywgZGVzY3JpcHRpb246IFN0cmluZywgbWF4TGVuZ3RoOiBJbnQ/ID0gbnVsbCkgPSBwdXRKc29uT2JqZWN0KG5hbWUpIHsKICAgIHB1dCgidHlwZSIsICJzdHJpbmciKQogICAgcHV0KCJkZXNjcmlwdGlvbiIsIGRlc2NyaXB0aW9uKQogICAgbWF4TGVuZ3RoPy5sZXQgeyBwdXQoIm1heExlbmd0aCIsIGl0KSB9Cn0KCmZ1biBKc29uT2JqZWN0QnVpbGRlci5pbnRlZ2VyUHJvcGVydHkobmFtZTogU3RyaW5nLCBkZXNjcmlwdGlvbjogU3RyaW5nLCBtaW5pbXVtOiBJbnQsIG1heGltdW06IEludCkgPSBwdXRKc29uT2JqZWN0KG5hbWUpIHsKICAgIHB1dCgidHlwZSIsICJpbnRlZ2VyIikKICAgIHB1dCgiZGVzY3JpcHRpb24iLCBkZXNjcmlwdGlvbikKICAgIHB1dCgibWluaW11bSIsIG1pbmltdW0pCiAgICBwdXQoIm1heGltdW0iLCBtYXhpbXVtKQp9CgpmdW4gSnNvbk9iamVjdEJ1aWxkZXIuYm9vbGVhblByb3BlcnR5KG5hbWU6IFN0cmluZywgZGVzY3JpcHRpb246IFN0cmluZykgPSBwdXRKc29uT2JqZWN0KG5hbWUpIHsKICAgIHB1dCgidHlwZSIsICJib29sZWFuIikKICAgIHB1dCgiZGVzY3JpcHRpb24iLCBkZXNjcmlwdGlvbikKfQoKZnVuIEpzb25PYmplY3RCdWlsZGVyLnN0cmluZ0FycmF5UHJvcGVydHkobmFtZTogU3RyaW5nLCBkZXNjcmlwdGlvbjogU3RyaW5nKSA9IHB1dEpzb25PYmplY3QobmFtZSkgewogICAgcHV0KCJ0eXBlIiwgImFycmF5IikKICAgIHB1dCgiZGVzY3JpcHRpb24iLCBkZXNjcmlwdGlvbikKICAgIHB1dEpzb25PYmplY3QoIml0ZW1zIikgeyBwdXQoInR5cGUiLCAic3RyaW5nIikgfQp9Cg==
+package dev.huecoder.md3agent.tools
+
+import dev.huecoder.md3agent.data.attachments.Attachment
+import dev.huecoder.md3agent.data.settings.ToolPermission
+import dev.huecoder.md3agent.data.settings.ToolSettings
+import dev.huecoder.md3agent.llm.ToolSpec
+import dev.huecoder.md3agent.tools.system.BackgroundCommands
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonObjectBuilder
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.booleanOrNull
+import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.contentOrNull
+import kotlinx.serialization.json.intOrNull
+import kotlinx.serialization.json.put
+import kotlinx.serialization.json.putJsonArray
+import kotlinx.serialization.json.putJsonObject
+
+interface Tool {
+    val spec: ToolSpec
+
+    val endsTurn: Boolean get() = false
+
+    val defaultPermission: ToolPermission get() = ToolPermission.AUTO
+
+    val timeoutMs: Long get() = DEFAULT_TOOL_TIMEOUT_MS
+
+    fun promptNote(settings: ToolSettings): String? = null
+
+    suspend fun execute(arguments: JsonObject, settings: ToolSettings): ToolOutcome
+
+    suspend fun execute(arguments: JsonObject, settings: ToolSettings, context: ToolContext): ToolOutcome = execute(arguments, settings)
+}
+
+data class ToolContext(val chatId: String, val commands: BackgroundCommands? = null, val callId: String? = null)
+
+interface ContextualTool : Tool {
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings): ToolOutcome =
+        ToolOutcome.error("This tool only works inside a chat")
+
+    override suspend fun execute(arguments: JsonObject, settings: ToolSettings, context: ToolContext): ToolOutcome
+}
+
+const val DEFAULT_TOOL_TIMEOUT_MS = 45_000L
+
+data class ToolOutcome(
+    val content: String,
+    val isError: Boolean = false,
+    val isDenied: Boolean = false,
+    val attachments: List<Attachment> = emptyList(),
+) {
+    companion object {
+        fun error(message: String) = ToolOutcome(message, isError = true)
+
+        fun denied() = ToolOutcome("The user declined this action. Do not retry it unless they ask.", isError = true, isDenied = true)
+    }
+}
+
+class ToolArgumentException(message: String) : IllegalArgumentException(message)
+
+fun JsonObject.requireString(name: String): String =
+    optionalString(name) ?: throw ToolArgumentException("A non-empty string parameter '$name' is required")
+
+fun JsonObject.optionalString(name: String): String? =
+    (this[name] as? JsonPrimitive)?.contentOrNull?.trim()?.takeIf { it.isNotEmpty() }
+
+fun JsonObject.optionalInt(name: String): Int? = (this[name] as? JsonPrimitive)?.intOrNull
+
+fun JsonObject.optionalBoolean(name: String): Boolean? = (this[name] as? JsonPrimitive)?.booleanOrNull
+
+fun JsonObject.optionalArray(name: String): JsonArray = this[name] as? JsonArray ?: JsonArray(emptyList())
+
+fun objectSchema(required: List<String>, properties: JsonObjectBuilder.() -> Unit): JsonObject = buildJsonObject {
+    put("type", "object")
+    putJsonObject("properties", properties)
+    putJsonArray("required") { required.forEach { add(JsonPrimitive(it)) } }
+}
+
+fun JsonObjectBuilder.stringProperty(name: String, description: String, maxLength: Int? = null) = putJsonObject(name) {
+    put("type", "string")
+    put("description", description)
+    maxLength?.let { put("maxLength", it) }
+}
+
+fun JsonObjectBuilder.integerProperty(name: String, description: String, minimum: Int, maximum: Int) = putJsonObject(name) {
+    put("type", "integer")
+    put("description", description)
+    put("minimum", minimum)
+    put("maximum", maximum)
+}
+
+fun JsonObjectBuilder.booleanProperty(name: String, description: String) = putJsonObject(name) {
+    put("type", "boolean")
+    put("description", description)
+}
+
+fun JsonObjectBuilder.stringArrayProperty(name: String, description: String) = putJsonObject(name) {
+    put("type", "array")
+    put("description", description)
+    putJsonObject("items") { put("type", "string") }
+}

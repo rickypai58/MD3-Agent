@@ -1,1 +1,80 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5zaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2VsZWN0aW9uLnRvZ2dsZWFibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZHJhdy5jbGlwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmxheW91dC5sYXlvdXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5EcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0Lm9mZnNldAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU3dpdGNoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Td2l0Y2hEZWZhdWx0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy5Sb2xlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMuTWF0ZXJpYWxTeW1ib2xzCmltcG9ydCBjb20uY29tcG9zYWJsZXMuaWNvbnMubWF0ZXJpYWxzeW1ib2xzLnJvdW5kZWQuQ2hlY2sKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5DbG9zZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmhhcHRpY3MucmVtZW1iZXJIYXB0aWNzCgpAQ29tcG9zYWJsZQpmdW4gTGFiZWxlZFN3aXRjaCgKICAgIHRpdGxlOiBTdHJpbmcsCiAgICBjaGVja2VkOiBCb29sZWFuLAogICAgb25DaGVja2VkQ2hhbmdlOiAoQm9vbGVhbikgLT4gVW5pdCwKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAogICAgc3VtbWFyeTogU3RyaW5nPyA9IG51bGwsCiAgICBoaWdobGlnaHRCbGVlZDogRHAgPSAwLmRwLAopIHsKICAgIHZhbCBoYXB0aWNzID0gcmVtZW1iZXJIYXB0aWNzKCkKICAgIFJvdygKICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5LAogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgIC5ibGVlZEhvcml6b250YWxseShoaWdobGlnaHRCbGVlZCkKICAgICAgICAgICAgLmNsaXAoTWF0ZXJpYWxUaGVtZS5zaGFwZXMubGFyZ2UpCiAgICAgICAgICAgIC50b2dnbGVhYmxlKHZhbHVlID0gY2hlY2tlZCwgcm9sZSA9IFJvbGUuU3dpdGNoLCBvblZhbHVlQ2hhbmdlID0gewogICAgICAgICAgICAgICAgaGFwdGljcy50b2dnbGUoaXQpCiAgICAgICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UoaXQpCiAgICAgICAgICAgIH0pCiAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSBoaWdobGlnaHRCbGVlZCwgdmVydGljYWwgPSA4LmRwKSwKICAgICkgewogICAgICAgIENvbHVtbihNb2RpZmllci53ZWlnaHQoMWYpLnBhZGRpbmcoZW5kID0gMTYuZHApKSB7CiAgICAgICAgICAgIFRleHQodGl0bGUsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlMYXJnZSkKICAgICAgICAgICAgc3VtbWFyeT8ubGV0IHsKICAgICAgICAgICAgICAgIFRleHQoaXQsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0sIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIENoZWNrU3dpdGNoKGNoZWNrZWQgPSBjaGVja2VkLCBvbkNoZWNrZWRDaGFuZ2UgPSBudWxsKQogICAgfQp9Cgpwcml2YXRlIGZ1biBNb2RpZmllci5ibGVlZEhvcml6b250YWxseShhbW91bnQ6IERwKTogTW9kaWZpZXIgPSBsYXlvdXQgeyBtZWFzdXJhYmxlLCBjb25zdHJhaW50cyAtPgogICAgdmFsIGJsZWVkID0gYW1vdW50LnJvdW5kVG9QeCgpCiAgICB2YWwgcGxhY2VhYmxlID0gbWVhc3VyYWJsZS5tZWFzdXJlKGNvbnN0cmFpbnRzLm9mZnNldChob3Jpem9udGFsID0gMiAqIGJsZWVkKSkKICAgIGxheW91dChwbGFjZWFibGUud2lkdGggLSAyICogYmxlZWQsIHBsYWNlYWJsZS5oZWlnaHQpIHsgcGxhY2VhYmxlLnBsYWNlKC1ibGVlZCwgMCkgfQp9CgpAQ29tcG9zYWJsZQpmdW4gQ2hlY2tTd2l0Y2goY2hlY2tlZDogQm9vbGVhbiwgb25DaGVja2VkQ2hhbmdlOiAoKEJvb2xlYW4pIC0+IFVuaXQpPywgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIpIHsKICAgIFN3aXRjaCgKICAgICAgICBjaGVja2VkID0gY2hlY2tlZCwKICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSBvbkNoZWNrZWRDaGFuZ2UsCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllciwKICAgICAgICB0aHVtYkNvbnRlbnQgPSB7CiAgICAgICAgICAgIEFuaW1hdGVkSWNvbigKICAgICAgICAgICAgICAgIGlmIChjaGVja2VkKSBNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5DaGVjayBlbHNlIE1hdGVyaWFsU3ltYm9scy5Sb3VuZGVkLkNsb3NlLAogICAgICAgICAgICAgICAgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZShTd2l0Y2hEZWZhdWx0cy5JY29uU2l6ZSksCiAgICAgICAgICAgICkKICAgICAgICB9LAogICAgKQp9Cg==
+package dev.huecoder.md3agent.ui.components
+
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.layout
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.offset
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Icon
+import androidx.compose.material3.Switch
+import androidx.compose.material3.SwitchDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.unit.dp
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Check
+import com.composables.icons.materialsymbols.rounded.Close
+import dev.huecoder.md3agent.ui.haptics.rememberHaptics
+
+@Composable
+fun LabeledSwitch(
+    title: String,
+    checked: Boolean,
+    onCheckedChange: (Boolean) -> Unit,
+    modifier: Modifier = Modifier,
+    summary: String? = null,
+    highlightBleed: Dp = 0.dp,
+) {
+    val haptics = rememberHaptics()
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = modifier
+            .fillMaxWidth()
+            .bleedHorizontally(highlightBleed)
+            .clip(MaterialTheme.shapes.large)
+            .toggleable(value = checked, role = Role.Switch, onValueChange = {
+                haptics.toggle(it)
+                onCheckedChange(it)
+            })
+            .padding(horizontal = highlightBleed, vertical = 8.dp),
+    ) {
+        Column(Modifier.weight(1f).padding(end = 16.dp)) {
+            Text(title, style = MaterialTheme.typography.bodyLarge)
+            summary?.let {
+                Text(it, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+        }
+        CheckSwitch(checked = checked, onCheckedChange = null)
+    }
+}
+
+private fun Modifier.bleedHorizontally(amount: Dp): Modifier = layout { measurable, constraints ->
+    val bleed = amount.roundToPx()
+    val placeable = measurable.measure(constraints.offset(horizontal = 2 * bleed))
+    layout(placeable.width - 2 * bleed, placeable.height) { placeable.place(-bleed, 0) }
+}
+
+@Composable
+fun CheckSwitch(checked: Boolean, onCheckedChange: ((Boolean) -> Unit)?, modifier: Modifier = Modifier) {
+    Switch(
+        checked = checked,
+        onCheckedChange = onCheckedChange,
+        modifier = modifier,
+        thumbContent = {
+            AnimatedIcon(
+                if (checked) MaterialSymbols.Rounded.Check else MaterialSymbols.Rounded.Close,
+                contentDescription = null,
+                modifier = Modifier.size(SwitchDefaults.IconSize),
+            )
+        },
+    )
+}

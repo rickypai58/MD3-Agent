@@ -1,1 +1,281 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUGFkZGluZ1ZhbHVlcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4U2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF6eS5MYXp5Q29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF6eS5MYXp5TGlzdFNjb3BlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF6eS5pdGVtc0luZGV4ZWQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXp5LnJlbWVtYmVyTGF6eUxpc3RTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTGlzdEl0ZW1EZWZhdWx0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU2VnbWVudGVkTGlzdEl0ZW0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuSW1tdXRhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNhdmVhYmxlLnJlbWVtYmVyU2F2ZWFibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLnZlY3Rvci5JbWFnZVZlY3RvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbmZpZ3VyYXRpb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxDb250ZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5wbHVyYWxTdHJpbmdSZXNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0T3ZlcmZsb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLkxpZmVjeWNsZQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmNvbXBvc2UuTGlmZWN5Y2xlRXZlbnRFZmZlY3QKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5jb21wb3NlLmNvbGxlY3RBc1N0YXRlV2l0aExpZmVjeWNsZQppbXBvcnQgY29tLmNvbXBvc2FibGVzLmljb25zLm1hdGVyaWFsc3ltYm9scy5NYXRlcmlhbFN5bWJvbHMKaW1wb3J0IGNvbS5jb21wb3NhYmxlcy5pY29ucy5tYXRlcmlhbHN5bWJvbHMucm91bmRlZC5DaGV2cm9uX3JpZ2h0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5tb2RlLnRpdGxlUmVzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuQXBwCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuQnVpbGRDb25maWcKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5SCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5tYWluLk1haW5OYXZCYXJDbGVhcmFuY2UKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLm1haW4uTWFpblRhYgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUubWFpbi5TY3JvbGxUb1RvcE9uUmVzZWxlY3QKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLkVtYmVkZGluZ0tpbmQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5hc3Npc3RhbnQuQXNzaXN0YW50Um9sZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuQXBwU2V0dGluZ3MKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLk1vZGVTZXR0aW5ncwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuU3BlYWtSZXBsaWVzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5Ub29sUGVybWlzc2lvbgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnRvb2xzLlRvb2xSZWdpc3RyeQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuU2VhcmNoRmllbGQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLlNlY3Rpb25IZWFkZXIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLlNldHRpbmdzU2NhZmZvbGQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLlNoYXBlQmFkZ2UKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLmFwcFZpZXdNb2RlbAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmNvbXBvbmVudHMuZ3JvdXBlZExpc3RDb2xvcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lm1hcAoKQEltbXV0YWJsZQpkYXRhIGNsYXNzIFNldHRpbmdzRGVzdGluYXRpb25zKAogICAgdmFsIG1vZGVsczogKCkgLT4gVW5pdCwKICAgIHZhbCBhcHBlYXJhbmNlOiAoKSAtPiBVbml0LAogICAgdmFsIGNoYXQ6ICgpIC0+IFVuaXQsCiAgICB2YWwgYWJvdXQ6ICgpIC0+IFVuaXQsCiAgICB2YWwgYWdlbnQ6ICgpIC0+IFVuaXQsCiAgICB2YWwgbWVtb3J5OiAoKSAtPiBVbml0LAogICAgdmFsIG5ldHdvcms6ICgpIC0+IFVuaXQsCiAgICB2YWwgdG9vbHM6ICgpIC0+IFVuaXQsCiAgICB2YWwgcmVtaW5kZXJzOiAoKSAtPiBVbml0LAogICAgdmFsIHZvaWNlOiAoKSAtPiBVbml0LAogICAgdmFsIGFjY2VzczogKCkgLT4gVW5pdCwKICAgIHZhbCBub3RpZmljYXRpb25zOiAoKSAtPiBVbml0LAogICAgdmFsIGFzc2lzdGFudEludm9rZTogKCkgLT4gVW5pdCwKICAgIHZhbCBwaG9uZVVzZTogKCkgLT4gVW5pdCwKICAgIHZhbCBtY3A6ICgpIC0+IFVuaXQsCiAgICB2YWwgc2tpbGxzOiAoKSAtPiBVbml0LAogICAgdmFsIHVzYWdlOiAoKSAtPiBVbml0LAogICAgdmFsIGJhY2t1cDogKCkgLT4gVW5pdCwKICAgIHZhbCBtb2RlOiAoKSAtPiBVbml0LAogICAgdmFsIGVkaXRBZ2VudDogKGFnZW50SWQ6IFN0cmluZz8pIC0+IFVuaXQsCikgewogICAgZnVuIG9wZW4ocGFnZTogU2V0dGluZ3NQYWdlLCBzZXR0aW5nczogQXBwU2V0dGluZ3MpID0gd2hlbiAocGFnZSkgewogICAgICAgIFNldHRpbmdzUGFnZS5NT0RFTFMgLT4gbW9kZWxzKCkKICAgICAgICBTZXR0aW5nc1BhZ2UuTU9ERSAtPiBtb2RlKCkKICAgICAgICBTZXR0aW5nc1BhZ2UuQUdFTlQgLT4gaWYgKHNldHRpbmdzLm1vZGUubXVsdGlwbGVBZ2VudHMpIGFnZW50KCkgZWxzZSBlZGl0QWdlbnQoc2V0dGluZ3MuYWdlbnRzLmFjdGl2ZS5pZCkKICAgICAgICBTZXR0aW5nc1BhZ2UuTUVNT1JZIC0+IG1lbW9yeSgpCiAgICAgICAgU2V0dGluZ3NQYWdlLkNIQVQgLT4gY2hhdCgpCiAgICAgICAgU2V0dGluZ3NQYWdlLkFQUEVBUkFOQ0UgLT4gYXBwZWFyYW5jZSgpCiAgICAgICAgU2V0dGluZ3NQYWdlLlZPSUNFIC0+IHZvaWNlKCkKICAgICAgICBTZXR0aW5nc1BhZ2UuVE9PTFMgLT4gdG9vbHMoKQogICAgICAgIFNldHRpbmdzUGFnZS5NQ1AgLT4gbWNwKCkKICAgICAgICBTZXR0aW5nc1BhZ2UuU0tJTExTIC0+IHNraWxscygpCiAgICAgICAgU2V0dGluZ3NQYWdlLlVTQUdFIC0+IHVzYWdlKCkKICAgICAgICBTZXR0aW5nc1BhZ2UuQkFDS1VQIC0+IGJhY2t1cCgpCiAgICAgICAgU2V0dGluZ3NQYWdlLlBIT05FX1VTRSAtPiBwaG9uZVVzZSgpCiAgICAgICAgU2V0dGluZ3NQYWdlLkFDQ0VTUyAtPiBhY2Nlc3MoKQogICAgICAgIFNldHRpbmdzUGFnZS5BU1NJU1RBTlRfSU5WT0tFIC0+IGFzc2lzdGFudEludm9rZSgpCiAgICAgICAgU2V0dGluZ3NQYWdlLk5PVElGSUNBVElPTlMgLT4gbm90aWZpY2F0aW9ucygpCiAgICAgICAgU2V0dGluZ3NQYWdlLlJFTUlOREVSUyAtPiByZW1pbmRlcnMoKQogICAgICAgIFNldHRpbmdzUGFnZS5ORVRXT1JLIC0+IG5ldHdvcmsoKQogICAgICAgIFNldHRpbmdzUGFnZS5BQk9VVCAtPiBhYm91dCgpCiAgICB9Cn0KCkBDb21wb3NhYmxlCmZ1biBTZXR0aW5nc1NjcmVlbihkZXN0aW5hdGlvbnM6IFNldHRpbmdzRGVzdGluYXRpb25zKSB7CiAgICB2YWwgdmlld01vZGVsID0gYXBwVmlld01vZGVsIHsgU2V0dGluZ3NWaWV3TW9kZWwoaXQuc2V0dGluZ3MpIH0KICAgIHZhbCBjb250YWluZXIgPSAoTG9jYWxDb250ZXh0LmN1cnJlbnQuYXBwbGljYXRpb25Db250ZXh0IGFzIEFwcCkuY29udGFpbmVyCiAgICB2YWwgdG9vbFJlZ2lzdHJ5ID0gY29udGFpbmVyLnRvb2xzCiAgICB2YWwgcmVtaW5kZXJDb3VudCBieSByZW1lbWJlcihjb250YWluZXIpIHsgY29udGFpbmVyLnJlbWluZGVycy5vYnNlcnZlQWxsKCkubWFwIHsgaXQuc2l6ZSB9IH0uY29sbGVjdEFzU3RhdGVXaXRoTGlmZWN5Y2xlKGluaXRpYWxWYWx1ZSA9IDApCiAgICB2YWwgc2V0dGluZ3MgYnkgdmlld01vZGVsLnNldHRpbmdzLmNvbGxlY3RBc1N0YXRlV2l0aExpZmVjeWNsZSgpCiAgICB2YWwgY29udGV4dCA9IExvY2FsQ29udGV4dC5jdXJyZW50CiAgICB2YXIgaXNBc3Npc3RhbnQgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihBc3Npc3RhbnRSb2xlLmlzSGVsZChjb250ZXh0KSkgfQogICAgTGlmZWN5Y2xlRXZlbnRFZmZlY3QoTGlmZWN5Y2xlLkV2ZW50Lk9OX1JFU1VNRSkgeyBpc0Fzc2lzdGFudCA9IEFzc2lzdGFudFJvbGUuaXNIZWxkKGNvbnRleHQpIH0KICAgIHZhciBxdWVyeSBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2YoIiIpIH0KCiAgICBTZXR0aW5nc1NjYWZmb2xkKHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnNldHRpbmdzX3RpdGxlKSwgb25CYWNrID0gbnVsbCkgeyBwYWRkaW5nIC0+CiAgICAgICAgdmFsIGN1cnJlbnQgPSBzZXR0aW5ncyA/OiByZXR1cm5AU2V0dGluZ3NTY2FmZm9sZAogICAgICAgIHZhbCBhdmFpbGFibGUgPSBTZXR0aW5nc1BhZ2UuZW50cmllcy5maWx0ZXIgeyBpdC5pc0F2YWlsYWJsZShjdXJyZW50Lm1vZGUpIH0KICAgICAgICB2YWwgcm93cyA9IHNlYXJjaFJvd3MoYXZhaWxhYmxlLCBjdXJyZW50Lm1vZGUpCiAgICAgICAgdmFsIHJlc3VsdHMgPSBTZXR0aW5nc1NlYXJjaC5maWx0ZXIocm93cywgcXVlcnkpCiAgICAgICAgdmFsIGdyb3VwcyA9IFNldHRpbmdzU2VjdGlvbi5lbnRyaWVzLm1hcCB7IHNlY3Rpb24gLT4KICAgICAgICAgICAgc2VjdGlvbiB0byBhdmFpbGFibGUuZmlsdGVyIHsgaXQuc2VjdGlvbiA9PSBzZWN0aW9uIH0ubWFwIHsgcGFnZSAtPgogICAgICAgICAgICAgICAgU2V0dGluZ3NFbnRyeSgKICAgICAgICAgICAgICAgICAgICBpY29uID0gcGFnZS5pY29uLAogICAgICAgICAgICAgICAgICAgIHRpdGxlID0gc3RyaW5nUmVzb3VyY2UocGFnZS50aXRsZUZvcihjdXJyZW50Lm1vZGUpKSwKICAgICAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gcGFnZVN1bW1hcnkocGFnZSwgY3VycmVudCwgdG9vbFJlZ2lzdHJ5LCBpc0Fzc2lzdGFudCwgcmVtaW5kZXJDb3VudCksCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgZGVzdGluYXRpb25zLm9wZW4ocGFnZSwgY3VycmVudCkgfSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICB2YWwgbGlzdFN0YXRlID0gcmVtZW1iZXJMYXp5TGlzdFN0YXRlKCkKICAgICAgICBTY3JvbGxUb1RvcE9uUmVzZWxlY3QoTWFpblRhYi5TRVRUSU5HUywgbGlzdFN0YXRlKQogICAgICAgIExhenlDb2x1bW4oCiAgICAgICAgICAgIHN0YXRlID0gbGlzdFN0YXRlLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhTaXplKCksCiAgICAgICAgICAgIGNvbnRlbnRQYWRkaW5nID0gUGFkZGluZ1ZhbHVlcyhzdGFydCA9IDE2LmRwLCBlbmQgPSAxNi5kcCwgdG9wID0gcGFkZGluZy5jYWxjdWxhdGVUb3BQYWRkaW5nKCksIGJvdHRvbSA9IE1haW5OYXZCYXJDbGVhcmFuY2UpLAogICAgICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoTGlzdEl0ZW1EZWZhdWx0cy5TZWdtZW50ZWRHYXApLAogICAgICAgICkgewogICAgICAgICAgICBpdGVtIHsgU2VhcmNoRmllbGQocXVlcnksIHsgcXVlcnkgPSBpdCB9LCBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc19zZWFyY2hfaGludCksIE1vZGlmaWVyLnBhZGRpbmcodmVydGljYWwgPSA4LmRwKSkgfQogICAgICAgICAgICBpZiAocXVlcnkuaXNCbGFuaygpKSB7CiAgICAgICAgICAgICAgICBncm91cHMuZm9yRWFjaCB7IChzZWN0aW9uLCBlbnRyaWVzKSAtPgogICAgICAgICAgICAgICAgICAgIGl0ZW0oa2V5ID0gc2VjdGlvbikgeyBTZWN0aW9uSGVhZGVyKHN0cmluZ1Jlc291cmNlKHNlY3Rpb24udGl0bGUpKSB9CiAgICAgICAgICAgICAgICAgICAgZW50cnlHcm91cChlbnRyaWVzKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGVsc2UgaWYgKHJlc3VsdHMuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICBpdGVtIHsgVGV4dChzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc19zZWFyY2hfZW1wdHkpLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TGFyZ2UsIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LCBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoMTYuZHApKSB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBpdGVtc0luZGV4ZWQocmVzdWx0cywga2V5ID0geyBfLCByb3cgLT4gIiR7cm93LnBhZ2V9LyR7cm93LnBhdGh9LyR7cm93LnRpdGxlfSIgfSkgeyBpbmRleCwgcm93IC0+CiAgICAgICAgICAgICAgICAgICAgU2VnbWVudGVkTGlzdEl0ZW0oCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IGRlc3RpbmF0aW9ucy5vcGVuKHJvdy5wYWdlLCBjdXJyZW50KSB9LAogICAgICAgICAgICAgICAgICAgICAgICBzaGFwZXMgPSBMaXN0SXRlbURlZmF1bHRzLnNlZ21lbnRlZFNoYXBlcyhpbmRleCwgcmVzdWx0cy5zaXplKSwKICAgICAgICAgICAgICAgICAgICAgICAgY29sb3JzID0gZ3JvdXBlZExpc3RDb2xvcnMoKSwKICAgICAgICAgICAgICAgICAgICAgICAgbGVhZGluZ0NvbnRlbnQgPSB7IFNoYXBlQmFkZ2Uocm93LnBhZ2UuaWNvbikgfSwKICAgICAgICAgICAgICAgICAgICAgICAgc3VwcG9ydGluZ0NvbnRlbnQgPSB7IFRleHQocm93LnBhdGgsIG1heExpbmVzID0gMSwgb3ZlcmZsb3cgPSBUZXh0T3ZlcmZsb3cuRWxsaXBzaXMpIH0sCiAgICAgICAgICAgICAgICAgICAgKSB7IFRleHQocm93LnRpdGxlLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZU1lZGl1bUVtcGhhc2l6ZWQpIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gc2VhcmNoUm93cyhwYWdlczogTGlzdDxTZXR0aW5nc1BhZ2U+LCBtb2RlOiBNb2RlU2V0dGluZ3MpOiBMaXN0PFNldHRpbmdzU2VhcmNoUm93PiB7CiAgICB2YWwgY29udGV4dCA9IExvY2FsQ29udGV4dC5jdXJyZW50CiAgICB2YWwgY29uZmlndXJhdGlvbiA9IExvY2FsQ29uZmlndXJhdGlvbi5jdXJyZW50CiAgICByZXR1cm4gcmVtZW1iZXIocGFnZXMsIG1vZGUsIGNvbmZpZ3VyYXRpb24pIHsKICAgICAgICB2YWwgcGFnZVJvd3MgPSBwYWdlcy5tYXAgeyBwYWdlIC0+CiAgICAgICAgICAgIFNldHRpbmdzU2VhcmNoUm93KHBhZ2UsIGNvbnRleHQuZ2V0U3RyaW5nKHBhZ2UudGl0bGVGb3IobW9kZSkpLCBjb250ZXh0LmdldFN0cmluZyhwYWdlLnNlY3Rpb24udGl0bGUpKQogICAgICAgIH0KICAgICAgICB2YWwgaXRlbVJvd3MgPSBTRVRUSU5HU19JVEVNUy5maWx0ZXIgeyBpdC5wYWdlIGluIHBhZ2VzIH0ubWFwIHsgaXRlbSAtPgogICAgICAgICAgICB2YWwgcGFnZVRpdGxlID0gY29udGV4dC5nZXRTdHJpbmcoaXRlbS5wYWdlLnRpdGxlRm9yKG1vZGUpKQogICAgICAgICAgICB2YWwgcGF0aCA9IGl0ZW0uc2VjdGlvbj8ubGV0IHsgIiRwYWdlVGl0bGUg4oC6ICR7Y29udGV4dC5nZXRTdHJpbmcoaXQpfSIgfSA/OiBwYWdlVGl0bGUKICAgICAgICAgICAgU2V0dGluZ3NTZWFyY2hSb3coaXRlbS5wYWdlLCBjb250ZXh0LmdldFN0cmluZyhpdGVtLnRpdGxlKSwgcGF0aCkKICAgICAgICB9CiAgICAgICAgcGFnZVJvd3MgKyBpdGVtUm93cwogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBwYWdlU3VtbWFyeShwYWdlOiBTZXR0aW5nc1BhZ2UsIHNldHRpbmdzOiBBcHBTZXR0aW5ncywgcmVnaXN0cnk6IFRvb2xSZWdpc3RyeSwgaXNBc3Npc3RhbnQ6IEJvb2xlYW4sIHJlbWluZGVyQ291bnQ6IEludCk6IFN0cmluZz8gPSB3aGVuIChwYWdlKSB7CiAgICBTZXR0aW5nc1BhZ2UuTU9ERUxTIC0+IG1vZGVsc1N1bW1hcnkoc2V0dGluZ3MpCiAgICBTZXR0aW5nc1BhZ2UuTU9ERSAtPiBzdHJpbmdSZXNvdXJjZShzZXR0aW5ncy5tb2RlLnByZXNldD8udGl0bGVSZXMgPzogUi5zdHJpbmcubW9kZV9jdXN0b20pCiAgICBTZXR0aW5nc1BhZ2UuQUdFTlQgLT4gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2V0dGluZ3NfYWdlbnRfc3VtbWFyeSwgc2V0dGluZ3MuYWdlbnRzLmFjdGl2ZS5uYW1lKQogICAgU2V0dGluZ3NQYWdlLk1FTU9SWSAtPiBtZW1vcnlTdW1tYXJ5KHNldHRpbmdzKQogICAgU2V0dGluZ3NQYWdlLkNIQVQgLT4gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2V0dGluZ3NfY2hhdF9zdW1tYXJ5KQogICAgU2V0dGluZ3NQYWdlLkFQUEVBUkFOQ0UgLT4gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2V0dGluZ3NfYXBwZWFyYW5jZV9zdW1tYXJ5KQogICAgU2V0dGluZ3NQYWdlLlZPSUNFIC0+IHZvaWNlU3VtbWFyeShzZXR0aW5ncykKICAgIFNldHRpbmdzUGFnZS5UT09MUyAtPiB0b29sc1N1bW1hcnkoc2V0dGluZ3MsIHJlZ2lzdHJ5KQogICAgU2V0dGluZ3NQYWdlLk1DUCAtPiBtY3BTdW1tYXJ5KHNldHRpbmdzKQogICAgU2V0dGluZ3NQYWdlLlNLSUxMUyAtPiBudWxsCiAgICBTZXR0aW5nc1BhZ2UuVVNBR0UgLT4gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2V0dGluZ3NfdXNhZ2Vfc3VtbWFyeSkKICAgIFNldHRpbmdzUGFnZS5CQUNLVVAgLT4gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2V0dGluZ3NfYmFja3VwX3N1bW1hcnkpCiAgICBTZXR0aW5nc1BhZ2UuUEhPTkVfVVNFIC0+IG51bGwKICAgIFNldHRpbmdzUGFnZS5BQ0NFU1MgLT4gYWNjZXNzU3VtbWFyeShzZXR0aW5ncywgaXNBc3Npc3RhbnQpCiAgICBTZXR0aW5nc1BhZ2UuQVNTSVNUQU5UX0lOVk9LRSAtPiBudWxsCiAgICBTZXR0aW5nc1BhZ2UuTk9USUZJQ0FUSU9OUyAtPiBudWxsCiAgICBTZXR0aW5nc1BhZ2UuUkVNSU5ERVJTIC0+IHJlbWluZGVyc1N1bW1hcnkocmVtaW5kZXJDb3VudCkKICAgIFNldHRpbmdzUGFnZS5ORVRXT1JLIC0+IG5ldHdvcmtTdW1tYXJ5KHNldHRpbmdzKQogICAgU2V0dGluZ3NQYWdlLkFCT1VUIC0+IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnNldHRpbmdzX2Fib3V0X3N1bW1hcnksIEJ1aWxkQ29uZmlnLlZFUlNJT05fTkFNRSkKfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gbWVtb3J5U3VtbWFyeShzZXR0aW5nczogQXBwU2V0dGluZ3MpOiBTdHJpbmcgewogICAgdmFsIG1lbW9yeSA9IHNldHRpbmdzLnRvb2xzLm1lbW9yeQogICAgcmV0dXJuIHdoZW4gKG1lbW9yeS5lbWJlZGRpbmdLaW5kKSB7CiAgICAgICAgRW1iZWRkaW5nS2luZC5PRkYgLT4gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2V0dGluZ3NfbWVtb3J5X3N1bW1hcnlfb2ZmKQogICAgICAgIEVtYmVkZGluZ0tpbmQuR0VNSU5JIC0+IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnNldHRpbmdzX21lbW9yeV9zdW1tYXJ5X2dlbWluaSkKICAgICAgICBFbWJlZGRpbmdLaW5kLk9QRU5BSSAtPiBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc19tZW1vcnlfc3VtbWFyeV9vcGVuYWksIG1lbW9yeS5tb2RlbCkKICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gdG9vbHNTdW1tYXJ5KHNldHRpbmdzOiBBcHBTZXR0aW5ncywgcmVnaXN0cnk6IFRvb2xSZWdpc3RyeSk6IFN0cmluZyA9CiAgICBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc190b29sc19zdW1tYXJ5LCByZWdpc3RyeS5hbGwuY291bnQgeyByZWdpc3RyeS5wZXJtaXNzaW9uKGl0LCBzZXR0aW5ncy50b29scykgIT0gVG9vbFBlcm1pc3Npb24uT0ZGIH0sIHJlZ2lzdHJ5LmFsbC5zaXplKQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gYWNjZXNzU3VtbWFyeShzZXR0aW5nczogQXBwU2V0dGluZ3MsIGlzQXNzaXN0YW50OiBCb29sZWFuKTogU3RyaW5nID0KICAgIGlmIChpc0Fzc2lzdGFudCkgewogICAgICAgIHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnNldHRpbmdzX2FjY2Vzc19zdW1tYXJ5LCBzdHJpbmdSZXNvdXJjZShzZXR0aW5ncy50b29scy5hY2Nlc3Muc2hlbGwudGl0bGUpLCBzdHJpbmdSZXNvdXJjZShzZXR0aW5ncy50b29scy5hY2Nlc3MuZmlsZXMudGl0bGUpKQogICAgfSBlbHNlIHsKICAgICAgICBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc19hY2Nlc3Nfc3VtbWFyeV9ub3RfYXNzaXN0YW50KQogICAgfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gbWNwU3VtbWFyeShzZXR0aW5nczogQXBwU2V0dGluZ3MpOiBTdHJpbmcgewogICAgdmFsIGVuYWJsZWQgPSBzZXR0aW5ncy50b29scy5tY3BTZXJ2ZXJzLmNvdW50IHsgaXQuZW5hYmxlZCB9CiAgICByZXR1cm4gaWYgKGVuYWJsZWQgPT0gMCkgc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2V0dGluZ3NfbWNwX3N1bW1hcnlfbm9uZSkgZWxzZSBwbHVyYWxTdHJpbmdSZXNvdXJjZShSLnBsdXJhbHMuc2V0dGluZ3NfbWNwX3N1bW1hcnksIGVuYWJsZWQsIGVuYWJsZWQpCn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIG1vZGVsc1N1bW1hcnkoc2V0dGluZ3M6IEFwcFNldHRpbmdzKTogU3RyaW5nIHsKICAgIHZhbCBzZWxlY3Rpb24gPSBzZXR0aW5ncy5hY3RpdmVTZWxlY3Rpb24KICAgICAgICA/OiByZXR1cm4gc3RyaW5nUmVzb3VyY2UoaWYgKHNldHRpbmdzLnByb3ZpZGVycy5pc0VtcHR5KCkpIFIuc3RyaW5nLnNldHRpbmdzX21vZGVsc19zdW1tYXJ5X25vbmUgZWxzZSBSLnN0cmluZy5zZXR0aW5nc19tb2RlbHNfc3VtbWFyeV9waWNrKQogICAgdmFsIHByb3ZpZGVyID0gc2V0dGluZ3MucHJvdmlkZXIoc2VsZWN0aW9uLnByb3ZpZGVySWQpPy5uYW1lLm9yRW1wdHkoKQogICAgcmV0dXJuIHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnNldHRpbmdzX21vZGVsc19zdW1tYXJ5LCBzZWxlY3Rpb24ubW9kZWxJZCwgcHJvdmlkZXIpCn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIHZvaWNlU3VtbWFyeShzZXR0aW5nczogQXBwU2V0dGluZ3MpOiBTdHJpbmcgewogICAgdmFsIHByb3ZpZGVyID0gc2V0dGluZ3Mudm9pY2UudHJhbnNjcmlwdGlvblByb3ZpZGVyPy5uYW1lID86IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnNldHRpbmdzX3ZvaWNlX25vX3Byb3ZpZGVyKQogICAgdmFsIHNwZWFrID0gc3RyaW5nUmVzb3VyY2UoCiAgICAgICAgd2hlbiAoc2V0dGluZ3Mudm9pY2Uuc3BlYWtSZXBsaWVzKSB7CiAgICAgICAgICAgIFNwZWFrUmVwbGllcy5ORVZFUiAtPiBSLnN0cmluZy5zZXR0aW5nc192b2ljZV9zcGVha19uZXZlcgogICAgICAgICAgICBTcGVha1JlcGxpZXMuQUZURVJfVk9JQ0VfSU5QVVQgLT4gUi5zdHJpbmcuc2V0dGluZ3Nfdm9pY2Vfc3BlYWtfYWZ0ZXJfdm9pY2UKICAgICAgICAgICAgU3BlYWtSZXBsaWVzLkFMV0FZUyAtPiBSLnN0cmluZy5zZXR0aW5nc192b2ljZV9zcGVha19hbHdheXMKICAgICAgICB9LAogICAgKQogICAgcmV0dXJuIHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnNldHRpbmdzX3ZvaWNlX3N1bW1hcnksIHByb3ZpZGVyLCBzcGVhaykKfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gcmVtaW5kZXJzU3VtbWFyeShjb3VudDogSW50KTogU3RyaW5nID0KICAgIGlmIChjb3VudCA9PSAwKSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc19yZW1pbmRlcnNfbm9uZSkgZWxzZSBwbHVyYWxTdHJpbmdSZXNvdXJjZShSLnBsdXJhbHMuc2V0dGluZ3NfcmVtaW5kZXJzX3VwY29taW5nLCBjb3VudCwgY291bnQpCgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBuZXR3b3JrU3VtbWFyeShzZXR0aW5nczogQXBwU2V0dGluZ3MpOiBTdHJpbmcgPQogICAgaWYgKHNldHRpbmdzLm5ldHdvcmsuZG9oRW5hYmxlZCAmJiBzZXR0aW5ncy5uZXR3b3JrLmRvaFVybC5pc05vdEJsYW5rKCkpIHsKICAgICAgICBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc19uZXR3b3JrX3N1bW1hcnlfZG9oLCBzZXR0aW5ncy5uZXR3b3JrLmRvaFVybCkKICAgIH0gZWxzZSB7CiAgICAgICAgc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2V0dGluZ3NfbmV0d29ya19zdW1tYXJ5X3N5c3RlbSkKICAgIH0KCmRhdGEgY2xhc3MgU2V0dGluZ3NFbnRyeSgKICAgIHZhbCBpY29uOiBJbWFnZVZlY3RvciwKICAgIHZhbCB0aXRsZTogU3RyaW5nLAogICAgdmFsIHN1bW1hcnk6IFN0cmluZz8sCiAgICB2YWwgb25DbGljazogKCkgLT4gVW5pdCwKKQoKcHJpdmF0ZSBmdW4gTGF6eUxpc3RTY29wZS5lbnRyeUdyb3VwKGVudHJpZXM6IExpc3Q8U2V0dGluZ3NFbnRyeT4pIHsKICAgIGl0ZW1zSW5kZXhlZChlbnRyaWVzLCBrZXkgPSB7IF8sIGVudHJ5IC0+IGVudHJ5LnRpdGxlIH0pIHsgaW5kZXgsIGVudHJ5IC0+CiAgICAgICAgU2VnbWVudGVkTGlzdEl0ZW0oCiAgICAgICAgICAgIG9uQ2xpY2sgPSBlbnRyeS5vbkNsaWNrLAogICAgICAgICAgICBzaGFwZXMgPSBMaXN0SXRlbURlZmF1bHRzLnNlZ21lbnRlZFNoYXBlcyhpbmRleCwgZW50cmllcy5zaXplKSwKICAgICAgICAgICAgY29sb3JzID0gZ3JvdXBlZExpc3RDb2xvcnMoKSwKICAgICAgICAgICAgbGVhZGluZ0NvbnRlbnQgPSB7IFNoYXBlQmFkZ2UoZW50cnkuaWNvbikgfSwKICAgICAgICAgICAgc3VwcG9ydGluZ0NvbnRlbnQgPSBlbnRyeS5zdW1tYXJ5Py5sZXQgeyBzdW1tYXJ5IC0+IHsgVGV4dChzdW1tYXJ5LCBtYXhMaW5lcyA9IDIsIG92ZXJmbG93ID0gVGV4dE92ZXJmbG93LkVsbGlwc2lzKSB9IH0sCiAgICAgICAgICAgIHRyYWlsaW5nQ29udGVudCA9IHsgSWNvbihNYXRlcmlhbFN5bWJvbHMuUm91bmRlZC5DaGV2cm9uX3JpZ2h0LCBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsKSB9LAogICAgICAgICkgeyBUZXh0KGVudHJ5LnRpdGxlLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZU1lZGl1bUVtcGhhc2l6ZWQpIH0KICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.settings
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListScope
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.material3.Icon
+import androidx.compose.material3.ListItemDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.SegmentedListItem
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Immutable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LifecycleEventEffect
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.composables.icons.materialsymbols.MaterialSymbols
+import com.composables.icons.materialsymbols.rounded.Chevron_right
+import dev.huecoder.md3agent.feature.mode.titleRes
+import dev.huecoder.md3agent.App
+import dev.huecoder.md3agent.BuildConfig
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.feature.main.MainNavBarClearance
+import dev.huecoder.md3agent.feature.main.MainTab
+import dev.huecoder.md3agent.feature.main.ScrollToTopOnReselect
+import dev.huecoder.md3agent.data.settings.EmbeddingKind
+import dev.huecoder.md3agent.assistant.AssistantRole
+import dev.huecoder.md3agent.data.settings.AppSettings
+import dev.huecoder.md3agent.data.settings.ModeSettings
+import dev.huecoder.md3agent.data.settings.SpeakReplies
+import dev.huecoder.md3agent.data.settings.ToolPermission
+import dev.huecoder.md3agent.tools.ToolRegistry
+import dev.huecoder.md3agent.ui.components.SearchField
+import dev.huecoder.md3agent.ui.components.SectionHeader
+import dev.huecoder.md3agent.ui.components.SettingsScaffold
+import dev.huecoder.md3agent.ui.components.ShapeBadge
+import dev.huecoder.md3agent.ui.components.appViewModel
+import dev.huecoder.md3agent.ui.components.groupedListColors
+import kotlinx.coroutines.flow.map
+
+@Immutable
+data class SettingsDestinations(
+    val models: () -> Unit,
+    val appearance: () -> Unit,
+    val chat: () -> Unit,
+    val about: () -> Unit,
+    val agent: () -> Unit,
+    val memory: () -> Unit,
+    val network: () -> Unit,
+    val tools: () -> Unit,
+    val reminders: () -> Unit,
+    val voice: () -> Unit,
+    val access: () -> Unit,
+    val notifications: () -> Unit,
+    val assistantInvoke: () -> Unit,
+    val phoneUse: () -> Unit,
+    val mcp: () -> Unit,
+    val skills: () -> Unit,
+    val usage: () -> Unit,
+    val backup: () -> Unit,
+    val mode: () -> Unit,
+    val editAgent: (agentId: String?) -> Unit,
+) {
+    fun open(page: SettingsPage, settings: AppSettings) = when (page) {
+        SettingsPage.MODELS -> models()
+        SettingsPage.MODE -> mode()
+        SettingsPage.AGENT -> if (settings.mode.multipleAgents) agent() else editAgent(settings.agents.active.id)
+        SettingsPage.MEMORY -> memory()
+        SettingsPage.CHAT -> chat()
+        SettingsPage.APPEARANCE -> appearance()
+        SettingsPage.VOICE -> voice()
+        SettingsPage.TOOLS -> tools()
+        SettingsPage.MCP -> mcp()
+        SettingsPage.SKILLS -> skills()
+        SettingsPage.USAGE -> usage()
+        SettingsPage.BACKUP -> backup()
+        SettingsPage.PHONE_USE -> phoneUse()
+        SettingsPage.ACCESS -> access()
+        SettingsPage.ASSISTANT_INVOKE -> assistantInvoke()
+        SettingsPage.NOTIFICATIONS -> notifications()
+        SettingsPage.REMINDERS -> reminders()
+        SettingsPage.NETWORK -> network()
+        SettingsPage.ABOUT -> about()
+    }
+}
+
+@Composable
+fun SettingsScreen(destinations: SettingsDestinations) {
+    val viewModel = appViewModel { SettingsViewModel(it.settings) }
+    val container = (LocalContext.current.applicationContext as App).container
+    val toolRegistry = container.tools
+    val reminderCount by remember(container) { container.reminders.observeAll().map { it.size } }.collectAsStateWithLifecycle(initialValue = 0)
+    val settings by viewModel.settings.collectAsStateWithLifecycle()
+    val context = LocalContext.current
+    var isAssistant by remember { mutableStateOf(AssistantRole.isHeld(context)) }
+    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { isAssistant = AssistantRole.isHeld(context) }
+    var query by rememberSaveable { mutableStateOf("") }
+
+    SettingsScaffold(stringResource(R.string.settings_title), onBack = null) { padding ->
+        val current = settings ?: return@SettingsScaffold
+        val available = SettingsPage.entries.filter { it.isAvailable(current.mode) }
+        val rows = searchRows(available, current.mode)
+        val results = SettingsSearch.filter(rows, query)
+        val groups = SettingsSection.entries.map { section ->
+            section to available.filter { it.section == section }.map { page ->
+                SettingsEntry(
+                    icon = page.icon,
+                    title = stringResource(page.titleFor(current.mode)),
+                    summary = pageSummary(page, current, toolRegistry, isAssistant, reminderCount),
+                    onClick = { destinations.open(page, current) },
+                )
+            }
+        }
+        val listState = rememberLazyListState()
+        ScrollToTopOnReselect(MainTab.SETTINGS, listState)
+        LazyColumn(
+            state = listState,
+            modifier = Modifier.fillMaxSize(),
+            contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = padding.calculateTopPadding(), bottom = MainNavBarClearance),
+            verticalArrangement = Arrangement.spacedBy(ListItemDefaults.SegmentedGap),
+        ) {
+            item { SearchField(query, { query = it }, stringResource(R.string.settings_search_hint), Modifier.padding(vertical = 8.dp)) }
+            if (query.isBlank()) {
+                groups.forEach { (section, entries) ->
+                    item(key = section) { SectionHeader(stringResource(section.title)) }
+                    entryGroup(entries)
+                }
+            } else if (results.isEmpty()) {
+                item { Text(stringResource(R.string.settings_search_empty), style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(16.dp)) }
+            } else {
+                itemsIndexed(results, key = { _, row -> "${row.page}/${row.path}/${row.title}" }) { index, row ->
+                    SegmentedListItem(
+                        onClick = { destinations.open(row.page, current) },
+                        shapes = ListItemDefaults.segmentedShapes(index, results.size),
+                        colors = groupedListColors(),
+                        leadingContent = { ShapeBadge(row.page.icon) },
+                        supportingContent = { Text(row.path, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                    ) { Text(row.title, style = MaterialTheme.typography.titleMediumEmphasized) }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun searchRows(pages: List<SettingsPage>, mode: ModeSettings): List<SettingsSearchRow> {
+    val context = LocalContext.current
+    val configuration = LocalConfiguration.current
+    return remember(pages, mode, configuration) {
+        val pageRows = pages.map { page ->
+            SettingsSearchRow(page, context.getString(page.titleFor(mode)), context.getString(page.section.title))
+        }
+        val itemRows = SETTINGS_ITEMS.filter { it.page in pages }.map { item ->
+            val pageTitle = context.getString(item.page.titleFor(mode))
+            val path = item.section?.let { "$pageTitle › ${context.getString(it)}" } ?: pageTitle
+            SettingsSearchRow(item.page, context.getString(item.title), path)
+        }
+        pageRows + itemRows
+    }
+}
+
+@Composable
+private fun pageSummary(page: SettingsPage, settings: AppSettings, registry: ToolRegistry, isAssistant: Boolean, reminderCount: Int): String? = when (page) {
+    SettingsPage.MODELS -> modelsSummary(settings)
+    SettingsPage.MODE -> stringResource(settings.mode.preset?.titleRes ?: R.string.mode_custom)
+    SettingsPage.AGENT -> stringResource(R.string.settings_agent_summary, settings.agents.active.name)
+    SettingsPage.MEMORY -> memorySummary(settings)
+    SettingsPage.CHAT -> stringResource(R.string.settings_chat_summary)
+    SettingsPage.APPEARANCE -> stringResource(R.string.settings_appearance_summary)
+    SettingsPage.VOICE -> voiceSummary(settings)
+    SettingsPage.TOOLS -> toolsSummary(settings, registry)
+    SettingsPage.MCP -> mcpSummary(settings)
+    SettingsPage.SKILLS -> null
+    SettingsPage.USAGE -> stringResource(R.string.settings_usage_summary)
+    SettingsPage.BACKUP -> stringResource(R.string.settings_backup_summary)
+    SettingsPage.PHONE_USE -> null
+    SettingsPage.ACCESS -> accessSummary(settings, isAssistant)
+    SettingsPage.ASSISTANT_INVOKE -> null
+    SettingsPage.NOTIFICATIONS -> null
+    SettingsPage.REMINDERS -> remindersSummary(reminderCount)
+    SettingsPage.NETWORK -> networkSummary(settings)
+    SettingsPage.ABOUT -> stringResource(R.string.settings_about_summary, BuildConfig.VERSION_NAME)
+}
+
+@Composable
+private fun memorySummary(settings: AppSettings): String {
+    val memory = settings.tools.memory
+    return when (memory.embeddingKind) {
+        EmbeddingKind.OFF -> stringResource(R.string.settings_memory_summary_off)
+        EmbeddingKind.GEMINI -> stringResource(R.string.settings_memory_summary_gemini)
+        EmbeddingKind.OPENAI -> stringResource(R.string.settings_memory_summary_openai, memory.model)
+    }
+}
+
+@Composable
+private fun toolsSummary(settings: AppSettings, registry: ToolRegistry): String =
+    stringResource(R.string.settings_tools_summary, registry.all.count { registry.permission(it, settings.tools) != ToolPermission.OFF }, registry.all.size)
+
+@Composable
+private fun accessSummary(settings: AppSettings, isAssistant: Boolean): String =
+    if (isAssistant) {
+        stringResource(R.string.settings_access_summary, stringResource(settings.tools.access.shell.title), stringResource(settings.tools.access.files.title))
+    } else {
+        stringResource(R.string.settings_access_summary_not_assistant)
+    }
+
+@Composable
+private fun mcpSummary(settings: AppSettings): String {
+    val enabled = settings.tools.mcpServers.count { it.enabled }
+    return if (enabled == 0) stringResource(R.string.settings_mcp_summary_none) else pluralStringResource(R.plurals.settings_mcp_summary, enabled, enabled)
+}
+
+@Composable
+private fun modelsSummary(settings: AppSettings): String {
+    val selection = settings.activeSelection
+        ?: return stringResource(if (settings.providers.isEmpty()) R.string.settings_models_summary_none else R.string.settings_models_summary_pick)
+    val provider = settings.provider(selection.providerId)?.name.orEmpty()
+    return stringResource(R.string.settings_models_summary, selection.modelId, provider)
+}
+
+@Composable
+private fun voiceSummary(settings: AppSettings): String {
+    val provider = settings.voice.transcriptionProvider?.name ?: stringResource(R.string.settings_voice_no_provider)
+    val speak = stringResource(
+        when (settings.voice.speakReplies) {
+            SpeakReplies.NEVER -> R.string.settings_voice_speak_never
+            SpeakReplies.AFTER_VOICE_INPUT -> R.string.settings_voice_speak_after_voice
+            SpeakReplies.ALWAYS -> R.string.settings_voice_speak_always
+        },
+    )
+    return stringResource(R.string.settings_voice_summary, provider, speak)
+}
+
+@Composable
+private fun remindersSummary(count: Int): String =
+    if (count == 0) stringResource(R.string.settings_reminders_none) else pluralStringResource(R.plurals.settings_reminders_upcoming, count, count)
+
+@Composable
+private fun networkSummary(settings: AppSettings): String =
+    if (settings.network.dohEnabled && settings.network.dohUrl.isNotBlank()) {
+        stringResource(R.string.settings_network_summary_doh, settings.network.dohUrl)
+    } else {
+        stringResource(R.string.settings_network_summary_system)
+    }
+
+data class SettingsEntry(
+    val icon: ImageVector,
+    val title: String,
+    val summary: String?,
+    val onClick: () -> Unit,
+)
+
+private fun LazyListScope.entryGroup(entries: List<SettingsEntry>) {
+    itemsIndexed(entries, key = { _, entry -> entry.title }) { index, entry ->
+        SegmentedListItem(
+            onClick = entry.onClick,
+            shapes = ListItemDefaults.segmentedShapes(index, entries.size),
+            colors = groupedListColors(),
+            leadingContent = { ShapeBadge(entry.icon) },
+            supportingContent = entry.summary?.let { summary -> { Text(summary, maxLines = 2, overflow = TextOverflow.Ellipsis) } },
+            trailingContent = { Icon(MaterialSymbols.Rounded.Chevron_right, contentDescription = null) },
+        ) { Text(entry.title, style = MaterialTheme.typography.titleMediumEmphasized) }
+    }
+}

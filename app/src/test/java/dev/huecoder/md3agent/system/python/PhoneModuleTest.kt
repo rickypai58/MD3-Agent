@@ -1,1 +1,8 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnB5dGhvbgoKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBQaG9uZU1vZHVsZVRlc3QgewogICAgQFRlc3QKICAgIGZ1biBgdGhlIHBob25lIG1vZHVsZSBidWlsZHMgcmVxdWVzdHMsIHJlYWRzIHJlcGxpZXMgYW5kIHN0b3BzIHdpdGggdGhlIHNjcmlwdGAoKSA9IEhvc3RQeXRob25TdWl0ZS5ydW4oInRlc3RfcGhvbmUucHkiKQp9Cg==
+package dev.huecoder.md3agent.system.python
+
+import org.junit.Test
+
+class PhoneModuleTest {
+    @Test
+    fun `the phone module builds requests, reads replies and stops with the script`() = HostPythonSuite.run("test_phone.py")
+}

@@ -1,1 +1,174 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuYXNzaXN0YW50Lmdsb3cKCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJ1bnRpbWVTaGFkZXIKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uUmVxdWlyZXNBcGkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuU2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5TaGFkZXJCcnVzaAoKQFJlcXVpcmVzQXBpKEJ1aWxkLlZFUlNJT05fQ09ERVMuVElSQU1JU1UpCmludGVybmFsIGNsYXNzIEdsb3dTaGFkZXIgewogICAgcHJpdmF0ZSB2YWwgc2hhZGVyID0gUnVudGltZVNoYWRlcihHTE9XX1NPVVJDRSkKCiAgICB2YWwgYnJ1c2ggPSBTaGFkZXJCcnVzaChzaGFkZXIpCgogICAgZnVuIGNvbmZpZ3VyZShsb29rOiBHbG93TG9vaywgc3RvcHM6IExpc3Q8Q29sb3I+LCBzaXplOiBTaXplLCBwaXhlbHNQZXJEcDogRmxvYXQsIGNvcm5lclJhZGl1c0RwOiBGbG9hdCkgewogICAgICAgIHNoYWRlci5zZXRGbG9hdFVuaWZvcm0oInVTaXplIiwgc2l6ZS53aWR0aCwgc2l6ZS5oZWlnaHQpCiAgICAgICAgZm9yIChpbmRleCBpbiAwIHVudGlsIEdsb3dQYWxldHRlLk1BWF9TVE9QUykgewogICAgICAgICAgICB2YWwgc3RvcCA9IHN0b3BzW2luZGV4LmNvZXJjZUF0TW9zdChzdG9wcy5sYXN0SW5kZXgpXQogICAgICAgICAgICBzaGFkZXIuc2V0RmxvYXRVbmlmb3JtKCJ1Q29sb3IkaW5kZXgiLCBzdG9wLnJlZCwgc3RvcC5ncmVlbiwgc3RvcC5ibHVlKQogICAgICAgIH0KICAgICAgICBzaGFkZXIuc2V0RmxvYXRVbmlmb3JtKCJ1Q291bnQiLCBzdG9wcy5zaXplLnRvRmxvYXQoKSkKICAgICAgICBzaGFkZXIuc2V0RmxvYXRVbmlmb3JtKCJ1RHAiLCBwaXhlbHNQZXJEcCkKICAgICAgICBzaGFkZXIuc2V0RmxvYXRVbmlmb3JtKCJ1UmFkaXVzIiwgY29ybmVyUmFkaXVzRHApCiAgICAgICAgc2hhZGVyLnNldEZsb2F0VW5pZm9ybSgidUZsb3ciLCBsb29rLmZsb3cpCiAgICAgICAgc2hhZGVyLnNldEZsb2F0VW5pZm9ybSgidVNwcmVhZCIsIGxvb2suc3ByZWFkKQogICAgICAgIHNoYWRlci5zZXRGbG9hdFVuaWZvcm0oInVCbG9icyIsIGxvb2suYmxvYnMpCiAgICAgICAgc2hhZGVyLnNldEZsb2F0VW5pZm9ybSgidUJsb2JBbXQiLCBsb29rLmJsb2JBbW91bnQpCiAgICAgICAgc2hhZGVyLnNldEZsb2F0VW5pZm9ybSgidVNhdCIsIGxvb2suc2F0dXJhdGlvbikKICAgICAgICBzaGFkZXIuc2V0RmxvYXRVbmlmb3JtKCJ1RG90cyIsIGxvb2suZG90cykKICAgICAgICBzaGFkZXIuc2V0RmxvYXRVbmlmb3JtKCJ1VGhpY2siLCBsb29rLnRoaWNrbmVzcykKICAgICAgICBzaGFkZXIuc2V0RmxvYXRVbmlmb3JtKCJ1U3BhbiIsIFNXRUVQX1NQQU4pCiAgICB9CgogICAgZnVuIGFkdmFuY2Uoc2Vjb25kczogRmxvYXQsIGVudmVsb3BlOiBGbG9hdCwgYmFuZDogRmxvYXQ/ID0gbnVsbCkgewogICAgICAgIHNoYWRlci5zZXRGbG9hdFVuaWZvcm0oInVUaW1lIiwgc2Vjb25kcykKICAgICAgICBzaGFkZXIuc2V0RmxvYXRVbmlmb3JtKCJ1RW52IiwgZW52ZWxvcGUpCiAgICAgICAgc2hhZGVyLnNldEZsb2F0VW5pZm9ybSgidVN3ZWVwIiwgaWYgKGJhbmQgPT0gbnVsbCkgMGYgZWxzZSAxZikKICAgICAgICBzaGFkZXIuc2V0RmxvYXRVbmlmb3JtKCJ1QmFuZCIsIGJhbmQgPzogMGYpCiAgICB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgU1dFRVBfU1BBTiA9IDAuM2YKCiAgICAgICAgdmFsIEdMT1dfU09VUkNFID0gIiIiCiAgICAgICAgICAgIHVuaWZvcm0gZmxvYXQyIHVTaXplOwogICAgICAgICAgICB1bmlmb3JtIGZsb2F0MyB1Q29sb3IwOwogICAgICAgICAgICB1bmlmb3JtIGZsb2F0MyB1Q29sb3IxOwogICAgICAgICAgICB1bmlmb3JtIGZsb2F0MyB1Q29sb3IyOwogICAgICAgICAgICB1bmlmb3JtIGZsb2F0MyB1Q29sb3IzOwogICAgICAgICAgICB1bmlmb3JtIGZsb2F0MyB1Q29sb3I0OwogICAgICAgICAgICB1bmlmb3JtIGZsb2F0IHVDb3VudDsKICAgICAgICAgICAgdW5pZm9ybSBmbG9hdCB1RHA7CiAgICAgICAgICAgIHVuaWZvcm0gZmxvYXQgdVRpbWU7CiAgICAgICAgICAgIHVuaWZvcm0gZmxvYXQgdUVudjsKICAgICAgICAgICAgdW5pZm9ybSBmbG9hdCB1UmFkaXVzOwogICAgICAgICAgICB1bmlmb3JtIGZsb2F0IHVGbG93OwogICAgICAgICAgICB1bmlmb3JtIGZsb2F0IHVTcHJlYWQ7CiAgICAgICAgICAgIHVuaWZvcm0gZmxvYXQgdUJsb2JzOwogICAgICAgICAgICB1bmlmb3JtIGZsb2F0IHVCbG9iQW10OwogICAgICAgICAgICB1bmlmb3JtIGZsb2F0IHVTYXQ7CiAgICAgICAgICAgIHVuaWZvcm0gZmxvYXQgdURvdHM7CiAgICAgICAgICAgIHVuaWZvcm0gZmxvYXQgdVRoaWNrOwogICAgICAgICAgICB1bmlmb3JtIGZsb2F0IHVTd2VlcDsKICAgICAgICAgICAgdW5pZm9ybSBmbG9hdCB1QmFuZDsKICAgICAgICAgICAgdW5pZm9ybSBmbG9hdCB1U3BhbjsKCiAgICAgICAgICAgIGNvbnN0IGZsb2F0IFRBVSA9IDYuMjgzMTg1MzsKICAgICAgICAgICAgY29uc3QgZmxvYXQgQ09SRV9XSURUSCA9IDEuODsKICAgICAgICAgICAgY29uc3QgZmxvYXQgTUlEX1dJRFRIID0gMTIuMDsKICAgICAgICAgICAgY29uc3QgZmxvYXQgSEFMT19XSURUSCA9IDUyLjA7CiAgICAgICAgICAgIGNvbnN0IGZsb2F0IEhBTE9fR0FJTiA9IDAuNTsKICAgICAgICAgICAgY29uc3QgZmxvYXQgQk9UVE9NX0JJQVMgPSAwLjY7CiAgICAgICAgICAgIGNvbnN0IGZsb2F0IFdBUlAgPSAwLjA0OwogICAgICAgICAgICBjb25zdCBmbG9hdCBCTE9CX1NIQVJQTkVTUyA9IDIuMDsKICAgICAgICAgICAgY29uc3QgZmxvYXQgQURESVRJVkVfU0hBUkUgPSAwLjM7CiAgICAgICAgICAgIGNvbnN0IGZsb2F0IERJTSA9IDAuMzsKICAgICAgICAgICAgY29uc3QgZmxvYXQgU1dFRVBfR0FJTiA9IDEuMzsKICAgICAgICAgICAgY29uc3QgZmxvYXQgRE9UX1BJVENIID0gNS40OwogICAgICAgICAgICBjb25zdCBmbG9hdCBET1RfQ09TID0gMC44ODI5NTsKICAgICAgICAgICAgY29uc3QgZmxvYXQgRE9UX1NJTiA9IDAuNDY5NDc7CiAgICAgICAgICAgIGNvbnN0IGZsb2F0IERPVF9TSVpFID0gMC4yNzsKICAgICAgICAgICAgY29uc3QgZmxvYXQgRE9UX0xJR0hURU4gPSAwLjM7CgogICAgICAgICAgICBmbG9hdCByb3VuZFJlY3REaXN0YW5jZShmbG9hdDIgcCwgZmxvYXQyIGhhbGZTaXplLCBmbG9hdCByYWRpdXMpIHsKICAgICAgICAgICAgICBmbG9hdDIgcSA9IGFicyhwKSAtIGhhbGZTaXplICsgZmxvYXQyKHJhZGl1cyk7CiAgICAgICAgICAgICAgcmV0dXJuIGxlbmd0aChtYXgocSwgZmxvYXQyKDAuMCkpKSArIG1pbihtYXgocS54LCBxLnkpLCAwLjApIC0gcmFkaXVzOwogICAgICAgICAgICB9CgogICAgICAgICAgICBmbG9hdCBzdG9wV2VpZ2h0KGZsb2F0IGluZGV4LCBmbG9hdCB4KSB7CiAgICAgICAgICAgICAgaWYgKGluZGV4ID49IHVDb3VudCkgcmV0dXJuIDAuMDsKICAgICAgICAgICAgICBmbG9hdCBkaXN0YW5jZVRvU3RvcCA9IGFicyh4IC0gaW5kZXgpOwogICAgICAgICAgICAgIGRpc3RhbmNlVG9TdG9wID0gbWluKGRpc3RhbmNlVG9TdG9wLCB1Q291bnQgLSBkaXN0YW5jZVRvU3RvcCk7CiAgICAgICAgICAgICAgZmxvYXQgd2VpZ2h0ID0gbWF4KDEuMCAtIGRpc3RhbmNlVG9TdG9wLCAwLjApOwogICAgICAgICAgICAgIHJldHVybiB3ZWlnaHQgKiB3ZWlnaHQgKiAoMy4wIC0gMi4wICogd2VpZ2h0KTsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgZmxvYXQzIHBhbGV0dGUoZmxvYXQgdCkgewogICAgICAgICAgICAgIGZsb2F0IHggPSBmcmFjdCh0KSAqIHVDb3VudDsKICAgICAgICAgICAgICBmbG9hdCB3MCA9IHN0b3BXZWlnaHQoMC4wLCB4KTsKICAgICAgICAgICAgICBmbG9hdCB3MSA9IHN0b3BXZWlnaHQoMS4wLCB4KTsKICAgICAgICAgICAgICBmbG9hdCB3MiA9IHN0b3BXZWlnaHQoMi4wLCB4KTsKICAgICAgICAgICAgICBmbG9hdCB3MyA9IHN0b3BXZWlnaHQoMy4wLCB4KTsKICAgICAgICAgICAgICBmbG9hdCB3NCA9IHN0b3BXZWlnaHQoNC4wLCB4KTsKICAgICAgICAgICAgICBmbG9hdDMgc3VtID0gdUNvbG9yMCAqIHcwICsgdUNvbG9yMSAqIHcxICsgdUNvbG9yMiAqIHcyICsgdUNvbG9yMyAqIHczICsgdUNvbG9yNCAqIHc0OwogICAgICAgICAgICAgIHJldHVybiBzdW0gLyBtYXgodzAgKyB3MSArIHcyICsgdzMgKyB3NCwgMC4wMDAxKTsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgZmxvYXQzIHR1bmUoZmxvYXQzIGNvbG9yKSB7CiAgICAgICAgICAgICAgZmxvYXQgbHVtYSA9IGRvdChjb2xvciwgZmxvYXQzKDAuMjk5LCAwLjU4NywgMC4xMTQpKTsKICAgICAgICAgICAgICByZXR1cm4gY2xhbXAobWl4KGZsb2F0MyhsdW1hKSwgY29sb3IsIHVTYXQpLCAwLjAsIDEuMCk7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGZsb2F0IGRvdENvdmVyYWdlKGZsb2F0MiBwb3NpdGlvbiwgZmxvYXQgaW50ZW5zaXR5KSB7CiAgICAgICAgICAgICAgZmxvYXQyIHJvdGF0ZWQgPSBmbG9hdDIoRE9UX0NPUyAqIHBvc2l0aW9uLnggKyBET1RfU0lOICogcG9zaXRpb24ueSwgRE9UX0NPUyAqIHBvc2l0aW9uLnkgLSBET1RfU0lOICogcG9zaXRpb24ueCkgLyBET1RfUElUQ0g7CiAgICAgICAgICAgICAgZmxvYXQyIGxvY2FsID0gZnJhY3Qocm90YXRlZCkgLSAwLjU7CiAgICAgICAgICAgICAgZmxvYXQgcmFkaXVzID0gRE9UX1NJWkUgKiBzcXJ0KGNsYW1wKGludGVuc2l0eSwgMC4wLCAxLjApKTsKICAgICAgICAgICAgICBmbG9hdCBlZGdlID0gMC43IC8gKERPVF9QSVRDSCAqIHVEcCk7CiAgICAgICAgICAgICAgcmV0dXJuIDEuMCAtIHNtb290aHN0ZXAocmFkaXVzIC0gZWRnZSwgcmFkaXVzICsgZWRnZSwgbGVuZ3RoKGxvY2FsKSk7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGhhbGY0IG1haW4oZmxvYXQyIGZyYWdDb29yZCkgewogICAgICAgICAgICAgIGZsb2F0MiBwb3NpdGlvbiA9IGZyYWdDb29yZCAvIHVEcDsKICAgICAgICAgICAgICBmbG9hdDIgc2l6ZSA9IHVTaXplIC8gdURwOwogICAgICAgICAgICAgIGZsb2F0MiBoYWxmU2l6ZSA9IHNpemUgKiAwLjU7CiAgICAgICAgICAgICAgZmxvYXQyIGZyb21DZW50ZXIgPSBwb3NpdGlvbiAtIGhhbGZTaXplOwoKICAgICAgICAgICAgICBmbG9hdCBpbndhcmQgPSBtYXgoLXJvdW5kUmVjdERpc3RhbmNlKGZyb21DZW50ZXIsIGhhbGZTaXplLCB1UmFkaXVzKSwgMC4wKTsKICAgICAgICAgICAgICBmbG9hdCB2ID0gY2xhbXAocG9zaXRpb24ueSAvIHNpemUueSwgMC4wLCAxLjApOwogICAgICAgICAgICAgIGZsb2F0IGxvdyA9IHYgKiB2ICogKDMuMCAtIDIuMCAqIHYpOwogICAgICAgICAgICAgIGZsb2F0IGJpYXMgPSBtaXgoMS4wIC0gQk9UVE9NX0JJQVMsIDEuMCwgbG93KTsKICAgICAgICAgICAgICBmbG9hdCB3aWRlbiA9IG1peCgxLjAgLSAwLjQgKiBCT1RUT01fQklBUywgMS4wICsgMC40ICogQk9UVE9NX0JJQVMsIGxvdyk7CgogICAgICAgICAgICAgIGZsb2F0IGFyb3VuZCA9IGF0YW4oZnJvbUNlbnRlci55IC8gaGFsZlNpemUueSwgZnJvbUNlbnRlci54IC8gaGFsZlNpemUueCkgLyBUQVU7CiAgICAgICAgICAgICAgYXJvdW5kICs9IFdBUlAgKiAoc2luKGFyb3VuZCAqIFRBVSAqIDIuMCArIHVUaW1lICogMC43ICsgaW53YXJkICogMC4wMykgKyAwLjYgKiBzaW4oYXJvdW5kICogVEFVICogMy4wIC0gdVRpbWUgKiAwLjUpKTsKCiAgICAgICAgICAgICAgZmxvYXQgZmxvdyA9IHVUaW1lICogdUZsb3c7CiAgICAgICAgICAgICAgZmxvYXQzIGhhbG9Db2xvciA9IHR1bmUocGFsZXR0ZShhcm91bmQgLSBmbG93ICogMC44KSk7CiAgICAgICAgICAgICAgZmxvYXQzIG1pZENvbG9yID0gdHVuZShwYWxldHRlKGFyb3VuZCAtIGZsb3cgKyB1U3ByZWFkKSk7CiAgICAgICAgICAgICAgZmxvYXQzIGNvcmVDb2xvciA9IHR1bmUocGFsZXR0ZShhcm91bmQgLSBmbG93ICogMS4yNSArIHVTcHJlYWQgKiAyLjApKTsKCiAgICAgICAgICAgICAgZmxvYXQgY29yZSA9IGV4cCgtaW53YXJkIC8gKENPUkVfV0lEVEggKiB1VGhpY2spKTsKICAgICAgICAgICAgICBmbG9hdCBtaWQgPSBleHAoLWlud2FyZCAvIChNSURfV0lEVEggKiB1VGhpY2sgKiB3aWRlbikpOwogICAgICAgICAgICAgIGZsb2F0IGhhbG8gPSBleHAoLWlud2FyZCAvIChIQUxPX1dJRFRIICogdVRoaWNrICogd2lkZW4pKTsKCiAgICAgICAgICAgICAgZmxvYXQgYmxvYiA9IHBvdygwLjUgKyAwLjUgKiBjb3MoKGFyb3VuZCAqIHVCbG9icyAtIHVUaW1lICogdUZsb3cgKiAyLjApICogVEFVKSwgQkxPQl9TSEFSUE5FU1MpOwogICAgICAgICAgICAgIGZsb2F0IHNoaW1tZXIgPSBtaXgoMS4wLCAwLjIgKyAwLjggKiBibG9iLCB1QmxvYkFtdCk7CgogICAgICAgICAgICAgIGZsb2F0IGxpdCA9IG1peCgxLjAsIGV4cCgtKCh2IC0gdUJhbmQpICogKHYgLSB1QmFuZCkpIC8gKHVTcGFuICogdVNwYW4pKSwgdVN3ZWVwKTsKICAgICAgICAgICAgICBmbG9hdCBnYWluID0gbWl4KGJpYXMsIDEuMCwgdVN3ZWVwKSAqIHNoaW1tZXIgKiB1RW52ICogbGl0ICogbWl4KDEuMCwgU1dFRVBfR0FJTiwgdVN3ZWVwKTsKICAgICAgICAgICAgICBmbG9hdDMgbGlnaHQgPSAoaGFsb0NvbG9yICogSEFMT19HQUlOICogaGFsbyArIG1pZENvbG9yICogbWlkICsgY29yZUNvbG9yICogY29yZSkgKiBnYWluOwoKICAgICAgICAgICAgICBmbG9hdCByYXcgPSBtYXgobGlnaHQuciwgbWF4KGxpZ2h0LmcsIGxpZ2h0LmIpKTsKICAgICAgICAgICAgICBmbG9hdCBwZWFrID0gMS4wIC0gZXhwKC1yYXcgKiAxLjIpOwogICAgICAgICAgICAgIGZsb2F0MyByZ2IgPSBsaWdodCAqIChwZWFrIC8gbWF4KHJhdywgMC4wMDAxKSk7CiAgICAgICAgICAgICAgZmxvYXQgYWxwaGEgPSBwZWFrICogKDEuMCAtIEFERElUSVZFX1NIQVJFKTsKCiAgICAgICAgICAgICAgZmxvYXQgdmVpbCA9IERJTSAqIHVFbnYgKiBsaXQgKiBtaXgoMC40LCAxLjAsIHYpICogKDAuMyArIDAuNyAqIGV4cCgtaW53YXJkIC8gKEhBTE9fV0lEVEggKiB1VGhpY2sgKiAxLjYpKSk7CiAgICAgICAgICAgICAgYWxwaGEgPSBhbHBoYSArIHZlaWwgKiAoMS4wIC0gYWxwaGEpOwoKICAgICAgICAgICAgICBmbG9hdDMgaHVlID0gcmdiIC8gbWF4KHBlYWssIDAuMDAwMSk7CiAgICAgICAgICAgICAgZmxvYXQzIGRvdENvbG9yID0gbWl4KGh1ZSwgZmxvYXQzKDEuMCksIERPVF9MSUdIVEVOKTsKICAgICAgICAgICAgICBmbG9hdCBkb3RBbHBoYSA9IHVEb3RzICogZG90Q292ZXJhZ2UocG9zaXRpb24sIHBlYWspICogcG93KHBlYWssIDAuNykgKiAwLjk7CiAgICAgICAgICAgICAgcmdiID0gZG90Q29sb3IgKiBkb3RBbHBoYSArIHJnYiAqICgxLjAgLSBkb3RBbHBoYSk7CiAgICAgICAgICAgICAgYWxwaGEgPSBkb3RBbHBoYSArIGFscGhhICogKDEuMCAtIGRvdEFscGhhKTsKCiAgICAgICAgICAgICAgZmxvYXQgZ3JhaW4gPSBmcmFjdChzaW4oZG90KGZyYWdDb29yZCwgZmxvYXQyKDEyLjk4OTgsIDc4LjIzMykpKSAqIDQzNzU4LjU0NTMpOwogICAgICAgICAgICAgIHJnYiArPSAoZ3JhaW4gLSAwLjUpIC8gMjU1LjAgKiBzdGVwKDAuMDAzLCBhbHBoYSk7CgogICAgICAgICAgICAgIHJldHVybiBoYWxmNChoYWxmMyhyZ2IpLCBoYWxmKGFscGhhKSk7CiAgICAgICAgICAgIH0KICAgICAgICAiIiIudHJpbUluZGVudCgpCiAgICB9Cn0K
+package dev.huecoder.md3agent.assistant.glow
+
+import android.graphics.RuntimeShader
+import android.os.Build
+import androidx.annotation.RequiresApi
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ShaderBrush
+
+@RequiresApi(Build.VERSION_CODES.TIRAMISU)
+internal class GlowShader {
+    private val shader = RuntimeShader(GLOW_SOURCE)
+
+    val brush = ShaderBrush(shader)
+
+    fun configure(look: GlowLook, stops: List<Color>, size: Size, pixelsPerDp: Float, cornerRadiusDp: Float) {
+        shader.setFloatUniform("uSize", size.width, size.height)
+        for (index in 0 until GlowPalette.MAX_STOPS) {
+            val stop = stops[index.coerceAtMost(stops.lastIndex)]
+            shader.setFloatUniform("uColor$index", stop.red, stop.green, stop.blue)
+        }
+        shader.setFloatUniform("uCount", stops.size.toFloat())
+        shader.setFloatUniform("uDp", pixelsPerDp)
+        shader.setFloatUniform("uRadius", cornerRadiusDp)
+        shader.setFloatUniform("uFlow", look.flow)
+        shader.setFloatUniform("uSpread", look.spread)
+        shader.setFloatUniform("uBlobs", look.blobs)
+        shader.setFloatUniform("uBlobAmt", look.blobAmount)
+        shader.setFloatUniform("uSat", look.saturation)
+        shader.setFloatUniform("uDots", look.dots)
+        shader.setFloatUniform("uThick", look.thickness)
+        shader.setFloatUniform("uSpan", SWEEP_SPAN)
+    }
+
+    fun advance(seconds: Float, envelope: Float, band: Float? = null) {
+        shader.setFloatUniform("uTime", seconds)
+        shader.setFloatUniform("uEnv", envelope)
+        shader.setFloatUniform("uSweep", if (band == null) 0f else 1f)
+        shader.setFloatUniform("uBand", band ?: 0f)
+    }
+
+    private companion object {
+        const val SWEEP_SPAN = 0.3f
+
+        val GLOW_SOURCE = """
+            uniform float2 uSize;
+            uniform float3 uColor0;
+            uniform float3 uColor1;
+            uniform float3 uColor2;
+            uniform float3 uColor3;
+            uniform float3 uColor4;
+            uniform float uCount;
+            uniform float uDp;
+            uniform float uTime;
+            uniform float uEnv;
+            uniform float uRadius;
+            uniform float uFlow;
+            uniform float uSpread;
+            uniform float uBlobs;
+            uniform float uBlobAmt;
+            uniform float uSat;
+            uniform float uDots;
+            uniform float uThick;
+            uniform float uSweep;
+            uniform float uBand;
+            uniform float uSpan;
+
+            const float TAU = 6.2831853;
+            const float CORE_WIDTH = 1.8;
+            const float MID_WIDTH = 12.0;
+            const float HALO_WIDTH = 52.0;
+            const float HALO_GAIN = 0.5;
+            const float BOTTOM_BIAS = 0.6;
+            const float WARP = 0.04;
+            const float BLOB_SHARPNESS = 2.0;
+            const float ADDITIVE_SHARE = 0.3;
+            const float DIM = 0.3;
+            const float SWEEP_GAIN = 1.3;
+            const float DOT_PITCH = 5.4;
+            const float DOT_COS = 0.88295;
+            const float DOT_SIN = 0.46947;
+            const float DOT_SIZE = 0.27;
+            const float DOT_LIGHTEN = 0.3;
+
+            float roundRectDistance(float2 p, float2 halfSize, float radius) {
+              float2 q = abs(p) - halfSize + float2(radius);
+              return length(max(q, float2(0.0))) + min(max(q.x, q.y), 0.0) - radius;
+            }
+
+            float stopWeight(float index, float x) {
+              if (index >= uCount) return 0.0;
+              float distanceToStop = abs(x - index);
+              distanceToStop = min(distanceToStop, uCount - distanceToStop);
+              float weight = max(1.0 - distanceToStop, 0.0);
+              return weight * weight * (3.0 - 2.0 * weight);
+            }
+
+            float3 palette(float t) {
+              float x = fract(t) * uCount;
+              float w0 = stopWeight(0.0, x);
+              float w1 = stopWeight(1.0, x);
+              float w2 = stopWeight(2.0, x);
+              float w3 = stopWeight(3.0, x);
+              float w4 = stopWeight(4.0, x);
+              float3 sum = uColor0 * w0 + uColor1 * w1 + uColor2 * w2 + uColor3 * w3 + uColor4 * w4;
+              return sum / max(w0 + w1 + w2 + w3 + w4, 0.0001);
+            }
+
+            float3 tune(float3 color) {
+              float luma = dot(color, float3(0.299, 0.587, 0.114));
+              return clamp(mix(float3(luma), color, uSat), 0.0, 1.0);
+            }
+
+            float dotCoverage(float2 position, float intensity) {
+              float2 rotated = float2(DOT_COS * position.x + DOT_SIN * position.y, DOT_COS * position.y - DOT_SIN * position.x) / DOT_PITCH;
+              float2 local = fract(rotated) - 0.5;
+              float radius = DOT_SIZE * sqrt(clamp(intensity, 0.0, 1.0));
+              float edge = 0.7 / (DOT_PITCH * uDp);
+              return 1.0 - smoothstep(radius - edge, radius + edge, length(local));
+            }
+
+            half4 main(float2 fragCoord) {
+              float2 position = fragCoord / uDp;
+              float2 size = uSize / uDp;
+              float2 halfSize = size * 0.5;
+              float2 fromCenter = position - halfSize;
+
+              float inward = max(-roundRectDistance(fromCenter, halfSize, uRadius), 0.0);
+              float v = clamp(position.y / size.y, 0.0, 1.0);
+              float low = v * v * (3.0 - 2.0 * v);
+              float bias = mix(1.0 - BOTTOM_BIAS, 1.0, low);
+              float widen = mix(1.0 - 0.4 * BOTTOM_BIAS, 1.0 + 0.4 * BOTTOM_BIAS, low);
+
+              float around = atan(fromCenter.y / halfSize.y, fromCenter.x / halfSize.x) / TAU;
+              around += WARP * (sin(around * TAU * 2.0 + uTime * 0.7 + inward * 0.03) + 0.6 * sin(around * TAU * 3.0 - uTime * 0.5));
+
+              float flow = uTime * uFlow;
+              float3 haloColor = tune(palette(around - flow * 0.8));
+              float3 midColor = tune(palette(around - flow + uSpread));
+              float3 coreColor = tune(palette(around - flow * 1.25 + uSpread * 2.0));
+
+              float core = exp(-inward / (CORE_WIDTH * uThick));
+              float mid = exp(-inward / (MID_WIDTH * uThick * widen));
+              float halo = exp(-inward / (HALO_WIDTH * uThick * widen));
+
+              float blob = pow(0.5 + 0.5 * cos((around * uBlobs - uTime * uFlow * 2.0) * TAU), BLOB_SHARPNESS);
+              float shimmer = mix(1.0, 0.2 + 0.8 * blob, uBlobAmt);
+
+              float lit = mix(1.0, exp(-((v - uBand) * (v - uBand)) / (uSpan * uSpan)), uSweep);
+              float gain = mix(bias, 1.0, uSweep) * shimmer * uEnv * lit * mix(1.0, SWEEP_GAIN, uSweep);
+              float3 light = (haloColor * HALO_GAIN * halo + midColor * mid + coreColor * core) * gain;
+
+              float raw = max(light.r, max(light.g, light.b));
+              float peak = 1.0 - exp(-raw * 1.2);
+              float3 rgb = light * (peak / max(raw, 0.0001));
+              float alpha = peak * (1.0 - ADDITIVE_SHARE);
+
+              float veil = DIM * uEnv * lit * mix(0.4, 1.0, v) * (0.3 + 0.7 * exp(-inward / (HALO_WIDTH * uThick * 1.6)));
+              alpha = alpha + veil * (1.0 - alpha);
+
+              float3 hue = rgb / max(peak, 0.0001);
+              float3 dotColor = mix(hue, float3(1.0), DOT_LIGHTEN);
+              float dotAlpha = uDots * dotCoverage(position, peak) * pow(peak, 0.7) * 0.9;
+              rgb = dotColor * dotAlpha + rgb * (1.0 - dotAlpha);
+              alpha = dotAlpha + alpha * (1.0 - dotAlpha);
+
+              float grain = fract(sin(dot(fragCoord, float2(12.9898, 78.233))) * 43758.5453);
+              rgb += (grain - 0.5) / 255.0 * step(0.003, alpha);
+
+              return half4(half3(rgb), half(alpha));
+            }
+        """.trimIndent()
+    }
+}

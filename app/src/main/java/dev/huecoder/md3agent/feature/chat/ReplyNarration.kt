@@ -1,1 +1,36 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnZvaWNlLlJlcGx5U3BlYWtlcgoKY2xhc3MgUmVwbHlOYXJyYXRpb24ocHJpdmF0ZSB2YWwgc3BlYWtlcjogUmVwbHlTcGVha2VyKSB7CiAgICBwcml2YXRlIHZhciBhcm1lZCA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBhcm1lZE92ZXJJZDogU3RyaW5nPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGZvbGxvd2luZ0lkOiBTdHJpbmc/ID0gbnVsbAoKICAgIGZ1biBhcm0obGF0ZXN0UmVwbHlJZDogU3RyaW5nPykgewogICAgICAgIGFybWVkID0gdHJ1ZQogICAgICAgIGFybWVkT3ZlcklkID0gbGF0ZXN0UmVwbHlJZAogICAgfQoKICAgIGZ1biBkaXNhcm0oKSB7CiAgICAgICAgYXJtZWQgPSBmYWxzZQogICAgICAgIGZvbGxvd2luZ0lkID0gbnVsbAogICAgfQoKICAgIGZ1biBvbkxhdGVzdChyZXBseTogQ2hhdEl0ZW0uUmVwbHkpIHsKICAgICAgICBpZiAoYXJtZWQgJiYgKHJlcGx5LmlkICE9IGFybWVkT3ZlcklkIHx8IHJlcGx5LmlzQWN0aXZlKSkgewogICAgICAgICAgICBhcm1lZCA9IGZhbHNlCiAgICAgICAgICAgIGZvbGxvd2luZ0lkID0gcmVwbHkuaWQKICAgICAgICB9CiAgICAgICAgaWYgKHJlcGx5LmlkICE9IGZvbGxvd2luZ0lkKSByZXR1cm4KICAgICAgICB2YWwgdGV4dCA9IHJlcGx5LnNwb2tlblRleHQoKQogICAgICAgIGlmIChyZXBseS5pc0FjdGl2ZSkgewogICAgICAgICAgICBzcGVha2VyLmZvbGxvdyhyZXBseS5pZCwgdGV4dCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBzcGVha2VyLmZpbmlzaChyZXBseS5pZCwgdGV4dCkKICAgICAgICAgICAgZm9sbG93aW5nSWQgPSBudWxsCiAgICAgICAgfQogICAgfQp9CgpmdW4gQ2hhdEl0ZW0uUmVwbHkuc3Bva2VuVGV4dCgpOiBTdHJpbmcgPSBwYXJ0cy5maWx0ZXJJc0luc3RhbmNlPFJlcGx5UGFydC5UZXh0PigpLmpvaW5Ub1N0cmluZygiXG5cbiIpIHsgaXQuY29udGVudCB9Cg==
+package dev.huecoder.md3agent.feature.chat
+
+import dev.huecoder.md3agent.voice.ReplySpeaker
+
+class ReplyNarration(private val speaker: ReplySpeaker) {
+    private var armed = false
+    private var armedOverId: String? = null
+    private var followingId: String? = null
+
+    fun arm(latestReplyId: String?) {
+        armed = true
+        armedOverId = latestReplyId
+    }
+
+    fun disarm() {
+        armed = false
+        followingId = null
+    }
+
+    fun onLatest(reply: ChatItem.Reply) {
+        if (armed && (reply.id != armedOverId || reply.isActive)) {
+            armed = false
+            followingId = reply.id
+        }
+        if (reply.id != followingId) return
+        val text = reply.spokenText()
+        if (reply.isActive) {
+            speaker.follow(reply.id, text)
+        } else {
+            speaker.finish(reply.id, text)
+            followingId = null
+        }
+    }
+}
+
+fun ChatItem.Reply.spokenText(): String = parts.filterIsInstance<ReplyPart.Text>().joinToString("\n\n") { it.content }

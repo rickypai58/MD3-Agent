@@ -1,1 +1,51 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wKCmltcG9ydCBhbmRyb2lkLmFjY2Vzc2liaWxpdHlzZXJ2aWNlLkFjY2Vzc2liaWxpdHlTZXJ2aWNlCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucmVzLkNvbmZpZ3VyYXRpb24KaW1wb3J0IGFuZHJvaWQudmlldy5hY2Nlc3NpYmlsaXR5LkFjY2Vzc2liaWxpdHlFdmVudAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LkFwcAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUucGhvbmV1c2UuQXBwcm92YWxPdmVybGF5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5waG9uZXVzZS5QaG9uZVVzZU92ZXJsYXkKCmNsYXNzIFBob25lQ29udHJvbFNlcnZpY2UgOiBBY2Nlc3NpYmlsaXR5U2VydmljZSgpIHsKICAgIHByaXZhdGUgdmFsIGNvbnRhaW5lciBnZXQoKSA9IChhcHBsaWNhdGlvbiBhcyBBcHApLmNvbnRhaW5lcgogICAgcHJpdmF0ZSB2YWwgY29udHJvbDogUGhvbmVDb250cm9sIGdldCgpID0gY29udGFpbmVyLnBob25lQ29udHJvbAogICAgcHJpdmF0ZSB2YXIgb3ZlcmxheTogUGhvbmVVc2VPdmVybGF5PyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGFwcHJvdmFsczogQXBwcm92YWxPdmVybGF5PyA9IG51bGwKCiAgICBvdmVycmlkZSBmdW4gb25TZXJ2aWNlQ29ubmVjdGVkKCkgewogICAgICAgIHN1cGVyLm9uU2VydmljZUNvbm5lY3RlZCgpCiAgICAgICAgY29udHJvbC5hdHRhY2godGhpcykKICAgICAgICBvdmVybGF5ID0gUGhvbmVVc2VPdmVybGF5KHRoaXMsIGNvbnRhaW5lcikuYWxzbyB7IGl0LnN0YXJ0KCkgfQogICAgICAgIGFwcHJvdmFscyA9IEFwcHJvdmFsT3ZlcmxheSh0aGlzLCBjb250YWluZXIpLmFsc28geyBpdC5zdGFydCgpIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25Db25maWd1cmF0aW9uQ2hhbmdlZChuZXdDb25maWc6IENvbmZpZ3VyYXRpb24pIHsKICAgICAgICBzdXBlci5vbkNvbmZpZ3VyYXRpb25DaGFuZ2VkKG5ld0NvbmZpZykKICAgICAgICBvdmVybGF5Py5vbkRpc3BsYXlDaGFuZ2VkKCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25BY2Nlc3NpYmlsaXR5RXZlbnQoZXZlbnQ6IEFjY2Vzc2liaWxpdHlFdmVudD8pID0gVW5pdAoKICAgIG92ZXJyaWRlIGZ1biBvbkludGVycnVwdCgpID0gVW5pdAoKICAgIG92ZXJyaWRlIGZ1biBvblVuYmluZChpbnRlbnQ6IEludGVudD8pOiBCb29sZWFuIHsKICAgICAgICByZWxlYXNlT3ZlcmxheSgpCiAgICAgICAgY29udHJvbC5kZXRhY2godGhpcykKICAgICAgICByZXR1cm4gc3VwZXIub25VbmJpbmQoaW50ZW50KQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRlc3Ryb3koKSB7CiAgICAgICAgcmVsZWFzZU92ZXJsYXkoKQogICAgICAgIGNvbnRyb2wuZGV0YWNoKHRoaXMpCiAgICAgICAgc3VwZXIub25EZXN0cm95KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWxlYXNlT3ZlcmxheSgpIHsKICAgICAgICBvdmVybGF5Py5zdG9wKCkKICAgICAgICBvdmVybGF5ID0gbnVsbAogICAgICAgIGFwcHJvdmFscz8uc3RvcCgpCiAgICAgICAgYXBwcm92YWxzID0gbnVsbAogICAgfQp9Cg==
+package dev.huecoder.md3agent.system.control
+
+import android.accessibilityservice.AccessibilityService
+import android.content.Intent
+import android.content.res.Configuration
+import android.view.accessibility.AccessibilityEvent
+import dev.huecoder.md3agent.App
+import dev.huecoder.md3agent.feature.phoneuse.ApprovalOverlay
+import dev.huecoder.md3agent.feature.phoneuse.PhoneUseOverlay
+
+class PhoneControlService : AccessibilityService() {
+    private val container get() = (application as App).container
+    private val control: PhoneControl get() = container.phoneControl
+    private var overlay: PhoneUseOverlay? = null
+    private var approvals: ApprovalOverlay? = null
+
+    override fun onServiceConnected() {
+        super.onServiceConnected()
+        control.attach(this)
+        overlay = PhoneUseOverlay(this, container).also { it.start() }
+        approvals = ApprovalOverlay(this, container).also { it.start() }
+    }
+
+    override fun onConfigurationChanged(newConfig: Configuration) {
+        super.onConfigurationChanged(newConfig)
+        overlay?.onDisplayChanged()
+    }
+
+    override fun onAccessibilityEvent(event: AccessibilityEvent?) = Unit
+
+    override fun onInterrupt() = Unit
+
+    override fun onUnbind(intent: Intent?): Boolean {
+        releaseOverlay()
+        control.detach(this)
+        return super.onUnbind(intent)
+    }
+
+    override fun onDestroy() {
+        releaseOverlay()
+        control.detach(this)
+        super.onDestroy()
+    }
+
+    private fun releaseOverlay() {
+        overlay?.stop()
+        overlay = null
+        approvals?.stop()
+        approvals = null
+    }
+}

@@ -1,1 +1,72 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wKCmltcG9ydCBhbmRyb2lkLmFjY2Vzc2liaWxpdHlzZXJ2aWNlLkFjY2Vzc2liaWxpdHlTZXJ2aWNlCmltcG9ydCBhbmRyb2lkLmFwcC5LZXlndWFyZE1hbmFnZXIKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBvaW50CmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLnZpZXcuV2luZG93TWFuYWdlcgppbXBvcnQgYW5kcm9pZC52aWV3LmFjY2Vzc2liaWxpdHkuQWNjZXNzaWJpbGl0eU5vZGVJbmZvCmltcG9ydCBhbmRyb2lkLnZpZXcuYWNjZXNzaWJpbGl0eS5BY2Nlc3NpYmlsaXR5V2luZG93SW5mbwppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmFzc2lzdGFudC5Bc3Npc3RhbnRQcmVzZW5jZQoKaW50ZXJuYWwgY2xhc3MgU2NyZWVuUmVhZGVyKHByaXZhdGUgdmFsIGNvbnRleHQ6IENvbnRleHQsIHByaXZhdGUgdmFsIGFzc2lzdGFudDogQXNzaXN0YW50UHJlc2VuY2UpIHsKICAgIEBWb2xhdGlsZQogICAgdmFyIGxhc3Q6IFNjcmVlblNuYXBzaG90PyA9IG51bGwKICAgICAgICBwcml2YXRlIHNldAoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIExPQ0tFRF9OT1RFID0gInRoZSBwaG9uZSBpcyBsb2NrZWQuIgogICAgICAgIGNvbnN0IHZhbCBLRVlCT0FSRF9OT1RFID0gInRoZSBrZXlib2FyZCBpcyBvcGVuIGFuZCBjb3ZlcnMgdGhlIGJvdHRvbSBvZiB0aGUgc2NyZWVuLiIKICAgIH0KCiAgICBmdW4gc2NyZWVuU2l6ZShzZXJ2aWNlOiBBY2Nlc3NpYmlsaXR5U2VydmljZSk6IFBvaW50ID0gc2VydmljZS5nZXRTeXN0ZW1TZXJ2aWNlKFdpbmRvd01hbmFnZXI6OmNsYXNzLmphdmEpLnJlYWxEaXNwbGF5U2l6ZSgpCgogICAgZnVuIGZyb250Um9vdChzZXJ2aWNlOiBBY2Nlc3NpYmlsaXR5U2VydmljZSk6IEFjY2Vzc2liaWxpdHlOb2RlSW5mbz8gewogICAgICAgIHZhbCBjb3ZlcmVkID0gYXNzaXN0YW50LmlzU2hvd2luZy52YWx1ZQogICAgICAgIHZhbCBmb2N1c2VkID0gc2VydmljZS5yb290SW5BY3RpdmVXaW5kb3cKICAgICAgICBpZiAoIWNvdmVyZWQgJiYgZm9jdXNlZD8ud2luZG93Py50eXBlICE9IEFjY2Vzc2liaWxpdHlXaW5kb3dJbmZvLlRZUEVfQUNDRVNTSUJJTElUWV9PVkVSTEFZKSByZXR1cm4gZm9jdXNlZAogICAgICAgIHJldHVybiBhcHBCZWxvd092ZXJsYXlzKHNlcnZpY2UsIHNraXBPd25PdmVybGF5ID0gY292ZXJlZCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBhcHBCZWxvd092ZXJsYXlzKHNlcnZpY2U6IEFjY2Vzc2liaWxpdHlTZXJ2aWNlLCBza2lwT3duT3ZlcmxheTogQm9vbGVhbik6IEFjY2Vzc2liaWxpdHlOb2RlSW5mbz8gewogICAgICAgIHZhciBvd25PdmVybGF5UGVuZGluZyA9IHNraXBPd25PdmVybGF5CiAgICAgICAgdmFyIGZhbGxiYWNrOiBBY2Nlc3NpYmlsaXR5Tm9kZUluZm8/ID0gbnVsbAogICAgICAgIGZvciAod2luZG93IGluIHNlcnZpY2Uud2luZG93cykgewogICAgICAgICAgICBpZiAod2luZG93LnR5cGUgPT0gQWNjZXNzaWJpbGl0eVdpbmRvd0luZm8uVFlQRV9BQ0NFU1NJQklMSVRZX09WRVJMQVkgfHwgd2luZG93LnR5cGUgPT0gQWNjZXNzaWJpbGl0eVdpbmRvd0luZm8uVFlQRV9JTlBVVF9NRVRIT0QpIGNvbnRpbnVlCiAgICAgICAgICAgIHZhbCByb290ID0gd2luZG93LnJvb3QgPzogY29udGludWUKICAgICAgICAgICAgaWYgKG93bk92ZXJsYXlQZW5kaW5nICYmIHJvb3QucGFja2FnZU5hbWUgPT0gY29udGV4dC5wYWNrYWdlTmFtZSkgewogICAgICAgICAgICAgICAgb3duT3ZlcmxheVBlbmRpbmcgPSBmYWxzZQogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAod2luZG93LnR5cGUgPT0gQWNjZXNzaWJpbGl0eVdpbmRvd0luZm8uVFlQRV9BUFBMSUNBVElPTikgcmV0dXJuIHJvb3QKICAgICAgICAgICAgaWYgKGZhbGxiYWNrID09IG51bGwpIGZhbGxiYWNrID0gcm9vdAogICAgICAgIH0KICAgICAgICByZXR1cm4gZmFsbGJhY2sKICAgIH0KCiAgICBmdW4gc3RhdGUoc2VydmljZTogQWNjZXNzaWJpbGl0eVNlcnZpY2UpOiBTdHJpbmc/IHsKICAgICAgICB2YWwgbG9ja2VkID0gY29udGV4dC5nZXRTeXN0ZW1TZXJ2aWNlKEtleWd1YXJkTWFuYWdlcjo6Y2xhc3MuamF2YSkuaXNLZXlndWFyZExvY2tlZAogICAgICAgIHZhbCBrZXlib2FyZCA9IHNlcnZpY2Uud2luZG93cy5hbnkgeyBpdC50eXBlID09IEFjY2Vzc2liaWxpdHlXaW5kb3dJbmZvLlRZUEVfSU5QVVRfTUVUSE9EIH0KICAgICAgICB2YWwgbm90ZXMgPSBsaXN0T2ZOb3ROdWxsKExPQ0tFRF9OT1RFLnRha2VJZiB7IGxvY2tlZCB9LCBLRVlCT0FSRF9OT1RFLnRha2VJZiB7IGtleWJvYXJkIH0pCiAgICAgICAgcmV0dXJuIG5vdGVzLnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9Py5qb2luVG9TdHJpbmcoIiAiLCBwcmVmaXggPSAiU3RhdGU6ICIpCiAgICB9CgogICAgZnVuIGlzT3duQXBwSW5Gcm9udChzZXJ2aWNlOiBBY2Nlc3NpYmlsaXR5U2VydmljZSk6IEJvb2xlYW4gPSBmcm9udFJvb3Qoc2VydmljZSk/LnBhY2thZ2VOYW1lID09IGNvbnRleHQucGFja2FnZU5hbWUKCiAgICBmdW4gc25hcHNob3Qoc2VydmljZTogQWNjZXNzaWJpbGl0eVNlcnZpY2UpOiBTY3JlZW5TbmFwc2hvdCB7CiAgICAgICAgdmFsIHNpemUgPSBzY3JlZW5TaXplKHNlcnZpY2UpCiAgICAgICAgcmV0dXJuIFNjcmVlblRyZWUuY2FwdHVyZShmcm9udFJvb3Qoc2VydmljZSksIHNpemUueCwgc2l6ZS55LCBjdXRvdXRzKHNlcnZpY2UpKS5hbHNvIHsgbGFzdCA9IGl0IH0KICAgIH0KCiAgICBmdW4gcHJvYmUoc2VydmljZTogQWNjZXNzaWJpbGl0eVNlcnZpY2UpOiBTY3JlZW5Qcm9iZSB7CiAgICAgICAgdmFsIHNpemUgPSBzY3JlZW5TaXplKHNlcnZpY2UpCiAgICAgICAgcmV0dXJuIFNjcmVlblRyZWUucHJvYmUoZnJvbnRSb290KHNlcnZpY2UpLCBzaXplLngsIHNpemUueSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjdXRvdXRzKHNlcnZpY2U6IEFjY2Vzc2liaWxpdHlTZXJ2aWNlKTogTGlzdDxTY3JlZW5Cb3g+IHsKICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UIDwgQnVpbGQuVkVSU0lPTl9DT0RFUy5SKSByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICB2YWwgY3V0b3V0ID0gc2VydmljZS5nZXRTeXN0ZW1TZXJ2aWNlKFdpbmRvd01hbmFnZXI6OmNsYXNzLmphdmEpLm1heGltdW1XaW5kb3dNZXRyaWNzLndpbmRvd0luc2V0cy5kaXNwbGF5Q3V0b3V0CiAgICAgICAgcmV0dXJuIGN1dG91dD8uYm91bmRpbmdSZWN0cy5vckVtcHR5KCkubWFwKFNjcmVlbkJveDo6b2YpCiAgICB9Cn0K
+package dev.huecoder.md3agent.system.control
+
+import android.accessibilityservice.AccessibilityService
+import android.app.KeyguardManager
+import android.content.Context
+import android.graphics.Point
+import android.os.Build
+import android.view.WindowManager
+import android.view.accessibility.AccessibilityNodeInfo
+import android.view.accessibility.AccessibilityWindowInfo
+import dev.huecoder.md3agent.assistant.AssistantPresence
+
+internal class ScreenReader(private val context: Context, private val assistant: AssistantPresence) {
+    @Volatile
+    var last: ScreenSnapshot? = null
+        private set
+
+    private companion object {
+        const val LOCKED_NOTE = "the phone is locked."
+        const val KEYBOARD_NOTE = "the keyboard is open and covers the bottom of the screen."
+    }
+
+    fun screenSize(service: AccessibilityService): Point = service.getSystemService(WindowManager::class.java).realDisplaySize()
+
+    fun frontRoot(service: AccessibilityService): AccessibilityNodeInfo? {
+        val covered = assistant.isShowing.value
+        val focused = service.rootInActiveWindow
+        if (!covered && focused?.window?.type != AccessibilityWindowInfo.TYPE_ACCESSIBILITY_OVERLAY) return focused
+        return appBelowOverlays(service, skipOwnOverlay = covered)
+    }
+
+    private fun appBelowOverlays(service: AccessibilityService, skipOwnOverlay: Boolean): AccessibilityNodeInfo? {
+        var ownOverlayPending = skipOwnOverlay
+        var fallback: AccessibilityNodeInfo? = null
+        for (window in service.windows) {
+            if (window.type == AccessibilityWindowInfo.TYPE_ACCESSIBILITY_OVERLAY || window.type == AccessibilityWindowInfo.TYPE_INPUT_METHOD) continue
+            val root = window.root ?: continue
+            if (ownOverlayPending && root.packageName == context.packageName) {
+                ownOverlayPending = false
+                continue
+            }
+            if (window.type == AccessibilityWindowInfo.TYPE_APPLICATION) return root
+            if (fallback == null) fallback = root
+        }
+        return fallback
+    }
+
+    fun state(service: AccessibilityService): String? {
+        val locked = context.getSystemService(KeyguardManager::class.java).isKeyguardLocked
+        val keyboard = service.windows.any { it.type == AccessibilityWindowInfo.TYPE_INPUT_METHOD }
+        val notes = listOfNotNull(LOCKED_NOTE.takeIf { locked }, KEYBOARD_NOTE.takeIf { keyboard })
+        return notes.takeIf { it.isNotEmpty() }?.joinToString(" ", prefix = "State: ")
+    }
+
+    fun isOwnAppInFront(service: AccessibilityService): Boolean = frontRoot(service)?.packageName == context.packageName
+
+    fun snapshot(service: AccessibilityService): ScreenSnapshot {
+        val size = screenSize(service)
+        return ScreenTree.capture(frontRoot(service), size.x, size.y, cutouts(service)).also { last = it }
+    }
+
+    fun probe(service: AccessibilityService): ScreenProbe {
+        val size = screenSize(service)
+        return ScreenTree.probe(frontRoot(service), size.x, size.y)
+    }
+
+    private fun cutouts(service: AccessibilityService): List<ScreenBox> {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R) return emptyList()
+        val cutout = service.getSystemService(WindowManager::class.java).maximumWindowMetrics.windowInsets.displayCutout
+        return cutout?.boundingRects.orEmpty().map(ScreenBox::of)
+    }
+}

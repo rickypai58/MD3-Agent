@@ -1,1 +1,86 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nLnBhZ2VzCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhTaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmFzcGVjdFJhdGlvCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LndpZHRoSW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0QWxpZ24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LlIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLm9uYm9hcmRpbmcuQWdlbnRDbG91ZAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUub25ib2FyZGluZy5PbmJvYXJkaW5nTW90aW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nLk9uYm9hcmRpbmdTdGF0ZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmZlYXR1cmUub25ib2FyZGluZy5QYWdlU2NhZmZvbGQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5mZWF0dXJlLm9uYm9hcmRpbmcucmV2ZWFsCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0LkNoYXRUaW50CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncy5BZ2VudFNoYXBlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncy5BZ2VudFNoYXBlUGlja2VyCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncy5BZ2VudFRpbnRQaWNrZXIKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLkFnZW50QXZhdGFyCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuY29tcG9uZW50cy5Gb3JtRmllbGQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5jb21wb25lbnRzLlNlY3Rpb25IZWFkZXIKCkBDb21wb3NhYmxlCmZ1biBBZ2VudHNQYWdlKHN0YXRlOiBPbmJvYXJkaW5nU3RhdGUpIHsKICAgIENvbHVtbigKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhTaXplKCkucGFkZGluZyhob3Jpem9udGFsID0gT25ib2FyZGluZ01vdGlvbi5Db250ZW50UGFkZGluZywgdmVydGljYWwgPSAxNi5kcCksCiAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDE2LmRwKSwKICAgICAgICBob3Jpem9udGFsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlckhvcml6b250YWxseSwKICAgICkgewogICAgICAgIFRleHQoCiAgICAgICAgICAgIHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLm9uYm9hcmRpbmdfYWdlbnRzX3RpdGxlKSwKICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuZGlzcGxheVNtYWxsRW1waGFzaXplZCwKICAgICAgICAgICAgdGV4dEFsaWduID0gVGV4dEFsaWduLkNlbnRlciwKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5yZXZlYWwoMCksCiAgICAgICAgKQogICAgICAgIEJveChNb2RpZmllci53ZWlnaHQoMWYpLmZpbGxNYXhXaWR0aCgpLnJldmVhbCgxKSwgY29udGVudEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXIpIHsKICAgICAgICAgICAgQWdlbnRDbG91ZChzdGF0ZS5jbHVzdGVyLCBpbnRlcmFjdGl2ZSA9IHRydWUsIG1vZGlmaWVyID0gTW9kaWZpZXIud2lkdGhJbihtYXggPSBDTE9VRF9NQVhfV0lEVEgpLmZpbGxNYXhXaWR0aCgpLmFzcGVjdFJhdGlvKDFmKSkKICAgICAgICB9CiAgICAgICAgVGV4dCgKICAgICAgICAgICAgc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcub25ib2FyZGluZ19hZ2VudHNfYm9keSksCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlMYXJnZSwKICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsCiAgICAgICAgICAgIHRleHRBbGlnbiA9IFRleHRBbGlnbi5DZW50ZXIsCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucmV2ZWFsKDIpLAogICAgICAgICkKICAgIH0KfQoKQENvbXBvc2FibGUKZnVuIEZpcnN0QWdlbnRQYWdlKHN0YXRlOiBPbmJvYXJkaW5nU3RhdGUsIG9uU2hhcGU6IChBZ2VudFNoYXBlKSAtPiBVbml0LCBvblRpbnQ6IChDaGF0VGludCkgLT4gVW5pdCwgb25OYW1lOiAoU3RyaW5nKSAtPiBVbml0KSB7CiAgICBQYWdlU2NhZmZvbGQoCiAgICAgICAgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5vbmJvYXJkaW5nX2ZpcnN0X3RpdGxlKSwKICAgICAgICBib2R5ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcub25ib2FyZGluZ19maXJzdF9ib2R5KSwKICAgICkgewogICAgICAgIEJveChNb2RpZmllci5maWxsTWF4V2lkdGgoKS5wYWRkaW5nKHZlcnRpY2FsID0gOC5kcCkucmV2ZWFsKDIpLCBjb250ZW50QWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlcikgewogICAgICAgICAgICBBZ2VudEF2YXRhcihpc1dvcmtpbmcgPSBmYWxzZSwgc2l6ZSA9IFBSRVZJRVdfU0laRSwgbG9vayA9IHN0YXRlLmxvb2ssIGludGVyYWN0aXZlID0gdHJ1ZSkKICAgICAgICB9CiAgICAgICAgRm9ybUZpZWxkKAogICAgICAgICAgICB2YWx1ZSA9IHN0YXRlLmFnZW50TmFtZSwKICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IG9uTmFtZSwKICAgICAgICAgICAgbGFiZWwgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5vbmJvYXJkaW5nX2ZpcnN0X25hbWUpLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnJldmVhbCgzKSwKICAgICAgICApCiAgICAgICAgQ29sdW1uKE1vZGlmaWVyLnJldmVhbCg0KSwgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApKSB7CiAgICAgICAgICAgIFNlY3Rpb25IZWFkZXIoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYWdlbnRfc2hhcGUpKQogICAgICAgICAgICBBZ2VudFNoYXBlUGlja2VyKHNlbGVjdGVkID0geyBpdCA9PSBzdGF0ZS5sb29rLnNoYXBlIH0sIHRpbnQgPSBzdGF0ZS5sb29rLnRpbnQsIG9uVG9nZ2xlID0gb25TaGFwZSkKICAgICAgICB9CiAgICAgICAgQ29sdW1uKE1vZGlmaWVyLnJldmVhbCg1KSwgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApKSB7CiAgICAgICAgICAgIFNlY3Rpb25IZWFkZXIoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYWdlbnRfY29sb3IpKQogICAgICAgICAgICBBZ2VudFRpbnRQaWNrZXIoc2VsZWN0ZWQgPSBzdGF0ZS5sb29rLnRpbnQsIG9uU2VsZWN0ID0gb25UaW50KQogICAgICAgIH0KICAgIH0KfQoKcHJpdmF0ZSB2YWwgQ0xPVURfTUFYX1dJRFRIID0gMzYwLmRwCnByaXZhdGUgdmFsIFBSRVZJRVdfU0laRSA9IDEyMC5kcAo=
+package dev.huecoder.md3agent.feature.onboarding.pages
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.feature.onboarding.AgentCloud
+import dev.huecoder.md3agent.feature.onboarding.OnboardingMotion
+import dev.huecoder.md3agent.feature.onboarding.OnboardingState
+import dev.huecoder.md3agent.feature.onboarding.PageScaffold
+import dev.huecoder.md3agent.feature.onboarding.reveal
+import dev.huecoder.md3agent.data.chat.ChatTint
+import dev.huecoder.md3agent.data.settings.AgentShape
+import dev.huecoder.md3agent.feature.settings.AgentShapePicker
+import dev.huecoder.md3agent.feature.settings.AgentTintPicker
+import dev.huecoder.md3agent.ui.components.AgentAvatar
+import dev.huecoder.md3agent.ui.components.FormField
+import dev.huecoder.md3agent.ui.components.SectionHeader
+
+@Composable
+fun AgentsPage(state: OnboardingState) {
+    Column(
+        modifier = Modifier.fillMaxSize().padding(horizontal = OnboardingMotion.ContentPadding, vertical = 16.dp),
+        verticalArrangement = Arrangement.spacedBy(16.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Text(
+            stringResource(R.string.onboarding_agents_title),
+            style = MaterialTheme.typography.displaySmallEmphasized,
+            textAlign = TextAlign.Center,
+            modifier = Modifier.reveal(0),
+        )
+        Box(Modifier.weight(1f).fillMaxWidth().reveal(1), contentAlignment = Alignment.Center) {
+            AgentCloud(state.cluster, interactive = true, modifier = Modifier.widthIn(max = CLOUD_MAX_WIDTH).fillMaxWidth().aspectRatio(1f))
+        }
+        Text(
+            stringResource(R.string.onboarding_agents_body),
+            style = MaterialTheme.typography.bodyLarge,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            textAlign = TextAlign.Center,
+            modifier = Modifier.reveal(2),
+        )
+    }
+}
+
+@Composable
+fun FirstAgentPage(state: OnboardingState, onShape: (AgentShape) -> Unit, onTint: (ChatTint) -> Unit, onName: (String) -> Unit) {
+    PageScaffold(
+        title = stringResource(R.string.onboarding_first_title),
+        body = stringResource(R.string.onboarding_first_body),
+    ) {
+        Box(Modifier.fillMaxWidth().padding(vertical = 8.dp).reveal(2), contentAlignment = Alignment.Center) {
+            AgentAvatar(isWorking = false, size = PREVIEW_SIZE, look = state.look, interactive = true)
+        }
+        FormField(
+            value = state.agentName,
+            onValueChange = onName,
+            label = stringResource(R.string.onboarding_first_name),
+            modifier = Modifier.fillMaxWidth().reveal(3),
+        )
+        Column(Modifier.reveal(4), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            SectionHeader(stringResource(R.string.agent_shape))
+            AgentShapePicker(selected = { it == state.look.shape }, tint = state.look.tint, onToggle = onShape)
+        }
+        Column(Modifier.reveal(5), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            SectionHeader(stringResource(R.string.agent_color))
+            AgentTintPicker(selected = state.look.tint, onSelect = onTint)
+        }
+    }
+}
+
+private val CLOUD_MAX_WIDTH = 360.dp
+private val PREVIEW_SIZE = 120.dp

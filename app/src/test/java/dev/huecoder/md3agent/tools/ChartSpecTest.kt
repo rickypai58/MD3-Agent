@@ -1,1 +1,37 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMKCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5qc29uT2JqZWN0CmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgQ2hhcnRTcGVjVGVzdCB7CiAgICBwcml2YXRlIGZ1biBwYXJzZShyYXc6IFN0cmluZykgPSBDaGFydFNwZWMucGFyc2UoSnNvbi5wYXJzZVRvSnNvbkVsZW1lbnQocmF3KS5qc29uT2JqZWN0KQoKICAgIEBUZXN0CiAgICBmdW4gYGJhciBjaGFydCB3aXRoIHR3byBzZXJpZXMgaXMgcGFyc2VkYCgpIHsKICAgICAgICB2YWwgc3BlYyA9IHBhcnNlKCIiInsidHlwZSI6ImJhciIsInRpdGxlIjoiU2FsZXMiLCJsYWJlbHMiOlsiUTEiLCJRMiJdLCJzZXJpZXMiOlt7Im5hbWUiOiJBIiwidmFsdWVzIjpbMSwyLjVdfSx7Im5hbWUiOiJCIiwidmFsdWVzIjpbMyw0XX1dfSIiIikuZ2V0T3JUaHJvdygpCgogICAgICAgIGFzc2VydEVxdWFscyhDaGFydEtpbmQuQkFSLCBzcGVjLmtpbmQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigxLjAsIDIuNSksIHNwZWMuc2VyaWVzLmZpcnN0KCkudmFsdWVzKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHNlcmllcyBsZW5ndGggbXVzdCBtYXRjaCBsYWJlbHNgKCkgewogICAgICAgIHZhbCBlcnJvciA9IHBhcnNlKCIiInsidHlwZSI6ImxpbmUiLCJsYWJlbHMiOlsiYSIsImIiLCJjIl0sInNlcmllcyI6W3sidmFsdWVzIjpbMSwyXX1dfSIiIikuZXhjZXB0aW9uT3JOdWxsKCkKCiAgICAgICAgYXNzZXJ0VHJ1ZShlcnJvciBpcyBUb29sQXJndW1lbnRFeGNlcHRpb24pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcGllIHRha2VzIGEgc2luZ2xlIG5vbiBuZWdhdGl2ZSBzZXJpZXNgKCkgewogICAgICAgIGFzc2VydFRydWUocGFyc2UoIiIieyJ0eXBlIjoicGllIiwibGFiZWxzIjpbImEiLCJiIl0sInNlcmllcyI6W3sidmFsdWVzIjpbMSwtMl19XX0iIiIpLmlzRmFpbHVyZSkKICAgICAgICBhc3NlcnRUcnVlKHBhcnNlKCIiInsidHlwZSI6InBpZSIsImxhYmVscyI6WyJhIiwiYiJdLCJzZXJpZXMiOlt7InZhbHVlcyI6WzEsMl19XX0iIiIpLmlzU3VjY2VzcykKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB1bmtub3duIGNoYXJ0IHR5cGUgaXMgcmVqZWN0ZWRgKCkgewogICAgICAgIGFzc2VydFRydWUocGFyc2UoIiIieyJ0eXBlIjoicmFkYXIiLCJsYWJlbHMiOlsiYSJdLCJzZXJpZXMiOlt7InZhbHVlcyI6WzFdfV19IiIiKS5pc0ZhaWx1cmUpCiAgICB9Cn0K
+package dev.huecoder.md3agent.tools
+
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.jsonObject
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ChartSpecTest {
+    private fun parse(raw: String) = ChartSpec.parse(Json.parseToJsonElement(raw).jsonObject)
+
+    @Test
+    fun `bar chart with two series is parsed`() {
+        val spec = parse("""{"type":"bar","title":"Sales","labels":["Q1","Q2"],"series":[{"name":"A","values":[1,2.5]},{"name":"B","values":[3,4]}]}""").getOrThrow()
+
+        assertEquals(ChartKind.BAR, spec.kind)
+        assertEquals(listOf(1.0, 2.5), spec.series.first().values)
+    }
+
+    @Test
+    fun `series length must match labels`() {
+        val error = parse("""{"type":"line","labels":["a","b","c"],"series":[{"values":[1,2]}]}""").exceptionOrNull()
+
+        assertTrue(error is ToolArgumentException)
+    }
+
+    @Test
+    fun `pie takes a single non negative series`() {
+        assertTrue(parse("""{"type":"pie","labels":["a","b"],"series":[{"values":[1,-2]}]}""").isFailure)
+        assertTrue(parse("""{"type":"pie","labels":["a","b"],"series":[{"values":[1,2]}]}""").isSuccess)
+    }
+
+    @Test
+    fun `unknown chart type is rejected`() {
+        assertTrue(parse("""{"type":"radar","labels":["a"],"series":[{"values":[1]}]}""").isFailure)
+    }
+}

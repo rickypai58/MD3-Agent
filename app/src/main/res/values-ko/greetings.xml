@@ -1,1 +1,63 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDxzdHJpbmctYXJyYXkgbmFtZT0iZ3JlZXRpbmdzX2FueSI+CiAgICAgICAgPGl0ZW0+66y07JeH7J2EIOuPhOyZgOuTnOumtOq5jOyalD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+66y07IqoIOyDneqwgSDspJHsnbTshLjsmpQ/PC9pdGVtPgogICAgICAgIDxpdGVtPuustOyXh+ydhCDtlajqu5gg7ZW0IOuzvOq5jOyalD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+66y07JeH7J2065OgIOusvOyWtOuztOyEuOyalDwvaXRlbT4KICAgICAgICA8aXRlbT7slrTrlJTshJzrtoDthLAg7Iuc7J6R7ZWg6rmM7JqUPzwvaXRlbT4KICAgICAgICA8aXRlbT7rrLTsl4fsnbQg7ZWE7JqU7ZWY7IS47JqUPzwvaXRlbT4KICAgICAgICA8aXRlbT7spIDruYTrkJjrqbQg66eQ7JSA7ZW0IOyjvOyEuOyalDwvaXRlbT4KICAgICAgICA8aXRlbT7smrDrpqwg662QIO2VoOq5jOyalD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+6raB6riI7ZWcIOqyjCDsnojrgpjsmpQ/PC9pdGVtPgogICAgICAgIDxpdGVtPu2VoCDsnbwg7ZWY64KYIOqwmeydtCDrgZ3rgrQg67SQ7JqUPC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CiAgICA8c3RyaW5nLWFycmF5IG5hbWU9ImdyZWV0aW5nc19tb3JuaW5nIj4KICAgICAgICA8aXRlbT7soovsnYAg7JWE7Lmo7J207JeQ7JqUISDrrLTsl4fsnYQg64+E7JmA65Oc66a06rmM7JqUPzwvaXRlbT4KICAgICAgICA8aXRlbT7snpgg7KO866y07IWo7Ja07JqUPyDsmKTripjsnYAg662YIO2VoOq5jOyalD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+7IOIIOyVhOy5qOydtOuEpOyalC4g65ag7Jik66W4IOyDneqwgeydtCDsnojrgpjsmpQ/PC9pdGVtPgogICAgICAgIDxpdGVtPuyniOusuOydgCDsu6TtlLwg7ZWcIOyelCDrp4jsi5zqs6Ag7ZW0IOuzvOq5jOyalD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+7KKL7J2AIOyVhOy5qOydtOyXkOyalCEg7Ja065SU7ISc67aA7YSwIOyLnOyeke2VoOq5jOyalD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+7J287Ja064KgIOyLnOqwhOydtOyXkOyalCEg66y07IqoIOydvCDsnojrgpjsmpQ/PC9pdGVtPgogICAgICAgIDxpdGVtPuyDiOuCoOydtCDrsJ3slZjslrTsmpQuIOutmCDtlbQg67O86rmM7JqUPzwvaXRlbT4KICAgICAgICA8aXRlbT7soovsnYAg7JWE7Lmo7J207JeQ7JqUISDspIDruYTrkJjrqbQg66eQ7JSA7ZW0IOyjvOyEuOyalDwvaXRlbT4KICAgICAgICA8aXRlbT7soovsnYAg7JWE7Lmo7J207JeQ7JqUISDsmKTripgg6rOE7ZqN7J20IOyeiOuCmOyalD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+7J287LCNIOyLnOyeke2VmOyLnOuEpOyalCEg662Q6rCAIO2VhOyalO2VmOyEuOyalD88L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KICAgIDxzdHJpbmctYXJyYXkgbmFtZT0iZ3JlZXRpbmdzX2RheSI+CiAgICAgICAgPGl0ZW0+7KKL7J2AIOyYpO2bhOyYiOyalCEg66y07JeH7J2EIOuPhOyZgOuTnOumtOq5jOyalD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+7Jik64qYIO2VmOujqOuKlCDslrTrlrvqsowg67O064K06rOgIOqzhOyEuOyalD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+7Jik7ZuE7JeQ64qUIOustOyKqCDsnbzsnbQg7J6I64KY7JqUPzwvaXRlbT4KICAgICAgICA8aXRlbT7rsozsjagg7ZWc64Ku7J2064Sk7JqULiDrs4Tsnbwg7JeG7Jy87IS47JqUPzwvaXRlbT4KICAgICAgICA8aXRlbT7soovsnYAg7Jik7ZuE7JiI7JqUISDslrTrlqQg7J2867aA7YSwIO2VtCDrs7zquYzsmpQ/PC9pdGVtPgogICAgICAgIDxpdGVtPuuwlOyBnCDtlZjro6jsnbjqsIDsmpQ/IOygnOqwgCDrj4TsmrjqsozsmpQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0+7KCQ7Ius7Iuc6rCE7JeQIOq2geq4iO2VtOynhCDqsowg7J6I64KY7JqUPzwvaXRlbT4KICAgICAgICA8aXRlbT7rsJjqsIDsm4zsmpQhIOustOyKqCDsnbwg7J6I7Jy87IS47JqUPzwvaXRlbT4KICAgICAgICA8aXRlbT7smKTtm4Qg7Iuc6rCE7J2EIOyVjOywqOqyjCDsjagg67SQ7JqUPC9pdGVtPgogICAgICAgIDxpdGVtPuygnOqwgCDrjIDsi6Ag7ZW0IOuTnOumtCDsnbzsnbQg7J6I64KY7JqUPzwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJncmVldGluZ3NfZXZlbmluZyI+CiAgICAgICAgPGl0ZW0+7KKL7J2AIOyggOuFgeydtOyXkOyalCEg66y07JeH7J2EIOuPhOyZgOuTnOumtOq5jOyalD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+7KCA64WB7J2064Sk7JqULiDrrLTsiqgg7IOd6rCBIOykkeydtOyEuOyalD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+7Jik64qYIO2VmOujqOuKlCDslrTrlaDslrTsmpQ/PC9pdGVtPgogICAgICAgIDxpdGVtPu2VmOujqOulvCDrp4jrrLTrpqztlZjshLjsmpQsIOyVhOuLiOuptCDsnbTsoJwg7Iuc7J6R7ZWY7IS47JqUPzwvaXRlbT4KICAgICAgICA8aXRlbT7soovsnYAg7KCA64WB7J207JeQ7JqUISDrrZgg7ZW0IOuzvOq5jOyalD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+7KCA64WBIOqzhO2ajeydtCDsnojrgpjsmpQ/IOqwmeydtCDslpjquLDtlbTsmpQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0+7JWE7KeBIOydvO2VmOqzoCDqs4TshLjsmpQ/IOutkOqwgCDtlYTsmpTtlZjshLjsmpQ/PC9pdGVtPgogICAgICAgIDxpdGVtPuydtOygnCDsibTquYzsmpQsIOyVhOuLiOuptCDrrZTqsIAg66eM65Ok7Ja0IOuzvOq5jOyalD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+67KM7I2oIOyggOuFgeydtOuEpOyalCEg67OE7J28IOyXhuycvOyEuOyalD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+7Jik64qYIOyggOuFgeyXlCDrrZgg7ZWo6ruYIO2SgOyWtCDrs7zquYzsmpQ/PC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CiAgICA8c3RyaW5nLWFycmF5IG5hbWU9ImdyZWV0aW5nc19uaWdodCI+CiAgICAgICAgPGl0ZW0+7JWE7KeBIOyViCDso7zrrLTshLjsmpQ/IOustOyKqCDsg53qsIEg7KSR7J207IS47JqUPzwvaXRlbT4KICAgICAgICA8aXRlbT7snbQg67Ck7JeQIOuWoOyYpOuluCDsg53qsIHsnbQg7J6I64KY7JqUPzwvaXRlbT4KICAgICAgICA8aXRlbT7snqDsnbQg7JWIIOyYpOyEuOyalD8g6rCZ7J20IOyWmOq4sO2VtOyalDwvaXRlbT4KICAgICAgICA8aXRlbT7rsKTsg5gg66qo65Oc64Sk7JqULiDrrLTsl4fsnYQg64+E7JmA65Oc66a06rmM7JqUPzwvaXRlbT4KICAgICAgICA8aXRlbT7rsKTsnYAg7JWE7KeBIOq4uOyWtOyalC4g66y07IqoIOydvCDsnojrgpjsmpQ/PC9pdGVtPgogICAgICAgIDxpdGVtPuuKpuqyjOq5jOyngCDsnbztlZjqs6Ag6rOE7IS47JqUPzwvaXRlbT4KICAgICAgICA8aXRlbT7sobDsmqntlZwg67Ck7J2064Sk7JqULiDrrLTsiqgg7IOd6rCBIOykkeydtOyEuOyalD88L2l0ZW0+CiAgICAgICAgPGl0ZW0+67Ck7J20IOq5iuyXiOuEpOyalC4g7J207KCcIOutmCDtlaDquYzsmpQ/PC9pdGVtPgogICAgICAgIDxpdGVtPu2VnOuwpOykkeyXkCDrlqDsmKTrpbgg7JWE7J2065SU7Ja064+EIOuTpOugpOyjvOyEuOyalDwvaXRlbT4KICAgICAgICA8aXRlbT7snqDsnbQg7ZmVIOq5qOyFqOuCmOyalD8g662YIO2VtCDrs7zquYzsmpQ/PC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CjwvcmVzb3VyY2VzPg==
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="greetings_any">
+        <item>무엇을 도와드릴까요?</item>
+        <item>무슨 생각 중이세요?</item>
+        <item>무엇을 함께 해 볼까요?</item>
+        <item>무엇이든 물어보세요</item>
+        <item>어디서부터 시작할까요?</item>
+        <item>무엇이 필요하세요?</item>
+        <item>준비되면 말씀해 주세요</item>
+        <item>우리 뭐 할까요?</item>
+        <item>궁금한 게 있나요?</item>
+        <item>할 일 하나 같이 끝내 봐요</item>
+    </string-array>
+    <string-array name="greetings_morning">
+        <item>좋은 아침이에요! 무엇을 도와드릴까요?</item>
+        <item>잘 주무셨어요? 오늘은 뭘 할까요?</item>
+        <item>새 아침이네요. 떠오른 생각이 있나요?</item>
+        <item>질문은 커피 한 잔 마시고 해 볼까요?</item>
+        <item>좋은 아침이에요! 어디서부터 시작할까요?</item>
+        <item>일어날 시간이에요! 무슨 일 있나요?</item>
+        <item>새날이 밝았어요. 뭘 해 볼까요?</item>
+        <item>좋은 아침이에요! 준비되면 말씀해 주세요</item>
+        <item>좋은 아침이에요! 오늘 계획이 있나요?</item>
+        <item>일찍 시작하시네요! 뭐가 필요하세요?</item>
+    </string-array>
+    <string-array name="greetings_day">
+        <item>좋은 오후예요! 무엇을 도와드릴까요?</item>
+        <item>오늘 하루는 어떻게 보내고 계세요?</item>
+        <item>오후에는 무슨 일이 있나요?</item>
+        <item>벌써 한낮이네요. 별일 없으세요?</item>
+        <item>좋은 오후예요! 어떤 일부터 해 볼까요?</item>
+        <item>바쁜 하루인가요? 제가 도울게요</item>
+        <item>점심시간에 궁금해진 게 있나요?</item>
+        <item>반가워요! 무슨 일 있으세요?</item>
+        <item>오후 시간을 알차게 써 봐요</item>
+        <item>제가 대신 해 드릴 일이 있나요?</item>
+    </string-array>
+    <string-array name="greetings_evening">
+        <item>좋은 저녁이에요! 무엇을 도와드릴까요?</item>
+        <item>저녁이네요. 무슨 생각 중이세요?</item>
+        <item>오늘 하루는 어땠어요?</item>
+        <item>하루를 마무리하세요, 아니면 이제 시작하세요?</item>
+        <item>좋은 저녁이에요! 뭘 해 볼까요?</item>
+        <item>저녁 계획이 있나요? 같이 얘기해요</item>
+        <item>아직 일하고 계세요? 뭐가 필요하세요?</item>
+        <item>이제 쉴까요, 아니면 뭔가 만들어 볼까요?</item>
+        <item>벌써 저녁이네요! 별일 없으세요?</item>
+        <item>오늘 저녁엔 뭘 함께 풀어 볼까요?</item>
+    </string-array>
+    <string-array name="greetings_night">
+        <item>아직 안 주무세요? 무슨 생각 중이세요?</item>
+        <item>이 밤에 떠오른 생각이 있나요?</item>
+        <item>잠이 안 오세요? 같이 얘기해요</item>
+        <item>밤샘 모드네요. 무엇을 도와드릴까요?</item>
+        <item>밤은 아직 길어요. 무슨 일 있나요?</item>
+        <item>늦게까지 일하고 계세요?</item>
+        <item>조용한 밤이네요. 무슨 생각 중이세요?</item>
+        <item>밤이 깊었네요. 이제 뭘 할까요?</item>
+        <item>한밤중에 떠오른 아이디어도 들려주세요</item>
+        <item>잠이 확 깨셨나요? 뭘 해 볼까요?</item>
+    </string-array>
+</resources>

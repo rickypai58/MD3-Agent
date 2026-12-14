@@ -1,1 +1,86 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLm5vdGlmaWNhdGlvbnMKCmltcG9ydCBhbmRyb2lkLk1hbmlmZXN0CmltcG9ydCBhbmRyb2lkLmFwcC5Ob3RpZmljYXRpb25DaGFubmVsCmltcG9ydCBhbmRyb2lkLmFwcC5Ob3RpZmljYXRpb25NYW5hZ2VyCmltcG9ydCBhbmRyb2lkLmFwcC5QZW5kaW5nSW50ZW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLlBhY2thZ2VNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLlN0cmluZ1JlcwppbXBvcnQgYW5kcm9pZHguY29yZS5jb250ZW50LkNvbnRleHRDb21wYXQKaW1wb3J0IGFuZHJvaWR4LmNvcmUubmV0LnRvVXJpCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuTWFpbkFjdGl2aXR5CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuUgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmNvbnZlcnNhdGlvbi5BcHByb3ZhbERlY2lzaW9uCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uLkJhY2tncm91bmRXb3JrU2VydmljZQoKZW51bSBjbGFzcyBBcHBDaGFubmVsKHZhbCBpZDogU3RyaW5nLCBAU3RyaW5nUmVzIHZhbCB0aXRsZTogSW50LCB2YWwgaW1wb3J0YW5jZTogSW50KSB7CiAgICBCQUNLR1JPVU5EX1dPUksoImJhY2tncm91bmRfd29yayIsIFIuc3RyaW5nLm5vdGlmaWNhdGlvbl9jaGFubmVsX3dvcmssIE5vdGlmaWNhdGlvbk1hbmFnZXIuSU1QT1JUQU5DRV9MT1cpLAogICAgQVBQUk9WQUxTKCJhcHByb3ZhbHMiLCBSLnN0cmluZy5ub3RpZmljYXRpb25fY2hhbm5lbF9hcHByb3ZhbHMsIE5vdGlmaWNhdGlvbk1hbmFnZXIuSU1QT1JUQU5DRV9ISUdIKSwKICAgIFJFTUlOREVSUygicmVtaW5kZXJzIiwgUi5zdHJpbmcubm90aWZpY2F0aW9uX2NoYW5uZWxfcmVtaW5kZXJzLCBOb3RpZmljYXRpb25NYW5hZ2VyLklNUE9SVEFOQ0VfSElHSCksCiAgICBSRVNVTFRTKCJyZXN1bHRzIiwgUi5zdHJpbmcubm90aWZpY2F0aW9uX2NoYW5uZWxfcmVzdWx0cywgTm90aWZpY2F0aW9uTWFuYWdlci5JTVBPUlRBTkNFX0hJR0gpLAp9CgpvYmplY3QgTm90aWZpY2F0aW9uSWRzIHsKICAgIGNvbnN0IHZhbCBXT1JLID0gMTAwMQogICAgY29uc3QgdmFsIEFQUFJPVkFMID0gMTAwMgogICAgY29uc3QgdmFsIFJFU1VMVCA9IDEwMDMKICAgIGNvbnN0IHZhbCBPUEVOX0FQUF9SRVFVRVNUID0gMgogICAgY29uc3QgdmFsIFNUT1BfQUxMX1JFUVVFU1QgPSAxCn0KCm9iamVjdCBBcHBOb3RpZmljYXRpb25zIHsKICAgIGNvbnN0IHZhbCBUQUcgPSAiTm90aWZpY2F0aW9ucyIKICAgIGNvbnN0IHZhbCBBQ1RJT05fQVBQUk9WQUwgPSAiZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmFjdGlvbi5BUFBST1ZBTCIKICAgIGNvbnN0IHZhbCBFWFRSQV9DSEFUX0lEID0gImRldi5odWVjb2Rlci5tZDNhZ2VudC5leHRyYS5OT1RJRklDQVRJT05fQ0hBVF9JRCIKICAgIGNvbnN0IHZhbCBFWFRSQV9DQUxMX0lEID0gImRldi5odWVjb2Rlci5tZDNhZ2VudC5leHRyYS5OT1RJRklDQVRJT05fQ0FMTF9JRCIKICAgIGNvbnN0IHZhbCBFWFRSQV9ERUNJU0lPTiA9ICJkZXYuaHVlY29kZXIubWQzYWdlbnQuZXh0cmEuTk9USUZJQ0FUSU9OX0RFQ0lTSU9OIgogICAgY29uc3QgdmFsIEFDVElPTl9BTlNXRVIgPSAiZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmFjdGlvbi5BTlNXRVIiCiAgICBjb25zdCB2YWwgRVhUUkFfUFJPTVBUX0lEID0gImRldi5odWVjb2Rlci5tZDNhZ2VudC5leHRyYS5OT1RJRklDQVRJT05fUFJPTVBUX0lEIgogICAgY29uc3QgdmFsIEVYVFJBX0FOU1dFUiA9ICJkZXYuaHVlY29kZXIubWQzYWdlbnQuZXh0cmEuTk9USUZJQ0FUSU9OX0FOU1dFUiIKICAgIGNvbnN0IHZhbCBSRVBMWV9LRVkgPSAidHlwZWRfYW5zd2VyIgogICAgcHJpdmF0ZSBjb25zdCB2YWwgQVBQUk9WQUxfVVJJID0gIm1kM2FnZW50Oi8vYXBwcm92YWwvIgogICAgcHJpdmF0ZSBjb25zdCB2YWwgQU5TV0VSX1VSSSA9ICJtZDNhZ2VudDovL2Fuc3dlci8iCgogICAgZnVuIHJlZ2lzdGVyQ2hhbm5lbHMoY29udGV4dDogQ29udGV4dCkgewogICAgICAgIHZhbCBtYW5hZ2VyID0gY29udGV4dC5nZXRTeXN0ZW1TZXJ2aWNlKE5vdGlmaWNhdGlvbk1hbmFnZXI6OmNsYXNzLmphdmEpID86IHJldHVybgogICAgICAgIG1hbmFnZXIuY3JlYXRlTm90aWZpY2F0aW9uQ2hhbm5lbHMoQXBwQ2hhbm5lbC5lbnRyaWVzLm1hcCB7IE5vdGlmaWNhdGlvbkNoYW5uZWwoaXQuaWQsIGNvbnRleHQuZ2V0U3RyaW5nKGl0LnRpdGxlKSwgaXQuaW1wb3J0YW5jZSkgfSkKICAgIH0KCiAgICBmdW4gY2FuUG9zdChjb250ZXh0OiBDb250ZXh0KTogQm9vbGVhbiA9CiAgICAgICAgQnVpbGQuVkVSU0lPTi5TREtfSU5UIDwgQnVpbGQuVkVSU0lPTl9DT0RFUy5USVJBTUlTVSB8fAogICAgICAgICAgICBDb250ZXh0Q29tcGF0LmNoZWNrU2VsZlBlcm1pc3Npb24oY29udGV4dCwgTWFuaWZlc3QucGVybWlzc2lvbi5QT1NUX05PVElGSUNBVElPTlMpID09IFBhY2thZ2VNYW5hZ2VyLlBFUk1JU1NJT05fR1JBTlRFRAoKICAgIGZ1biBvcGVuQ2hhdEludGVudChjb250ZXh0OiBDb250ZXh0LCBjaGF0SWQ6IFN0cmluZz8sIHJlcXVlc3RDb2RlOiBJbnQpOiBQZW5kaW5nSW50ZW50ID0KICAgICAgICBQZW5kaW5nSW50ZW50LmdldEFjdGl2aXR5KGNvbnRleHQsIHJlcXVlc3RDb2RlLCBNYWluQWN0aXZpdHkuY2hhdEludGVudChjb250ZXh0LCBjaGF0SWQpLCBQZW5kaW5nSW50ZW50LkZMQUdfVVBEQVRFX0NVUlJFTlQgb3IgUGVuZGluZ0ludGVudC5GTEFHX0lNTVVUQUJMRSkKCiAgICBmdW4gc3RvcEFsbEludGVudChjb250ZXh0OiBDb250ZXh0KTogUGVuZGluZ0ludGVudCA9CiAgICAgICAgUGVuZGluZ0ludGVudC5nZXRTZXJ2aWNlKAogICAgICAgICAgICBjb250ZXh0LCBOb3RpZmljYXRpb25JZHMuU1RPUF9BTExfUkVRVUVTVCwKICAgICAgICAgICAgSW50ZW50KGNvbnRleHQsIEJhY2tncm91bmRXb3JrU2VydmljZTo6Y2xhc3MuamF2YSkuc2V0QWN0aW9uKEJhY2tncm91bmRXb3JrU2VydmljZS5BQ1RJT05fU1RPUF9BTEwpLAogICAgICAgICAgICBQZW5kaW5nSW50ZW50LkZMQUdfVVBEQVRFX0NVUlJFTlQgb3IgUGVuZGluZ0ludGVudC5GTEFHX0lNTVVUQUJMRSwKICAgICAgICApCgogICAgZnVuIGFuc3dlckludGVudChjb250ZXh0OiBDb250ZXh0LCBjaGF0SWQ6IFN0cmluZywgcHJvbXB0SWQ6IFN0cmluZywgb3B0aW9uOiBTdHJpbmc/LCBzbG90OiBJbnQpOiBQZW5kaW5nSW50ZW50IHsKICAgICAgICB2YWwgaW50ZW50ID0gSW50ZW50KGNvbnRleHQsIE5vdGlmaWNhdGlvbkFjdGlvblJlY2VpdmVyOjpjbGFzcy5qYXZhKQogICAgICAgICAgICAuc2V0QWN0aW9uKEFDVElPTl9BTlNXRVIpCiAgICAgICAgICAgIC5zZXREYXRhKCIkQU5TV0VSX1VSSSRwcm9tcHRJZC8kc2xvdCIudG9VcmkoKSkKICAgICAgICAgICAgLnB1dEV4dHJhKEVYVFJBX0NIQVRfSUQsIGNoYXRJZCkKICAgICAgICAgICAgLnB1dEV4dHJhKEVYVFJBX1BST01QVF9JRCwgcHJvbXB0SWQpCiAgICAgICAgICAgIC5hcHBseSB7IG9wdGlvbj8ubGV0IHsgcHV0RXh0cmEoRVhUUkFfQU5TV0VSLCBpdCkgfSB9CiAgICAgICAgdmFsIG11dGFiaWxpdHkgPSBpZiAob3B0aW9uID09IG51bGwgJiYgQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuUykgUGVuZGluZ0ludGVudC5GTEFHX01VVEFCTEUgZWxzZSBQZW5kaW5nSW50ZW50LkZMQUdfSU1NVVRBQkxFCiAgICAgICAgcmV0dXJuIFBlbmRpbmdJbnRlbnQuZ2V0QnJvYWRjYXN0KGNvbnRleHQsIDAsIGludGVudCwgUGVuZGluZ0ludGVudC5GTEFHX1VQREFURV9DVVJSRU5UIG9yIG11dGFiaWxpdHkpCiAgICB9CgogICAgZnVuIGFwcHJvdmFsSW50ZW50KGNvbnRleHQ6IENvbnRleHQsIGNoYXRJZDogU3RyaW5nLCBjYWxsSWQ6IFN0cmluZywgZGVjaXNpb246IEFwcHJvdmFsRGVjaXNpb24pOiBQZW5kaW5nSW50ZW50IHsKICAgICAgICB2YWwgaW50ZW50ID0gSW50ZW50KGNvbnRleHQsIE5vdGlmaWNhdGlvbkFjdGlvblJlY2VpdmVyOjpjbGFzcy5qYXZhKQogICAgICAgICAgICAuc2V0QWN0aW9uKEFDVElPTl9BUFBST1ZBTCkKICAgICAgICAgICAgLnNldERhdGEoIiRBUFBST1ZBTF9VUkkkY2hhdElkLyRjYWxsSWQvJHtkZWNpc2lvbi5uYW1lfSIudG9VcmkoKSkKICAgICAgICAgICAgLnB1dEV4dHJhKEVYVFJBX0NIQVRfSUQsIGNoYXRJZCkKICAgICAgICAgICAgLnB1dEV4dHJhKEVYVFJBX0NBTExfSUQsIGNhbGxJZCkKICAgICAgICAgICAgLnB1dEV4dHJhKEVYVFJBX0RFQ0lTSU9OLCBkZWNpc2lvbi5uYW1lKQogICAgICAgIHJldHVybiBQZW5kaW5nSW50ZW50LmdldEJyb2FkY2FzdChjb250ZXh0LCAwLCBpbnRlbnQsIFBlbmRpbmdJbnRlbnQuRkxBR19VUERBVEVfQ1VSUkVOVCBvciBQZW5kaW5nSW50ZW50LkZMQUdfSU1NVVRBQkxFKQogICAgfQp9Cg==
+package dev.huecoder.md3agent.system.notifications
+
+import android.Manifest
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.app.PendingIntent
+import android.content.Context
+import android.content.Intent
+import android.content.pm.PackageManager
+import android.os.Build
+import androidx.annotation.StringRes
+import androidx.core.content.ContextCompat
+import androidx.core.net.toUri
+import dev.huecoder.md3agent.MainActivity
+import dev.huecoder.md3agent.R
+import dev.huecoder.md3agent.conversation.ApprovalDecision
+import dev.huecoder.md3agent.conversation.BackgroundWorkService
+
+enum class AppChannel(val id: String, @StringRes val title: Int, val importance: Int) {
+    BACKGROUND_WORK("background_work", R.string.notification_channel_work, NotificationManager.IMPORTANCE_LOW),
+    APPROVALS("approvals", R.string.notification_channel_approvals, NotificationManager.IMPORTANCE_HIGH),
+    REMINDERS("reminders", R.string.notification_channel_reminders, NotificationManager.IMPORTANCE_HIGH),
+    RESULTS("results", R.string.notification_channel_results, NotificationManager.IMPORTANCE_HIGH),
+}
+
+object NotificationIds {
+    const val WORK = 1001
+    const val APPROVAL = 1002
+    const val RESULT = 1003
+    const val OPEN_APP_REQUEST = 2
+    const val STOP_ALL_REQUEST = 1
+}
+
+object AppNotifications {
+    const val TAG = "Notifications"
+    const val ACTION_APPROVAL = "dev.huecoder.md3agent.action.APPROVAL"
+    const val EXTRA_CHAT_ID = "dev.huecoder.md3agent.extra.NOTIFICATION_CHAT_ID"
+    const val EXTRA_CALL_ID = "dev.huecoder.md3agent.extra.NOTIFICATION_CALL_ID"
+    const val EXTRA_DECISION = "dev.huecoder.md3agent.extra.NOTIFICATION_DECISION"
+    const val ACTION_ANSWER = "dev.huecoder.md3agent.action.ANSWER"
+    const val EXTRA_PROMPT_ID = "dev.huecoder.md3agent.extra.NOTIFICATION_PROMPT_ID"
+    const val EXTRA_ANSWER = "dev.huecoder.md3agent.extra.NOTIFICATION_ANSWER"
+    const val REPLY_KEY = "typed_answer"
+    private const val APPROVAL_URI = "md3agent://approval/"
+    private const val ANSWER_URI = "md3agent://answer/"
+
+    fun registerChannels(context: Context) {
+        val manager = context.getSystemService(NotificationManager::class.java) ?: return
+        manager.createNotificationChannels(AppChannel.entries.map { NotificationChannel(it.id, context.getString(it.title), it.importance) })
+    }
+
+    fun canPost(context: Context): Boolean =
+        Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU ||
+            ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED
+
+    fun openChatIntent(context: Context, chatId: String?, requestCode: Int): PendingIntent =
+        PendingIntent.getActivity(context, requestCode, MainActivity.chatIntent(context, chatId), PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+
+    fun stopAllIntent(context: Context): PendingIntent =
+        PendingIntent.getService(
+            context, NotificationIds.STOP_ALL_REQUEST,
+            Intent(context, BackgroundWorkService::class.java).setAction(BackgroundWorkService.ACTION_STOP_ALL),
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+        )
+
+    fun answerIntent(context: Context, chatId: String, promptId: String, option: String?, slot: Int): PendingIntent {
+        val intent = Intent(context, NotificationActionReceiver::class.java)
+            .setAction(ACTION_ANSWER)
+            .setData("$ANSWER_URI$promptId/$slot".toUri())
+            .putExtra(EXTRA_CHAT_ID, chatId)
+            .putExtra(EXTRA_PROMPT_ID, promptId)
+            .apply { option?.let { putExtra(EXTRA_ANSWER, it) } }
+        val mutability = if (option == null && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) PendingIntent.FLAG_MUTABLE else PendingIntent.FLAG_IMMUTABLE
+        return PendingIntent.getBroadcast(context, 0, intent, PendingIntent.FLAG_UPDATE_CURRENT or mutability)
+    }
+
+    fun approvalIntent(context: Context, chatId: String, callId: String, decision: ApprovalDecision): PendingIntent {
+        val intent = Intent(context, NotificationActionReceiver::class.java)
+            .setAction(ACTION_APPROVAL)
+            .setData("$APPROVAL_URI$chatId/$callId/${decision.name}".toUri())
+            .putExtra(EXTRA_CHAT_ID, chatId)
+            .putExtra(EXTRA_CALL_ID, callId)
+            .putExtra(EXTRA_DECISION, decision.name)
+        return PendingIntent.getBroadcast(context, 0, intent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+    }
+}

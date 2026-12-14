@@ -1,1 +1,45 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuaGFwdGljcwoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5nZXN0dXJlcy5hd2FpdEVhY2hHZXN0dXJlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uZ2VzdHVyZXMuYXdhaXRGaXJzdERvd24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuaW5wdXQucG9pbnRlci5Bd2FpdFBvaW50ZXJFdmVudFNjb3BlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmlucHV0LnBvaW50ZXIuUG9pbnRlckV2ZW50UGFzcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5pbnB1dC5wb2ludGVyLlBvaW50ZXJJbnB1dENoYW5nZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5pbnB1dC5wb2ludGVyLlBvaW50ZXJJbnB1dFNjb3BlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmlucHV0LnBvaW50ZXIuU3VzcGVuZGluZ1BvaW50ZXJJbnB1dE1vZGlmaWVyTm9kZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ub2RlLkNvbXBvc2l0aW9uTG9jYWxDb25zdW1lck1vZGlmaWVyTm9kZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ub2RlLkRlbGVnYXRpbmdOb2RlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLm5vZGUuTW9kaWZpZXJOb2RlRWxlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ub2RlLmN1cnJlbnRWYWx1ZU9mCgpmdW4gTW9kaWZpZXIuY2xpY2tIYXB0aWNzKCk6IE1vZGlmaWVyID0gdGhpcyB0aGVuIENsaWNrSGFwdGljc0VsZW1lbnQKCnByaXZhdGUgZGF0YSBvYmplY3QgQ2xpY2tIYXB0aWNzRWxlbWVudCA6IE1vZGlmaWVyTm9kZUVsZW1lbnQ8Q2xpY2tIYXB0aWNzTm9kZT4oKSB7CiAgICBvdmVycmlkZSBmdW4gY3JlYXRlKCkgPSBDbGlja0hhcHRpY3NOb2RlKCkKCiAgICBvdmVycmlkZSBmdW4gdXBkYXRlKG5vZGU6IENsaWNrSGFwdGljc05vZGUpID0gVW5pdAp9Cgpwcml2YXRlIGNsYXNzIENsaWNrSGFwdGljc05vZGUgOiBEZWxlZ2F0aW5nTm9kZSgpLCBDb21wb3NpdGlvbkxvY2FsQ29uc3VtZXJNb2RpZmllck5vZGUgewogICAgaW5pdCB7CiAgICAgICAgZGVsZWdhdGUoU3VzcGVuZGluZ1BvaW50ZXJJbnB1dE1vZGlmaWVyTm9kZSB7IHdhdGNoQ2xpY2tzKCkgfSkKICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIFBvaW50ZXJJbnB1dFNjb3BlLndhdGNoQ2xpY2tzKCkgPSBhd2FpdEVhY2hHZXN0dXJlIHsKICAgICAgICB2YWwgZG93biA9IGF3YWl0Rmlyc3REb3duKHJlcXVpcmVVbmNvbnN1bWVkID0gZmFsc2UsIHBhc3MgPSBQb2ludGVyRXZlbnRQYXNzLkZpbmFsKQogICAgICAgIHZhbCByZWxlYXNlID0gYXdhaXRSZWxlYXNlKGRvd24pID86IHJldHVybkBhd2FpdEVhY2hHZXN0dXJlCiAgICAgICAgdmFsIHF1aWNrID0gcmVsZWFzZS51cHRpbWVNaWxsaXMgLSBkb3duLnVwdGltZU1pbGxpcyA8IHZpZXdDb25maWd1cmF0aW9uLmxvbmdQcmVzc1RpbWVvdXRNaWxsaXMKICAgICAgICBpZiAoIXF1aWNrIHx8ICFyZWxlYXNlLmlzQ29uc3VtZWQpIHJldHVybkBhd2FpdEVhY2hHZXN0dXJlCiAgICAgICAgdmFsIGhhcHRpY3MgPSBjdXJyZW50VmFsdWVPZihMb2NhbEhhcHRpY3MpCiAgICAgICAgaWYgKCFoYXB0aWNzLnBsYXllZFJlY2VudGx5KCkpIGhhcHRpY3MudGFwKCkKICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIEF3YWl0UG9pbnRlckV2ZW50U2NvcGUuYXdhaXRSZWxlYXNlKGRvd246IFBvaW50ZXJJbnB1dENoYW5nZSk6IFBvaW50ZXJJbnB1dENoYW5nZT8gewogICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgIHZhbCBjaGFuZ2UgPSBhd2FpdFBvaW50ZXJFdmVudChQb2ludGVyRXZlbnRQYXNzLkZpbmFsKS5jaGFuZ2VzLmZpcnN0T3JOdWxsIHsgaXQuaWQgPT0gZG93bi5pZCB9ID86IHJldHVybiBudWxsCiAgICAgICAgICAgIGlmICgoY2hhbmdlLnBvc2l0aW9uIC0gZG93bi5wb3NpdGlvbikuZ2V0RGlzdGFuY2UoKSA+IHZpZXdDb25maWd1cmF0aW9uLnRvdWNoU2xvcCkgcmV0dXJuIG51bGwKICAgICAgICAgICAgaWYgKCFjaGFuZ2UucHJlc3NlZCkgcmV0dXJuIGNoYW5nZQogICAgICAgIH0KICAgIH0KfQo=
+package dev.huecoder.md3agent.ui.haptics
+
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.input.pointer.AwaitPointerEventScope
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.input.pointer.PointerInputChange
+import androidx.compose.ui.input.pointer.PointerInputScope
+import androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNode
+import androidx.compose.ui.node.CompositionLocalConsumerModifierNode
+import androidx.compose.ui.node.DelegatingNode
+import androidx.compose.ui.node.ModifierNodeElement
+import androidx.compose.ui.node.currentValueOf
+
+fun Modifier.clickHaptics(): Modifier = this then ClickHapticsElement
+
+private data object ClickHapticsElement : ModifierNodeElement<ClickHapticsNode>() {
+    override fun create() = ClickHapticsNode()
+
+    override fun update(node: ClickHapticsNode) = Unit
+}
+
+private class ClickHapticsNode : DelegatingNode(), CompositionLocalConsumerModifierNode {
+    init {
+        delegate(SuspendingPointerInputModifierNode { watchClicks() })
+    }
+
+    private suspend fun PointerInputScope.watchClicks() = awaitEachGesture {
+        val down = awaitFirstDown(requireUnconsumed = false, pass = PointerEventPass.Final)
+        val release = awaitRelease(down) ?: return@awaitEachGesture
+        val quick = release.uptimeMillis - down.uptimeMillis < viewConfiguration.longPressTimeoutMillis
+        if (!quick || !release.isConsumed) return@awaitEachGesture
+        val haptics = currentValueOf(LocalHaptics)
+        if (!haptics.playedRecently()) haptics.tap()
+    }
+
+    private suspend fun AwaitPointerEventScope.awaitRelease(down: PointerInputChange): PointerInputChange? {
+        while (true) {
+            val change = awaitPointerEvent(PointerEventPass.Final).changes.firstOrNull { it.id == down.id } ?: return null
+            if ((change.position - down.position).getDistance() > viewConfiguration.touchSlop) return null
+            if (!change.pressed) return change
+        }
+    }
+}

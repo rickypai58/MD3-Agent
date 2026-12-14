@@ -1,1 +1,68 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnJlbG9jYXRpb24uQnJpbmdJbnRvVmlld1JlcXVlc3RlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5TdGFibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5TcGFuU3R5bGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5CYXNlbGluZVNoaWZ0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZW0KaW1wb3J0IGNvbS5taWtlcGVuei5tYXJrZG93bi5tb2RlbC5EZWZhdWx0TWFya2Rvd25JbmxpbmVDb250ZW50CmltcG9ydCBjb20ubWlrZXBlbnoubWFya2Rvd24ubW9kZWwuTWFya2Rvd25Bbm5vdGF0b3IKaW1wb3J0IGNvbS5taWtlcGVuei5tYXJrZG93bi5tb2RlbC5NYXJrZG93bklubGluZUNvbnRlbnQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5tYXJrZG93bi5Gb290bm90ZQppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLm1hcmtkb3duLklubGluZVN5bnRheAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLm1hdGguTWF0aENvbnRlbnQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5tYXRoLnJlbWVtYmVyTWF0aENvbnRlbnQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKCkBTdGFibGUKY2xhc3MgRm9vdG5vdGVUYXJnZXRzIHsKICAgIHByaXZhdGUgdmFsIHJlcXVlc3RlcnMgPSBtdXRhYmxlTWFwT2Y8SW50LCBCcmluZ0ludG9WaWV3UmVxdWVzdGVyPigpCgogICAgZnVuIHJlcXVlc3RlcihudW1iZXI6IEludCk6IEJyaW5nSW50b1ZpZXdSZXF1ZXN0ZXIgPSByZXF1ZXN0ZXJzLmdldE9yUHV0KG51bWJlcikgeyBCcmluZ0ludG9WaWV3UmVxdWVzdGVyKCkgfQp9CgpAU3RhYmxlCmNsYXNzIFJlcGx5TWFya2Rvd24gaW50ZXJuYWwgY29uc3RydWN0b3IoCiAgICB2YWwgbWF0aDogTWF0aENvbnRlbnQsCiAgICB2YWwgbWFya2Rvd246IFN0cmluZywKICAgIHZhbCBmb290bm90ZXM6IExpc3Q8Rm9vdG5vdGU+LAogICAgdmFsIHRhcmdldHM6IEZvb3Rub3RlVGFyZ2V0cywKICAgIHByaXZhdGUgdmFsIG1hcmtzOiBJbmxpbmVNYXJrcywKICAgIHByaXZhdGUgdmFsIHJlZmVyZW5jZXM6IFJlZmVyZW5jZUNvbnRlbnQsCikgewogICAgdmFsIGlubGluZUNvbnRlbnQ6IE1hcmtkb3duSW5saW5lQ29udGVudCA9CiAgICAgICAgaWYgKHJlZmVyZW5jZXMuaW5saW5lQ29udGVudC5pc0VtcHR5KCkpIG1hdGguaW5saW5lQ29udGVudCBlbHNlIERlZmF1bHRNYXJrZG93bklubGluZUNvbnRlbnQobWF0aC5pbmxpbmVDb250ZW50LmlubGluZUNvbnRlbnQgKyByZWZlcmVuY2VzLmlubGluZUNvbnRlbnQpCgogICAgZnVuIGFubm90YXRvcihiYXNlOiBNYXJrZG93bkFubm90YXRvcik6IE1hcmtkb3duQW5ub3RhdG9yID0gbWFya3MuYW5ub3RhdG9yKG1hdGguYW5ub3RhdG9yKHJlZmVyZW5jZXMuYW5ub3RhdG9yKGJhc2UpKSkKfQoKQENvbXBvc2FibGUKZnVuIHJlbWVtYmVyUmVwbHlNYXJrZG93bih0ZXh0OiBTdHJpbmcpOiBSZXBseU1hcmtkb3duIHsKICAgIHZhbCBtYXRoID0gcmVtZW1iZXJNYXRoQ29udGVudCh0ZXh0KQogICAgdmFsIHByZXBhcmVkID0gcmVtZW1iZXIobWF0aC5tYXJrZG93bikgeyBJbmxpbmVTeW50YXgucHJlcGFyZShtYXRoLm1hcmtkb3duKSB9CiAgICB2YWwgcmVmZXJlbmNlcyA9IHJlbWVtYmVyUmVmZXJlbmNlQ29udGVudChwcmVwYXJlZC5tYXJrZG93bikKICAgIHZhbCB0YXJnZXRzID0gcmVtZW1iZXIgeyBGb290bm90ZVRhcmdldHMoKSB9CiAgICB2YWwgc2NvcGUgPSByZW1lbWJlckNvcm91dGluZVNjb3BlKCkKICAgIHZhbCBjb2xvcnMgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lCiAgICB2YWwgbWFya3MgPSByZW1lbWJlcihjb2xvcnMucHJpbWFyeSkgewogICAgICAgIElubGluZU1hcmtzKAogICAgICAgICAgICBoaWdobGlnaHQgPSBTcGFuU3R5bGUoY29sb3IgPSBjb2xvcnMucHJpbWFyeSwgYmFja2dyb3VuZCA9IGNvbG9ycy5wcmltYXJ5LmNvcHkoYWxwaGEgPSBISUdITElHSFRfQkFDS0dST1VORF9BTFBIQSkpLAogICAgICAgICAgICBmb290bm90ZVJlZmVyZW5jZSA9IFNwYW5TdHlsZSgKICAgICAgICAgICAgICAgIGNvbG9yID0gY29sb3JzLnByaW1hcnksCiAgICAgICAgICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5TZW1pQm9sZCwKICAgICAgICAgICAgICAgIGZvbnRTaXplID0gRk9PVE5PVEVfU0laRSwKICAgICAgICAgICAgICAgIGJhc2VsaW5lU2hpZnQgPSBCYXNlbGluZVNoaWZ0LlN1cGVyc2NyaXB0LAogICAgICAgICAgICApLAogICAgICAgICAgICBvbkZvb3Rub3RlID0geyBudW1iZXIgLT4gc2NvcGUubGF1bmNoIHsgdGFyZ2V0cy5yZXF1ZXN0ZXIobnVtYmVyKS5icmluZ0ludG9WaWV3KCkgfSB9LAogICAgICAgICkKICAgIH0KICAgIHJldHVybiByZW1lbWJlcihtYXRoLCBwcmVwYXJlZCwgbWFya3MsIHJlZmVyZW5jZXMpIHsgUmVwbHlNYXJrZG93bihtYXRoLCBwcmVwYXJlZC5tYXJrZG93biwgcHJlcGFyZWQuZm9vdG5vdGVzLCB0YXJnZXRzLCBtYXJrcywgcmVmZXJlbmNlcykgfQp9Cgpwcml2YXRlIGNvbnN0IHZhbCBISUdITElHSFRfQkFDS0dST1VORF9BTFBIQSA9IDAuMThmCnByaXZhdGUgdmFsIEZPT1ROT1RFX1NJWkUgPSAwLjc1Zi5lbQo=
+package dev.huecoder.md3agent.feature.chat
+
+import androidx.compose.foundation.relocation.BringIntoViewRequester
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Stable
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.BaselineShift
+import androidx.compose.ui.unit.em
+import com.mikepenz.markdown.model.DefaultMarkdownInlineContent
+import com.mikepenz.markdown.model.MarkdownAnnotator
+import com.mikepenz.markdown.model.MarkdownInlineContent
+import dev.huecoder.md3agent.ui.markdown.Footnote
+import dev.huecoder.md3agent.ui.markdown.InlineSyntax
+import dev.huecoder.md3agent.ui.math.MathContent
+import dev.huecoder.md3agent.ui.math.rememberMathContent
+import kotlinx.coroutines.launch
+
+@Stable
+class FootnoteTargets {
+    private val requesters = mutableMapOf<Int, BringIntoViewRequester>()
+
+    fun requester(number: Int): BringIntoViewRequester = requesters.getOrPut(number) { BringIntoViewRequester() }
+}
+
+@Stable
+class ReplyMarkdown internal constructor(
+    val math: MathContent,
+    val markdown: String,
+    val footnotes: List<Footnote>,
+    val targets: FootnoteTargets,
+    private val marks: InlineMarks,
+    private val references: ReferenceContent,
+) {
+    val inlineContent: MarkdownInlineContent =
+        if (references.inlineContent.isEmpty()) math.inlineContent else DefaultMarkdownInlineContent(math.inlineContent.inlineContent + references.inlineContent)
+
+    fun annotator(base: MarkdownAnnotator): MarkdownAnnotator = marks.annotator(math.annotator(references.annotator(base)))
+}
+
+@Composable
+fun rememberReplyMarkdown(text: String): ReplyMarkdown {
+    val math = rememberMathContent(text)
+    val prepared = remember(math.markdown) { InlineSyntax.prepare(math.markdown) }
+    val references = rememberReferenceContent(prepared.markdown)
+    val targets = remember { FootnoteTargets() }
+    val scope = rememberCoroutineScope()
+    val colors = MaterialTheme.colorScheme
+    val marks = remember(colors.primary) {
+        InlineMarks(
+            highlight = SpanStyle(color = colors.primary, background = colors.primary.copy(alpha = HIGHLIGHT_BACKGROUND_ALPHA)),
+            footnoteReference = SpanStyle(
+                color = colors.primary,
+                fontWeight = FontWeight.SemiBold,
+                fontSize = FOOTNOTE_SIZE,
+                baselineShift = BaselineShift.Superscript,
+            ),
+            onFootnote = { number -> scope.launch { targets.requester(number).bringIntoView() } },
+        )
+    }
+    return remember(math, prepared, marks, references) { ReplyMarkdown(math, prepared.markdown, prepared.footnotes, targets, marks, references) }
+}
+
+private const val HIGHLIGHT_BACKGROUND_ALPHA = 0.18f
+private val FOOTNOTE_SIZE = 0.75f.em

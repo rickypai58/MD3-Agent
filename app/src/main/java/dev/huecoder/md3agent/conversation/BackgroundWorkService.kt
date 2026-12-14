@@ -1,1 +1,81 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uCgppbXBvcnQgYW5kcm9pZC5hcHAuTm90aWZpY2F0aW9uCmltcG9ydCBhbmRyb2lkLmFwcC5TZXJ2aWNlCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLlNlcnZpY2VJbmZvCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLm9zLklCaW5kZXIKaW1wb3J0IGFuZHJvaWQudXRpbC5Mb2cKaW1wb3J0IGFuZHJvaWR4LmNvcmUuYXBwLlNlcnZpY2VDb21wYXQKaW1wb3J0IGFuZHJvaWR4LmNvcmUuY29udGVudC5Db250ZXh0Q29tcGF0CmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuQXBwCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLm5vdGlmaWNhdGlvbnMuTm90aWZpY2F0aW9uSWRzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLm5vdGlmaWNhdGlvbnMuV29ya05vdGlmaWVyCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLlN1cGVydmlzb3JKb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jYW5jZWwKCmNsYXNzIEJhY2tncm91bmRXb3JrU2VydmljZSA6IFNlcnZpY2UoKSB7CiAgICBwcml2YXRlIHZhbCBzY29wZSA9IENvcm91dGluZVNjb3BlKFN1cGVydmlzb3JKb2IoKSArIERpc3BhdGNoZXJzLk1haW4uaW1tZWRpYXRlKQogICAgcHJpdmF0ZSB2YWwgY29udGFpbmVyIGdldCgpID0gKGFwcGxpY2F0aW9uIGFzIEFwcCkuY29udGFpbmVyCiAgICBwcml2YXRlIGxhdGVpbml0IHZhciBub3RpZmllcjogV29ya05vdGlmaWVyCiAgICBwcml2YXRlIHZhciBsYXN0U3RhcnRJZCA9IDAKCiAgICBvdmVycmlkZSBmdW4gb25CaW5kKGludGVudDogSW50ZW50Pyk6IElCaW5kZXI/ID0gbnVsbAoKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZSgpIHsKICAgICAgICBzdXBlci5vbkNyZWF0ZSgpCiAgICAgICAgcnVubmluZyA9IHRydWUKICAgICAgICBub3RpZmllciA9IFdvcmtOb3RpZmllcih0aGlzLCBjb250YWluZXIsIG9uSWRsZSA9IDo6ZmluaXNoKQogICAgICAgIHN0YXJ0SW5Gb3JlZ3JvdW5kKG5vdGlmaWVyLmluaXRpYWwoKSkKICAgICAgICBjb250YWluZXIua2VlcEFsaXZlLmVuZ2FnZShzY29wZSkKICAgICAgICBub3RpZmllci5ydW4oc2NvcGUpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uU3RhcnRDb21tYW5kKGludGVudDogSW50ZW50PywgZmxhZ3M6IEludCwgc3RhcnRJZDogSW50KTogSW50IHsKICAgICAgICBsYXN0U3RhcnRJZCA9IHN0YXJ0SWQKICAgICAgICBpZiAoaW50ZW50Py5hY3Rpb24gPT0gQUNUSU9OX1NUT1BfQUxMKSBjb250YWluZXIuY29udmVyc2F0aW9ucy5jYW5jZWxBbGwoKQogICAgICAgIHJldHVybiBTVEFSVF9OT1RfU1RJQ0tZCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRGVzdHJveSgpIHsKICAgICAgICBydW5uaW5nID0gZmFsc2UKICAgICAgICBjb250YWluZXIua2VlcEFsaXZlLmRpc2VuZ2FnZSgpCiAgICAgICAgbm90aWZpZXIucmVsZWFzZSgpCiAgICAgICAgc2NvcGUuY2FuY2VsKCkKICAgICAgICBzdXBlci5vbkRlc3Ryb3koKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGZpbmlzaCgpIHsKICAgICAgICBpZiAoIXN0b3BTZWxmUmVzdWx0KGxhc3RTdGFydElkKSkgcmV0dXJuCiAgICAgICAgc2NvcGUuY2FuY2VsKCkKICAgICAgICBTZXJ2aWNlQ29tcGF0LnN0b3BGb3JlZ3JvdW5kKHRoaXMsIFNlcnZpY2VDb21wYXQuU1RPUF9GT1JFR1JPVU5EX1JFTU9WRSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzdGFydEluRm9yZWdyb3VuZChub3RpZmljYXRpb246IE5vdGlmaWNhdGlvbikgewogICAgICAgIHZhbCB0eXBlID0gaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLlVQU0lERV9ET1dOX0NBS0UpIFNlcnZpY2VJbmZvLkZPUkVHUk9VTkRfU0VSVklDRV9UWVBFX1NQRUNJQUxfVVNFIGVsc2UgMAogICAgICAgIFNlcnZpY2VDb21wYXQuc3RhcnRGb3JlZ3JvdW5kKHRoaXMsIE5vdGlmaWNhdGlvbklkcy5XT1JLLCBub3RpZmljYXRpb24sIHR5cGUpCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgVEFHID0gIkJhY2tncm91bmRXb3JrU2VydmljZSIKICAgICAgICBjb25zdCB2YWwgQUNUSU9OX1NUT1BfQUxMID0gImRldi5odWVjb2Rlci5tZDNhZ2VudC5hY3Rpb24uU1RPUF9BTEwiCgogICAgICAgIEBWb2xhdGlsZQogICAgICAgIHZhciBydW5uaW5nID0gZmFsc2UKICAgICAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICAgICAgZnVuIHN0YXJ0KGNvbnRleHQ6IENvbnRleHQpIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIENvbnRleHRDb21wYXQuc3RhcnRGb3JlZ3JvdW5kU2VydmljZShjb250ZXh0LCBJbnRlbnQoY29udGV4dCwgQmFja2dyb3VuZFdvcmtTZXJ2aWNlOjpjbGFzcy5qYXZhKSkKICAgICAgICAgICAgfSBjYXRjaCAoZTogSWxsZWdhbFN0YXRlRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBMb2cudyhUQUcsICJDb3VsZCBub3Qga2VlcCB0aGUgd29yayBhbGl2ZSBpbiB0aGUgYmFja2dyb3VuZCIsIGUpCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IFNlY3VyaXR5RXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBMb2cudyhUQUcsICJGb3JlZ3JvdW5kIHNlcnZpY2UgaXMgbm90IGFsbG93ZWQiLCBlKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+package dev.huecoder.md3agent.conversation
+
+import android.app.Notification
+import android.app.Service
+import android.content.Context
+import android.content.Intent
+import android.content.pm.ServiceInfo
+import android.os.Build
+import android.os.IBinder
+import android.util.Log
+import androidx.core.app.ServiceCompat
+import androidx.core.content.ContextCompat
+import dev.huecoder.md3agent.App
+import dev.huecoder.md3agent.system.notifications.NotificationIds
+import dev.huecoder.md3agent.system.notifications.WorkNotifier
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.cancel
+
+class BackgroundWorkService : Service() {
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
+    private val container get() = (application as App).container
+    private lateinit var notifier: WorkNotifier
+    private var lastStartId = 0
+
+    override fun onBind(intent: Intent?): IBinder? = null
+
+    override fun onCreate() {
+        super.onCreate()
+        running = true
+        notifier = WorkNotifier(this, container, onIdle = ::finish)
+        startInForeground(notifier.initial())
+        container.keepAlive.engage(scope)
+        notifier.run(scope)
+    }
+
+    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        lastStartId = startId
+        if (intent?.action == ACTION_STOP_ALL) container.conversations.cancelAll()
+        return START_NOT_STICKY
+    }
+
+    override fun onDestroy() {
+        running = false
+        container.keepAlive.disengage()
+        notifier.release()
+        scope.cancel()
+        super.onDestroy()
+    }
+
+    private fun finish() {
+        if (!stopSelfResult(lastStartId)) return
+        scope.cancel()
+        ServiceCompat.stopForeground(this, ServiceCompat.STOP_FOREGROUND_REMOVE)
+    }
+
+    private fun startInForeground(notification: Notification) {
+        val type = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE else 0
+        ServiceCompat.startForeground(this, NotificationIds.WORK, notification, type)
+    }
+
+    companion object {
+        private const val TAG = "BackgroundWorkService"
+        const val ACTION_STOP_ALL = "dev.huecoder.md3agent.action.STOP_ALL"
+
+        @Volatile
+        var running = false
+            private set
+
+        fun start(context: Context) {
+            try {
+                ContextCompat.startForegroundService(context, Intent(context, BackgroundWorkService::class.java))
+            } catch (e: IllegalStateException) {
+                Log.w(TAG, "Could not keep the work alive in the background", e)
+            } catch (e: SecurityException) {
+                Log.w(TAG, "Foreground service is not allowed", e)
+            }
+        }
+    }
+}

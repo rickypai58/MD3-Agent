@@ -1,1 +1,24 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubmV0CgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIERvaFVybFRlc3QgewogICAgQFRlc3QKICAgIGZ1biBgYmFyZSBob3N0IGdldHMgaHR0cHMgc2NoZW1lIGFuZCB0aGUgc3RhbmRhcmQgZG5zLXF1ZXJ5IHBhdGhgKCkgewogICAgICAgIGFzc2VydEVxdWFscygiaHR0cHM6Ly9kbnMuZXhhbXBsZS5jb20vZG5zLXF1ZXJ5IiwgRG9oVXJsLnBhcnNlKCJkbnMuZXhhbXBsZS5jb20iKS50b1N0cmluZygpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGV4cGxpY2l0IHBhdGggaXMga2VwdGAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJodHRwczovL2Rucy5leGFtcGxlLmNvbS9jdXN0b20iLCBEb2hVcmwucGFyc2UoIiBodHRwczovL2Rucy5leGFtcGxlLmNvbS9jdXN0b20gIikudG9TdHJpbmcoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBwbGFpbiBodHRwIGFuZCBnYXJiYWdlIGFyZSByZWplY3RlZGAoKSB7CiAgICAgICAgYXNzZXJ0TnVsbChEb2hVcmwucGFyc2UoImh0dHA6Ly9kbnMuZXhhbXBsZS5jb20vZG5zLXF1ZXJ5IikpCiAgICAgICAgYXNzZXJ0TnVsbChEb2hVcmwucGFyc2UoIiAgICIpKQogICAgICAgIGFzc2VydE51bGwoRG9oVXJsLnBhcnNlKCJub3QgYSBob3N0IikpCiAgICB9Cn0K
+package dev.huecoder.md3agent.net
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class DohUrlTest {
+    @Test
+    fun `bare host gets https scheme and the standard dns-query path`() {
+        assertEquals("https://dns.example.com/dns-query", DohUrl.parse("dns.example.com").toString())
+    }
+
+    @Test
+    fun `explicit path is kept`() {
+        assertEquals("https://dns.example.com/custom", DohUrl.parse(" https://dns.example.com/custom ").toString())
+    }
+
+    @Test
+    fun `plain http and garbage are rejected`() {
+        assertNull(DohUrl.parse("http://dns.example.com/dns-query"))
+        assertNull(DohUrl.parse("   "))
+        assertNull(DohUrl.parse("not a host"))
+    }
+}

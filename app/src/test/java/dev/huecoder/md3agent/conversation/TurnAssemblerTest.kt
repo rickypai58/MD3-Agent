@@ -1,1 +1,190 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuYXR0YWNobWVudHMuQXR0YWNobWVudAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuYXR0YWNobWVudHMuQXR0YWNobWVudENvbnRlbnQKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmRiLk1lc3NhZ2VFbnRpdHkKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLmRiLk1lc3NhZ2VSb2xlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5kYi5NZXNzYWdlU3RhdHVzCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLkNoYXRUdXJuCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtLlRvb2xDYWxsCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgVHVybkFzc2VtYmxlclRlc3QgewogICAgcHJpdmF0ZSB2YXIgY2xvY2sgPSAwTAoKICAgIHByaXZhdGUgZnVuIHJvdygKICAgICAgICByb2xlOiBNZXNzYWdlUm9sZSwKICAgICAgICBjb250ZW50OiBTdHJpbmcgPSAiIiwKICAgICAgICBzdGF0dXM6IE1lc3NhZ2VTdGF0dXMgPSBNZXNzYWdlU3RhdHVzLkNPTVBMRVRFLAogICAgICAgIGNhbGxzOiBMaXN0PFRvb2xDYWxsPiA9IGVtcHR5TGlzdCgpLAogICAgICAgIHRvb2xDYWxsSWQ6IFN0cmluZz8gPSBudWxsLAogICAgICAgIGF0dGFjaG1lbnRzSnNvbjogU3RyaW5nPyA9IG51bGwsCiAgICApID0gTWVzc2FnZUVudGl0eSgKICAgICAgICBpZCA9ICJtJHsrK2Nsb2NrfSIsCiAgICAgICAgY2hhdElkID0gImMiLAogICAgICAgIHJvbGUgPSByb2xlLAogICAgICAgIGNvbnRlbnQgPSBjb250ZW50LAogICAgICAgIHJlYXNvbmluZyA9IG51bGwsCiAgICAgICAgc3RhdHVzID0gc3RhdHVzLAogICAgICAgIGVycm9yVGV4dCA9IG51bGwsCiAgICAgICAgY3JlYXRlZEF0ID0gY2xvY2ssCiAgICAgICAgbW9kZWxJZCA9IG51bGwsCiAgICAgICAgdG9vbENhbGxzSnNvbiA9IFR1cm5Bc3NlbWJsZXIuZW5jb2RlVG9vbENhbGxzKGNhbGxzKSwKICAgICAgICB0b29sQ2FsbElkID0gdG9vbENhbGxJZCwKICAgICAgICBhdHRhY2htZW50c0pzb24gPSBhdHRhY2htZW50c0pzb24sCiAgICApCgogICAgcHJpdmF0ZSBmdW4gYXNzZW1ibGUoaGlzdG9yeTogTGlzdDxNZXNzYWdlRW50aXR5PiwgYXR0YWNobWVudHM6IE1hcDxTdHJpbmcsIEF0dGFjaG1lbnRDb250ZW50PiA9IGVtcHR5TWFwKCkpID0KICAgICAgICBUdXJuQXNzZW1ibGVyLmFzc2VtYmxlKCJzeXMiLCBoaXN0b3J5LCBhdHRhY2htZW50cykKCiAgICBAVGVzdAogICAgZnVuIGBhbnN3ZXJlZCB0b29sIGNhbGxzIGFyZSBrZXB0IHdpdGggdGhlaXIgcmVzdWx0cyBpbiBvcmRlcmAoKSB7CiAgICAgICAgdmFsIGNhbGwgPSBUb29sQ2FsbCgiY2FsbF8xIiwgImdldF93ZWF0aGVyIiwgIiIieyJsb2NhdGlvbiI6ItCV0LrQsNGC0LXRgNC40L3QsdGD0YDQsyJ9IiIiKQogICAgICAgIHZhbCB0dXJucyA9IGFzc2VtYmxlKAogICAgICAgICAgICBsaXN0T2YoCiAgICAgICAgICAgICAgICByb3coTWVzc2FnZVJvbGUuVVNFUiwgItC/0L7Qs9C+0LTQsD8iKSwKICAgICAgICAgICAgICAgIHJvdyhNZXNzYWdlUm9sZS5BU1NJU1RBTlQsIGNhbGxzID0gbGlzdE9mKGNhbGwpKSwKICAgICAgICAgICAgICAgIHJvdyhNZXNzYWdlUm9sZS5UT09MLCAi0Y/RgdC90L4sIDEywrBDIiwgdG9vbENhbGxJZCA9ICJjYWxsXzEiKSwKICAgICAgICAgICAgICAgIHJvdyhNZXNzYWdlUm9sZS5BU1NJU1RBTlQsICLQr9GB0L3QviDQuCAxMiDQs9GA0LDQtNGD0YHQvtCyIiksCiAgICAgICAgICAgICksCiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgbGlzdE9mKENoYXRUdXJuLlJvbGUuU1lTVEVNLCBDaGF0VHVybi5Sb2xlLlVTRVIsIENoYXRUdXJuLlJvbGUuQVNTSVNUQU5ULCBDaGF0VHVybi5Sb2xlLlRPT0wsIENoYXRUdXJuLlJvbGUuQVNTSVNUQU5UKSwKICAgICAgICAgICAgdHVybnMubWFwIHsgaXQucm9sZSB9LAogICAgICAgICkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKGNhbGwpLCB0dXJuc1syXS50b29sQ2FsbHMpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJjYWxsXzEiLCB0dXJuc1szXS50b29sQ2FsbElkKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgY3V0IG9mZiBhbnN3ZXIgZ29lcyBvbiBhcyBhbiBhc3Npc3RhbnQgdHVybiBmb2xsb3dlZCBieSBhIHJlcXVlc3QgdG8gY29udGludWVgKCkgewogICAgICAgIHZhbCBjYWxsID0gVG9vbENhbGwoImNhbGxfMSIsICJ3ZWJfc2VhcmNoIiwgInt9IikKICAgICAgICB2YWwgaGlzdG9yeSA9IGxpc3RPZigKICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLlVTRVIsICLQvdCw0LnQtNC4IiksCiAgICAgICAgICAgIHJvdyhNZXNzYWdlUm9sZS5BU1NJU1RBTlQsIGNhbGxzID0gbGlzdE9mKGNhbGwpKSwKICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLlRPT0wsICLRgNC10LfRg9C70YzRgtCw0YIiLCB0b29sQ2FsbElkID0gImNhbGxfMSIpLAogICAgICAgICkKCiAgICAgICAgdmFsIHR1cm5zID0gVHVybkFzc2VtYmxlci5hc3NlbWJsZSgic3lzIiwgaGlzdG9yeSwgZW1wdHlNYXAoKSwgY29udGludWluZyA9ICLQktC+0YIg0YfRgtC+INC90LDRiNGR0Ls6INC/0LXRgNCy0YvQuSIpCgogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgbGlzdE9mKENoYXRUdXJuLlJvbGUuU1lTVEVNLCBDaGF0VHVybi5Sb2xlLlVTRVIsIENoYXRUdXJuLlJvbGUuQVNTSVNUQU5ULCBDaGF0VHVybi5Sb2xlLlRPT0wsIENoYXRUdXJuLlJvbGUuQVNTSVNUQU5ULCBDaGF0VHVybi5Sb2xlLlVTRVIpLAogICAgICAgICAgICB0dXJucy5tYXAgeyBpdC5yb2xlIH0sCiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscygi0JLQvtGCINGH0YLQviDQvdCw0YjRkdC7OiDQv9C10YDQstGL0LkiLCB0dXJuc1s0XS5jb250ZW50KQogICAgICAgIGFzc2VydFRydWUodHVybnMubGFzdCgpLmNhY2hlQnJlYWtwb2ludCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBub3RoaW5nIGlzIGFkZGVkIHdoZW4gdGhlcmUgaXMgbm8gY3V0IG9mZiBhbnN3ZXJgKCkgewogICAgICAgIHZhbCBoaXN0b3J5ID0gbGlzdE9mKHJvdyhNZXNzYWdlUm9sZS5VU0VSLCAi0L/RgNC40LLQtdGCIikpCgogICAgICAgIGFzc2VydEVxdWFscyhhc3NlbWJsZShoaXN0b3J5KSwgVHVybkFzc2VtYmxlci5hc3NlbWJsZSgic3lzIiwgaGlzdG9yeSwgZW1wdHlNYXAoKSwgY29udGludWluZyA9ICIgICIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHVuYW5zd2VyZWQgY2FsbHMgYXJlIGRyb3BwZWQgYW5kIGFuIGVtcHR5IGFzc2lzdGFudCB0dXJuIGRpc2FwcGVhcnNgKCkgewogICAgICAgIHZhbCB0dXJucyA9IGFzc2VtYmxlKAogICAgICAgICAgICBsaXN0T2YoCiAgICAgICAgICAgICAgICByb3coTWVzc2FnZVJvbGUuVVNFUiwgItC90LDQudC00LgiKSwKICAgICAgICAgICAgICAgIHJvdyhNZXNzYWdlUm9sZS5BU1NJU1RBTlQsIGNhbGxzID0gbGlzdE9mKFRvb2xDYWxsKCJjYWxsX3giLCAid2ViX3NlYXJjaCIsICJ7fSIpKSwgc3RhdHVzID0gTWVzc2FnZVN0YXR1cy5DQU5DRUxMRUQpLAogICAgICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLlVTRVIsICLQu9Cw0LTQvdC+LCDQt9Cw0LHQtdC5IiksCiAgICAgICAgICAgICksCiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoQ2hhdFR1cm4uUm9sZS5TWVNURU0sIENoYXRUdXJuLlJvbGUuVVNFUiwgQ2hhdFR1cm4uUm9sZS5VU0VSKSwgdHVybnMubWFwIHsgaXQucm9sZSB9KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHBhcnRpYWxseSBhbnN3ZXJlZCByb3VuZCBrZWVwcyBvbmx5IGFuc3dlcmVkIGNhbGxzYCgpIHsKICAgICAgICB2YWwgdHVybnMgPSBhc3NlbWJsZSgKICAgICAgICAgICAgbGlzdE9mKAogICAgICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLlVTRVIsICJxIiksCiAgICAgICAgICAgICAgICByb3coTWVzc2FnZVJvbGUuQVNTSVNUQU5ULCAi0YHQvNC+0YLRgNGOIiwgY2FsbHMgPSBsaXN0T2YoVG9vbENhbGwoImEiLCAieCIsICJ7fSIpLCBUb29sQ2FsbCgiYiIsICJ5IiwgInt9IikpKSwKICAgICAgICAgICAgICAgIHJvdyhNZXNzYWdlUm9sZS5UT09MLCAib2siLCB0b29sQ2FsbElkID0gImEiKSwKICAgICAgICAgICAgKSwKICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiYSIpLCB0dXJuc1syXS50b29sQ2FsbHMubWFwIHsgaXQuaWQgfSkKICAgICAgICBhc3NlcnRFcXVhbHMoNCwgdHVybnMuc2l6ZSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBmYWlsZWQgcmVwbHkgdGV4dCBpcyBub3QgcmVwbGF5ZWRgKCkgewogICAgICAgIHZhbCB0dXJucyA9IGFzc2VtYmxlKGxpc3RPZihyb3coTWVzc2FnZVJvbGUuVVNFUiwgInEiKSwgcm93KE1lc3NhZ2VSb2xlLkFTU0lTVEFOVCwgItC/0L7Qu9GD0L7RgtCyIiwgc3RhdHVzID0gTWVzc2FnZVN0YXR1cy5FUlJPUikpKQogICAgICAgIGFzc2VydEVxdWFscygyLCB0dXJucy5zaXplKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGF0dGFjaG1lbnRzIGJlY29tZSBpbWFnZSBwYXJ0cyBhbmQgaW5saW5lIGZpbGUgYmxvY2tzYCgpIHsKICAgICAgICB2YWwgdHVybnMgPSBhc3NlbWJsZSgKICAgICAgICAgICAgbGlzdE9mKAogICAgICAgICAgICAgICAgcm93KAogICAgICAgICAgICAgICAgICAgIE1lc3NhZ2VSb2xlLlVTRVIsCiAgICAgICAgICAgICAgICAgICAgItCz0LvRj9C90YwiLAogICAgICAgICAgICAgICAgICAgIGF0dGFjaG1lbnRzSnNvbiA9IEF0dGFjaG1lbnQuZW5jb2RlKAogICAgICAgICAgICAgICAgICAgICAgICBsaXN0T2YoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBBdHRhY2htZW50KCJpbWciLCAicGhvdG8uanBnIiwgImltYWdlL2pwZWciLCAxMCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBBdHRhY2htZW50KCJ0eHQiLCAibm90ZXMubWQiLCAidGV4dC9tYXJrZG93biIsIDEwKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIEF0dGFjaG1lbnQoIm1pc3NpbmciLCAiZ29uZS50eHQiLCAidGV4dC9wbGFpbiIsIDEwKSwKICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgKSwKICAgICAgICAgICAgYXR0YWNobWVudHMgPSBtYXBPZigKICAgICAgICAgICAgICAgICJpbWciIHRvIEF0dGFjaG1lbnRDb250ZW50LkltYWdlKCJkYXRhOmltYWdlL2pwZWc7YmFzZTY0LEFBQSIpLAogICAgICAgICAgICAgICAgInR4dCIgdG8gQXR0YWNobWVudENvbnRlbnQuVGV4dCgibm90ZXMubWQiLCAiIyDQt9Cw0LzQtdGC0LrQuFxuIiksCiAgICAgICAgICAgICksCiAgICAgICAgKQogICAgICAgIHZhbCB1c2VyID0gdHVybnNbMV0KICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJkYXRhOmltYWdlL2pwZWc7YmFzZTY0LEFBQSIpLCB1c2VyLmltYWdlVXJscykKICAgICAgICBhc3NlcnRUcnVlKHVzZXIuY29udGVudC5zdGFydHNXaXRoKCLQs9C70Y/QvdGMXG5cbkZpbGUgXCJub3Rlcy5tZFwiOlxuYGBgXG4jINC30LDQvNC10YLQutC4XG5gYGAiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzdG9yZWQgZmlsZXMgYXJlIGRlc2NyaWJlZCBieSBwYXRoIGluc3RlYWQgb2YgaW5saW5lZGAoKSB7CiAgICAgICAgdmFsIHR1cm5zID0gYXNzZW1ibGUoCiAgICAgICAgICAgIGxpc3RPZihyb3coTWVzc2FnZVJvbGUuVVNFUiwgItGA0LDQt9Cx0LXRgNC4IiwgYXR0YWNobWVudHNKc29uID0gQXR0YWNobWVudC5lbmNvZGUobGlzdE9mKEF0dGFjaG1lbnQoInBkZiIsICJkb2MucGRmIiwgImFwcGxpY2F0aW9uL3BkZiIsIDIwNDgpKSkpKSwKICAgICAgICAgICAgYXR0YWNobWVudHMgPSBtYXBPZigicGRmIiB0byBBdHRhY2htZW50Q29udGVudC5TdG9yZWQoImRvYy5wZGYiLCAiYXBwbGljYXRpb24vcGRmIiwgMjA0OCwgIi9kYXRhL2F0dGFjaG1lbnRzL3BkZiIpKSwKICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICAi0YDQsNC30LHQtdGA0LhcblxuRmlsZSBcImRvYy5wZGZcIiAoYXBwbGljYXRpb24vcGRmLCAyLjAgS0IpIGlzIHNhdmVkIG9uIHRoZSBkZXZpY2UgYXQgL2RhdGEvYXR0YWNobWVudHMvcGRmLiBVc2UgdGhlIGZpbGUgdG9vbHMgdG8gd29yayB3aXRoIGl0LiIsCiAgICAgICAgICAgIHR1cm5zWzFdLmNvbnRlbnQsCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGltYWdlcyBmcm9tIHRvb2wgcmVzdWx0cyBmb2xsb3cgdGhlIHRvb2wgdHVybnMgYXMgb25lIHVzZXIgdHVybmAoKSB7CiAgICAgICAgdmFsIGNhbGxzID0gbGlzdE9mKFRvb2xDYWxsKCJhIiwgInJlYWRfZmlsZSIsICJ7fSIpLCBUb29sQ2FsbCgiYiIsICJyZWFkX2ZpbGUiLCAie30iKSkKICAgICAgICB2YWwgdHVybnMgPSBhc3NlbWJsZSgKICAgICAgICAgICAgbGlzdE9mKAogICAgICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLlVTRVIsICLRh9GC0L4g0L3QsCDRhNC+0YLQvj8iKSwKICAgICAgICAgICAgICAgIHJvdyhNZXNzYWdlUm9sZS5BU1NJU1RBTlQsIGNhbGxzID0gY2FsbHMpLAogICAgICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLlRPT0wsICJhdHRhY2hlZCIsIHRvb2xDYWxsSWQgPSAiYSIsIGF0dGFjaG1lbnRzSnNvbiA9IEF0dGFjaG1lbnQuZW5jb2RlKGxpc3RPZihBdHRhY2htZW50KCJpMSIsICJhLmpwZyIsICJpbWFnZS9qcGVnIiwgMSkpKSksCiAgICAgICAgICAgICAgICByb3coTWVzc2FnZVJvbGUuVE9PTCwgImF0dGFjaGVkIiwgdG9vbENhbGxJZCA9ICJiIiwgYXR0YWNobWVudHNKc29uID0gQXR0YWNobWVudC5lbmNvZGUobGlzdE9mKEF0dGFjaG1lbnQoImkyIiwgImIuanBnIiwgImltYWdlL2pwZWciLCAxKSkpKSwKICAgICAgICAgICAgICAgIHJvdyhNZXNzYWdlUm9sZS5BU1NJU1RBTlQsICLQutC+0YIiKSwKICAgICAgICAgICAgKSwKICAgICAgICAgICAgYXR0YWNobWVudHMgPSBtYXBPZigKICAgICAgICAgICAgICAgICJpMSIgdG8gQXR0YWNobWVudENvbnRlbnQuSW1hZ2UoImRhdGE6MSIpLAogICAgICAgICAgICAgICAgImkyIiB0byBBdHRhY2htZW50Q29udGVudC5JbWFnZSgiZGF0YToyIiksCiAgICAgICAgICAgICksCiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgbGlzdE9mKENoYXRUdXJuLlJvbGUuU1lTVEVNLCBDaGF0VHVybi5Sb2xlLlVTRVIsIENoYXRUdXJuLlJvbGUuQVNTSVNUQU5ULCBDaGF0VHVybi5Sb2xlLlRPT0wsIENoYXRUdXJuLlJvbGUuVE9PTCwgQ2hhdFR1cm4uUm9sZS5VU0VSLCBDaGF0VHVybi5Sb2xlLkFTU0lTVEFOVCksCiAgICAgICAgICAgIHR1cm5zLm1hcCB7IGl0LnJvbGUgfSwKICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiZGF0YToxIiwgImRhdGE6MiIpLCB0dXJuc1s1XS5pbWFnZVVybHMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZmlsZXMgc2hhcmVkIHdpdGggdGhlIHVzZXIgYXJlIG5vdCBzZW50IHRvIHRoZSBtb2RlbGAoKSB7CiAgICAgICAgdmFsIHR1cm5zID0gYXNzZW1ibGUoCiAgICAgICAgICAgIGxpc3RPZigKICAgICAgICAgICAgICAgIHJvdyhNZXNzYWdlUm9sZS5VU0VSLCAi0YHQutC40L3RjCIpLAogICAgICAgICAgICAgICAgcm93KE1lc3NhZ2VSb2xlLkFTU0lTVEFOVCwgY2FsbHMgPSBsaXN0T2YoVG9vbENhbGwoImEiLCAic2VuZF9maWxlcyIsICJ7fSIpKSksCiAgICAgICAgICAgICAgICByb3coTWVzc2FnZVJvbGUuVE9PTCwgInNlbnQiLCB0b29sQ2FsbElkID0gImEiLCBhdHRhY2htZW50c0pzb24gPSBBdHRhY2htZW50LmVuY29kZShsaXN0T2YoQXR0YWNobWVudCgiaSIsICJhLmpwZyIsICJpbWFnZS9qcGVnIiwgMSwgZm9yTW9kZWwgPSBmYWxzZSkpKSksCiAgICAgICAgICAgICksCiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscyhDaGF0VHVybi5Sb2xlLlRPT0wsIHR1cm5zLmxhc3QoKS5yb2xlKQogICAgfQp9Cg==
+package dev.huecoder.md3agent.conversation
+
+import dev.huecoder.md3agent.data.attachments.Attachment
+import dev.huecoder.md3agent.data.attachments.AttachmentContent
+import dev.huecoder.md3agent.data.db.MessageEntity
+import dev.huecoder.md3agent.data.db.MessageRole
+import dev.huecoder.md3agent.data.db.MessageStatus
+import dev.huecoder.md3agent.llm.ChatTurn
+import dev.huecoder.md3agent.llm.ToolCall
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class TurnAssemblerTest {
+    private var clock = 0L
+
+    private fun row(
+        role: MessageRole,
+        content: String = "",
+        status: MessageStatus = MessageStatus.COMPLETE,
+        calls: List<ToolCall> = emptyList(),
+        toolCallId: String? = null,
+        attachmentsJson: String? = null,
+    ) = MessageEntity(
+        id = "m${++clock}",
+        chatId = "c",
+        role = role,
+        content = content,
+        reasoning = null,
+        status = status,
+        errorText = null,
+        createdAt = clock,
+        modelId = null,
+        toolCallsJson = TurnAssembler.encodeToolCalls(calls),
+        toolCallId = toolCallId,
+        attachmentsJson = attachmentsJson,
+    )
+
+    private fun assemble(history: List<MessageEntity>, attachments: Map<String, AttachmentContent> = emptyMap()) =
+        TurnAssembler.assemble("sys", history, attachments)
+
+    @Test
+    fun `answered tool calls are kept with their results in order`() {
+        val call = ToolCall("call_1", "get_weather", """{"location":"Екатеринбург"}""")
+        val turns = assemble(
+            listOf(
+                row(MessageRole.USER, "погода?"),
+                row(MessageRole.ASSISTANT, calls = listOf(call)),
+                row(MessageRole.TOOL, "ясно, 12°C", toolCallId = "call_1"),
+                row(MessageRole.ASSISTANT, "Ясно и 12 градусов"),
+            ),
+        )
+        assertEquals(
+            listOf(ChatTurn.Role.SYSTEM, ChatTurn.Role.USER, ChatTurn.Role.ASSISTANT, ChatTurn.Role.TOOL, ChatTurn.Role.ASSISTANT),
+            turns.map { it.role },
+        )
+        assertEquals(listOf(call), turns[2].toolCalls)
+        assertEquals("call_1", turns[3].toolCallId)
+    }
+
+    @Test
+    fun `a cut off answer goes on as an assistant turn followed by a request to continue`() {
+        val call = ToolCall("call_1", "web_search", "{}")
+        val history = listOf(
+            row(MessageRole.USER, "найди"),
+            row(MessageRole.ASSISTANT, calls = listOf(call)),
+            row(MessageRole.TOOL, "результат", toolCallId = "call_1"),
+        )
+
+        val turns = TurnAssembler.assemble("sys", history, emptyMap(), continuing = "Вот что нашёл: первый")
+
+        assertEquals(
+            listOf(ChatTurn.Role.SYSTEM, ChatTurn.Role.USER, ChatTurn.Role.ASSISTANT, ChatTurn.Role.TOOL, ChatTurn.Role.ASSISTANT, ChatTurn.Role.USER),
+            turns.map { it.role },
+        )
+        assertEquals("Вот что нашёл: первый", turns[4].content)
+        assertTrue(turns.last().cacheBreakpoint)
+    }
+
+    @Test
+    fun `nothing is added when there is no cut off answer`() {
+        val history = listOf(row(MessageRole.USER, "привет"))
+
+        assertEquals(assemble(history), TurnAssembler.assemble("sys", history, emptyMap(), continuing = "  "))
+    }
+
+    @Test
+    fun `unanswered calls are dropped and an empty assistant turn disappears`() {
+        val turns = assemble(
+            listOf(
+                row(MessageRole.USER, "найди"),
+                row(MessageRole.ASSISTANT, calls = listOf(ToolCall("call_x", "web_search", "{}")), status = MessageStatus.CANCELLED),
+                row(MessageRole.USER, "ладно, забей"),
+            ),
+        )
+        assertEquals(listOf(ChatTurn.Role.SYSTEM, ChatTurn.Role.USER, ChatTurn.Role.USER), turns.map { it.role })
+    }
+
+    @Test
+    fun `partially answered round keeps only answered calls`() {
+        val turns = assemble(
+            listOf(
+                row(MessageRole.USER, "q"),
+                row(MessageRole.ASSISTANT, "смотрю", calls = listOf(ToolCall("a", "x", "{}"), ToolCall("b", "y", "{}"))),
+                row(MessageRole.TOOL, "ok", toolCallId = "a"),
+            ),
+        )
+        assertEquals(listOf("a"), turns[2].toolCalls.map { it.id })
+        assertEquals(4, turns.size)
+    }
+
+    @Test
+    fun `failed reply text is not replayed`() {
+        val turns = assemble(listOf(row(MessageRole.USER, "q"), row(MessageRole.ASSISTANT, "полуотв", status = MessageStatus.ERROR)))
+        assertEquals(2, turns.size)
+    }
+
+    @Test
+    fun `attachments become image parts and inline file blocks`() {
+        val turns = assemble(
+            listOf(
+                row(
+                    MessageRole.USER,
+                    "глянь",
+                    attachmentsJson = Attachment.encode(
+                        listOf(
+                            Attachment("img", "photo.jpg", "image/jpeg", 10),
+                            Attachment("txt", "notes.md", "text/markdown", 10),
+                            Attachment("missing", "gone.txt", "text/plain", 10),
+                        ),
+                    ),
+                ),
+            ),
+            attachments = mapOf(
+                "img" to AttachmentContent.Image("data:image/jpeg;base64,AAA"),
+                "txt" to AttachmentContent.Text("notes.md", "# заметки\n"),
+            ),
+        )
+        val user = turns[1]
+        assertEquals(listOf("data:image/jpeg;base64,AAA"), user.imageUrls)
+        assertTrue(user.content.startsWith("глянь\n\nFile \"notes.md\":\n```\n# заметки\n```"))
+    }
+
+    @Test
+    fun `stored files are described by path instead of inlined`() {
+        val turns = assemble(
+            listOf(row(MessageRole.USER, "разбери", attachmentsJson = Attachment.encode(listOf(Attachment("pdf", "doc.pdf", "application/pdf", 2048))))),
+            attachments = mapOf("pdf" to AttachmentContent.Stored("doc.pdf", "application/pdf", 2048, "/data/attachments/pdf")),
+        )
+        assertEquals(
+            "разбери\n\nFile \"doc.pdf\" (application/pdf, 2.0 KB) is saved on the device at /data/attachments/pdf. Use the file tools to work with it.",
+            turns[1].content,
+        )
+    }
+
+    @Test
+    fun `images from tool results follow the tool turns as one user turn`() {
+        val calls = listOf(ToolCall("a", "read_file", "{}"), ToolCall("b", "read_file", "{}"))
+        val turns = assemble(
+            listOf(
+                row(MessageRole.USER, "что на фото?"),
+                row(MessageRole.ASSISTANT, calls = calls),
+                row(MessageRole.TOOL, "attached", toolCallId = "a", attachmentsJson = Attachment.encode(listOf(Attachment("i1", "a.jpg", "image/jpeg", 1)))),
+                row(MessageRole.TOOL, "attached", toolCallId = "b", attachmentsJson = Attachment.encode(listOf(Attachment("i2", "b.jpg", "image/jpeg", 1)))),
+                row(MessageRole.ASSISTANT, "кот"),
+            ),
+            attachments = mapOf(
+                "i1" to AttachmentContent.Image("data:1"),
+                "i2" to AttachmentContent.Image("data:2"),
+            ),
+        )
+        assertEquals(
+            listOf(ChatTurn.Role.SYSTEM, ChatTurn.Role.USER, ChatTurn.Role.ASSISTANT, ChatTurn.Role.TOOL, ChatTurn.Role.TOOL, ChatTurn.Role.USER, ChatTurn.Role.ASSISTANT),
+            turns.map { it.role },
+        )
+        assertEquals(listOf("data:1", "data:2"), turns[5].imageUrls)
+    }
+
+    @Test
+    fun `files shared with the user are not sent to the model`() {
+        val turns = assemble(
+            listOf(
+                row(MessageRole.USER, "скинь"),
+                row(MessageRole.ASSISTANT, calls = listOf(ToolCall("a", "send_files", "{}"))),
+                row(MessageRole.TOOL, "sent", toolCallId = "a", attachmentsJson = Attachment.encode(listOf(Attachment("i", "a.jpg", "image/jpeg", 1, forModel = false)))),
+            ),
+        )
+        assertEquals(ChatTurn.Role.TOOL, turns.last().role)
+    }
+}

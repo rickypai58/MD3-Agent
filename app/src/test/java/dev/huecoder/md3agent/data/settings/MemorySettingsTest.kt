@@ -1,1 +1,45 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncwoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBNZW1vcnlTZXR0aW5nc1Rlc3QgewogICAgQFRlc3QKICAgIGZ1biBgZ2VtaW5pIGxpc3RzIG1vZGVscyB3aXRoIGl0cyBkZWZhdWx0IGFkZHJlc3Mgb25jZSBhIGtleSBpcyBzZXRgKCkgewogICAgICAgIHZhbCBzZXR0aW5ncyA9IE1lbW9yeVNldHRpbmdzKGVtYmVkZGluZ0tpbmQgPSBFbWJlZGRpbmdLaW5kLkdFTUlOSSwgZW1iZWRkaW5nQXBpS2V5ID0gImtleSIpCgogICAgICAgIGFzc2VydFRydWUoc2V0dGluZ3MuY2FuTGlzdE1vZGVscykKICAgICAgICBhc3NlcnRFcXVhbHMoQXBpRm9ybWF0LkdFTUlOSSwgc2V0dGluZ3MuYXNFbmRwb2ludFByb2ZpbGUoKS5mb3JtYXQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKE1lbW9yeVNldHRpbmdzLkdFTUlOSV9CQVNFX1VSTCwgc2V0dGluZ3MuYXNFbmRwb2ludFByb2ZpbGUoKS5iYXNlVXJsKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGxpc3RpbmcgbW9kZWxzIG5lZWRzIGEga2V5IGFuZCBhbiBhZGRyZXNzIGJ1dCBub3QgYSBtb2RlbGAoKSB7CiAgICAgICAgdmFsIHdpdGhvdXRLZXkgPSBNZW1vcnlTZXR0aW5ncyhlbWJlZGRpbmdLaW5kID0gRW1iZWRkaW5nS2luZC5PUEVOQUksIGVtYmVkZGluZ0Jhc2VVcmwgPSAiaHR0cHM6Ly9hcGkub3BlbmFpLmNvbS92MSIpCiAgICAgICAgdmFsIHdpdGhLZXkgPSB3aXRob3V0S2V5LmNvcHkoZW1iZWRkaW5nQXBpS2V5ID0gImtleSIpCgogICAgICAgIGFzc2VydEZhbHNlKHdpdGhvdXRLZXkuY2FuTGlzdE1vZGVscykKICAgICAgICBhc3NlcnRUcnVlKHdpdGhLZXkuY2FuTGlzdE1vZGVscykKICAgICAgICBhc3NlcnRGYWxzZSh3aXRoS2V5LmVtYmVkZGluZ3NSZWFkeSkKICAgICAgICBhc3NlcnRUcnVlKHdpdGhLZXkuY29weShlbWJlZGRpbmdNb2RlbCA9ICJ0ZXh0LWVtYmVkZGluZy0zLXNtYWxsIikuZW1iZWRkaW5nc1JlYWR5KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGFuIGVtYmVkZGluZ3MgYWRkcmVzcyBwYXN0ZWQgaW4gZnVsbCBzdGlsbCBwb2ludHMgYXQgdGhlIG1vZGVscyBsaXN0YCgpIHsKICAgICAgICB2YWwgc2V0dGluZ3MgPSBNZW1vcnlTZXR0aW5ncygKICAgICAgICAgICAgZW1iZWRkaW5nS2luZCA9IEVtYmVkZGluZ0tpbmQuT1BFTkFJLAogICAgICAgICAgICBlbWJlZGRpbmdCYXNlVXJsID0gIiBodHRwczovL2V4YW1wbGUuY29tL3YxL2VtYmVkZGluZ3MvICIsCiAgICAgICAgICAgIGVtYmVkZGluZ0FwaUtleSA9ICJrZXkiLAogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKEFwaUZvcm1hdC5PUEVOQUksIHNldHRpbmdzLmFzRW5kcG9pbnRQcm9maWxlKCkuZm9ybWF0KQogICAgICAgIGFzc2VydEVxdWFscygiaHR0cHM6Ly9leGFtcGxlLmNvbS92MSIsIHNldHRpbmdzLmFzRW5kcG9pbnRQcm9maWxlKCkuYmFzZVVybCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB0dXJuZWQgb2ZmIGVtYmVkZGluZ3MgbmV2ZXIgbGlzdCBtb2RlbHNgKCkgewogICAgICAgIGFzc2VydEZhbHNlKE1lbW9yeVNldHRpbmdzKGVtYmVkZGluZ0FwaUtleSA9ICJrZXkiLCBlbWJlZGRpbmdCYXNlVXJsID0gImh0dHBzOi8vZXhhbXBsZS5jb20vdjEiKS5jYW5MaXN0TW9kZWxzKQogICAgfQp9Cg==
+package dev.huecoder.md3agent.data.settings
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class MemorySettingsTest {
+    @Test
+    fun `gemini lists models with its default address once a key is set`() {
+        val settings = MemorySettings(embeddingKind = EmbeddingKind.GEMINI, embeddingApiKey = "key")
+
+        assertTrue(settings.canListModels)
+        assertEquals(ApiFormat.GEMINI, settings.asEndpointProfile().format)
+        assertEquals(MemorySettings.GEMINI_BASE_URL, settings.asEndpointProfile().baseUrl)
+    }
+
+    @Test
+    fun `listing models needs a key and an address but not a model`() {
+        val withoutKey = MemorySettings(embeddingKind = EmbeddingKind.OPENAI, embeddingBaseUrl = "https://api.openai.com/v1")
+        val withKey = withoutKey.copy(embeddingApiKey = "key")
+
+        assertFalse(withoutKey.canListModels)
+        assertTrue(withKey.canListModels)
+        assertFalse(withKey.embeddingsReady)
+        assertTrue(withKey.copy(embeddingModel = "text-embedding-3-small").embeddingsReady)
+    }
+
+    @Test
+    fun `an embeddings address pasted in full still points at the models list`() {
+        val settings = MemorySettings(
+            embeddingKind = EmbeddingKind.OPENAI,
+            embeddingBaseUrl = " https://example.com/v1/embeddings/ ",
+            embeddingApiKey = "key",
+        )
+
+        assertEquals(ApiFormat.OPENAI, settings.asEndpointProfile().format)
+        assertEquals("https://example.com/v1", settings.asEndpointProfile().baseUrl)
+    }
+
+    @Test
+    fun `turned off embeddings never list models`() {
+        assertFalse(MemorySettings(embeddingApiKey = "key", embeddingBaseUrl = "https://example.com/v1").canListModels)
+    }
+}

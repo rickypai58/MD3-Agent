@@ -1,1 +1,53 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5zZXR0aW5ncwoKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC5kYXRhLnNldHRpbmdzLlRvb2xQZXJtaXNzaW9uCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgVG9vbFBlcm1pc3Npb25SdWxlc1Rlc3QgewogICAgQFRlc3QKICAgIGZ1biBgYSBibGFuayBxdWVyeSBtYXRjaGVzIGV2ZXJ5IHRvb2xgKCkgewogICAgICAgIGFzc2VydFRydWUobWF0Y2hlc1NlYXJjaCgiIiwgIldlYiBzZWFyY2giLCAid2ViX3NlYXJjaCIpKQogICAgICAgIGFzc2VydFRydWUobWF0Y2hlc1NlYXJjaCgiICAgIiwgIldlYiBzZWFyY2giKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBldmVyeSB3b3JkIG9mIHRoZSBxdWVyeSBoYXMgdG8gYmUgZm91bmRgKCkgewogICAgICAgIGFzc2VydFRydWUobWF0Y2hlc1NlYXJjaCgid2ViIHNlYXJjaCIsICJXZWIiLCAiV2ViIHNlYXJjaCIsICJTZWFyY2hlcyBhbmQgc2hvd3Mgc291cmNlcyIpKQogICAgICAgIGFzc2VydEZhbHNlKG1hdGNoZXNTZWFyY2goIndlYiB3ZWF0aGVyIiwgIldlYiIsICJXZWIgc2VhcmNoIiwgIlNlYXJjaGVzIGFuZCBzaG93cyBzb3VyY2VzIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgd29yZHMgbWF5IGNvbWUgZnJvbSBkaWZmZXJlbnQgZmllbGRzIGFuZCBpbiBhbnkgb3JkZXJgKCkgewogICAgICAgIGFzc2VydFRydWUobWF0Y2hlc1NlYXJjaCgicGFnZXMgd2ViIiwgIldlYiIsICJSZWFkaW5nIHBhZ2VzIiwgIk9wZW5zIGxpbmtzIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbWF0Y2hpbmcgaWdub3JlcyBjYXNlYCgpIHsKICAgICAgICBhc3NlcnRUcnVlKG1hdGNoZXNTZWFyY2goIlBIT05FIiwgIlBob25lIGNvbnRyb2wiLCAiQWN0IG9uIHRoZSBwaG9uZSIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgdG9vbCB0aGF0IGlzIG9uIGtlZXBzIGl0cyBvd24gbW9kZWAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKFRvb2xQZXJtaXNzaW9uLkFTSywgbW9kZUJlaGluZChUb29sUGVybWlzc2lvbi5BU0ssIHJlbWVtYmVyZWQgPSBUb29sUGVybWlzc2lvbi5BVVRPLCBkZWZhdWx0ID0gVG9vbFBlcm1pc3Npb24uQVVUTykpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFRvb2xQZXJtaXNzaW9uLkFVVE8sIG1vZGVCZWhpbmQoVG9vbFBlcm1pc3Npb24uQVVUTywgcmVtZW1iZXJlZCA9IFRvb2xQZXJtaXNzaW9uLkFTSywgZGVmYXVsdCA9IFRvb2xQZXJtaXNzaW9uLkFTSykpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSB0b29sIHRoYXQgaXMgb2ZmIGNvbWVzIGJhY2sgaW4gdGhlIG1vZGUgaXQgaGFkYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoVG9vbFBlcm1pc3Npb24uQVNLLCBtb2RlQmVoaW5kKFRvb2xQZXJtaXNzaW9uLk9GRiwgcmVtZW1iZXJlZCA9IFRvb2xQZXJtaXNzaW9uLkFTSywgZGVmYXVsdCA9IFRvb2xQZXJtaXNzaW9uLkFVVE8pKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgdG9vbCB0aGF0IGlzIG9mZiBhbmQgd2FzIG5ldmVyIHRvdWNoZWQgY29tZXMgYmFjayBpbiBpdHMgZGVmYXVsdCBtb2RlYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoVG9vbFBlcm1pc3Npb24uQVVUTywgbW9kZUJlaGluZChUb29sUGVybWlzc2lvbi5PRkYsIHJlbWVtYmVyZWQgPSBudWxsLCBkZWZhdWx0ID0gVG9vbFBlcm1pc3Npb24uQVVUTykpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFRvb2xQZXJtaXNzaW9uLkFTSywgbW9kZUJlaGluZChUb29sUGVybWlzc2lvbi5PRkYsIHJlbWVtYmVyZWQgPSBudWxsLCBkZWZhdWx0ID0gVG9vbFBlcm1pc3Npb24uQVNLKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIHRvb2wgdGhhdCBpcyBvZmYgYnkgZGVmYXVsdCBjb21lcyBiYWNrIGFza2luZ2AoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKFRvb2xQZXJtaXNzaW9uLkFTSywgbW9kZUJlaGluZChUb29sUGVybWlzc2lvbi5PRkYsIHJlbWVtYmVyZWQgPSBudWxsLCBkZWZhdWx0ID0gVG9vbFBlcm1pc3Npb24uT0ZGKSkKICAgIH0KfQo=
+package dev.huecoder.md3agent.feature.settings
+
+import dev.huecoder.md3agent.data.settings.ToolPermission
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ToolPermissionRulesTest {
+    @Test
+    fun `a blank query matches every tool`() {
+        assertTrue(matchesSearch("", "Web search", "web_search"))
+        assertTrue(matchesSearch("   ", "Web search"))
+    }
+
+    @Test
+    fun `every word of the query has to be found`() {
+        assertTrue(matchesSearch("web search", "Web", "Web search", "Searches and shows sources"))
+        assertFalse(matchesSearch("web weather", "Web", "Web search", "Searches and shows sources"))
+    }
+
+    @Test
+    fun `words may come from different fields and in any order`() {
+        assertTrue(matchesSearch("pages web", "Web", "Reading pages", "Opens links"))
+    }
+
+    @Test
+    fun `matching ignores case`() {
+        assertTrue(matchesSearch("PHONE", "Phone control", "Act on the phone"))
+    }
+
+    @Test
+    fun `a tool that is on keeps its own mode`() {
+        assertEquals(ToolPermission.ASK, modeBehind(ToolPermission.ASK, remembered = ToolPermission.AUTO, default = ToolPermission.AUTO))
+        assertEquals(ToolPermission.AUTO, modeBehind(ToolPermission.AUTO, remembered = ToolPermission.ASK, default = ToolPermission.ASK))
+    }
+
+    @Test
+    fun `a tool that is off comes back in the mode it had`() {
+        assertEquals(ToolPermission.ASK, modeBehind(ToolPermission.OFF, remembered = ToolPermission.ASK, default = ToolPermission.AUTO))
+    }
+
+    @Test
+    fun `a tool that is off and was never touched comes back in its default mode`() {
+        assertEquals(ToolPermission.AUTO, modeBehind(ToolPermission.OFF, remembered = null, default = ToolPermission.AUTO))
+        assertEquals(ToolPermission.ASK, modeBehind(ToolPermission.OFF, remembered = null, default = ToolPermission.ASK))
+    }
+
+    @Test
+    fun `a tool that is off by default comes back asking`() {
+        assertEquals(ToolPermission.ASK, modeBehind(ToolPermission.OFF, remembered = null, default = ToolPermission.OFF))
+    }
+}

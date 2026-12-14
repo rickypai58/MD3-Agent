@@ -1,1 +1,20 @@
-cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkubWFya2Rvd24KCmVudW0gY2xhc3MgQ2FsbG91dEtpbmQocHJpdmF0ZSB2YWwgdHlwZXM6IFNldDxTdHJpbmc+KSB7CiAgICBOT1RFKHNldE9mKCJub3RlIikpLAogICAgSU5GTyhzZXRPZigiaW5mbyIsICJ0b2RvIikpLAogICAgVElQKHNldE9mKCJ0aXAiLCAiaGludCIpKSwKICAgIElNUE9SVEFOVChzZXRPZigiaW1wb3J0YW50IikpLAogICAgV0FSTklORyhzZXRPZigid2FybmluZyIsICJhdHRlbnRpb24iKSksCiAgICBDQVVUSU9OKHNldE9mKCJjYXV0aW9uIiwgImRhbmdlciIsICJlcnJvciIsICJidWciLCAiZmFpbHVyZSIsICJmYWlsIiwgIm1pc3NpbmciKSksCiAgICBTVUNDRVNTKHNldE9mKCJzdWNjZXNzIiwgImNoZWNrIiwgImRvbmUiKSksCiAgICBRVUVTVElPTihzZXRPZigicXVlc3Rpb24iLCAiaGVscCIsICJmYXEiKSksCiAgICBFWEFNUExFKHNldE9mKCJleGFtcGxlIikpLAogICAgUVVPVEUoc2V0T2YoInF1b3RlIiwgImNpdGUiKSksCiAgICBTVU1NQVJZKHNldE9mKCJhYnN0cmFjdCIsICJzdW1tYXJ5IiwgInRsZHIiKSksCiAgICA7CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgZnVuIG9mKHR5cGU6IFN0cmluZyk6IENhbGxvdXRLaW5kPyA9IGVudHJpZXMuZmlyc3RPck51bGwgeyB0eXBlLmxvd2VyY2FzZSgpIGluIGl0LnR5cGVzIH0KICAgIH0KfQo=
+package dev.huecoder.md3agent.ui.markdown
+
+enum class CalloutKind(private val types: Set<String>) {
+    NOTE(setOf("note")),
+    INFO(setOf("info", "todo")),
+    TIP(setOf("tip", "hint")),
+    IMPORTANT(setOf("important")),
+    WARNING(setOf("warning", "attention")),
+    CAUTION(setOf("caution", "danger", "error", "bug", "failure", "fail", "missing")),
+    SUCCESS(setOf("success", "check", "done")),
+    QUESTION(setOf("question", "help", "faq")),
+    EXAMPLE(setOf("example")),
+    QUOTE(setOf("quote", "cite")),
+    SUMMARY(setOf("abstract", "summary", "tldr")),
+    ;
+
+    companion object {
+        fun of(type: String): CalloutKind? = entries.firstOrNull { type.lowercase() in it.types }
+    }
+}
