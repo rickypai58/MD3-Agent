@@ -1,11 +1,1 @@
-package dev.huecoder.md3agent.system.control
-
-interface ScriptPhone {
-    fun begin(chatId: String)
-
-    fun say(caption: String)
-
-    suspend fun run(request: PhoneRequest): PhoneReport?
-
-    suspend fun read(say: String?, detailed: Boolean, find: ElementSelector?): ScreenReading?
-}
+cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wKCmludGVyZmFjZSBTY3JpcHRQaG9uZSB7CiAgICBmdW4gYmVnaW4oY2hhdElkOiBTdHJpbmcpCgogICAgZnVuIHNheShjYXB0aW9uOiBTdHJpbmcpCgogICAgc3VzcGVuZCBmdW4gcnVuKHJlcXVlc3Q6IFBob25lUmVxdWVzdCk6IFBob25lUmVwb3J0PwoKICAgIHN1c3BlbmQgZnVuIHJlYWQoc2F5OiBTdHJpbmc/LCBkZXRhaWxlZDogQm9vbGVhbiwgZmluZDogRWxlbWVudFNlbGVjdG9yPyk6IFNjcmVlblJlYWRpbmc/Cn0K

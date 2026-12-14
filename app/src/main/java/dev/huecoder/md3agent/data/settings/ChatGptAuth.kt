@@ -1,17 +1,1 @@
-package dev.huecoder.md3agent.data.settings
-
-import kotlinx.serialization.Serializable
-
-@Serializable
-data class ChatGptAuth(
-    val accessToken: String,
-    val refreshToken: String,
-    val expiresAtMillis: Long,
-    val accountId: String,
-) {
-    fun expiresWithin(marginMillis: Long, nowMillis: Long): Boolean = expiresAtMillis - nowMillis <= marginMillis
-
-    companion object {
-        const val BASE_URL = "https://chatgpt.com/backend-api/codex"
-    }
-}
+cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5zZXR0aW5ncwoKaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUKCkBTZXJpYWxpemFibGUKZGF0YSBjbGFzcyBDaGF0R3B0QXV0aCgKICAgIHZhbCBhY2Nlc3NUb2tlbjogU3RyaW5nLAogICAgdmFsIHJlZnJlc2hUb2tlbjogU3RyaW5nLAogICAgdmFsIGV4cGlyZXNBdE1pbGxpczogTG9uZywKICAgIHZhbCBhY2NvdW50SWQ6IFN0cmluZywKKSB7CiAgICBmdW4gZXhwaXJlc1dpdGhpbihtYXJnaW5NaWxsaXM6IExvbmcsIG5vd01pbGxpczogTG9uZyk6IEJvb2xlYW4gPSBleHBpcmVzQXRNaWxsaXMgLSBub3dNaWxsaXMgPD0gbWFyZ2luTWlsbGlzCgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIEJBU0VfVVJMID0gImh0dHBzOi8vY2hhdGdwdC5jb20vYmFja2VuZC1hcGkvY29kZXgiCiAgICB9Cn0K

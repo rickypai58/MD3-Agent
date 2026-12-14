@@ -1,5 +1,1 @@
-package dev.huecoder.md3agent.system.python
-
-interface ScriptBridge {
-    fun abort()
-}
+cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnB5dGhvbgoKaW50ZXJmYWNlIFNjcmlwdEJyaWRnZSB7CiAgICBmdW4gYWJvcnQoKQp9Cg==

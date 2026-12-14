@@ -1,12 +1,1 @@
-package dev.huecoder.md3agent.data.updates
-
-import kotlin.time.Duration.Companion.hours
-
-object UpdatePromptPolicy {
-    private val CHECK_INTERVAL_MS = 12.hours.inWholeMilliseconds
-
-    fun shouldCheck(now: Long, lastCheckAt: Long): Boolean = now - lastCheckAt >= CHECK_INTERVAL_MS
-
-    fun offerFor(status: UpdateStatus, dismissedVersion: String): UpdateStatus.Available? =
-        (status as? UpdateStatus.Available)?.takeIf { it.version != dismissedVersion }
-}
+cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS51cGRhdGVzCgppbXBvcnQga290bGluLnRpbWUuRHVyYXRpb24uQ29tcGFuaW9uLmhvdXJzCgpvYmplY3QgVXBkYXRlUHJvbXB0UG9saWN5IHsKICAgIHByaXZhdGUgdmFsIENIRUNLX0lOVEVSVkFMX01TID0gMTIuaG91cnMuaW5XaG9sZU1pbGxpc2Vjb25kcwoKICAgIGZ1biBzaG91bGRDaGVjayhub3c6IExvbmcsIGxhc3RDaGVja0F0OiBMb25nKTogQm9vbGVhbiA9IG5vdyAtIGxhc3RDaGVja0F0ID49IENIRUNLX0lOVEVSVkFMX01TCgogICAgZnVuIG9mZmVyRm9yKHN0YXR1czogVXBkYXRlU3RhdHVzLCBkaXNtaXNzZWRWZXJzaW9uOiBTdHJpbmcpOiBVcGRhdGVTdGF0dXMuQXZhaWxhYmxlPyA9CiAgICAgICAgKHN0YXR1cyBhcz8gVXBkYXRlU3RhdHVzLkF2YWlsYWJsZSk/LnRha2VJZiB7IGl0LnZlcnNpb24gIT0gZGlzbWlzc2VkVmVyc2lvbiB9Cn0K

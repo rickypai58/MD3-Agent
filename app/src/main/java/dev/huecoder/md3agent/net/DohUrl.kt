@@ -1,17 +1,1 @@
-package dev.huecoder.md3agent.net
-
-import okhttp3.HttpUrl
-import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
-
-object DohUrl {
-    private const val DEFAULT_PATH = "/dns-query"
-
-    fun parse(input: String): HttpUrl? {
-        val trimmed = input.trim()
-        if (trimmed.isEmpty()) return null
-        val withScheme = if ("://" in trimmed) trimmed else "https://$trimmed"
-        val url = withScheme.toHttpUrlOrNull() ?: return null
-        if (!url.isHttps) return null
-        return if (url.encodedPath == "/") url.newBuilder().encodedPath(DEFAULT_PATH).build() else url
-    }
-}
+cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubmV0CgppbXBvcnQgb2todHRwMy5IdHRwVXJsCmltcG9ydCBva2h0dHAzLkh0dHBVcmwuQ29tcGFuaW9uLnRvSHR0cFVybE9yTnVsbAoKb2JqZWN0IERvaFVybCB7CiAgICBwcml2YXRlIGNvbnN0IHZhbCBERUZBVUxUX1BBVEggPSAiL2Rucy1xdWVyeSIKCiAgICBmdW4gcGFyc2UoaW5wdXQ6IFN0cmluZyk6IEh0dHBVcmw/IHsKICAgICAgICB2YWwgdHJpbW1lZCA9IGlucHV0LnRyaW0oKQogICAgICAgIGlmICh0cmltbWVkLmlzRW1wdHkoKSkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgd2l0aFNjaGVtZSA9IGlmICgiOi8vIiBpbiB0cmltbWVkKSB0cmltbWVkIGVsc2UgImh0dHBzOi8vJHRyaW1tZWQiCiAgICAgICAgdmFsIHVybCA9IHdpdGhTY2hlbWUudG9IdHRwVXJsT3JOdWxsKCkgPzogcmV0dXJuIG51bGwKICAgICAgICBpZiAoIXVybC5pc0h0dHBzKSByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiBpZiAodXJsLmVuY29kZWRQYXRoID09ICIvIikgdXJsLm5ld0J1aWxkZXIoKS5lbmNvZGVkUGF0aChERUZBVUxUX1BBVEgpLmJ1aWxkKCkgZWxzZSB1cmwKICAgIH0KfQo=

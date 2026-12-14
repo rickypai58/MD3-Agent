@@ -1,9 +1,1 @@
-package dev.huecoder.md3agent.llm
-
-import dev.huecoder.md3agent.data.settings.ProviderProfile
-import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
-
-private const val OFFICIAL_OPENAI_HOST = "api.openai.com"
-
-val ProviderProfile.isOfficialOpenAi: Boolean
-    get() = chatGptAuth != null || baseUrl.trim().toHttpUrlOrNull()?.host == OFFICIAL_OPENAI_HOST
+cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQubGxtCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuc2V0dGluZ3MuUHJvdmlkZXJQcm9maWxlCmltcG9ydCBva2h0dHAzLkh0dHBVcmwuQ29tcGFuaW9uLnRvSHR0cFVybE9yTnVsbAoKcHJpdmF0ZSBjb25zdCB2YWwgT0ZGSUNJQUxfT1BFTkFJX0hPU1QgPSAiYXBpLm9wZW5haS5jb20iCgp2YWwgUHJvdmlkZXJQcm9maWxlLmlzT2ZmaWNpYWxPcGVuQWk6IEJvb2xlYW4KICAgIGdldCgpID0gY2hhdEdwdEF1dGggIT0gbnVsbCB8fCBiYXNlVXJsLnRyaW0oKS50b0h0dHBVcmxPck51bGwoKT8uaG9zdCA9PSBPRkZJQ0lBTF9PUEVOQUlfSE9TVAo=

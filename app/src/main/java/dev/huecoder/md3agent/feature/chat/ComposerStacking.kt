@@ -1,17 +1,1 @@
-package dev.huecoder.md3agent.feature.chat
-
-internal object ComposerStacking {
-    const val UNSTACK_MARGIN_CHARS = 6
-
-    fun isStacked(wrappedAt: Int?, text: String): Boolean = wrappedAt != null || '\n' in text
-
-    fun wrappedAfter(wrappedAt: Int?, text: String, lineCount: Int): Int? =
-        if (wrappedAt == null && lineCount > 1 && '\n' !in text) text.length else wrappedAt
-
-    fun settle(wrappedAt: Int?, text: String): Int? = when {
-        wrappedAt == null -> null
-        text.isEmpty() -> null
-        text.length < wrappedAt - UNSTACK_MARGIN_CHARS -> null
-        else -> wrappedAt
-    }
-}
+cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbnRlcm5hbCBvYmplY3QgQ29tcG9zZXJTdGFja2luZyB7CiAgICBjb25zdCB2YWwgVU5TVEFDS19NQVJHSU5fQ0hBUlMgPSA2CgogICAgZnVuIGlzU3RhY2tlZCh3cmFwcGVkQXQ6IEludD8sIHRleHQ6IFN0cmluZyk6IEJvb2xlYW4gPSB3cmFwcGVkQXQgIT0gbnVsbCB8fCAnXG4nIGluIHRleHQKCiAgICBmdW4gd3JhcHBlZEFmdGVyKHdyYXBwZWRBdDogSW50PywgdGV4dDogU3RyaW5nLCBsaW5lQ291bnQ6IEludCk6IEludD8gPQogICAgICAgIGlmICh3cmFwcGVkQXQgPT0gbnVsbCAmJiBsaW5lQ291bnQgPiAxICYmICdcbicgIWluIHRleHQpIHRleHQubGVuZ3RoIGVsc2Ugd3JhcHBlZEF0CgogICAgZnVuIHNldHRsZSh3cmFwcGVkQXQ6IEludD8sIHRleHQ6IFN0cmluZyk6IEludD8gPSB3aGVuIHsKICAgICAgICB3cmFwcGVkQXQgPT0gbnVsbCAtPiBudWxsCiAgICAgICAgdGV4dC5pc0VtcHR5KCkgLT4gbnVsbAogICAgICAgIHRleHQubGVuZ3RoIDwgd3JhcHBlZEF0IC0gVU5TVEFDS19NQVJHSU5fQ0hBUlMgLT4gbnVsbAogICAgICAgIGVsc2UgLT4gd3JhcHBlZEF0CiAgICB9Cn0K

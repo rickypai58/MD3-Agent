@@ -1,11 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<paths>
-    <files-path name="attachments" path="attachments/" />
-    <files-path name="workspace" path="workspace/" />
-    <files-path name="uploads" path="uploads/" />
-    <cache-path name="remote-images" path="remote-images/" />
-    <cache-path name="exports" path="exports/" />
-    <cache-path name="camera" path="camera/" />
-    <external-files-path name="updates" path="updates/" />
-    <external-path name="device" path="." />
-</paths>
+PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHBhdGhzPgogICAgPGZpbGVzLXBhdGggbmFtZT0iYXR0YWNobWVudHMiIHBhdGg9ImF0dGFjaG1lbnRzLyIgLz4KICAgIDxmaWxlcy1wYXRoIG5hbWU9IndvcmtzcGFjZSIgcGF0aD0id29ya3NwYWNlLyIgLz4KICAgIDxmaWxlcy1wYXRoIG5hbWU9InVwbG9hZHMiIHBhdGg9InVwbG9hZHMvIiAvPgogICAgPGNhY2hlLXBhdGggbmFtZT0icmVtb3RlLWltYWdlcyIgcGF0aD0icmVtb3RlLWltYWdlcy8iIC8+CiAgICA8Y2FjaGUtcGF0aCBuYW1lPSJleHBvcnRzIiBwYXRoPSJleHBvcnRzLyIgLz4KICAgIDxjYWNoZS1wYXRoIG5hbWU9ImNhbWVyYSIgcGF0aD0iY2FtZXJhLyIgLz4KICAgIDxleHRlcm5hbC1maWxlcy1wYXRoIG5hbWU9InVwZGF0ZXMiIHBhdGg9InVwZGF0ZXMvIiAvPgogICAgPGV4dGVybmFsLXBhdGggbmFtZT0iZGV2aWNlIiBwYXRoPSIuIiAvPgo8L3BhdGhzPgo=

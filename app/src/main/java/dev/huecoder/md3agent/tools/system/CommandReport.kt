@@ -1,18 +1,1 @@
-package dev.huecoder.md3agent.tools.system
-
-import dev.huecoder.md3agent.system.shell.ShellResult
-
-private const val MAX_STREAM_CHARS = 12_000
-
-internal fun ShellResult.describe(killedAfterSeconds: Long): String = buildString {
-    if (timedOut) appendLine("Killed after $killedAfterSeconds s without finishing") else appendLine("Exit code: ${exitCode ?: "unknown"}")
-    if (stdout.isNotEmpty()) append("stdout:\n").appendLine(stdout.clipped())
-    if (stderr.isNotEmpty()) append("stderr:\n").appendLine(stderr.clipped())
-    if (stdout.isEmpty() && stderr.isEmpty()) appendLine("No output")
-}.trimEnd()
-
-private fun String.clipped(): String {
-    if (length <= MAX_STREAM_CHARS) return trimEnd()
-    val half = MAX_STREAM_CHARS / 2
-    return take(half) + "\n… ${length - MAX_STREAM_CHARS} characters cut …\n" + takeLast(half).trimEnd()
-}
+cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudG9vbHMuc3lzdGVtCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnN5c3RlbS5zaGVsbC5TaGVsbFJlc3VsdAoKcHJpdmF0ZSBjb25zdCB2YWwgTUFYX1NUUkVBTV9DSEFSUyA9IDEyXzAwMAoKaW50ZXJuYWwgZnVuIFNoZWxsUmVzdWx0LmRlc2NyaWJlKGtpbGxlZEFmdGVyU2Vjb25kczogTG9uZyk6IFN0cmluZyA9IGJ1aWxkU3RyaW5nIHsKICAgIGlmICh0aW1lZE91dCkgYXBwZW5kTGluZSgiS2lsbGVkIGFmdGVyICRraWxsZWRBZnRlclNlY29uZHMgcyB3aXRob3V0IGZpbmlzaGluZyIpIGVsc2UgYXBwZW5kTGluZSgiRXhpdCBjb2RlOiAke2V4aXRDb2RlID86ICJ1bmtub3duIn0iKQogICAgaWYgKHN0ZG91dC5pc05vdEVtcHR5KCkpIGFwcGVuZCgic3Rkb3V0OlxuIikuYXBwZW5kTGluZShzdGRvdXQuY2xpcHBlZCgpKQogICAgaWYgKHN0ZGVyci5pc05vdEVtcHR5KCkpIGFwcGVuZCgic3RkZXJyOlxuIikuYXBwZW5kTGluZShzdGRlcnIuY2xpcHBlZCgpKQogICAgaWYgKHN0ZG91dC5pc0VtcHR5KCkgJiYgc3RkZXJyLmlzRW1wdHkoKSkgYXBwZW5kTGluZSgiTm8gb3V0cHV0IikKfS50cmltRW5kKCkKCnByaXZhdGUgZnVuIFN0cmluZy5jbGlwcGVkKCk6IFN0cmluZyB7CiAgICBpZiAobGVuZ3RoIDw9IE1BWF9TVFJFQU1fQ0hBUlMpIHJldHVybiB0cmltRW5kKCkKICAgIHZhbCBoYWxmID0gTUFYX1NUUkVBTV9DSEFSUyAvIDIKICAgIHJldHVybiB0YWtlKGhhbGYpICsgIlxu4oCmICR7bGVuZ3RoIC0gTUFYX1NUUkVBTV9DSEFSU30gY2hhcmFjdGVycyBjdXQg4oCmXG4iICsgdGFrZUxhc3QoaGFsZikudHJpbUVuZCgpCn0K

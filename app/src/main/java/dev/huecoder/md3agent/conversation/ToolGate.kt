@@ -1,13 +1,1 @@
-package dev.huecoder.md3agent.conversation
-
-interface ToolGate {
-    fun privateContextAllowed(): Boolean
-
-    suspend fun admit(toolName: String): Boolean
-
-    data object Open : ToolGate {
-        override fun privateContextAllowed(): Boolean = true
-
-        override suspend fun admit(toolName: String): Boolean = true
-    }
-}
+cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uCgppbnRlcmZhY2UgVG9vbEdhdGUgewogICAgZnVuIHByaXZhdGVDb250ZXh0QWxsb3dlZCgpOiBCb29sZWFuCgogICAgc3VzcGVuZCBmdW4gYWRtaXQodG9vbE5hbWU6IFN0cmluZyk6IEJvb2xlYW4KCiAgICBkYXRhIG9iamVjdCBPcGVuIDogVG9vbEdhdGUgewogICAgICAgIG92ZXJyaWRlIGZ1biBwcml2YXRlQ29udGV4dEFsbG93ZWQoKTogQm9vbGVhbiA9IHRydWUKCiAgICAgICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gYWRtaXQodG9vbE5hbWU6IFN0cmluZyk6IEJvb2xlYW4gPSB0cnVlCiAgICB9Cn0K

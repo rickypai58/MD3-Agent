@@ -1,8 +1,1 @@
-package dev.huecoder.md3agent.system.python
-
-import org.junit.Test
-
-class Md3RunnerTest {
-    @Test
-    fun `the runner stops a script on request and keeps outputs apart`() = HostPythonSuite.run("test_md3_runner.py")
-}
+cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnB5dGhvbgoKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBNZDNSdW5uZXJUZXN0IHsKICAgIEBUZXN0CiAgICBmdW4gYHRoZSBydW5uZXIgc3RvcHMgYSBzY3JpcHQgb24gcmVxdWVzdCBhbmQga2VlcHMgb3V0cHV0cyBhcGFydGAoKSA9IEhvc3RQeXRob25TdWl0ZS5ydW4oInRlc3RfbWQzX3J1bm5lci5weSIpCn0K

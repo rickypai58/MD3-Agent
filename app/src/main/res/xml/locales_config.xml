@@ -1,12 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
-    <locale android:name="en" />
-    <locale android:name="ru" />
-    <locale android:name="es" />
-    <locale android:name="pt-BR" />
-    <locale android:name="vi" />
-    <locale android:name="id" />
-    <locale android:name="tr" />
-    <locale android:name="de" />
-    <locale android:name="ko" />
-</locale-config>
+PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPGxvY2FsZS1jb25maWcgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIj4KICAgIDxsb2NhbGUgYW5kcm9pZDpuYW1lPSJlbiIgLz4KICAgIDxsb2NhbGUgYW5kcm9pZDpuYW1lPSJydSIgLz4KICAgIDxsb2NhbGUgYW5kcm9pZDpuYW1lPSJlcyIgLz4KICAgIDxsb2NhbGUgYW5kcm9pZDpuYW1lPSJwdC1CUiIgLz4KICAgIDxsb2NhbGUgYW5kcm9pZDpuYW1lPSJ2aSIgLz4KICAgIDxsb2NhbGUgYW5kcm9pZDpuYW1lPSJpZCIgLz4KICAgIDxsb2NhbGUgYW5kcm9pZDpuYW1lPSJ0ciIgLz4KICAgIDxsb2NhbGUgYW5kcm9pZDpuYW1lPSJkZSIgLz4KICAgIDxsb2NhbGUgYW5kcm9pZDpuYW1lPSJrbyIgLz4KPC9sb2NhbGUtY29uZmlnPgo=

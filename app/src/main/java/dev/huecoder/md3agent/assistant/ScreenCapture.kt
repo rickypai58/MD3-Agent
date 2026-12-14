@@ -1,7 +1,1 @@
-package dev.huecoder.md3agent.assistant
-
-sealed interface ScreenCapture {
-    class Image(val jpeg: ByteArray) : ScreenCapture
-
-    data class Failed(val reason: String) : ScreenCapture
-}
+cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuYXNzaXN0YW50CgpzZWFsZWQgaW50ZXJmYWNlIFNjcmVlbkNhcHR1cmUgewogICAgY2xhc3MgSW1hZ2UodmFsIGpwZWc6IEJ5dGVBcnJheSkgOiBTY3JlZW5DYXB0dXJlCgogICAgZGF0YSBjbGFzcyBGYWlsZWQodmFsIHJlYXNvbjogU3RyaW5nKSA6IFNjcmVlbkNhcHR1cmUKfQo=

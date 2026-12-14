@@ -1,10 +1,1 @@
-package dev.huecoder.md3agent.conversation
-
-import dev.huecoder.md3agent.data.attachments.AttachmentStore
-import dev.huecoder.md3agent.data.chat.ChatRepository
-
-class ChatSpace(
-    val chats: ChatRepository,
-    val runner: ConversationRunner,
-    val attachments: AttachmentStore,
-)
+cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuY29udmVyc2F0aW9uCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuYXR0YWNobWVudHMuQXR0YWNobWVudFN0b3JlCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQuZGF0YS5jaGF0LkNoYXRSZXBvc2l0b3J5CgpjbGFzcyBDaGF0U3BhY2UoCiAgICB2YWwgY2hhdHM6IENoYXRSZXBvc2l0b3J5LAogICAgdmFsIHJ1bm5lcjogQ29udmVyc2F0aW9uUnVubmVyLAogICAgdmFsIGF0dGFjaG1lbnRzOiBBdHRhY2htZW50U3RvcmUsCikK

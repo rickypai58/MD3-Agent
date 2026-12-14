@@ -1,11 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
-    android:accessibilityEventTypes="typeWindowStateChanged"
-    android:accessibilityFeedbackType="feedbackGeneric"
-    android:accessibilityFlags="flagReportViewIds|flagRetrieveInteractiveWindows"
-    android:canPerformGestures="true"
-    android:canRetrieveWindowContent="true"
-    android:canTakeScreenshot="true"
-    android:description="@string/phone_control_description"
-    android:notificationTimeout="100"
-    android:settingsActivity="dev.huecoder.md3agent.MainActivity" />
+PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPGFjY2Vzc2liaWxpdHktc2VydmljZSB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICBhbmRyb2lkOmFjY2Vzc2liaWxpdHlFdmVudFR5cGVzPSJ0eXBlV2luZG93U3RhdGVDaGFuZ2VkIgogICAgYW5kcm9pZDphY2Nlc3NpYmlsaXR5RmVlZGJhY2tUeXBlPSJmZWVkYmFja0dlbmVyaWMiCiAgICBhbmRyb2lkOmFjY2Vzc2liaWxpdHlGbGFncz0iZmxhZ1JlcG9ydFZpZXdJZHN8ZmxhZ1JldHJpZXZlSW50ZXJhY3RpdmVXaW5kb3dzIgogICAgYW5kcm9pZDpjYW5QZXJmb3JtR2VzdHVyZXM9InRydWUiCiAgICBhbmRyb2lkOmNhblJldHJpZXZlV2luZG93Q29udGVudD0idHJ1ZSIKICAgIGFuZHJvaWQ6Y2FuVGFrZVNjcmVlbnNob3Q9InRydWUiCiAgICBhbmRyb2lkOmRlc2NyaXB0aW9uPSJAc3RyaW5nL3Bob25lX2NvbnRyb2xfZGVzY3JpcHRpb24iCiAgICBhbmRyb2lkOm5vdGlmaWNhdGlvblRpbWVvdXQ9IjEwMCIKICAgIGFuZHJvaWQ6c2V0dGluZ3NBY3Rpdml0eT0iZGV2Lmh1ZWNvZGVyLm1kM2FnZW50Lk1haW5BY3Rpdml0eSIgLz4K

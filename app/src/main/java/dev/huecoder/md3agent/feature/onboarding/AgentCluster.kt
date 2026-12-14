@@ -1,16 +1,1 @@
-package dev.huecoder.md3agent.feature.onboarding
-
-import dev.huecoder.md3agent.data.chat.ChatTint
-import dev.huecoder.md3agent.ui.avatar.AgentLook
-import dev.huecoder.md3agent.ui.avatar.AgentShapes
-import kotlin.random.Random
-
-object AgentCluster {
-    const val SIZE = 5
-
-    fun random(random: Random = Random): List<AgentLook> {
-        val shapes = AgentShapes.faces.shuffled(random).take(SIZE)
-        val tints = ChatTint.entries.shuffled(random).take(SIZE)
-        return shapes.zip(tints) { shape, tint -> AgentLook(shape, tint) }
-    }
-}
+cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5vbmJvYXJkaW5nCgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuY2hhdC5DaGF0VGludAppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LnVpLmF2YXRhci5BZ2VudExvb2sKaW1wb3J0IGRldi5odWVjb2Rlci5tZDNhZ2VudC51aS5hdmF0YXIuQWdlbnRTaGFwZXMKaW1wb3J0IGtvdGxpbi5yYW5kb20uUmFuZG9tCgpvYmplY3QgQWdlbnRDbHVzdGVyIHsKICAgIGNvbnN0IHZhbCBTSVpFID0gNQoKICAgIGZ1biByYW5kb20ocmFuZG9tOiBSYW5kb20gPSBSYW5kb20pOiBMaXN0PEFnZW50TG9vaz4gewogICAgICAgIHZhbCBzaGFwZXMgPSBBZ2VudFNoYXBlcy5mYWNlcy5zaHVmZmxlZChyYW5kb20pLnRha2UoU0laRSkKICAgICAgICB2YWwgdGludHMgPSBDaGF0VGludC5lbnRyaWVzLnNodWZmbGVkKHJhbmRvbSkudGFrZShTSVpFKQogICAgICAgIHJldHVybiBzaGFwZXMuemlwKHRpbnRzKSB7IHNoYXBlLCB0aW50IC0+IEFnZW50TG9vayhzaGFwZSwgdGludCkgfQogICAgfQp9Cg==

@@ -1,13 +1,1 @@
-package dev.huecoder.md3agent.feature.chat
-
-import dev.huecoder.md3agent.data.changes.ReplyChanges
-
-object PendingFileChanges {
-    fun countAfter(messages: List<ChatItem>, changes: Map<String, ReplyChanges>, messageId: String): Int =
-        messages.dropWhile { it.id != messageId }.drop(1)
-            .flatMap { item -> changes[item.id]?.files.orEmpty() }
-            .filterNot { it.rolledBack }
-            .map { it.path }
-            .toSet()
-            .size
-}
+cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuZmVhdHVyZS5jaGF0CgppbXBvcnQgZGV2Lmh1ZWNvZGVyLm1kM2FnZW50LmRhdGEuY2hhbmdlcy5SZXBseUNoYW5nZXMKCm9iamVjdCBQZW5kaW5nRmlsZUNoYW5nZXMgewogICAgZnVuIGNvdW50QWZ0ZXIobWVzc2FnZXM6IExpc3Q8Q2hhdEl0ZW0+LCBjaGFuZ2VzOiBNYXA8U3RyaW5nLCBSZXBseUNoYW5nZXM+LCBtZXNzYWdlSWQ6IFN0cmluZyk6IEludCA9CiAgICAgICAgbWVzc2FnZXMuZHJvcFdoaWxlIHsgaXQuaWQgIT0gbWVzc2FnZUlkIH0uZHJvcCgxKQogICAgICAgICAgICAuZmxhdE1hcCB7IGl0ZW0gLT4gY2hhbmdlc1tpdGVtLmlkXT8uZmlsZXMub3JFbXB0eSgpIH0KICAgICAgICAgICAgLmZpbHRlck5vdCB7IGl0LnJvbGxlZEJhY2sgfQogICAgICAgICAgICAubWFwIHsgaXQucGF0aCB9CiAgICAgICAgICAgIC50b1NldCgpCiAgICAgICAgICAgIC5zaXplCn0K

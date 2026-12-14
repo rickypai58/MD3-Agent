@@ -1,14 +1,1 @@
-package dev.huecoder.md3agent.ui.avatar
-
-import androidx.compose.ui.graphics.Path
-
-fun Eye.toPath(scale: Float = 1f, originX: Float = 0f, originY: Float = 0f): Path = Path().apply {
-    outlines.forEach { outline ->
-        outline.xs.indices.forEach { index ->
-            val x = originX + outline.xs[index] * scale
-            val y = originY + outline.ys[index] * scale
-            if (index == 0) moveTo(x, y) else lineTo(x, y)
-        }
-        close()
-    }
-}
+cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudWkuYXZhdGFyCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5QYXRoCgpmdW4gRXllLnRvUGF0aChzY2FsZTogRmxvYXQgPSAxZiwgb3JpZ2luWDogRmxvYXQgPSAwZiwgb3JpZ2luWTogRmxvYXQgPSAwZik6IFBhdGggPSBQYXRoKCkuYXBwbHkgewogICAgb3V0bGluZXMuZm9yRWFjaCB7IG91dGxpbmUgLT4KICAgICAgICBvdXRsaW5lLnhzLmluZGljZXMuZm9yRWFjaCB7IGluZGV4IC0+CiAgICAgICAgICAgIHZhbCB4ID0gb3JpZ2luWCArIG91dGxpbmUueHNbaW5kZXhdICogc2NhbGUKICAgICAgICAgICAgdmFsIHkgPSBvcmlnaW5ZICsgb3V0bGluZS55c1tpbmRleF0gKiBzY2FsZQogICAgICAgICAgICBpZiAoaW5kZXggPT0gMCkgbW92ZVRvKHgsIHkpIGVsc2UgbGluZVRvKHgsIHkpCiAgICAgICAgfQogICAgICAgIGNsb3NlKCkKICAgIH0KfQo=

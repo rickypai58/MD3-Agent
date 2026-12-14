@@ -1,9 +1,1 @@
-package dev.huecoder.md3agent.system.shell;
-
-import android.os.Bundle;
-
-interface IShellService {
-    void destroy() = 16777114;
-
-    Bundle run(String command, long timeoutMs) = 1;
-}
+cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLnNoZWxsOwoKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlOwoKaW50ZXJmYWNlIElTaGVsbFNlcnZpY2UgewogICAgdm9pZCBkZXN0cm95KCkgPSAxNjc3NzExNDsKCiAgICBCdW5kbGUgcnVuKFN0cmluZyBjb21tYW5kLCBsb25nIHRpbWVvdXRNcykgPSAxOwp9Cg==

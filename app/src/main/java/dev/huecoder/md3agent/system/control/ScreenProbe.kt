@@ -1,5 +1,1 @@
-package dev.huecoder.md3agent.system.control
-
-data class ScreenProbe(val packageName: String?, val fingerprint: Long, val labels: List<String>, val loading: Boolean = false) {
-    fun shows(text: String): Boolean = labels.any { it.contains(text, ignoreCase = true) }
-}
+cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQuc3lzdGVtLmNvbnRyb2wKCmRhdGEgY2xhc3MgU2NyZWVuUHJvYmUodmFsIHBhY2thZ2VOYW1lOiBTdHJpbmc/LCB2YWwgZmluZ2VycHJpbnQ6IExvbmcsIHZhbCBsYWJlbHM6IExpc3Q8U3RyaW5nPiwgdmFsIGxvYWRpbmc6IEJvb2xlYW4gPSBmYWxzZSkgewogICAgZnVuIHNob3dzKHRleHQ6IFN0cmluZyk6IEJvb2xlYW4gPSBsYWJlbHMuYW55IHsgaXQuY29udGFpbnModGV4dCwgaWdub3JlQ2FzZSA9IHRydWUpIH0KfQo=

@@ -1,14 +1,1 @@
-package dev.huecoder.md3agent.voice
-
-import dev.huecoder.md3agent.net.HttpStatusException
-
-object SpeechFailure {
-    private val providerMessage = Regex(""""message"\s*:\s*"((?:[^"\\]|\\.)*)"""")
-
-    fun describe(error: Exception): String {
-        val text = error.message ?: error.javaClass.simpleName
-        if (error !is HttpStatusException) return text
-        val detail = providerMessage.find(text)?.groupValues?.get(1)?.replace("\\\"", "\"") ?: return text
-        return "HTTP ${error.code}: $detail"
-    }
-}
+cGFja2FnZSBkZXYuaHVlY29kZXIubWQzYWdlbnQudm9pY2UKCmltcG9ydCBkZXYuaHVlY29kZXIubWQzYWdlbnQubmV0Lkh0dHBTdGF0dXNFeGNlcHRpb24KCm9iamVjdCBTcGVlY2hGYWlsdXJlIHsKICAgIHByaXZhdGUgdmFsIHByb3ZpZGVyTWVzc2FnZSA9IFJlZ2V4KCIiIiJtZXNzYWdlIlxzKjpccyoiKCg/OlteIlxcXXxcXC4pKikiIiIiKQoKICAgIGZ1biBkZXNjcmliZShlcnJvcjogRXhjZXB0aW9uKTogU3RyaW5nIHsKICAgICAgICB2YWwgdGV4dCA9IGVycm9yLm1lc3NhZ2UgPzogZXJyb3IuamF2YUNsYXNzLnNpbXBsZU5hbWUKICAgICAgICBpZiAoZXJyb3IgIWlzIEh0dHBTdGF0dXNFeGNlcHRpb24pIHJldHVybiB0ZXh0CiAgICAgICAgdmFsIGRldGFpbCA9IHByb3ZpZGVyTWVzc2FnZS5maW5kKHRleHQpPy5ncm91cFZhbHVlcz8uZ2V0KDEpPy5yZXBsYWNlKCJcXFwiIiwgIlwiIikgPzogcmV0dXJuIHRleHQKICAgICAgICByZXR1cm4gIkhUVFAgJHtlcnJvci5jb2RlfTogJGRldGFpbCIKICAgIH0KfQo=
