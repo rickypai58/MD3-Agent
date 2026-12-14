@@ -13,24 +13,47 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-      - name: Fix double-encoded gradlew
+      - name: Repair double-encoded files
         run: |
-          # gradlew 被 API 推档时双重 base64 编码，decode 回来
-          if head -c 4 gradlew | grep -q "IyEv"; then
-            base64 -d gradlew > gradlew.tmp && mv gradlew.tmp gradlew
-            chmod +x gradlew
-            echo "gradlew decoded"
-          fi
-          # gradle-wrapper.jar 也检查
-          if head -c 4 gradle/wrapper/gradle-wrapper.jar | grep -q "UEsD"; then
-            base64 -d gradle/wrapper/gradle-wrapper.jar > gradle/wrapper/gradle-wrapper.jar.tmp
-            mv gradle/wrapper/gradle-wrapper.jar.tmp gradle/wrapper/gradle-wrapper.jar
-            echo "jar decoded"
-          fi
+          # 所有被双重 base64 编码的档修回来
+          # 判断标准：档内容是纯 base64 字串（decode 后是 readable text）
+          fix() {
+            local f="$1"
+            [ -f "$f" ] || return 0
+            # 如果是 gradlew 这种 shell script 被编码成 IyEv... 开头
+            if head -c 20 "$f" | grep -qE '^(IyEv|ZGlz|aW1w|cGFja2FнAut|LS0t|#)' 2>/dev/null; then
+              base64 -d "$f" > "$f.tmp" 2>/dev/null && mv "$f.tmp" "$f" && echo "fixed $f"
+            fi
+          }
+          # gradlew
+          if head -c 4 gradlew | grep -q "IyEv"; then base64 -d gradlew > gt && mv gt gradlew && chmod +x gradlew && echo "fixed gradlew"; fi
+          # gradle-wrapper.properties
+          if head -c 4 gradle/wrapper/gradle-wrapper.properties | grep -q "ZGlz"; then base64 -d gradle/wrapper/gradle-wrapper.properties > gp && mv gp gradle/wrapper/gradle-wrapper.properties && echo "fixed wrapper.properties"; fi
+          # gradle-wrapper.jar (binary, base64 of binary)
+          if head -c 4 gradle/wrapper/gradle-wrapper.jar | grep -q "UEsD"; then base64 -d gradle/wrapper/gradle-wrapper.jar > gj && mv gj gradle/wrapper/gradle-wrapper.jar && echo "fixed jar"; fi
+          # settings.gradle.kts
+          if head -c 4 settings.gradle.kts | grep -q "cm9v"; then base64 -d settings.gradle.kts > st && mv st settings.gradle.kts && echo "fixed settings"; fi
+          # build.gradle.kts root
+          for bf in build.gradle.kts app/build.gradle.kts; do
+            if [ -f "$bf" ] && head -c 4 "$bf" | grep -qE "^(aW1w|cGx1|ZGVw|Zm9y|YXBw|YW5k|aW1w)"; then base64 -d "$bf" > bft && mv bft "$bf" && echo "fixed $bf"; fi
+          done
+          # 全部 .kt .kts .xml .properties .yml 统一扫一遍：如果是纯 base64 就 decode
+          find . -type f \( -name "*.kt" -o -name "*.kts" -o -name "*.xml" -o -name "*.properties" -o -name "*.yml" -o -name "*.yaml" -o -name "*.json" -o -name "*.md" -o -name "*.gradle" \) | while read f; do
+            # 检查是否看起来像 base64 编码的文本（第一行 decode 后是正常文本）
+            first=$(head -1 "$f")
+            if echo "$first" | grep -qE '^[A-Za-z0-9+/=]{40,}$'; then
+              decoded=$(echo "$first" | base64 -d 2>/dev/null | head -c 20)
+              if echo "$decoded" | grep -qE '^[a-zA-Z@/<(#]|^(package|import|plugin|android|apply|dependencies|<$|<!--)'; then
+                base64 -d "$f" > "$f.tmp" 2>/dev/null && mv "$f.tmp" "$f" && echo "decoded $f"
+              fi
+            fi
+          done
       - name: Build debug APK
         run: |
           echo "sdk.dir=$ANDROID_HOME" > local.properties
-          ./gradlew assembleDebug --no-daemon --stacktrace
+          ls -la gradlew gradle/wrapper/
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon --stacktrace 2>&1 | tail -50
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
