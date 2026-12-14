@@ -16,7 +16,7 @@ jobs:
       - name: Build debug APK
         run: |
           echo "sdk.dir=$ANDROID_HOME" > local.properties
-          sh gradlew assembleDebug --no-daemon --stacktrace
+          java -jar gradle/wrapper/gradle-wrapper.jar assembleDebug --no-daemon --stacktrace
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
