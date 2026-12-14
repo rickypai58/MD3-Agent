@@ -13,10 +13,23 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
+      - name: Fix double-encoded gradlew
+        run: |
+          # gradlew 被 API 推档时双重 base64 编码，decode 回来
+          if head -c 4 gradlew | grep -q "IyEv"; then
+            base64 -d gradlew > gradlew.tmp && mv gradlew.tmp gradlew
+            chmod +x gradlew
+            echo "gradlew decoded"
+          fi
+          # gradle-wrapper.jar 也检查
+          if head -c 4 gradle/wrapper/gradle-wrapper.jar | grep -q "UEsD"; then
+            base64 -d gradle/wrapper/gradle-wrapper.jar > gradle/wrapper/gradle-wrapper.jar.tmp
+            mv gradle/wrapper/gradle-wrapper.jar.tmp gradle/wrapper/gradle-wrapper.jar
+            echo "jar decoded"
+          fi
       - name: Build debug APK
         run: |
           echo "sdk.dir=$ANDROID_HOME" > local.properties
-          chmod +x gradlew
           ./gradlew assembleDebug --no-daemon --stacktrace
       - name: Upload APK
         uses: actions/upload-artifact@v4
